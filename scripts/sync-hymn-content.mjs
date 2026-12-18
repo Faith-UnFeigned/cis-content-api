@@ -1,5 +1,6 @@
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { buildSearchIndex } from "./build-search-index.mjs";
 import { addHymnCounts, createCatalogIndex, createSourceMap } from "./catalog-index.mjs";
 
 const sourceRoot = path.resolve(process.env.HYMNALS_SOURCE_DIR ?? "../cis-hymnals/v2");
@@ -75,4 +76,5 @@ async function removeStale(directory, languageKey, depth = 0) {
 await removeStale(outputRoot, "");
 const catalogIndexWithCounts = await addHymnCounts(catalogIndex, outputRoot);
 await writeFile(path.join(outputRoot, "index.json"), `${JSON.stringify(catalogIndexWithCounts, null, 2)}\n`);
+await buildSearchIndex(outputRoot);
 console.log(`Generated ${generated} hymn files and ${selectedKeys.size} catalog index(es): ${[...selectedKeys].join(", ")}.`);

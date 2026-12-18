@@ -5,10 +5,12 @@
   "description": "Static JSON content API for Christ In Song",
   "scripts": {
     "sync:hymns": "node scripts/sync-hymn-content.mjs",
-    "validate": "node scripts/validate-content.mjs",
-    "dev": "npx wrangler@latest dev",
+    "validate": "node scripts/validate-content.mjs && node scripts/build-search-index.mjs --check",
+    "dev": "node scripts/dev-local.mjs",
     "deploy": "npx wrangler@latest deploy",
-    "test": "node --test"
+    "test": "node --test",
+    "build:search": "node scripts/build-search-index.mjs",
+    "dev:worker": "npx wrangler@latest dev"
   },
   "license": "Apache-2.0",
   "type": "module"
