@@ -28,7 +28,7 @@ Returns an array of curated YouTube links. Existing hymns without videos return 
 
 ## Search hymns
 
-`GET /search?q=Jesus&catalog=english,sdah&language=english`
+`GET /search?q=Jesus`
 
 Searches whole words in hymn titles, numbers, verses and refrains. All query words must occur somewhere in the same hymn. Matching is case-insensitive and Unicode-normalized. Words are not stemmed.
 
@@ -40,7 +40,17 @@ Searches whole words in hymn titles, numbers, verses and refrains. All query wor
 | `limit` | Results per page, 1–20. Defaults to 20. |
 | `offset` | Number of results to skip. Defaults to 0. |
 
-Catalog and language filters apply together. Results prioritize exact titles, then titles containing all query words, then exact hymn numbers, followed by other matches. Ties are ordered by catalog key and hymn number. `count` is the total before pagination.
+### Search examples
+
+| Search scope | Request |
+| --- | --- |
+| All hymnals | `/search?q=Jesus` |
+| All English-language hymnals | `/search?q=Jesus&language=english` |
+| Specific hymnals | `/search?q=Jesus&catalog=english,sdah` |
+
+Use `catalog` when a hymnal is selected. Use `language` to search across hymnals in a language. When both are supplied, only catalogs matching both filters are searched.
+
+Results prioritize exact titles, then titles containing all query words, then exact hymn numbers, followed by other matches. Ties are ordered by catalog key and hymn number. `count` is the total before pagination.
 
 ```json
 {

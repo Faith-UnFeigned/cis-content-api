@@ -42,7 +42,14 @@ console.log(await hymn.json());
 ## Search
 
 ```bash
-curl 'https://api.christinsong.app/search?q=Jesus&catalog=english,sdah&language=english'
+# All hymnals
+curl 'https://api.christinsong.app/search?q=Jesus'
+
+# All English-language hymnals
+curl 'https://api.christinsong.app/search?q=Jesus&language=english'
+
+# Specific hymnals
+curl 'https://api.christinsong.app/search?q=Jesus&catalog=english,sdah'
 ```
 
 For local development, run `npm run dev` and replace the base URL with `http://localhost:8787`. This runs the Worker handler with a local filesystem asset adapter. Use `npm run dev:worker` for Wrangler and Cloudflare runtime behavior. Content sync rebuilds the search index automatically. After editing published hymn files directly, run `npm run build:search` and commit the generated index.
