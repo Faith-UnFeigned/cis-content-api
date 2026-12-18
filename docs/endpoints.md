@@ -29,4 +29,8 @@ Returns curated YouTube links where a video file exists. Example [Shona hymn 108
 
 ## Responses and caching
 
-Existing files return JSON. Missing files return an HTTP error. Check the status before parsing. Clients may receive cached content briefly after a change.
+Existing files return JSON. Missing JSON files return HTTP 404 with an `error` object containing `code` and `message`. Browser visits to unknown page paths receive a branded HTML 404. Check the status before parsing. Clients may receive cached content briefly after a change.
+
+## API landing page
+
+Visit [the API home](https://api.christinsong.app/) for endpoint examples and documentation links.

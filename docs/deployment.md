@@ -4,7 +4,7 @@ The content API and documentation are published separately.
 
 ## Content API
 
-Cloudflare Workers Static Assets serves files from `public/`. The deployment workflow validates JSON and deploys changes to main using Wrangler. The Worker is attached to `api.christinsong.app`.
+Cloudflare Workers Static Assets serves matching files from `public/` directly. The Worker handles unmatched requests with a JSON or branded HTML 404 response. The API landing page is also a static asset. The deployment workflow validates JSON and deploys changes to main using Wrangler. The Worker is attached to `api.christinsong.app`.
 
 Configure the repository Actions secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` for deployment. Keep token values out of the repository.
 
