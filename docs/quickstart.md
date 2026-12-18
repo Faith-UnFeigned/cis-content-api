@@ -2,6 +2,14 @@
 
 Fetch the Shona catalog, then load a single hymn.
 
+## Discover catalogs
+
+```bash
+curl https://api.christinsong.app/index.json
+```
+
+Choose a `key` from the returned list to load its hymn index.
+
 ## Fetch the catalog
 
 ```bash

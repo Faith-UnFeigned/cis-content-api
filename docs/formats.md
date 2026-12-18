@@ -2,6 +2,16 @@
 
 The response shape depends on the resource.
 
+## Catalog list
+
+```json
+[
+  { "key": "shona", "title": "Kristu MuNzwiyo", "language": "Shona", "count": 300 }
+]
+```
+
+Use `key` to fetch the catalog's hymn index. Titles and languages come from the source catalog metadata. `count` is calculated from the generated hymn index.
+
 ## Catalog index
 
 ```json

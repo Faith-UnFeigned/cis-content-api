@@ -2,6 +2,12 @@
 
 All paths are relative to `https://api.christinsong.app`.
 
+## Catalog list
+
+`GET /index.json`
+
+Returns the available catalogs with `key`, `title`, `language` and `count`. The count is the number of entries in the catalog’s hymn index. Use each `key` in the catalog paths below. [View the catalog list](https://api.christinsong.app/index.json).
+
 ## Catalog index
 
 `GET /{catalog}/index.json`
