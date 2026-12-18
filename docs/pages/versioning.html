@@ -1,0 +1,5 @@
+<h1>Versioning</h1><p class="lead">The current public URL contract is unversioned.</p>
+<h2 id="current">Current paths</h2><pre><code>/shona/index.json
+/english/244/content.json
+/shona/108/videos.json</code></pre><p>The package version in <code>package.json</code> does not appear in these URLs. Updating a hymn changes the content at its existing URL.</p>
+<h2 id="future">Introducing a version</h2><p>For a future breaking response change, a new prefix such as <code>/v1/{catalog}/...</code> can provide a stable contract. Keep existing paths available for released apps while clients migrate. Content corrections can continue at the same URL when the response shape stays compatible.</p><p>No <code>/v1/</code> endpoints are published by the current setup.</p>

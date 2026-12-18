@@ -1,0 +1,23 @@
+<h1>JSON formats</h1><p class="lead">The response shape depends on the resource.</p>
+<h2 id="index">Catalog index</h2><pre><code>[
+  { "index": "001", "number": 1, "title": "Ridza Tsuri" }
+]</code></pre><p><code>index</code> is the source display string, <code>number</code> is the numeric URL identifier, and <code>title</code> is the source title. Some source titles may be empty strings.</p>
+<h2 id="content">Hymn content</h2><pre><code>{
+  "index": "244",
+  "number": 244,
+  "title": "Come To Jesus.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": ["Come to Jesus, Come to Jesus,", "Come to Jesus just now;"]
+    }
+  ],
+  "revision": 1
+}</code></pre><p>This example abbreviates the lyrics. A hymn can contain multiple sections, including verses and refrains. Section <code>index</code> is present where supplied by the source. Preserve the order of sections and lines.</p>
+<h2 id="videos">Video list</h2><pre><code>[
+  {
+    "youtubeId": "eE9ejrgniGM",
+    "url": "https://youtu.be/eE9ejrgniGM"
+  }
+]</code></pre><p>Each entry has a YouTube ID and matching URL. An optional <code>title</code> may be present. A catalog need not have a video file for every hymn.</p>

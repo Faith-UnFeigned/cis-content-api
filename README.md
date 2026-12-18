@@ -47,3 +47,18 @@ Add a JSON file under `public/<language>/<hymn-number>/<resource>.json`, then ru
 Run `Sync hymn content` from the Actions tab and choose a catalog key (such as `shona`) or `all`. Automatic syncs use the changed source JSON paths from `cis-hymnals/v2` and regenerate only affected catalog(s). A change to `v2/config.json` triggers a full sync. The source repository requires the `CIS_CONTENT_API_DISPATCH_TOKEN` Actions secret.
 
 Catalog indexes are published as `/shona/index.json`, `/english/index.json`, and similar paths. Each contains only the source `index`, hymn `number`, and `title`. Catalog syncs update the index alongside that catalog's individual hymn content files.
+
+## Documentation site
+
+The developer documentation lives in `docs/` and is built with Node.js without additional dependencies. To preview it locally:
+
+```sh
+npm run docs:build
+npm run docs:serve
+```
+
+Open `http://localhost:8000`. The generated `_site/` directory is ignored by Git. Edit the pages in `docs/pages/` and navigation in `docs/navigation.json`.
+
+To publish, select **Settings → Pages → Build and deployment → GitHub Actions**. The `Publish documentation` workflow builds and deploys the site when documentation changes reach `main`.
+
+The current API URLs are unversioned, for example `/english/244/content.json`. The package version is not a URL version. See the documentation's Versioning page for the proposed approach to future breaking changes.
