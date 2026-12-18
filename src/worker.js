@@ -1,3 +1,5 @@
+import { search } from "./search.js";
+
 // Matching static assets are served directly by Cloudflare. This handler
 // handles requests for paths that did not match an asset.
 const corsHeaders = {
@@ -21,6 +23,8 @@ export default {
         { status: 405, headers: { ...corsHeaders, Allow: "GET, HEAD, OPTIONS" } },
       );
     }
+
+    if (url.pathname === "/search") return search(request, env, corsHeaders);
 
     // Return an empty list for an existing hymn without a videos.json asset.
     const videoPath = url.pathname.match(/^\/([a-z0-9-]+)\/([1-9]\d*)\/videos\.json$/);
