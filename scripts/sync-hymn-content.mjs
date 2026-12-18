@@ -54,6 +54,11 @@ for (const language of languages) {
     }
   }
   expected.set(language.key, new Set([...hymns.keys()].map(String)));
+  const index = [...hymns.values()].map(({ index, number, title }) => ({ index, number, title }));
+  const languageDirectory = path.join(outputRoot, language.key);
+  await mkdir(languageDirectory, { recursive: true });
+  await writeFile(path.join(languageDirectory, "index.json"), `${JSON.stringify(index, null, 2)}\n`);
+
   for (const hymn of hymns.values()) {
     const dir = path.join(outputRoot, language.key, String(hymn.number));
     await mkdir(dir, { recursive: true });
@@ -83,4 +88,4 @@ async function removeStale(directory, languageKey, depth = 0) {
   }
 }
 await removeStale(outputRoot, "");
-console.log(`Generated ${generated} hymn files across ${selectedKeys.size} catalog(s): ${[...selectedKeys].join(", ")}.`);
+console.log(`Generated ${generated} hymn files and ${selectedKeys.size} catalog index(es): ${[...selectedKeys].join(", ")}.`);

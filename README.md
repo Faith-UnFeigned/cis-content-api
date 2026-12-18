@@ -45,3 +45,5 @@ Add a JSON file under `public/<language>/<hymn-number>/<resource>.json`, then ru
 ## Hymn catalog synchronization
 
 Run `Sync hymn content` from the Actions tab and choose a catalog key (such as `shona`) or `all`. Automatic syncs use the changed source JSON paths from `cis-hymnals/v2` and regenerate only affected catalog(s). A change to `v2/config.json` triggers a full sync. The source repository requires the `CIS_CONTENT_API_DISPATCH_TOKEN` Actions secret.
+
+Catalog indexes are published as `/shona/index.json`, `/english/index.json`, and similar paths. Each contains only the source `index`, hymn `number`, and `title`. Catalog syncs update the index alongside that catalog's individual hymn content files.

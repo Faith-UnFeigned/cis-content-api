@@ -28,6 +28,26 @@ async function validateJson(filePath) {
   }
 
   jsonCount += 1;
+  if (relativePath.endsWith("/index.json")) {
+    if (!Array.isArray(value)) {
+      errors.push(`${relativePath}: catalog index must be a JSON array`);
+      return;
+    }
+    const seenNumbers = new Set();
+    value.forEach((hymn, index) => {
+      const where = `${relativePath}[${index}]`;
+      if (!hymn || typeof hymn !== "object" || Array.isArray(hymn)) {
+        errors.push(`${where}: expected an object`);
+        return;
+      }
+      if (typeof hymn.index !== "string" || !hymn.index) errors.push(`${where}.index: expected a non-empty string`);
+      if (!Number.isSafeInteger(hymn.number) || hymn.number < 1) errors.push(`${where}.number: expected a positive integer`);
+      else if (seenNumbers.has(hymn.number)) errors.push(`${where}.number: duplicate hymn number`);
+      else seenNumbers.add(hymn.number);
+      if (typeof hymn.title !== "string") errors.push(`${where}.title: expected a string`);
+    });
+    return;
+  }
   if (!relativePath.endsWith("/videos.json")) return;
   if (!Array.isArray(value)) {
     errors.push(`${relativePath}: video content must be a JSON array`);
