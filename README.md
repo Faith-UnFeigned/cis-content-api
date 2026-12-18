@@ -1,16 +1,28 @@
-# Christ In Song Content API
+# Christ In Song API
 
-A static JSON API for hymn content. JSON files in `public/` map directly to public URLs and are served by Cloudflare Workers Static Assets. There is no database or always-running application server.
+The API powering [Christ In Song](https://www.christinsong.app) on the web and mobile.
 
-## Example endpoint
+This repository publishes hymn catalogs, lyrics and curated YouTube links as static JSON files. Cloudflare Workers Static Assets serves files from `public/`.
 
-`GET /shona/108/videos.json`
+[API documentation](https://faith-unfeigned.github.io/cis-content-api/) · [Live API](https://api.christinsong.app) · [Christ In Song](https://www.christinsong.app)
 
-The file is `public/shona/108/videos.json`. After deployment, the full URL is `https://<your-content-host>/shona/108/videos.json`.
+## Quick start
 
-## Content format
+Start with a catalog index and use a hymn's numeric `number` to request its content.
 
-Video lists are JSON arrays. Each video has a `youtubeId` and canonical `url`; an optional `title` can be added when known. YouTube tracking query parameters are omitted.
+```sh
+curl https://api.christinsong.app/shona/index.json
+curl https://api.christinsong.app/shona/108/content.json
+curl https://api.christinsong.app/shona/108/videos.json
+```
+
+| Endpoint | Response |
+| --- | --- |
+| `/{catalog}/index.json` | Array of `index`, `number` and `title` |
+| `/{catalog}/{number}/content.json` | Hymn details and structured lyrics |
+| `/{catalog}/{number}/videos.json` | Curated YouTube links, when available |
+
+For example, a video list looks like this
 
 ```json
 [
@@ -21,46 +33,73 @@ Video lists are JSON arrays. Each video has a `youtubeId` and canonical `url`; a
 ]
 ```
 
-## Local workflow
+Keep `index` as a string to preserve leading zeros. Use `number` in URLs. Check the HTTP status before parsing a response, especially for video files that may be absent.
 
-- `npm run validate` checks all JSON content before publishing.
-- `npm run dev` starts a local Wrangler development server.
-- `npm run deploy` deploys the static assets to Cloudflare.
+The current URL paths are unversioned. See [Versioning](https://faith-unfeigned.github.io/cis-content-api/versioning/) for the compatibility approach.
 
-The `wrangler.jsonc` file points directly at `public/`; Cloudflare serves matching files as static assets and does not invoke Worker code for them.
+## Project layout
 
-## Automated deployment
+| Path | Purpose |
+| --- | --- |
+| `public/` | Published JSON files, organized by catalog and hymn number |
+| `scripts/` | Content generation and validation |
+| `docs/` | Developer documentation in Markdown |
+| `zensical.toml` | Documentation site configuration |
+| `wrangler.jsonc` | Cloudflare static asset configuration |
 
-The GitHub Actions workflow validates every pull request and push. On pushes to `main`, it also deploys with Wrangler. Configure repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Use a Cloudflare API token scoped to this account with permission to edit Workers. Never commit the token.
+## Local development
 
-## Custom hostname
+Use Node.js 22 for the content tooling.
 
-After the first deployment, attach a custom domain such as `content.christinsong.app` to the Worker in the Cloudflare dashboard. The domain must use Cloudflare DNS. The deployed `workers.dev` address can be used before then.
+```sh
+npm run validate
+npm run dev
+```
 
-## Adding content
+The development server prints its local URL. To deploy from a local checkout with Wrangler, run `npm run deploy`.
 
-Add a JSON file under `public/<language>/<hymn-number>/<resource>.json`, then run `npm run validate`. Commit and push the change to deploy it. App clients keep using the same URL and receive the updated content without an app release.
+### Update content
 
+Hymn content is generated from [cis-hymnals](https://github.com/TinasheMzondiwa/cis-hymnals) under `v2/`. When source changes reach its main branch, the sync workflow regenerates affected catalogs and their indexes.
 
-## Hymn catalog synchronization
+For a manual sync, open **Actions → Sync hymn content → Run workflow** and enter a catalog key such as `shona` or `all`.
 
-Run `Sync hymn content` from the Actions tab and choose a catalog key (such as `shona`) or `all`. Automatic syncs use the changed source JSON paths from `cis-hymnals/v2` and regenerate only affected catalog(s). A change to `v2/config.json` triggers a full sync. The source repository requires the `CIS_CONTENT_API_DISPATCH_TOKEN` Actions secret.
+To generate locally from a sibling source checkout
 
-Catalog indexes are published as `/shona/index.json`, `/english/index.json`, and similar paths. Each contains only the source `index`, hymn `number`, and `title`. Catalog syncs update the index alongside that catalog's individual hymn content files.
+```sh
+HYMNALS_SOURCE_DIR=../cis-hymnals/v2 SYNC_CATALOGS=shona npm run sync:hymns
+npm run validate
+```
 
-## Documentation site
+Manually maintained video files live at `public/<catalog>/<number>/videos.json`. Add or update a file and run validation before committing it.
 
-The developer documentation uses Material for MkDocs. Edit Markdown in `docs/` and navigation in `mkdocs.yml`.
+## Publishing
+
+The deployment workflow validates content on pull requests and pushes. Changes merged into `main` are deployed to Cloudflare. The sync workflow also deploys generated content.
+
+The documentation is published separately to GitHub Pages by the **Publish documentation** workflow.
+
+### Preview the documentation
+
+Use Python 3.11 or newer.
 
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-docs.txt
-mkdocs serve
+zensical serve
 ```
 
-Open the local URL printed by MkDocs. Run `mkdocs build --strict` to validate the generated `site/` directory.
+Open the local URL printed by Zensical. Run `zensical build --strict` to validate the generated site.
 
-To publish, select **Settings → Pages → Build and deployment → GitHub Actions**. The **Publish documentation** workflow deploys changes to `main`.
+## License
 
-The current API URLs are unversioned. See the Versioning page for the proposed approach to future breaking changes.
+© 2026 Faith Unfeigned.
+
+The original project code and documentation are licensed under the **Apache License, Version 2.0**. The license permits use, modification and redistribution subject to its terms, including applicable notice and attribution requirements.
+
+- [Full license](LICENSE)
+- [Project notice](NOTICE)
+- [License details](https://faith-unfeigned.github.io/cis-content-api/license/)
+
+Hymn lyrics and third-party videos retain their respective rights. Their inclusion does not grant permission to reuse them under Apache 2.0.

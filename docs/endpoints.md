@@ -1,24 +1,24 @@
 # Endpoints
 
-All paths are relative to `https://content.christinsong.app`.
+All paths are relative to `https://api.christinsong.app`.
 
 ## Catalog index
 
 `GET /{catalog}/index.json`
 
-Returns the compact list of hymn identifiers and titles. Example [Shona index](https://content.christinsong.app/shona/index.json).
+Returns the compact list of hymn identifiers and titles. Example [Shona index](https://api.christinsong.app/shona/index.json).
 
 ## Hymn content
 
 `GET /{catalog}/{number}/content.json`
 
-Returns one hymn object with its lyrics. Example [English hymn 244](https://content.christinsong.app/english/244/content.json).
+Returns one hymn object with its lyrics. Example [English hymn 244](https://api.christinsong.app/english/244/content.json).
 
 ## Hymn videos
 
 `GET /{catalog}/{number}/videos.json`
 
-Returns curated YouTube links where a video file exists. Example [Shona hymn 108](https://content.christinsong.app/shona/108/videos.json).
+Returns curated YouTube links where a video file exists. Example [Shona hymn 108](https://api.christinsong.app/shona/108/videos.json).
 
 ## Path parameters
 

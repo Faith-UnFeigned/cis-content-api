@@ -5,7 +5,7 @@ Fetch the Shona catalog, then load a single hymn.
 ## Fetch the catalog
 
 ```bash
-curl https://content.christinsong.app/shona/index.json
+curl https://api.christinsong.app/shona/index.json
 ```
 
 The response contains `index`, `number` and `title`. Preserve `index` as a string to retain leading zeros.
@@ -13,7 +13,7 @@ The response contains `index`, `number` and `title`. Preserve `index` as a strin
 ## Fetch a hymn
 
 ```bash
-curl https://content.christinsong.app/shona/108/content.json
+curl https://api.christinsong.app/shona/108/content.json
 ```
 
 Use the numeric `number` from the index. The response includes the hymn title and structured lyric sections.
@@ -21,7 +21,7 @@ Use the numeric `number` from the index. The response includes the hymn title an
 ## JavaScript example
 
 ```javascript
-const base = "https://content.christinsong.app";
+const base = "https://api.christinsong.app";
 const response = await fetch(`${base}/shona/index.json`);
 if (!response.ok) throw new Error(`HTTP ${response.status}`);
 const hymns = await response.json();

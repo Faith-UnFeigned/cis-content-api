@@ -1,0 +1,28 @@
+/* Christ In Song brand colors */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #0B6138;
+  --md-primary-fg-color--light: #18794c;
+  --md-primary-fg-color--dark: #08482a;
+  --md-primary-bg-color: #fff;
+  --md-accent-fg-color: #0B6138;
+  --md-accent-fg-color--transparent: #0b61381a;
+  --md-typeset-a-color: #0B6138;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #CD9B1D;
+  --md-primary-fg-color--light: #dfb74e;
+  --md-primary-fg-color--dark: #a87c13;
+  --md-primary-bg-color: #17130a;
+  --md-accent-fg-color: #CD9B1D;
+  --md-accent-fg-color--transparent: #cd9b1d1a;
+  --md-typeset-a-color: #e1b744;
+}
+
+.md-logo img {
+  border-radius: 20%;
+}
+
+.md-footer-meta a {
+  text-decoration: underline;
+}

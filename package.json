@@ -8,5 +8,6 @@
     "validate": "node scripts/validate-content.mjs",
     "dev": "npx wrangler@latest dev",
     "deploy": "npx wrangler@latest deploy"
-  }
+  },
+  "license": "Apache-2.0"
 }

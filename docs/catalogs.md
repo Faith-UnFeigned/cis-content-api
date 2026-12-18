@@ -6,9 +6,9 @@ Catalog keys are the first segment of every content URL.
 
 Use each catalog's `index.json` to list available hymns.
 
-- [Shona](https://content.christinsong.app/shona/index.json)
-- [Christ In Song](https://content.christinsong.app/english/index.json)
-- [SDA Hymnal](https://content.christinsong.app/sdah/index.json)
+- [Shona](https://api.christinsong.app/shona/index.json)
+- [Christ In Song](https://api.christinsong.app/english/index.json)
+- [SDA Hymnal](https://api.christinsong.app/sdah/index.json)
 
 ## Source of truth
 
