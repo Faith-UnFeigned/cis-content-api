@@ -40,3 +40,8 @@ After the first deployment, attach a custom domain such as `content.christinsong
 ## Adding content
 
 Add a JSON file under `public/<language>/<hymn-number>/<resource>.json`, then run `npm run validate`. Commit and push the change to deploy it. App clients keep using the same URL and receive the updated content without an app release.
+
+
+## Hymn catalog synchronization
+
+Run `Sync hymn content` from the Actions tab and choose a catalog key (such as `shona`) or `all`. Automatic syncs use the changed source JSON paths from `cis-hymnals/v2` and regenerate only affected catalog(s). A change to `v2/config.json` triggers a full sync. The source repository requires the `CIS_CONTENT_API_DISPATCH_TOKEN` Actions secret.

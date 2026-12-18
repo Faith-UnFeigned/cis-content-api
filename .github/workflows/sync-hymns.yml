@@ -4,6 +4,12 @@ on:
   repository_dispatch:
     types: [hymnals-updated]
   workflow_dispatch:
+    inputs:
+      catalog:
+        description: Catalog key from v2/config.json, or all
+        type: string
+        required: true
+        default: all
 
 permissions:
   contents: write
@@ -12,36 +18,37 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out content API
-        uses: actions/checkout@v4
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Check out hymn source
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           repository: TinasheMzondiwa/cis-hymnals
           ref: ${{ github.event.client_payload.source_sha || 'main' }}
           path: source
+      - name: Validate sync request
+        run: node scripts/validate-sync-request.mjs
+        env:
+          HYMNALS_SOURCE_DIR: source/v2
+          SYNC_CATALOGS: ${{ inputs.catalog }}
+          CHANGED_SOURCE_FILES_JSON: ${{ github.event.client_payload.source_files_json }}
       - name: Generate hymn files
         run: npm run sync:hymns
         env:
           HYMNALS_SOURCE_DIR: source/v2
-      - name: Validate generated JSON
-        run: npm run validate
-      - name: Commit and push generated content
+          SYNC_CATALOGS: ${{ inputs.catalog }}
+          CHANGED_SOURCE_FILES_JSON: ${{ github.event.client_payload.source_files_json }}
+      - run: npm run validate
+      - name: Commit generated content
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+users.noreply.github.com"
           git add public
-          if git diff --cached --quiet; then
-            echo "No generated content changes."
-            exit 0
-          fi
+          if git diff --cached --quiet; then echo "No generated content changes."; exit 0; fi
           git commit -m "Sync hymn content from source"
           git push
-      - name: Deploy updated content to Cloudflare
+      - name: Deploy to Cloudflare
         uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

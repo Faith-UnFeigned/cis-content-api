@@ -19,10 +19,26 @@ const sources = {
   twi: ["twi/twi.json"], afrikaans: ["afrikaans/afrikaans.json"],
   luganda: ["luganda/luganda.json"], silozi: ["silozi/silozi.json"],
 };
+const dispatchFiles = process.env.CHANGED_SOURCE_FILES_JSON
+  ? JSON.parse(process.env.CHANGED_SOURCE_FILES_JSON).map((file) => file.replace(/^v2\//, ""))
+  : null;
+const requested = process.env.SYNC_CATALOGS
+  ? process.env.SYNC_CATALOGS.split(",").map((key) => key.trim()).filter(Boolean)
+  : null;
+const allKeys = new Set(languages.map(({ key }) => key));
+let selectedKeys;
+if (requested?.includes("all") || dispatchFiles?.includes("config.json")) selectedKeys = allKeys;
+else if (requested) selectedKeys = new Set(requested);
+else if (dispatchFiles) selectedKeys = new Set(Object.entries(sources).filter(([, files]) => files.some((file) => dispatchFiles.includes(file))).map(([key]) => key));
+else selectedKeys = allKeys;
+for (const key of selectedKeys) if (!allKeys.has(key)) throw new Error(`Unknown catalog key: ${key}`);
+if (!selectedKeys.size) { console.log("No catalog changes to sync."); process.exit(0); }
+
 const expected = new Map();
 let generated = 0;
 
 for (const language of languages) {
+  if (!selectedKeys.has(language.key)) continue;
   const files = sources[language.key];
   if (!files) throw new Error(`No source mapping for config key: ${language.key}`);
   const hymns = new Map();
@@ -67,4 +83,4 @@ async function removeStale(directory, languageKey, depth = 0) {
   }
 }
 await removeStale(outputRoot, "");
-console.log(`Generated ${generated} hymn files across ${languages.length} catalogs.`);
+console.log(`Generated ${generated} hymn files across ${selectedKeys.size} catalog(s): ${[...selectedKeys].join(", ")}.`);
