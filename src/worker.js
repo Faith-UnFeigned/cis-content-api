@@ -22,6 +22,25 @@ export default {
       );
     }
 
+    // Return an empty list for an existing hymn without a videos.json asset.
+    const videoPath = url.pathname.match(/^\/([a-z0-9-]+)\/([1-9]\d*)\/videos\.json$/);
+    if (videoPath) {
+      const [, catalog, number] = videoPath;
+      const contentUrl = new URL(`/${catalog}/${number}/content.json`, url);
+      const content = await env.ASSETS.fetch(new Request(contentUrl, { method: "HEAD" }));
+      if (content.status === 200) {
+        return new Response(isHead ? null : "[]", {
+          status: 200,
+          headers: {
+            ...corsHeaders,
+            "Content-Type": "application/json; charset=utf-8",
+            "Cache-Control": "public, max-age=60, s-maxage=3600",
+          },
+        });
+      }
+      if (content.status !== 404) return content;
+    }
+
     const wantsHtml = !url.pathname.toLowerCase().endsWith(".json")
       && (request.headers.get("Accept") || "").includes("text/html");
 
