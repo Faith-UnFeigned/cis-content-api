@@ -1,0 +1,65 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "A Terna Voz do Salvador",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A terna voz do Salvador",
+        "Com graça nos convida,",
+        "Chamando-nos em Seu amor,",
+        "Querendo dar-nos vida."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nunca dos homens se ouvirá,",
+        "Mesmo no Céu de amor e luz,",
+        "Com tanto ardor mais doce som,",
+        "Que o nome de Jesus!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Do cálice da amarga dor,",
+        "Não foi Jesus poupado,",
+        "A fim de dar ao pecador",
+        "Perdão do seu pecado."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nunca dos homens se ouvirá,",
+        "Mesmo no Céu de amor e luz,",
+        "Com tanto ardor mais doce som,",
+        "Que o nome de Jesus!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Por essa grande salvação,",
+        "Rendei louvor ardente!",
+        "É digna de celebração,",
+        "Agora e eternamente!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nunca dos homens se ouvirá,",
+        "Mesmo no Céu de amor e luz,",
+        "Com tanto ardor mais doce som,",
+        "Que o nome de Jesus!"
+      ]
+    }
+  ],
+  "revision": 1
+}

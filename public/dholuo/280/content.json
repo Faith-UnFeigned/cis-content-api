@@ -1,0 +1,65 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Wamor Kwaromo Kod Osiepe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wamor kwaromo kod osiepe;",
+        "E piny ma mwalo ni;",
+        "To chunywa kuyo ka waparo;",
+        "Wabiro pogore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ok wanapogre e polo,",
+        "Ok wanapogre ngang`;",
+        "E piny maberno wanamor,",
+        "Ok wanapogre ngang`."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E pinyni tho opogowa kod;",
+        "Osiepe mwahero;",
+        "Wamor kwageno wananegi,",
+        "E piny maber manyien."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ok wanapogre e polo,",
+        "Ok wanapogre ngang`;",
+        "E piny maberno wanamor,",
+        "Ok wanapogre ngang`."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kucha ok wanawachi chutho;",
+        "Wach moro mar pogruok;",
+        "To mor gi kuwe nobed e chunywa,",
+        "Pile ma nyaka chieng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ok wanapogre e polo,",
+        "Ok wanapogre ngang`;",
+        "E piny maberno wanamor,",
+        "Ok wanapogre ngang`."
+      ]
+    }
+  ],
+  "revision": 2
+}

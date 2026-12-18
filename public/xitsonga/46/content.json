@@ -1,0 +1,54 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Engeta U Yimbelela",
+  "title_english": "Sing Them Over Again",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Engeta U Yimbelela, Marito Ya Vutomi;",
+        "I Marito Layonghasi, Marito Ya Hosi, Lama Dyondzisaka, Hi Ta Ripfumelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I Marito Yo Saseka, Layo Hlamarisa,",
+        "I Marito Ya Vutomi, Layo Hlamarisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yeso U Hi Nyike Wona, Marito Ya Vutomi;",
+        "Muendla-swivi Rhiya Ndleve, Yingisa U Hanya, Ya Nyikiwa Ntsena, Ku Hi Yisa Tilweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I Marito Yo Saseka, Layo Hlamarisa,",
+        "I Marito Ya Vutomi, Layo Hlamarisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ya Nyikeni Ka Hinkwavo, Marito Ya Vutomi;",
+        "Ya Tisa Ku Rivalela, Ma Tele Vutomi, Yesu Mukutsuri,",
+        "U Hlantswa Vudyoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I Marito Yo Saseka, Layo Hlamarisa,",
+        "I Marito Ya Vutomi, Layo Hlamarisa."
+      ]
+    }
+  ]
+}

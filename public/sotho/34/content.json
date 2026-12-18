@@ -1,0 +1,76 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Ke Khotso Moeeng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha khotso e le teng tseleng ea ka, Ha bofutsana bo le teng;",
+        "Leha ho le joang, O nthutile hore ke re",
+        "Ke khotso moeeng oa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke khotso...le moeeng...",
+        "Ke khotso",
+        "Ke khotso le moeeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Leha Satane a ntlela ka teko, Ke ba le monahano oo,",
+        "Hore Jesu O nkutloela bohloko;",
+        "O nts’olletse mali a Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke khotso...le moeeng...",
+        "Ke khotso",
+        "Ke khotso le moeeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le sebeng ke tletse le eona thabo, Sebe sa ka ka botlalo;",
+        "Se khokhothetsoe sefapanong sa Hae,",
+        "Boka Morena moea oa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke khotso...le moeeng...",
+        "Ke khotso",
+        "Ke khotso le moeeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu akofisa pono ea tumelo, Le ea ho tlosoa ha maru",
+        "Lekolilo le lle Morena ’theohe",
+        "Le teng esale khotso moeeng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke khotso...le moeeng...",
+        "Ke khotso",
+        "Ke khotso le moeeng."
+      ]
+    }
+  ],
+  "revision": 1
+}

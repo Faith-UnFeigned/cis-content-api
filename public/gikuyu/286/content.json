@@ -1,0 +1,24 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "Mukuunga Mbura Ni Wa-u?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mũkũnga mbura nĩ wa-ũ?  Nĩnjũĩ, nĩnjũĩ",
+        "Mũkũnga mbura nĩ wa Ngai, Nĩkĩo ndĩmwendete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mũkũnga mbura ũrehagwo, Nĩ Ngai, Nĩ mwega,",
+        "Mũkũnga mbura nĩ rũũri, Atĩ e hamwe na ithuĩ."
+      ]
+    }
+  ],
+  "revision": 1
+}

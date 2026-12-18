@@ -1,0 +1,49 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Wogona Mwa Ambuye",
+  "title_english": "Asleep In Jesus!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wogona mwa Ambuyeyo,",
+        "Podzuka sadzaliranso.",
+        "Mpumulo wa mtenderetu,",
+        "Wosaletseka ndi mdani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wogona mwa Ambuyeyo,",
+        "Wopanda mantha ndi ’mfayo",
+        "Chodala ch’yembekezocho,",
+        "Cha moyo wa kumwambako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wogona mwa Ambuyeyo,",
+        "Akhala mu mtenderewo;",
+        "Chisoni chonse chatha phe!",
+        "Pobwera ’Ye adzauka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wogona mwa Ambuyeyo,",
+        "Adzamvatu lipengalo;",
+        "Adzadzutsidwa mmandamo!",
+        "Kupita kwa Ambuyeyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

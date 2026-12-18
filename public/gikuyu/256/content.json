@@ -1,0 +1,53 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Nindithaambire Mooko (NZK 198)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩndĩthaambire mooko rũcii-inĩ ndookĩra,",
+        "Ndutĩire Jesũ wĩra mũthenya wothe biũ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rora wega ma njĩra-inĩ guothe,",
+        "ũrutĩre Jesũ wĩra mwega ma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndegaga matũ makwa menyage mahiinda,",
+        "Mooko marute wĩra wa tha hingo ciothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rora wega ma njĩra-inĩ guothe,",
+        "ũrutĩre Jesũ wĩra mwega ma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maitho nĩmakũrora mooko wĩra-inĩ,",
+        "Matuungatĩre Jesũ hatarĩ ũgwati."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rora wega ma njĩra-inĩ guothe,",
+        "ũrutĩre Jesũ wĩra mwega ma."
+      ]
+    }
+  ],
+  "revision": 1
+}

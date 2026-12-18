@@ -1,0 +1,59 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Govha lavhudi la Edeni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Govha lavhudi la Eden",
+        "Mudifho vhukuma",
+        "Vha mbilu dzo netesaho",
+        "Vha wana dzawelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Govha lavhudi la Eden, haya ha vhakhethwa.",
+        "Ndi vhukati ha mathupho-vho, ndi lora dzawelo lau."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kha mbilu dza vha lilaho",
+        "Hu vhonala tshedza",
+        "Hu imbelela vharunwa",
+        "Vha pfala nga kule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Govha lavhudi la Eden, haya ha vhakhethwa.",
+        "Ndi vhukati ha mathupho-vho, ndi lora dzawelo lau."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Haya ha Mutshidzi wanga",
+        "Hu pfala luimbo",
+        "Vho rengwaho nga malofha;",
+        "Vha tshi imba luswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Govha lavhudi la Eden, haya ha vhakhethwa.",
+        "Ndi vhukati ha mathupho-vho, ndi lora dzawelo lau."
+      ]
+    }
+  ],
+  "revision": 1
+}

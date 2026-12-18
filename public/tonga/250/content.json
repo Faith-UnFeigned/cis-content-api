@@ -1,0 +1,63 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Tantamuka Ku Masunko",
+  "title_english": "Yield Not To Temptation",
+  "hymnal_references": "CS 66 AH 468 CH 498",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ta ntamuka sunko mubi naita,",
+        "Kula kukugwasya kuleta bamwi,",
+        "Kolwanisya lyonse tanda musinze,",
+        "Langa kuli Jesu ula kuvuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ula kugwasya,",
+        "Ula kukupa nguzu",
+        "Ulayanda kugwasya ulakukuvuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kozwa kubabisyi kusampaula,",
+        "Izina lya Mwami lilemekede,",
+        "Koba usyomeka a moyo onse,",
+        "Langa kuli Jesu ulakuvuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ula kugwasya,",
+        "Ula kukupa nguzu",
+        "Ulayanda kugwasya ulakukuvuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ulapa musyini kuli bakoma,",
+        "Mu lusyomo lwakwe tusiye zibi,",
+        "Mufutuli wesu ulatuyumya",
+        "Langa kuli Jesu ula kuvuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ula kugwasya,",
+        "Ula kukupa nguzu",
+        "Ulayanda kugwasya ulakukuvuna."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Heilig, Heilig, Heilig",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Heilig, heilig, heilig,Here almagtig!",
+        "In die vroeë môre aanbid ons voor U troon.",
+        "Heilig, heilig, heilig,liefdevol, waaragtig!",
+        "Heer wat omhoog die ewigheid bewoon."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Heilig, heilig, heilig,eng'le daarbowe",
+        "werp voor U hul krone, O Vader, Seun en Gees;",
+        "duisende aanbid U in die hemelhowe,",
+        "Here wat was en is,en wat sal wees."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Heilig, heilig, heilig, U weg is duister,",
+        "waar geen menseoog ooit U heerlikheid aanskou,",
+        "U alleen is heilig,glorieryk, vol luister,",
+        "enig in mag en ewiglik getrou!"
+      ]
+    }
+  ],
+  "revision": 1
+}

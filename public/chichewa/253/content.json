@@ -1,0 +1,33 @@
+{
+  "index": "253",
+  "number": 253,
+  "title": "Mbusa wa Israyeli",
+  "title_english": "He Calls His Lambs",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbusa wa a Israyeli, Wocititsa cidwi;",
+        "Imva aitana nkhosa Adzatifukate!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akaitana zimadza, Satonza maina;",
+        "Amazidalitsa zonse, Mwinu wa angelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tibwera nazo kwa Inu, Tikupatsirani,",
+        "Ife tiri anu omwe, Ana’thu ndi anu."
+      ]
+    }
+  ],
+  "revision": 1
+}

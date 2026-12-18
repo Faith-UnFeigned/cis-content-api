@@ -1,0 +1,59 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Louvamos-Te, ó Deus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Louvamos- Te, ó Deus, pelo dom de Jesus,",
+        "Que por nós, pecadores, foi morto na cruz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluia! Toda a glória",
+        "Te rendemos sem fim.",
+        "Aleluia! Tua graça",
+        "Imploramos. Amém."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Louvamos- Te, ó Deus, pelo Espírito, luz",
+        "Que nos tira das trevas e a Cristo conduz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluia! Toda a glória",
+        "Te rendemos sem fim.",
+        "Aleluia! Tua graça",
+        "Imploramos. Amém."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "0, vem nos encher de celeste fervor,",
+        "De esperança e bondade, de fé, zelo e amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluia! Toda a glória",
+        "Te rendemos sem fim.",
+        "Aleluia! Tua graça",
+        "Imploramos. Amém."
+      ]
+    }
+  ],
+  "revision": 1
+}

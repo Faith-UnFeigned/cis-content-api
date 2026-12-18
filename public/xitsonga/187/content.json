@@ -1,0 +1,32 @@
+{
+  "index": "187",
+  "number": 187,
+  "title": "Hi Ta Eka Wena Muponisi",
+  "title_english": "Our Parting Hymn",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Ta Eka Wena Muponisi, Hi Ro Risimu Ra Ku Lelana;",
+        "Hi Katekisiwile Hi Wena, Hi Nyikete Rito Ra Ku Rhula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Nyike Ku Rhula Emakaya, Hi Wisa No Pfukela Ka Wena;",
+        "Hi Sirhelele Eka Vudyoho, Hi Vitaniwa Hi Vito Raku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Nyike Ku Rhula Misaveni, Hi Sirhelele Emaxangwini;",
+        "Heta Dzolonga Hi Rito Raku, U Hi Amukela Ku Rhuleni."
+      ]
+    }
+  ]
+}

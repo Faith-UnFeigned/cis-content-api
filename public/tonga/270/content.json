@@ -1,0 +1,49 @@
+{
+  "index": "270",
+  "number": 270,
+  "title": "Muvuni Wesu",
+  "title_english": "Our Blest Redeemer",
+  "hymnal_references": "CS 459 AH 156 CH 214",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muvuni tanaya kwakwe wakatulayila,",
+        "Muko manisyi watupa ku julu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mukomanisyi ngwa tupa mwenzu usalala,",
+        "Oko nkwatijane moyo a lyookezye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ijwi lyakwe lya lubomba litwita kwakwe,",
+        "Litondezya nzila yakwe ya ku julu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kusyomeka mu lindiswe akuzunda konse,",
+        "Mizeezo yonse njiyakwe isalala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Muya mubotu wa luse kutuengelela,",
+        "Ko kala mumyoyo yesu tusandule."
+      ]
+    }
+  ]
+}

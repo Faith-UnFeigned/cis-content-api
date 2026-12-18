@@ -1,0 +1,48 @@
+{
+  "index": "167",
+  "number": 167,
+  "title": "Yesu Bwana Mwokozi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Bwana Mwokozi, aishi milele,",
+        "Najua kwamba yupo, pamoja na mimi;",
+        "Sauti nasikia, rehema naona,",
+        "Wakati namhitaji, yupo nami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yu hai, yu hai, yu hai Bwana Yesu,",
+        "Atembea, azungumza nami siku zote.",
+        "Yu hai, yu hai, kutoa uzima,",
+        "Hivi ndivyo nijuavyo,",
+        "Yu hai ndani yangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ulinzi wake upo, naona dhahiri,",
+        "Miguu ichokapo, sikati tamaa,",
+        "Najua aniongoza, katika dhoruba,",
+        "Siku ya kuja kwake, nitamwona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yu hai, yu hai, yu hai Bwana Yesu,",
+        "Atembea, azungumza nami siku zote.",
+        "Yu hai, yu hai, kutoa uzima,",
+        "Hivi ndivyo nijuavyo,",
+        "Yu hai ndani yangu."
+      ]
+    }
+  ],
+  "revision": 1
+}

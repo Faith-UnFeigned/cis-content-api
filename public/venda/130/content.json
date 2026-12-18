@@ -1,0 +1,68 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Ndi Wau Murena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi wau Murena, ndo pfa ipfi lau li bula lufuno",
+        "Ndi tama lutendo lwo khwathaho, ndi kokodzelwe tsini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi sendedzwe Murena wanga tsini na tshifhambano",
+        "Ndi sendedzwe tsini, tsini Murena ene o mpfelaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhethele mushumo Murena nga Maanda a tshilidzi.",
+        "Ndi vhe na fulufhelo muyani ndi ite lufuno lwau."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi sendedzwe Murena wanga tsini na tshifhambano",
+        "Ndi sendedzwe tsini, tsini Murena ene o mpfelaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dakalo vhukuma ndi li wana musi ndi tsini hau",
+        "Ndi tshi rabela ndi amba na’we sa khonani vhukuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi sendedzwe Murena wanga tsini na tshifhambano",
+        "Ndi sendedzwe tsini, tsini Murena ene o mpfelaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hu na lufuno hu na dakalo zwine ra sa zwi divhe",
+        "Ri do zwi divha ro no vha seli ro awela kha iwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi sendedzwe Murena wanga tsini na tshifhambano",
+        "Ndi sendedzwe tsini, tsini Murena ene o mpfelaho."
+      ]
+    }
+  ],
+  "revision": 1
+}

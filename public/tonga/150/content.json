@@ -1,0 +1,69 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Mbali Batebuli?",
+  "title_english": "Where Are The Reapers?",
+  "hymnal_references": "CS 548 AH 360 CH 620",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sena bali kuli batebuli, Iba tebula myunda ya Mwami?",
+        "Masikela nga majwi a Mwami, Bala kulyo&#213; kezya no bamana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Batebuli bali kuli? Mbani baya kuba acolwe aswebo?",
+        "Mbani baya ku Nyona awe, Kutebula maila akwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A muunke mu maila onse, Amu lange muluundu lulamfu",
+        "Antela Nkwali maila omo, Amwa bunganye onse ku Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Batebuli bali kuli? Mbani baya kuba acolwe aswebo?",
+        "Mbani baya ku Nyona awe, Kutebula maila akwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Myuunda yonse iyeya kubizwa, Masi alindila kutebulwa,",
+        "Pesi batebuli bali kuli? Maila manji ala kusweeka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Batebuli bali kuli? Mbani baya kuba acolwe aswebo?",
+        "Mbani baya ku Nyona awe, Kutebula maila akwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A mu bole basankwa ba bantu, A mu tebule maila onse,",
+        "Munyone limwi Mwami asike, Mula kulumbulwa cini cini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Batebuli bali kuli? Mbani baya kuba acolwe aswebo?",
+        "Mbani baya ku Nyona awe, Kutebula maila akwe."
+      ]
+    }
+  ]
+}

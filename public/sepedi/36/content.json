@@ -1,0 +1,39 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Tumelo Ya Ka E Lebeletše Wena",
+  "title_english": "My Faith Looks Up To Thee.",
+  "hymnal_references": "AH 204 CH 246",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke lebeletše Wena",
+        "Konyana' Khalefari, M'phološi",
+        "O nkwe mo thapelong, O ntloše melato",
+        "Go toga lehono, Ke be wa Gago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kgaugelo ya Go e mphe maatla",
+        "E ba tshepo, Gomme bjalo ka",
+        "ge o nkhwetše, A lerato la ka",
+        "Le se ke la fetoga, Le phele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tseleng e leswiswi, Le mathateng",
+        "O ntshepediše, O tloše leswiswi",
+        "Phumula megokgo, O se ntlogelele",
+        "Ka phonyoga"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Ni Mugaambo Wa Muriithi (NZK 193)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩ mũgambo wa Mũrĩithi, ũraiguika kũu werũ-inĩ,",
+        "Nake areta ng’ondu ciake, Iria ciũrĩire kũraya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rehei rehei, rehei ciume mehia-inĩ,",
+        "Rehei, rehei, marehei kwĩ Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nũ ũkwenda gũthiĩ rĩu, Gũteithĩrĩria Mũrĩithi,",
+        "Acokie ng’ondu kiugũ-inĩ, Itigakuĩre mehia-inĩ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rehei rehei, rehei ciume mehia-inĩ,",
+        "Rehei, rehei, marehei kwĩ Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndũkaage gũthikĩrĩria, Mwathani ũcio ũrakwĩra.",
+        "“Ta thiĩ ũgacarie ng’ondu, O kũndũ guothe kũrĩa irĩ.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rehei rehei, rehei ciume mehia-inĩ,",
+        "Rehei, rehei, marehei kwĩ Jesũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

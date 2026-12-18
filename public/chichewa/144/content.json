@@ -1,0 +1,66 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Ndipitabe Mtsogolomo",
+  "title_english": "Higher Ground",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndipitabe mtsogolomo,",
+        "Ndikwera nthawi zonsezo;",
+        "Ndipempha Inu, Mbuyanga,",
+        "Mndikweze ’ne Pamwambapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mndikwezetu ndiime ’ne,",
+        "Pamwamba nsiku zonsezo;",
+        "Pamene sin’nafikepo,",
+        "Mndikweze ’ne pamwambapo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sin’funatu kukhalabe",
+        "Kumene kuli nkhawazo;",
+        "Ngakhale ena ’khaleko,",
+        "Mndikweze ’ne pamwambapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mndikwezetu ndiime ’ne,",
+        "Pamwamba nsiku zonsezo;",
+        "Pamene sin’nafikepo,",
+        "Mndikweze ’ne pamwambapo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndikhalebe pamwambapo,",
+        "Ngakhale ndiyesedwa ’ne;",
+        "Ndikhulupira kutitu,",
+        "Mndikweza ’ne pamwambapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mndikwezetu ndiime ’ne,",
+        "Pamwamba nsiku zonsezo;",
+        "Pamene sin’nafikepo,",
+        "Mndikweze ’ne pamwambapo."
+      ]
+    }
+  ],
+  "revision": 1
+}

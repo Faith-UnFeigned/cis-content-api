@@ -1,0 +1,66 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Chimo Musalole",
+  "title_english": "Yield Not To Temptation",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chimo musalole, Limacimwitsa,",
+        "Gonjetso limodzi Libweza wina;",
+        "Pitani m’tsogolo, Zoipa leka,",
+        "Yang’ana kwa Yesu, Adzakusunga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Funsa Mbuye thandizo",
+        "Aszakusunga iwe;",
+        "Ali wolola Iye;",
+        "Adzasunga iwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thawani oipa, Ndi otukwana,",
+        "Lemekeza Mlungu, Osamamnyoza;",
+        "Khala waulemu, Ndi wacifuno,",
+        "Yang’ana kwa Yesu, Adzakusunga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Funsa Mbuye thandizo",
+        "Aszakusunga iwe;",
+        "Ali wolola Iye;",
+        "Adzasunga iwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwa wolakikayo, Korona ’patsa,",
+        "Mwa cigonjetsoco, Kwa opirira;",
+        "Mpulumutsi wathu, Adzalimbitsa,",
+        "Yang’ana kwa Yesu, Adzakusunga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Funsa Mbuye thandizo",
+        "Aszakusunga iwe;",
+        "Ali wolola Iye;",
+        "Adzasunga iwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

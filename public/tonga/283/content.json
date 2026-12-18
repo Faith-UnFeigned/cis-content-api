@@ -1,0 +1,49 @@
+{
+  "index": "283",
+  "number": 283,
+  "title": "Hena Ndiwe? Hena Nidme?",
+  "title_english": "Shall You? Shall I",
+  "hymnal_references": "CS 5 AH 176 CH 568",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umwi aka njile mu munzi, Lino lino lino lino;",
+        "Kumvwa bulemu bulindila, Hena ndiwe? Hena ndime?",
+        "Umw&#213;uyakwenda mumigwagwa, Bubotu bwa nkuko abone,",
+        "Bubotu bwa nkuko bumvwidwe, Hena ndiwe? Hena ndime?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umwi aka tule Ciingano, Lino lino, lino lino;",
+        "Musyini uya kuba &#212;nguwe, Hena ndiwe? Hena ndime?",
+        "Umwi uya kubona Mwami, Mapenzi a nyika amana,",
+        "Kukomana anguwe lyoonse, Hena ndiwe? Hena ndime?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umwi uya kukonkomona, Lino lino, lino lino;",
+        "Ijwi lyamba kuti nsekuzyi, Hena ndiwe? Hena ndime?",
+        "Umw&#213;uyakwita takamumvwi, Wajana mulyango wajalwa",
+        "Umwi takapengwi bulumbu, Hena ndiwe? Hena ndime?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Umwi uya kwimba kukoma, Lino lino, lino lino;",
+        "Kulumbaizya abasale, Hena ndiwe? Hena ndime?",
+        "Umwi uya kwanzya kunkomwe, Bayandwa &#212;nyika bakaswane.",
+        "Mubulemu kukabe lyonse, Hena ndiwe? Hena ndime?"
+      ]
+    }
+  ]
+}

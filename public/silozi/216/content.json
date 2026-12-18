@@ -1,0 +1,53 @@
+{
+  "index": "216",
+  "number": 216,
+  "title": "Mulimu A Y'o Ba Ni Mina",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulimu A y'o ba ni mina, a mi bonise mwa nzila;",
+        "A mi sileleze, Yena, Mulimu a y'o ba ni mina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muta lu ... kopana, fa pili a Mulena;",
+        "Muta lu ... kopana, mulimu a y'o ba ni mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mulimu A y'o ba ni mina, ni mwa manyando a mina;",
+        "A mi tuse ka lilato, Mulimu A y'o ba ni mina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muta lu ... kopana, fa pili a Mulena;",
+        "Muta lu ... kopana, mulimu a y'o ba ni mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulimu A y'o ba ni mina, A mi bonise muhau,",
+        "A zwise ku shwa ku mina, Mulimu a y'o ba ni mina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muta lu ... kopana, fa pili a Mulena;",
+        "Muta lu ... kopana, mulimu a y'o ba ni mina."
+      ]
+    }
+  ],
+  "revision": 1
+}

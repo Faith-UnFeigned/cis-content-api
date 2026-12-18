@@ -1,0 +1,59 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "Jesu Mufudzi Unodiwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ari Mufudzi, anokudaidza",
+        "Mukati me-danga’mo kuchine nzvimbo.",
+        "Uya  kuchinasi uno apo uchimutsva,",
+        "Pinda muiro danga, danga iro redi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nge rudo Jesu anodaidza, Mfambi zve uya zvino;",
+        "Ari kundirekerera ini, Jesu Mufudzi wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu ari Mufudzi, wakafira iwe",
+        "Anodaidza zvino, Mfambi uya kuneni;",
+        "Kunze kune dambuzo, uya unodanwa,",
+        "Pinda muiro danga, danga iro redi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nge rudo Jesu anodaidza, Mfambi zve uya zvino;",
+        "Ari kundirekerera ini, Jesu Mufudzi wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pinda, usanonoke, kunze kune mhumi,",
+        "Dzinozokukuwadza, dzakapanduka kwazvo.",
+        "Jesu ari Mufudzi, anokudaidza,",
+        "Pinda muiro danga, danga iro redi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nge rudo Jesu anodaidza, Mfambi zve uya zvino;",
+        "Ari kundirekerera ini, Jesu Mufudzi wangu."
+      ]
+    }
+  ],
+  "revision": 1
+}

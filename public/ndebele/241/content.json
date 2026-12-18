@@ -1,0 +1,72 @@
+{
+  "index": "241",
+  "number": 241,
+  "title": "Izwe Lasebheula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngafik’ ezweni lenala; Imfuyo ngeyani yonke.",
+        "Lapha ku kukhaya okuhle, Nobusuku budlulile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ilizwe laseKhenani Ngiya kuma eNtabeni,",
+        "Ngithalaze ngaphesheya lapho kun’elam’ ikhaya;",
+        "Ngiya bona lon’ izulu, Isigodlo sakoMkhulu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umsindis’ uhamba nani, Kamnandi siyakhuluma.",
+        "Ungidonsela phezulu, Kuwo umngcele wezulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ilizwe laseKhenani Ngiya kuma eNtabeni,",
+        "Ngithalaze ngaphesheya lapho kun’elam’ ikhaya;",
+        "Ngiya bona lon’ izulu, Isigodlo sakoMkhulu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iphung’ elimnandi lona, Livela ezihlahleni",
+        "Imbali kazibuni le! Kukhon’ amaz’ okuphila!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ilizwe laseKhenani Ngiya kuma eNtabeni,",
+        "Ngithalaze ngaphesheya lapho kun’elam’ ikhaya;",
+        "Ngiya bona lon’ izulu, Isigodlo sakoMkhulu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ziyafika kimi lapha, Ingoma zezulu lapho.",
+        "Ingelosi sihlabela Ingoma zokusindiswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ilizwe laseKhenani Ngiya kuma eNtabeni,",
+        "Ngithalaze ngaphesheya lapho kun’elam’ ikhaya;",
+        "Ngiya bona lon’ izulu, Isigodlo sakoMkhulu"
+      ]
+    }
+  ],
+  "revision": 1
+}

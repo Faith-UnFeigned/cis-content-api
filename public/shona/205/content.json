@@ -1,0 +1,38 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Uya Mutadzi, Uya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu anodana mutadzi uya!",
+        "Tichiri kunamata mtadzi uya",
+        "Ichiri nguva yako mtadzi uya",
+        "Nguva yekumuziva, m’tadzi uya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakaremerwa here, mutadzi uya!",
+        "Jesu anokubatsira m’tadzi uya!",
+        "Jesu haakunyengedzi, M’tadzi uya!",
+        "Jesu anokununura m’tadzi uya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inzwa onyengerera, m’tadzi uya!",
+        "Uya uzokomborerwa, m’tadzi uuya!",
+        "Jesu achizeweza, m’tadzi uya!",
+        "Tichikunamatira, mutadzi uya"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Yi Herile Yo Mintirho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yi Herile Yo Mintirho. Savata Se Ya Sungula,",
+        "Hi Tsaka Hinkwerhu Tana, Hi Rona Siku Ro Tiya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tanani Hi Ta N’wi Khensa, Hi Ku Wisa Lokunene, Hi Kuma Yo Mikateko, Ya Siku Ro Hlawuleka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Onge Mehleketo Yerhu,",
+        "Yi Nga Khensa Xo Xikwembu, Hi Ta Wu Kuma Ka Yesu, Moya Lowu Kwetsimaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku Tsaka Loku Nga Kona, I Ku Tshemba Ni Ku Wisa,",
+        "Swi Nyikiwa Vapfumeri, Hi Laha Ku Nga Heriki."
+      ]
+    }
+  ]
+}

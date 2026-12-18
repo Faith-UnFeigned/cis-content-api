@@ -1,0 +1,54 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Atate, Ndziperekatu",
+  "title_english": "I Do Believe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Atate, ndziperekatu, Palibe winanso,",
+        "Popanda Inu, Mbuyanga, Ndidzanka kutiko?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eh! Ndikhulupirira ’Ye, Wondifera ine.",
+        "Anapereka mwazi ’ke, Kupulumutsa ’ne."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndikhulupira Mwanayo, Ndifuna mphamvu ’ke;",
+        "Zoipa zanga zonsezo, Mzichotse Inutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eh! Ndikhulupirira ’Ye, Wondifera ine.",
+        "Anapereka mwazi ’ke, Kupulumutsa ’ne."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwa Inu, Mbuye, mwini wa Chikhulupirocho,",
+        "Mndipatse mphatso yanuyo, Ndingafe m’mtimanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eh! Ndikhulupirira ’Ye, Wondifera ine.",
+        "Anapereka mwazi ’ke, Kupulumutsa ’ne."
+      ]
+    }
+  ],
+  "revision": 1
+}

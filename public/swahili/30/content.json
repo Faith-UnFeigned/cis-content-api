@@ -1,0 +1,48 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Yesu Unipendaye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu unipendaye, kwako nakimbilia,",
+        "Ni wewe utoshaye, mwovu akinijia.",
+        "Yafiche ubavuni, mwako maisha yangu,",
+        "Nifishe bandarini, wokoe moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngome nyingine sina, nategemea kwako,",
+        "Usinitupe Bwana, nipe neema yako,",
+        "Ninakuamania, mwenye kuniwezesha,",
+        "Shari wanikingia, vitani wanitosha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nakutaka Mpaji, vyote napata kwako,",
+        "Niwapo mhitaji, utanijazi vyako,",
+        "Nao waangukao, wanyonge wape nguvu,",
+        "Poza wauguao, uongoze vipofu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bwana umeniosha, moyo kwa damu yako,",
+        "Neema ya kutosha, yapatikana kwako,",
+        "Kwako Bwana naona, kisima cha uzima,",
+        "Mwangu moyoni Bwana, bubujika daima."
+      ]
+    }
+  ],
+  "revision": 1
+}

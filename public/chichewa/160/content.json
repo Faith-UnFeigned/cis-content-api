@@ -1,0 +1,85 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Yesu Andisungetu!",
+  "title_english": "Kept For Jesus!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu andisungetu!",
+        "Ndi mphamvu yakeyo;",
+        "Dziko lisandidetse;",
+        "Kuti nditsate ’Ye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu andisungetu!",
+        "Mbuye ndipempha ’Nu;",
+        "Inetu ndine chabe, chabe,",
+        "Inu ndi zonsezo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu andisungetu!",
+        "Nditumikire ’Ye;",
+        "Ndichitetu kufuna,",
+        "Kwa Yesu, Mbuyeyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu andisungetu!",
+        "Mbuye ndipempha ’Nu;",
+        "Inetu ndine chabe, chabe,",
+        "Inu ndi zonsezo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu andisungetu!",
+        "Dziko ndilisiya;",
+        "Ndikhaletu wofatsa,",
+        "Woyera mtimamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu andisungetu!",
+        "Mbuye ndipempha ’Nu;",
+        "Inetu ndine chabe, chabe,",
+        "Inu ndi zonsezo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu andisungetu!",
+        "N’khaletu wakeyo;",
+        "N’khaletu wake yekha,",
+        "Ku nthawi zonsezo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu andisungetu!",
+        "Mbuye ndipempha ’Nu;",
+        "Inetu ndine chabe, chabe,",
+        "Inu ndi zonsezo."
+      ]
+    }
+  ],
+  "revision": 1
+}

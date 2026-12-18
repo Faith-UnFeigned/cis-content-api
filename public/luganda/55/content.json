@@ -1,0 +1,69 @@
+{
+  "title": "Kakano Tusiga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kakano tusiga, ensigo za Yesu,",
+        "Twokebw(a) omusana,",
+        "tuba mu mpewo;",
+        "Tulind(a) ekiseera",
+        "ekya makungula",
+        "Tuliba n’essanyu,",
+        "nga tukungula"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nga tuyingiza ,ebinywa byaffe,",
+        "Tuliba n’essanyu nga tuyingiza;",
+        "Nga tuyingiza, ebinywa byaffe,",
+        "Tuliba n’essanyu nga tuyingiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siga mu musana, ne nkuba siga,",
+        "Awatali kutya nnaku na ntiisa;",
+        "Ekiseera kijja, mumakungulage,",
+        "Tuliba n’essanyu, nga tukungula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nga tuyingiza ,ebinywa byaffe,",
+        "Tuliba n’essanyu nga tuyingiza;",
+        "Nga tuyingiza, ebinywa byaffe,",
+        "Tuliba n’essanyu nga tuyingiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu kiseera kino, tukola na nnaku,",
+        "Emirundi mingi, tufiirwa era;",
+        "(E)nnaku bwe ziriggwa,",
+        "alitusanyusa,",
+        "Tuliba nessanyu, nga tukungula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nga tuyingiza ,ebinywa byaffe,",
+        "Tuliba n’essanyu nga tuyingiza;",
+        "Nga tuyingiza, ebinywa byaffe,",
+        "Tuliba n’essanyu nga tuyingiza."
+      ]
+    }
+  ],
+  "revision": 1,
+  "number": 55,
+  "index": "055"
+}

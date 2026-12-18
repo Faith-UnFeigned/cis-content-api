@@ -1,0 +1,39 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "Kuti Naba Nga Yesu",
+  "title_english": "More Like Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuti naba nga Yesu; Ngaikala muli 'ne,",
+        "Mutende no kutemwa, Fyaisa-nge ci-pele",
+        "Mbe nga Yesu 'lyo nyenda, Ngo mulendo pa caIo",
+        "Mupina ku mupashi, Ikala-muli ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nga koni kalelila, Alakabele nkumbu,",
+        "Nga lasunga tuseba, Akomfwa kwita kwandi,",
+        "Akamfunda kwikaIa, Nokunjelelo bubi,",
+        "Ndebo wa buta tutu, Ikala-muli ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nga Yesu ilyo mpepa, Nga Yesu nshiku shonse",
+        "Ntusha pepi naiwe, Amenshi-yalipita,",
+        "Ukuti mfyalwe cipya, Ncite kufwaya kwenu,",
+        "Ndeba no busumino, Ikala-muli Ine."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "Yesu I Murisi",
+  "title_english": "The Lord Is My Shepherd",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu I Murisi, Ndzi Nge Pfumali; Ndzi Xurha Madyelweni Yaku Rhula;",
+        "Ndzi Le Kusuhi Na Mati Yo Rhula; Hambi Ku Karhala Wa Ndzi Wisisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hambi Nkoveni Wa Ndzhuti Wa Rifu, U Muhlayisi, A Ndzi Nga Chavi Nchumu;",
+        "Nhonga Ya Wena Ya Ndzi Sirheleta, Ku Hava Xo Biha, U Le Kusuhi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na Le Maxangwini Wa Ndzi Phamela, Ndzheko Wu Khapa Minkateko Yaku;",
+        "U Tote Nhloko Yanga Hi Mafurha, Ncini Xana Ndzi Nga Xi Kombelaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vunene Na Nsovo Swa Xikwembu, Ndzi Le Ndlelen Ku Kondza Ndzi Ku Vona;",
+        "Ndzi Letele, Ndzi Famba Endleleni, Ndzi Kongomise Tikweni Ra Rirhandzu."
+      ]
+    }
+  ]
+}

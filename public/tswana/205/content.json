@@ -1,0 +1,38 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Fa Jeso A Seba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fa Jeso A Seba, Tla, Moleofi Tla.",
+        "Fa re go rapelela, Tla moleofi.",
+        "Ke nako ya go Mo rua, Tla moleofi,",
+        "Ke nako go M’itse Tla moleofi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A O Wa Imelwa? Tla Moleofi.",
+        "Jeso O tla go thusa, Tla moleofi.",
+        "G’a na go go tsietsa, Tla moleofi,",
+        "O tla go rekolola, Tla moleofi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Utlwa Thapelo Ya ’Gwe, Tla Moleofi,",
+        "Amogela lesego, Tla moleofi.",
+        "Fa Jes’a go sebetsa, Tla moleofi.",
+        "Fa re go rapelela, Tla moleofi."
+      ]
+    }
+  ],
+  "revision": 1
+}

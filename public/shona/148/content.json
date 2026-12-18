@@ -1,0 +1,59 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Kwese Ndina Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kana ndina Jesu Ndinoenda kwese",
+        "Ndoenda kwese anotungamira",
+        "Kuti asipo handina rufaro",
+        "Kwese ndina Jesu handityi chiro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwese Kwese, Handizo tyiba",
+        "Kwese ndina Jesu handityi chiro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwese ndina Jesu handisi ndega",
+        "Kana vamwe vandisiya aneni",
+        "Kana nzira izere matambudzo",
+        "Kuti Jesu aneni ndinofara"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwese Kwese, Handizo tyiba",
+        "Kwese ndina Jesu handityi chiro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwese ndina Jesu ndingararako",
+        "Apo dima repasi randibata",
+        "Ndinoziva kuti achandimutsa",
+        "Kwese ndina Jesu musha wofadza"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwese Kwese, Handizo tyiba",
+        "Kwese ndina Jesu handityi chiro"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "068",
+  "number": 68,
+  "title": "Amaena Yeso N'Oyone",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amaene 'Yeso n'oyone,",
+        "Bwansu bw'obonene obochenu",
+        "Omonyamwando O Nyasae,",
+        "'Boirw' as' Omoika, n'amanyinga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Mogano n'ogotera kwane,",
+        "Motogie 'Motoria botambe",
+        "'Mogano n'ogotera kwane,",
+        "Motogie 'Motoria botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koigwera n'omogok' omuya,",
+        "'Ndoto chingiya chianchichera",
+        "'Malaika barwa igoro,",
+        "Baret' amaber' obwanchani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Mogano n'ogotera kwane,",
+        "Motogie 'Motoria botambe",
+        "'Mogano n'ogotera kwane,",
+        "Motogie 'Motoria botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Koigwera n'ogotimoka,",
+        "Ningoke ime y'Omotoria",
+        "Ndende, nganye, ntengere 'goro,",
+        "Ng'ichorw' obuya n'obwanchani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Mogano n'ogotera kwane,",
+        "Motogie 'Motoria botambe",
+        "'Mogano n'ogotera kwane,",
+        "Motogie 'Motoria botambe."
+      ]
+    }
+  ],
+  "revision": 2
+}

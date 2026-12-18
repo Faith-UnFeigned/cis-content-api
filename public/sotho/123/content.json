@@ -1,0 +1,59 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Lebitso Le Halalelang.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lebitso le letle hohle, Monate pelong ea ka,",
+        "Le ne le neoe ke Ntate, Mora’ Hae ea ratoang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bitso le halalelang, bitso le halalelang,",
+        "Le tsoang molomong oa Ntate holimo.",
+        "Le tlisoa ke mangeloi, bosiu bo khutsitseng,",
+        "E leng lebitso la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le tlisa ho hotle ho ’na Ke lona pina ea ka,",
+        "Ke rorisa bitso la Hae, Ke le phete hape-hape."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bitso le halalelang, bitso le halalelang,",
+        "Le tsoang molomong oa Ntate holimo.",
+        "Le tlisoa ke mangeloi, bosiu bo khutsitseng,",
+        "E leng lebitso la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ekare nka ’na ka bina Topollo ena ea Hae,",
+        "Lona ke tla le rorisa Lebitso la Hae Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bitso le halalelang, bitso le halalelang,",
+        "Le tsoang molomong oa Ntate holimo.",
+        "Le tlisoa ke mangeloi, bosiu bo khutsitseng,",
+        "E leng lebitso la Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

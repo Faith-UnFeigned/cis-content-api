@@ -1,0 +1,53 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Switsundzuxo Swakwe",
+  "title_english": "One Sweetly Solemn Thought",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Switsundzuxo Swakwe, Swi Vuya Ka Mina;",
+        "Ndzi Tshinela Kaya, Ku Hundza Eku Sungulen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusuhi Na Ko Kaya, Kusuhi Na Kaya Ranga;",
+        "Ku Hundza Eku Sunguleni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwale Ka Tatana, Ka Tindlu Ta Yena;",
+        "Kusuhi Na Xitshamo, Xa Vukosi Byakwe Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusuhi Na Ko Kaya, Kusuhi Na Kaya Ranga;",
+        "Ku Hundza Eku Sunguleni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Se Ndza Famba Sweswi, Ndzi Siya Swidyoho;",
+        "Ndzi Siya Maxangu, Leswaku Ndzi Kuma Harhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusuhi Na Ko Kaya, Kusuhi Na Kaya Ranga;",
+        "Ku Hundza Eku Sunguleni"
+      ]
+    }
+  ]
+}

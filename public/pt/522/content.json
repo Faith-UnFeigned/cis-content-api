@@ -1,0 +1,53 @@
+{
+  "index": "522",
+  "number": 522,
+  "title": "Pelo Pão Nós Oramos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pelo pão nós oramos, ó Senhor.",
+        "Pelo pão nós oramos, ó Senhor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E contritos aqui meditamos em Teu amor.",
+        "Senhor, ouve a nossa voz!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pelo vinho oramos, ó Senhor.",
+        "Pelo vinho oramos, ó Senhor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E contritos aqui meditamos em Teu amor.",
+        "Senhor, ouve a nossa voz!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E agora louvamos-Te, ó Senhor.",
+        "E agora louvamos-Te, ó Senhor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E contritos aqui meditamos em Teu amor.",
+        "Senhor, ouve a nossa voz!"
+      ]
+    }
+  ],
+  "revision": 1
+}

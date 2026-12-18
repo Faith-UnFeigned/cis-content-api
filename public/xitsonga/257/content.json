@@ -1,0 +1,32 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "Tiyani Bya Swintshabyani",
+  "title_english": "Unshaken As The Sacred Hills",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tiyani Bya Swintshabyani, Mi Tserha Bya Ntshava;",
+        "Moya Wanga Wu Ta Wisa, Vokweni Ra Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xisirheleto Ku Hava, Xa Ndhawu Yo Xonga;",
+        "Handle Ka Voko Ra Nsovo, Ku Lwela Va Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lava Hlayisaka Milawu, Va Ta Ku Namarhela;",
+        "Va Timbilu Letinene, Va Komba Rirhandzu."
+      ]
+    }
+  ]
+}

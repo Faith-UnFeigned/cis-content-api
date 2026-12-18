@@ -1,0 +1,47 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Gitina Gia Kanitha (NZK 195)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gĩtina gĩa kanitha, Nĩ Mwathani witũ;",
+        "Nake nĩwe wokire, akiuma Igũrũ;",
+        "Oke gũũkũ acarie, Andũ arĩa morĩĩte,",
+        "Nĩgeetha amagũre, na thakame yake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kanitha ũcio ũmwe, wa kĩrĩĩndĩ gĩothe,",
+        "Gĩa thĩ na kĩa Igũrũ, Na njĩra no ĩmwe,",
+        "Irio ciao nĩ imwe, Wĩtĩko no ũmwe,",
+        "Na andũ aguo othe magoocaga Kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kanitha nĩũmenagũo, ũgathĩnio mũno,",
+        "Na ningĩ ũgathũũkio, Nĩ amwe arĩa aguo;",
+        "No othe arĩa atheru, Mahooyaga Kristo,",
+        "ũtukũ ũyũ ũthire, gũthere kĩrooko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kanitha nĩũkenaga, Ningĩ wĩ na thaayũ,",
+        "Hatigairie hanini, Thĩna ũgaathira,",
+        "Atheru mahootana, Makahuurũkio ma."
+      ]
+    }
+  ],
+  "revision": 1
+}

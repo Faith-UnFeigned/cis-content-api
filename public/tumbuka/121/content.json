@@ -1,0 +1,76 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Ndimbenge Vya Yesu",
+  "title_english": "I Will Sing Of Jesus' Love",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndimbenge (ndimbenge) vya chitemwa",
+        "cha Yesu (cha Yesu) wakan'temwa,",
+        "Wakasi (wakasi) da kuchanya kwizakandifwira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndimbenge (ndimbenge) vya chitemwa,",
+        "Cha Yesu (cha Yesu) nyengo zose,",
+        "Wakaftwa (wakafwa) kundithaska, Ndimbenge wakun temwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndichali (ndichali) ndi ndam'manye",
+        "Yesu wa (Yesu wa) kand'linira,",
+        "Ndichali (ndichali) ndi ndam rombe wakandirombera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndimbenge (ndimbenge) vya chitemwa,",
+        "Cha Yesu (cha Yesu) nyengo zose,",
+        "Wakaftwa (wakafwa) kundithaska, Ndimbenge wakun temwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ukunu (ukuru) wa chitemwa",
+        "charu ntha (charu ntha) chingamanya,",
+        "Uheni (uheni) wane wose ungatuwiskika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndimbenge (ndimbenge) vya chitemwa,",
+        "Cha Yesu (cha Yesu) nyengo zose,",
+        "Wakaftwa (wakafwa) kundithaska, Ndimbenge wakun temwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Palje (palije) na kaweme",
+        "ndam'chiti (ndam'chiti) ra mponoski,",
+        "Iyo wa(iyo wa) kunditemwa nane ndimutemwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndimbenge (ndimbenge) vya chitemwa,",
+        "Cha Yesu (cha Yesu) nyengo zose,",
+        "Wakaftwa (wakafwa) kundithaska, Ndimbenge wakun temwa."
+      ]
+    }
+  ]
+}

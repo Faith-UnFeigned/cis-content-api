@@ -1,0 +1,53 @@
+{
+  "index": "229",
+  "number": 229,
+  "title": "Ngubani Ongas’ Enkosini?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nguban’ ozokhetha iNkosi? Indlela zimbili Khethake!!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khetha namhla!",
+        "Phakathi kokuhle nokubi,",
+        "Khetha namhla! Phakathi kokuhle nokubi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Izinkulungwane Zi khethe Ukuma nokubi, U thini?."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khetha namhla!",
+        "Phakathi kokuhle nokubi,",
+        "Khetha namhla! Phakathi kokuhle nokubi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Woza u zokum’ eNkosini Eny’ indlel’ ayikho Eqotho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khetha namhla!",
+        "Phakathi kokuhle nokubi,",
+        "Khetha namhla! Phakathi kokuhle nokubi."
+      ]
+    }
+  ],
+  "revision": 1
+}

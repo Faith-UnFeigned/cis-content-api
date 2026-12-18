@@ -1,0 +1,68 @@
+{
+  "index": "196",
+  "number": 196,
+  "title": "A Khon’ Amandl’ eGazini",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U fis’ ukwethulwa isono na? A khon’ amandla egazini;",
+        "U fis’ ukunqoba okubi na? A khon’ amandl’ egazini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A khona mandla egazini, LeWundlu leWundlu",
+        "A khona mandla egazini, Gazin’ elihle leWundlu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U fis’ ukudela ulaka na? A khon’ amandla egazini;",
+        "Woza u zohlanzwa kulo wena A khon’ amandl’ egazini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A khona mandla egazini, LeWundlu leWundlu",
+        "A khona mandla egazini, Gazin’ elihle leWundlu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U yafisa ukuba mhlophe qhwa! A khon’ amandla egazini;",
+        "Woza u zohlanzwa kulo wena A khon’ amandl’ egazini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A khona mandla egazini, LeWundlu leWundlu",
+        "A khona mandla egazini, Gazin’ elihle leWundlu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U ngesebenzele iNkosi na? A khon’ amandla egazini;",
+        "U fisa ukuyidumisa na? A khon’ amandl’ egazini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A khona mandla egazini, LeWundlu leWundlu",
+        "A khona mandla egazini, Gazin’ elihle leWundlu"
+      ]
+    }
+  ],
+  "revision": 1
+}

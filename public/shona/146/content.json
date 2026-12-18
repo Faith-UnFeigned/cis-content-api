@@ -1,0 +1,64 @@
+{
+  "index": "146",
+  "number": 146,
+  "title": "Upenyu Hwenyu Kuneni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pona mukati mangu",
+        "Jesu mamba wangu",
+        "Iwanyi mupinduro",
+        "Kumibvunzo yangu",
+        "Pona mukati mangu",
+        "Mutonge muzvese",
+        "Ini ndigopangidza",
+        "Vese mbiri yenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muiri watopirwa",
+        "Usina chitema",
+        "Reganyi mbiri yenyu",
+        "Ipenye mukati",
+        "Pasi ngarinyarare",
+        "Muiri ugove",
+        "Muranda akativa",
+        "Anotumwa nemwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nenhengo dzavo dzese",
+        "Dziteerere \\‘mwi",
+        "Dzagadzirira basa",
+        "Rabva kuna Tenzi",
+        "Dzorinda dzisingatyi",
+        "Kurwadza nekutya",
+        "Nekuzaridzwa neMwi",
+        "Nepfungwa dzenhando"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndirinde nditerame",
+        "Ndisinga dzvongami",
+        "Ndokurindirayi",
+        "Kana murikundida",
+        "Pona mukati mangu",
+        "Jesu mambo wangu",
+        "Iwanyi mupinduro",
+        "Kumibvunzo yangu"
+      ]
+    }
+  ],
+  "revision": 1
+}

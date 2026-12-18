@@ -1,0 +1,66 @@
+{
+  "index": "228",
+  "number": 228,
+  "title": "Amumulumbaizye",
+  "title_english": "Praise Him Praise Him",
+  "hymnal_references": "CS 226 AH 140 CH 645 SDAH 249",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lumbaizya Jesu Mufutuli wesu;",
+        "Imba nyoonse luse lwakwe lwini,",
+        "Mulemeke mungele mupati wesu;",
+        "Ali lumbwe Zina lyakwe Mwami,",
+        "Jesu Mwembezi ulinda bana bakwe,",
+        "Mumanza&#213;kwe uba bweza lyonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumbaizya Zina lyakwe litamani",
+        "Lumbaizya kube kutamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lumbaizya Jesu Mufutuli wesu;",
+        "Zibi zyesu waka zipengela,",
+        "Ndibbwe lyesu ciyubilo citamani;",
+        "Mulemeke Jesu wa Kalivali",
+        "Tumukombe Jesu waka tufwida,",
+        "Luyando&#213;lu lwakwe lutamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumbaizya Zina lyakwe litamani",
+        "Lumbaizya kube kutamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lumbaizya Jesu Mufutuli wesu",
+        "Muimbile nyimbo zya kujulu,",
+        "Mufutuli Jesu kube kutamani,",
+        "Mupe bwami Muleli mupati,",
+        "Klistu&#213;la boola kuza kujaya nyika;",
+        "Nguzu bwami nzizyakwe Muvuni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumbaizya Zina lyakwe litamani",
+        "Lumbaizya kube kutamani."
+      ]
+    }
+  ]
+}

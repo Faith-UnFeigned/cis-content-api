@@ -1,0 +1,84 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Usu Neusu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tichazoonana usu,",
+        "NaTenzi toonana;",
+        "Ndinodisa kumuona,",
+        "Jesu wakandifira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndichazomuona Tenzi,",
+        "Iyo mhiri kwedenga;",
+        "Tichazoonana naYe,",
+        "Gare gare kumusha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nhasi handisi kum’ona,",
+        "Basi nge kudawira;",
+        "Asi musi unouya,",
+        "Jesu uchazoonwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndichazomuona Tenzi,",
+        "Iyo mhiri kwedenga;",
+        "Tichazoonana naYe,",
+        "Gare gare kumusha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tichafara pamwe naye,",
+        "Urombo hwazopera;",
+        "Ne nzira dzaruramiswa,",
+        "Zvedima zvacheniswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndichazomuona Tenzi,",
+        "Iyo mhiri kwedenga;",
+        "Tichazoonana naYe,",
+        "Gare gare kumusha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Toonana ngerufaro,",
+        "Kuona nekuziwa;",
+        "Iye Mununuri wangu,",
+        "Jesu unondidisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndichazomuona Tenzi,",
+        "Iyo mhiri kwedenga;",
+        "Tichazoonana naYe,",
+        "Gare gare kumusha."
+      ]
+    }
+  ],
+  "revision": 1
+}

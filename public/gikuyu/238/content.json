@@ -1,0 +1,53 @@
+{
+  "index": "238",
+  "number": 238,
+  "title": "Magerio Maathira Ndiikie Wira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Magerio mathira ndĩkie wĩra, Ndakinya murĩmo kurĩa kwega,",
+        "Njikaranagie na Jesu wakwa Ngamugocaga mĩndĩ na mĩndĩ"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamugoca hĩndĩ ciothe, Hĩndĩ ciothe, hĩndĩ ciothe,",
+        "Anjĩtĩkĩra ngamuona uthiu, Ngamugocaga, mĩndĩ na mĩndĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Angĩkanyonera handu iguru, Nĩgetha ngamuona uthiu wake,",
+        "Nĩngakenera wega ucio wake, Ngamugocaga mĩndĩ na mĩndĩ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamugoca hĩndĩ ciothe, Hĩndĩ ciothe, hĩndĩ ciothe,",
+        "Anjĩtĩkĩra ngamuona uthiu, Ngamugocaga, mĩndĩ na mĩndĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Arata akwa arĩa twatiganire Ngamona kuo makenete muno,",
+        "Na ndona Mwathani agĩtheka, Ngamugocaga mĩndĩ na mĩndĩ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamugoca hĩndĩ ciothe, Hĩndĩ ciothe, hĩndĩ ciothe,",
+        "Anjĩtĩkĩra ngamuona uthiu, Ngamugocaga, mĩndĩ na mĩndĩ."
+      ]
+    }
+  ],
+  "revision": 1
+}

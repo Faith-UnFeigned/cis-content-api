@@ -1,0 +1,49 @@
+{
+  "index": "186",
+  "number": 186,
+  "title": "Hace años escuché",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hace años escuché que Jesús volverá;",
+        "con gozo acepté esta verdad.",
+        "La esperanza firme está, pues ahora",
+        "bien yo sé",
+        "que mi Cristo muy pronto volverá."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Todo proclama con poder,",
+        "y las señales anuncian ya el fin.",
+        "Atención: la vista levantad,",
+        "la redención muy cerca ya está."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Odio y guerras por doquier; violencia",
+        "y maldad.",
+        "No dudes, vendrá el buen Señor.",
+        "Su promesa cumplirá, por sus hijos",
+        "volverá;",
+        "sí, confiad, pronto nuestro Rey vendrá."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Todo proclama con poder,",
+        "y las señales anuncian ya el fin.",
+        "Atención: la vista levantad,",
+        "la redención muy cerca ya está."
+      ]
+    }
+  ],
+  "revision": 1
+}

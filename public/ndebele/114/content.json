@@ -1,0 +1,67 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Vulelwe Mina Isango",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Isango ngenxa yam’li mi Ngi savulelwe nami;",
+        "Ku bonakala isisa Nothando loMsindisi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeka umusa ongaka! Ngi savulelwe intuba?",
+        "Mina...Mina...Ngi shiyelwe intuba?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Isango li savulelwe Bonk’ abazosindiswa.",
+        "Izicebi nezicaka Nabezizweni bonke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeka umusa ongaka! Ngi savulelwe intuba?",
+        "Mina...Mina...Ngi shiyelwe intuba?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Phambili makuqhubekwe Isango li vuliwe,Yamukel’ umusa wAkhe U fumane umqhele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeka umusa ongaka! Ngi savulelwe intuba?",
+        "Mina...Mina...Ngi shiyelwe intuba?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yebo, phesheya kwomfula Is’phambano sothulwa",
+        "Ngi thwale wona umqhele Ezulwini ngi buse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeka umusa ongaka! Ngi savulelwe intuba?",
+        "Mina...Mina...Ngi shiyelwe intuba?"
+      ]
+    }
+  ],
+  "revision": 1
+}

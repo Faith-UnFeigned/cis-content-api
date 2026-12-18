@@ -1,0 +1,83 @@
+{
+  "index": "063",
+  "number": 63,
+  "title": "Ke Fela Maling A Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke’ng se ka ntlahtsoang sebeng? Ke fela mali a Jesu,",
+        "Ke eng se ka ntloekisa? Ke fela mali a Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A! Kea ohlokoa a nketsang bosoeu,",
+        "Ha ke tsebe ho hong, Ke fela mali a Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke kae moo nka hlatsuoang? Ke fela maling a Jesu,",
+        "Ke kae moo nka ts’oareloang? Ke fela maling a Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A! Kea ohlokoa a nketsang bosoeu,",
+        "Ha ke tsebe ho hong, Ke fela mali a Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ho teng poelang—Ke fela maling a Jesu,",
+        "E seng ho lokeng ha ka—K e fela maling a Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A! Kea ohlokoa a nketsang bosoeu,",
+        "Ha ke tsebe ho hong, Ke fela mali a Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ts’epo ea ka le khotso ke fela maling a Jesu,",
+        "Ho loka hohle ha ka—Ke fela maling a Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A! Kea ohlokoa a nketsang bosoeu,",
+        "Ha ke tsebe ho hong, Ke fela mali a Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Khanya! Khanya ke bina—Ke fela maling a Jesu,",
+        "Teboho tsee ke li fang—Ke fela maling a Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A! Kea ohlokoa a nketsang bosoeu,",
+        "Ha ke tsebe ho hong, Ke fela mali a Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,42 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Mwathani mumenyagirire (NZK 50)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwathani amũmenyagĩrĩre O nginya tuonane rĩngĩ,",
+        "Mũikare kiugũ-inĩ gĩake O nginya tũkonana rĩngĩ.",
+        "O nginya tũkonana rĩngĩ, Magũrũ-inĩ ma Jesũ",
+        "O nginya tũkonana rĩngĩ, Mwathani nĩamũmenyerere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwathani amũmenyagĩrĩre, ruungu rua mathagu make;",
+        "Mũrĩage irio cia Mana, O nginya tũkonana rĩngĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwathani amũmenyagĩrĩre ũũru wathimba ta matu",
+        "Amũkumbatĩre wega, O nginya tũkonana rĩngĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwathani amũmenyagĩrĩre Bendera ya wendo wake,",
+        "ĩikare igũrũ rĩanyu, O nginya tũkonana rĩngĩ"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,60 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Tate Tikudza Kwa Inu.",
+  "title_english": "Father, We Come To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tate tikudzatu, Kwa inu, Mbuyathu,",
+        "Ngaka yolimbayo, Tipempha ’fe;",
+        "Dziko ndi la mdima Mmene mulibe ’Nu,",
+        "Mtisangalatse ’fe, Tate wathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tate tibweratu kwa Inuko,",
+        "’Mvani popempha ’fe, Tate wathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mtipulumutse ’fe Kwa mdani wathuyo,",
+        "Mutithangate ’fe Mu vutoli;",
+        "Ndife ofo’katu, Limbikitsani ’fe,",
+        "Ndi mphamvu yanuyo, Tate wathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tate tibweratu kwa Inuko,",
+        "’Mvani popempha ’fe, Tate wathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tipempha nsisizo Kuti tikhaletu",
+        "Mu njira yanuyo, Tate wathu.",
+        "Mtsitsogolere ’fe Mpaka mudzabwera,",
+        "Ndipo tidzapuma kwa inuko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tate tibweratu kwa Inuko,",
+        "’Mvani popempha ’fe, Tate wathu."
+      ]
+    }
+  ],
+  "revision": 1
+}

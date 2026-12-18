@@ -1,0 +1,68 @@
+{
+  "index": "190",
+  "number": 190,
+  "title": "Dzina la Vhudi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzhiani dzina la Yesu, ndi nwana wa matungu,",
+        "Ndi lone la u fhumudza, dzhia tshimbila nalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina li funwaho, fulufhelo la shango,",
+        "Dzina li funwaho, fulufhelo la shango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "li dzhie lini na lini, tshone tshitangu tshau,",
+        "Musi milingo i tshi da, mu vhidzelele Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina li funwaho, fulufhelo la shango,",
+        "Dzina li funwaho, fulufhelo la shango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dzina la vhudi la Yesu, li takadza muyani,",
+        "Musi ri tshi tanganedzwa, ri do imba dzingosha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina li funwaho, fulufhelo la shango,",
+        "Dzina li funwaho, fulufhelo la shango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ri tshi gwadamela Yesu, fhasi ha nayo dzawe,",
+        "Kha Murena wa marena, ro dzula misi yothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina li funwaho, fulufhelo la shango,",
+        "Dzina li funwaho, fulufhelo la shango."
+      ]
+    }
+  ],
+  "revision": 1
+}

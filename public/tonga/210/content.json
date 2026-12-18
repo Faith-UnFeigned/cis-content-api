@@ -1,0 +1,99 @@
+{
+  "index": "210",
+  "number": 210,
+  "title": "Mufutuli Ukankamanisya",
+  "title_english": "What A Wonderful Saviour",
+  "hymnal_references": "CS 204 AH 101 CH644 SDAH 335",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Klistu watu fwida tonse, Mufutuli mupati;",
+        "Waka tunununa tonse, Mufutuli mupati."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu wangu Mufutuli Mwami mubotu,",
+        "Jesu wangu Muvuni Mwami mubotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndamulumba wandisanzya, Mufutuli mupati;",
+        "Ndasalazigwa kwa Leza, Mufutuli mupati"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu wangu Mufutuli Mwami mubotu,",
+        "Jesu wangu Muvuni Mwami mubotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wandisalazya mu moyo, Mufutuli mupati;",
+        "Ndamu tambula mu moyo, Mufutuli mupati."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu wangu Mufutuli Mwami mubotu,",
+        "Jesu wangu Muvuni Mwami mubotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U enda andime lyonse, Mufutuli mupati;",
+        "Ula ndipa kusyomeka, Mufutuli mupati."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu wangu Mufutuli Mwami mubotu,",
+        "Jesu wangu Muvuni Mwami mubotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Munguzu zyakwe ndazunda, Mufutuli mupati;",
+        "Amu masunko ndakoma, Mufutuli mupati."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu wangu Mufutuli Mwami mubotu,",
+        "Jesu wangu Muvuni Mwami mubotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "E ndamupa moyo wangu, Mufutuli mupati;",
+        "Zya nyika zyonse ndasiya, Mufutuli mupati."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu wangu Mufutuli Mwami mubotu,",
+        "Jesu wangu Muvuni Mwami mubotu."
+      ]
+    }
+  ]
+}

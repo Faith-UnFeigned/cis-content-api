@@ -1,0 +1,56 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Ndiyakholwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndolula izandla, Bawo; Ndincedwa nguWe mna;",
+        "Xa wen’ uzirhoxisa kum, Awu, ndoya ngaphi na?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndikholwa kuNyana waKho, Ndinike amandla;",
+        "Ndikhulul’ ezintsweleni Ngale yure yaKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mdal’ wokholo, amehlo am Akhangela kuWe;",
+        "Ndamkelise eso sipho, Singekho ndifile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Akungendiyeki ndife, Thetha ’ze ndiphile;",
+        "Ndolinda apha ngomonde, Ndizuze uMoya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndovuyiswa yini, Nkosi, Xa ungekho wena?",
+        "Thetha izwi lempiliso, Ndize ndixolelwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "NdiyaKholwa kaloku nje, ’Yesu wandifela;",
+        "Wandiphalazel’ igazi, Ndakhululw’ esonwen’"
+      ]
+    }
+  ],
+  "revision": 1
+}

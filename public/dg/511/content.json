@@ -1,0 +1,65 @@
+{
+  "index": "511",
+  "number": 511,
+  "title": "Debout, resplendis",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Debout, resplendis, car voici ta lumière",
+        "Et sur toi la gloire du Seigneur !",
+        "Lève les yeux et regarde au loin,",
+        "Que ton cœur tressaille d'allégresse !",
+        "Voici tes fils qui reviennent à toi,",
+        "Et tes filles portées sur la hanche."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jérusalem, Jérusalem, quitte ta robe de tristesse !",
+        "Jérusalem, Jérusalem, chante et danse pour ton Dieu !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Toutes les nations marcheront vers ta lumière,",
+        "Et les rois à ta clarté naissante.",
+        "Des multitudes de chameaux te couvriront,",
+        "Tous les troupeaux de Quédar et d'Epha,",
+        "Venant de Saba, ils porteront l'or et l'encens,",
+        "Publiant du Seigneur la louange."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jérusalem, Jérusalem, quitte ta robe de tristesse !",
+        "Jérusalem, Jérusalem, chante et danse pour ton Dieu !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Les fils d'étrangers rebâtiront tes remparts,",
+        "Et leurs princes franchiront tes portes.",
+        "La gloire du Liban viendra sur toi,",
+        "On t'appellera ville du Seigneur.",
+        "Les jours de ton deuil seront bientôt tous accomplis,",
+        "Le salut sera dans tes murailles."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jérusalem, Jérusalem, quitte ta robe de tristesse !",
+        "Jérusalem, Jérusalem, chante et danse pour ton Dieu !"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,59 @@
+{
+  "index": "288",
+  "number": 288,
+  "title": "Vho disa Mpho Ha Yesu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vho disa mpho tsini na nayo dza Yesu,",
+        "U funa ha Mutshidzi hu na phathutshedzo,",
+        "Mulalo na maipfi avhudi zwo thusa,",
+        "U tshi vhala zwothe u wana zwo di naka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wo nekedza Yesu naa, zwifhiwa zwavhudi?",
+        "Wo nekedza mbilu naa, wa isa khae naa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ho vha hu na mueni we a thetshelesa,",
+        "Hu lavheleswa dzothe mpho dze dza bviswa,",
+        "Musadzi uyo o bvisa nga mbilu yothe,",
+        "A da a ima a si na na tshe a fara."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wo nekedza Yesu naa, zwifhiwa zwavhudi?",
+        "Wo nekedza mbilu naa, wa isa khae naa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A lila nga vhutungu: ’Khotsi wa tshilidzi,",
+        "tanganedza muvhili wanga na mbilu-vho.’",
+        "Yesu ene a mu fhindula ari: ’Mpho",
+        "Ndi khulwane vhukuma u fhira dza vhothe’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wo nekedza Yesu naa, zwifhiwa zwavhudi?",
+        "Wo nekedza mbilu naa, wa isa khae naa?"
+      ]
+    }
+  ],
+  "revision": 1
+}

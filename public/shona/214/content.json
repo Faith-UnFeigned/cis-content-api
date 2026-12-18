@@ -1,0 +1,84 @@
+{
+  "index": "214",
+  "number": 214,
+  "title": "Jesu Ane Hanya Here",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu anehanya here",
+        "Mwoyo wangu woda rwiyo",
+        "Apo ndakuremerwa ndasuwa",
+        "Nenzira yokunetesa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunde, ane hanya neni,",
+        "Anzwa urombo hwangu",
+        "Apo misi yareba usiku hworebesa",
+        "Tenzi aneni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu ane hanya here",
+        "Apo nzira ine dima?",
+        "Apo zuva radoka, hwa’siku",
+        "Anozova petyo here"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunde, ane hanya neni,",
+        "Anzwa urombo hwangu",
+        "Apo misi yareba usiku hworebesa",
+        "Tenzi aneni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu ane hanya ndotadza",
+        "Kumirira zviyedzo?",
+        "Handina zororo mudambudzo",
+        "Kana ndichichema seyi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunde, ane hanya neni,",
+        "Anzwa urombo hwangu",
+        "Apo misi yareba usiku hworebesa",
+        "Tenzi aneni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu ane hanya apondoti",
+        "Vadiwa sarayi?",
+        "Mwoyo worwadza nekutsemuka",
+        "Ichi chiro here kwa’ri"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunde, ane hanya neni,",
+        "Anzwa urombo hwangu",
+        "Apo misi yareba usiku hworebesa",
+        "Tenzi aneni"
+      ]
+    }
+  ],
+  "revision": 1
+}

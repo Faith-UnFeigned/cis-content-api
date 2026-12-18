@@ -1,0 +1,68 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Ingoma Yami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu Msindisi wami U yingoma yami",
+        "U nguMsindisu wami Osizini lwami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Msindisi wami, ngohlabela ngawe",
+        "Asikho isihlolo, Esifana nawe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nguwe ithemba lami Yonk’ imnyaka yami",
+        "Nakuwo amathunzi U yingoma yam’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Msindisi wami, ngohlabela ngawe",
+        "Asikho isihlolo, Esifana nawe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu ‘liThemba lami Ungu Mholi wami",
+        "Uyisithandwa sami Lapha emhlabeni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Msindisi wami, ngohlabela ngawe",
+        "Asikho isihlolo, Esifana nawe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U nge yam’ injabulo Ezweni lesono",
+        "Ngothaba ngawe njalo Ezulwini lakho"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Msindisi wami, ngohlabela ngawe",
+        "Asikho isihlolo, Esifana nawe"
+      ]
+    }
+  ],
+  "revision": 1
+}

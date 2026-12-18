@@ -1,0 +1,84 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "Tinomira Senyi Mukutongwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Apo Jesu anounganidza",
+        "Vanhu vese pamberi pake",
+        "Tinomira senyi mukutongwa",
+        "Pamusi werumuko rwake?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Achaunganidzira mapfunde",
+        "Asi anopisa hundiwo",
+        "Tinomira senyi murutongo",
+        "Rwemusi mukuru uyo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinonzwa here inzwi raJesu",
+        "Muranda wakanaka iwe",
+        "Zvimwe tinodedera nekutya",
+        "Tinobviswa pahope yake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Achaunganidzira mapfunde",
+        "Asi anopisa hundiwo",
+        "Tinomira senyi murutongo",
+        "Rwemusi mukuru uyo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndizvo ngatirindire nemwenje",
+        "Iri kupenya zvakanaka",
+        "Kuti apo mukwambo auya",
+        "Tagadzirira kundopinda"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Achaunganidzira mapfunde",
+        "Asi anopisa hundiwo",
+        "Tinomira senyi murutongo",
+        "Rwemusi mukuru uyo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Moyo yedu irikunangisa",
+        "Apo Jesu ari kudenga",
+        "Tinombomirira nekutiwa",
+        "Dakara rwendo’ru rwapera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Achaunganidzira mapfunde",
+        "Asi anopisa hundiwo",
+        "Tinomira senyi murutongo",
+        "Rwemusi mukuru uyo?"
+      ]
+    }
+  ],
+  "revision": 1
+}

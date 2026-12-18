@@ -1,0 +1,85 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Mphe Bebele",
+  "title_english": "Give Me The Bible",
+  "hymnal_references": "AH 164 CH 655",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mphe Bebele sedi la bophelo",
+        "Go kgothatša motimedi tseleng",
+        "Ga go sefefo se se ka lefihlang",
+        "Go bane Jes 'o tlilo boloka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe Bebele ntšu le lekgethwa",
+        "Sedi la gago le tlo ntlhatla",
+        "Ke ditshepišo molao le lerato",
+        "Go be go tle tšatši le sa feleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mphe Bebele pelo e nyamile",
+        "Sebe mahloko di ntlatša poifo",
+        "Mphe mafoko ao a tšwang go Jeso",
+        "Emiša 'bone M'phološi a tle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe Bebele ntšu le lekgethwa",
+        "Sedi la gago le tlo ntlhatla",
+        "Ke ditshepišo molao le lerato",
+        "Go be go tle tšatši le sa feleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mphe Bebele e nkgantšhetše tsela",
+        "Nthute kotsi tša lefase leno",
+        "Bone la poloko le tuke kudu",
+        "Le boneše tsela ya khutšo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe Bebele ntšu le lekgethwa",
+        "Sedi la gago le tlo ntlhatla",
+        "Ke ditshepišo molao le lerato",
+        "Go be go tle tšatši le sa feleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mphe Bebele 'bone le sa feleng",
+        "Le emiše 'bitleng leo le butšweng",
+        "Mpontšhe lesedi la go tšwa Godimo",
+        "Mpontšhe kgalalelo ya Jordane"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe Bebele ntšu le lekgethwa",
+        "Sedi la gago le tlo ntlhatla",
+        "Ke ditshepišo molao le lerato",
+        "Go be go tle tšatši le sa feleng"
+      ]
+    }
+  ]
+}

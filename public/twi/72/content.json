@@ -1,0 +1,39 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "A Nadwo Nsoromma Bɔfo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Anadwo nsoromma Bɔfo,",
+        "Wo a Woyɛ adasa Hann,",
+        "Kristo, yɛn nyinaa Agyenkwa,",
+        "Yɛsrɛ W', yɛfrɛ Wo a, tie yɛn."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu, Wo din kɛse no na",
+        "Nɔkotodwe nyinaa koto;",
+        "Soro nneɛma nyinaa wɔ Wo,",
+        "Fam nneɛma nso yɛ Wo de, 'W'ra."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Agya Nyame, ɔba Nyame,",
+        "Honhom Nyame, Baasak'ro no,",
+        "'Nidi, ne tumi ne 'nuonyam",
+        "Nka Mo mmeresaten nyinaa.",
+        "Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

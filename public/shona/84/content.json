@@ -1,0 +1,48 @@
+{
+  "index": "084",
+  "number": 84,
+  "title": "Tendanyi Mwari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tendanyi Mwari Jehova,",
+        "Imwi pasi nekudenga,",
+        "Kudza Baba neM’rumbwana,",
+        "NeMudzimu Unoyera. Amen"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tiri vana vaMambo, vaMambo, vaMambo,",
+        "Tiri vana vaMambo, toimba parwendo,",
+        "Jesu Mutungamiri, isu hatichazotyi,",
+        "Titerere kwa ari, toimba parwendo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tinoenda kumusha, kumusha, kumusha,",
+        "Tinoenda kumusha, toimba parwendo,",
+        "Tinoenda kumusha, apo kusina dima,",
+        "Jesu ari kupenya, toimba parwendo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngerufaro toenda, toenda, toenda,",
+        "Ngerufaro toenda, toimba parwendo,",
+        "Hatiregi kuimba, moyo iri kushinga,",
+        "Dakara tinosvika, toimba parwendo"
+      ]
+    }
+  ],
+  "revision": 1
+}

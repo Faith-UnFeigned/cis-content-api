@@ -1,0 +1,34 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Ngai Witu Ni Ta Ruaro (NZK 20)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngai witũ nĩ ta rũaro, na irathĩro kwagĩa thĩna,",
+        "ũngĩhitha thĩinĩ wake, Ndũrĩ hingo ũgatorio.",
+        "Nĩ rũaro rũa gũtũhonokia, kĩĩruru handũ ha kwĩyũa",
+        "Atũtongoria rũgendo-inĩ, nĩtũrĩtooragia ũũru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩ kĩĩruru kwĩ mũthenya, na gwatuka nĩ rũgiri,",
+        "Ndũrĩ ũũru ũgetigĩra, wĩhithĩte thĩinĩ wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kĩguũ kĩnene kĩa ũũru, kĩahota kũrigicĩria,",
+        "No twehitha thĩini wake, Gũtirĩ ũũru tũkona"
+      ]
+    }
+  ],
+  "revision": 1
+}

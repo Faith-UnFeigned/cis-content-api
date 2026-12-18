@@ -1,0 +1,84 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Mundifukatire Ine",
+  "title_english": "Hover O'er Me Holy Spirit",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mundifukatire ine,",
+        "Imwe Mzimu Mutuwa,",
+        "Mundisukiske mu mtima,",
+        "inya mwize mha'uno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaninge, zaninge,",
+        "Imwe Mzimu Mutuwa,",
+        "Mundisukiske mu mtima",
+        "ndiie winu ndipera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ine ndirije mahara",
+        "zani mkhalenge nane,",
+        "Nadi nkhusowelwa imwe,",
+        "zani mzure mwa ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaninge, zaninge,",
+        "Imwe Mzimu Mutuwa,",
+        "Mundisukiske mu mtima",
+        "ndiie winu ndipera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndirije nkhongono,",
+        "sono nkhujikama kwa imwe;",
+        "Imwe Mzimu Mtuwa",
+        "m'ndizuzge na kutemwa kwinu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaninge, zaninge,",
+        "Imwe Mzimu Mutuwa,",
+        "Mundisukiske mu mtima",
+        "ndiie winu ndipera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Munditumbike a Mzimu,",
+        "sukani mtima wane,",
+        "Ndimwe msanguluski wane,",
+        "zaninge mkhale nane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaninge, zaninge,",
+        "Imwe Mzimu Mutuwa,",
+        "Mundisukiske mu mtima",
+        "ndiie winu ndipera."
+      ]
+    }
+  ]
+}

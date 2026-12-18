@@ -1,0 +1,61 @@
+{
+  "index": "426",
+  "number": 426,
+  "title": "Tengo paz",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si paz como un río inunda mi ser,",
+        "o pruebas azotan mi fe;",
+        "no importa mi suerte, seguro estaré,",
+        "pues mi alma está en paz con mi Dios."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tengo paz con mi Dios;",
+        "tengo paz, tengo paz con mi Dios."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mi mal ha ocultado su rostro de mí;",
+        "mas Cristo clavolo en la cruz;",
+        "perdón alcancé, su amor me salvó.",
+        "¡Gloria a Dios, hoy mi alma está en",
+        "paz!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tengo paz con mi Dios;",
+        "tengo paz, tengo paz con mi Dios."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Señor, apresura el día final;",
+        "las nubes partirse veré.",
+        "Vendrá el Señor, la trompeta oiré.",
+        "¡Gloria a Dios, hoy mi alma está en",
+        "paz!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tengo paz con mi Dios;",
+        "tengo paz, tengo paz con mi Dios."
+      ]
+    }
+  ],
+  "revision": 1
+}

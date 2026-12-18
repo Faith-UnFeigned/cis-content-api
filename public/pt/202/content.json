@@ -1,0 +1,64 @@
+{
+  "index": "202",
+  "number": 202,
+  "title": "Eis uma Fonte",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eis que uma fonte aberta está:",
+        "O sangue de Jesus.",
+        "Quem nela se lavar, à cruz,",
+        "Sem manchas ficará.",
+        "Sem manchas ficará,",
+        "Sem manchas ficará;",
+        "Quem nela se lavar, à cruz,",
+        "Sem manchas ficará."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O sangue do Cordeiro tem",
+        "Poder pra libertar",
+        "O pecador que a Cristo vem,",
+        "Ao Salvador sem-par.",
+        "Ao Salvador sem-par,",
+        "Ao Salvador sem-par;",
+        "O pecador que a Cristo vem,",
+        "Ao Salvador sem-par."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Desde que aceitei a salvação,",
+        "Por Cristo, meu Senhor,",
+        "Tem sido a excelsa redenção",
+        "Meu tema e meu vigor.",
+        "Meu tema e meu vigor,",
+        "Meu tema e meu vigor;",
+        "Tem sido a excelsa redenção",
+        "Meu tema e meu vigor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "E quando à eterna glória eu for,",
+        "Melhor eu cantarei;",
+        "A Cristo, Rei e Salvador,",
+        "Pra sempre exaltarei.",
+        "Pra sempre exaltarei,",
+        "Pra sempre exaltarei;",
+        "A Cristo, Rei e Salvador",
+        "Pra sempre exaltarei."
+      ]
+    }
+  ],
+  "revision": 1
+}

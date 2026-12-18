@@ -1,0 +1,56 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Se Inehele Molekong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Se inehele Molekong, ne’lo ke sebe,",
+        "Ho fenya ho thusa ho hapa e mong. U loane ka senna,",
+        "Hlola bokoala. U shebe ho Jesu, O tla u fetisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kopa thuso ho ’Moloki, Mats’eliso, le matla;",
+        "O rata ho u thusa, O tla fetisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U nyatsa bokhopo le lihlapa, u tlotle Molimo,",
+        "U se mo nyatse, Lula bots’epehing,",
+        "Bopelo-nolong, u shebe ho Jesu, O tla u fetisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kopa thuso ho ’Moloki, Mats’eliso, le matla;",
+        "O rata ho u thusa, O tla fetisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Molimo nea’ hlolang moqhaka, Re hlola tumelong,",
+        "Leha re ka oa, ’Moloki oa rona, O tla re tsosa,",
+        "U shebe ho Jesu, O tla u fetisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kopa thuso ho ’Moloki, Mats’eliso, le matla;",
+        "O rata ho u thusa, O tla fetisa."
+      ]
+    }
+  ],
+  "revision": 1
+}

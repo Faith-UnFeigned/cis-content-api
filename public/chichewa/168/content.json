@@ -1,0 +1,49 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "Yehova Ndi M’busa Wanga",
+  "title_english": "The Lord Is My Shephered",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yehova ndi Mbusa, Sin’dzasowai,",
+        "Ndigona ku busa La msipu Wake",
+        "Anditsogolera Ku madzi ake,",
+        "Anditsitsimutsa Ndi mphamvu Yake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anditsogolera M’mabande mwake,",
+        "Chifukwa cha dzina Lokondedwalo.",
+        "Ngakhale ndiyenda Pafupi imfa,",
+        "Ha! sindidzaopa Zoipa zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chibonga ndi ndodo Za Mbusa wanga",
+        "Zindisangalatsa Masiku onse.",
+        "Mundiyalikira Pa maso panga,",
+        "Mkuona kwa mdani Chakudya changa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mudzoza mafuta Pa mutu panga,",
+        "Mwadzaza chifundo Mu chikho changa,",
+        "Udzanditsatira Ukoma wanu,",
+        "Ndidzakhala nanu Masiku onse."
+      ]
+    }
+  ],
+  "revision": 1
+}

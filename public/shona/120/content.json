@@ -1,0 +1,53 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Ndinodayira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Baba ndouya kwamuri; Hakuna umwezwe!",
+        "Kuti mandisiya ndeda; O ndinoendepi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndodaira iye zvino, Jesu wandifira,",
+        "Ropa Rake raparara, kuchenesa ini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwana wenyu ndom’daira, ndinzwe simba renyu,",
+        "Zvidiso zvangu zvazadzwa, mune ino nguva."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndodaira iye zvino, Jesu wandifira,",
+        "Ropa Rake raparara, kuchenesa ini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muvambi verudairo, Ndotarisa imwi,",
+        "Ndogashira chipo chenyu; Ndiponeswe nacho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndodaira iye zvino, Jesu wandifira,",
+        "Ropa Rake raparara, kuchenesa ini."
+      ]
+    }
+  ],
+  "revision": 1
+}

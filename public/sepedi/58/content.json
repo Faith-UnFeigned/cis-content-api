@@ -1,0 +1,57 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "Bohle Tumišang Matla",
+  "title_english": "All Hail The Power",
+  "hymnal_references": "AH 126 CH 156",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tumišang maatla",
+        "'Jeso Mangeloi a iname",
+        "Tlišang mphapahlog",
+        "'a bogoši le rwešeng Morena",
+        "Tlišang mphapahlog",
+        "'a bogoši le rwešeng Morena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lena ba le kgethilwego",
+        "le le mašalela",
+        "Mo hlompheng ya le phološang",
+        "le rwešeng Morena",
+        "Mo hlompheng ya le pholosang",
+        "le rwešeng Morena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Di tšo tšohle le ditšhaba",
+        "mo lefaseng lekhwi",
+        "Bohle a ba mo hlomphe",
+        "ba rwešeng Morena",
+        "Bohle a ba mo hlomphe",
+        "ba rwešeng Morena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "E ke rena le bakgethwa",
+        "re ka inama",
+        "Re opele go safeleng",
+        "re rweše Morena",
+        "Re opele go safeleng",
+        "re rweseng Morena"
+      ]
+    }
+  ]
+}

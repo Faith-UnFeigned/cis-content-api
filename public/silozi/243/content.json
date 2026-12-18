@@ -1,0 +1,68 @@
+{
+  "index": "243",
+  "number": 243,
+  "title": "Mwa Mali Kuna Ni Maata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wa lakaza ku takulwa libi? Ee, kuna ni maata mwa mali;",
+        "Wa lakaza ku tula bukopo? Ku na ni maata mwa mali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku na ni maata a makaza, mwa mali a Jesu,",
+        "Ku na ni maata a makaza, Ee, mwa mali a Ngunyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wa lakaza ku tula bukopo ? Ee, kuna ni maata mwa mali;",
+        "U tahe u to tapa mwa ten', Ku na ni maata mwa mali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku na ni maata a makaza, mwa mali a Jesu,",
+        "Ku na ni maata a makaza, Ee, mwa mali a Ngunyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U lakaza ku ba ya kenile? Ee, ku na ni maata mwa mali;",
+        "Masila a sibi a tapiswa, Kuna ni maata mwa mali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku na ni maata a makaza, mwa mali a Jesu,",
+        "Ku na ni maata a makaza, Ee, mwa mali a Ngunyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U bata ku sebeleza Jesu? Ee, kuna ni maata mwa mali;",
+        "U lakaza ku tumisa Jesu? Kuna ni maata mwa mali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku na ni maata a makaza, mwa mali a Jesu,",
+        "Ku na ni maata a makaza, Ee, mwa mali a Ngunyana."
+      ]
+    }
+  ],
+  "revision": 1
+}

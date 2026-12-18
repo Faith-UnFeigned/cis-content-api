@@ -1,0 +1,40 @@
+{
+  "index": "176",
+  "number": 176,
+  "title": "Themba Elinoyolo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Likho elithemba, Elinexabiso",
+        "Kunazo zonk’ ezimpoxo Zithandwa lilizwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kukho inkwenkwezi Esikhanyisela",
+        "Isasaza lonk’ uxolo Ngaphezu kwengcwaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kukh’ ilizwi lihle Liphakamisayo,",
+        "Ligxoth’ uthingazo lithi, \"U-Thix’ uluthando.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Liphum’ e-Kalvari, Likhwaz’ uxolelo;",
+        "Lenkwenkwezi sityhilelo, Ithemba lezulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

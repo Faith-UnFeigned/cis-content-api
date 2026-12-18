@@ -1,0 +1,53 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Mbaara Ni Njihu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbaara nĩ njĩhu Thũ ĩĩ hamkuhĩ, Nĩtũrũĩrĩre Jesũ.",
+        "Oyai mathaita Na mũũmĩrĩrie, Muuge atĩ Nĩkwandĩkĩtwo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Arahũka ũtarĩ na guoya O kahora mwaranagĩrie,",
+        "Menereria wĩra wa shaitani, Kristo nĩwe mũnene witũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩtũthiĩ mbere tũtekũmaka tondũ nĩithui tũkũhota",
+        "Itimũ na ngo nĩ ũhoro wa ma naguo ndũrĩ hingo ukahotwo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Arahũka ũtarĩ na guoya O kahora mwaranagĩrie,",
+        "Menereria wĩra wa shaitani, Kristo nĩwe mũnene witũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwathani mwega tũthikĩrĩrie tũteithie tondũ wĩ mwega,",
+        "Mbaara yathira ũtwamũkĩre ũtũhe mũndũ thũmbĩ yake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Arahũka ũtarĩ na guoya O kahora mwaranagĩrie,",
+        "Menereria wĩra wa shaitani, Kristo nĩwe mũnene witũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "210",
+  "number": 210,
+  "title": "Aye Nobe Buna Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aye nobe buna Yeso Omochenu pi?",
+        "Notare n'Ere nchera enyerere?",
+        "Aye nomoe chigurube chiao chionsi?",
+        "Ancha agotang'ane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chinguru chiaye nchibe as'ore,",
+        "Amanyinga aye nagosibie;",
+        "Obwanchani Bwaye nobonyore,",
+        "Ng'a mbuya, bwanche akorae bo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nabwanche agosibore omotunyane?",
+        "Nomanyete omoremb' okonyora?",
+        "Nabwanche agokony' erio tocha gosira?",
+        "Ancha agotang'ane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chinguru chiaye nchibe as'ore,",
+        "Amanyinga aye nagosibie;",
+        "Obwanchani Bwaye nobonyore,",
+        "Ng'a mbuya, bwanche akorae bo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nonyore obomenyo as' obonda Bwaye?",
+        "Nabwanche komanya chinguru Chiaye?",
+        "Botambe nokor' emeremo ne chinguru?",
+        "Ancha agotang'ane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chinguru chiaye nchibe as'ore,",
+        "Amanyinga aye nagosibie;",
+        "Obwanchani Bwaye nobonyore,",
+        "Ng'a mbuya, bwanche akorae bo."
+      ]
+    }
+  ],
+  "revision": 2
+}

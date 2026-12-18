@@ -1,0 +1,85 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Morena Swika La Rena",
+  "title_english": "The Lord's Our Rock",
+  "hymnal_references": "AH 211 CS 505",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena 'swika la rena",
+        "Ke sebo sa botshabelo",
+        "Seširo le morithi",
+        "Ke sebo sa botshabelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leswika………..Le nang le maatla",
+        "Morithi …..ge go fiša",
+        "Ketapele………..Ya rena",
+        "Ke sebo sa botshabelo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Seširo le sephemelo",
+        "Ke sebo sa botshabelo",
+        "Ga re tshoge gare tshabe",
+        "Ke sebo sa botshabelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leswika………..Le nang le maatla",
+        "Morithi …..ge go fiša",
+        "Ketapele………..Ya rena",
+        "Ke sebo sa botshabelo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dikgogola le ge ditla",
+        "Ke sebo sa botshabelo",
+        "Re humana hlokomelo",
+        "Go sebo sa botshabelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leswika………..Le nang le maatla",
+        "Morithi …..ge go fiša",
+        "Ketapele………..Ya rena",
+        "Ke sebo sa botshabelo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Leswika la botshabelo",
+        "Ke sebo sa botshabelo",
+        "Dula kgauswi hle mothusi",
+        "O sebo sa botshabelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leswika………..Le nang le maatla",
+        "Morithi …..ge go fiša",
+        "Ketapele………..Ya rena",
+        "Ke sebo sa botshabelo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "index": "159",
+  "number": 159,
+  "title": "Yo espero la mañana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yo espero la mañana",
+        "del gran día sin igual,",
+        "del cual dicha eterna",
+        "emana",
+        "y deleite perennal."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esperando, esperando",
+        "otra vida sin dolor",
+        "y la grata bienvenida",
+        "de Jesús, mi amante",
+        "Salvador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yo espero la victoria,",
+        "de la muerte al fin triunfar,",
+        "recibir la eterna gloria",
+        "y mis sienes coronar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esperando, esperando",
+        "otra vida sin dolor",
+        "y la grata bienvenida",
+        "de Jesús, mi amante",
+        "Salvador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yo espero ir al cielo,",
+        "donde reina eterno amor;",
+        "peregrino soy y anhelo",
+        "las moradas del Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esperando, esperando",
+        "otra vida sin dolor",
+        "y la grata bienvenida",
+        "de Jesús, mi amante",
+        "Salvador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pronto espero unir mi canto",
+        "al triunfante y celestial,",
+        "y cambiar mi amargo llanto",
+        "por el himno angelical."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esperando, esperando",
+        "otra vida sin dolor",
+        "y la grata bienvenida",
+        "de Jesús, mi amante",
+        "Salvador."
+      ]
+    }
+  ],
+  "revision": 1
+}

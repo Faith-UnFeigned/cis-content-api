@@ -1,0 +1,48 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Ewe Roho wa Mbinguni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ewe Roho wa mbinguni, maombi sikia!",
+        "Makao yako yafanye, mioyoni mwetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kama nuru tupenyeze, giza uondoe,",
+        "Siri yako tuione, na amani yako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kama moto tusafishe, choma dhambi yetu,",
+        "Roho zetu ziwe zote, hekalu la Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kama umande na uje, utuburudishe,",
+        "Moyo mkavu utakuwa, ni wenye baraka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kama upepo Ee Roho, katika pentekoste",
+        "Ukombozi utangaze, kwa kila taifa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,69 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Wasamba Mu Bulowa",
+  "title_english": "Have You Been To Jesus!",
+  "hymnal_references": "CS 88",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wakali kuli Jesu kusanzyigwa? Wasamba mu bulowa bwakwe",
+        "Hena ula syoma mu nguzu zyakwe, Wa samba mu bulowa bwakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasamba bulowa, Mbwa katila mwana mbelele?",
+        "Hena Minjila yako yatuba bu wasamba mu bulowa bwakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hena ula enda a Mufutuli? Hena wasamba mu bulowa?",
+        "Hena wasamba mu cingano cakwe? Wasamba mu bulowa bwakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasamba bulowa, Mbwa katila mwana mbelele?",
+        "Hena Minjila yako yatuba bu wasamba mu bulowa bwakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na bwinga abola kulaba buti? Muya kuli bambila sena?",
+        "Mula lyokezya sena mu ciingano? Wasamba mu bulowa bwakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasamba bulowa, Mbwa katila mwana mbelele?",
+        "Hena Minjila yako yatuba bu wasamba mu bulowa bwakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kosowa zikobela zila tombe Usambe mubulowa bwakwe",
+        "Mpolili itinti ku babi abo Basamba mu bulowa bwakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasamba bulowa, Mbwa katila mwana mbelele?",
+        "Hena Minjila yako yatuba bu wasamba mu bulowa bwakwe."
+      ]
+    }
+  ]
+}

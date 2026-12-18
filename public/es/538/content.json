@@ -1,0 +1,50 @@
+{
+  "index": "538",
+  "number": 538,
+  "title": "Hoy es día de reposo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hoy es día de reposo,",
+        "día santo de solaz;",
+        "es el día venturoso",
+        "que nos trae dulce paz.",
+        "Es el día señalado",
+        "con el sello del amor;",
+        "nuestro Dios lo ha designado:",
+        "es el día del Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hoy cantamos de alegría",
+        "al Autor del santo don,",
+        "que nos da el festivo día",
+        "y se goza en el perdón.",
+        "Aceptemos, pues, con gusto",
+        "el descanso semanal,",
+        "esperando el día augusto",
+        "del reposo celestial."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Los que a ti nos acercamos",
+        "por Jesús, Dios de verdad,",
+        "hoy alegres proclamamos",
+        "tu justicia y tu bondad.",
+        "En los fastos de la historia",
+        "siempre se celebrará",
+        "este día, y su memoria",
+        "por los siglos durará."
+      ]
+    }
+  ],
+  "revision": 1
+}

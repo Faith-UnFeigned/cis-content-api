@@ -1,0 +1,53 @@
+{
+  "index": "292",
+  "number": 292,
+  "title": "NdingokaYesu Ngokupheleleyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinezandlana zokusebenza; Ndinezwana lokubonga,",
+        "’Ndletyana zokuphulaphula, Nelizwana lokuvuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siza kuwe, Nkosi, Singabantwan’ abancinci;",
+        "Siza kuwe, Nkosi, Sifunde ngaWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinenyawana zokuhamba Ndiye phezulu ezulwini;",
+        "’Mehlwana okufund’ iBhaibhile Ndixele ngolo thando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siza kuwe, Nkosi, Singabantwan’ abancinci;",
+        "Siza kuwe, Nkosi, Sifunde ngaWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le ntliziywana ndipha ngayo, Nalo mphefumlo ngokaYesu;",
+        "Obu bomi bam bonke bobakhe, Ndizinikela kuye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siza kuwe, Nkosi, Singabantwan’ abancinci;",
+        "Siza kuwe, Nkosi, Sifunde ngaWe."
+      ]
+    }
+  ],
+  "revision": 1
+}

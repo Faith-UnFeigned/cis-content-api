@@ -1,0 +1,44 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Tenzi Tipatsanisenyi Ne Chikomborero Chenyu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi tipatsanisenyi",
+        "Nechikomborero zve",
+        "Tipe rufaro nefaro",
+        "Tikurire netsitsi",
+        "Otipenyi masimbawo",
+        "Tichafamba mugwenga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tomutenda nekukudza",
+        "Neinzwi revhangeri",
+        "Michero yeinzwi renyu",
+        "Izadze mwoyo yedu",
+        "Tivimbike nguva dzese",
+        "Tiwanikwe muidi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Achakavanda mazuva",
+        "Ngati ape kwa Muri",
+        "Ngatishinge misi yese",
+        "Titize tisanete",
+        "Kudakare tigoona",
+        "Mbiri yenyu kudenga"
+      ]
+    }
+  ],
+  "revision": 1
+}

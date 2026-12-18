@@ -1,0 +1,59 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Ida Yesu U Ri Fhatutshedze",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Iwe wo ri, ’Hune vhakhethwa",
+        "Vha do kuvhangana, nga dzina langa,",
+        "Ndi do vha henefho, nda fhatutshedza.’",
+        "Ida u ri tanzwe, u fhatutshedze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ’da u ri fhatutshedze rothe;",
+        "U ri fhatutshedze, I vha tsini-ha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu wo vha hone kale na kale;",
+        "Ri a di U funa, nga misi yothe,",
+        "Ida-ha Mutshidzi, a re Mukhethwa,",
+        "Ri pfe ri a lila nga thabelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ’da u ri fhatutshedze rothe;",
+        "U ri fhatutshedze, I vha tsini-ha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri imbela Iwe, thendo dzavhudi;",
+        "Ida thabeloni, ri fhatutshedze,",
+        "U ri vhonetshele ndilani yau,",
+        "Khwathisa lutendo, na fulufhelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ’da u ri fhatutshedze rothe;",
+        "U ri fhatutshedze, I vha tsini-ha."
+      ]
+    }
+  ],
+  "revision": 1
+}

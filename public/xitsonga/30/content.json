@@ -1,0 +1,69 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Dyambu Ri Le Ku Pelen",
+  "title_english": "Day Is Dying In The West",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dyambu Ri Le Ku Peleni, Munyama Se Wa Fika;",
+        "Yima U Ya Khongela, Tinyeleti Ta Huma, Empfhukeni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Yo Kwetsima, Ya MAvandla,",
+        "Ya Fumo Wa Matilo, Wa Dzuniwa, Wena Hosi Ya Hina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hosi Ya Byo Vutomi, Ya Misava Hinkwayo;",
+        "Hi Hlengelete Kaku,",
+        "Ro Rirhandzu Ra Wena, Riku Suhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Yo Kwetsima, Ya MAvandla,",
+        "Ya Fumo Wa Matilo, Wa Dzuniwa, Wena Hosi Ya Hina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loko Dyambu Ri Pela, Hi Hlayisi Rirhandzwin;",
+        "Hi Tintswalo Ni Musa, To Tintsumi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Yo Kwetsima, Ya MAvandla,",
+        "Ya Fumo Wa Matilo, Wa Dzuniwa, Wena Hosi Ya Hina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Loko Dyambu Ri Hundza, Na Kona Munyameni; We Hosi Ya Tintsumi,",
+        "Ra Makumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Yo Kwetsima, Ya MAvandla,",
+        "Ya Fumo Wa Matilo, Wa Dzuniwa, Wena Hosi Ya Hina."
+      ]
+    }
+  ]
+}

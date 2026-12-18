@@ -1,0 +1,76 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Pa Nyengo Ya Lurombo",
+  "title_english": "Blessed Hour Of Prayer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pa nyengo ya lurombo mukusopa kwithu,",
+        "Pakongana kwa Yesu, mtaski na m'bwezi,",
+        "Para tiza kwa lyo wativikilire,",
+        "Wakuvuka pumula nkhuwenme kuromba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nadi njiweme nyengo ya rombo,",
+        "Tisange chipumuLo nkhuweme kuromba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa nyengo ya lurombo mutaski mphafupi,",
+        "Na mtima  wakutemwa  wapulikenge,",
+        "Wakuti timthulire vyakwenjezga vithu,",
+        "Wakuvuka pumula nkhuweme kuromba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nadi njiweme nyengo ya rombo,",
+        "Tisange chipumuLo nkhuweme kuromba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pa nyengo ya lurombo kwa wakuyezgeka,",
+        "Wakum'phalira mtaski vitima vyawo,",
+        "Na mtima wa lusungu wakusezga suzgo,",
+        "Isange chipumulo nkhuweme kuromba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nadi njiweme nyengo ya rombo,",
+        "Tisange chipumuLo nkhuweme kuromba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pa nyengo ya lurombo timgomezge iyo,",
+        "Vitumbiko vya Fumu tipokerenge,",
+        "Na chigomezgo chose titaye masuzgo,",
+        "chipumulo nkhuweme kuromba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nadi njiweme nyengo ya rombo,",
+        "Tisange chipumuLo nkhuweme kuromba."
+      ]
+    }
+  ]
+}

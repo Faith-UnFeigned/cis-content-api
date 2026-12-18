@@ -1,0 +1,53 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "Ndzi Letele Hosi Yesu",
+  "title_english": "Where He Lead Me I Will Go",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Letele Hosi Yesu,",
+        "Hi Wena Ntshembo Wa Mina; Hikokwalaho Ka Mina, U Vambiwile Khalvhari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hambi Vusiku, Nhlekani, Yesu U Ta Ndzi Letela; Nakulorhi Wa Ntiyiso,",
+        "Ndzi Tsundzuka Ekhalvhari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndza Swi Rhandza Swiletelo, Na Vurhangeri Bya Wena,",
+        "Nhlawuleko Wa Rirhandzu, Ri Tengisiwe Khalvhari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hambi Vusiku, Nhlekani, Yesu U Ta Ndzi Letela; Nakulorhi Wa Ntiyiso,",
+        "Ndzi Tsundzuka Ekhalvhari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Ya Mahlweni Hi Xivindzi, Ndzi Tsakile Eka Yesu;",
+        "Siku Rin’wana Nta N’wi Vona, Yesu Nakulorhi Wanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hambi Vusiku, Nhlekani, Yesu U Ta Ndzi Letela; Nakulorhi Wa Ntiyiso,",
+        "Ndzi Tsundzuka Ekhalvhari."
+      ]
+    }
+  ]
+}

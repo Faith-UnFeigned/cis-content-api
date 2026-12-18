@@ -1,0 +1,59 @@
+{
+  "index": "057",
+  "number": 57,
+  "title": "Uyo A Pfaho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uyo a pfaho kha vhidzelele, Ivangeli kha i ye lifhasini,",
+        "Hu re na vhathu nga hu vhidzelelwe, ’Uyo a pfa kha de.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyo a pfaho kha tavhanyedze,",
+        "A vhudze vhothe vha re fhano fhasi,",
+        "Mudzimu U a ni vhidza Idani,",
+        "’Uyo a pfaho kha de’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uyo a pfaho kha di-sendedze, Munango wo vulwa u do di dzhena,",
+        "Ndi nne ndila, u ralo Murena, ’Uyo a pfa kha de.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyo a pfaho kha tavhanyedze,",
+        "A vhudze vhothe vha re fhano fhasi,",
+        "Mudzimu U a ni vhidza Idani,",
+        "’Uyo a pfaho kha de’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ane a pfa kheli fulufhelo, la u tshidzwa hawe kha ili shango.",
+        "Vhutshilo khovhu u fhiwa nga khotsi, ’Uyo a pfa kha de.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyo a pfaho kha tavhanyedze,",
+        "A vhudze vhothe vha re fhano fhasi,",
+        "Mudzimu U a ni vhidza Idani,",
+        "’Uyo a pfaho kha de’."
+      ]
+    }
+  ],
+  "revision": 1
+}

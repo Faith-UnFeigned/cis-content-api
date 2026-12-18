@@ -1,0 +1,82 @@
+{
+  "index": "021",
+  "number": 21,
+  "title": "Ndeger'Umusaraba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndeger'umusaraba, Naniwe nkennye mpumye,",
+        "Singir'icyo nitaho, Rwose nshaka gukizwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami ndakwizigira, Mukiza wanjye mwiza!",
+        "Ndicuz'imbere yawe, Mwami Yes'unkiz'ubu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nakwifujije kera, Njya mbabazwa n'ibyaha.",
+        "Yes'ambwira nez'ati: Ngukiz'ibicumuro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami ndakwizigira, Mukiza wanjye mwiza!",
+        "Ndicuz'imbere yawe, Mwami Yes'unkiz'ubu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ubu ndakwihereje, Simbuzwa n'iby'iyi si.",
+        "Mb'uwawe rwose Mwami, Nguhay'ibyanjye byose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami ndakwizigira, Mukiza wanjye mwiza!",
+        "Ndicuz'imbere yawe, Mwami Yes'unkiz'ubu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndiringir'iby'uvuga, Wamviriy'amaraso.",
+        "Ubu ndicuza cyane, Mbambanywe n'Umukiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami ndakwizigira, Mukiza wanjye mwiza!",
+        "Ndicuz'imbere yawe, Mwami Yes'unkiz'ubu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nezezwa n'uko nkize, Yesu niw'unkomeza.",
+        "Nta nenge nsigaranye, Mp'itam'icyubahiro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami ndakwizigira, Mukiza wanjye mwiza!",
+        "Ndicuz'imbere yawe, Mwami Yes'unkiz'ubu!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "My Lied Sal Opwaarts Tot U Styg",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "My lied sal opwaarts tot U styg;",
+        "my hart wil U met liefde prys;",
+        "Waar is die sterfling wat kan swyg",
+        "oor die liefde van onse Jesus?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Liefde vir my, liefde vir my, liefde van onse Jesus;",
+        "Liefde vir my,liefde vir my, liefde van onse Jesus!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "My vreug bedags, en vrede snags,",
+        "my rus in storm, my steun en krag;",
+        "Die balsem wat my pyn versag,",
+        "is die liefde van onse Jesus!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Liefde vir my, liefde vir my, liefde van onse Jesus;",
+        "Liefde vir my,liefde vir my, liefde van onse Jesus!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Voor ek nog roep,dan hoor Hy al;",
+        "Hy help my op as ek mog val;",
+        "in dood en lewe staan Hy pal",
+        "O die liefde van onse Jesus!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Liefde vir my, liefde vir my, liefde van onse Jesus;",
+        "Liefde vir my,liefde vir my, liefde van onse Jesus!"
+      ]
+    }
+  ],
+  "revision": 1
+}

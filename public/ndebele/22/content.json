@@ -1,0 +1,68 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Nami Futhi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vuma, vuma ‘Nkosi yami, U be ukulunga kwam’;",
+        "Themba ma u hlale nami, U phas’ imizamo yam’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Nkosi yam’, ‘Nkosi yam’,",
+        "U phas’ imizamo yam’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ma u ngizwe, ‘Nkosi yami, U ng’enzel’ umusa nam’.",
+        "Sength’ ukuhamba kwami, U ngangiqondisa nam’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Nkosi yam’, ‘Nkosi yam’,",
+        "U ngangiqondisa nam’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sekukade ngi ng’umoni, Kade ngi ngakuboni",
+        "Kwanga ngi ngaphiw’ ubomi, Xolela lesi ‘soni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Nkosi yam’, ‘Nkosi yam’,",
+        "Xolela lesi soni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mninimandl’ osezulwini, Ngi kiph’ ezinsizini",
+        "Ngi sindise ekoneni, Ngithembel’ eNkosini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Nkosi yam’, ‘Nkosi yam’,",
+        "Ngithembel’ eNkosini"
+      ]
+    }
+  ],
+  "revision": 1
+}

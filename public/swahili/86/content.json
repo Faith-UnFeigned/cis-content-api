@@ -1,0 +1,32 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "Ukaribie Tena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ukaribie tena, ewe siku ya raha,",
+        "Roho yakusalimu, kama mwanga wa mbingu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Raha yako tulivu, yafurahisha moyo,",
+        "Yatuliza taabu, hata waisha mwendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ee siku takatifu, ya sifa na maombi,",
+        "Na kutuhekimisha, baraka yako kubwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

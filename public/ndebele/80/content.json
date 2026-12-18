@@ -1,0 +1,76 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Sebenza!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sebenzani zinceku zika Jehova,",
+        "Ma si landel’ indlela yeNkosi yethu,",
+        "Ngezwi lAkhe si yawathola amandla.",
+        "Masenze ngamandla imsebenzi yethu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sebenzan’... kuthalan’... Sebenzan’... kuthalan’...",
+        "Ni thembe...; ni linde.. Ize i buye iNkosi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sebenzani, ni phe abalanmbileyo,",
+        "Ba donselwe emthojeni wokuphila;",
+        "Indimiso yethu i kus’ is’ phambano",
+        "Si sho; \"Ukuphila okunge nantengo\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sebenzan’... kuthalan’... Sebenzan’... kuthalan’...",
+        "Ni thembe...; ni linde.. Ize i buye iNkosi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sebenzani-ke, u khona umsebenzi,",
+        "Ngokub’ umbuso wobumnyam’ u zokuwa;",
+        "Nebizo lika Jehova lokwaziwa",
+        "Ngokuthi; \"Ukuphila okunge nantengo.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sebenzan’... kuthalan’... Sebenzan’... kuthalan’...",
+        "Ni thembe...; ni linde.. Ize i buye iNkosi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sebenzani ize I fike iNkosi,",
+        "Izingelosi zi zokuz’ ukuvuma;",
+        "Si yakuhlala nabaqotho emzini;",
+        "Si cule; \"Ukuphil’ okunge nantengo.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sebenzan’... kuthalan’... Sebenzan’... kuthalan’...",
+        "Ni thembe...; ni linde.. Ize i buye iNkosi"
+      ]
+    }
+  ],
+  "revision": 1
+}

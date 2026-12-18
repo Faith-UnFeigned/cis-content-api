@@ -1,0 +1,48 @@
+{
+  "index": "186",
+  "number": 186,
+  "title": "Nkosi, Si Hlangene",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi, si hlangene,",
+        "Kuyo indlu yAkho;",
+        "Woza naWe sesi ngene",
+        "Ebusweni bAkho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inhliziyo yethu",
+        "Iyakugulela;",
+        "Nawo umphefum’lo wethu,",
+        "U yakukhalela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ukunxusa kwaAkho,",
+        "Baba, ma si kuzwe;",
+        "Nxa kuphenywa izwi lAkho",
+        "NaWe ma si kuzwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ma u si lungise",
+        "Thina bantu bAkho;",
+        "Nxa si bhubha, si buyele",
+        "Othulini lwAkho."
+      ]
+    }
+  ],
+  "revision": 1
+}

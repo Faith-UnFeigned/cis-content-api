@@ -1,0 +1,29 @@
+{
+  "index": "356",
+  "number": 356,
+  "title": "Nkomoko Y'Ibyiza Bidateka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkomoko y'ibyiza bidateka, Mana y'amahoro;",
+        "Tw'abana bawe tuje kugusingiza;",
+        "Akira kuramya kwacu, Mana yacu.",
+        "Tw'abana bawe tuje kugusingiza;",
+        "Akira kuramya kwacu, Mana yacu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dushoboze gukor'iby'ushaka Mana, Uduhire.",
+        "Tukumvire rwose, tukubahe Mana;",
+        "Naw'uduhundagazehw'imigisha yawe.",
+        "Tukumvire rwose, tukubahe Mana;",
+        "Naw'uduhundagazehw'imigisha yawe."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Comme est belle cette Terre",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Comme est belle cette Terre,",
+        "Notre coeur s’en réjouit!",
+        "Tout son charme nous rappelle",
+        "Le bonheur du Paradis,",
+        "Le bonheur du Paradis."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mais ce riche et vaste monde,",
+        "Si parfait dans sa beauté",
+        "Pour l’auguste Roi de gloire",
+        "N’est qu’un simple marchepied,",
+        "N’est qu’un simple marchepied."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le soleil et les étoiles",
+        "Se promènent dans les cieux,",
+        "Éclairant la terre entière,",
+        "Ravissant toujours nos yeux,",
+        "Ravissant toujours nos yeux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "La splendeur du ciel en fête,",
+        "Cette cour du Tout-Puissant,",
+        "Fait sa robe de lumière,",
+        "Son céleste vêtement,",
+        "Son céleste vêtement."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Oui, son trône est magnifique,",
+        "Ses ouvrages merveilleux!",
+        "Mais, combien plus veau, plus tendre,",
+        "Est le coeur de notre Dieu,",
+        "Est le coeur de notre Dieu."
+      ]
+    }
+  ],
+  "revision": 1
+}

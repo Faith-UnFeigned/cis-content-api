@@ -1,0 +1,83 @@
+{
+  "index": "095",
+  "number": 95,
+  "title": "Sikieni Neno",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sikieni neno la Mungu wetu, zileteni zaka kwa hazina",
+        "Leteni na mioyo yenu yote, mibaraka itakuja."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zileteni zaka kwa hazina, kanijaribu sasa nazo,",
+        "Nitakupeni mibaraka, zaidi ya nafasi ya kupewa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wataka Roho Mtakatifu kwako? Uzilete zaka kwa hazina",
+        "Ukae karibu na Bwana wako, ndipo utabarikiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zileteni zaka kwa hazina, kanijaribu sasa nazo,",
+        "Nitakupeni mibaraka, zaidi ya nafasi ya kupewa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Je, una kasoro na Bwana wako? Uzilete zaka kwa hazina,",
+        "Uzilete kama alivyosema, ndipo utabarikiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zileteni zaka kwa hazina, kanijaribu sasa nazo,",
+        "Nitakupeni mibaraka, zaidi ya nafasi ya kupewa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ushukuru Bwana na moyo wote, unapoleta zaka ghalani,",
+        "Usadiki ahadi zake zote, ndipo utabarikiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zileteni zaka kwa hazina, kanijaribu sasa nazo,",
+        "Nitakupeni mibaraka, zaidi ya nafasi ya kupewa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Tuimbe sote nyimbo za furaha, tunapoleta zaka ghalani,",
+        "Tuimbe kabisa na furaha kubwa, kwani tutabarikiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zileteni zaka kwa hazina, kanijaribu sasa nazo,",
+        "Nitakupeni mibaraka, zaidi ya nafasi ya kupewa."
+      ]
+    }
+  ],
+  "revision": 1
+}

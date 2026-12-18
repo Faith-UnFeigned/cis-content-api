@@ -1,0 +1,38 @@
+{
+  "index": "525",
+  "number": 525,
+  "title": "Con gratitud, llegamos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Con gratitud, llegamos",
+        "a tu altar, Señor;",
+        "gozosos te adoramos,",
+        "cantamos con fervor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Queremos devolverte",
+        "el diezmo sin tardar;",
+        "por eso hoy, fielmente,",
+        "lo vamos a entregar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Con gozo, nuestra ofrenda",
+        "te damos, oh Señor;",
+        "acéptala cual prenda",
+        "de todo nuestro amor."
+      ]
+    }
+  ],
+  "revision": 1
+}

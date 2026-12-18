@@ -1,0 +1,77 @@
+{
+  "index": "177",
+  "number": 177,
+  "title": "Taaku Masiku",
+  "title_english": "No Night There",
+  "hymnal_references": "CS 862 AH 421 CH 558 SDAH 427",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munyika itamani, Muli munzi wini;",
+        "Tikafwi akumana, Kunyina busiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami uya kugusya, Misozi yabo bonse,",
+        "(Mwami ugusya misonzi) (Misozi yabo bonse)",
+        "Tababali myaka uko, Kunyina busiku,",
+        "(Tababali myaka uko) (Kunyina busiku)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Milyango imwekesya, Mu munzi wa bwini,",
+        "Migwagwa ya golindi, Kunyina busiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami uya kugusya, Misozi yabo bonse,",
+        "(Mwami ugusya misonzi) (Misozi yabo bonse)",
+        "Tababali myaka uko, Kunyina busiku,",
+        "(Tababali myaka uko) (Kunyina busiku)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Milyango tiikajali, Mu munzi wa bwini,",
+        "A milonga ikunka, Kunyina busiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami uya kugusya, Misozi yabo bonse,",
+        "(Mwami ugusya misonzi) (Misozi yabo bonse)",
+        "Tababali myaka uko, Kunyina busiku,",
+        "(Tababali myaka uko) (Kunyina busiku)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Oko takukwe zuba, Ku munzi wa bwini,",
+        "Mufutuli ndi zuba, Kunyina busiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami uya kugusya, Misozi yabo bonse,",
+        "(Mwami ugusya misonzi) (Misozi yabo bonse)",
+        "Tababali myaka uko, Kunyina busiku,",
+        "(Tababali myaka uko) (Kunyina busiku)"
+      ]
+    }
+  ]
+}

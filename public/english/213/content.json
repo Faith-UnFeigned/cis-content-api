@@ -1,0 +1,83 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "My Song.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Jesus my Redeemer, Thou art my joy and song,",
+        "My Savouir and my solace,",
+        "When griefs around me throng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Jesus my Redeemer,",
+        "My song shall be of Thee,",
+        "No other friend so constant,",
+        "No friend so dear to me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thou art my hope and comfort,",
+        "Through all the weary years.",
+        "When shadows dark surround me,",
+        "When fall the bitter tears."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Jesus my Redeemer,",
+        "My song shall be of Thee,",
+        "No other friend so constant,",
+        "No friend so dear to me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I trust in Thee, my Saviour,",
+        "My faithful friend and guide,",
+        "For thou to me art dearer,",
+        "Than all on earth beside."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Jesus my Redeemer,",
+        "My song shall be of Thee,",
+        "No other friend so constant,",
+        "No friend so dear to me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Thou art my soul’s rejoicing,",
+        "While in this world of sin,",
+        "Thou shalt be my rejoicing,",
+        "The heav’nly gates within."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Jesus my Redeemer,",
+        "My song shall be of Thee,",
+        "No other friend so constant,",
+        "No friend so dear to me."
+      ]
+    }
+  ],
+  "revision": 1
+}

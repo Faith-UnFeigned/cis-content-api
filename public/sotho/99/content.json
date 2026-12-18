@@ -1,0 +1,40 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Ha Ke Boha Sefapanong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha ke boha sefapano, Moo Moren’a ka shoetseng teng;",
+        "Leruo la fats’e lena, Le ke ke la nthusa letho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bonang hlohong, le matsohong, Masoabi, lerato ke tseo;",
+        "Li kopane ka mohlolo, Ho ea roesitsoeng meutloa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A ho se rorisoe letho, Ha e se sefapano sa Hae;",
+        "Lintho tsohle tsee sa thuseng, Ke tla li tela Morena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Leha nka rua lefats’e, Eo hase mpho e lekaneng;",
+        "Rato leo le lekakang, Le nqosa bophelo ba ka."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Ilungu Lisuma Ilya Edeni",
+  "title_english": "Beautiful Valey Of Eden",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpanga isuma ya Edeni, Yabe yawamisha;",
+        "Ku mitima ya banaka, Yaba yawamisha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpanga yawama ya Eden, Mushi wa bapalwa;",
+        "Nangu ningaba mu macusho, Ndota kutusha kulya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umutima uleloosha, Ukayasekela,",
+        "Kumfwe nyimbo sha bangeli kufuma kutali"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpanga yawama ya Eden, Mushi wa bapalwa;",
+        "Nangu ningaba mu macusho, Ndota kutusha kulya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku musumba wakwa Yesu, kuli abafusuka",
+        "Pa mapili ya lulumbi, Nyimbo shilomfwika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpanga yawama ya Eden, Mushi wa bapalwa;",
+        "Nangu ningaba mu macusho, Ndota kutusha kulya."
+      ]
+    }
+  ],
+  "revision": 1
+}

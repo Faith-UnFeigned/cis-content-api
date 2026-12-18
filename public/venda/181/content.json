@@ -1,0 +1,59 @@
+{
+  "index": "181",
+  "number": 181,
+  "title": "Ro Lindela U Vhuya Hawe.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshifhinga tsha u vhuya hawe, a tshi divhiwi nga muthu,",
+        "Hu nga vha vhusiku ro lala, hu nga vha hu madau-tsha,",
+        "Kha ri fhatuwe ri rabele, dzi duge dzimbilu dzashu,",
+        "U swikela a tshi do swika, ri do khana nga dakalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ro u lindela, ro u lindela,",
+        "Ro u lindela, ro ima ro u lindela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi humbula matungu awe, musi a tshi renga rine,",
+        "O sia madzulo avhudi, a da a fela vhatshinyi,",
+        "Ndi humbula u di-nekedza, na vhothe vha mu tendaho,",
+        "Ro fulufhela u da hawe, ro dzula ro lavhelesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ro u lindela, ro u lindela,",
+        "Ro u lindela, ro ima ro u lindela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Murena ndi Mutshidzi washu, ndi a u funa nga misi,",
+        "U vhonana nga tshifhatuwo, na vhana vha do u khada,",
+        "U do vha muhatuli kha vhanwe, kha vhanwe wa takadza,",
+        "Kha nne u do vha u khonani, ndo dzula ndo u lindela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ro u lindela, ro u lindela,",
+        "Ro u lindela, ro ima ro u lindela."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,76 @@
+{
+  "index": "214",
+  "number": 214,
+  "title": "Na Jesu Oa Hlokomela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na Jesu oa ntlhokomela ha ke hlorela pina;",
+        "Ke le bothateng le tsietsing,",
+        "Ke se ke khathetse tseleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea tseba Oa hlokomela, ho ama pelo ea Hae;",
+        "Linakong tse thata ke ea tseba,",
+        "O nts’a ntlhokomela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na Jesu O hlokomela ha tsela e ’lefifi;",
+        "Ha letsatsi le likela, bosiu,",
+        "Na O tla lula haufi;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea tseba Oa hlokomela, ho ama pelo ea Hae;",
+        "Linakong tse thata ke ea tseba,",
+        "O nts’a ntlhokomela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na Jesu O ntsa hlokomela, meleko e ntlhahela;",
+        "Pelo e bohloko ke sa khaotse",
+        "Ke lla bosiu kaofela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea tseba Oa hlokomela, ho ama pelo ea Hae;",
+        "Linakong tse thata ke ea tseba,",
+        "O nts’a ntlhokomela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na Jesu Oa hlokomela ha ke tlohela baratuoa,",
+        "Pelo ee ea ka e batla ho shoa;",
+        "Na ho Eena ke lefeela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea tseba Oa hlokomela, ho ama pelo ea Hae;",
+        "Linakong tse thata ke ea tseba,",
+        "O nts’a ntlhokomela."
+      ]
+    }
+  ],
+  "revision": 1
+}

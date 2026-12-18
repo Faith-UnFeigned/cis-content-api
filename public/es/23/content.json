@@ -1,0 +1,65 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "¡Silencio! ¡Silencio!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "¡Silencio! ¡Silencio!",
+        "en este lugar;",
+        "¡silencio! silencio",
+        "habéis de guardar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Quedad en silencio",
+        "en este lugar;",
+        "silencio, silencio",
+        "guardad al orar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "¡Silencio! ¡Silencio!",
+        "Es tiempo de orar,",
+        "la gracia divina",
+        "podréis disfrutar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Quedad en silencio",
+        "en este lugar;",
+        "silencio, silencio",
+        "guardad al orar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "¡Silencio! ¡Silencio!",
+        "su amor recordad.",
+        "A Dios, pues, postrados,",
+        "honor tributad."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Quedad en silencio",
+        "en este lugar;",
+        "silencio, silencio",
+        "guardad al orar."
+      ]
+    }
+  ],
+  "revision": 1
+}

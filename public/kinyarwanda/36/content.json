@@ -1,0 +1,46 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Ni Wowe Nizeye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni wowe nizeye,",
+        "Ntama y'i Kalvari,",
+        "We Mukiza!",
+        "Ngusab'unyumvire,",
+        "Nkiz'ibicumuro,",
+        "Mperey'ubu Mwami,",
+        "Nkuyoboke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyuzuz'imbabazi,",
+        "Ngir'inama nziza,",
+        "Nter'umwete;",
+        "Kuko wampfiriye,",
+        "Nkwerek'urukundo,",
+        "Rudatuba rwaka,",
+        "Nk'umuriro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni ngotwa n'ibyaha,",
+        "Nkagira n'ishavu,",
+        "Unyobore.",
+        "Nkura mu mwijima,",
+        "Ntsembahw'amaganya,",
+        "Kandi ntundekere,",
+        "Kure yawe."
+      ]
+    }
+  ]
+}

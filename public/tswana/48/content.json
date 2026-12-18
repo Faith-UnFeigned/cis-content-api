@@ -1,0 +1,54 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Go Tla Boitumelo Bofelong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go Tla Boitumelo Bofelong, Fa Barobi Ba Fitlha Gae,",
+        "Ba tlisa diako maitsiboa Gone kwa Jerusalem."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boitumelo kgantele, Boitumelo bo ’sa sweng;",
+        "Boitumelo gaufi Badiri ba tla ya gae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Botshe Kopelo Tse’ Tla Opelwang, Opelwang, Boitumelo",
+        "mo dipelong",
+        "Re baka Jeso Morena Motseng wa Jerusalem."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boitumelo kgantele, Boitumelo bo ’sa sweng;",
+        "Boitumelo gaufi Badiri ba tla ya gae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Letiwe Ke Boitumelo, Mannong A Mantsi A Gouda;",
+        "Jeso Oa re baakanyetsa, Gone kwa Jerusalem."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boitumelo kgantele, Boitumelo bo ’sa sweng;",
+        "Boitumelo gaufi Badiri ba tla ya gae."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Hasha Maneno Mabaya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hasha maneno mabaya, yasitoke kinywani",
+        "Moyo mwema uzuie, ndimi zisichafuke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "“Nanyi pendeni,” asema Yesu,",
+        "(mpendane) (mpendane)",
+        "Kama mwanzo alivyotupenda,",
+        "“Nanyi pendeni,” asema Yesu,",
+        "(mpendane) (mpendane)",
+        "Wana tiini amri hii (amri heri hii)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pendo ni mtakatifu, urafiki mzuri,",
+        "Visiharibike mara, kwa kunena vibaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "“Nanyi pendeni,” asema Yesu,",
+        "(mpendane) (mpendane)",
+        "Kama mwanzo alivyotupenda,",
+        "“Nanyi pendeni,” asema Yesu,",
+        "(mpendane) (mpendane)",
+        "Wana tiini amri hii (amri heri hii)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tusinene kwa hasira, inazaa huzuni,",
+        "Pendo lako ee Mwokozi, linatosha tushinde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "“Nanyi pendeni,” asema Yesu,",
+        "(mpendane) (mpendane)",
+        "Kama mwanzo alivyotupenda,",
+        "“Nanyi pendeni,” asema Yesu,",
+        "(mpendane) (mpendane)",
+        "Wana tiini amri hii (amri heri hii)."
+      ]
+    }
+  ],
+  "revision": 1
+}

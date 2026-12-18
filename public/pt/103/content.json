@@ -1,0 +1,84 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Nome Precioso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Leva tu contigo o nome",
+        "De Jesus, o Salvador,",
+        "Este nome dá consolo,",
+        "Seja no lugar que for."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nome bom, doce à fé,",
+        "A esperança do porvir;",
+        "Nome bom, doce à fé,",
+        "A esperança do porvir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Este nome, leva, sempre,",
+        "Para bem te defender.",
+        "Ele é arma ao teu alcance,",
+        "Quando o mal te aparecer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nome bom, doce à fé,",
+        "A esperança do porvir;",
+        "Nome bom, doce à fé,",
+        "A esperança do porvir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh! que nome tão precioso!",
+        "Traz conforto ao coração.",
+        "Sendo Por Jesus aceito,",
+        "Hás de ter o Seu perdão."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nome bom, doce à fé,",
+        "A esperança do porvir;",
+        "Nome bom, doce à fé,",
+        "A esperança do porvir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nome Santo e venerável,",
+        "Cristo, Príncipe da paz!",
+        "Rei dos reis, Senhor eterno!",
+        "Lá no Céu o aclamarás!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nome bom, doce à fé,",
+        "A esperança do porvir;",
+        "Nome bom, doce à fé,",
+        "A esperança do porvir."
+      ]
+    }
+  ],
+  "revision": 1
+}

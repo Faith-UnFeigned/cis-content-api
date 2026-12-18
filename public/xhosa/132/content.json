@@ -1,0 +1,68 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Kufuphi Nomnqamlezo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kufuphi nomnqamlezo, Khona kukh’ umlambo;",
+        "Ophuma e-Kalvari, Ophilisa bonke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khona emnqamlezwen’ Malubekh’ uzuko;",
+        "Ude umphefumlo wam, Uzuz’ ukuphumla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kufuphi nomnqamlezo, Ndafuman’ inceba;",
+        "Apho i-Khwezi lo-Mso, Lindi khanyisela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khona emnqamlezwen’ Malubekh’ uzuko;",
+        "Ude umphefumlo wam, Uzuz’ ukuphumla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kufuphi nomnqamlezo, O-Mvana ka-Thixo,",
+        "Ndisibekele ngaso, Isithunzi sawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khona emnqamlezwen’ Malubekh’ uzuko;",
+        "Ude umphefumlo wam, Uzuz’ ukuphumla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kufuphi nomnqamlezo, Likhon’ ithemba lam;",
+        "Ndide ndifikelele, Phesheya komlambo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khona emnqamlezwen’ Malubekh’ uzuko;",
+        "Ude umphefumlo wam, Uzuz’ ukuphumla."
+      ]
+    }
+  ],
+  "revision": 1
+}

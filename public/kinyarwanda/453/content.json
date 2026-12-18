@@ -1,0 +1,37 @@
+{
+  "index": "453",
+  "number": 453,
+  "title": "Senga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Senga mu gitondo kare,",
+        "Ujy'usenga no ku manywa.",
+        "Senga na nimugoroba,",
+        "Iman'ihora yumva."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Haba mu gitondo kare,",
+        "Haba ndetse no ku manywa,",
+        "Haba na nimugoroba,",
+        "Iman'ihora yumva."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Igih'icy'ari cyo cyose,",
+        "Yesu yakugenderera;",
+        "Ahor'agutez'amatwi",
+        "Ntucogore gusenga."
+      ]
+    }
+  ]
+}

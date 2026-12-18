@@ -1,0 +1,45 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Itinti Li La Bulowa",
+  "title_english": "There Is A Fountain",
+  "hymnal_references": "CS 146 AH 135 CH 163 SDAH 336",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Itinti li la bulowa",
+        "Bu zwa kuli Jesu;",
+        "Babisyi oba nyikizya",
+        "Ba la sowa kubi",
+        "Ba la sowa kubi",
+        "Ba la sowa kubi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mubi wa ka komana",
+        "Ku bona tinti elyo",
+        "Ni ndi muntu mubi omo,",
+        "Ndi la ku li sanzya,",
+        "Ndi la ku li sanzya,",
+        "Ndi la ku li sanzya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bulowa obu yandika",
+        "Ta bu sowi &#212;nguzu,",
+        "Limwi &#212;nkamu I futulwe",
+        "I ta bisyi limbi,",
+        "I ta bisyi limbi,",
+        "I ta bisyi limbi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "index": "288",
+  "number": 288,
+  "title": "Wakaunza Zvipo Kuna jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vaunza kuna Jesu, zvipo zvavo zvese",
+        "Rudo kuna M’ponesi, Rwaita vamupe",
+        "Manzvi ese emutsa, kubatsira vamwe",
+        "Zvese-zvo zvipo zvavo akazvigashira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Waunza kuna Jesu, chipo chakanaka!",
+        "Ita, Ndamupa mwoyo, pamakumbo ako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pakange pane m’fambi, ayidawo kupa",
+        "Akaonawo zvipo, zvo vaipa Tenzi",
+        "Ayidisa zvikuru kuti ape chipo",
+        "Akamirawo petyo asina nechiro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Waunza kuna Jesu, chipo chakanaka!",
+        "Ita, Ndamupa mwoyo, pamakumbo ako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Achema ati, Tenzi ndimwi mune mutsa",
+        "Tora zvese, ndinazvo, nemwoyo wechivi",
+        "Jesu akapindura, Chikuru chipo chako",
+        "Kupinda zvimwe zvese, zvaunzwa kuneni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Waunza kuna Jesu, chipo chakanaka!",
+        "Ita, Ndamupa mwoyo, pamakumbo ako"
+      ]
+    }
+  ],
+  "revision": 1
+}

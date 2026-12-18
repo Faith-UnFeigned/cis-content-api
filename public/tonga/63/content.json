@@ -1,0 +1,69 @@
+{
+  "index": "063",
+  "number": 63,
+  "title": "Pele Bulowa Bwa Jesu",
+  "title_english": "What Can Wash Away My Sin?",
+  "hymnal_references": "CS 93",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nga ndila sanzigwa nzi? Pele bulowa bwa Jesu;",
+        "Nga nda salala buti? Pele bulowa bwa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Busanzye bulowa, mbe mbuli lukobo",
+        "Kunyina inzila, Pele bulowa bwa Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O kun&#213;sanzya nda bona, Pele bulowa bwa Jesu",
+        "O kundi pailila, Pele bulowa bwa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Busanzye bulowa, mbe mbuli lukobo",
+        "Kunyina inzila, Pele bulowa bwa Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kunyina ci nununa, Pele bulowa bwa Jesu",
+        "Ta ku li kululama, Pele bulowa bwa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Busanzye bulowa, mbe mbuli lukobo",
+        "Kunyina inzila, Pele bulowa bwa Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Teesyi nkusyoma kwangu, Pele bulowa bwa Jesu",
+        "Teesyi nkuloma kwangu, Pele bulowa bwa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Busanzye bulowa, mbe mbuli lukobo",
+        "Kunyina inzila, Pele bulowa bwa Jesu."
+      ]
+    }
+  ]
+}

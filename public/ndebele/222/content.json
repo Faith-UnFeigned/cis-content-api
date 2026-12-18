@@ -1,0 +1,59 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Ez’ngalweni Z’ka Jesu Mina Ngiphephile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E’ngalweni zika Jesu, Mina ngiphephile,",
+        "Lapha ngothando lwAkhe Wophuml’ umoya wami,",
+        "Zwan’ izwi lez’ngelosi Liza ngengoma kimi!",
+        "Phakathi kwobukhosi Phesheya kolwandle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Engalweni zika Jesu, Es’fubeni sAkhe,",
+        "Lapha ngothando lwAkhe Wophuml’ umoya wam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E’ngalweni zika Jesu Ngisind’ ekwoneni,",
+        "Nakuzo izilingo Singeng’ limaz’ isono,",
+        "Ngikhululw’ ebubini Nasekwesabeni.",
+        "Izilingo zimbalwa Kanye nenyembezi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Engalweni zika Jesu, Es’fubeni sAkhe,",
+        "Lapha ngothando lwAkhe Wophuml’ umoya wam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu iNqaba yami Jesu wangifela;",
+        "Edwaleni ngoqina Themba laphakade",
+        "Linde ngibekezele Kudlul’ ubusuku,",
+        "Ngize ngibon’ ukusa ‘Gwini lwegolide."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Engalweni zika Jesu, Es’fubeni sAkhe,",
+        "Lapha ngothando lwAkhe Wophuml’ umoya wam."
+      ]
+    }
+  ],
+  "revision": 1
+}

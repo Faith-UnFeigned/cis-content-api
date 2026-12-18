@@ -1,0 +1,93 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Themba Nilalele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nxa si yilandela, iNkosi ngempela",
+        "Ku zokhany’ endleleni yethu",
+        "Si lalel’ uKrestu, Si be naYe lapha",
+        "Uma si muzwa, si mhlonipha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lalelani! Akukho okunye",
+        "Okuthabis’ iNkosi, Um’ i ngelalelwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akukho thunzana, Akukho yezana",
+        "Ku xoshwa ukumomotheka",
+        "Aku ngesabeke, Asinge bubule",
+        "Uma si muzwa, si mhlonipa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lalelani! Akukho okunye",
+        "Okuthabis’ iNkosi, Um’ i ngelalelwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Akukho bunzima, Akukho bulima",
+        "Yena angebususe kithi",
+        "uMsindisi wethu, Konke ku ngehluphe",
+        "Uma si muzwa, si mhlonipha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lalelani! Akukho okunye",
+        "Okuthabis’ iNkosi, Um’ i ngelalelwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Namhla si ngebone, Uthando lu khona",
+        "Nxa si beka konk’ elathini",
+        "Zi gqitshwe izono, Asiph’ ukwethaba",
+        "Uma si muzwa, si mhlonopha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lalelani! Akukho okunye",
+        "Okuthabis’ iNkosi, Um’ i ngelalelwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ngakukudlelana, Nangokuthandana",
+        "Sohamb’ endleleni si ngezwa",
+        "Okuhle si kwenze, Si mlandele naphi",
+        "Uma si muzwa, si mhlonipha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lalelani! Akukho okunye",
+        "Okuthabis’ iNkosi, Um’ i ngelalelwe"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,28 @@
+{
+  "index": "363",
+  "number": 363,
+  "title": "Nous sommes un",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nous sommes un dans un lien d'amour,",
+        "Nous sommes un dans un lien d'amour.",
+        "Notre esprit est uni avec l'Esprit de Dieu,",
+        "Nous sommes un dans un lien d'amour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Maintenant, chantons tous ensemble;",
+        "Et que son amour se répande.",
+        "Prenons-nous par la main et le monde verra :",
+        "Nous sommes un dans un lien d'amour."
+      ]
+    }
+  ],
+  "revision": 1
+}

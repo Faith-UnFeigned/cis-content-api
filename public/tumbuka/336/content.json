@@ -1,0 +1,36 @@
+{
+  "index": "336",
+  "number": 336,
+  "title": "Usiku Utuwa",
+  "title_english": "Silent Night",
+  "hymnal_references": "CH. 102",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Usiku utuwa mwana wakababika,",
+        "Kuti wakawe Fumu wakawira m'lukutu,",
+        "Themba la mathemba na wanthu wuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwana wa Chiuta wakunditemwa ine,",
+        "Wakan'tayira chuma wakagona m'uteka,",
+        "Nkhuyiwonga Fumu yane kwanadi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usiku utuwa ukiza nadi mtende,",
+        "Ise tose tawanthu Chiuta watitole,",
+        "M'chindikeni Dada, Mwana na Mzimu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "O Tlo Ema A Tsepame Boka Mmoto.",
+  "title_english": "Unshaken As The Sacred Hill",
+  "hymnal_references": "CH 392",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O tlo ema o tsepame",
+        "Bjalo ka dithaba",
+        "A ikhutše ba ka leswika",
+        "Eo a thepago Jehofa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Go be go se tše ka phemelago",
+        "Salem e mo botse",
+        "Ka matsogo a sa felego",
+        "Go bakgethwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bontšha kgaugelo Morena",
+        "Go bao ba go tshepilego",
+        "Ba ituletšego dinneteng",
+        "Molaong wa nnete"
+      ]
+    }
+  ]
+}

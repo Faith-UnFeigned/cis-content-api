@@ -1,0 +1,79 @@
+{
+  "index": "244",
+  "number": 244,
+  "title": "Konka Yesu",
+  "title_english": "Come To Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Konka Yesu, Konka Yesu;",
+        "Konka Yesu nomba;",
+        "Nomba konka Yesu,",
+        "Konka Yesu nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwite Yesu, Mwite Yesu",
+        "Mwite Yesu nomba",
+        "Nomba Mwite Yesu.",
+        "Mwite Yesu nomba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ulemumfwa Yesu, Ulemumfwa Yesu.",
+        "Ulemumfwa Yesu nomba",
+        "Nomba Ulemumfwa Yesu",
+        "Ulemumfwa Yesu nomba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Akulinda Yesu, Akulinda Yesu",
+        "Akulinda Yesu nomba",
+        "Nomba akulinda Yesu",
+        "Akulinda Yesu nomba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Akutemwa Yesu, Akutemwa Yesu",
+        "Akutemwa Yesu Nomba",
+        "Nomba Akutemwa Yesu",
+        "Akutemwa Yesu nomba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "wamaka Yesu, wamaka Yesu",
+        "wamaka Yesu nomba",
+        "Nomba wamaka Yesu",
+        "wamaka Yesu nomba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Cetekela Yesu, Cetekela Yesu",
+        "Cetekela Yesu nomba",
+        "nomba Cetekela nomba",
+        "Cetekela Yesu nomba"
+      ]
+    }
+  ],
+  "revision": 1
+}

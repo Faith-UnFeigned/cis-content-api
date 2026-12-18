@@ -1,0 +1,50 @@
+{
+  "index": "021",
+  "number": 21,
+  "title": "Ngwekane Buna Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngwekane buna Yeso;",
+        "Amenye ime yane,",
+        "Ng'ichorie obwanchani,",
+        "Nindabe omwororo,",
+        "Ngwekane buna Yeso,",
+        "kangotara as'ense,",
+        "Mbe n'omoika oye,",
+        "'Monene nchwo ase nde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gakoigwa chinyoni,",
+        "Nagochirenda buya,",
+        "Nanyigwe ekerero,",
+        "n'ogochandeka kwane;",
+        "Nanyorokie boronge,",
+        "Anyabere 'komocha,",
+        "Nchenek' enkoro yane",
+        "'Monene nchwo ase nde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngwekane buna Yeso;",
+        "Amatuko onsi pi,",
+        "Nintimoke as'are,",
+        "Ninyw' amache amaya;",
+        "Nimbe n'obuya bwaye,",
+        "Nyor' obwanchani bwaye,",
+        "Ninyegene kegima",
+        "'Monene nchwo ase nde."
+      ]
+    }
+  ],
+  "revision": 2
+}

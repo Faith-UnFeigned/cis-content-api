@@ -1,0 +1,63 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Ke Hlapile Diatla",
+  "title_english": "I Washed My Hands",
+  "hymnal_references": "AH 459 CS 569",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke hlapile diatla",
+        "ga botse mosong wo",
+        "Gomme ka di nea Jeso",
+        "Go mo Someleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A maotonyana a hlokomele",
+        "Se sengwe le se",
+        "sengwe ke direle Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke boditse ditsebe",
+        "Tša ka go mo theetsa",
+        "Medirong ya pelohlomogi",
+        "Ya diatlanyana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A maotonyana a hlokomele",
+        "Se sengwe le se",
+        "sengwe ke direle Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maahlo a tebelelong",
+        "Medirong le dipapading",
+        "A thibelwe dikotseng",
+        "Ka baka la Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A maotonyana a hlokomele",
+        "Se sengwe le se",
+        "sengwe ke direle Jeso"
+      ]
+    }
+  ]
+}

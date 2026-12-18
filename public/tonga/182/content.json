@@ -1,0 +1,69 @@
+{
+  "index": "182",
+  "number": 182,
+  "title": "Kasalala Kwa Mafumofumo",
+  "title_english": "Gleams Of The Golden Morning",
+  "hymnal_references": "CS 892 AH 394 CH 547 SDAH 205",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Busiku bwa colwe bula bola, Jesu &#212;lafwafwi;",
+        "Kutola bana bakwe kujulu, Ibasyomeka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, tula bona ku la yeya kuca, Kuu mwaya mudima;",
+        "O, tu la bona ku la yeya kuca, kujula cumbwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mulumbe u la ku kambaukwa ku masi onse;",
+        "Nacibinde ula bola, Mwembo ula kulila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, tula bona ku la yeya kuca, Kuu mwaya mudima;",
+        "O, tu la bona ku la yeya kuca, kujula cumbwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ula ku bola a bangele bakwe, Muma kumbi;",
+        "Muzeki ula ku tola bantu, nkoba takafwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, tula bona ku la yeya kuca, Kuu mwaya mudima;",
+        "O, tu la bona ku la yeya kuca, kujula cumbwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bayandwa mbo twa kaandana &#212;bo tuya ku swana;",
+        "Misozi ya ba pengede ila ku yuminina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, tula bona ku la yeya kuca, Kuu mwaya mudima;",
+        "O, tu la bona ku la yeya kuca, kujula cumbwe."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "index": "173",
+  "number": 173,
+  "title": "Good Christian Friends, Rejoice!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Good Christian friends, rejoice and sing!",
+        "Now is the triumph of our King!",
+        "To all the world glad news we bring:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Alleluia!, Alleluia!, Alleluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "The Lord of life is risen for aye;",
+        "Bring flowers of song to strew His way;",
+        "Let all mankind rejoice and say:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Alleluia!, Alleluia!, Alleluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Praise we in songs of victory",
+        "That love, that life which cannot die,",
+        "And sing with hearts uplifted high:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Alleluia!, Alleluia!, Alleluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Thy name we bless, O risen Lord,",
+        "And sing today with one accord",
+        "The life laid down, the life restored:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Alleluia!, Alleluia!, Alleluia!"
+      ]
+    }
+  ],
+  "revision": 1
+}

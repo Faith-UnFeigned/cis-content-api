@@ -1,0 +1,58 @@
+{
+  "index": "552",
+  "number": 552,
+  "title": "The Lord’s My Shepherd",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "The Lord’s my Shepherd, I’ll not want;",
+        "He makes me down to lie",
+        "In pastures green; He Leadeth me",
+        "The quiet waters by."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "My soul He doth restore again.",
+        "And me to walk doth make",
+        "Within the paths of righteousness,",
+        "E’en for His own name’s sake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yea, though I walk in death’s dark vale",
+        "Yet will I fear no ill,",
+        "For Thou art with me, and Thy rod",
+        "And staff me comfort still."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "My table Thou hast furnished",
+        "In presence of my foes;",
+        "My head Thou dost with oil anoint,",
+        "And my cup overflows."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Goodness and mercy all my life",
+        "Shall surely follow me;",
+        "And in God’s house forevermore",
+        "My dwelling place shall be."
+      ]
+    }
+  ],
+  "revision": 1
+}

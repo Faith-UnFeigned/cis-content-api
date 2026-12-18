@@ -1,0 +1,53 @@
+{
+  "index": "304",
+  "number": 304,
+  "title": "Lomba Bbuku Lisololela",
+  "title_english": "Ask For The Guide Book",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lomba Bbuku lisololela, Twakalipedwa kutufutula;",
+        "Kuti wayanda kumvwa kasimpe, Lomba Bbuku elyo litelele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lomba Bbuku lisololela benzu, Kolibala mumusinzo wako;",
+        "Lomba Bbuku kolibala bunene, Bala mazuba onse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Utamvwi ibayanda kulesya, Utateeleli benzyi bambi;",
+        "Kolomba Bbuku lil &#212;akasimpe, Waliteelela uya kusika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lomba Bbuku lisololela benzu, Kolibala mumusinzo wako;",
+        "Lomba Bbuku kolibala bunene, Bala mazuba onse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zyuulu zyeenda nzila ya kufwa, Basyonto ibeenda iluleme;",
+        "Imwi nimbotu, imwi mudima, Imwi ililuleme, imwi pee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lomba Bbuku lisololela benzu, Kolibala mumusinzo wako;",
+        "Lomba Bbuku kolibala bunene, Bala mazuba onse."
+      ]
+    }
+  ]
+}

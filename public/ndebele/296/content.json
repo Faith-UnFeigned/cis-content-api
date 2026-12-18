@@ -1,0 +1,53 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Msindisi Ngi Hole",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Msindisi ng’hole kahle, Ngi ngeduk’ endleleni",
+        "Ngophepha nginga kuWe Ngihleli othandweni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng’hole, ng’hole, Msindisi ng’hole kahle",
+        "Ngomusa ungihole, Ngihole yonk’ indlela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wen’ uyinqaba yami, Kuzo zonk’ iziphepho",
+        "Ngosinda nxa ngi kuWe, Wen’ ulithemba lami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng’hole, ng’hole, Msindisi ng’hole kahle",
+        "Ngomusa ungihole, Ngihole yonk’ indlela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Msindisi, njalo ng’hole, Phesheya kwenhlupheko",
+        "Ngofik’ ezwen’ elihle Laph’ inyembez’ azikho"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng’hole, ng’hole, Msindisi ng’hole kahle",
+        "Ngomusa ungihole, Ngihole yonk’ indlela"
+      ]
+    }
+  ],
+  "revision": 1
+}

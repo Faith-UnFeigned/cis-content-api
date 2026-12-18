@@ -1,0 +1,38 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Imploramos tu presencia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imploramos tu presencia,",
+        "Santo Espíritu de Dios;",
+        "nos avive tu influencia,",
+        "fe y amor auméntanos."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Da a las mentes luz divina",
+        "y tu gracia al corazón.",
+        "Nuestro pecho a Dios inclina",
+        "en sincera devoción."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Que del Dios bendito tenga",
+        "nuestro culto aceptación,",
+        "y que sobre todos venga",
+        "en raudales bendición."
+      ]
+    }
+  ],
+  "revision": 1
+}

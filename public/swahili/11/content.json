@@ -1,0 +1,83 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Sauti Zote Ziimbe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sauti zote ziimbe, jina la Yesu li heri!",
+        "Sifa za Mfalme Mungu, jina la Yesu li heri!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jina li heri, jina li heri, jina la Yesu li heri!",
+        "Jina li heri, jina li heri, jina la Yesu li heri!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hofu zote latuliza, jina la Yesu li heri!",
+        "Mwenye dhambi hukubali, jina la Yesu li heri!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jina li heri, jina li heri, jina la Yesu li heri!",
+        "Jina li heri, jina li heri, jina la Yesu li heri!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Huvunja nguvu za dhambi, jina la Yesu li heri!",
+        "Damu yake hutakasa, jina la Yesu li heri!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jina li heri, jina li heri, jina la Yesu li heri!",
+        "Jina li heri, jina li heri, jina la Yesu li heri!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sauti yake ni tamu, jina la Yesu li heri!",
+        "Wafu nao hufufua, jina la Yesu li heri!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jina li heri, jina li heri, jina la Yesu li heri!",
+        "Jina li heri, jina li heri, jina la Yesu li heri!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Lugha maelfu zitaimba, jina la Yesu li heri!",
+        "Astahili Mwana-Kondoo, jina la Yesu li heri!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jina li heri, jina li heri, jina la Yesu li heri!",
+        "Jina li heri, jina li heri, jina la Yesu li heri!"
+      ]
+    }
+  ],
+  "revision": 1
+}

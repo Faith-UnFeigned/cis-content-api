@@ -1,0 +1,38 @@
+{
+  "index": "185",
+  "number": 185,
+  "title": "Ho Lula Teng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re bua ka ’muso motle, le ka lefats’e le letle;",
+        "Ho boleloa botle ba teng, ’me ho tla ba joang ho ba teng.",
+        "Le ka ’mila ea gauda, e khabisitsoeng ka majoe,",
+        "Limakatso tsee sa tsejoeng, ho tla ba joang ho lula teng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re bua tokollo ’sebeng, bofutsaneng le melekong;",
+        "Meleko, kahare le kantle, ho tla ba joang ho lula teng.",
+        "Ka liketso tsa lerato, le aparo tsa bakhethoa;",
+        "Kereke ea matsibolo ho tla ba joang ho lula teng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bofumeng, bomalimabe, ntokisetse leholimo;",
+        "Haufinyane ke tla utloa ka monate oa hona teng.",
+        "Re tsamaea le masimong a borena bo boholo;",
+        "Le mangeloi le bakhethoa, le Jesu A le hona teng."
+      ]
+    }
+  ],
+  "revision": 1
+}

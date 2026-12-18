@@ -1,0 +1,84 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "Kulyookezya Kwabapengede",
+  "title_english": "Rest For The Weary",
+  "hymnal_references": "CS 928",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munzi walo wa mu Klistu nkokuli kulyookezya",
+        "Muvuni wakatulaya uya kutubambila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuli I kulyookezya kuli i Kulyookezya,",
+        "Kuli I kulyookezya kwa moyo wako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ucindibambila nganda  Inganda itamani,",
+        "Oko ndiya kukomana ku munzi usalala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuli I kulyookezya kuli i Kulyookezya,",
+        "Kuli I kulyookezya kwa moyo wako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oko kunyina kuciswa mapenzi taasiki,",
+        "Ku munzi usalala Ndikasame musyini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuli I kulyookezya kuli i Kulyookezya,",
+        "Kuli I kulyookezya kwa moyo wako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lufu talukabi omo bukali buya kuzwa,",
+        "Akwiimba cakukomana kubafutulwa boonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuli I kulyookezya kuli i Kulyookezya,",
+        "Kuli I kulyookezya kwa moyo wako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Amimbe no mwasalwa muimbisya mwazunda,",
+        "Milyango iya ku julwa mu njile mu Zioni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuli I kulyookezya kuli i Kulyookezya,",
+        "Kuli I kulyookezya kwa moyo wako."
+      ]
+    }
+  ]
+}

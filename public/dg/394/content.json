@@ -1,0 +1,38 @@
+{
+  "index": "394",
+  "number": 394,
+  "title": "C'est toi, Seigneur, le pain rompu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "C'est toi, Seigneur, le pain rompu,",
+        "Livré pour notre vie.",
+        "C'est toi, Seigneur, notre unité,",
+        "Jésus ressuscité !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jésus, nous rappelons ta mort",
+        "Et ta résurrection,",
+        "Et dans la foi nous attendons",
+        "Le jour de ton retour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nous partageons un même pain,",
+        "Dans une même foi,",
+        "Et nous formons un même corps :",
+        "L'Église de Jésus."
+      ]
+    }
+  ],
+  "revision": 1
+}

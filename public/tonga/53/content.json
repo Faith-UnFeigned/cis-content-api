@@ -1,0 +1,39 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Muya Mubotu",
+  "title_english": "Holy Spirit, Faithful Guide",
+  "hymnal_references": "CS 632 AH 148 CH 211",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muya mubotu, mwenzyi, O kala a ba Jesu;",
+        "Ko tu enzya kabotu, Tuli benzu munkanda",
+        "Bakatele ba seka No ba telela ijwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Liamba mwenzu boola, ndila kwenzya ku munzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ula &#212;swebo Mukwesu, U la fwafwi ku gwasya,",
+        "Ta tu sii tu like, Mu mudima u siya;",
+        "No lu ungisya luwo Myoyo I la yowesya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Liamba mwenzu boola, ndila kwenzya ku munzi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Teko Nyasaye Orita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Teko Nyasaye orita,",
+        "Abed ng`at Yesu chuth;",
+        "Abed maler e pinyni",
+        "kaluwo ndach Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Teko Nyasaye orita;",
+        "Ruoth, apodho nyimi;",
+        "Ok an gimoro chutho,",
+        "chutho, In ngimana duto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Teko Nyasaye orita,",
+        "Atim gi modwaro;",
+        "Abed ng`ate malong`o,",
+        "Moikre ni tich Ruoth."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Teko Nyasaye orita;",
+        "Ruoth, apodho nyimi;",
+        "Ok an gimoro chutho,",
+        "chutho, In ngimana duto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Teko Nyasaye orita,",
+        "Apogra chuth kod piny;",
+        "Abed gi chuny mar Yesu-",
+        "mamuol, mang`won, maler."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Teko Nyasaye orita;",
+        "Ruoth, apodho nyimi;",
+        "Ok an gimoro chutho,",
+        "chutho, In ngimana duto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Teko Nyasaye orita,",
+        "Abed ng`ate kende;",
+        "Abed ng`at Yesu koro,",
+        "Kendo ma nyaka chieng`."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Teko Nyasaye orita;",
+        "Ruoth, apodho nyimi;",
+        "Ok an gimoro chutho,",
+        "chutho, In ngimana duto."
+      ]
+    }
+  ],
+  "revision": 2
+}

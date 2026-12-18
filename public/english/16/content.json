@@ -1,0 +1,53 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "I Washed My Hands",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I washed my hands this morning, O very clean and white,",
+        "And lent them both to Jesus, To work for him till night."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Little feet be careful, Where you take me to,",
+        "Anything for Jesus Only let me do."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I told my ears to listen Quite closely all day thro`,",
+        "For any act of kindness, Such little hands can do."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Little feet be careful, Where you take me to,",
+        "Anything for Jesus Only let me do."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "My eyes are set to watch them,About their work or play,",
+        "To keep them out of mischief, For Jesus` sake all day."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Little feet be careful, Where you take me to,",
+        "Anything for Jesus Only let me do."
+      ]
+    }
+  ],
+  "revision": 1
+}

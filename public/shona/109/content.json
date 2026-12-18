@@ -1,0 +1,53 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Wayerwa Unoreruka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Apo m’tongi otiyera, Kana takafanira",
+        "Tichamira sendarama, Kana senhando here?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichazoyerwa nem’temo Tichareruka",
+        "Tichazoyerwa naTenzi Tichareruka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tonzwa mazwi erufa-ro: \"Waita zvakanaka!\"",
+        "Kana mazwi anotyisa; \"Hauna kukwanira?\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichazoyerwa nem’temo Tichareruka",
+        "Tichazoyerwa naTenzi Tichareruka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngatinzwe mweya mutsvene Apo tichada mutsa,",
+        "Kana tanonoka Mwa-ri, Anounza magumo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichazoyerwa nem’temo Tichareruka",
+        "Tichazoyerwa naTenzi Tichareruka"
+      ]
+    }
+  ],
+  "revision": 1
+}

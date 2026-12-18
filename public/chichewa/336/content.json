@@ -1,0 +1,36 @@
+{
+  "index": "336",
+  "number": 336,
+  "title": "Usikuwo Woyerawo",
+  "title_english": "Silent Night",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Usikuwo woyerawo, Mwana adamlerayo,",
+        "Akakhale Mfumuyo, Anabadwa m’kholamo",
+        "Mfumu ya Mafumu, Ndi ya anthuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwanayo wa Mulunguyo, Andikonda inetu,",
+        "Nantayira cumaco, Nadzagona M’udzumo,",
+        "Ndiyamika Mbuye Wanga Yesuyo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usikuwo woyerawo, Nudzatu Mtenderewo,",
+        "Ife tonse anthuwo, Atitenga Mlunguyo;",
+        "Mlemekeze \"Tate, Mwana, Mzimunso."
+      ]
+    }
+  ],
+  "revision": 1
+}

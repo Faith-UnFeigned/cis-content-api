@@ -1,0 +1,44 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Hy'rafo Yesu, W'asɛm So",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hy'rafo Yesu, W'asɛm so",
+        "Na yɛahyia mu rebetie Wo;",
+        "Kanyan yɛn koma ne kra",
+        "N'ɛnhwehwɛ Wo, nnɔ Wo, nsųro Wo;",
+        "Na Wo nky'rɛky'rɛ kronkron no nti,",
+        "Ͻnnan mfi wiase, nnɔ Wo nko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yɛn nimdeɛ, yɛn adehu;",
+        "Ne ny'naa hyɛ esum kabii mu,",
+        "Kosi sɛ Wo Honhom no",
+        "De nokware hann bɛhy'rɛn mu.",
+        "Yɛn nkwagye no fi W nkutoo.",
+        "Di dwuma pa nyinaa yɛn mu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'W'ra 'nuonyamfo, bra yɛn mu!",
+        "Hann mu hann a Wufi Nyamem',",
+        "Bue yɛn asom' ne komam'.",
+        "Fa Wo Honhom no so boa yɛn;",
+        "Tie Wo nkurɔfo sufrɛ yi",
+        "Tie, na hy'ra yɛn mpae ne 'yeyi."
+      ]
+    }
+  ],
+  "revision": 1
+}

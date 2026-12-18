@@ -1,0 +1,102 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Mwebw'Abera Mube Maso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwebw'abera mube maso,",
+        "Ibyaremwe birahinda.",
+        "Mukomez'imuri zanyu,",
+        "Mwiteg'Umwam'ari hafi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Araje Yes'araje!",
+        "Azanye n'icyubahiro.",
+        "Yes'aje kwim'ingoma Ye,",
+        "Araje, Yes'araje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wibuk'Umuvunyi wawe,",
+        "Agakiza n'imbabazi,",
+        "Ikamba, icyubahiro.",
+        "Jya wogez'ako gakiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Araje Yes'araje!",
+        "Azanye n'icyubahiro.",
+        "Yes'aje kwim'ingoma Ye,",
+        "Araje, Yes'araje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nta bwami budahanguka;",
+        "Wumv'amagare y'asuma.",
+        "Bwira bos'iby'imbabazi,",
+        "Ubu n'igihe cy'impuhwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Araje Yes'araje!",
+        "Azanye n'icyubahiro.",
+        "Yes'aje kwim'ingoma Ye,",
+        "Araje, Yes'araje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Amoko yos'azashira;",
+        "Krist'atebuts'Ubwami bwe;",
+        "Is'igiye guhanguka;",
+        "Nimwishim'abahiriwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Araje Yes'araje!",
+        "Azanye n'icyubahiro.",
+        "Yes'aje kwim'ingoma Ye,",
+        "Araje, Yes'araje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Banyabyaha mwe nimuze!",
+        "Abitwarire kuri Se.",
+        "Mwese nimugire bwangu!",
+        "Imbabazi zikiriho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Araje Yes'araje!",
+        "Azanye n'icyubahiro.",
+        "Yes'aje kwim'ingoma Ye,",
+        "Araje, Yes'araje."
+      ]
+    }
+  ]
+}

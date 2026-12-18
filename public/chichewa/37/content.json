@@ -1,0 +1,59 @@
+{
+  "index": "037",
+  "number": 37,
+  "title": "Ndidze Pafupipa",
+  "title_english": "Nearer My God To Thee!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndidze pafupipa Mlungu wanga,",
+        "’Ngakhale ndi tsoka Mundibweza,",
+        "Koma ndiyimbabe, Mbuye m’ndikhalitse",
+        "Mbuye m’ndikhalitse, M’fupi Ndinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngakhale ku thengo, Ndasochera,",
+        "M’mdima ndigonapo, E pa mwala.",
+        "Koma m’kulotako, Ndiyandikizanso.",
+        "Ndiyandikizanso, M’fupi Ndinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pajapo ndipenya Pokwerapo,",
+        "Angelo atsika Kumwambako,",
+        "Ndiwo akodola Kuti ndibwerere,",
+        "Kuti ndibwerere, M’fupi Ndinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tsono poukanso Wokondwatu,",
+        "Ndipeza pomwepo Pali Mlungu;",
+        "Ndipo masautso Andisendezanso,",
+        "Andisendezanso, M’fupi Ndinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Podzabwera Iye N’dzanka naye,",
+        "Dzuwa ndi nyenyezi Zitsalira;",
+        "Pomwe ndiyimbanso, Ndidza pafupipo,",
+        "Ndidza pafupipo, Mlungu wanga."
+      ]
+    }
+  ],
+  "revision": 1
+}

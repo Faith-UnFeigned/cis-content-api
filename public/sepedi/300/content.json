@@ -1,0 +1,101 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "Khutšo Ya Ba Lapilego",
+  "title_english": "Rest For The Weary",
+  "hymnal_references": "CS 928",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gona gang la bakgethwa",
+        "Ke 'fase la boikhutšo",
+        "M'phološi o ile gona",
+        "Go phetha kgopelwa ka",
+        "Go ikhutša ba lapileng",
+        "Go ikhutša ba lapileng",
+        "Go ikhutša ba lapileng",
+        "Ke tlo ikhutša le nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mošola ga Joredane",
+        "Kua tšhemong ya Edene",
+        "Mohlareng wa bophelo",
+        "Ke tlo ikhutša le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O ntukišetša bodulo",
+        "Bjo le go ka bosafeleng",
+        "Gaeng le safetogego",
+        "Faseng le halalelang",
+        "Go ikhutša yo'a lapileng",
+        "Go ikhutša yo'a lapileng",
+        "Go ikhutša yo'a lapileng",
+        "Ke tlo ikhutša le nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mošola ga Joredane",
+        "Kua tšhemong ya Edene",
+        "Mohlareng wa bophelo",
+        "Ke tlo ikhutša le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bohloko ga bo tsene ntshe",
+        "Le maswabi ga a tsene",
+        "Eupša mphapahlogo gona",
+        "Ke tlo rwala ka thabo",
+        "Go ikhutše ditšhuana",
+        "Go ikhutše ditšhuana",
+        "Go ikhutše ditšhuana",
+        "Ke tlo ikhutša le nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mošola ga Joredane",
+        "Kua tšhemong ya Edene",
+        "Mohlareng wa bophelo",
+        "Ke tlo ikhutša le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lehu le tlo go fedišwa",
+        "Medu ya lona e ntšhwe",
+        "Opelang kudu bakgethwa",
+        "Thabelang tšatši leo",
+        "Go ikhutša ba fentšeng",
+        "Go ikhutša ba fentšeng",
+        "Go ikhutša ba fentšeng",
+        "Ke tlo ikhutša le nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mošola ga Joredane",
+        "Kua tšhemong ya Edene",
+        "Mohlareng wa bophelo",
+        "Ke tlo ikhutša le nna"
+      ]
+    }
+  ]
+}

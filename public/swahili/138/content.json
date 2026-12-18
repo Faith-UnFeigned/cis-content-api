@@ -1,0 +1,83 @@
+{
+  "index": "138",
+  "number": 138,
+  "title": "Nitakuandama Kote",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nitakuandama kote, nitakapoangizwa.",
+        "Wewe ukiniongoza, nami nitaandama."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitakuandama kote, naam ulinifia,",
+        "Kwa neema yako Bwana, napenda kuandama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Njia ijapoparuza, kwa miiba na fujo,",
+        "Ulitangulia mbele, nami nitaandama."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitakuandama kote, naam ulinifia,",
+        "Kwa neema yako Bwana, napenda kuandama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nijapokuta taabu, na majaribu kote,",
+        "Nakumbuka shida yako, nami nitaandama."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitakuandama kote, naam ulinifia,",
+        "Kwa neema yako Bwana, napenda kuandama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nijapoona ukiwa, na mateso makali,",
+        "Wewe uliyatikiza, nami nitaandama."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitakuandama kote, naam ulinifia,",
+        "Kwa neema yako Bwana, napenda kuandama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ijapo wanipeleka, vilindini mwa giza,",
+        "Wewe uliyatikiza, nami nitaandama."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitakuandama kote, naam ulinifia,",
+        "Kwa neema yako Bwana, napenda kuandama."
+      ]
+    }
+  ],
+  "revision": 1
+}

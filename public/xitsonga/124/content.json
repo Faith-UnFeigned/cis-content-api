@@ -1,0 +1,40 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "Kreste A Dzuniwe",
+  "title_english": "Not I, But Christ",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kreste A Dzuniwe, Ku Nga Ri Mina, A Ku Vonakale Kreste Ntsena;",
+        "Ku Nga Vi Mina, Kambe Ku Va Kreste, Hi Marito Na Mianakanyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kreste A Dzuniwe Ku Nga Ri Mina, Yena Loyi A Khongotelaka;",
+        "La Sulaka Mihloti Emahlweni Yena Loyi A Susaka Nchavo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kreste Ntsena Ku Hava Un’wana, Kreste Ntsena Ku Hava Swo Antswa,",
+        "Kreste Ntsena Ehandle Ka Mina, Kreste Ntsena Ku Hava Vumina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "I Kreste Ntsena La Ndzi Hlayisaka, Yena Loyi A Ndzi Hlayisaka;",
+        "Kreste Ntsena La Hanyisaka Moya, U Kona Hi La Ku Nga Heriki."
+      ]
+    }
+  ]
+}

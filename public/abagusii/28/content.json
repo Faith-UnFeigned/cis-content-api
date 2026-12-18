@@ -1,0 +1,65 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "'Rieta Ria Yeso Rigiya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rieta 'giya 'goro n'ense",
+        "nkoro yan'emanyete",
+        "Nyasae Tata aruete",
+        "As'Omwana Omwanchwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Richenu kobua rire riororo;",
+        "Riarwete as'omonwa O Tata,",
+        "'Karetwa n'abamalaika botuko;",
+        "Rieta rigiya ria Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Risesenia im' enkoro,",
+        "Ninditogie kobua,",
+        "Nindiatore as'abanto,",
+        "Mbwatore buya bwaye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Richenu kobua rire riororo;",
+        "Riarwete as'omonwa O Tata,",
+        "'Karetwa n'abamalaika botuko;",
+        "Rieta rigiya ria Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nintere mbotogi' obwanchani,",
+        "Bwaye bw'ogotoria,",
+        "Ntogi' Eriet'erio botambe,",
+        "Riyabuete onsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Richenu kobua rire riororo;",
+        "Riarwete as'omonwa O Tata,",
+        "'Karetwa n'abamalaika botuko;",
+        "Rieta rigiya ria Yeso."
+      ]
+    }
+  ],
+  "revision": 2
+}

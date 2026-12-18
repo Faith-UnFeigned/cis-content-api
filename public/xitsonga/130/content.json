@@ -1,0 +1,64 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Hosi Ya Mina Ndzi Twile Rito",
+  "title_english": "I Am Thine, O Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hosi Ya Mina Ndzi Twile Rito, Leswaku Wa Ndzi rhandza;",
+        "Ndzi Amukele Hi Ripfumelo, Ndzi Tshinete Eka Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Tshinete Ekusuhi, Xihambanweni Xaku; Ndzi Tshinete Wena Hosi, Ekusuhi Na Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Pfuxelele Hi Nsovo Waku, Entirhweni Wa Wena;",
+        "Ndzi Languta Hi Ntshembo Ka Wena, Ndzi Waku Ku Rhandzeni Kaku,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Tshinete Ekusuhi, Xihambanweni Xaku; Ndzi Tshinete Wena Hosi, Ekusuhi Na Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wu Xongile Nkarhi Eka Wena, Kona Exiluvelweni;",
+        "Ndzi Ta Nkhinsama Hi Xikhongelo, Ndzi Vulavula Na Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Tshinete Ekusuhi, Xihambanweni Xaku; Ndzi Tshinete Wena Hosi, Ekusuhi Na Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ri Ente Swonghasi Ro Rirhandzu, Mpimo A Wu Tiveki;",
+        "Ku Kondza Hi Fika Ku Rhuleni, Ntsako A Hi Nge Wu Tivi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Tshinete Ekusuhi, Xihambanweni Xaku; Ndzi Tshinete Wena Hosi, Ekusuhi Na Wena."
+      ]
+    }
+  ]
+}

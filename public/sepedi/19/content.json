@@ -1,0 +1,39 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Ihlokomele Moya Wa Ka",
+  "title_english": "My Soul Be On Thy Guard",
+  "hymnal_references": "CH 358",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Itiise moya wa ka!",
+        "Manaba ke a mantisi",
+        "Mašabašaba a dibe a gona",
+        "Gore a tle a go theose"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Elwa o rapele!",
+        "O se ineele ntweng",
+        "Elwa ka mehla yohle",
+        "Gomme o kgopele thuso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ga o seso wa fenya",
+        "Gomme o se tepelele",
+        "Mošomo wa 'Go o tlo fela",
+        "O humane mphapahlogo"
+      ]
+    }
+  ]
+}

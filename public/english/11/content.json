@@ -1,0 +1,103 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "I Will Follow Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I will follow thee, my Saviour,",
+        "Wheresoe’er my lot may be;",
+        "Where thou goest I will fallow;",
+        "Yes, my Lord, I’ll follow thee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I will follow thee, my Saviour,",
+        "Thou didst shed thy blood for me;",
+        "And tho’ all men should forsake thee,",
+        "By thy grace I’ll follow thee;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tho’ the road be rough and thorny,",
+        "Trackless as the foaming sea;",
+        "Thou hast trod this way before me,",
+        "And I’ll gladly follow thee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I will follow thee, my Saviour,",
+        "Thou didst shed thy blood for me;",
+        "And tho’ all men should forsake thee,",
+        "By thy grace I’ll follow thee;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tho’ I meet with tribulations,",
+        "Sorely tempted tho’ I be;",
+        "I remember thou wast tempted,",
+        "And rejoice to follow thee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I will follow thee, my Saviour,",
+        "Thou didst shed thy blood for me;",
+        "And tho’ all men should forsake thee,",
+        "By thy grace I’ll follow thee;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Though thou lead’st me thro’ affliction,",
+        "Poor, forsaken, though I be;",
+        "Thou wast destitute afflicted,",
+        "And I only follow thee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I will follow thee, my Saviour,",
+        "Thou didst shed thy blood for me;",
+        "And tho’ all men should forsake thee,",
+        "By thy grace I’ll follow thee;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Though to Jordan’s rolling billows;",
+        "Cold and deep, thou leadest me;",
+        "Thou hast crossed the waves before me,",
+        "And I still will follow thee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I will follow thee, my Saviour,",
+        "Thou didst shed thy blood for me;",
+        "And tho’ all men should forsake thee,",
+        "By thy grace I’ll follow thee;"
+      ]
+    }
+  ],
+  "revision": 1
+}

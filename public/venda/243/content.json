@@ -1,0 +1,51 @@
+{
+  "index": "243",
+  "number": 243,
+  "title": "Vuwa, Muya Wanga, Vuwa!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vuwa muya wanga! U fhufhure nyofho,",
+        "Yesu o no fela nne lwa vhutungu,vO dzula o nndindela;",
+        "O dzula o nndindela;",
+        "Ndo nwalwa tshandani tshawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U dzula tadulu A tshi nnyambela,",
+        "Lufuno lu tshidzaho, Malofha a vhudi,",
+        "Ro no rengwa nga malofha,",
+        "Ro no rengwa nga malofha,",
+        "A hashaho khulunoni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi thanu ntho dze A rungwa Khalivari;",
+        "Ntho idzo dzi kho’ nthabelela-vho.",
+        "Dzi ri ndi hangwelwe vhuvhi;",
+        "Dzi ri ndi hangwelwe vhuvhi;",
+        "Wa shanduka a u nga fi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vhona Mudodzwa A tshi humbela khotsi;",
+        "Khotsi ha nga furaleli Murwa wawe.",
+        "Na Muya U ya Mu thusa;",
+        "Na Muya U ya Mu thusa;",
+        "U ri : Ndi thusa Murena."
+      ]
+    }
+  ],
+  "revision": 1
+}

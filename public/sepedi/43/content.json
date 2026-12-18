@@ -1,0 +1,49 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Robala Tshepong Go Jeso.",
+  "title_english": "Asleep In Jesus",
+  "hymnal_references": "CS 489",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Robala tshepong go Jeso",
+        "Mo go sa tsogweng ka sello",
+        "O khuditše ka boroko",
+        "A ka se tsošwe le go tshwenywa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ithobalele go Jeso",
+        "Boroko bjo bo monate",
+        "Go ikhutša o le tshepong",
+        "Kholofelong ya bosafeleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Robala go Jeso khutšong",
+        "Tsogo ya gwe ke e kgethwa",
+        "Ga go poifo, tahlego",
+        "Tše širang matl 'a Mophološi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Robala mme o tlo tsošwa",
+        "Phalafala ge e letšwa",
+        "Go phatloge le lebitla",
+        "O tsošwe ka bosafeleng"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Zambara Razarurirwa Ini",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zambara rakazarurwa Kuti ini ndipinde;",
+        "Muchinjiko waM’ponesi Tichauona apo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsa wakadzama kwazvo kuti andizarurire,",
+        "Ini...ini...Rasiyirwa ini.",
+        "(Ini) (ini.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zambara rakazarurwa Kuti vese vapone.",
+        "Vapfumi kana varombo, madzinza kana ndudzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsa wakadzama kwazvo kuti andizarurire,",
+        "Ini...ini...Rasiyirwa ini.",
+        "(Ini) (ini.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pamberi ngatifambenyi, richakandozarurwa,",
+        "Gashiranyi rudo Rwake, Chiremba nem’chinjiko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsa wakadzama kwazvo kuti andizarurire,",
+        "Ini...ini...Rasiyirwa ini.",
+        "(Ini) (ini.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hunde mhiriyo kwerwizi Totura muchinjiko",
+        "Totakura ‘cho-chiremba Toda Mwari kudenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsa wakadzama kwazvo kuti andizarurire,",
+        "Ini...ini...Rasiyirwa ini.",
+        "(Ini) (ini.)"
+      ]
+    }
+  ],
+  "revision": 1
+}

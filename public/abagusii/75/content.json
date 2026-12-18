@@ -1,0 +1,84 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Nindigetie Manye Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nindigetie manye Yeso,",
+        "'Buya bwaye mboorokie",
+        "Ndor' ogotoreka kwaye,",
+        "'Bwanchani bw'oy'onkwerete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobua, kobua,",
+        "nimomanye Yeso",
+        "Ndor'ogotoreka kwaye,",
+        "'Bwanchani bw'oy'onkwerete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndigetie nyegere Yeso,",
+        "N'obochenu bwaye manye",
+        "'Moik' oye ab'omworokia,",
+        "Konyoroki' onsi a Kristo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobua, kobua,",
+        "nimomanye Yeso",
+        "Ndor'ogotoreka kwaye,",
+        "'Bwanchani bw'oy'onkwerete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Manye Yes' ase Ring'ana,",
+        "Nkwane n'Omonene one",
+        "Erio nyigw' eriogi riaye,",
+        "'Mang'an' aye ab' ayane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobua, kobua,",
+        "nimomanye Yeso",
+        "Ndor'ogotoreka kwaye,",
+        "'Bwanchani bw'oy'onkwerete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Manye Yes'as' obogambi,",
+        "'Bonda, 'Bonene nebiaye",
+        "Bonda bwaye bomenteke,",
+        "'Mogambi bw'omoremb' ache."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobua, kobua,",
+        "nimomanye Yeso",
+        "Ndor'ogotoreka kwaye,",
+        "'Bwanchani bw'oy'onkwerete."
+      ]
+    }
+  ],
+  "revision": 2
+}

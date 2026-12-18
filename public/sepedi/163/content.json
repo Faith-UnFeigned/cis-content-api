@@ -1,0 +1,51 @@
+{
+  "index": "163",
+  "number": 163,
+  "title": "Kenna E! Roma Nna.",
+  "title_english": "Here Am I, Send Me",
+  "hymnal_references": "AH 341 CH 447",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekwa Jeso ge a bitša",
+        "Ke mang a tlo go šoma?",
+        "Mašemo 'a letile puno",
+        "Ngata di wala ke mang?",
+        "Morena o a goelela",
+        "Moputs'o fiwa fela",
+        "Ke mang a tlo go araba",
+        "Kenna e roma nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ge o sa tole lewatle",
+        "Go ya go baheitene",
+        "O ka ba hwetša kgauswi",
+        "ba thuše mo mojakong",
+        "Le ge o se legeloi",
+        "Thero e se tša Paulo",
+        "Bolela rato la Gagwe",
+        "O re O hwetše bohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge o se moleta-kgoro",
+        "Lerakong la Sione",
+        "O šupa tsela' godimo",
+        "Ba hwetše 'phelo, khutšo",
+        "Ka thapelo le dineo",
+        "'Ka dira tše hlokwago",
+        "O ka swana le Arone",
+        "Thuša moporofeta"
+      ]
+    }
+  ]
+}

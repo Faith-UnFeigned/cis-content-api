@@ -1,0 +1,68 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "Ndzi Twa Rito Raku",
+  "title_english": "I Hear Thy Welcome Voice",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Twa Rito Raku, Ri Ndzi Vitanaka;",
+        "Ku Ndzi Hlantswa Engatini, Leyi Halekeke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Ka Wena Ndzi Ta Ko Sweswi;",
+        "Ndzi Hlantswe Hi Yo Ngati, Leyi Halakeke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Hava Matimba, A Ndzi Tisi Nchumu;",
+        "Ndzi Tele Ku Basisiwa Swivini Swa Mina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Ka Wena Ndzi Ta Ko Sweswi;",
+        "Ndzi Hlantswe Hi Yo Ngati, Leyi Halakeke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu Wa Ndzi Vita, U Ta Hi Rirhandzu;",
+        "I Vutomi Na Ku Rhula, Leswi Pfaka Tilweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Ka Wena Ndzi Ta Ko Sweswi;",
+        "Ndzi Hlantswe Hi Yo Ngati, Leyi Halakeke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndza Khensa Tintswalo, Ta Ku Kutsuriwa;",
+        "Yona Nyiko Ya Xikwembu, Eka Valahleki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Ka Wena Ndzi Ta Ko Sweswi;",
+        "Ndzi Hlantswe Hi Yo Ngati, Leyi Halakeke."
+      ]
+    }
+  ]
+}

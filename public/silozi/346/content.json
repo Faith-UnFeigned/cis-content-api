@@ -1,0 +1,59 @@
+{
+  "index": "346",
+  "number": 346,
+  "title": "U Hane Miliko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U hane miliko, ku wa ki sibi,",
+        "Ha u koma u ta kona ndwa yen'wi;",
+        "A ku lwane sinna, u tule bubi,",
+        "Talima ku Jesu, a ku fe maata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U kupe ku Mulena, mi a ku babalele,",
+        "U lata ku ku tusa, aku fe maata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hana ba ba maswe, siya matapa,",
+        "'Bizo la mulimu mu likuteke,",
+        "Hupula u tiye ka pilu ye nde,",
+        "Talima ku Jesu, a ku fe maata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U kupe ku Mulena, mi a ku babalele,",
+        "U lata ku ku tusa, aku fe maata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yena ya ka tula, u fiwa ze nde,",
+        "Ka ku kolwa Jesu, lu ka tula mpi;",
+        "Mi Mulen'a luna, wa lu tiisa,",
+        "Talima ku Jesu, a ku fe maata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U kupe ku Mulena, mi a ku babalele,",
+        "U lata ku ku tusa, aku fe maata."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "158",
+  "number": 158,
+  "title": "Suave Espírito",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Há um suave espírito entre nós,",
+        "É do Espírito de Deus a doce voz.",
+        "Vejo em cada rosto o resplendor",
+        "Da presença do Espírito do Senhor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó Santo Espírito, vindo do Céu,",
+        "Fica conosco, enche-nos de fervor!",
+        "E por tais bênçãos rendemos-Te louvor;",
+        "E assim reavivados vamos todos ser",
+        "Por Teu poder e amor"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Há prazer em cada coração,",
+        "Pois o Espírito desperta em nós o amor,",
+        "E nos faz viver em união,",
+        "Animosos no serviço do Senhor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó Santo Espírito, vindo do Céu,",
+        "Fica conosco, enche-nos de fervor!",
+        "E por tais bênçãos rendemos-Te louvor;",
+        "E assim reavivados vamos todos ser",
+        "Por Teu poder e amor"
+      ]
+    }
+  ],
+  "revision": 1
+}

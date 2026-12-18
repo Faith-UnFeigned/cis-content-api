@@ -1,0 +1,49 @@
+{
+  "index": "163",
+  "number": 163,
+  "title": "Epo Ndi Ntumeni",
+  "title_english": "Here Am I Send Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umfwa Yesu aleita, \"Nani 'leya kubomba?\"",
+        "Mabala nayapya kale, \"Nani ‘leya sombola?\"",
+        "Shikulu abilikisha, Cilambu kapelwafye;",
+        "Nan'engasuka no kwanga, Epo ndi tuma Mfumu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nga tekuti iwe uye, Kwishilya lya fimana;",
+        "Kuti wabasanga bantu, Abalya pepi nobe,",
+        "Tetyu lande ngo mungeli, Nangufye nga Paulo,",
+        "Landa kutemwa kwa Yesu, Bebyatya limufwila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nga teti ube kalinda, pa mulu wa Zioni,",
+        "Kulange nshita yamulu, Nomutende kubantu,",
+        "Ukupepelela bambi Kucite ncito yakwe,",
+        "Kuti waba nga Aroni, Uwa afwile Mose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lintu abantu balefwa, Shikulu alekwita;",
+        "Leko munt'eumfwo leti, 'Ne teti ncite kantu;",
+        "Kabombe ncito 'kupela, temwa kumubombela,",
+        "Asuka ily'alekwita, Tila ndi pano ntuma."
+      ]
+    }
+  ],
+  "revision": 1
+}

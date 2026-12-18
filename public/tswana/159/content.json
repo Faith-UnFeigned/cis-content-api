@@ -1,0 +1,70 @@
+{
+  "index": "159",
+  "number": 159,
+  "title": "Morena Ke Go Tlhoka Jang",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena Ke Go Tlhoka Jang;",
+        "Lefumeng le boleong;",
+        "Ke ya roroma O nkgoge,",
+        "Nnonotshe O mphe pono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka dinako tsotlhe, Morena ke Go tlhoka jang.",
+        "Ka dinako tsotlhe, Mmoloki O ntshegetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Ntswese Bopelonomi, Gonne Ke Leofile;",
+        "O nthute bokoa jwa me, Ke rapelela thata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka dinako tsotlhe, Morena ke Go tlhoka jang.",
+        "Ka dinako tsotlhe, Mmoloki O ntshegetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fa O Nkoga Ke Tshedile; Ke Wa Fa Ke Iikanya.",
+        "Tsamaya le nna botshelong, Wena O tsotlhe go nna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka dinako tsotlhe, Morena ke Go tlhoka jang.",
+        "Ka dinako tsotlhe, Mmoloki O ntshegetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Foo Tsotlhe Tse Di Ka Tlang, Boipelo, Khutsafalo,",
+        "Ke tla nna ke nna go Wena, O ntse O le Monthusi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka dinako tsotlhe, Morena ke Go tlhoka jang.",
+        "Ka dinako tsotlhe, Mmoloki O ntshegetse."
+      ]
+    }
+  ],
+  "revision": 1
+}

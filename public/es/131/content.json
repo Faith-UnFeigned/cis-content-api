@@ -1,0 +1,57 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "Bendito es el nombre de Jesús",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bendito es el nombre de",
+        "Jesús,",
+        "a cuantos le confiesan con",
+        "amor.",
+        "Jesús es Rey por la eternidad,",
+        "¡Aleluya! ¡Aleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tú eres Señor, Castillo y Roca",
+        "fiel;",
+        "el Capitán que lucha contra el",
+        "mal;",
+        "bendita Luz en la oscuridad,",
+        "¡Aleluya! ¡Aleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "3- Que con valor peleen por",
+        "Jesús",
+        "los santos que aman a su",
+        "Salvador.",
+        "Dios les dará, por gracia,",
+        "galardón,",
+        "¡Aleluya! ¡Aleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "De mar a mar y en la Santa",
+        "Ciudad,",
+        "el canto pronto habrá de",
+        "resonar",
+        "al Creador, bendito Redentor:",
+        "¡Aleluya! ¡Aleluya!"
+      ]
+    }
+  ],
+  "revision": 1
+}

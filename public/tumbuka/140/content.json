@@ -1,0 +1,50 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Mazgu Gha Yesu",
+  "title_english": "The Voice Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mazgu gha Yesu ghakati,",
+        "\"Iza upumule,",
+        "Gona, wakuvuka iwe,",
+        "nyekezga pa ine.\"",
+        "Nkhiza kwa iyo umo",
+        "ndiliri wakuvuka,",
+        "Mwa iyo nkhasanga",
+        "mtende wandisanguluska."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mazgu gha Yesu ghakati,",
+        "'Nkhupereka waka,",
+        "Mai gna umoyo umwe,",
+        "pokelera umwe.",
+        "NKhiza kwa Yesu na",
+        "kumwa mu mronga wa moyo,",
+        "Nyota yikamala sono",
+        "nkhukhala mwa iyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mazgu gha Yesu ghakati,",
+        "\"Ndine nyali m'charu,",
+        "Lawiska kwa ine",
+        "kuti kukungwerukire.",
+        "Nkhalawiska Yesu na",
+        "kusangako ungweru,",
+        "Ndipo mu ungwe uwo",
+        "nditi ndendemo swi!"
+      ]
+    }
+  ]
+}

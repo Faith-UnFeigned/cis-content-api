@@ -1,0 +1,50 @@
+{
+  "index": "189",
+  "number": 189,
+  "title": "Naki Yes' Ar'omosani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naki Yes' ar' Omosani,",
+        "Koimoki'ebibe biaito!",
+        "Ngesio ki koa Nyasae,",
+        "Bionsi as'ogosaba.",
+        "Morembe ki togosiria",
+        "Birukunyo twaimokia,",
+        "'Kiagera titomoeti",
+        "Nyasa' as'ogosaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gose ntore n'amatemwa?",
+        "Mochando nore ande?",
+        "Ntokw' omoyo toirere,",
+        "Monen' as' ogosaba",
+        "Ntonyor' Omosani omuya,",
+        "Torasang' obororo",
+        "Yes' omanyir' oboreu,",
+        "Moe as' ogosaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntor' aboro n'egurube,",
+        "Gochandwa n'okogania",
+        "'Motoria nobotamero,",
+        "Moe as' ogosaba",
+        "Basani mbagotamire?",
+        "Motebi' as'ogosaba",
+        "Nakoagat' agokenge,",
+        "Nonyor' omosasoko."
+      ]
+    }
+  ],
+  "revision": 2
+}

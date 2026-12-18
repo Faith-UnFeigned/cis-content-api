@@ -1,0 +1,68 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Jesu Wa Ni Lata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wa ni lata, na ziba, ku bulela Bibele;",
+        "Banana ki ba Jesu, ba fokola, yena nyaa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee, Wa ni lata, Ee, Wa ni lata;",
+        "Ee, Wa ni lata, Ku bulela Linzwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wa ni lata, Na shwile, ku kwalula munyako;",
+        "U ta tapisa libi, Kuli ni te ni kene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee, Wa ni lata, Ee, Wa ni lata;",
+        "Ee, Wa ni lata, Ku bulela Linzwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wa ni lata hahulu, Ha ni li mwa maswabi;",
+        "H'a inzi fa lubona, Jesu Wa ni talima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee, Wa ni lata, Ee, Wa ni lata;",
+        "Ee, Wa ni lata, Ku bulela Linzwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wa ni lata, U ina fa kaufi-kaufi ni na;",
+        "Haiba ni mu lata, Ni ta ya kwa halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee, Wa ni lata, Ee, Wa ni lata;",
+        "Ee, Wa ni lata, Ku bulela Linzwi."
+      ]
+    }
+  ],
+  "revision": 1
+}

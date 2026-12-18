@@ -1,0 +1,35 @@
+{
+  "index": "331",
+  "number": 331,
+  "title": "Yanga Intliziyo Yam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yanga intliziyo yam Ingaphuma ezonweni;",
+        "Wanga umphefumlo wam ungangen’ ebungcweleni.",
+        "Yiva, yiva, Nkosi yam, Yiva ukukhunga kwam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwanga ukuhamba kwam Kungabheka ezulwini;",
+        "Zanga zonk’ izenzo zam Zingayam e-Nkosini.",
+        "Nceda, nceda, Nkosi yam, Nceda ukulinga kwam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwanga ukuvuya kwam Ndingavuya futhi ngawe;",
+        "Kwanga ukuzama kwam Ndingalandelana nawe.",
+        "Vuma, vuma, Nkosi yam, Ndiye ezulwini nam."
+      ]
+    }
+  ],
+  "revision": 1
+}

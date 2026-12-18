@@ -1,0 +1,49 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Ne Nda Langa Ku Cingano",
+  "title_english": "When I Survey The Wonderous Cross",
+  "hymnal_references": "CS 172 AH 89 CH 120 SDAH 154",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ne nda langa ku ciingano",
+        "A ka fwila Mwini Bwami",
+        "Nda amba nsi jisi cintu,",
+        "Nda bu seka bwami bwangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Langa mutwe a maboko,",
+        "A bulowa a luyando",
+        "Sena wa bona luyando",
+        "A kupenga kuli bobo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda kali musowekeli,",
+        "Nda ka nununwa bulowa;",
+        "A ndi leke ku li lemya,",
+        "Pele mu ciingano cakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ne nda jisi nyika yonse,",
+        "Nci cilumbulo cisyonto",
+        "Luyando o luli bobo",
+        "Lu la ita moyo wangu."
+      ]
+    }
+  ]
+}

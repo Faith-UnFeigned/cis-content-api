@@ -1,0 +1,68 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "Ke Utlwa Ntswe Ja ’Go",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Utlwa Ntswe Ja ’Go, Le Mpitsa Morena;",
+        "Go ntlafatswa mading a ’Go, A elang khal’fari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "K’e tla Morena, Ke tla go Wena;",
+        "O ntlhapise mo mading, A elang Khal’fari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Tla Mo Bokoeng, Thata E Go Wena;",
+        "O nntlafatsa lesweng jotlhe, Ke be ke itsheke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "K’e tla Morena, Ke tla go Wena;",
+        "O ntlhapise mo mading, A elang Khal’fari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke Jeso’ Mpiletsang Tumelong, Loratong;",
+        "Tsholofelong le kagisong,’Fatshing le godimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "K’e tla Morena, Ke tla go Wena;",
+        "O ntlhapise mo mading, A elang Khal’fari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tumisang Madi A ’Gwe; Tumisang Poloko;",
+        "Tumisang neo ya Morena, Nonofo ya rona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "K’e tla Morena, Ke tla go Wena;",
+        "O ntlhapise mo mading, A elang Khal’fari."
+      ]
+    }
+  ],
+  "revision": 1
+}

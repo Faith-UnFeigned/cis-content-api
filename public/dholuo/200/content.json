@@ -1,0 +1,100 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Saa Mar Lemo Mogwedhi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Saa mar lemo mogwedhi,",
+        "ka chunywa kulore,",
+        "E nyim Yesu Jawarwa",
+        "bende Osiepwa;",
+        "Kwachopo ire kuom yie,",
+        "ka wageno ritne;",
+        "Wanayud yueyo kanyo,",
+        "wanayud kuwe mar chuny."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa maber mar gweth,",
+        "saano mar lemo;",
+        "Wanayud yueyo kanyo,",
+        "kik yudwa kwaonge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Saa mar lemo mogwedhi,",
+        "ma Jawar sudonwa;",
+        "Chunye ng`won bende oyie",
+        "winjo nyithinde;",
+        "Parruok machando chunywa,",
+        "waweuru kuome;",
+        "Wanayud yueyo kanyo,",
+        "wanayud kuwe mar chuny."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa maber mar gweth,",
+        "saano mar lemo;",
+        "Wanayud yueyo kanyo,",
+        "kik yudwa kwaonge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Saa mar lemo mogwedhi,",
+        "kwasudo nyim Jawar;",
+        "Jo ma temruok oloyo",
+        "noyud kuwe mar chuny;",
+        "En gi chuny makecho ngang`",
+        "wanyise masichwa;",
+        "Wanayud yueyo kanyo,",
+        "wanayud kuwe mar chuny."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa maber mar gweth,",
+        "saano mar lemo;",
+        "Wanayud yueyo kanyo,",
+        "kik yudwa kwaonge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kar saa nogo mar lemo,",
+        "wagene kendo yie",
+        "Kaka gweth ma wakwayo",
+        "wayudo adier;",
+        "Kwageno Ruodhwa adier,",
+        "wanawe parruok te;",
+        "Wanayud yueyo kanyo,",
+        "wanayud kuwe mar chuny."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa maber mar gweth,",
+        "saano mar lemo;",
+        "Wanayud yueyo kanyo,",
+        "kik yudwa kwaonge."
+      ]
+    }
+  ],
+  "revision": 2
+}

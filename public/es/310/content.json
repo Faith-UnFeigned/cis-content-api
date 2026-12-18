@@ -1,0 +1,65 @@
+{
+  "index": "310",
+  "number": 310,
+  "title": "Cristo, centro de mi vida",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cristo, centro de mi vida,",
+        "Salvador en aflicción;",
+        "nadie viene a ti en vano,",
+        "tu paciencia es sin fin."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Del abismo líbrame,",
+        "a tu lado quiero estar",
+        "y por la eternidad",
+        "alabarte sin cesar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cristo, Redentor eterno,",
+        "limpia nuestro corazón;",
+        "que podamos perdonarnos,",
+        "las ofensas olvidar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Del abismo líbrame,",
+        "a tu lado quiero estar",
+        "y por la eternidad",
+        "alabarte sin cesar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cristo, sobre todo reinas,",
+        "eternal es tu poder.",
+        "Infinita es tu gracia",
+        "para todo pecador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Del abismo líbrame,",
+        "a tu lado quiero estar",
+        "y por la eternidad",
+        "alabarte sin cesar."
+      ]
+    }
+  ],
+  "revision": 1
+}

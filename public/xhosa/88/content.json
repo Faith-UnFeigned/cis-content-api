@@ -1,0 +1,76 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Ungandidluli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ungandidluli, Msindisi,",
+        "Yiv’ amazwi am;",
+        "Apho ubabiz’ abanye,",
+        "Mawundive nam"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, Nkosi, yiv’ amazwi am,",
+        "Apho ubabiz’ abanye, Mawundive nam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kweso sihlalo senceba,",
+        "Sendikhona nam;",
+        "Ndiguqile, ndiyhakhala,",
+        "Yiva Nkosi yam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, Nkosi, yiv’ amazwi am,",
+        "Apho ubabiz’ abanye, Mawundive nam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sekukade ndilindile,",
+        "Ndiyathemba nam;",
+        "’Zundibophe, ndaphukile,",
+        "Ndisindise nam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, Nkosi, yiv’ amazwi am,",
+        "Apho ubabiz’ abanye, Mawundive nam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndifikile emthonjeni,",
+        "Nokuphila kwam;",
+        "Ezulwini nasezweni",
+        "Kukho konk’ okwam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, Nkosi, yiv’ amazwi am,",
+        "Apho ubabiz’ abanye, Mawundive nam."
+      ]
+    }
+  ],
+  "revision": 1
+}

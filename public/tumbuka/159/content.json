@@ -1,0 +1,84 @@
+{
+  "index": "159",
+  "number": 159,
+  "title": "Nkhumukhumbani 'Mwe Fumu",
+  "title_english": "How Much I Need Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhumukhumbani 'mwe",
+        "Fumu ndamheni, ndamukavu,",
+        "Mndikore pawoko ndende,",
+        "nkhongono, jiso ndimwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyengo zose Fumu",
+        "nkhumukhumbiskani nadi,",
+        "Nyengo zose Fumu",
+        "Mponoski mundisunge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mundivwalike kuzika",
+        "chivwalo chane chara,",
+        "Mundisambizge kuromba,",
+        "nkhongono zinu pera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyengo zose Fumu",
+        "nkhumukhumbiskani nadi,",
+        "Nyengo zose Fumu",
+        "Mponoski mundisunge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Para mukundirongozga,",
+        "nditondekenge chara,",
+        "Mndimbatiske pa malibwe,",
+        "ungweru wane ndimwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyengo zose Fumu",
+        "nkhumukhumbiskani nadi,",
+        "Nyengo zose Fumu",
+        "Mponoski mundisunge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kunthazi kungawa uli",
+        "chimwemwe, kutengera,",
+        "Ndidemeterere imwe,",
+        "movwiri wane ndimwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyengo zose Fumu",
+        "nkhumukhumbiskani nadi,",
+        "Nyengo zose Fumu",
+        "Mponoski mundisunge."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "Nataka nimjue Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nataka nimjue Yesu, na nizidi kumfahamu,",
+        "Nijue pendo lake tu, wokovu wake kamili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaidi zaidi, nimfahamu Yesu,",
+        "Nijue upendo wake, wokovu wake kamili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nataka nione Yesu, na nizidi kusikia,",
+        "Anenapo kitabuni, kujidhihirisha kwangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaidi zaidi, nimfahamu Yesu,",
+        "Nijue upendo wake, wokovu wake kamili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nataka tena zaidi, daima kupambanua,",
+        "Mapenzi yake nifanye, yale yanayompendeza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaidi zaidi, nimfahamu Yesu,",
+        "Nijue upendo wake, wokovu wake kamili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nataka nikae naye, kwa mazungumzo matamu,",
+        "Nizidi kuwaonyesha, wengine wokovu wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaidi zaidi, nimfahamu Yesu,",
+        "Nijue upendo wake, wokovu wake kamili."
+      ]
+    }
+  ],
+  "revision": 1
+}

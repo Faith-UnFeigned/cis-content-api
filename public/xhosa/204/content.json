@@ -1,0 +1,113 @@
+{
+  "index": "204",
+  "number": 204,
+  "title": "Buya Nyana Wam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "\"Kwizwe labahambi, Aph’ uyekhona,",
+        "Yiva izwi lisithi, ’Nyana wam’.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Buya ke nyana wam Buyel’ ekhaya,",
+        "Ububhadule kude, Yiz’ ekhaya.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "\"Kwilizwe lendlala, Kufa notyhafo,",
+        "Yiza eluthandweni, Nyana wam.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Buya ke nyana wam Buyel’ ekhaya,",
+        "Ububhadule kude, Yiz’ ekhaya.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "\"Shiya konk’ ukulwa, Kubulaleka,",
+        "Usizi nentlungu, O, Nyana wam.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Buya ke nyana wam Buyel’ ekhaya,",
+        "Ububhadule kude, Yiz’ ekhaya.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "\"Umnyang’ uvuliwe, Wena ungowam,",
+        "Ndisakulindele, O, Nyana wam.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Buya ke nyana wam Buyel’ ekhaya,",
+        "Ububhadule kude, Yiz’ ekhaya.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "\"Ubhadule kude, Usahamba na?",
+        "Buya woxolelwa, O, Nyana wam.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Buya ke nyana wam Buyel’ ekhaya,",
+        "Ububhadule kude, Yiz’ ekhaya.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "\"Yiza esidlweni, Akulityelwe,",
+        "Wokonwab’ uphumle, O, Nyana wam.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Buya ke nyana wam Buyel’ ekhaya,",
+        "Ububhadule kude, Yiz’ ekhaya.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "\"Ushiywe zihlobo, Akunabani,",
+        "Mna ndisakuthanda, O, Nyana wam.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Buya ke nyana wam Buyel’ ekhaya,",
+        "Ububhadule kude, Yiz’ ekhaya.\""
+      ]
+    }
+  ],
+  "revision": 1
+}

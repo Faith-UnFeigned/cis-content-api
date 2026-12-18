@@ -1,0 +1,84 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Mpha Bibela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpha Bibela Lesedi Ja Boipelo,",
+        "Go gomotsa motimedi phefong;",
+        "Ga go sefefo se se ka le fitlhang,",
+        "Gonne Jes’ o tsile go boloka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpha Bibela thomo e boitshepo,",
+        "Lesedi ja Gago le tla nkgoga.",
+        "Tao, tsholofetso lorato mmogo,",
+        "Go bo go tswe tsatsi le sa khutleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mpha Bibela Fa Ke Lo Mo Tlalelong",
+        "Fa boleo bo ntlatsa poifo;",
+        "Mpha mafoko a builweng ke Jeso,",
+        "Tsholetsa lobone lwa tumelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpha Bibela thomo e boitshepo,",
+        "Lesedi ja Gago le tla nkgoga.",
+        "Tao, tsholofetso lorato mmogo,",
+        "Go bo go tswe tsatsi le sa khutleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mpha Bibela, Mme Mponesetsa Tsela,",
+        "Nthuta kotsi ya dipuso tseno;",
+        "Bone lole lwa poloko lo tuke,",
+        "Lo bonese tsela ya kagiso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpha Bibela thomo e boitshepo,",
+        "Lesedi ja Gago le tla nkgoga.",
+        "Tao, tsholofetso lorato mmogo,",
+        "Go bo go tswe tsatsi le sa khutleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mpha Bibela Lobone Lwa Botshelo,",
+        "Lo tsholetse phupung e e butsweng",
+        "Mpontsa lesedi ja kwa legodimong,",
+        "Mpontsha kgalalelo kwa Jordane"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpha Bibela thomo e boitshepo,",
+        "Lesedi ja Gago le tla nkgoga.",
+        "Tao, tsholofetso lorato mmogo,",
+        "Go bo go tswe tsatsi le sa khutleng."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Musi A Tshi Vhuya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musi a tshi vhuya U do dzhia vhathu vhawe",
+        "Vhathu vhawe vha do penya vhunga sa Ene"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khare dzi do penya sa naledzi tadulu;",
+        "Vhothe vha do penya sa vhakhethwa vhawe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A vha dzhia, A vha dzhia, vha thubwa nga Ene;",
+        "Vho lugaho vha do penya, nga misi yothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khare dzi do penya sa naledzi tadulu;",
+        "Vhothe vha do penya sa vhakhethwa vhawe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "3.Na vhana vha re vhatuku, vha funa Murena",
+        "Ndi vhakhethwa vha Yehova, Muvhumbi washu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khare dzi do penya sa naledzi tadulu;",
+        "Vhothe vha do penya sa vhakhethwa vhawe"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,45 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Nsikakusiyi",
+  "title_english": "I Will Never Leave Thee",
+  "hymnal_references": "CS 697 AH 301 CH 397",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Taku nentikakusiye, Njakuba andiwe, lyonse;",
+        "Ndiya kukwenzya kabotu Nkambo ka luse lwangu,",
+        "Utayowi utayowi, Pesi konditelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Luwo no lukuzunganya, Kondiita mukulomba,",
+        "Ndiya kuku jatilila, Nkujate a luyando,",
+        "Mukusunkwa mukusunkwa, Ndiya kwitubya nzila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kujulu kwasalala ngwa, Nkobede kwasalala,",
+        "Kukomana kulazula, Konse kuya kubotu,",
+        "Ndilaandiwe ndilaandiwe, Njaku ku sololela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Buumi bwako bula tyompwa, No pengesya mumoyo,",
+        "Masunko naavulisya, Nja kuku sololela,",
+        "Indembela yalu yando, Muli ndime wazunda."
+      ]
+    }
+  ]
+}

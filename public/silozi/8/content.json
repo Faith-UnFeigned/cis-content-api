@@ -1,0 +1,38 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "A Mu Zuhe Ba Kreste",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Masole muzuhe munge liswaniso,",
+        "Mulimu u mu fa maata ka Jesu Mwan'a Hae,",
+        "Tiyelen' ku yena ni mwa maata a Hae,",
+        "Ya sepile maata a Hae, u ta koma luli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yemen' he mutiye, ni ka maata a Hae,",
+        "Mi mu itukiseze ndwa, ka sapalo sa Hae,",
+        "Ha se ku lukile, butata bu fela,",
+        "Se u ta koma ka kreste, u yeme u tiile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha u nze u tiya, lwana u lapele;",
+        "Hataka maat'a lififi, hapa ndwa ka zazi,",
+        "Moya A bize masole, mu tahe balwani,",
+        "Ku fitela Jesu A ta, ku to nga lindume."
+      ]
+    }
+  ],
+  "revision": 1
+}

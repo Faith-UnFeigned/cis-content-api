@@ -1,0 +1,68 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Yesu Kukukhanya Kwezwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ziyacul’ iingelosi; ’Yes’ ukukhanya kwezwe;",
+        "Ngokumkan’ ozelweyo, ’Yes’ ukukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sinokukhanya, kon’ okuhle, Yiza apho kukh’ inceba yaKhe;",
+        "Sikhanyisele imihla yonke, Yesu, kukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vuyani nonke zizwe, ’Yes’ ukukhanya kwezwe;",
+        "Khwazani uloyiso, ’Yes’ ukukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sinokukhanya, kon’ okuhle, Yiza apho kukh’ inceba yaKhe;",
+        "Sikhanyisele imihla yonke, Yesu, kukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Makadunyiswe yena, ’Yes’ ukukhanya kwezwe;",
+        "I-Nkosi yaphakade, ’Yes’ ukukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sinokukhanya, kon’ okuhle, Yiza apho kukh’ inceba yaKhe;",
+        "Sikhanyisele imihla yonke, Yesu, kukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ewe, Nkosi yoxolo, Yesu kukhanya kwezwe;",
+        "Langa lobulungisa, Yesu kukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sinokukhanya, kon’ okuhle, Yiza apho kukh’ inceba yaKhe;",
+        "Sikhanyisele imihla yonke, Yesu, kukhanya kwezwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

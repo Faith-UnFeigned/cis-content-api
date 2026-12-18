@@ -1,0 +1,71 @@
+{
+  "index": "512",
+  "number": 512,
+  "title": "Nunca estéis desanimados",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nunca estéis desanimados:",
+        "gracia divina obtendréis;",
+        "Cristo os sostiene en la lucha,",
+        "y en su poder triunfaréis."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nunca os rindáis, nunca os rindáis,",
+        "nunca os rindáis en las pruebas;",
+        "Cristo las desterrará;",
+        "fiad en Jesús, fiad en Jesús;",
+        "cuanto más duras las luchas,",
+        "tanto más gracia os dará."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si os oprimen las cargas,",
+        "si es sombrío el vivir,",
+        "ved hacia el lado risueño,",
+        "vuestro camino al seguir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nunca os rindáis, nunca os rindáis,",
+        "nunca os rindáis en las pruebas;",
+        "Cristo las desterrará;",
+        "fiad en Jesús, fiad en Jesús;",
+        "cuanto más duras las luchas,",
+        "tanto más gracia os dará."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nunca estéis desanimados:",
+        "su brazo os sostendrá;",
+        "siempre confiad en su gracia;",
+        "vuestro luchar premiará."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nunca os rindáis, nunca os rindáis,",
+        "nunca os rindáis en las pruebas;",
+        "Cristo las desterrará;",
+        "fiad en Jesús, fiad en Jesús;",
+        "cuanto más duras las luchas,",
+        "tanto más gracia os dará."
+      ]
+    }
+  ],
+  "revision": 1
+}

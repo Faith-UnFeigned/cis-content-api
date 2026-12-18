@@ -1,0 +1,60 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Nthano Ya Yesu Uzeni",
+  "title_english": "Tell Me The Story Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nthano ya Yesu uzeni, Lemba mu mtimangamu;",
+        "Nthano yodala uzeni, Nthano yoposa zonse.",
+        "Nyimbo ya ’ngelo uzeni, Nthawi yobadwa Yesu,",
+        "Ulemelero kwa Mlungu, Ndipo mtendere pano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nthano ya Yesu uzeni, Lemba mu mtimangamu,",
+        "Nthano yodala uzeni, Nthano yoposa zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nena masiku ajawo, Mbuye nasala kudya,",
+        "Anayesedwa koopsa, Koma analakika.",
+        "Za ntchito yake uzeni, Ndi za zisoni zake,",
+        "Anazunzidwa kolimba, Mphawi wopanda kwao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nthano ya Yesu uzeni, Lemba mu mtimangamu,",
+        "Nthano yodala uzeni, Nthano yoposa zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Za mtanda wake uzeni, Ndi za zowawa zake,",
+        "Za manda ake uzeni, Ndi za kuuka kwake.",
+        "M’nthano ndiona chikondi, Cha Yesu, Mbuye wanga,",
+        "Mmene ndiimva ndilira, Anawombola ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nthano ya Yesu uzeni, Lemba mu mtimangamu,",
+        "Nthano yodala uzeni, Nthano yoposa zonse."
+      ]
+    }
+  ],
+  "revision": 1
+}

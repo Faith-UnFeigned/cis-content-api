@@ -1,0 +1,64 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "N'Yeso Tai Nche",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "N'Yeso, tai nche, Kristo,",
+        "Anchwe naend' asikwe;",
+        "N'Yeso, tai nche,",
+        "'Manywe, aigweke,",
+        "N'Yeso, tai nche,",
+        "As' ebikorwa bionsi",
+        "N'Yeso, tai nche,",
+        "'s'ebirengererio."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "N'Yeso tai nche,",
+        "Aremi' as'obororo;",
+        "N'Yeso tai nche,",
+        "Atinyi'amariga,",
+        "N'Yeso tai nche,",
+        "Aimokie egurube,",
+        "N'Yeso tai nche,",
+        "Aserie obwoba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "N'Kristo, bweka,",
+        "Tinkwana ayar'amabe;",
+        "N'Kristo, bweka,",
+        "Tintera amabe",
+        "N'Kristo, bweka,",
+        "Tinyeimokia igoro,",
+        "N'Kristo, bweka,",
+        "Tinyetang'ania inche."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "N'Kristo, bweka,",
+        "Ner' 'okong'isanekia,",
+        "N'Kristo, bweka,",
+        "Obogima bwane,",
+        "N'Kristo, bweka,",
+        "Mobere nomoy'one,",
+        "N'Kristo, bweka,",
+        "'Ns'eye na Igoro."
+      ]
+    }
+  ],
+  "revision": 2
+}

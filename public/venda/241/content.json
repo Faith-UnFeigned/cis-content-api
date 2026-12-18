@@ -1,0 +1,72 @@
+{
+  "index": "241",
+  "number": 241,
+  "title": "Shango la Beula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndo swika shangoni liswa, lupfumo lwalo ndi lwanga;",
+        "Afho tshedzani tsha vhudi, vhusiku a vhu ho hone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shango la ngei Kanana, nda ima kha thavha yalo;",
+        "Nda sedza zwa seli halo, afho hu re na nndu yanga;",
+        "Ndi do vhona-vho tadulu, haya ha lini na lini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu u tshimbila na nne, Ri tshimbila ri tshi amba;",
+        "O mpfara nga tshanda tshawe, U khou nyisa-vho tadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shango la ngei Kanana, nda ima kha thavha yalo;",
+        "Nda sedza zwa seli halo, afho hu re na nndu yanga;",
+        "Ndi do vhona-vho tadulu, haya ha lini na lini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hu na munukho wa-vhudi, u bvaho kha iyo miri;",
+        "Hu na maluvha avhudi. Hu na madi a vhutshilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shango la ngei Kanana, nda ima kha thavha yalo;",
+        "Nda sedza zwa seli halo, afho hu re na nndu yanga;",
+        "Ndi do vhona-vho tadulu, haya ha lini na lini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nyimbo dza ngei tadulu, dzi pfala ndevheni dzanga;",
+        "Vharunwa vha imbelela nyimbo dzau renda khotsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shango la ngei Kanana, nda ima kha thavha yalo;",
+        "Nda sedza zwa seli halo, afho hu re na nndu yanga;",
+        "Ndi do vhona-vho tadulu, haya ha lini na lini."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,106 @@
+{
+  "index": "204",
+  "number": 204,
+  "title": "Tikweni Ra Matiko",
+  "title_english": "Welcome! Wonderer, Welcome!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tikwen Ra Matiko,",
+        "U Yeke Kona; Ndza Ku Vitana, “N’wananga Vuya!”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsendzeleki Tana, Vuya Kaya; U Ta Amukeriwa, Vuya Kaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tikwen Ra Ndlala Evuswetini; Vuya Malwandlen,",
+        "“N’wananga Vuya!”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsendzeleki Tana, Vuya Kaya; U Ta Amukeriwa, Vuya Kaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Siya Madzolonga, Nhlomulo, Ntseno; Ku Vabya Moyen,",
+        "“N’wananga Vuya!”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsendzeleki Tana, Vuya Kaya; U Ta Amukeriwa, Vuya Kaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nyangwa Yi Pfuriwe,",
+        "Hi Nsovo Vuya; Wa Ha Rhambiwa, “N’wananga Vuya!”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsendzeleki Tana, Vuya Kaya; U Ta Amukeriwa, Vuya Kaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "U Tsandzekile,",
+        "Swi Ringanile; U Rivalelwe “N’wananga Vuya!”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsendzeleki Tana, Vuya Kaya; U Ta Amukeriwa, Vuya Kaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Swakudya Hi Leswi,",
+        "Tana U Ta Dya; Swa Hi Ringana, “N’wananga Vuya!”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsendzeleki Tana, Vuya Kaya; U Ta Amukeriwa, Vuya Kaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "U Le Vuswetini, Maxangu Ntsena; Ndza Kamukela,",
+        "“N’wananga Vuya!”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsendzeleki Tana, Vuya Kaya; U Ta Amukeriwa, Vuya Kaya."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "index": "321",
+  "number": 321,
+  "title": "Jesu Ne Nzila",
+  "title_english": "Jesus Is The Way",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu nenzila iya kuli taata;",
+        "Iya kuli Taata, Iya kuli Taata,",
+        "Jesu ne nzila iya kuli Taata;",
+        "Kuli kukomana, Kukomana lyoonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koboola tweende ku nganda ya Taata;",
+        "Kunganda ya Taata, kunganda ya Taata;",
+        "Koboola tweende kunganda ya Taata,",
+        "Kuli kukomana, kukomana lyoonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkasame musyini munganda ya Taata;",
+        "Munganda ya Taata, Munganda ya Taata;",
+        "Nkasame musyini munganda ya Taata,",
+        "Kuli kukomana, kukomana lyoonse."
+      ]
+    }
+  ]
+}

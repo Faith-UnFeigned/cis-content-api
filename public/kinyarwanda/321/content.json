@@ -1,0 +1,64 @@
+{
+  "index": "321",
+  "number": 321,
+  "title": "Reb'Ibimenyetso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Reb'ibimenyetso by'urugendo,",
+        "Reb'ibimenyetso birashira,",
+        "By'imyak'ishize by'ubwami bune,",
+        "Twe turi hehe, Reb'urugendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Reba ibimenyetso by'ubuhanuzi,",
+        "By'ibihe byashize by'ubwami bune,",
+        "Reba ibimenyetso by'ubuhanuzi,",
+        "Byose byarangiye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Abasiriya bategets'isi,",
+        "Haz'Abamedi n'Abaperesi,",
+        "Abagiriki batway'iyi si,",
+        "Haz'Abaroma, Twe turi hehe?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Reba ibimenyetso by'ubuhanuzi,",
+        "By'ibihe byashize by'ubwami bune,",
+        "Reba ibimenyetso by'ubuhanuzi,",
+        "Byose byarangiye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ko turi mu bihe by'intege nke,",
+        "Iby'ibumba n'icyuma byavanzwe,",
+        "Nuko tuzareb'uko bizaba Yes'agarutse,",
+        "Kwim'ingoma ye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Reba ibimenyetso by'ubuhanuzi,",
+        "By'ibihe byashize by'ubwami bune,",
+        "Reba ibimenyetso by'ubuhanuzi,",
+        "Byose byarangiye."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "A Dekyee Hann De Bɔkɔɔ",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Adekyee hann de bɔkɔɔ",
+        "Retwam fi yɛn anim kɔ:",
+        "Yɛapɔn yɛn nnwuma yi no,",
+        "W'ra yɛne Wo bɛkasa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wō a W'ani hu ade ny'naa",
+        "Na b'ribiara nhinta Wo,",
+        "Fa mfomso a ada adi",
+        "Ne kokoam bɔn' biara f'ri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ͻrenkyɛ, adekyee hann",
+        "Betwam afi yɛn so kōraa;",
+        "B'rč a 'w'rɛhow ny'naa atwam no,",
+        "'W'ra ma yɛmmɛtra Wo nkyɛn."
+      ]
+    }
+  ],
+  "revision": 1
+}

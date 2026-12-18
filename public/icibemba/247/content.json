@@ -1,0 +1,54 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Lisheni Ndibu",
+  "title_english": "Ring The Bells Of Heaven",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lisheni indibu kulyu buseko, Pa muntu wafuma ku bubi;",
+        "Wishi alemukumanya mu nshila, Amusengela walubile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lulu-mbi baimba bangeli, Lulu-mbi lisheni amasese:",
+        "Abalubulwa baleimbo lwimbo, Baleimba lwa kulubulwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lisheni indibu kuli buseko, Walubile nomba nabwela;",
+        "Apusushiwa kufuma ku bubi, Wene afyalwa cipya cipya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lulu-mbi baimba bangeli, Lulu-mbi lisheni amasese:",
+        "Abalubulwa baleimbo lwimbo, Baleimba lwa kulubulwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lisheni Indibu ku mutebeto, Bangeli baleimbo bwansho;",
+        "Twaleni ilyashi liye kutali, Watemwikwa nafyalwa lelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lulu-mbi baimba bangeli, Lulu-mbi lisheni amasese:",
+        "Abalubulwa baleimbo lwimbo, Baleimba lwa kulubulwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

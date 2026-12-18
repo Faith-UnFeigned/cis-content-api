@@ -1,0 +1,49 @@
+name: Sync hymn content
+
+on:
+  repository_dispatch:
+    types: [hymnals-updated]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out content API
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check out hymn source
+        uses: actions/checkout@v4
+        with:
+          repository: TinasheMzondiwa/cis-hymnals
+          ref: ${{ github.event.client_payload.source_sha || 'main' }}
+          path: source
+      - name: Generate hymn files
+        run: npm run sync:hymns
+        env:
+          HYMNALS_SOURCE_DIR: source/v2
+      - name: Validate generated JSON
+        run: npm run validate
+      - name: Commit and push generated content
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public
+          if git diff --cached --quiet; then
+            echo "No generated content changes."
+            exit 0
+          fi
+          git commit -m "Sync hymn content from source"
+          git push
+      - name: Deploy updated content to Cloudflare
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy

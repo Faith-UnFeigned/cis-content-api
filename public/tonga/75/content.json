@@ -1,0 +1,54 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Zinjizye",
+  "title_english": "Hark! Tis The Shepherd's Voice",
+  "hymnal_references": "CS 561 AH 347 CH 625 SDAH 361",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A! Mwembezi natelela Imbelele zilalila,",
+        "Mu malundu zya zimina Koya ukazipilusye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zinjizye, zinjizye Zinjizye muluba lwazyo",
+        "Zinjizye, zinjizye, Zinjizye zifutuke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nguni u yanda kuunka Kuzipilusya muluba",
+        "Nguni uya kuzigwasya Zilyo kezye mu cimpati."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zinjizye, zinjizye Zinjizye muluba lwazyo",
+        "Zinjizye, zinjizye, Zinjizye zifutuke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zilalila zya zimina A mu malundu malamfu,",
+        "Telela Jesu ulaamba Ukazi nyone muluba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zinjizye, zinjizye Zinjizye muluba lwazyo",
+        "Zinjizye, zinjizye, Zinjizye zifutuke."
+      ]
+    }
+  ]
+}

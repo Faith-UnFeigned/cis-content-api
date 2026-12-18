@@ -1,0 +1,38 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Hora Feliz do Pôr-do-Sol",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hora feliz do pôr-do-sol,",
+        "Hora de paz e comunhão,",
+        "Hora de luz celestial,",
+        "Hora de fé e de oração."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bênçãos de paz, de amor e luz,",
+        "Para os fiéis vem dar Senhor.",
+        "Vimos a Ti com gratidão,",
+        "Para cantar em Teu louvor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh! Como é bom aqui sentir",
+        "Teu divinal e eterno amor!",
+        "Dá-nos, ó Deus, o Teu perdão,",
+        "Graça e poder, ó bom Senhor!"
+      ]
+    }
+  ],
+  "revision": 1
+}

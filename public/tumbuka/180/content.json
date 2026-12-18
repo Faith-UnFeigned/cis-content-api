@@ -1,0 +1,66 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "Nyengo Yakwiza Fumu Ntha Tikumanya",
+  "title_english": "We Know Not The Hour",
+  "hymnal_references": "CH 540",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyengo yakwiza Fumu ntha tikumanya,",
+        "Vimanyikwiro vikuphara wakwiza,",
+        "Kuti wizengeso n'phangano liweme,",
+        "Nyengo ntha timanye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wizenge (wizenge) tinozgeke,",
+        "tiLinde, WIzenge (wizenge)HaLeLuya! HaLeLuya!",
+        "Izenge m'mabingu m'uchindami wa wiske",
+        "Nyengo ntha timanye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuli chiponosko kwa wakuchipenja,",
+        "Unenesko uli m'mazgu gha Chiuta,",
+        "Uchimi wose ukulongola suzgo,",
+        "Nyengo ntha timanye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wizenge (wizenge) tinozgeke,",
+        "tiLinde, WIzenge (wizenge)HaLeLuya! HaLeLuya!",
+        "Izenge m'mabingu m'uchindami wa wiske",
+        "Nyengo ntha timanye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ttirombenge nyali zikugolera,",
+        "Titiyimbenge kumanya suz mnthazi,",
+        "inindizgenge yisuke Fumu yize,",
+        "Nyengo ntha timanye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wizenge (wizenge) tinozgeke,",
+        "tiLinde, WIzenge (wizenge)HaLeLuya! HaLeLuya!",
+        "Izenge m'mabingu m'uchindami wa wiske",
+        "Nyengo ntha timanye."
+      ]
+    }
+  ]
+}

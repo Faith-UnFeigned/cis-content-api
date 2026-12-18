@@ -1,0 +1,72 @@
+{
+  "index": "156",
+  "number": 156,
+  "title": "Mantšu A Kgalefo A Se Tšwe",
+  "title_english": "Angry Words Oh, Le Them Never",
+  "hymnal_references": "CS 581",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mantšu a kgalefo a se",
+        "Tšwe ka dipounama",
+        "A a tlošwe ke tše di",
+        "Botse tše di tšwago pelong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lena ratanang (le ratane)",
+        "Go bolela phološi (le ratane)",
+        "Bana ekwang taelo ya Tate",
+        "(ke taelo ya Tate)",
+        "Lena ratanang (le ratane)",
+        "Go bolela M'phološo (le ratane)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lerato ke le hlwekilego",
+        "Bogwera bo a tshepagala",
+        "Di se ke tša sengwa fela",
+        "Ka lebaka la botlatla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lena ratanang (le ratane)",
+        "Go bolela phološi (le ratane)",
+        "Bana ekwang taelo ya Tate",
+        "(ke taelo ya Tate)",
+        "Lena ratanang (le ratane)",
+        "Go bolela M'phološo (le ratane)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lentšwunyana la kgalefo",
+        "Le ferekanya pelo",
+        "Tše botse tša bophelo",
+        "Di robjwa ke le le tee fela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lena ratanang (le ratane)",
+        "Go bolela phološi (le ratane)",
+        "Bana ekwang taelo ya Tate",
+        "(ke taelo ya Tate)",
+        "Lena ratanang (le ratane)",
+        "Go bolela M'phološo (le ratane)"
+      ]
+    }
+  ]
+}

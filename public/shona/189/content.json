@@ -1,0 +1,52 @@
+{
+  "index": "189",
+  "number": 189,
+  "title": "Hapana Musha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hatina musha panyika",
+        "Hatifari kuva pano",
+        "Zvinofadza mweya yedu",
+        "Kutswaka musha unowuya",
+        "Kutswaka musha unowuya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hatina musha panyika",
+        "Tinoda musha \\‘rikure",
+        "Zita rawo Izioni",
+        "Unopenya nguva dzose",
+        "Unopenya nguva dzose"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musha une runyararo",
+        "Vafambi vachazorora",
+        "Da ndine mapapiro",
+        "Ndayiuya ndizorore",
+        "Ndayiuya ndizorore"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mweya wangu chinyarara!",
+        "Mwari anoziva nguva",
+        "Ndichaita kuda kwake",
+        "Iye ondipa zororo",
+        "Iye ondipa zororo"
+      ]
+    }
+  ],
+  "revision": 1
+}

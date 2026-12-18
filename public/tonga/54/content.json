@@ -1,0 +1,85 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "Muya Usalala",
+  "title_english": "One Thing I Of The Lord",
+  "hymnal_references": "CS 19 AH 243 CH 634",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyanda cintu comwi buyo",
+        "Nkaambo ndakawida muntimba;",
+        "A mulimo a mu meenda,",
+        "Undisanzye, undisanzye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kondisanzya onse moyo",
+        "A meenda na amulilo",
+        "Na undisanzye mu cibi",
+        "Na cizwe coonse mu moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na wandijalula meso,",
+        "Ndiya ku kulumbaizya;",
+        "Nyanda buumi bulule me",
+        "Ta ku cimbi ncendiyanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kondisanzya onse moyo",
+        "A meenda na amulilo",
+        "Na undisanzye mu cibi",
+        "Na cizwe coonse mu moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Namuya wasanzyikwa bu",
+        "Meso aya kulangisya",
+        "Nkaambo kulindiwe julu;",
+        "Litondezya ibulemu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kondisanzya onse moyo",
+        "A meenda na amulilo",
+        "Na undisanzye mu cibi",
+        "Na cizwe coonse mu moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndila sola kuli bosya,",
+        "Kuli gusya Zinyonyono",
+        "Na kuba boobo O Mwami",
+        "Nsiyelede Mwami wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kondisanzya onse moyo",
+        "A meenda na amulilo",
+        "Na undisanzye mu cibi",
+        "Na cizwe coonse mu moyo."
+      ]
+    }
+  ]
+}

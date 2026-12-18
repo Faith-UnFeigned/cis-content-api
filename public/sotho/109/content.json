@@ -1,0 +1,53 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Lekantsoe ’Me U Chatsi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mohla moahloli A re, Lekanyetsang bofelo,",
+        "Re tla ba tje ka gauda? Kapa tje ka lefifi.."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U lekantsoe ke Morena, ’Me u chatsi;",
+        "U sebelitse hantle, Kapa U chatsi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A re tla utloa ha ho thoe, “Mohlanka ea khabane;",
+        "U sebelitse hantle, Kapa U chatsi, na?”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U lekantsoe ke Morena, ’Me u chatsi;",
+        "U sebelitse hantle, Kapa U chatsi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na re tla mamela moea, ha ntse re kopa mohau,",
+        "Kapa re tla lieha, Ho be ho  llaeloe ts’enyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U lekantsoe ke Morena, ’Me u chatsi;",
+        "U sebelitse hantle, Kapa U chatsi?"
+      ]
+    }
+  ],
+  "revision": 1
+}

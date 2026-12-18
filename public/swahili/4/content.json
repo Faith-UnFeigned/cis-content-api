@@ -1,0 +1,62 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Jina la Yesu, Salamu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jina la Yesu, salamu! lisujudieni,",
+        "Ninyi mbinguni, hukumu na enzi mpeni.",
+        "Ninyi mbinguni, hukumu na enzi mpeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Enzi na apewe kwenu, watetea dini;",
+        "Mkuzeni Bwana wenu, na enzi mpeni.",
+        "Mkuzeni Bwana wenu, na enzi mpeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Enyi mbegu ya rehema, nanyi msifuni",
+        "Mmeponywa kwa neema, na enzi mpeni.",
+        "Mmeponywa kwa neema, na enzi mpeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wenye dhambi kumbukeni, ya msalabani.",
+        "Kwa furaha msifuni, na enzi mpeni.",
+        "Kwa furaha msifuni, na enzi mpeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kila mtu duniani msujudieni,",
+        "Kote-kote msifuni, na enzi mpeni.",
+        "Kote-kote msifuni, na enzi mpeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Sisi na wao pamoja tu mumo sifani.",
+        "Milele sifa ni moja, ni enzi mpeni.",
+        "Milele sifa ni moja, ni enzi mpeni."
+      ]
+    }
+  ],
+  "revision": 1
+}

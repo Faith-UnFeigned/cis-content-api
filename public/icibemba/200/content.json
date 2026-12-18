@@ -1,0 +1,39 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Uli Wa Mushilo",
+  "title_english": "Holy, Holy, Holy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uli wa mushilo, Lesa wa maka!",
+        "Ulucelo celo twakulamwimbila;",
+        "Uli wa mushilo, Wa luse Mfumu!",
+        "Mwine wa fyonse, Uwa pe na pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uli wa mushilo, Pano pa calo;",
+        "Bangeli bawila pa makasa yenu,",
+        "Bonse ba kumulu ba la mupepa;",
+        "Niwe fye weka uwa pe na pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nangu wingafimbwa ne mfifi 'kulu,",
+        "Ne linso lya muntu teti limumone,",
+        "Uli wa mushilo, Umbi takuli;",
+        "Wa luse wa ma-ka, Wa mushilo."
+      ]
+    }
+  ],
+  "revision": 1
+}

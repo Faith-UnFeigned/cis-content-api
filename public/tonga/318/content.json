@@ -1,0 +1,42 @@
+{
+  "index": "318",
+  "number": 318,
+  "title": "Njila Lusyomo",
+  "title_english": "Enter Faith",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkubotu kusyomeka Ikuti (2)",
+        "Tusanduke, Tusiye zibi",
+        "Tuzumine Mwami njila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Njila, njila lusyomo, Njila njila (2)",
+        "Lusyomo, njila, njila, lusyomo,",
+        "Tuzumine Mwami njila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkubotu kupaila Ikuti tusanduke (2)",
+        "Tusiye zibi tuzumine, Mwami njila"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkubotu kusanduka Ikuti tusyomeke  (2)",
+        "Tusanduke, Tuzumine Mwami njila."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "index": "293",
+  "number": 293,
+  "title": "Jesu Niendaga Nduike",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ nĩendaga nduĩke, ta mĩrũri ya riũa;",
+        "Ndĩmũtheragĩre wega, Nĩguo akenage."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mĩrũri, Mĩrũri,",
+        "Jesũ nĩendaga mĩrũri;",
+        "Mĩrũri, Mĩrũri",
+        "Tũrĩ mĩrũri yake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesũ nĩendaga ndũĩke, Wa kwendana na andũ;",
+        "Ndĩmoonagie wega mũno, ũrĩa angenagia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mĩrũri, Mĩrũri,",
+        "Jesũ nĩendaga mĩrũri;",
+        "Mĩrũri, Mĩrũri",
+        "Tũrĩ mĩrũri yake."
+      ]
+    }
+  ],
+  "revision": 1
+}

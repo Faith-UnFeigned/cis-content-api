@@ -1,0 +1,49 @@
+{
+  "index": "161",
+  "number": 161,
+  "title": "Tsamwali Ndiri Naye",
+  "title_english": "My Lord And I",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsamwali ndili naye Wokondakondadi;",
+        "Akonda ’ne koposatu, Akonda konseko;",
+        "Ndikhala ndi tsamwaliyo, Ndimkonda bwinotu;",
+        "Pamodzi ndi Ambuye Ndikhalabe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndifo’ka ndithu mwina, Adziwa Mbuyeyo;",
+        "Auza ’ne ndimtsamire, Andithangatatu;",
+        "Anditsogoza inetu, Mwa kuunikako,",
+        "Limodzi ndi Ambuye Ndiyendabe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zokondwa, za chisoni, Ndiuza Mbuyeyo;",
+        "Ndiuza Mbuye zonsetu Za mtima mwangamo;",
+        "Auza ’ne chochitatu, Anena, Yesanso;",
+        "Pamodzi ndi Ambuye Ndinenabe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Adziwa ndikufuna, Kukopa winayo,",
+        "Auza ’ne kupitatu Kunena nayenso;",
+        "Chikondi cha Mulunguyo, Ndi imfa ya Yesu;",
+        "Pamodzi ndi Ambuye Ndichitabe."
+      ]
+    }
+  ],
+  "revision": 1
+}

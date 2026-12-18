@@ -1,0 +1,65 @@
+{
+  "index": "091",
+  "number": 91,
+  "title": "¿Qué niño es este?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "¿Qué niño es este",
+        "que yace en el regazo de María?",
+        "¿A quién los ángeles cantan",
+        "mientras en vela están los pastores?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Él es Jesús, el Rey,",
+        "a quien cantaron los ángeles.",
+        "Dad, dad alabanza y honra",
+        "al niño de María."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "¿Por qué en pesebre humilde está",
+        "donde yacen bueyes y asnos?",
+        "Es por amor que el Verbo",
+        "se hizo hombre y vivió entre nosotros."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Él es Jesús, el Rey,",
+        "a quien cantaron los ángeles.",
+        "Dad, dad alabanza y honra",
+        "al niño de María."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Traedle oro, incienso y mirra,",
+        "y dadle ricos presentes.",
+        "El Rey de reyes la vida da;",
+        "entronadle en los corazones."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Él es Jesús, el Rey,",
+        "a quien cantaron los ángeles.",
+        "Dad, dad alabanza y honra",
+        "al niño de María."
+      ]
+    }
+  ],
+  "revision": 1
+}

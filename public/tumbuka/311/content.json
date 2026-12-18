@@ -1,0 +1,56 @@
+{
+  "index": "311",
+  "number": 311,
+  "title": "Imwe Mzimu Wa Chiuta",
+  "title_english": "O Spirit Of The Living God",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imwe Mzimu wa Chiuta mukhale mwa ine,",
+        "Vyane vyose nkhupereka kwa Imwe Wadada."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M'ndizuzge, mndizuzge mndizuzge",
+        "na Mzimu Mtuwa, M'ndizuzge,",
+        "mndizuzge kuti ndi we winu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khumbiro linu Chiuta nkhukhumba ndifiske,",
+        "Ntha nkhukhumbaso chinyake m'ndizuzge na Mzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M'ndizuzge, mndizuzge mndizuzge",
+        "na Mzimu Mtuwa, M'ndizuzge,",
+        "mndizuzge kuti ndi we winu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndirije kanthu kaweme ako ndingam pani,",
+        "Mutozge mutima wane na ndopa za Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M'ndizuzge, mndizuzge mndizuzge",
+        "na Mzimu Mtuwa, M'ndizuzge,",
+        "mndizuzge kuti ndi we winu."
+      ]
+    }
+  ]
+}

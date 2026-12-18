@@ -1,0 +1,39 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Ndeimba Maka Ya Mfumu",
+  "title_english": "I Sing The Mighty Power",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndeimba maka ya Mfumu, Yapangile mpili:",
+        "Yapangile na mabemba, No lwelele pamo:",
+        "Ndeimba mano ye funde, Kasuba ukuteka;",
+        "Ku mweshi apele funde, Kabili ku ntanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndetota busuma bwakwe, Kupele cakulya;",
+        "Apangile nama shonse, Ku mashiwi yakwe;",
+        "Konse fye Mfumu ndemona, Ifintu mwachitile;",
+        "Nangu ndemona panshi fye, Nelyo mulwelele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maluba yonse yatweba lulumbi lwa Mfumu;",
+        "Amakumbi ne fipupu, Fyatumwa na Lesa;",
+        "Bonse bapoka umweo, Baletekwa na Imwe;",
+        "Takuli cifulo kuno, Kufisa ku mulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,57 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Mmopi Le Kgoši Ya Ka",
+  "title_english": "My Maker And My King",
+  "hymnal_references": "AH 54 CH 71",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mmopi, Kgoši ya ka",
+        "tša ka ke tša Gago",
+        "Ke wena motswedi wa ka",
+        "Wa mahlatse ohle",
+        "Ke wena motswedi wa ka",
+        "Wa mahlatse ohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bopiwa sa Gago",
+        "Ke phela go wena",
+        "Modimo wa ka bohlokwa",
+        "bjago bo retwe",
+        "Modimo wa ka bohlokwa",
+        "bjago bo retwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Morena nka go fa eng?",
+        "Tšohle ke tša Gago",
+        "'Rato la 'Go le kgopela",
+        "pelo e lebogang",
+        "Rato la 'Go le kgopela",
+        "pelo e lebogang:"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntšhušumetše moyeng",
+        "Takatšo le lentšu",
+        "E be tša gago ka mehla",
+        "Lentšu le takatšo e",
+        "be tša Gago ka mehla",
+        "Lentšu le takatšo"
+      ]
+    }
+  ]
+}

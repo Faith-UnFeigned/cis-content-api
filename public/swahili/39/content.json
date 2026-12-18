@@ -1,0 +1,64 @@
+{
+  "index": "039",
+  "number": 39,
+  "title": "Ati Kuna Mvua Njema",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuna mvua ya baraka, Bwana nimesikia,",
+        "Unawamwagia wote, bure wanaipata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na mimi, Na mimi, Bwana uninyeshee?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sinipite Baba Mwema, dhambini nimezama,",
+        "Rehema ni za daima, Bwana, unioneshe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na mimi, Na mimi, Bwana uninyeshee?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sinipite, Yesu mwema, niwe nawe daima,",
+        "Natamani kukwandama, Bwana, unichukue."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na mimi, Na mimi, Bwana uninyeshee?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sinipite, Roho Mwema, Mpaji wa uzima,",
+        "Nawe shahidi wa wema, Bwana wema unipe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na mimi, Na mimi, Bwana uninyeshee?"
+      ]
+    }
+  ],
+  "revision": 1
+}

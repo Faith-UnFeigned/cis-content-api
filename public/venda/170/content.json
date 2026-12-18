@@ -1,0 +1,44 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Musiki Murena Wanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musiki Murena wanga ndi livhuha;",
+        "Khathutshelo yau, Tshisima mashudu anga",
+        "Khathutshelo yau, Tshisima mashudu anga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi tshivhumbwa, ndi tshila nga Iwe fhedzi",
+        "Mudzimu wanga Iwe U toda thendo khulu",
+        "Mudzimu wanga Iwe U toda thendo khulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Murena ndi nga itani, zwothe ndi zwau,",
+        "Ndi tama u livhuwa yone khangwelo yanga,",
+        "Ndi tama u livhuwa yone khangwelo yanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vusa muya wanga, nga Maanda makhethwa,",
+        "Uri ndi swikele kha lufuno lwau-vho,",
+        "Uri ndi swikele kha lufuno lwau-vho."
+      ]
+    }
+  ],
+  "revision": 1
+}

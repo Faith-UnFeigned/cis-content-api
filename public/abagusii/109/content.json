@@ -1,0 +1,84 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Tokob'Omosunte",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tokob'Omosunte Yes'ogocha,",
+        "Tokob'Omosunte Yes'ogocha;",
+        "Tokob'Omosunte Yes'ogocha,",
+        "Kobaira abanchwa nka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobaira abanchwa nka ('ra nka),",
+        "Kobaira abanchwa nka ('ra nka);",
+        "Tokob' Omosunte Yes' Ogocha,",
+        "Kobaira abanchwa nka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bororo mbokoba Yes' Ogocha,",
+        "Bororo mbokoba Yes' Ogocha;",
+        "Neb'emambi' engiya Yes'ogocha.",
+        "Kobaira abanchwa nka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobaira abanchwa nka ('ra nka),",
+        "Kobaira abanchwa nka ('ra nka);",
+        "Tokob' Omosunte Yes' Ogocha,",
+        "Kobaira abanchwa nka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kweumia ngokaiy' Eker'agocha,",
+        "Kweumia ngokaiy' Eker'agocha;",
+        "Rigesa rigiya Yes'ogocha,",
+        "Kobaira abanchwa nka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobaira abanchwa nka ('ra nka),",
+        "Kobaira abanchwa nka ('ra nka);",
+        "Tokob' Omosunte Yes' Ogocha,",
+        "Kobaira abanchwa nka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Matera, makwania Yes'ogocha,",
+        "'Matera, makwania Yes'ogocha;",
+        "Koumer' abasani Yes'ogocha;",
+        "Kobaira abanchwa nka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobaira abanchwa nka ('ra nka),",
+        "Kobaira abanchwa nka ('ra nka);",
+        "Tokob' Omosunte Yes' Ogocha,",
+        "Kobaira abanchwa nka."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,79 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Lisheni Intandala Na Maka",
+  "title_english": "Lift Up The Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lisheni inta-ndala namaka; Yesu Mfumu akesa!",
+        "Angisheni mwi-mbe imwe beni; Yesu Mfumu akesa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu akesa, Yesu akesa, Yesu Mfumu akesa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwe mpili lete-ni ifiunda; Yesu Mfumu akesa!",
+        "Aisa no lu-lumbi ulwakwe, Yesu Mfumu akesa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu akesa, Yesu akesa, Yesu Mfumu akesa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na iwe cambe-shi ulandishe, Yesu Mfumu akesa!",
+        "Ulandishishe ku bantu bonse, Yesu Mfumu akesa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu akesa, Yesu akesa, Yesu Mfumu akesa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ifinkukuma filetulanga, Yesu Mfumu akesa!",
+        "Ne fipupu na-fyo nefifine, Yesu Mfumu akesa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu akesa, Yesu akesa, Yesu Mfumu akesa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Twishibila ku-ndupwa bukali, Yesu Mfumu akesa!",
+        "Na mano yafu-lisha mu bantu, Yesu Mfumu akesa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu akesa, Yesu akesa, Yesu Mfumu akesa!"
+      ]
+    }
+  ],
+  "revision": 1
+}

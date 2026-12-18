@@ -1,0 +1,65 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "'Mariogi Onsi Tig 'Atare",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mariogi onsi tigatere,",
+        "'Rieta ria Yeso rigiya;",
+        "'Kobakwa kwa Nyasae oito,",
+        "'Rieta ria Yeso rigiya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rieta rigiya, 'Rieta rigiya,",
+        "Rieta ria Yeso rigiya;",
+        "Rieta rigiya, 'Rieta rigiya,",
+        "Rieta ria Yeso rigiya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nigo rikorusi 'obwoba,",
+        "'Rieta ria Yeso rigiya;",
+        "'Monyene ebib' amwanche,",
+        "'Rieta ria Yeso rigiya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rieta rigiya, 'Rieta rigiya,",
+        "Rieta ria Yeso rigiya;",
+        "Rieta rigiya, 'Rieta rigiya,",
+        "Rieta ria Yeso rigiya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Riasaria nguru chi'ebibe,",
+        "'Rieta ria Yeso rigiya;",
+        "Amanyinga yogosibia,",
+        "'Rieta ria Yeso rigiya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rieta rigiya, 'Rieta rigiya,",
+        "Rieta ria Yeso rigiya;",
+        "Rieta rigiya, 'Rieta rigiya,",
+        "Rieta ria Yeso rigiya"
+      ]
+    }
+  ],
+  "revision": 2
+}

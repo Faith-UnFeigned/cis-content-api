@@ -1,0 +1,69 @@
+{
+  "index": "137",
+  "number": 137,
+  "title": "Ndipa Jesu",
+  "title_english": "Give Me Jesus",
+  "hymnal_references": "CS 315 AH 104 CH 596 SDAH 305",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tola nyika ndipa Jesu, Zya nyika Zili buyo,",
+        "Luyando lwakwe luliimvwi, Kukabe kutamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Langa bulamfu bwa luse, Aluyando lupati",
+        "Langa Lufutuko lunji, A buumi butamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tola nyika ndipe Jesu, Ulandikomanisya;",
+        "Mufutuli na ndibamba, Njakwiimba mumapenzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Langa bulamfu bwa luse, Aluyando lupati",
+        "Langa Lufutuko lunji, A buumi butamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tola nyika ndipe Jesu, Mwami ukomanisya;",
+        "Mulweendo lwangu lwanyika, Lonse ulasalazya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Langa bulamfu bwa luse, Aluyando lupati",
+        "Langa Lufutuko lunji, A buumi butamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tola nyika ndipe Jesu, Ndasyoma muciingano;",
+        "Limwi meso ajaluke, Nkabone Mwami wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Langa bulamfu bwa luse, Aluyando lupati",
+        "Langa Lufutuko lunji, A buumi butamani."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Yakakomborerwa Nguwa Yemunamato",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nguwa yekunamata mwoyo uno pfawa",
+        "Touya kuna Jesu M’ponesi wedu",
+        "Nekutenda touya, Kuchishangu chedu",
+        "Orapa wakaneta, Zvakanaka kuwayo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukunamata Tinokomborerwa",
+        "Orapa wakaneta Zvakanaka kuwayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nguwa yekunamata, Tenzi oswedera",
+        "Ane tsitsi kunzwa vana vachichema",
+        "Zvese tinozviisa pamakumbo ake",
+        "Orapa wakaneta, Zvakanaka kuwayo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukunamata Tinokomborerwa",
+        "Orapa wakaneta Zvakanaka kuwayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nguwa yekunamata, apo vano yedzwa",
+        "Toisa kuna Tenzi anobatsira",
+        "Nemwoyo wekunzwira obvisa zvinetso",
+        "Orapa wakaneta, Zvakanaka kuwayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukunamata Tinokomborerwa",
+        "Orapa wakaneta Zvakanaka kuwayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Panguwa yem’namato Tinomusimbira",
+        "Zwikomborero zwese tinozwiwana;",
+        "Mukusimbira iye hakuna dambudzo",
+        "Orapa wakaneta, Zvakanaka kuwayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukunamata Tinokomborerwa",
+        "Orapa wakaneta Zvakanaka kuwayo."
+      ]
+    }
+  ],
+  "revision": 1
+}

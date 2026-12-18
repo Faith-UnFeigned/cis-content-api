@@ -1,0 +1,65 @@
+{
+  "index": "297",
+  "number": 297,
+  "title": "Ruodha, Dak Imiya Tich",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ruodha, dak imiya tich,",
+        "An ahero tiyoni;",
+        "Kat` aonge teko ngang`,",
+        "to agombo tichni, Ruoth;",
+        "Kata luetena tindo,",
+        "tich matindo anyalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ruodha, dak imiya tich,",
+        "an ahero, tiyoni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Puonja, Ruoth, ka pod atin,",
+        "weche kitapi maler;",
+        "Konya mond` aluwi chuth,",
+        "kendo ang`e dwaroni;",
+        "Kaw chunya gi luetena,",
+        "We atini, Ruoth mang`won."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ruodha, dak imiya tich,",
+        "an ahero, tiyoni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Konya ndalo duto te,",
+        "mond` atim gik mabeyo;",
+        "Rit lewa gi luetena,",
+        "chunya mond` ogeni chuth;",
+        "Taya pile kawuotho,",
+        "kik abar e wang`yori."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ruodha, dak imiya tich,",
+        "an ahero, tiyoni."
+      ]
+    }
+  ],
+  "revision": 2
+}

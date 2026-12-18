@@ -1,0 +1,33 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "Utazungani Mbuli Zilundu",
+  "title_english": "Unshaken As The Sacred Hills",
+  "hymnal_references": "CS 789 AH 160 CH 392",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuima mbuli zilundu, Noli mumasunko,",
+        "Muli Leza buumi yuma, Ulakulyokezya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Taaku citu vuna tonse masunko navula,",
+        "Mbuli janza lya luyando, Kubasale bakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bakuyanda kobagwasya, Mwami utamani,",
+        "Baenda mubululami, Amulawo wako."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "index": "271",
+  "number": 271,
+  "title": "Jesu Nienda Twana Tuothe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ nĩenda twana tuothe nĩatwendete na ngoro",
+        "Twana twa kũndũ guothe no ta tũmwe kwĩ Jesũ",
+        "Jesũ nĩenda twana tuothe tũrĩ thĩĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesũ nĩenda twana tuothe nĩenda gũtũrathima",
+        "Natuo tũngĩmwĩtĩkia we no gũtũiguĩra tha",
+        "Jesũ nĩenda twana tuothe tũrĩ thĩĩ"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesũ nĩenda twana tuothe nĩagacoka gũkũ thĩĩ",
+        "Hĩndĩ ĩyo nĩagatũhe handũ hega igũrũ",
+        "Jesũ nĩenda twana tuothe tũrĩ thĩĩ"
+      ]
+    }
+  ],
+  "revision": 1
+}

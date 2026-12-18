@@ -1,0 +1,41 @@
+{
+  "index": "271",
+  "number": 271,
+  "title": "Kwananga Kungasweta",
+  "title_english": "Tho' Your Sins Be As Scarlet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwananga kungasweta kutituwiskikenge,",
+        "Kwananga kungasweta kutituwiskikenge,",
+        "Nanga kutchesame nadi kwam wa nga weya,",
+        "Kwananga kungasweta kwananga kungasweta,",
+        "Kutituwiskikenge kutituwiskikenge"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pulika wakuchema \"werera kwa Chiuta,",
+        "Pulika wakuchema \"werera kwa Chiuta\",",
+        "Ndiyo mubwezi mwenecho na wakutemwa,",
+        "Pulika wakuchema pulika wakuchema,",
+        "Werera kwa Chiuta\" \"Werera kwa Chiuta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wakugowokerenge ntha wakumbukireso,",
+        "Wakugowokerenge ntha wakumbukireso,",
+        "Mndidodoliske mwa wanthu,\" Chiuta wati,",
+        "Vakugowokerenge, wakugowokerenge,",
+        "Nna wakumbukireso, ntha wakumbukireso."
+      ]
+    }
+  ]
+}

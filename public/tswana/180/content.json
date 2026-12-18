@@ -1,0 +1,65 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "Ga Re Itse Nako",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ga R’ Itse Nako Ya Ponalo’ A Morena,",
+        "Mme tshupo di supa baka lo lo gaufi",
+        "Fa A tla boya, polelo e gomotsang,",
+        "Mme ga r’ itse nako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla tla re leteng re lebele;",
+        "O tla tla, haleluja; haleluja;",
+        "O tla tla ka maru kgalalelong ya Rragwe-",
+        "Mme ga r’itse nako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sedi Le Teng Ja Ba Ba Batlang Poloko,",
+        "Boammaaruri bo Kwalong lo boitshepo,",
+        "Polelo tsotlhe di supa nako ele-",
+        "Mme ga r’ itse nako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla tla re leteng re lebele;",
+        "O tla tla, haleluja; haleluja;",
+        "O tla tla ka maru kgalalelong ya Rragwe-",
+        "Mme ga r’itse nako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Tla Rapela Re Tshubile Dipone,",
+        "Re lete tirong Morena A be A tle;",
+        "Re bina boipelong re lemoga tshupo,",
+        "Mme ga r’ itse nako"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla tla re leteng re lebele;",
+        "O tla tla, haleluja; haleluja;",
+        "O tla tla ka maru kgalalelong ya Rragwe-",
+        "Mme ga r’itse nako."
+      ]
+    }
+  ],
+  "revision": 1
+}

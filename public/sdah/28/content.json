@@ -1,0 +1,44 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "Praise We the Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Praise we the Lord, who made all beauty",
+        "For all our senses to enjoy;",
+        "Owe we our humble thanks and duty",
+        "That simple pleasures never cloy",
+        "Praise we the Lord, who made all beauty",
+        "For all our senses to enjoy."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Praise Him who loves to see young lovers,",
+        "Fresh hearts that swell with youthful pride;",
+        "Thank Him who sends the sun above us,",
+        "As bridegroom fit to meet his bride;",
+        "Praise Him who loves to see young lovers,",
+        "Fresh hearts that swell with youthful pride."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Praise Him who by a simple flower",
+        "Lifts up our hearts to things above;",
+        "Thank Him who gives to each one power",
+        "To find a friend to know and love;",
+        "Praise Him who by a simple flower",
+        "Lifts up our hearts to things above."
+      ]
+    }
+  ],
+  "revision": 1
+}

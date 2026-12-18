@@ -1,0 +1,84 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Ndayinga yinga",
+  "title_english": "I've Wandered Far Away",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndayinga-yinga mucharu,",
+        "Fumu nkhuwera,",
+        "Ndendanga m'nthowa za chisi,",
+        "Fumu nkhuwera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhuwera, nkhuwera,",
+        "Enya nkhuwera,",
+        "Mndipokerere Dada,",
+        "Fumu nkhuwera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndamara vyaka vinandi,",
+        "Fumu nkhuwera,",
+        "Ndareka majuvyo ghane,",
+        "Fumu nkhuwera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhuwera, nkhuwera,",
+        "Enya nkhuwera,",
+        "Mndipokerere Dada,",
+        "Fumu nkhuwera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vyalema na zakwananga,",
+        "Fumu nkhuwera,",
+        "Ndapulika mazgu ghinu,",
+        "Fumu nkhuwera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhuwera, nkhuwera,",
+        "Enya nkhuwera,",
+        "Mndipokerere Dada,",
+        "Fumu nkhuwera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mtima wane ukunweka,",
+        "Fumu nkhuwera,",
+        "Mundisavye m'ndopa zinu,",
+        "Fumu nkhuwera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhuwera, nkhuwera,",
+        "Enya nkhuwera,",
+        "Mndipokerere Dada,",
+        "Fumu nkhuwera."
+      ]
+    }
+  ]
+}

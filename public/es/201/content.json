@@ -1,0 +1,48 @@
+{
+  "index": "201",
+  "number": 201,
+  "title": "Canción del Espíritu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oh, deja que el Señor te envuelvacon su Espíritu de amor; satisfaga hoy tu alma y corazón.",
+        "Entrégale lo que él te indique,",
+        "y su Espíritu vendrá",
+        "sobre ti y vida nueva te dará."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cristo, ¡oh, Cristo!",
+        "Ven y llénanos.",
+        "Cristo, ¡Oh, Cristo!",
+        "Llénanos de ti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Alzamos nuestra voz con gozo,",
+        "nuestra alabanza a tí;",
+        "con dulzura te entregamos nuestro ser.",
+        "Entrega toda tu tristeza",
+        "en el nombre de Jesús,",
+        "y abundante vida hoy tendrás en él."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cristo, ¡oh, Cristo!",
+        "Ven y llénanos.",
+        "Cristo, ¡Oh, Cristo!",
+        "Llénanos de ti."
+      ]
+    }
+  ],
+  "revision": 1
+}

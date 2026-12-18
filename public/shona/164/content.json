@@ -1,0 +1,50 @@
+{
+  "index": "164",
+  "number": 164,
+  "title": "Pamakumbo AJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pamakumbo ake Jesu",
+        "Ndonzwa manzwi erudo",
+        "Nzwimbo iyo inokosha",
+        "Ndoida nguva dzose",
+        "Pamakumbo ake Jesu",
+        "Ndichaona zvekare",
+        "Rudo rwake runokosha",
+        "Rwapfuwa mwoyo wangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pamakumbo ake Jesu",
+        "Ndipo ndonoponeswa",
+        "Apo ndinosiya zvese",
+        "Nditore kuzorora",
+        "Pamakumbo ake Jesu",
+        "Ndonamata ndochema",
+        "Ndo gashira tsitsi dzake",
+        "Ndofara nguva dzese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndikomborerenyi Tenzi",
+        "Ndorinda pamakumbo",
+        "Ndiringisenyi nerudo",
+        "Ndione usu hwenyu",
+        "Ndipenyi pfungwa yaJesu",
+        "Kuti ndiyere saye",
+        "Kuti ndiwe neumbowo",
+        "Hwekuti ndina Jesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

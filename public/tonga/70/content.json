@@ -1,0 +1,54 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "Tu La Ku Ba Buti?",
+  "title_english": "When Jesus Shall Gather",
+  "hymnal_references": "CS 42 AH 396 CH 538",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Masi naya kubungwa a Jesu, Ku ima kumbele lyakwe,",
+        "Tu la ba buti mu kuzeka, Ni twa itwa ku mvwa kambo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ula ku yobolola maila, Pesi bungu ula ku busowa,",
+        "Tu la ba buti mu kuseka, Ni twa itwa ku mvwa kambo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hena tu la ku mvwa kuli Jesu, &#210;Muzike wangu ncibotu&#211;;",
+        "Na ku ba mu ku kankamana, Na ku tandwa ku tamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ula ku yobolola maila, Pesi bungu ula ku busowa,",
+        "Tu la ba buti mu kuseka, Ni twa itwa ku mvwa kambo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ula kuseka alanga bana, A bone mbakani yakwe,",
+        "Ula kubatondezya bubotu, Ni ba wa kumbele lyakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ula ku yobolola maila, Pesi bungu ula ku busowa,",
+        "Tu la ba buti mu kuseka, Ni twa itwa ku mvwa kambo?"
+      ]
+    }
+  ]
+}

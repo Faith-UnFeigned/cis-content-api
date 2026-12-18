@@ -1,0 +1,53 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Zobakho-na Inkwenkwezi?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Namhlanje ndicinga ngelo lizwe lihle, Ndoba kul’ ukutshona kwalo;",
+        "Ndize ndime ngakuye um-Sindisi wam, Isithsaba sam sokhazimla?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodwa son’ isitsaba sam sokhazimla, Xa ilanga liya kutshona?",
+        "Ndakuvuka kwaKhon’ ekugqibeleni, Sokhanya-na isithsaba sam?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndithi ndisebenza ndibe ndithandaza, Ndibambisa imiphefumlo,",
+        "Ukuz’ isithsaba sam sibengezele, Ngexa lokumdumisa Yena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodwa son’ isitsaba sam sokhazimla, Xa ilanga liya kutshona?",
+        "Ndakuvuka kwaKhon’ ekugqibeleni, Sokhanya-na isithsaba sam?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndakuvuya ndakubon’ ubuso bakhe, Ndakumnika isivuno sam;",
+        "Kuza kuyole xa ndikumzi wovuyo, Sikazimla isithsaba sam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodwa son’ isitsaba sam sokhazimla, Xa ilanga liya kutshona?",
+        "Ndakuvuka kwaKhon’ ekugqibeleni, Sokhanya-na isithsaba sam?"
+      ]
+    }
+  ],
+  "revision": 1
+}

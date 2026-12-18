@@ -1,0 +1,65 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Krist' Omorai Oito",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Krist' Omorai oito kogend' esegi,",
+        "Titogokung'ia, karatorangerie:",
+        "Natotamanya okogania kwaye;",
+        "Ntobwati' enchera yonsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bosio bosio! Yes' ochikire;",
+        "Bosio bosio! Ense y'omwando;",
+        "Bosio bosio! Tiga totere,",
+        "Natobue na Yes' Omogambi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bendera yait' eramboke botambe,",
+        "'S'ebibe biegachete mbitugutwe,",
+        "Krist' Omorai oit' Obuire ense,",
+        "Tobwati' e'nchera yonsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bosio bosio! Yes' ochikire;",
+        "Bosio bosio! Ense y'omwando;",
+        "Bosio bosio! Tiga totere,",
+        "Natobue na Yes' Omogambi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Segi nendoro ko tekoira geka,",
+        "Nobobui tosoe omoganda;",
+        "Totere ogotera kw' obobui,",
+        "Gatorabwati' enchera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bosio bosio! Yes' ochikire;",
+        "Bosio bosio! Ense y'omwando;",
+        "Bosio bosio! Tiga totere,",
+        "Natobue na Yes' Omogambi."
+      ]
+    }
+  ],
+  "revision": 2
+}

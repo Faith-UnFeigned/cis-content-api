@@ -1,0 +1,68 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Kumhlaba Ophakamileyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Indlela yam iyenyuka, Yonk’ imihla iyenyuka;",
+        "Ndithandaza onk’ amaxa, \"Nkosi mandityalwe nguWe.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiphakamise ndime, Nkos’, Ngokholo ndibe phezulu,--",
+        "Kunoko ndakha ndanjalo; Nkosi ndityale phezulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Andithandi kuhlal’ apho Kukho amathandabuzo;",
+        "Noxa bambi bangahlala, Ndise kumhlab’ ophezulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiphakamise ndime, Nkos’, Ngokholo ndibe phezulu,--",
+        "Kunoko ndakha ndanjalo; Nkosi ndityale phezulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mandiphile ndikhuselwe Kwezo ntolo zika-Sathan;",
+        "Kub’ ukholo lwenz’ intsholo, Kwingoma yabo bangcwele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiphakamise ndime, Nkos’, Ngokholo ndibe phezulu,--",
+        "Kunoko ndakha ndanjalo; Nkosi ndityale phezulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndinqwenela ukuntinga ’Ze ndibone olozuko;",
+        "Ndithandazela izulu, \"Ndiphakamise Nkosi yam.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiphakamise ndime, Nkos’, Ngokholo ndibe phezulu,--",
+        "Kunoko ndakha ndanjalo; Nkosi ndityale phezulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

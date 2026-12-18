@@ -1,0 +1,39 @@
+{
+  "index": "282",
+  "number": 282,
+  "title": "Zyuulu Kumi Zya Tulumbu",
+  "title_english": "Ten Thousand Harps",
+  "hymnal_references": "CS 342",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Komvwa zilimba a majwi, Zilumbaizya Mwami,",
+        "Kujulu kuli kuseka, Jesu Mwami wa luse langa ukede",
+        "A cuuno Jesu muleli wanyika,",
+        "A leluya aleluya aleluya Ameni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwami wesu wabulemu, Kukabe kutamani basalidwe,",
+        "Bonse bakwe baya kukomanisya, Kukomana anguwe,",
+        "Twaakumubona abusyu, Aleluya, Aleluya, Aleluya.",
+        "Ameni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwami kofwamba kusika, Leta buzuba bwako ibubotu,",
+        "Twatelela jul&#213;anyika zyamana Atulumbu tuya kwimba,",
+        "Bulemu ku Mwami wesu, Aleluya, Aleluya, Aleluya.",
+        "Ameni."
+      ]
+    }
+  ]
+}

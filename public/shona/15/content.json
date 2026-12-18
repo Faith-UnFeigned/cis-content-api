@@ -1,0 +1,84 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Jesu Anondidisa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu wandidisa’ni,",
+        "Randiudza Bhaibheri;",
+        "Vana vanomudisa,",
+        "Muponesi wavada."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu wandida,",
+        "Jesu wandida,",
+        "Jesu wandida,",
+        "Bhuku randiudza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu wakandifira,",
+        "Wakasiya’ro denga",
+        "Wakauya pasizve,",
+        "Kuponesa’vo vese."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu wandida,",
+        "Jesu wandida,",
+        "Jesu wandida,",
+        "Bhuku randiudza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu wandidisa’ni,",
+        "Ndine urombo ini;",
+        "Wakazarurira’wo,",
+        "Nzira yekudenga’ro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu wandida,",
+        "Jesu wandida,",
+        "Jesu wandida,",
+        "Bhuku randiudza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu wandidisa’ni,",
+        "Uripedyo’zve neni;",
+        "Kuti ndikamuda’ye,",
+        "Unozonditorazve"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu wandida,",
+        "Jesu wandida,",
+        "Jesu wandida,",
+        "Bhuku randiudza."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,69 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Mulungu Atsogoza ’Ne",
+  "title_english": "He Leadeth Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulungu atsogoza ’ne, Ndapuma m’mtima mwangamo.",
+        "Ayang’anira m’njiramo, Poyenda ine konseko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulungu atsogoza ’ne, Ndi dzanja-dzanja lakelo.",
+        "Ndidzamtsatira Mbuyanga, Poyenda ine konseko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Masiku ena mdima bi, Ndimavutika m’mtimamo.",
+        "Pa nthawi zina nkondwadi, Popeza zokondwetsazo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulungu atsogoza ’ne, Ndi dzanja-dzanja lakelo.",
+        "Ndidzamtsatira Mbuyanga, Poyenda ine konseko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzagwira dzanja lanulo, Osang’ung’udza konseyi,",
+        "Ndidzanka mokondweratu, Pomtsata Mbuye wangayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulungu atsogoza ’ne, Ndi dzanja-dzanja lakelo.",
+        "Ndidzamtsatira Mbuyanga, Poyenda ine konseko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Podzatha ntchito yangayi, Podzagonjetsa tchimolo,",
+        "Kumene ndidzakhalatu, Sindidzaopa imfayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulungu atsogoza ’ne, Ndi dzanja-dzanja lakelo.",
+        "Ndidzamtsatira Mbuyanga, Poyenda ine konseko."
+      ]
+    }
+  ],
+  "revision": 1
+}

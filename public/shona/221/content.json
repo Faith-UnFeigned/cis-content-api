@@ -1,0 +1,59 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Garire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kana njiva-ichirira-Zvotipa chiko-mborero",
+        "(Kananjiva) (ichirira) (zvotipachi) (komborero)",
+        "Zvinondifu-ngidzamusha-wakanaka we Garire",
+        "(zvindindifu) (ngidzamusha) (wakanaka) (weGarire)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Garire rakanaka iroJesu ayidisa,",
+        "O Garire rakanaka Uya undi imbirezve"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mukana-unemaruva-Kune shiri-dzinoimba",
+        "(Mumukana) (wemaruva) (kuneshiri) (dzinoimba)",
+        "Dzichikudza Mwari wadzo, Petyo nairo Garire",
+        "(Dzichikudza) (Mwari wadzo) (Petyo petyo) (neGarire)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Garire rakanaka iroJesu ayidisa,",
+        "O Garire rakanaka Uya undi imbirezve"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kana ndichi-verengazve-Naiyewa-kandifira",
+        "(ndoverenga) (ndoverenga) (naiyeyo) (vakandifira)",
+        "Ndinodisa kutewera Akange ari Garire",
+        "(Ndinodisa) kuwera (akangea) (rigarire)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Garire rakanaka iroJesu ayidisa,",
+        "O Garire rakanaka Uya undi imbirezve"
+      ]
+    }
+  ],
+  "revision": 1
+}

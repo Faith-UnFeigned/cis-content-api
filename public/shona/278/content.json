@@ -1,0 +1,38 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "Nzira Yenyu Basi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nzira yenyu basi, Kana inedima!",
+        "Ndibate ruoko, Ndipangidze nzira",
+        "Handingasarudzi, handinga giniba",
+        "Asi ndisarudzire, Kuti ndifambe nemwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umambo ndehwenyu, nenzira ndeyenyu",
+        "Musim’ ndoraswa, Baba m’kombe wangu",
+        "Zadza nerufaro, sezvamunoda imwi",
+        "Ndisarudzireyi sekuona kwenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndisarudzireyi, shamwari nezvese",
+        "Ndisarudzire hama, nhamo neupfumi",
+        "Ndisasarudzeba, zvikuru nezvese",
+        "Iva simba rangu, muchengeti wangu"
+      ]
+    }
+  ],
+  "revision": 1
+}

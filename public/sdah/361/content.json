@@ -1,0 +1,74 @@
+{
+  "index": "361",
+  "number": 361,
+  "title": "Hark! ’Tis the Shepherd’s Voice I Hear",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hark! ’tis the Shepherd’s voice I hear,",
+        "Out in the desert dark and drear,",
+        "Calling the sheep who’ve gone astray,",
+        "Far from the Shepherd’s fold away."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Bring them in,",
+        "Bring them in,",
+        "Bring them in from the fields of sin;",
+        "Bring them in,",
+        "Bring them in,",
+        "Bring the wanderers to Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Who’ll go and help the Shepherd kind,",
+        "Help Him the wandering ones to find?",
+        "Who’ll bring them back into the fold,",
+        "Where they’ll be sheltered from the cold?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Bring them in,",
+        "Bring them in,",
+        "Bring them in from the fields of sin;",
+        "Bring them in,",
+        "Bring them in,",
+        "Bring the wanderers to Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Out in the desert hear their cry,",
+        "Out on the mountain wild and high,",
+        "Hark! ’tis the Master speaks to thee,",
+        "“Go, find My sheep, where’er they be.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Bring them in,",
+        "Bring them in,",
+        "Bring them in from the fields of sin;",
+        "Bring them in,",
+        "Bring them in,",
+        "Bring the wanderers to Jesus."
+      ]
+    }
+  ],
+  "revision": 1
+}

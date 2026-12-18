@@ -1,0 +1,40 @@
+{
+  "index": "340",
+  "number": 340,
+  "title": "Tiisa Swalelo Ya Ka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni bona ya kokotezwi, a sulula mali",
+        "N'a ni talimile, ni yemi kwa sifapano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ni na ku u libala mutalimelo wa Hae,",
+        "Ni h'a na kuzize, nawa na mushowelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "H'a talima lwa bubeli, a li,'u swalezwi,",
+        "Ni shwile kuli u pile, ka mali a buba'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni ha ni mu bulaisize ka libi zaka;",
+        "Yeo ki kunutu ye tisa ku swalelwa kwa ka."
+      ]
+    }
+  ],
+  "revision": 1
+}

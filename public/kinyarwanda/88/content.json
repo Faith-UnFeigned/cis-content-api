@@ -1,0 +1,83 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Ntumpiteho Mukiza We",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntumpiteho Mukiza we!",
+        "Wumv'uko nganya.",
+        "Ubw'ugenderer'abandi,",
+        "Nanjye ntunsige."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yewe Mukiza!",
+        "Umv'uko nganya.",
+        "Ubw'ugenderer'abandi,",
+        "Nanjye ntunsige."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Njye neger'intebe yawe,",
+        "Mpabw'imbabazi.",
+        "Ngupfukamire, mbabaye,",
+        "Mpa kukwizera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yewe Mukiza!",
+        "Umv'uko nganya.",
+        "Ubw'ugenderer'abandi,",
+        "Nanjye ntunsige."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntaw'undi nakwiringira,",
+        "Ni wowe nshaka.",
+        "Mvur'ibikomere byanjye,",
+        "Umbabarire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yewe Mukiza!",
+        "Umv'uko nganya.",
+        "Ubw'ugenderer'abandi,",
+        "Nanjye ntunsige."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ur'isoko y'amahoro,",
+        "Nyir'ubugingo.",
+        "Singir'undi niyambaza,",
+        "Keretse wowe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yewe Mukiza!",
+        "Umv'uko nganya.",
+        "Ubw'ugenderer'abandi,",
+        "Nanjye ntunsige."
+      ]
+    }
+  ]
+}

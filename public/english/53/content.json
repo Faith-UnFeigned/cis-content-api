@@ -1,0 +1,38 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Holy Spirit, Faithful Guide",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Holy Spirit, faithful Guide, Ever near the Christian’s side,",
+        "Gently lead us by the hand, Pilgrims in a desert land,",
+        "Weary souls for e’er rejoice, When they hear that sweetest voice,",
+        "Whisper softly, “Wand’rer, come! Follow me I’ll guide thee home"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ever present, truest friend, Ever near thine aid to land,",
+        "Leave us not to doubt and fear, Groping on in darkness drear,",
+        "When the storms are raging sore, Hearts grow faint, and hopes give o’er,",
+        "Whispering softly, “Wand’rer come! Follow me I’ll guide thee home."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "When our days of toil shall cease, Waiting still for sweet release,",
+        "Nothing left but heaven and prayer, Wond’ring if our names are there",
+        "Wading deep the dismal flood, Pleading naught but Jesus’ blood.",
+        "Whisper softly, “Wand’rer come, follow me I’ll guide thee home”"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,51 @@
+{
+  "index": "230",
+  "number": 230,
+  "title": "Ine Nshila",
+  "title_english": "I Am The Way",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pamo nge mpanga shaluba, twaye ciye yeye-,",
+        "Kufuma mwicinka lyakwe, Tusange shani nshila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I-ne nshila ne cine no mweo; Teti wise kwa Tala kano muli 'ne"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twenda na masakamano, munshila mutende,",
+        "Ilyo 'bengi balelila, Tusange shani nshila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I-ne nshila ne cine no mweo; Teti wise kwa Tala kano muli 'ne"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twenda na masakamano, munshila mutende,",
+        "Ilyo 'bengi balelila, Tusange shani nshila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I-ne nshila ne cine no mweo; Teti wise kwa Tala kano muli 'ne"
+      ]
+    }
+  ],
+  "revision": 1
+}

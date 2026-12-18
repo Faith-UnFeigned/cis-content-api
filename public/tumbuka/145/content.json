@@ -1,0 +1,65 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Mngakananga Mlimo",
+  "title_english": "Ask Not To Be Excused",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M'ngakananga mlimo, mlimo wa Chiuta,",
+        "Nozgekeraninge kutumika kose,",
+        "Wakumuchemani na nchemo yiweme,",
+        "Mzomereni iyo kumutewetera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaninge m 'ngakananga mLimo,",
+        "Zaninge mumutewetere,",
+        "M'ngakananga mLimo mLimo wa Chiuta.",
+        "MuLutenge kose uko wakukhumba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M'ngakananga mlimo, Fumu yikuchema,",
+        "Wamkana kanandi sono mpulikire,",
+        "Mbuto m'minda zacha wavuni mbachoko",
+        "Mukondwe kuchita mulimo wa Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaninge m 'ngakananga mLimo,",
+        "Zaninge mumutewetere,",
+        "M'ngakananga mLimo mLimo wa Chiuta.",
+        "MuLutenge kose uko wakukhumba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M'ngakananga mlimo, m'ngaziulikanga,",
+        "Pakukana mlimo, chitemwa palije,",
+        "Mu lusungu lwake, walongozge nthowa,",
+        "Yesu nkhoswe yithu, watigowokenge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zaninge m 'ngakananga mLimo,",
+        "Zaninge mumutewetere,",
+        "M'ngakananga mLimo mLimo wa Chiuta.",
+        "MuLutenge kose uko wakukhumba."
+      ]
+    }
+  ]
+}

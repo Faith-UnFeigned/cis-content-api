@@ -1,0 +1,93 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Sediba Se Gona.",
+  "title_english": "There Is A Fountain",
+  "hymnal_references": "AH 135 CH 163",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sediba se gona sa madi",
+        "A tšwago go M'phološi",
+        "Badiradibe ba tsena gona",
+        "Ba hlapišwa dibe",
+        "Ba hlapišwa dibe",
+        "Ba hlapišwa dibe",
+        "Badiradibe ba tsena gona",
+        "Ba hlapišwa dibe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lehodu le hwago le'a thaba",
+        "Go bona sediba",
+        "Gobane lenna ke le ditšhila",
+        "Nka hlapa sedibeng",
+        "Nka hlapa sedibeng",
+        "Nka hlapa sedibeng",
+        "Gobane le nna ke le ditšhila",
+        "Nka hlapa sedibeng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Madi a Gago konyan' e hwago",
+        "Ga' fele maatla",
+        "Phuthego e phološitšweng",
+        "E nyoretšwe Wena",
+        "Ba phološwe sebeng",
+        "Ba phološwe sebeng",
+        "Phuthego e nyoretšwego Wena",
+        "E phološwe sebeng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Baka ke bone sediba",
+        "Sa madi tumelong",
+        "Lerato la 'Go le pelong",
+        "Go fihlela ke' hwa",
+        "Go fihlela ke' hwa",
+        "Go fihlela ke' hwa",
+        "Lerato la 'Go le pelong",
+        "Go fihiela ke' hwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Morena o ntukišeditse",
+        "le ge ke sa swanela",
+        "Tefelo ya neo ya madi",
+        "Bophelo bjo sa felego",
+        "Bophelo bjo sa felego",
+        "Bophelo bjo sa felego",
+        "Tefelo ya neo ya madi",
+        "Bophelo bjo sa felego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Go na le kos 'e monate",
+        "Ke tumiša M'phološi",
+        "Leleme le ikokobetšang",
+        "Lentšhitšwe lebitleng",
+        "Lentšhitšwe lebitleng",
+        "Lentšhitšwe lebitleng",
+        "Leleme le ikokobeditšego",
+        "Lentšhitšwe lebitleng"
+      ]
+    }
+  ]
+}

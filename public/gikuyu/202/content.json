@@ -1,0 +1,34 @@
+{
+  "index": "202",
+  "number": 202,
+  "title": "Ngucaria Jesu O Riu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngũcaria Jesũ O rĩu, Tũtindanagie nake,",
+        "Nũmagĩrĩre makinya, Make njĩra-inĩ njeke.",
+        "Nĩanyendete, nĩanyendete, Nĩnjũi Nĩanyendete,",
+        "Nĩanyendete, Akĩnguĩra, Na nĩkĩo Ndĩmwendete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndĩthiaga kũrĩa enda, ũnyinyi ndũngĩngiria",
+        "Njĩra yothe ekũgera, ũnyinyi ndũndigithia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Arũngĩi o mũromo-inĩ Ndonye nyume mehia-inĩ.",
+        "Ningaringe ndonye thĩinĩ anjigua anjiyũkie."
+      ]
+    }
+  ],
+  "revision": 1
+}

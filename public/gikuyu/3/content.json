@@ -1,0 +1,65 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Ngai Niagoocwo Nĩ Ciumbe Ciake (NZK 3)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngai nĩagoocwo, Nĩ ciũmbe ciake,",
+        "Wendo wake nĩwatũheire Jesũ,",
+        "ũrĩa werutire atũhonokie,",
+        "Tũgĩe na muoyo wa tene na tene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mũkumie, Mũkumie, Andũ a thĩ maigue,",
+        "Mũkumie, Mũkumie, Andũ othe kenai,",
+        "ũkaani kwĩ Jesũ Mwana wa Ngai,",
+        "Mũmũgooce nĩ ũndũ wa ũũmbi wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "ũhonokio nĩguo, kĩheeo giitũ,",
+        "Ngai nĩaatwĩrĩire tũrĩ andũ a thĩ,",
+        "Arĩa mamwĩtĩkagia na kuumbũra,",
+        "Acio nĩmohagĩrwo meehia mao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mũkumie, Mũkumie, Andũ a thĩ maigue,",
+        "Mũkumie, Mũkumie, Andũ othe kenai,",
+        "ũkaani kwĩ Jesũ Mwana wa Ngai,",
+        "Mũmũgooce nĩ ũndũ wa ũũmbi wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩaatũreheire, ũhoro Mwega;",
+        "Agĩthagathaga gũtũhonokia,",
+        "No makĩria mũno ũndũ mũnene,",
+        "Jesũ nĩagooka na ithuĩ tũmuone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mũkumie, Mũkumie, Andũ a thĩ maigue,",
+        "Mũkumie, Mũkumie, Andũ othe kenai,",
+        "ũkaani kwĩ Jesũ Mwana wa Ngai,",
+        "Mũmũgooce nĩ ũndũ wa ũũmbi wake."
+      ]
+    }
+  ],
+  "revision": 1
+}

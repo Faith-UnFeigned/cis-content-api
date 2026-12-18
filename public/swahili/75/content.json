@@ -1,0 +1,48 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Msingi Imara",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Msingi imara ninyi wa Bwana,",
+        "Umewekwa kwenu kwa neno lake,",
+        "Nini zaidi atasema Bwana,",
+        "Imani yenu ipate kuzidi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wambiwapo vuka maji ya giza,",
+        "Mito ya mashaka haitazidi,",
+        "Takuwapo nawe nikuwezeshe,",
+        "Shida upatazo zisikutishe,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Utakapopishwa ndani ya moto,",
+        "Nguvu nitakupa, upate pato,",
+        "Huteketezwi ila taka zako,",
+        "Na zitasalia dhahabu zako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na mtu aliyenitegemea,",
+        "Nguvu za Jehanamu zijapotisha,",
+        "Kamwe kwa adui sitamtia,",
+        "Mtu wangu kamwe sitamuacha."
+      ]
+    }
+  ],
+  "revision": 1
+}

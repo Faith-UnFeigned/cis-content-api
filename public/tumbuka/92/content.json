@@ -1,0 +1,50 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "Zuwa Lakupumula",
+  "title_english": "O Day Of Rest And Gladness",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zuwa lakupumula,",
+        "zuwa la chimwemwe,",
+        "Likuchimbizga wofi,",
+        "na mawyewye ghose,",
+        "Walala na waniche,",
+        "timujikamire,",
+        "Timwimbire mutuwa,",
+        "kwa myirayira swi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sabata ndi luwigho,",
+        "lwa wose mvisuzgo,",
+        "Mronga wa maji ghara,",
+        "maji gha umoyo,",
+        "Ndicho chisimi chawo,",
+        "wose wana nyota,",
+        "Ndi lupiri lutali,",
+        "tiwone kusirya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zuwa lachikumbusko",
+        "lapika ku wanthu,",
+        "LUwa lakukumbuka,",
+        "vyakuchanya kura,",
+        "pokere vya wezi,",
+        "pazuwa lituwa,",
+        "ampumulaso kura,",
+        "pakufika Fumu."
+      ]
+    }
+  ]
+}

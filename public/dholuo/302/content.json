@@ -1,0 +1,65 @@
+{
+  "index": "302",
+  "number": 302,
+  "title": "Yesu `biro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu `biro, Yesu `biro,",
+        "ni mond` ochok joge;",
+        "Joge duto, joge duto,",
+        "moseyie nyinge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaka sulwe me polo",
+        "mineno gotieno,",
+        "Ginibed gi Yesu",
+        "e polo maler."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Enochokgi, enochokgi,",
+        "Nyithinde malong`o;",
+        "Jo mabeyo, jo mabeyo,",
+        "moseyie nyinge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaka sulwe me polo",
+        "mineno gotieno,",
+        "Ginibed gi Yesu",
+        "e polo maler."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wan nyithinde, wan nyithinde,",
+        "mohero Jawargi;",
+        "Enoomwa, enoomwa,",
+        "wanadag kode."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaka sulwe me polo",
+        "mineno gotieno,",
+        "Ginibed gi Yesu",
+        "e polo maler."
+      ]
+    }
+  ],
+  "revision": 2
+}

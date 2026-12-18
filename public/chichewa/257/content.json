@@ -1,0 +1,33 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "Olimba Ngati Thanthwe",
+  "title_english": "Firm As A Rock",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mapiri sagwedezeka, Ifenso comweco;",
+        "Olimba gwa ngati thanthwe; Ace a Yehova."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Phiri ndi khoma kulibe, Lofanana naye;",
+        "Langwiro mwa ilo lokha, Akunja sangalione."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khulukirani anu, kwa zolakwa zao zonse,",
+        "Mutithandize kusunga Malamulowo angwiro."
+      ]
+    }
+  ],
+  "revision": 1
+}

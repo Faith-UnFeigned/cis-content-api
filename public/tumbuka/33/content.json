@@ -1,0 +1,84 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Fumu Yikundirongozga",
+  "title_english": "He Leadenth Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu yikundirongozga mazgu",
+        "Ghakukondwereska",
+        "Icho ndiri na kuchita",
+        "Ndiyo wakundirongozga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakundirongozga ine",
+        "Na woko Lake Chiuta;",
+        "Nditi ndimrondezge",
+        "Fumu wakundirongozga ndiyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyengo zinyake masuzgo,",
+        "Nyengo zinyake kukondwa;",
+        "Mu nyanja ya vimasuzgo",
+        "Imwe mukundirongozga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakundirongozga ine",
+        "Na woko Lake Chiuta;",
+        "Nditi ndimrondezge",
+        "Fumu wakundirongozga ndiyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fumu ndimkoreni woko,",
+        "Ndisinginikenge chara;",
+        "Ndikhutiskike mu vyose,",
+        "Pakuti wakurongozga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakundirongozga ine",
+        "Na woko Lake Chiuta;",
+        "Nditi ndimrondezge",
+        "Fumu wakundirongozga ndiyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uvwe mulimo wamala,",
+        "Uvwe m'uchizi ndatonda;",
+        "Mnyifwa ntha tindichimbire",
+        "Fumu yikundirongozga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakundirongozga ine",
+        "Na woko Lake Chiuta;",
+        "Nditi ndimrondezge",
+        "Fumu wakundirongozga ndiyo."
+      ]
+    }
+  ]
+}

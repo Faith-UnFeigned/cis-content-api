@@ -1,0 +1,65 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "Nkhukumbukira Kalvari",
+  "title_english": "I Remember Calvary",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uko wandirongozgenge",
+        "ndirutenge ndamgomezga,",
+        "Nkhukumbukiraso kuti",
+        "wakatwa kundiwombola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu wandirongozgenge",
+        "warongozge Lwendo Lose,",
+        "Ndi m bwezi wane",
+        "muweme nkhukumbukira kalvan."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhulitemwa dango lake",
+        "nkhutemwa wandirongozge,",
+        "Knumbiro lake ndichite",
+        "ndatuwiskika na ndopa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu wandirongozgenge",
+        "warongozge Lwendo Lose,",
+        "Ndi m bwezi wane",
+        "muweme nkhukumbukira kalvan."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhuruta kwambula wofi",
+        "mponoski wali patupl,",
+        "AUgomezga nda kum 'wona",
+        "Yesu mbwezi wa mphinjikea."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu wandirongozgenge",
+        "warongozge Lwendo Lose,",
+        "Ndi m bwezi wane",
+        "muweme nkhukumbukira kalvan."
+      ]
+    }
+  ]
+}

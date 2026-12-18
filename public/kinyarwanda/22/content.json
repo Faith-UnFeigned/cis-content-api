@@ -1,0 +1,75 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Mwami Mp'Umugisha Wawe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami mp'umugisha wawe,",
+        "Uhera bos'ubusa.",
+        "Ndakwinginga ntumpiteho!",
+        "Arik'umpire none."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umpire! Umpire!",
+        "Ngo ntatahan'ubusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ntunsige mubyeyi mwiza,",
+        "Ibyaha byandembeje;",
+        "Nkwiriye gucibwa rwose,",
+        "Arik'umbabarire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umpire! Umpire!",
+        "Ngo ntatahan'ubusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Niba natinze mu byaha,",
+        "Njya nkubabaza cyane;",
+        "Niba ngoswe n'iby'iyi si,",
+        "Ubinkuremo rwose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umpire! Umpire!",
+        "Ngo ntatahan'ubusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntumpiteho Mwuka Wera!",
+        "Niw'uhumur'impumyi.",
+        "Unyemez'uhamya Yesu!",
+        "Mbwir'ibimpumuriza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umpire! Umpire!",
+        "Ngo ntatahan'ubusa."
+      ]
+    }
+  ]
+}

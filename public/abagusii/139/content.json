@@ -1,0 +1,50 @@
+{
+  "index": "139",
+  "number": 139,
+  "title": "Ngakoa 'Bogima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngakoa' bogima,",
+        "Ngaiter' amanyinga",
+        "Ob'omoborigwa,",
+        "Korw' as' abakure",
+        "Ngakoa ngakoa obogima,",
+        "Aye nki kwang'eire?",
+        "Ngakoa ngakoa obogima,",
+        "Aye nki kwang'eire?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Natigete Tata,",
+        "N'obonene bwaye",
+        "Nechandete ense,",
+        "Ase omosunte",
+        "'S' engencho yao nkabitiga,",
+        "Nki gwantigareirie?",
+        "'S' engencho yao nkabitiga,",
+        "Nki gwantigareirie?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkagochandekera,",
+        "'Monwa otakwane",
+        "'S'oboror' obonge,",
+        "Gokorusia aabe",
+        "Ngakobogoreria bionsi,",
+        "Nki kwambogoreirie?",
+        "Ngakobogoreria bionsi,",
+        "Nki kwambogoreirie?"
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,48 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "Se Be ’Na E Be Kreste.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E se be ’na, Eena A holisoe,",
+        "A phahame, A bonoe A tsejoe,",
+        "E se be ’na e be Kreste chalimong,",
+        "Kreste monahanong le teng lentsoeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E se be ’na, ke Kreste ea ts’elisang;",
+        "O hlakola khapha tse ts’olohang,",
+        "O phahamisa maoto a khathetseng;",
+        "E se be ’na, Krest’a tlose ts’abo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kretse fela, ha ho mantsoe a lahloang,",
+        "Kreste fela, ho se bosaoana;",
+        "Kreste fela, e seng ho ikholisa,",
+        "Kreste fela, ho sa fumanoe ’na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "E se be ’na, Kreste O ’nea tsohle,",
+        "Kreste matla le bophelo ba ka;",
+        "Kreste fela ’meleng, bophelong, moeeng,",
+        "Kreste fela le ka ho sa eeng kae."
+      ]
+    }
+  ],
+  "revision": 1
+}

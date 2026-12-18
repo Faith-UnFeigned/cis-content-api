@@ -1,0 +1,84 @@
+{
+  "index": "174",
+  "number": 174,
+  "title": "Ô bonne nouvelle!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ô bonne nouvelle!",
+        "Dieu donne en Jésus",
+        "La vie éternelle",
+        "Aux pécheurs perdus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Puissance, richesse,",
+        "Force, gloire, honneur,",
+        "Louange et sagesse",
+        "À notre Sauveur!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Victime innocente,",
+        "Jésus a porté",
+        "Sur la croix sanglante",
+        "Notre iniquité."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Puissance, richesse,",
+        "Force, gloire, honneur,",
+        "Louange et sagesse",
+        "À notre Sauveur!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dans ses meurtrissures",
+        "Est notre pardon,",
+        "Et dans ses blessures",
+        "Notre guérison."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Puissance, richesse,",
+        "Force, gloire, honneur,",
+        "Louange et sagesse",
+        "À notre Sauveur!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "En Christ la victoire",
+        "Et la sainteté,",
+        "La vie et la gloire",
+        "Pour l'éternité."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Puissance, richesse,",
+        "Force, gloire, honneur,",
+        "Louange et sagesse",
+        "À notre Sauveur!"
+      ]
+    }
+  ],
+  "revision": 1
+}

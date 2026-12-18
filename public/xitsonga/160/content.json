@@ -1,0 +1,67 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Ndzi Hlayiselwa Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Hlayiselwa Yesu! Hi Matimba Yakwe;",
+        "Ndzi Endliwa Wo Tenga, Ndzi Xitirho Xakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Hlayiselwa Yesu! Hosi Ndzi Wa Wena;",
+        "O Mina A Ndzi Nchumu, Wena U Hinkwaswo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku Hlayiselwa Yesu, Hosi Ndzi Wa Wena; Na Ku N’wi Tsakisa,",
+        "Ndzi Va Wa Yena Ntsena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Hlayiselwa Yesu! Hosi Ndzi Wa Wena;",
+        "O Mina A Ndzi Nchumu, Wena U Hinkwaswo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku Hlayiselwa Yesu, Ndza Titsongahata;",
+        "No Siya Swa Misava, Ndzi Va Lowo Tenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Hlayiselwa Yesu! Hosi Ndzi Wa Wena;",
+        "O Mina A Ndzi Nchumu, Wena U Hinkwaswo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndzi Hlayiselwa Yesu, Ndzi Wa Yena Ntsena;",
+        "Hi Laha Ku Nga Heriki, Ndzi Va Wa Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Hlayiselwa Yesu! Hosi Ndzi Wa Wena;",
+        "O Mina A Ndzi Nchumu, Wena U Hinkwaswo."
+      ]
+    }
+  ]
+}

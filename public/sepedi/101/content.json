@@ -1,0 +1,81 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Jeso Oa Bitša",
+  "title_english": "Jesus Is Calling",
+  "hymnal_references": "AH 186 CH 569",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso o go bitša ka bonolo",
+        "Kua gae lehono le",
+        "O hularetšeng lerato la Gagwe",
+        "O ya kgole timelong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a bitša, O a bitša",
+        "(O a bitšwa, o a bitšwa lehono)",
+        "Jeso o bitša ka bonolo leholno le"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jeso o bitša ba lapilego",
+        "Go ikhutša lehono le",
+        "Mo tlišetše maima a gago",
+        "Mme o tlo šegofala"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a bitša, O a bitša",
+        "(O a bitšwa, o a bitšwa lehono)",
+        "Jeso o bitša ka bonolo leholno le"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jeso o letile tla go yena",
+        "O letile lehono le",
+        "Tliša dibe tša gago dinaong",
+        "Etla o se diege"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a bitša, O a bitša",
+        "(O a bitšwa, o a bitšwa lehono)",
+        "Jeso o bitša ka bonolo leholno le"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jeso o a kgopela mo kwe",
+        "Ntšu la Gagwe lehono",
+        "Ba ba modumelago batlo thaba",
+        "Tsaroga o latele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a bitša, O a bitša",
+        "(O a bitšwa, o a bitšwa lehono)",
+        "Jeso o bitša ka bonolo leholno le"
+      ]
+    }
+  ]
+}

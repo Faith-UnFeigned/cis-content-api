@@ -1,0 +1,76 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Isikhathi Esibusisekile Somkhuleko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Is’khathi somkhuleko, Sithob’ inhliziyo.",
+        "Sisondela kuJesu, uMhlobe wethu;",
+        "Siza sikholwa kuYe, oSihlangu sethu.",
+        "Sithobo sokhathele!, Yeka ubumnandi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Is’khath’ esihle, Yek’ ubumnandi!",
+        "Sithobo sokhathele!, Yeka ubumnandi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Is’khathi somkhuleko, Nx’ uJes’ esondela.",
+        "Ngesisa es’thambile, ukuzw’ abAkhe,",
+        "Konke bangakubeki enyaweni zAkhe.",
+        "Sithobo sokhathele!, Yeka ubumnandi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Is’khath’ esihle, Yek’ ubumnandi!",
+        "Sithobo sokhathele!, Yeka ubumnandi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Is’khathi somkhuleko, Nxa abalingwayo.",
+        "Beletha kuJesu lonk’ usizi lwabo;",
+        "Ngenhliziyw’ enesisa, u sus’ imithwalo.",
+        "Sithobo sokhathele!, Yeka ubumnandi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Is’khath’ esihle, Yek’ ubumnandi!",
+        "Sithobo sokhathele!, Yeka ubumnandi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ebumnandini lobu, Sithemba kuJesu.",
+        "Sothol’ iz’ busiso esizidingayo;",
+        "Ngokuthemb’ okukhulu singnaki lutho.",
+        "Sithobo sokhathele!, Yeka ubumnandi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Is’khath’ esihle, Yek’ ubumnandi!",
+        "Sithobo sokhathele!, Yeka ubumnandi!"
+      ]
+    }
+  ],
+  "revision": 1
+}

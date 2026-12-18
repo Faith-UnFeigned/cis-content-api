@@ -1,0 +1,48 @@
+{
+  "index": "062",
+  "number": 62,
+  "title": "Jesu Wangu Ndinokuda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu, ndinokuda muri wangu’wo",
+        "Ndinosiya zvese zvakaipa’zvo",
+        "Mununuri wangu Muponesi’wo",
+        "Kuti ndakakuda, asi nazvino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinomuda ngekuti mwakandida",
+        "Pamuchinjiko mwakandiponesa",
+        "Pamsana pangu mwakatambudzwa’po",
+        "Kuti ndakakuda, asi nazvino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kana muupenyu, kana mukufa",
+        "Ndichakuda Imwi, mwandiponesa",
+        "Ndichiti, apo ndabatwa nerufu",
+        "Kuti ndakakuda, asi nazvino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kumusha kwembiri, kunofarisa",
+        "Ndichakudza Imwi ikwo kudenga",
+        "Kudenga ndichaimba urwo rwiyo",
+        "Kuti ndakakuda, asi nazvino"
+      ]
+    }
+  ],
+  "revision": 1
+}

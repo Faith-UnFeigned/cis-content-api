@@ -1,0 +1,41 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Yesu Ponong’oneza",
+  "title_english": "While Jesus Whispers To You",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu ponong’oneza, Idzanitu, Mupempherera ife, idzanitu;",
+        "Njabwino nthawi ino, idzanitu, Yomdziwa Mpulumutsi, Idzanitu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tulani zoipazo, Idzanitu; Yesu adzatha zonse, Idzanitu;",
+        "Olema ndi ocimwa, Idzanitu, Sakumbukira izo, Idzanitu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imvani mau ace, Idzanitu, Mudzalandira dalo, Idzanitu;",
+        "Naco cisomo cace, idzanitu, Yesu alindu inu, idzanitu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mverani Iye ati, Idzanitu; Tiyeni mudzamona, idzanitu.",
+        "Ee! Akutanabe, Idzanitu, Ife tibvomereza, tibweratu."
+      ]
+    }
+  ],
+  "revision": 1
+}

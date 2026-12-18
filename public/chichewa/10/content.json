@@ -1,0 +1,69 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Kodi Tidzasonkhanadi?",
+  "title_english": "Shall We Gather",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kodi tidzasonkhanadi, Pali mtsinjewo wa moyo,",
+        "Wakuyenda nthawi zonse, Kwa Mulungu m’mwambamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inde, tikomane komwe, Ku mtsinje wakukoma wa Mulungu;",
+        "Tisangane ndi olungama. Pa mtsinje m’mwambambo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa magombe a pa mtsinje, Tidzayendayenda komwe;",
+        "Tidzalemekeza Mlungu, Nthawi zonse zonsezo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inde, tikomane komwe, Ku mtsinje wakukoma wa Mulungu;",
+        "Tisangane ndi olungama. Pa mtsinje m’mwambambo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tisanadze pa magombe, Tidzatula akatundu.",
+        "Yesu adzatilandira, ’Dzativeka tonsefe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inde, tikomane komwe, Ku mtsinje wakukoma wa Mulungu;",
+        "Tisangane ndi olungama. Pa mtsinje m’mwambambo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Msanga tikomane komwe, Potsiriza pa ulendo,",
+        "Msanga tidzakondwerabe, Timyimbira Mlunguyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inde, tikomane komwe, Ku mtsinje wakukoma wa Mulungu;",
+        "Tisangane ndi olungama. Pa mtsinje m’mwambambo."
+      ]
+    }
+  ],
+  "revision": 1
+}

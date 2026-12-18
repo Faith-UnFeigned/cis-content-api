@@ -1,0 +1,65 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Zita Rangu Rakanyorwa Here?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi handinangise pfuma dzepasi’po",
+        "Ndinochema kupinda mudanga kum’soro",
+        "Mutsamba reumambo hwenyu hwekudenga",
+        "Mundiudze M’ponesi, kuti ndakanyorwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinoda kuziva,",
+        "Kuti ndakanyorwa",
+        "MuTsamba reUpenyu,",
+        "Kuti ndakanyorwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tenzi zvitadzo zvangu zvawanda sejecha",
+        "Asi ropa’ro renyu rinondiponesa",
+        "Zvechitsidzo’cho chenyu chanyorwa mutsamba;",
+        "Zvitema zvakatsvuka, Ndinozvichenura"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinoda kuziva,",
+        "Kuti ndakanyorwa",
+        "MuTsamba reUpenyu,",
+        "Kuti ndakanyorwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musha wakanakisa, Dzimba dzekupenya",
+        "Nevanhu vane mbiri, Nenguvo dzachena",
+        "Hakuna zvakaipa, izvo zvinopinda",
+        "Ngirozi dzinorinda, Here ndakanyorwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinoda kuziva,",
+        "Kuti ndakanyorwa",
+        "MuTsamba reUpenyu,",
+        "Kuti ndakanyorwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

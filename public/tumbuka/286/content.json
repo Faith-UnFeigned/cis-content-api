@@ -1,0 +1,68 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "Munditole",
+  "title_english": "Bear Me On",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhudoka kuwona zuwa Warunji wamnjira",
+        "Ku Ziyoni na chivwalo chituwa mkukondwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "MunditoLe m'nditoLe ku Ziyoni",
+        "Ku musumba uweme uwo, warunji amkhaLa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndampulika Haleluya wa wakuwombokwa,",
+        "Nane pamoza na iwo tamkwimba lusumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "MunditoLe m'nditoLe ku Ziyoni",
+        "Ku musumba uweme uwo, warunji amkhaLa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulenje utuwa uwo m'khristu waku'doka,",
+        "Wakupuputa masozi mkukondwa kwa Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "MunditoLe m'nditoLe ku Ziyoni",
+        "Ku musumba uweme uwo, warunji amkhaLa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkhukhumba Yerusalemu chikaya cha Fumu,",
+        "Nkhukhumba nkharye vipasi vyakupa umoyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "MunditoLe m'nditoLe ku Ziyoni",
+        "Ku musumba uweme uwo, warunji amkhaLa."
+      ]
+    }
+  ]
+}

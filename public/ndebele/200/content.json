@@ -1,0 +1,38 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Ngcwele!, Ngcwele!, Ngcwele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngcwele! Ngcwele! Ngcwele! Nkosi Somandla!",
+        "S’odumisa Wena ngovivi lokusa;",
+        "Ngcwele! Ngcwele! Ngcwele! Wena u nomusa,",
+        "U yabusa njalo, Wena Nkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngcwele! Ngcwele! Ngcwele! U yadunyiswa,",
+        "Izingelozi zi guqa kuWe, wedwa;",
+        "Izigidi zi ya Zi khuleka kuWe,",
+        "Ongepheliswe nanini nguWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngcwele! Ngcwele! Ngcwele! Wen’ osithiwe",
+        "Noko iso lomuntu, li ngekubone;",
+        "Kakh’ omunye ogcwele Ngaphandle kwAkho,",
+        "U phelele, u namandla onke!"
+      ]
+    }
+  ],
+  "revision": 1
+}

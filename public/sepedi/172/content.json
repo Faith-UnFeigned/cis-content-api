@@ -1,0 +1,51 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "E Tloba Nako E Kae",
+  "title_english": "How Long",
+  "hymnal_references": "CH 352",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E tloba nako e kae",
+        "Re ntše re letile?",
+        "Re tennwe dipelo",
+        "Ke go diega ga gago",
+        "E tlo fihla neng nako",
+        "Efetago ya mesong",
+        "Tšatši la kgalalelo ya 'Go",
+        "Bathomg ba 'Go"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E tloba nako e kae Morena",
+        "O sa re tlogetše",
+        "O diegile go tla",
+        "Go šetše ba mmalwa tumelong",
+        "Re bona bahlanka ba 'Go",
+        "Ba tseneletše sebeng",
+        "Ba mmalwa go rena",
+        "Ba itukišitšego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsoša batho ba Gago",
+        "O romele pitšo",
+        "Bakgethwa bohle ba re",
+        "M'phološi o kgauswi",
+        "A re tšhubeng mabone",
+        "Re itleme matheka",
+        "Bohle ba tukišetše",
+        "Go bona Morena"
+      ]
+    }
+  ]
+}

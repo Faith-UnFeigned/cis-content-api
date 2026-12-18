@@ -1,0 +1,36 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Mulengi Wangu Mwami Wangu",
+  "title_english": "My Maker And My King",
+  "hymnal_references": "CS 689 AH 54 CH 71 SDAH 15",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulengi Mwami wangu konse ndakupa;",
+        "We uli mwiinzo wa bwami kuzwa zileleko",
+        "We uli mwiinzo wa bwami kuzwa zileleko"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndimulengwa wako, Iwe wandiponya;",
+        "O Leza wangu zileleko zyako nzipati,",
+        "O Leza wangu zileleko zyako nzipati."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Mwami ndikupe nzi zyonse nzizyako;",
+        "Ijwi a kuyanda kwangu, Zibe zyako;",
+        "Luyando lwako &#212;lulumbwe, Cipego ncisyonto."
+      ]
+    }
+  ]
+}

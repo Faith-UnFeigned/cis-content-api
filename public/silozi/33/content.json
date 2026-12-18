@@ -1,0 +1,76 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Fa Makamba A Jodani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fa makamba a Jodani ni yema ni bona",
+        "Naha yende  ya Kanana, ko ku nzi maluwo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu yo pumula mwa naha yende,",
+        "Ili mwa buse bwa likamba,",
+        "Lu opela pina ya Mushe ni Jesu,",
+        "Lu ta yo ina kamita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwa ma bala a ma tuna, lizazi la kanya,",
+        "Jesu, lizazi Wa lena, U zwisa busihu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu yo pumula mwa naha yende,",
+        "Ili mwa buse bwa likamba,",
+        "Lu opela pina ya Mushe ni Jesu,",
+        "Lu ta yo ina kamita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni fita lili mwa buse, ni fiwe mbuyoti?",
+        "Ni ka bona Ndate lili, ni ku yo pumula?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu yo pumula mwa naha yende,",
+        "Ili mwa buse bwa likamba,",
+        "Lu opela pina ya Mushe ni Jesu,",
+        "Lu ta yo ina kamita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "I tabile pilu ya ka, Ha i sa ina mo,",
+        "Ni ha ni sila ka tata, ka bundume na ya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu yo pumula mwa naha yende,",
+        "Ili mwa buse bwa likamba,",
+        "Lu opela pina ya Mushe ni Jesu,",
+        "Lu ta yo ina kamita."
+      ]
+    }
+  ],
+  "revision": 1
+}

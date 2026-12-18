@@ -1,0 +1,84 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Arikuuya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Soko rakanaka kunesu vafambi,",
+        "Apo tinoyenda pasi’po;",
+        "Asi Muponesi achazouyazve,",
+        "Kutonga umambo hwake’wo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Arikuuya ngekukasika,",
+        "Jesu zve arikudzoka,",
+        "Nevafambi vake vachazotorwa,",
+        "Apo Jesu auya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Makuva ekare apo vanorara,",
+        "Vafambi vakafa m'naKristu;",
+        "Achazarurwazve, vanhu vanomuka,",
+        "Vachapona pamwe na Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Arikuuya ngekukasika,",
+        "Jesu zve arikudzoka,",
+        "Nevafambi vake vachazotorwa,",
+        "Apo Jesu auya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tichasangana kumusha’wo kudenga,",
+        "Tichaimba ngekuponeswa;",
+        "Vaponeswi’wo vachabva pasi rese,",
+        "Vanamate Mambo wedenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Arikuuya ngekukasika,",
+        "Jesu zve arikudzoka,",
+        "Nevafambi vake vachazotorwa,",
+        "Apo Jesu auya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hariruya, Amen, nezve Hariruya,",
+        "Ngekudawira, tichasvika;",
+        "Namata, simbira, kufara, dakara,",
+        "Topfeka mbiri yekudenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Arikuuya ngekukasika,",
+        "Jesu zve arikudzoka,",
+        "Nevafambi vake vachazotorwa,",
+        "Apo Jesu auya."
+      ]
+    }
+  ],
+  "revision": 1
+}

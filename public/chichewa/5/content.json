@@ -1,0 +1,49 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Kuli Bwanji Kwathu?",
+  "title_english": "How Far From Home?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuli bwanji kwathu? Ndinafunsa, mlonda iye nati:",
+        "Usiku wapita ndithu, kwayandika kucha;",
+        "Usalire, yendabe ndi chiyembekezo chodala",
+        "Mpaka udzafika m’mwamba pa tsiku losatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndafunsa msrikali wa Khristu, iye nayimba nati:",
+        "Ndidzamenyanatu nkhondo patsala pang’ono.",
+        "Usalire, pirira kufikira nkhondo idzatha,",
+        "Pakuti olakika adzalandira mphotho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinafunsa dziko, nyanja ndi dzuwa izo zinati:",
+        "Nthawi ili kutha Yesu ali pafupitu,",
+        "Usalire, zizindikiro zili kuonekatu,",
+        "Chilengedwe chonse chilindira kudza kwake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kwathu mpafupitu! mau osangalatsa mtimanga,",
+        "Omwe adapukuta misozi ya olira,",
+        "Usalire, tidzakomanatu osalekananso",
+        "Zobvuta zitatha m’nyumba ya Atate wathu."
+      ]
+    }
+  ],
+  "revision": 1
+}

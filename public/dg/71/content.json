@@ -1,0 +1,41 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Alléluia, le grand combat",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Alléluia, alléluia, alléluia!",
+        "Le grand combat est terminé :",
+        "Le Christ Sauveur a triomphé",
+        "Et dans sa gloire il s’est montré.",
+        "Alléluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Alléluia, alléluia, alléluia!",
+        "Il est vivant, la mort n’est plus;",
+        "Dieu nous délivre par Jésus.",
+        "Il rend la vie à ses élus.",
+        "Alléluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Alléluia, alléluia, alléluia!",
+        "Gloire au Seigneur ressucité!",
+        "Premier des morts il s’est levé,",
+        "Resplendissant de majesté.",
+        "Alléluia!"
+      ]
+    }
+  ],
+  "revision": 1
+}

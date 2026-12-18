@@ -1,0 +1,69 @@
+{
+  "index": "208",
+  "number": 208,
+  "title": "Enda Kabotu",
+  "title_english": "Tread Softly",
+  "hymnal_references": "CS 204 AH 101 CH 644 SDAH 479",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umuna umuna upetekezye,",
+        "Umuna umuna teleela ijwi,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koenda kabotu, Munsi a Mwami,",
+        "Koenda kabotu, Ula kuita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umuna umuna musetekene,",
+        "Cikombelo ca mulumbe wa luse,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koenda kabotu, Munsi a Mwami,",
+        "Koenda kabotu, Ula kuita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umuna umuna atu paile,",
+        "Bubotu bwa Edeni atulombe,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koenda kabotu, Munsi a Mwami,",
+        "Koenda kabotu, Ula kuita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Umuna umuna tambula luse,",
+        "Umuna umuna lindila Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koenda kabotu, Munsi a Mwami,",
+        "Koenda kabotu, Ula kuita."
+      ]
+    }
+  ]
+}

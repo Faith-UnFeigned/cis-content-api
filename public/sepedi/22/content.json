@@ -1,0 +1,77 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Morena Kea Kwa",
+  "title_english": "Lord I Hear",
+  "hymnal_references": "AH 151 CH 208",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena ke kwa maoto",
+        "ao a thololwago",
+        "A kgodisa ba nyorilweng",
+        "A a rothele le nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le nna le nna o",
+        "rothisetse le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tate wa pelo hlomogi",
+        "Se mphete nna mosenyi",
+        "Mme le ge o ka mpheta",
+        "Se fete le masoto"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le nna le nna o",
+        "rothisetse le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kgale ke letse dibeng",
+        "Kgale ke go hlomere",
+        "Lefase le ntsere pelo",
+        "Ntshwarele o mphološe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le nna le nna o",
+        "rothisetse le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Se mphete Moy 'o mokgethwa",
+        "O ka bontsha difofu",
+        "Supakgoni bja ga Jeso",
+        "Bolela khutšo go nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le nna le nna o",
+        "rothisetse le nna"
+      ]
+    }
+  ]
+}

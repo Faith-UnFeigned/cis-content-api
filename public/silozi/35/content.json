@@ -1,0 +1,53 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Ha A Ka Taha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "H'a ka taha, h'a ka taha, ku t'o puta batu;",
+        "Kamukana balumeli, ba ba latiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku swana linaleli, ku benya hahulu;",
+        "Mwa mushukwe wa Jesu, Ba u benyise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U ta puta, ku putela batu mwa mubuso;",
+        "Kamukana ba bande-nde, ba ba latiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku swana linaleli, ku benya hahulu;",
+        "Mwa mushukwe wa Jesu, Ba u benyise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Banana ba banyinyani, ba ba lata Jesu;",
+        "Ki bona batu ba Jesu, ba ba latiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku swana linaleli, ku benya hahulu;",
+        "Mwa mushukwe wa Jesu, Ba u benyise."
+      ]
+    }
+  ],
+  "revision": 1
+}

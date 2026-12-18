@@ -1,0 +1,64 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Ngwanchete",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngwanchete, Ngwanchete,",
+        "Ngwanchet' Omonda,",
+        "Ngwanchet' Omotoria,",
+        "Ngwanchete Nyasae.",
+        "Ngwanchete, Ngwanchete,",
+        "kwamanyir' Aye,",
+        "Bikorwa biorokie,",
+        "buna Ngwanchete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngogete, Ngogete,",
+        "Mono kobua,",
+        "Ntenen' egetunwa,",
+        "ngoke botambe",
+        "Nyerore enibo,",
+        "agwo ndamenye,",
+        "Yeso, malaika,",
+        "n'abaya bonsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yes' Omotori'one,",
+        "'R'ogotoreka;",
+        "Bogima, mogoko,",
+        "n'ogotimoka;",
+        "Ndiatore erieta,",
+        "nter' obwanchani;",
+        "Buya bwao bokune",
+        "bogima bwane"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ning'o ogwekaine,",
+        "'Mogamb' omuya;",
+        "Anyancha, nsasoka,",
+        "Ang'ogotera;",
+        "Mobake mobake,",
+        "goter'okuya;",
+        "'Ndoche chi'omogoko,",
+        "Enkor' etere."
+      ]
+    }
+  ],
+  "revision": 2
+}

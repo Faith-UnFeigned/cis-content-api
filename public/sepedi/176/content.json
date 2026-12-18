@@ -1,0 +1,49 @@
+{
+  "index": "176",
+  "number": 176,
+  "title": "Tshepo E Šegofaditšwego",
+  "title_english": "Blessed Hope",
+  "hymnal_references": "CH 379",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshepo 'e šegofaditšwego",
+        "Ke yeo e hlokegago",
+        "Go feta leruo la",
+        "Tshotlego ya lefase"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naledi e gona yeo e",
+        "kgantšhago leswiswing",
+        "Yeo e ntšhago kgalalelo",
+        "Ya khutšo legitleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntšu le kgothatšago",
+        "Le tsoša le moya",
+        "Leo le tlošago pelaelo",
+        "Modimo 'lerato"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lentšu la Golgota",
+        "Leo le nago le tshwarelo",
+        "'Sedi lela la kutullo",
+        "E lego yona tshepo"
+      ]
+    }
+  ]
+}

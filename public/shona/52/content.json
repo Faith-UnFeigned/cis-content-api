@@ -1,0 +1,50 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Uyai Mweya wakachena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uyai Mweya wakachena,",
+        "Mundikomborerenyi",
+        "Kuti mwoyo wangu ucha-",
+        "Kukudza nguva dzose",
+        "Ndidzidzisenyi kukuda",
+        "Kuziva zvakanaka",
+        "Zvechikariro chembiri",
+        "Chinondipa kufara"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndauya kunemwi Tenzi",
+        "Munozondibatsira",
+        "Ndinosimbira kunemwi",
+        "Mundisvitse kumusha",
+        "Jesu wakanditsvakisa",
+        "Ndanga ndiri mufambi",
+        "Mudambudzo wandibvisa",
+        "Nge ropa rake iri"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndagashira mutsa wenyu",
+        "Ndinomuitirenyi?",
+        "Ndipenyi kunaka kwenyu",
+        "Ndosungirwa kunemwi",
+        "Nguva dzese ndarasika",
+        "Kubva munzira yenyu",
+        "Ndiri pano hangu Baba",
+        "Batisa mwoyo wangu"
+      ]
+    }
+  ],
+  "revision": 1
+}

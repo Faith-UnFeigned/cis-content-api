@@ -1,0 +1,53 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Zwan’ Izwi loMalusi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zwan’ ilizwi loMalusi Le ehlane elimnyama;",
+        "Li biz’ izmvu zeNkosi Ezikude nesibaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zi ngeniseni-ke, Zi vela ezintabeni;",
+        "Zi ngeniseni-ke, Zi letheni k’uJesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ng’ubani-ke, ozohamba Ayocinga abaduki;",
+        "Ng’ubani ozobalanda Bez lapha ba ngabhubhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zi ngeniseni-ke, Zi vela ezintabeni;",
+        "Zi ngeniseni-ke, Zi letheni k’uJesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zwana ukukhala kwazo Ezintaben’ ezinkulu;",
+        "UJes’ uMalusi wakho u thi: \"Buyisa izimvu.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zi ngeniseni-ke, Zi vela ezintabeni;",
+        "Zi ngeniseni-ke, Zi letheni k’uJesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

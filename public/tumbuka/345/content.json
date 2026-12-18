@@ -1,0 +1,71 @@
+{
+  "index": "345",
+  "number": 345,
+  "title": "Nkhum'manya Uyo Ndam'gomezga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhuzizwa Chiuta kunilongora uchizi,",
+        "Nanga chitchwapi nga ndine wakandiwombola"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhum'manya uyo ndamgomezga,",
+        "Ndakhorwa kuti'yo wangatiska",
+        "Kundisunga ine mpaka zuwa La wumaLiro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhuzukuma kuti iyo wakandiponoska",
+        "Kugomezga mazgu ghake kukupa mutende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhum'manya uyo ndamgomezga,",
+        "Ndakhorwa kuti'yo wangatiska",
+        "Kundisunga ine mpaka zuwa La wumaLiro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhuzukuma Mzimu Mtuwa Kususka kwananga",
+        "Kuvumbula Yesu m'mazgu kuti ndim'gomezge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhum'manya uyo ndamgomezga,",
+        "Ndakhorwa kuti'yo wangatiska",
+        "Kundisunga ine mpaka zuwa La wumaLiro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fumu yizenge pa wuli usiku, muhanya",
+        "Kwenda naye mcharu ichi kukumana m'dera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhum'manya uyo ndamgomezga,",
+        "Ndakhorwa kuti'yo wangatiska",
+        "Kundisunga ine mpaka zuwa La wumaLiro."
+      ]
+    }
+  ]
+}

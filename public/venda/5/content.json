@@ -1,0 +1,48 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Hayani Hu Tshe Kule?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu tshee kule naa hayani? Ndi vhudzisa Mune wanga,",
+        "A ri ’vhusiku ho fhela, hu da madautsha",
+        "Zwino u songo tsha lila, kondelela ,da ri tuwe,",
+        "Ro swika zwino tshedzani, tshe tshi sa fheliho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nda vhudzisa nduna ya andwa, khei phindulo ya hone,",
+        "\"Ndi do lwa nda kondelela, nga pfumo la tshedza;",
+        "Zwino u songo tsha lila, I ya hone nga vhulenda,",
+        "Mukovhe u do u wana, musi wo no kunda.’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndo sedzisa kha zwifhinga, zwi sumba uri ri tsini",
+        "\"Na u vhuya ha Murena, hu do fhela shango;",
+        "Zwino u songo tsha lila, dzitsumbedzo dzi ya anda,",
+        "Dzi ri vhudza uri Yesu, u tsini-tsini ha.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hayani a hu tshe kule, ndi muhumbulo wavhudi",
+        "\"Mutshimbili kondelela, fhumula zwililo;",
+        "Zwino u songo tsha lila, ngauri ri do tangana,",
+        "Dzitshengelo dzo no fhela, hayani tadulu.’"
+      ]
+    }
+  ],
+  "revision": 1
+}

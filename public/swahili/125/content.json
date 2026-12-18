@@ -1,0 +1,53 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Uniangalie",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "‘Uniangalie’ atwambia, Yesu aliyetufia,",
+        "Msalabani ni uzima, hapa utaipata hazina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kutazama Kalwari, kutazama Kalwari,",
+        "Ni kupewa kuishi, kuutazama mti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ninapojaribiwa ghafula, Shetani hatanitega,",
+        "Nikitazama msalaba, nguvu nitaipata kwa Bwana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kutazama Kalwari, kutazama Kalwari,",
+        "Ni kupewa kuishi, kuutazama mti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Msalaba nitautazama, kila wakati daima.",
+        "Ahadi nitategemea, hivi kabisa sitaanguka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kutazama Kalwari, kutazama Kalwari,",
+        "Ni kupewa kuishi, kuutazama mti."
+      ]
+    }
+  ],
+  "revision": 1
+}

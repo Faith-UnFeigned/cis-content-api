@@ -1,0 +1,64 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Iman'Ikund'Utunyoni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iman'ikund'utunyoni,",
+        "Tuba mur'iyi si;",
+        "Ubwo yita ku tunyoni,",
+        "Nzi ko nanjy'inkunda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Irankunda, irankunda;",
+        "Nzi ko nanjy'inkunda;",
+        "Kukw'ikund'utuntu duto,",
+        "Nzi ko nanjy'inkunda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Niy'irimbish'uburabyo,",
+        "Buhumura neza;",
+        "Ubw'ikund'uburaby'ityo,",
+        "Nzi ko nanjy'inkunda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Irankunda, irankunda;",
+        "Nzi ko nanjy'inkunda;",
+        "Kukw'ikund'utuntu duto,",
+        "Nzi ko nanjy'inkunda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imana yaremye byose,",
+        "Ntigir'icy'isobwa.",
+        "Nzi kw'ikund'abana bose,",
+        "Nzi ko nanjy'inkunda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Irankunda, irankunda;",
+        "Nzi ko nanjy'inkunda;",
+        "Kukw'ikund'utuntu duto,",
+        "Nzi ko nanjy'inkunda."
+      ]
+    }
+  ]
+}

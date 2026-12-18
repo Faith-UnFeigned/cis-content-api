@@ -1,0 +1,40 @@
+{
+  "index": "530",
+  "number": 530,
+  "title": "Somos un pequeño pueblo muy feliz",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Somos un pequeño pueblo muy",
+        "feliz,",
+        "somos un pequeño pueblo muy",
+        "feliz.",
+        "Cristo es nuestro Salvador",
+        "y muy pronto volverá.",
+        "Somos un pequeño pueblo muy",
+        "feliz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hay señales del regreso de Jesús,",
+        "pues hay guerras, hay temor y",
+        "ansiedad;",
+        "pestes y hambre por doquier,",
+        "y aumenta la maldad;",
+        "pronto Cristo nos traerá liberación.",
+        "3. Poco falta para el día del Señor,",
+        "late nuestro corazón con emoción.",
+        "Pronto vamos a elevar",
+        "la mirada para ver",
+        "a Jesús viniendo en gloria y",
+        "majestad."
+      ]
+    }
+  ],
+  "revision": 1
+}

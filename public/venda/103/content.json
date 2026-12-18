@@ -1,0 +1,62 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Dovhani Ni Bebwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Linwe gota li tshi da ha Yesu,",
+        "la vhudzisa Yesu nga u tshidziwa;",
+        "Mutshidzi a takutshedza nga u ri,",
+        "’Dovha u bebiwe!’ (hafhu)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U bebiwe hafhu, U bebiwe hafhu,",
+        "Ngoho, ngoho, ndi amba na’we ndi ri.",
+        "’Dovha u bebiwe!’ (hafhu)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vhoinwi vhathu nothe shangoni,",
+        "Ipfani ipfi la Yesu Murena;",
+        "Ni tshi talukanya maipfi haya,",
+        "’Dovha u bebiwe!’ (hafhu)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U bebiwe hafhu, U bebiwe hafhu,",
+        "Ngoho, ngoho, ndi amba na’we ndi ri.",
+        "’Dovha u bebiwe!’ (hafhu)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inwi ni funaho vhuawelo,",
+        "Ni rende na vhatshidzwa nga luimbo;",
+        "Ni tshi tama u dzhena vhutshiloni,",
+        "’Dovha u bebiwe!’ (hafhu)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U bebiwe hafhu, U bebiwe hafhu,",
+        "Ngoho, ngoho, ndi amba na’we ndi ri.",
+        "’Dovha u bebiwe!’ (hafhu)"
+      ]
+    }
+  ],
+  "revision": 1
+}

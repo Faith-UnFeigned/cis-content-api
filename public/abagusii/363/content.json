@@ -1,0 +1,48 @@
+{
+  "index": "363",
+  "number": 363,
+  "title": "Omoy'one Igwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Omoy'one oki' etaya yao,",
+        "Buya tongia bwang'aiga tari mwao;",
+        "Chinguru chi' ense chionsi chireo,",
+        "Igorabue chionsi, koranche Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Mobisa Saiatani chinguru chiaye,",
+        "Yeso ochibuire nogokwa",
+        "'Nguru tori, tori 'moremu,",
+        "Aye nomwororo, mwororo mono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imoka ne mambia obotong'ane,",
+        "Saba mono, tur' emiaka yonsi",
+        "Esegi nekare, obe namaiso,",
+        "Oboe ne chinguru chisonsi chia Iso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Omonene Yeso nere Omorisia,",
+        "'Ng'ana y'omonene nokobua",
+        "Igoro naete nense naende",
+        "'Ng'ana y'omonene ig'eragende."
+      ]
+    }
+  ],
+  "revision": 2
+}

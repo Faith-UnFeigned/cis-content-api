@@ -1,0 +1,68 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Sets’abelo Tsatsing La Sefefo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena Fika la rona, le ’ts’abelo teng sefefong;",
+        "Re boloke teng likotsing, le letsatsing la sefefo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lefika leo le leng matla, Moriti O teng mochesong;",
+        "Motsamaisi Oa rona, sets’abelo teng sefefong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu moriti oa rona, Sets’abelo teng sefefong",
+        "Ha ho ts’abo le’a sera, sets’belo teng sefefong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lefika leo le leng matla, Moriti O teng mochesong;",
+        "Motsamaisi Oa rona, sets’abelo teng sefefong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moroallo leha o ka tla, Sets’abelo teng sefefong;",
+        "Re ipata ho Molimo, Sets’abelo teng sefefong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lefika leo le leng matla, Moriti O teng mochesong;",
+        "Motsamaisi Oa rona, sets’abelo teng sefefong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lefika lee le ratehang, Sets’abelo teng sefefong",
+        "Eena mothusi Oa rona, Sets’abelo teng sefefong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lefika leo le leng matla, Moriti O teng mochesong;",
+        "Motsamaisi Oa rona, sets’abelo teng sefefong."
+      ]
+    }
+  ],
+  "revision": 1
+}

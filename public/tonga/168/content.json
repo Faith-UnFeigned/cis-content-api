@@ -1,0 +1,49 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "Mwami Mweembezi Wangu",
+  "title_english": "The Lord Is My Shepherd",
+  "hymnal_references": "CS 665 AH 295 CH 405",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami ngo Mwembezi wangu taku ncendibula,",
+        "Ndakomana muli nguwe Ndilaku lyokezya,",
+        "U la ndi sololela konse nkondiya,",
+        "Mumasunko ulavuna Mufutuli wesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ne ndi ingaila konse mulufu mucibi,",
+        "Mboli imulangi wangu nsikayowi lufu,",
+        "Nkoli ya ko, Indi vune ndikale kwako,",
+        "Taku cindigusya kwako andibe andiwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mukupenga mumasunko ndasyoma muli ndiwe",
+        "Zileleko nzyo wa ndipa ndiya kukomana,",
+        "Wandinanika mafuta ku mutwe wangu,",
+        "Ncinzi ncendilomba Kwako zyonse ulandipa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bubotu bwako a luse O Leza singuzu,",
+        "Ucinditondezya nzila limwi ndizumizye,",
+        "Ndaya ndaula nzila mbuli bakale,",
+        "Mumusinzo wa ku Julu, Nkaimbe ambabo"
+      ]
+    }
+  ]
+}

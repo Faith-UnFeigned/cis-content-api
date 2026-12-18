@@ -1,0 +1,38 @@
+{
+  "index": "047",
+  "number": 47,
+  "title": "Belém, Bendita És",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Belém, bendita és entre as cidades de Judá;",
+        "Enquanto assim tu dormes, oh! que bênção Deus te dá!",
+        "Embora obscura, brilha em ti a eterna luz,",
+        "A luz das esperanças que os mortais a Deus conduz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Em ti já é nascido o Messias Redentor;",
+        "No Céu os santos anjos cantam glórias, dão louvor.",
+        "Ó vós, estrelas d'alva, a nova anunciai;",
+        "A Deus erguei hosanas, e a nós a paz cantai!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ó, vem, Senhor e Mestre que nasceste em Belém;",
+        "Visita-nos e nasce em nosso coração também.",
+        "A voz dos anjos soa, a paz a proclamar.",
+        "Jesus, agora mesmo vem, sim, vem em nós morar."
+      ]
+    }
+  ],
+  "revision": 1
+}

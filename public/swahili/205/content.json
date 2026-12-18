@@ -1,0 +1,32 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Msifu Mungu Ee Watoto",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Msifu Mungu, ee watoto wote, yu pendo, Yu pendo,",
+        "Msifu, Msifu, ee watoto wote Mungu ni upendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tunampenda, ee watoto wote, yu pendo, Yu pendo,",
+        "Tunampenda, ee watoto wote Mungu ni upendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tumikeni, ee watoto wote. yu pendo, Yu pendo,",
+        "Tumikeni, ee watoto wote Mungu ni upendo."
+      ]
+    }
+  ],
+  "revision": 1
+}

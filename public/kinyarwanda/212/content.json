@@ -1,0 +1,47 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Mb'Uwawe, Mwami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mb'uwawe Mwami mbane nawe,",
+        "Ni wow'umbumba, Jye nd'ibumba,",
+        "Ngenz'uk'ushaka mere nkawe,",
+        "Mwam'ubu ndakwiyeguriye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mb'uwawe Mwami mbane nawe,",
+        "Ndondora Mwam'ungerageze,",
+        "Unyeze nere nk'urubura,",
+        "Njye ngusenga niyoroheje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mb'uwawe Mwami mbane nawe,",
+        "Ubu ndagusab'untabare,",
+        "Wowe Nyir'imbaraga zose,",
+        "Nkorah'umvure we Mukiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mb'uwawe Mwami mbane nawe,",
+        "Nkomeza kuko nteraganwa,",
+        "Nyuzuz'Umwuka wawe Wera,",
+        "Ngo bose bambonemo Yesu."
+      ]
+    }
+  ]
+}

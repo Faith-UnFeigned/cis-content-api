@@ -1,0 +1,48 @@
+{
+  "index": "165",
+  "number": 165,
+  "title": "Ndino Muda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndomuda, ndomuda, ndomuda Tenzi",
+        "Ndomuda Imwizve Muponesi wangu",
+        "Ndomuda ndomuda Munozviziva",
+        "Mabasa angu ese anopangidza"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndofara, ndofara, Ndoofaraini",
+        "Kufara kwangu kwese hakuperi",
+        "Ndorindira pfuma yangu ikoko",
+        "NaJesu, newese, Nengirosizve"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Jesu M’ponesi Mandiponesa",
+        "Upenyu neruponeso ngezvenyu",
+        "Ruri rwiyo rwangu nezita renyu",
+        "Ndinofarisisa nemutsa wenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndiyani wofanana nemwi Tenzi",
+        "Anonyemwerera Nekundida ini",
+        "Ndinozo mukudza, Nengoma dzese",
+        "Nenzizi dzemutsa dzinondifadza"
+      ]
+    }
+  ],
+  "revision": 1
+}

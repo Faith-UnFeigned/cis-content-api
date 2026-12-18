@@ -1,0 +1,42 @@
+{
+  "index": "237",
+  "number": 237,
+  "title": "Simukiranyi Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Simukiranyi Jesu, Warwi wem’chinjiko",
+        "Musimudze mureza, Musingaurasi",
+        "Mukunde nekukunda, Achitungamira",
+        "Mhandu dzese dzitize, Kristu iye Tenzi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Simukirayi Jesu, Wadainzwa uya",
+        "Pindayi mukukana, Nemusi wembiri",
+        "Warume m’musandiire, Kukana nemhandu",
+        "Singayi mudambudzo, Murwise nesimba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Simukirayi Jesu, Vimba simba rakeHondo ichakukunda, UsazvisimbireChipfekayi vhangeri, Namata urindeWodanwa kudambudzo, Usazoshayikwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Simukirayi Jesu, Hondo ichaperaKune mhere yehondo, TichazokuriraKune achakurira, Opiwa chirembaAchatonga naMambo, Nekusingaperi"
+      ]
+    }
+  ],
+  "revision": 1
+}

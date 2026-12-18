@@ -1,0 +1,50 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Kristo In Wuon Ng`wono Duto",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kristo, In Wuon ng`wono duto,",
+        "Puonj chunya mond` opaki;",
+        "Gwethni ma ayudo pile",
+        "Miyo chunya mor kuomi.",
+        "Puonja heroi adieri,",
+        "Mond` aluwi kwonde te;",
+        "Muchi mondo dak e chunya,",
+        "Miya genoi pile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "An apaki, In Jakonya,",
+        "In mitelona pile;",
+        "An kaluwo bang`i pile,",
+        "Nachopi thurwa gi kuwe.",
+        "Yandi Yesu to nodwara",
+        "Ka nabayo yo marach;",
+        "Rembe nochwer mond` owara,",
+        "Noresa e kethona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "An to, an jagope chutho",
+        "Kuom ng`wono motimona;",
+        "Hera mari mond` otweya",
+        "Abed ng`ati chutho, Ruoth.",
+        "Piny to kik oywaya kendo,",
+        "Asik kuomi, yaye Jakony;",
+        "Achiwoni chunya koro,",
+        "Obed mari nyaka chieng`."
+      ]
+    }
+  ],
+  "revision": 2
+}

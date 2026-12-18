@@ -1,0 +1,65 @@
+{
+  "index": "091",
+  "number": 91,
+  "title": "Ye Watchers and Ye Holy Ones",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ye watchers and ye holy ones,",
+        "Bright seraphs, cherubim and thrones,",
+        "Raise the glad strain, Alleluia!",
+        "Cry out, dominions, princedoms, powers,",
+        "Virtues, archangels, angels’ choirs,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Alleluia, Alleluia, Alleluia,",
+        "Alleluia, Alleluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O higher than the cherubim,",
+        "More glorious than the seraphim,",
+        "Lead their praises, alleluia!",
+        "Thou bearer of the eternal Word,",
+        "Most gracious, magnify the Lord."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Alleluia, Alleluia, Alleluia,",
+        "Alleluia, Alleluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O friends, in gladness let us sing,",
+        "Supernal anthems echoing,",
+        "Alleluia, Alleluia!",
+        "To God the Father, God the Son,",
+        "And God the Spirit, Three in One."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Alleluia, Alleluia, Alleluia,",
+        "Alleluia, Alleluia!"
+      ]
+    }
+  ],
+  "revision": 1
+}

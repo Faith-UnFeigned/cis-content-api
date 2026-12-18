@@ -1,0 +1,68 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Kutemwa Kwa Kwa Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kutemwa kwakwa Yesu, Eko na ... kulaimba;",
+        "Pantu a- ntemwa kale, No kufwa pa Kalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakula ... i-mba lyonse, Kutemwa ... kwa-kwa Yesu;",
+        "Ukuti mbe no mweo, Wene e wamfwilile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nalila ne minsoshi, Na Yesu ... andilila;",
+        "Kupepa kwandi kwafye, Kano u-kwa kwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakula ... i-mba lyonse, Kutemwa ... kwa-kwa Yesu;",
+        "Ukuti mbe no mweo, Wene e wamfwilile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kutemwa .. , kwa kwa Yesu, Kwacilo ... mulu, calo;",
+        "No bubi bwafitisha, Bukabu-ta nge mpemba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakula ... i-mba lyonse, Kutemwa ... kwa-kwa Yesu;",
+        "Ukuti mbe no mweo, Wene e wamfwilile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nshakuci tile kantu, Pakuti ... 'We untemwe:",
+        "Nakupa ... umutima. Ngafwa ku-ti nkutemwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakula ... i-mba lyonse, Kutemwa ... kwa-kwa Yesu;",
+        "Ukuti mbe no mweo, Wene e wamfwilile."
+      ]
+    }
+  ],
+  "revision": 1
+}

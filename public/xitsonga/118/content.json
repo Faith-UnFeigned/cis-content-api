@@ -1,0 +1,68 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "U Hakerile",
+  "title_english": "Jesus Paid It All",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muponisi U Ri: “U Hava Matimba",
+        "Rindzela, Khongela, Ndzi Ta Ku Tiyisa”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Hakerile, Hinkwaswo Yesu;",
+        "A Ndzi Ri Na swivati, U Ndzi Basisile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hosi Ya Matimba, Lama Tlurisaka;",
+        "U Hlula Mavabyi, U Rheleta Mbilu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Hakerile, Hinkwaswo Yesu;",
+        "A Ndzi Ri Na swivati, U Ndzi Basisile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Hava Swo Antswa, Ku Kuma Tintswalo;",
+        "Ndzi Ta Hlamba Ngatin, Yaku Xinyimpfana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Hakerile, Hinkwaswo Yesu;",
+        "A Ndzi Ri Na swivati, U Ndzi Basisile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Xiluvelwen Xaku, Mahlweni Ka Wena;",
+        "Ndzi Veka Hinkwaswo, Mikondzwen Ya Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Hakerile, Hinkwaswo Yesu;",
+        "A Ndzi Ri Na swivati, U Ndzi Basisile."
+      ]
+    }
+  ]
+}

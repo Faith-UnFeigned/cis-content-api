@@ -1,0 +1,68 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "Colwe Ku Zyina",
+  "title_english": "Glory To His Name",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aciingano mpa kafwa Jesu, Mponda kalila kusanzigwa,",
+        "Mponda kanununwa bulowa, Colwe ku zyina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Colwe ku zyina …… Colwe ku zyina …….",
+        "Mponda kasanzigwa bulowa, Colwe ku zyina"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndaka nununwa a bulowa, Jesu ula kala mu moyo;",
+        "Wandi tambula a ciingano, Colwe ku zyina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Colwe ku zyina …… Colwe ku zyina …….",
+        "Mponda kasanzigwa bulowa, Colwe ku zyina"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Itinti libotu livuna, Nda komana mbo ndaka njila,",
+        "Nda jatwa Jesu mu Kubisya, Colwe ku zyina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Colwe ku zyina …… Colwe ku zyina …….",
+        "Mponda kasanzigwa bulowa, Colwe ku zyina"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kobola ku tinti libotu, Kowa ansi kumbele kwakwe;",
+        "Njila mu tinti eli sunu, Colwe ku zyina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Colwe ku zyina …… Colwe ku zyina …….",
+        "Mponda kasanzigwa bulowa, Colwe ku zyina"
+      ]
+    }
+  ]
+}

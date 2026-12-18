@@ -1,0 +1,53 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Ndzi Byele Hi Ta Khale",
+  "title_english": "Tell Me The Old, Old Story",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Byele Hi Ta Khale, Ta Leswi Endlekeke, Ta Vukwetsimi Byakwe, Na Ta Rirhandzu,",
+        "Ndzi Hlamusele Kahle, Onge U Byela N’wana. Hi Ku Va Ndzi Tsanile, Ndzi Hele Ntamu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Byele Hi Ta Khale, Ta Yesu Muponisi,",
+        "Ta Leswi Nga Endleka, Ta Rirhandzu Rakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Byele Hi Ta Khale, Rito Lero Tshembheka, To Kutsuriwa Swivin, Hi Ye Muferi,",
+        "Tshama U Ndzi Tsundzuxa, Mina La Nga Mudyohi, Ndzi Ta Kota Ku Hlula Emiringweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Byele Hi Ta Khale, Ta Yesu Muponisi,",
+        "Ta Leswi Nga Endleka, Ta Rirhandzu Rakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Engeta U Ndzi Byela, Ta Ku Susa Wo Nchavo, Swa Misava Swa Tika, A Swi Hakeli,",
+        "Ndzi Byele Hi Timhaka, Leti Ti Nga Na Ntshembho, Ta Yesu Mukutsuri, La Ponisaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Byele Hi Ta Khale, Ta Yesu Muponisi,",
+        "Ta Leswi Nga Endleka, Ta Rirhandzu Rakwe."
+      ]
+    }
+  ]
+}

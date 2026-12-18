@@ -1,0 +1,65 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "Un Jorit Mar Dala Zayun",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Un jorit mar dala Zayun,",
+        "Nyiswa wach mar otieno",
+        "Ratego oneno koso?",
+        "Piny dwaro runwa koso?",
+        "Ka ung`iyo,",
+        "dong uneno ler kawuok?",
+        "Ka ung`iyo,",
+        "dong uneno ler kawuok?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Weche piny donge nyisowa,",
+        "Wuodhwa ka ogik rumo",
+        "Wachiegni gi polo koso?",
+        "Wang`wa donge omake?",
+        "Wanyal geno,",
+        "ka pinyruoth polo chiegni?",
+        "Wanyal geno,",
+        "ka pinyruoth polo chiegni?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ler orienynwa,",
+        "Ruodhwa biro!",
+        "Onego waland wachno",
+        "Ratego koro oneno,",
+        "Polo ku orieny maler",
+        "Wamoruru,",
+        "warruokwa koro chiegni",
+        "Wamoruru,",
+        "warruokwa koro chiegni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Waseyudo jatend wang`yo,",
+        "Wang`eyo pinyno chiegni",
+        "Wadhiuru nyime piyo,",
+        "Wagik donjo ka mokuwe",
+        "Waweruru,",
+        "ka wajiwogo chunywa",
+        "Waweruru,",
+        "ka wajiwogo chunywa."
+      ]
+    }
+  ],
+  "revision": 2
+}

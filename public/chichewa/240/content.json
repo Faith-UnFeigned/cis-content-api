@@ -1,0 +1,57 @@
+{
+  "index": "240",
+  "number": 240,
+  "title": "Pakhomo",
+  "title_english": "At The Door",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpulumutsi Pakhomopo! Agogoda mofatsa tu,",
+        "Walindira, alindabe, Musamcitire cipongwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akulangiza ugule Golide yo ndi Cobvala;",
+        "Dzoza maso, muonetu, Ucotse zonyasa zako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mvera mau a umboni Ati usanke wacedwa;",
+        "Uli wonyoza, wofunda! Khala cangu usanduke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ncito yayandika kutha, Kudandaulira kutha;",
+        "Wonynsa anyansebe tu, Woyera akhalebe conco."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Lonyowa tsitsi ndi mame, Cifukwa akukondadi,",
+        "Dzuka! Tsegula citseko; Muuze asacedwenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Alowe wokondedwayo; Upume pamaso pace.",
+        "Mwa ciyanjano cokoma Ndzadye naye, Iye nane."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,63 @@
+{
+  "index": "091",
+  "number": 91,
+  "title": "Pempuleni",
+  "title_english": "Watch For The Time Is Short",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pempuleni lintwi nshita ilya pepi;",
+        "Mwe bena Kristu, pempuleni mupepe;",
+        "Tengeleleni umulwani nakosa;",
+        "Pempuleni Shibwinga aisa bwangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pempuleni no kupepa,",
+        "Pempuleni akasuba no bushiku,",
+        "No kupepa pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tamfyeni mwenso no kushipula konse;",
+        "Mwalailo kutusha ku mulu kwakwe;",
+        "Pempuleni mwe baKristu no kupepa,",
+        "Mupusushi wenu aIemupempwila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pempuleni no kupepa,",
+        "Pempuleni akasuba no bushiku,",
+        "No kupepa pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cetekeleni fye Yesu Kafwa wenu,",
+        "Ikatisheni akasuke akese;",
+        "Lintu m'cili no mweo ikatisheni,",
+        "Muli ino nshita pempula upepe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pempuleni no kupepa,",
+        "Pempuleni akasuba no bushiku,",
+        "No kupepa pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

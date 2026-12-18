@@ -1,0 +1,54 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Jesu Ndila Kucilila",
+  "title_english": "Jesus I Will Follow Thee",
+  "hymnal_references": "CS 254 AH 444 CH 429",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ndakucilila, Ndamvwa kuita kwako,",
+        "Ndabola kuli ndiwe, Nditole kumunzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndila cilila, Ndila kuunka,",
+        "Ndiku cilile konse nkoya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Meso angu taboni, Maulu aswekede,",
+        "Nandiba mubisyi Ndiyume muli ndiwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndila cilila, Ndila kuunka,",
+        "Ndiku cilile konse nkoya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munzila zyonse zyangu, Amuzibi ndi gusye,",
+        "Kondiyumya mu moyo, Kube kutamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndila cilila, Ndila kuunka,",
+        "Ndiku cilile konse nkoya."
+      ]
+    }
+  ]
+}

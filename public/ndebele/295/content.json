@@ -1,0 +1,59 @@
+{
+  "index": "295",
+  "number": 295,
+  "title": "Hlabani uMkhosi weMpi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hlabani umkhosi nas’ isitha; Vusan’ is’miso seNkosi",
+        "Hlomani izikhali nonkana, Thembel’ an’ ezwini leNkosi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vukani mabutho, buthanani",
+        "Qhubelan’ ilizwi phambili",
+        "Hambani nimemeze, Hosana!",
+        "uKrestu yiNduna yomkhosi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Amandl’ okulwa siyowathola: Sazi ukuthi sonqoba",
+        "Isihlangu sethu siyakhanya, Sonqoba ngenxa yokulunga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vukani mabutho, buthanani",
+        "Qhubelan’ ilizwi phambili",
+        "Hambani nimemeze, Hosana!",
+        "uKrestu yiNduna yomkhosi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkosi ephakamileyo sizwe, Ngomusa wAkho sisize",
+        "Nxa impi yonke isiphelile Siyozuza umqhele kuWe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vukani mabutho, buthanani",
+        "Qhubelan’ ilizwi phambili",
+        "Hambani nimemeze, Hosana!",
+        "uKrestu yiNduna yomkhosi"
+      ]
+    }
+  ],
+  "revision": 1
+}

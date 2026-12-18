@@ -1,0 +1,53 @@
+{
+  "index": "198",
+  "number": 198,
+  "title": "Nilinawa Mikono",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nilinawa mikono, safi asubuhi,",
+        "Itende kazi kutwa, kwa Yesu Mwokozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaza sana macho, njiani kote,",
+        "Utende kwa Yesu, kazi njema tu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Natega masikio, nitambue wasaa,",
+        "Mikono na itende, upole daima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaza sana macho, njiani kote,",
+        "Utende kwa Yesu, kazi njema tu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Macho yangu yachunga, mikono kazini,",
+        "Ilindwe maovuni, impendeze Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaza sana macho, njiani kote,",
+        "Utende kwa Yesu, kazi njema tu."
+      ]
+    }
+  ],
+  "revision": 1
+}

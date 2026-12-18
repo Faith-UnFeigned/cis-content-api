@@ -1,0 +1,84 @@
+{
+  "index": "113",
+  "number": 113,
+  "title": "Ka Bonolo Jeso O Ntse A Bitsa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ka Bonolo Jeso O Ntse A Bitsa,",
+        "O bitsa wena le nna;",
+        "O letile mo Mojakong wa pelo,",
+        "Letile wena le nna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlang gae, tlang gae,",
+        "Ba lo lapileng tlang gae;",
+        "Ka bonolo Jeso O ntse A bitsa,",
+        "O bitsa, tla molefi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re Ka Nnelang Fa Jeso A Rapela,",
+        "A rapelela rona;",
+        "Re ka diegelang g’utlwa tshegofatso,",
+        "Tshegofatso ya rona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlang gae, tlang gae,",
+        "Ba lo lapileng tlang gae;",
+        "Ka bonolo Jeso O ntse A bitsa,",
+        "O bitsa, tla molefi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nako E Akofile E Ya Feta,",
+        "E feta wena le nna;",
+        "Meruti e tla le sigo jwa loso,",
+        "Di tlela wena le nna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlang gae, tlang gae,",
+        "Ba lo lapileng tlang gae;",
+        "Ka bonolo Jeso O ntse A bitsa,",
+        "O bitsa, tla molefi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gopola Ka Rato Lwa Tsholofetso,",
+        "Tsholofetso go rona;",
+        "Lefa re leofile O boitshwarelo,",
+        "Boitshwarelo go rona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlang gae, tlang gae,",
+        "Ba lo lapileng tlang gae;",
+        "Ka bonolo Jeso O ntse A bitsa,",
+        "O bitsa, tla molefi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,66 @@
+{
+  "index": "297",
+  "number": 297,
+  "title": "Di Kokotetšwe Koteng",
+  "title_english": "Naild To The Cross",
+  "hymnal_references": "AH 88 CH 123",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go bile gona mongwe yeo a nkhwetšego",
+        "Gore nna sehlobogwa ke phele",
+        "A sepela tsel'a sefapano",
+        "Gore dibe tša ka di swarelwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O di kokotetše sefapanong",
+        "O ratile go di belega",
+        "Jeso a ya sefapanong ka maswabi",
+        "Mme a ya gona le dibe tša ka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O mogau, lerato le pelohlomogi",
+        "Ge a hlwekiša pelo e mpe",
+        "Eupša ga go tshekišo ke a tseba",
+        "Gobane dibe tša ka di bapotšwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O di kokotetše sefapanong",
+        "O ratile go di belega",
+        "Jeso a ya sefapanong ka maswabi",
+        "Mme a ya gona le dibe tša ka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tlo kgomarela M'phološi wa ka",
+        "Ka mehla ke tlo sepela ka lethabo",
+        "Ka koša molomong, koša pelong",
+        "Gobane dibe tša ka di tlošitšwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O di kokotetše sefapanong",
+        "O ratile go di belega",
+        "Jeso a ya sefapanong ka maswabi",
+        "Mme a ya gona le dibe tša ka"
+      ]
+    }
+  ]
+}

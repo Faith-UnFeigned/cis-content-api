@@ -1,0 +1,39 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Mwe Bantu Bakwa Lesa",
+  "title_english": "Work For The Night Is Coming",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwe bantu bakwa Lesa mwapelwa milimo;",
+        "Bomb ni pa kasuba nelyo cungulo;",
+        "Nomba nshita kubomba kucili lubuto;",
+        "Ubushiku bwaila milimo yapwa,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwe bantu bakwa Lesa mwikokola mwise;",
+        "Lesa apele nshita kubomba nomba;",
+        "Lintu milimo yapwa atupa kutusha,",
+        "Lelo ili inshita iya milimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwe bantu bakwa Lesa nshita yapalama,",
+        "Kuleka imilimo kubapususha;",
+        "Bomba na maka yenu kupwishe milimo",
+        "Pantu bushiku bwisa tamwakabombe."
+      ]
+    }
+  ],
+  "revision": 1
+}

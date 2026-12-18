@@ -1,0 +1,38 @@
+{
+  "index": "077",
+  "number": 77,
+  "title": "É Jesus o Salvador",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Escutai a voz de Deus: é Jesus o Salvador!",
+        "0, clamai, vós filhos Seus: é Jesus o Salvador.",
+        "Proclamai com grande ardor salvação ao pecador,",
+        "Pois Jesus aqui morreu para ser o Salvador!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Abraçai o excelso dom: é Jesus o Salvador!",
+        "Pela cruz vos dá perdão: é Jesus o Salvador",
+        "Multidões, ó, exultai; Seu amor considerai!",
+        "Anjos Seus também clamai: é Jesus o Salvador!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ó fiéis, a voz erguei: é Jesus o Salvador!",
+        "Vós, nações, louvor rendei: é Jesus o Salvador!",
+        "Salvação de graça dá, e perdão ao pecador!",
+        "Glórias mil a Deus Jeová, pois Jesus é o Salvador!"
+      ]
+    }
+  ],
+  "revision": 1
+}

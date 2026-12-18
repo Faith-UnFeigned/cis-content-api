@@ -1,0 +1,36 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "That Glorious Day is Coming",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "That glorious day is coming,",
+        "The hour is hastening on;",
+        "Its radiant light is nearing,",
+        "Far brighter than the sun;",
+        "In yonder clouds of heaven,",
+        "The saviour will appear,",
+        "And gather all His chosen,",
+        "To meet Him in the air."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Christian keep from sleeping,",
+        "And let your love abound;",
+        "Be watchful, prayerful, faithful,",
+        "The trumpet soon will sound!",
+        "O sinner, hear the warning!",
+        "To Jesus quickly fly!",
+        "Then you, in that blessed morning,",
+        "May meet Him in the sky!"
+      ]
+    }
+  ],
+  "revision": 1
+}

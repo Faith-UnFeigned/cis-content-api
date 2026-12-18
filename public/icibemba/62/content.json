@@ -1,0 +1,49 @@
+{
+  "index": "062",
+  "number": 62,
+  "title": "Yesu Ndemutemwa Katula Wandi",
+  "title_english": "My Jesus, I Love Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu ndemutemwa katula wandi,",
+        "Pamulandu obe ndeleko bubi;",
+        "Katula waluse Cibusa candi,",
+        "Nga nakutemenwe nomba kwacila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndekutemwa pantu, wantemwa kale;",
+        "Kuli ine wamfwile pa Kalfali;",
+        "Citebo ca myunga, pa mutwe obe,",
+        "Nga nakutemenwe, nomba kwacila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mweo wandi onse ndi wakutemwa,",
+        "Nkalamutotela, Mu bumi bwandi",
+        "Mweo wandi onse Ndepela nomba,",
+        "Nga nakutemenwe nomba kwacila"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mu masano uko Ayalulumbi,",
+        "Lintu mukansenda 'Kwikala uko,",
+        "Nkalamutotela katula wandi,",
+        "Nga nakutemenwe elyo kwacila."
+      ]
+    }
+  ],
+  "revision": 1
+}

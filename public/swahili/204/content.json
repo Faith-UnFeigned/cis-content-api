@@ -1,0 +1,49 @@
+{
+  "index": "204",
+  "number": 204,
+  "title": "Kuwa na Yesu Nyumbani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuwa na Yesu nyumbani,",
+        "Furaha nyingi, Furaha nyingi,",
+        "Furaha nyingi.",
+        "Kuwa na Yesu nyumbani,",
+        "Furaha nyingi, Furaha nyingi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu yu ndani ya Baba,",
+        "Nyumba salama, nyumba salama, nyumba salama,",
+        "Yesu yu ndani ya Baba,",
+        "Nyumba salama, nyumba salama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu yu ndani ya Mama,",
+        "Nyumba salama, nyumba salama, nyumba salama,",
+        "Yesu yu ndani ya Mama.",
+        "Nyumba salama, nyumba salama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu ndani ya Watoto,",
+        "Nyumba salama, nyumba salama, nyumba salama,",
+        "Yesu ndani ya Watoto.",
+        "Nyumba salama, nyumba salama."
+      ]
+    }
+  ],
+  "revision": 1
+}

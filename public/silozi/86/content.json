@@ -1,0 +1,38 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "Jesu Yo Munde",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu yo munde mubusi wa zote,",
+        "Mwan'a Mulimu ni mutu,",
+        "Ni ka ku lumba ni ku kuteke,",
+        "U kanya ni tabo ya ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Likota ze nde, mabala a mande,",
+        "Ni ha li apezi bunde,",
+        "Jesu Wa fita, ki ya kenile,",
+        "Ya tabisa mwa maswabi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bunde bwa zazi ni bunde bwa kweli,",
+        "Ni linaleli ze benya,",
+        "Jesu wa kanya, Jesu wa benya,",
+        "Ku fita ni mang'eloi."
+      ]
+    }
+  ],
+  "revision": 1
+}

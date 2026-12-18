@@ -1,0 +1,65 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Ntha Tamlekanaso",
+  "title_english": "With Friends On Earth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tikuwa na wabwezi withu,",
+        "m'charu chithu chino,",
+        "Mwaluwiro tikulekana",
+        "nawo mwa vitima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntha tamlekana kuchanya",
+        "ntha tamlekanaso;",
+        "M'charu chira chakutowa,",
+        "ntha tamlekanaso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tikuwa na chigomezgo,",
+        "para wanyithu wafwa,",
+        "Kuti pakumara charu ichi,",
+        "tamkuwa nawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntha tamlekana kuchanya",
+        "ntha tamlekanaso;",
+        "M'charu chira chakutowa,",
+        "ntha tamlekanaso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kulije kulekana,",
+        "m'charu chira cha kuchanya,",
+        "Tamkwimba sumu za chimwemwe,",
+        "kwa muyirayira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntha tamlekana kuchanya",
+        "ntha tamlekanaso;",
+        "M'charu chira chakutowa,",
+        "ntha tamlekanaso."
+      ]
+    }
+  ]
+}

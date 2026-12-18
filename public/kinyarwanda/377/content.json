@@ -1,0 +1,64 @@
+{
+  "index": "377",
+  "number": 377,
+  "title": "Shuri ry'Isabato Nkunda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Shuri ry'Isabato nkunda,",
+        "Munezero wanjye;",
+        "Unyongeramw'imbaraga;",
+        "Mu rugamba ndwana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mvugisha Mwami Yesu,",
+        "Nyongera kwizera.",
+        "Mw'ishuri ryo kw'Isabato;",
+        "Ntabwo nzacogora."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nig'ibyigisho by'ingenzi,",
+        "Umunsi ku wundi.",
+        "Bituma nsobanukirwa,",
+        "Ibyiza by'ijuru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mvugisha Mwami Yesu,",
+        "Nyongera kwizera.",
+        "Mw'ishuri ryo kw'Isabato;",
+        "Ntabwo nzacogora."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mw'ishuri ryo kw'Isabato,",
+        "Twiga Bibiliya;",
+        "Tugahabw'amabang'",
+        "Atuma twizera cyane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mvugisha Mwami Yesu,",
+        "Nyongera kwizera.",
+        "Mw'ishuri ryo kw'Isabato;",
+        "Ntabwo nzacogora."
+      ]
+    }
+  ]
+}

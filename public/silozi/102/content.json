@@ -1,0 +1,47 @@
+{
+  "index": "102",
+  "number": 102,
+  "title": "Kokota, Kokota",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ya kokota ki man'?",
+        "U yemezi hande-nde,",
+        "Ki mueti ni Mupulusi,",
+        "Ya sika bonwa kale,",
+        "Moyo waka wa komoka,",
+        "Kana ha u tabeli,",
+        "Ku mu kwalulela nji?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bati U sa kokota,",
+        "U yemezi hande-nde,",
+        "Kono sikwalo si tata",
+        "Si haniswa ki libi,",
+        "Si ka kwaluliwa cwan'?",
+        "Sikwalo se si tata,",
+        "Si ka kwaluliwa cwan'?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bati U sa kokota,",
+        "U yemezi hande-nde,",
+        "Lizoho li sa kokota",
+        "Na talimile hande,",
+        "Ka meto a na ni musa,",
+        "Nji U ta Mu tuhela,",
+        "A yemi hona cwalo?"
+      ]
+    }
+  ],
+  "revision": 1
+}

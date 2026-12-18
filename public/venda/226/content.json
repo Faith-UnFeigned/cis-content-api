@@ -1,0 +1,37 @@
+{
+  "index": "226",
+  "number": 226,
+  "title": "Ni Tsini Na U Mu Tenda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni tsini na u mu tenda-vho,",
+        "Ni tsini no mu tanganedza,",
+        "Fhedzi inwe mbilu i ri, ’tuwa Muya.’",
+        "Ndi do di u vhidza linwe duvha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni tsini-ha, Idani zwino, Ni tsini ni songo pambuwa,",
+        "Yesu u a vhidza, Vharunwa vha tsini,",
+        "Vha khou rabelela Iwe, ’Ida.’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni tsini, fhedzi no no lenga,",
+        "duvha la lufu lo no swika",
+        "U vha tsini a zwi tsha vhuya zwa thusa,",
+        "Ho sala tshililo na u lovha."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,80 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Runyararo Rwakanaka, Chipo Chamwari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuno’ya kumwoyo wangu",
+        "Rwiyo rwekufara kwazvo",
+        "Ndinoramba ndichiruimba",
+        "Runyararo rwaMwari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Runyararo chipocho chekudenga",
+        "Runyararo rwoshamisa",
+        "Rwuri chipo chaMwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rwakapiwa naye Kristu",
+        "Wandiripira mungava",
+        "Hakunazve imwe nheyo",
+        "Runyararo rwaMwari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Runyararo chipocho chekudenga",
+        "Runyararo rwoshamisa",
+        "Rwuri chipo chaMwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Apo ndamupa chiremba",
+        "Mwoyo unerunyararo",
+        "Ndawana chikomborero",
+        "Runyararo rwaMwari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Runyararo chipocho chekudenga",
+        "Runyararo rwoshamisa",
+        "Rwuri chipo chaMwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Runyararo kuna Jesu",
+        "Sezvo ndiri petyo naye",
+        "Basi pane runyararo",
+        "Runyararo rwaMwari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Runyararo chipocho chekudenga",
+        "Runyararo rwoshamisa",
+        "Rwuri chipo chaMwari"
+      ]
+    }
+  ],
+  "revision": 1
+}

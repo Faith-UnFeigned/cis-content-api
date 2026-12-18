@@ -1,0 +1,56 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Maranzi Anopenya Emutsa Wababa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Maranzi emutsa wababa, Anobva kumba yake,",
+        "Asi otichengetesa, mwenje mupasi rino."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rega mwenje yeny’-ipenye, ipenyere munyanza!",
+        "Zvimwe pan’-anyura m’nyanza",
+        "Uyo mungaponese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pasi razara nedima, mananda otinhira;",
+        "Vazhinji vakarindira, kuona mwenje yedu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rega mwenje yeny’-ipenye, ipenyere munyanza!",
+        "Zvimwe pan’-anyura m’nyanza",
+        "Uyo mungaponese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pfutisanyi mwenje hama! vamwe varimudima,",
+        "Varikuyedza mudima, Kusvika kumagumo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rega mwenje yeny’-ipenye, ipenyere munyanza!",
+        "Zvimwe pan’-anyura m’nyanza",
+        "Uyo mungaponese"
+      ]
+    }
+  ],
+  "revision": 1
+}

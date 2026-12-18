@@ -1,0 +1,53 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Uvavanyiwe Uyalambatha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngexesha lokuvavanywa, kunikw’ okwaphakade;",
+        "Soba njenge-golide-na, Mhlawumbi njengo-thuli?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I-Nkos’ ikuvavanyile, Uyalambatha;",
+        "Ikuvavanye ngelizwi, Uyalambatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Soweva-n’anje amazwi, \"He-ke, tyaphile\";",
+        "Mhlawumb’ isigwebo sokufa, \"Moni uyalambatha?\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I-Nkos’ ikuvavanyile, Uyalambatha;",
+        "Ikuvavanye ngelizwi, Uyalambatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U-Moya uya sicenga, Isekho-nje inceba,",
+        "Lumka wabhala u-Thixo, Egweba bona bonke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I-Nkos’ ikuvavanyile, Uyalambatha;",
+        "Ikuvavanye ngelizwi, Uyalambatha."
+      ]
+    }
+  ],
+  "revision": 1
+}

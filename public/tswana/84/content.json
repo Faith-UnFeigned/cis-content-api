@@ -1,0 +1,28 @@
+{
+  "index": "084",
+  "number": 84,
+  "title": "Batho Botlhe A Re Bakeng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Batho Botlhe A Re Bakeng",
+        "Modimo; O o re tshetsang;",
+        "O bakeng bontsi godimong;",
+        "Bakang Rara, Morwa, Moya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bakang Modimo, Morena,",
+        "Mpho tsotlhe si tswa go One",
+        "Mmakeng tlase, le ’godimong",
+        "Bakang RARA, MORWA, MOYA."
+      ]
+    }
+  ],
+  "revision": 1
+}

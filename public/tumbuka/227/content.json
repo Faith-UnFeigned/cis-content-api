@@ -1,0 +1,60 @@
+{
+  "index": "227",
+  "number": 227,
+  "title": "Fumu Yikathiska Ndopa",
+  "title_english": "At The Cross",
+  "hymnal_references": "CS 212",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu yikathiska ndopa kundifwira ine,",
+        "Yikaperekera mutu ndachitchwapi ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphinjika mphinjika nkhawona ungweru,",
+        "Katundu mumtima wakamaLa (kamaLa),",
+        "M'chipuLikano 'mwe nkhaLa wiska,",
+        "Sono nkhukondwa nyengo zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakasuzgika pakhuni chifukwa cha ine",
+        "Nalo ndusungu! uchizi chitemwa chikuru!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphinjika mphinjika nkhawona ungweru,",
+        "Katundu mumtima wakamaLa (kamaLa),",
+        "M'chipuLikano 'mwe nkhaLa wiska,",
+        "Sono nkhukondwa nyengo zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ine ntha ndingawezgera chitemwa chanthena,",
+        "Nkhujipereka 'mwe Fumu ndicho ndingachita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphinjika mphinjika nkhawona ungweru,",
+        "Katundu mumtima wakamaLa (kamaLa),",
+        "M'chipuLikano 'mwe nkhaLa wiska,",
+        "Sono nkhukondwa nyengo zose."
+      ]
+    }
+  ]
+}

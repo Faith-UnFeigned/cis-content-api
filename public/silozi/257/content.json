@@ -1,0 +1,44 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "Na, Ha Ni Ku Liseli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na ha ni na ku ku siya, na, ha ni ku liseli,",
+        "Ni te ni ku etelele baken'isa 'bizo la ka,",
+        "U sike wa saba bubi, eza se ni bulela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Man'ungwa ha potoloha, ni bize ka tapelo;",
+        "Na ni ta ku fumbatela, ni ta ku sileleza;",
+        "Mwa miliko, mwa miliko, ni ta kenisa nzila,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Haiba ku ngwelukile, ku bonahala hande,",
+        "Ku tabisa sina nuka, lika za nyakalala;",
+        "U ta babalelwa ki na, ni ku zamaise hande."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Moyo ha u fifalizwe, ha u tezi manyando,",
+        "Ha u kwahezwi ki mbundu, ni ta tisa liseli;",
+        "Ndembela, ndembela ya ka ya lilato ifuke."
+      ]
+    }
+  ],
+  "revision": 1
+}

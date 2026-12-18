@@ -1,0 +1,59 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Mazita Anodaidzwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuti Tenzi anoridza tsuri yekuguma ’iyo,",
+        "Apo nguva yepasi yapera’wo;",
+        "Kuti vakanaka vese vanounganidzwa’po",
+        "Mazita anodaidzwa, ndiripo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazita anodaidzwa (3 times)",
+        "Anodaidzwa kudenga, ndiripo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pamusi’wo vanomuka vakafa kuna Kristu,",
+        "Vanoona mbiri huru yake’yo",
+        "Apo vasarudzwi vanosangana kumusha’ko,",
+        "Mazita anodaidzwa ndiripo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazita anodaidzwa (3 times)",
+        "Anodaidzwa kudenga, ndiripo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngatibate basa rake kuti rinozopera;",
+        "Ngatishumaire rudo rwaMwari",
+        "Ndizvo Jesu anouya kutora vanhu vake,",
+        "Mazita anodaidzwa ndiripo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazita anodaidzwa (3 times)",
+        "Anodaidzwa kudenga, ndiripo"
+      ]
+    }
+  ],
+  "revision": 1
+}

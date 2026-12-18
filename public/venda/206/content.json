@@ -1,0 +1,38 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "Ndo Kumedza Vhutshilo Ndi Tshi Itela Iwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "No nea vhutshilo, nga malofha anga,",
+        "Uri u tshidzwe-vho, U vuswe tshaloni,",
+        "Ndi di-kumedzela iwe, Iwe wo mpha mini?",
+        "Ndi di-kumedzela iwe, Iwe wo mpha mini?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nndu ya tshedza yo tingwa nga vhurena,",
+        "Ndi i sia nda teka-teka swiswini,",
+        "Ndo i nala nda u thusa, Iwe u ri mini?",
+        "Ndo i nala nda u thusa, Iwe u ri mini?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndo vhaisalela iwe lu sa buleiho,",
+        "Nda shengela ndi tshi u bvisa khomboni,",
+        "Ndo kondolela ndi tshi itela iwe, iwe?",
+        "Ndo kondolela ndi tshi itela iwe, iwe?"
+      ]
+    }
+  ],
+  "revision": 1
+}

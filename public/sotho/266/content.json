@@ -1,0 +1,65 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Jesu Ke Tla U Latela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ke tla latela,",
+        "Hoba ke utloa U mpitsa.",
+        "Ratong, thorisong kea tla,",
+        "Hore U nkise hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela,",
+        "Ke tla latela,",
+        "Ke tla latela,",
+        "Kae le kae mo nkisang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mahlo ha a tsoa tseleng",
+        "Le maoto a fapoha,",
+        "Leha ke fokola,",
+        "Ke Uena matla a ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela,",
+        "Ke tla latela,",
+        "Ke tla latela,",
+        "Kae le kae mo nkisang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ke le mahlomoleng,",
+        "Libe li le tseleng,",
+        "Ke tla ba le khotso,",
+        "Ha ke U latela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela,",
+        "Ke tla latela,",
+        "Ke tla latela,",
+        "Kae le kae mo nkisang."
+      ]
+    }
+  ],
+  "revision": 1
+}

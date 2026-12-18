@@ -1,0 +1,35 @@
+{
+  "index": "269",
+  "number": 269,
+  "title": "Ndun'a Ba Ezalibi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni ha nili mwa libi, Jesu U na ni shwezi,",
+        "Ku li ni te ni pile, kuli ni sike na shwa,",
+        "'nge mutai ni kota, ki wa ka, na ni wa Hae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Butuna bwa lilato bu fita lihalimu,",
+        "Butungi bwa liwate, ki la mita ni mita;",
+        "Li ni fumani hule, ha ne ni sa mu bati."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni ha ni li mw alibi kreste ki zote kun a;",
+        "U ziba ze ni tokwa, U ziba ni maswabi,",
+        "Ni bulukwa ki Yena, U fana ni bupilo."
+      ]
+    }
+  ],
+  "revision": 1
+}

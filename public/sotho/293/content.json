@@ -1,0 +1,44 @@
+{
+  "index": "293",
+  "number": 293,
+  "title": "Koko! Koko!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Koko! Koko! Ke mang!",
+        "Eme, eme, Botleng!",
+        "Ke moeti le Morena oa ka.",
+        "Ea joalo ha s’o bonoe pele.",
+        "Moea oa ka, ho ea makatsa!",
+        "U ke ke ua bula monyako u ke ke ua bula na?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koko! Koko! O moo!",
+        "U eme, Botlenyana!",
+        "Lemati le thata ho buleha,",
+        "Mahola, merara li thibile.",
+        "Ka matsohoana a itharetsang,",
+        "Li ithatetse mefapong, li ithatetse mefapong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Koko! Koko! Bonang!",
+        "O eme o moholo hle!",
+        "Tsoho le maqeba lea kokota.",
+        "Tlas’a khare ea meutloa hlohong,",
+        "Ho benya mahlo a bonolo,",
+        "Na u tla lesa ’Moloki a eme, a eme?"
+      ]
+    }
+  ],
+  "revision": 1
+}

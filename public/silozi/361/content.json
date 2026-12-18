@@ -1,0 +1,53 @@
+{
+  "index": "361",
+  "number": 361,
+  "title": "Utu- Nyana, Mamela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni tapile mazoho, mawe, a masweu,",
+        "Ni kalimile Jesu, Ku mu sebeleza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mahutu, mamela, Zamaya hande,",
+        "Ni ta sebeleza Jesu a nosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lizebe za ka, utwa, lizazi kaufela,",
+        "Ka likezo za musa, z'o kona ku eza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mahutu, mamela, Zamaya hande,",
+        "Ni ta sebeleza Jesu a nosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Meto a ka a lisa, mazoho, mahutu,",
+        "Ku a sabisa bubi, ka 'baka la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mahutu, mamela, Zamaya hande,",
+        "Ni ta sebeleza Jesu a nosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

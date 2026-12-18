@@ -1,0 +1,68 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Nanda Rinochenisa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinoona nanda dzvuku Tsime rakadzama,",
+        "Jesu Tenzi Muponesi Wakatifirayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsime iro ndoriwona Iro rinondichenesa;",
+        "Kudza Tenzi! Rochenesa, Kudza Tenzi rochenesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nda wona upenyu hutswa Ndanzwa ropa Rake;",
+        "Zwitema zwese zwapera Apo patsimero."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsime iro ndoriwona Iro rinondichenesa;",
+        "Kudza Tenzi! Rochenesa, Kudza Tenzi rochenesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndamuka ndaitwa mutswa Nembiri yedenga;",
+        "Ne mwoyo nenguwo chenaa Na Kristu mandiri"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsime iro ndoriwona Iro rinondichenesa;",
+        "Kudza Tenzi! Rochenesa, Kudza Tenzi rochenesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chishamiso tsitsi dzake, Ropa Rake pasi;",
+        "Muziwenyi Jesu chete wakati nunura."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsime iro ndoriwona Iro rinondichenesa;",
+        "Kudza Tenzi! Rochenesa, Kudza Tenzi rochenesa."
+      ]
+    }
+  ],
+  "revision": 1
+}

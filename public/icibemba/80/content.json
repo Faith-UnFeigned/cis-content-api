@@ -1,0 +1,60 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Tuleya Kubomba",
+  "title_english": "To The Work",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tuleya kubomba tuli bamilimo,",
+        "Konkeni mu nshila Yesu aendele;",
+        "Na mashiwi aletupela amaka,",
+        "Tukacita maka 'ncito atupela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuleya Kubomba Tuleya ... kubomba",
+        "Sumina pempula Bomba milimo ya Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuleya kubomba kulisha bansala,",
+        "Sendeni banaka kuminwe ya mweo,",
+        "Ululumbi lwesu pa lupanda lwakwe,",
+        "Bebeni bonse bupususho apela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuleya Kubomba Tuleya ... kubomba",
+        "Sumina pempula Bomba milimo ya Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tuleya kubomba, mu nakila nomba;",
+        "Pantu inshita ikesa ukusepa;",
+        "Katula wesu ateyanye cifulo,",
+        "Lwimbo lwesu lwape ku ubupususho"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuleya Kubomba Tuleya ... kubomba",
+        "Sumina pempula Bomba milimo ya Mfumu."
+      ]
+    }
+  ],
+  "revision": 1
+}

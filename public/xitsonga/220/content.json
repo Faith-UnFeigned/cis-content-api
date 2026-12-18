@@ -1,0 +1,35 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Tiko Ra Ka Rikwerhu",
+  "title_english": "The Home Land! O The Homeland!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tiko Ra Ka Rikwerhu, Tiko Ra Ntshuxeko, Vusiku A Byi Kona, Ku Tshama Ri Xile,",
+        "Ndzi Navela Ekaya Hi Mbilu Hinkwayo,",
+        "A Ku Na Swivavi Kona, Ndzi Kongome Kona (Bis)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hosi Yesu U Kona Na Tintsumi Kaya, Swidyoho A Swi Kona, Ku Hava Miringo,",
+        "Tinsimu Leto Nandziha, Etindleveni, Loko Ndzi Tsundzuka Kaya, Mihloti Ya Tshona",
+        "(Bis)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Va-aki Va Rikwerhu, Va Ndzi Vita Kaya, Swivavi Na Maxangu, A Swi Nga Kumeki,",
+        "Tiko Leri Ro Rhula, Tiko Ro Saseka,",
+        "Ndzi Yise Kaya Yesu Mukutsuri Wa Mina (Bis)"
+      ]
+    }
+  ]
+}

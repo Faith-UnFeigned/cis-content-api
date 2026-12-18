@@ -1,0 +1,50 @@
+{
+  "index": "182",
+  "number": 182,
+  "title": "Que toute la terre",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Que toute la terre",
+        "Acclame ton nom,",
+        "Jésus, notre frère,",
+        "Toi notre pardon !",
+        "Que chacun s'incline",
+        "Devant ta grandeur,",
+        "Toi seul en es digne,",
+        "À toi seul l'honneur !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Toi qui es le Maître,",
+        "Le Roi, le Seigneur,",
+        "Tu as voulu naître",
+        "Comme un serviteur,",
+        "Parole éternelle,",
+        "Verbe créateur,",
+        "Une chair mortelle",
+        "Voile ta splendeur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Force, honneur, louange",
+        "À toi, Crucifié !",
+        "Plus haut que les anges",
+        "Ton nom est chanté.",
+        "Que chacun s'incline",
+        "Devant ta grandeur,",
+        "Toi seul en es digne,",
+        "À toi, seul l'honneur !"
+      ]
+    }
+  ],
+  "revision": 1
+}

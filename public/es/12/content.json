@@ -1,0 +1,36 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Todos juntos reunidos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Todos juntos reunidos",
+        "te alabamos, oh Señor;",
+        "a tus hijos muy queridos",
+        "les concedes este honor.",
+        "Adorarte y alabarte",
+        "sea nuestra ocupación;",
+        "que podamos proclamarte",
+        "Dios de nuestra salvación."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siempre seas alabado",
+        "por tu inmensa caridad,",
+        "oh gran Dios, y celebrado",
+        "seas en la eternidad.",
+        "Eres el Señor benigno",
+        "que perdona con amor;",
+        "de tus hijos eres digno",
+        "que te ofrezcan el loor."
+      ]
+    }
+  ],
+  "revision": 1
+}

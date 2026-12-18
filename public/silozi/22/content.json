@@ -1,0 +1,65 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Bulela Kuna Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bulela kun a Jesu, ili ka bunolo,",
+        "'shobota ka lilato luli; ha u nosi,'",
+        "Kwalula pilu ya ka, I te'leze linzwi,",
+        "Ni taze ka lipina, ni tumise, Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shobota kun a Jesu, bulela ka 'lato,",
+        "'mi u ta ba mutuli, wena ha u nosi,'",
+        "Bulela ni na Jesu, I li ka bunolo,",
+        "Ha u shobota kuli, - Wena ha u nosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U bulele ni luna, lu bonise nzila,",
+        "Lu taze ka nyakalo, lu lute tapelo,",
+        "Lu ku neele bupilo, lu be bana ba Hao,",
+        "Akufisa mubuso, lu bone Mulena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shobota kun a Jesu, bulela ka 'lato,",
+        "'mi u ta ba mutuli, wena ha u nosi,'",
+        "Bulela ni na Jesu, I li ka bunolo,",
+        "Ha u shobota kuli, - Wena ha u nosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bulela sina pili ha u no sinuzi,",
+        "Ni zibe musebezi, ni pete taelo.",
+        "Ni ise ko ku kanya, ni yo ku lolisa,",
+        "Mi ni eze taelo, ni te ni lolise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shobota kun a Jesu, bulela ka 'lato,",
+        "'mi u ta ba mutuli, wena ha u nosi,'",
+        "Bulela ni na Jesu, I li ka bunolo,",
+        "Ha u shobota kuli, - Wena ha u nosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

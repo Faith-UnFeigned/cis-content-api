@@ -1,0 +1,85 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Na O Hlapile Mading?",
+  "title_english": "Have You Been To Jesus?",
+  "hymnal_references": "CS 88",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na o tšwa go Jeso go yo hlapišwa",
+        "O hlapile mading a kwana?",
+        "A o tshepile yana lehono na?",
+        "O hlapile mading a kwana?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O hlapile mading ",
+        "Mading a hlapišang le moya?",
+        "Aparo tša gago dibja ka lehlwa",
+        "O hlapile mading a kwana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A o sepela le yena M'phološi?",
+        "O hiapile mading a kwana?",
+        "A o ikhutša go eo a bapotšweng?",
+        "O hlapile mading a kwana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O hlapile mading ",
+        "Mading a hlapišang le moya?",
+        "Aparo tša gago dibja ka lehlwa",
+        "O hlapile mading a kwana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge go monyadi o tlo ba botse",
+        "O hiapile mading a kwana",
+        "O itukišetša go aga 'seding?",
+        "Le go hlapa mading a kwana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O hlapile mading ",
+        "Mading a hlapišang le moya?",
+        "Aparo tša gago dibja ka lehlwa",
+        "O hlapile mading a kwana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lahla aparo tše tlatšego sebe",
+        "'Mme o hlape mading a kwana",
+        "Go sediba seo se hiatšwang le moya",
+        "Tla o hlape mading a kwana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O hlapile mading ",
+        "Mading a hlapišang le moya?",
+        "Aparo tša gago dibja ka lehlwa",
+        "O hlapile mading a kwana"
+      ]
+    }
+  ]
+}

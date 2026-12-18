@@ -1,0 +1,38 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "Tal Qual Estou",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tal qual estou, eu venho a Ti,",
+        "Aceita-me, o Salvador!",
+        "Confiante sou em Teu amor;",
+        "Ó Salvador, me achego a Ti!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tal qual estou, eu venho a Ti,",
+        "Perdão me podes conceder,",
+        "E minhas faltas esquecer;",
+        "Ó Salvador, me achego a Ti!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tal qual estou, eu venho a Ti,",
+        "E Tu minhálma limparás,",
+        "Com Teu amor me envolverás;",
+        "O Salvador, me achego a Ti."
+      ]
+    }
+  ],
+  "revision": 1
+}

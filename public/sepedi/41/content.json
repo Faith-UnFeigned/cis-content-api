@@ -1,0 +1,85 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "Modimo A Be Le Lena",
+  "title_english": "God Be With You",
+  "hymnal_references": "AH 479 CH 35",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Modimo a be le wena",
+        "a go hlatle a go thekge",
+        "A go šireletše gohle",
+        "Go fila re kopana gape"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re kopa.........ne, Re Kopane",
+        "Re kopane naong tša Jeso",
+        "Re kopa.......ne, Re kopane",
+        "Modimo a be le wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Modimo a be le wena",
+        "Phukeng tša gwe a go file",
+        "Ka mmana a go fepe",
+        "Modimo a be le wena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re kopa.........ne, Re Kopane",
+        "Re kopane naong tša Jeso",
+        "Re kopa.......ne, Re kopane",
+        "Modimo a be le wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Modimo a be le wena",
+        "Tlalelong le matshwenyegong",
+        "'Atleng tša 'Gwe a go ake",
+        "Modimo a be le wena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re kopa.........ne, Re Kopane",
+        "Re kopane naong tša Jeso",
+        "Re kopa.......ne, Re kopane",
+        "Modimo a be le wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Modimo a be le wena",
+        "Ka lerato a go tswese",
+        "A Sireletše lehung",
+        "Modimo a be le wena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re kopa.........ne, Re Kopane",
+        "Re kopane naong tša Jeso",
+        "Re kopa.......ne, Re kopane",
+        "Modimo a be le wena"
+      ]
+    }
+  ]
+}

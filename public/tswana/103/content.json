@@ -1,0 +1,65 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Mmusi O Tsile Go Jeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mmusi O Tsile Go Jeso ’Sigo,",
+        "Go Mmotsa ka tsela ya polokego;",
+        "Moruti a araba ka thanolo.",
+        "\"Lona tsalwang gape.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Lona tsalwang gape,",
+        "Lona tsalwang gape,",
+        "Ammaruri, amaaruri, Ke go ra’a,",
+        "Lona tsalwang gape.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bana Ba Batho Reetsang Foko",
+        "Je le builweng ke Jeso Morena,",
+        "Lo se le dire thomo ya lefela",
+        "\"Lona tsalwang gape.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Lona tsalwang gape,",
+        "Lona tsalwang gape,",
+        "Ammaruri, amaaruri, Ke go ra’a,",
+        "Lona tsalwang gape.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lona Ba Lo Ka Tsenang Boikhutsong,",
+        "Lwa opela gone le babolokwa,",
+        "Fa lo tla bona’ tshelo bo sa khutleng,",
+        "\"Lona tsalwang gape.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Lona tsalwang gape,",
+        "Lona tsalwang gape,",
+        "Ammaruri, amaaruri, Ke go ra’a,",
+        "Lona tsalwang gape.\""
+      ]
+    }
+  ],
+  "revision": 1
+}

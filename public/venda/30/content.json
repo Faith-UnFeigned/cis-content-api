@@ -1,0 +1,68 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "duvha li Kovhela Vhukovhela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "duvha li a kovhela, zwino hu da swiswi,",
+        "Lindani nga thabelo, musi swiswi lo no tibedza shango."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Mukhethwa-khethwa, O! Jehova!",
+        "Vha tadulu na fhasi, nga vha Mu rende Ene RaMaanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi Mune wa vhutshilo, a dzulaho tadulu,",
+        "’da U ri kuvhatedze, ri ye muvhusoni Wau u daho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Mukhethwa-khethwa, O! Jehova!",
+        "Vha tadulu na fhasi, nga vha Mu rende Ene RaMaanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Swiswi zwino lo no da, ri humbela tshilidzi,",
+        "naledzi dzi fukedza tshifhatuwo Tshau, ro u tulutshelwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Mukhethwa-khethwa, O! Jehova!",
+        "Vha tadulu na fhasi, nga vha Mu rende Ene RaMaanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Musi ri sa tsha vhona, ho sala lone swiswi,",
+        "Murena wa vharunwa, tshedza Tshau tshi pandela swiswi lothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Mukhethwa-khethwa, O! Jehova!",
+        "Vha tadulu na fhasi, nga vha Mu rende Ene RaMaanda."
+      ]
+    }
+  ],
+  "revision": 1
+}

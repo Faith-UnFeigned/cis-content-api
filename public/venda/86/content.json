@@ -1,0 +1,48 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "Rendani Muvhusi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rendani Muvhusi. Ndi Mukhethwa,",
+        "Livhuwani lufuno luhulu;",
+        "Tshitangu tshashu Musiki wa zwothe",
+        "O dzulaho fhethu hu khethwa-khethwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ambani nga lufuno na tshilidzi,",
+        "Tsha Ene o ambaraho tshedza;",
+        "Ri vhona mbiti dzawe dzi tshi bvuma,",
+        "Na kha swiswi musi wa madumbu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U tonda hawe ndi hu hulwane,",
+        "Ho vhanala kha muya na tshedza;",
+        "Hu elela hu tshi bva dzithavhani,",
+        "Hu disa mvula midavhini yothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "rine ri vhana vha buse lawe,",
+        "Ri fulufhedza Maanda awe;",
+        "Tshilidzi na lufuno lu sa fheli,",
+        "Musiki na Mulweli ndi RaMaanda."
+      ]
+    }
+  ],
+  "revision": 1
+}

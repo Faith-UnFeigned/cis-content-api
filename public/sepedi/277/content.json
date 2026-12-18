@@ -1,0 +1,44 @@
+{
+  "index": "277",
+  "number": 277,
+  "title": "Sedi Le Bonolo",
+  "title_english": "Lead, Kindly Light",
+  "hymnal_references": "CH 403",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sedi le le bonono",
+        "Leswiswing, Ntshepediše!",
+        "Go leswiswi ke kgole",
+        "Le legae, Ntshepediše!",
+        "Nthekge maoto ga ke hloke pono",
+        "Ya kgole kgauswi go ntekane"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kgale ke sa rapele",
+        "ke re Ntshepediše!",
+        "Ke be ke ikgethetše",
+        "Tsela bjale, Ntshepediše!",
+        "Ke be ke ithata ke sa boife",
+        "Se gopole sebe sa ka hle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O ntšhegofatše le nna, O nketepele",
+        "Dithokgweng, maswikeng",
+        "'Nokeng tšebogale go ya mesong",
+        "Mme mesong mangeloi a thaba",
+        "Ba ke ba ratilego kgalekgale"
+      ]
+    }
+  ]
+}

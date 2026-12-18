@@ -1,0 +1,66 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Kahlolo E Beilwe",
+  "title_english": "The Judgement Has Set",
+  "hymnal_references": "AH 378 CH 482",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kahlolo e beilwe, 'Puku di butšwe",
+        "Re tlo ema bang tšatšing leo",
+        "Go ahlolwa bobe le botse",
+        "Moahlodi ge a ahlola"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tlo ema bjang tšatšing leo?",
+        "Re tlo ema bjang tšatšing leo?",
+        "Na re tlo humana, Re ahlola?",
+        "Goba dibe di hlatswitšwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kahlolo e tlo thoma ka bahu",
+        "Ba phelago ba tlo latela",
+        "Kahlolo ya 'Gwe e tlo ema",
+        "Dipukung tša Modimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tlo ema bjang tšatšing leo?",
+        "Re tlo ema bjang tšatšing leo?",
+        "Na re tlo humana, Re ahlola?",
+        "Goba dibe di hlatswitšwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re tlo ema bjang go nyakišišwa",
+        "Dibe tša rena ge di utullwa",
+        "Melato e ahlotšwe gohle-gohle",
+        "Go se gona boikarabelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tlo ema bjang tšatšing leo?",
+        "Re tlo ema bjang tšatšing leo?",
+        "Na re tlo humana, Re ahlola?",
+        "Goba dibe di hlatswitšwe"
+      ]
+    }
+  ]
+}

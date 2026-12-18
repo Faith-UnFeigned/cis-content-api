@@ -1,0 +1,84 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Kusangana Kurwizi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tichasangana kurwizi,",
+        "Apo kune kupenya;",
+        "Mvura yakanakisisa,",
+        "Yabva kuna Jehova."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunde tosangana iyo,",
+        "Parwizi rwakanaka kudenga.",
+        "Tosangana nevanoyera,",
+        "Pachigaro chaMwari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iyo pagombe perwizi,",
+        "Rwakabvira kuchena.",
+        "Tichafamba nekutenda,",
+        "Nguva dzese tofara."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunde tosangana iyo,",
+        "Parwizi rwakanaka kudenga.",
+        "Tosangana nevanoyera,",
+        "Pachigaro chaMwari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kurwizi’rwo runopenya,",
+        "Mitoro ticharasa;",
+        "Tosunungurwa ngemutsa,",
+        "Togashira chiremba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunde tosangana iyo,",
+        "Parwizi rwakanaka kudenga.",
+        "Tosangana nevanoyera,",
+        "Pachigaro chaMwari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tosvika nekukasika,",
+        "Nerwendo ruchapera;",
+        "Mwoyo yedu ichafara,",
+        "Ngerwiyo rwekutenda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunde tosangana iyo,",
+        "Parwizi rwakanaka kudenga.",
+        "Tosangana nevanoyera,",
+        "Pachigaro chaMwari."
+      ]
+    }
+  ],
+  "revision": 1
+}

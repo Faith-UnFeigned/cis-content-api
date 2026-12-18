@@ -1,0 +1,40 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Njagiriiruo Ngoruo Nake (NZK 154)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Njagĩrĩirũo ngorũo nake, Mũhonokia wakwa,",
+        "Rĩrĩa e hakuhĩ na niĩ, ngĩaga na hinya ma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Njagĩrĩrirũo ngorũo nake, rĩrĩa ndĩna wĩtĩkio;",
+        "Kĩhuhũkanio kĩngĩũka, o na ndihu cia iria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Njagĩrĩirũo ngorũo nake, matukũ makwa mothe",
+        "O na kũngĩũka, magerio kana thĩna o wothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Njagĩrĩirũo ngorũo nake, njĩra-inĩ ciakwa ciothe;",
+        "Maitho make manyonagia, ikĩro ciakwa ciothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

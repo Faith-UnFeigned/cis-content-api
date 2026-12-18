@@ -1,0 +1,56 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Chikondi Chitikondwetsa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chikondi chikondwetsa, Nichikonza njira;",
+        "Chimatithangata ife, Kukonda anzathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulungu ndiye chikonditu, Ndifetu ana akewo.",
+        "Chikondi chikondwetsa, Nichikonza njira;",
+        "Chimatithangata ife, Kukonda anzathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dzikoli n’la chisoni, La imfa ndi nthenda,",
+        "Tidzachita mbali yathu, Kuthangata ena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulungu ndiye chikonditu, Ndifetu ana akewo.",
+        "Chikondi chikondwetsa, Nichikonza njira;",
+        "Chimatithangata ife, Kukonda anzathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moyo uno ukatha, Tikadzanka m’mwamba,",
+        "Tidzayimba kosaleka, Za kukonda kwake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulungu ndiye chikonditu, Ndifetu ana akewo.",
+        "Chikondi chikondwetsa, Nichikonza njira;",
+        "Chimatithangata ife, Kukonda anzathu."
+      ]
+    }
+  ],
+  "revision": 1
+}

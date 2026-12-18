@@ -1,0 +1,54 @@
+{
+  "index": "310",
+  "number": 310,
+  "title": "Napusuka",
+  "title_english": "I Am Saved",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Napusuka 'ne mu fibi, Napusuka kuma lwele;",
+        "Naingila mu lubuto, Nausanga umutende"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Napusuka, Ndeimbila, Nshita shonse, Kwa pe na pe",
+        "Bapusuka, Baimbila, Nshita shonse, Kristu Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mabimbi mu calo yafula, lelo kwimba kuleumfwika;",
+        "Kutemwa kobe we Mfumu, Kwapususha calo conse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Napusuka, Ndeimbila, Nshita shonse, Kwa pe na pe",
+        "Bapusuka, Baimbila, Nshita shonse, Kristu Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bapusuka basekela, Muli Mfumu ya shamfumu;",
+        "Abapusuka baleimba, Matotelo kulumbanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Napusuka, Ndeimbila, Nshita shonse, Kwa pe na pe",
+        "Bapusuka, Baimbila, Nshita shonse, Kristu Mfumu."
+      ]
+    }
+  ],
+  "revision": 1
+}

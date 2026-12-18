@@ -1,0 +1,71 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Zina Lakuruska M'chanya",
+  "title_english": "The Holiest Name",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zina lakuruska m'chanya",
+        "na pacharu chapasi,",
+        "Ndilo Dada wakamuthya",
+        "mwana wake yumoza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zina Litu via mwe (Litu wa)",
+        "zina Lakuzika (kuzika)",
+        "WakaLipharazgaso wangeLo",
+        "Pa usiku wura ('mwe zina)",
+        "zina Liweme 'mwe (mwe zina)",
+        "NdiLo La Yesu Kananda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zina lakupa thumbiko",
+        "na chimwemwe mu mtima,",
+        "Nditiphalire wanyake",
+        "za chitemwa cha Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zina Litu via mwe (Litu wa)",
+        "zina Lakuzika (kuzika)",
+        "WakaLipharazgaso wangeLo",
+        "Pa usiku wura ('mwe zina)",
+        "zina Liweme 'mwe (mwe zina)",
+        "NdiLo La Yesu Kananda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moyo wane uti wimbe",
+        "za chitemwa cha Fumu,",
+        "Nditi nditamike zina",
+        "lakuruska ghanyake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zina Litu via mwe (Litu wa)",
+        "zina Lakuzika (kuzika)",
+        "WakaLipharazgaso wangeLo",
+        "Pa usiku wura ('mwe zina)",
+        "zina Liweme 'mwe (mwe zina)",
+        "NdiLo La Yesu Kananda."
+      ]
+    }
+  ]
+}

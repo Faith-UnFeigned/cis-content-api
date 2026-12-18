@@ -1,0 +1,38 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Ndinomudai Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinomudayi Jesu, Ndiri’ye murombo",
+        "Mweni ne mufambi, Handina neupfumi",
+        "Ndoda rudo rwaJesu, Ruzondinyaradza",
+        "Nekunditungamira, Muve simba rangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndoda mwoyo waJesu, Mundipewo mutsa",
+        "Ndionese zviyedzo, Neurombo hwangu",
+        "Ndinoda Mweya m’tsvene, Ugondidzidzisa",
+        "Undionese Jesu, Muponesi wangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinomudayi Jesu, Ndichamuonayi,",
+        "Muri murarabungu, Pachigaro chenyu,",
+        "Pamwe nevana venyu, Ndichafara kwazvo",
+        "Kuimba murukudzo, Nekuona Tenzi"
+      ]
+    }
+  ],
+  "revision": 1
+}

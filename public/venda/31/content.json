@@ -1,0 +1,40 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "U duvha la Muya Wanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U duvha la muya wanga, Ú tsini swiswi a liho.",
+        "Hu sa de swiswi la dzumba tshifhatuwo Tshau Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Musi ndi tshi vho edela, Mato anga a tshi bonya,",
+        "Ndi awela ndo takala, ndi na ’We Murena wanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Matsheloni, madekwana, dzula na nne U ndededze,",
+        "Musi vhusiku ho swika, Ú sin a nne thi nga tshili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi tshi vuwa mphathutshedze, ndi sathu thoma-vho lwendo,",
+        "Uri nga lufuno lwau, ndi ye henengei tadulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

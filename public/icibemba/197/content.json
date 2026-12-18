@@ -1,0 +1,84 @@
+{
+  "index": "197",
+  "number": 197,
+  "title": "Tapali Kwicusha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tapali kwicusha ilya isa;",
+        "tapati kwicusha ilya isa;",
+        "Tapali kwicusha ilya isa;",
+        "kusenda bantu bakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusenda bantu bakwe:",
+        "kusenda bantu bakwe;",
+        "Tapali kwicusha ilya isa,",
+        "kusenda bantu bakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tapali bulanda ilya isa:",
+        "Tapali bulanda ilya isa;",
+        "Tapali bulanda ilya isa;",
+        "kusenda bantu bakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusenda bantu bakwe:",
+        "kusenda bantu bakwe;",
+        "Tapali kwicusha ilya isa,",
+        "kusenda bantu bakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tapali minsoshi ilya isa;",
+        "tapali minsoshi ilya isa;",
+        "Tapali minsoshi ilya:",
+        "kusenda bantu bakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusenda bantu bakwe:",
+        "kusenda bantu bakwe;",
+        "Tapali kwicusha ilya isa,",
+        "kusenda bantu bakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tukemba ulwimbo ilya isa;",
+        "tukemba ulwimbo ilya isa;",
+        "Tukemba ulwimbo ilya isa;",
+        "kusenda bantu bakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusenda bantu bakwe:",
+        "kusenda bantu bakwe;",
+        "Tapali kwicusha ilya isa,",
+        "kusenda bantu bakwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

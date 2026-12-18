@@ -1,0 +1,47 @@
+{
+  "index": "182",
+  "number": 182,
+  "title": "Koro Wagenoi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Koro wagenoi,",
+        "Yesu mar Kalwari,",
+        "Yesu Ruodhwa;",
+        "Winjwa kwalamoi,",
+        "Gol kethruokwa oko,",
+        "Konywa bedo maber",
+        "pile pile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ruoth, nyiswa ng`wononi,",
+        "Jiw chunywa, itegwa,",
+        "Mednwa geno;",
+        "Kaka nisethonwa,",
+        "Miwa heri chutho",
+        "Gi hera mosiko,",
+        "Mak lokore."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka wadak e piny ka,",
+        "ka chunywa okuyo,",
+        "Yesu konywa",
+        "Ruodhwa, dag e chunywa,",
+        "Bedi Jahochwa ka",
+        "Chieng` moro iterwa",
+        "Polo malo."
+      ]
+    }
+  ],
+  "revision": 2
+}

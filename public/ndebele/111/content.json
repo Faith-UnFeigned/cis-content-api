@@ -1,0 +1,83 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Qha Namunye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A sinasihlobo njengoJeso Nasinye asikho!",
+        "Kakh’ ongasusa izifozonke Namunye kakho qha!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yazaz’ izinhluph’ uJesu, Wosihol‘imihla yonke",
+        "A sinasihlobo njengoJesu, Nasinye asikho!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kakh’ ophakamileyo njengaYe, Namunye kakho qha!",
+        "A khak’ othobekile njengaYe, Namunye kakho qha!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yazaz’ izinhluph’ uJesu, Wosihol‘imihla yonke",
+        "A sinasihlobo njengoJesu, Nasinye asikho!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A sikhw’ is’khathi engekho Yena, Nasinye asikho:",
+        "Nobusuku uthando lu ngekho, Nabunye abukho"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yazaz’ izinhluph’ uJesu, Wosihol‘imihla yonke",
+        "A sinasihlobo njengoJesu, Nasinye asikho!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nake namfumana enidela? Nakanye, qhabo qha!",
+        "Nesoni a ngasamukelanga Nasinye, asikho!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yazaz’ izinhluph’ uJesu, Wosihol‘imihla yonke",
+        "A sinasihlobo njengoJesu, Nasinye asikho!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "A sikhw’ isipho njengoMsindisi Nasinye asikho!",
+        "Wonqaba u ngay’ ezulwini na? Qhabo qha! Qhabo qha!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yazaz’ izinhluph’ uJesu, Wosihol‘imihla yonke",
+        "A sinasihlobo njengoJesu, Nasinye asikho!"
+      ]
+    }
+  ],
+  "revision": 1
+}

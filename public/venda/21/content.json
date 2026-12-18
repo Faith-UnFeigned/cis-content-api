@@ -1,0 +1,65 @@
+{
+  "index": "021",
+  "number": 21,
+  "title": "Ndi da Tshifhambanoni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi da tshifhambanoni,",
+        "ndi da nga u pofula",
+        "Zwothe ndi a zwi sanda,",
+        "Kha Iwe ndi vhutshilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo fulufhela Yesu,",
+        "Ngwana ya Khalivari;",
+        "Yesu U amba na nne,",
+        "’ndi do u tanzwa tshothe.’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi di nekedza  tshothe,",
+        "lupfumoni na khonani;",
+        "Mbilu yanga na muya,",
+        "zwothe nga hu sa fheli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo fulufhela Yesu,",
+        "Ngwana ya Khalivari;",
+        "Yesu U amba na nne,",
+        "’ndi do u tanzwa tshothe.’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu U amba hafhu,",
+        "U do ’nyita mukhethwa;",
+        "Ndi do vha o tshilaho,",
+        "thendo ndi ya Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo fulufhela Yesu,",
+        "Ngwana ya Khalivari;",
+        "Yesu U amba na nne,",
+        "’ndi do u tanzwa tshothe.’"
+      ]
+    }
+  ],
+  "revision": 1
+}

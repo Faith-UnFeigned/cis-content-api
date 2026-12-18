@@ -1,0 +1,39 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Ndiyimba Mphamvu Ya Mulungu",
+  "title_english": "I Sing The Mighty Power",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiyimba mphamvu ya Mlungu, wolenga mapiri,",
+        "Yemwe anapanga zinyanja ndi mlengalenga;",
+        "Ndiyimba nzeru imene inapanga dzuwa;",
+        "Mwezi uwala usiku, ndi nyenyezi zomwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiyimba ubwino wake, Wakupatsa kudya;",
+        "Analenga zonse ndi mau, nayamikira.",
+        "Mbuye munazikhazika mozizwitsa ndithu!",
+        "Zinthu za m’dziko lapansi ndi zam’mbwamba zomwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbeu ndi maluwa omwe, zidziwitsa Inu;",
+        "Mitambo yonse ndi namondwe, zimvera Inu.",
+        "Za moyo zonse zimasamalidwa ndi Inu,",
+        "Tilibe kothawira’ko, koma kwanu kokha."
+      ]
+    }
+  ],
+  "revision": 1
+}

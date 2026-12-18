@@ -1,0 +1,54 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Dambo Lokongola La Edene",
+  "title_english": "Beautiful Valley Of Eden",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dambo labwino Edene, Muli bata msana;",
+        "Mitima ya otopabe Ipuma nicira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dambo labwino Edene, Kwao kwa odala,",
+        "Ndazunzikadi ndi mabvuto, Ndidzatu ndidzapume."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mtima wosowa woliraa, Ndzapeza mwayi,",
+        "Nuimba nyimbo nda’ngelo, Akutaritari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dambo labwino Edene, Kwao kwa odala,",
+        "Ndazunzikadi ndi mabvuto, Ndidzatu ndidzapume."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ali kwao Mpulumutsi; Ndi oomboledwa",
+        "Dziko la ulemerero, Imvani nyimboyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dambo labwino Edene, Kwao kwa odala,",
+        "Ndazunzikadi ndi mabvuto, Ndidzatu ndidzapume."
+      ]
+    }
+  ],
+  "revision": 1
+}

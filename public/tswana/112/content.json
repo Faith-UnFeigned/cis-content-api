@@ -1,0 +1,59 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Go Botshelo Tebong Mo Mokgorong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go Botshelo Tebong Mo Mokgorong,",
+        "Jeso’ rile \"Leba go Nna;\"",
+        "Khumo ya lefatshe ke bontsho,",
+        "Ke bona khum’e ntle mo mokgorong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo tebong go botshelo, Mo tebong Golegotha;",
+        "Poloko, kgololego, Mo tebong Golegotha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Erile Fa Ke Leba Mmoloki,",
+        "A nyenya ka boitumelo,",
+        "Fa ke tlelwa ke dithaelo,",
+        "Ke bona nonofo mo mokgorong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo tebong go botshelo, Mo tebong Golegotha;",
+        "Poloko, kgololego, Mo tebong Golegotha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke Tla Leba Mokgoro Ka Metlha,",
+        "Ke ikanya tsholofetso;",
+        "Ga go yo welang mo thaelong",
+        "Yo’ ikanyang nonofo ya Godimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo tebong go botshelo, Mo tebong Golegotha;",
+        "Poloko, kgololego, Mo tebong Golegotha."
+      ]
+    }
+  ],
+  "revision": 1
+}

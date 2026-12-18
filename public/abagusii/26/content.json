@@ -1,0 +1,64 @@
+{
+  "index": "026",
+  "number": 26,
+  "title": "Chimeme Chionsi Chitere",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chimeme chionsi chitere;",
+        "Kobak'Omoboria!",
+        "Kobak'Omoboria!",
+        "'Buya bwa Nyasa'Erwoti;",
+        "(Bobui bw'obuya)",
+        "Bobui bw'obuya",
+        "Bobui bw'obuya,",
+        "Bobui bw'obuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Omonene Nyasa'one;",
+        "Onkony'erio ndarie!",
+        "Onkony'erio ndarie!",
+        "Ndari'Erieta riao ense;",
+        "('Bonene bw'Erieta,)",
+        "Bonene bw'Erieta",
+        "Bonene bw'Erieta,",
+        "Bonene bw'Erieta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yeso n'Erieta ri'obobui;",
+        "Riseria obwoba!",
+        "Riseri'Omoichano!",
+        "Goter' as'Omonyabibe;",
+        "('Bogim'omorembe)",
+        "'Bogim'omorembe",
+        "'Bogim'omorembe",
+        "'Bogim'omorembe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Abuna 'nguru chi'ebibe;",
+        "'Sibor'omosibwa!",
+        "sibor'omosibwa!",
+        "Manying' ay'asibi' ababe;",
+        "(Nainche nansibie bo)",
+        "Nainche nansibie bo,",
+        "Nainche nansibie bo,",
+        "Nainche nansibie bo."
+      ]
+    }
+  ],
+  "revision": 2
+}

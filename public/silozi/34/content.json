@@ -1,0 +1,56 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Fa Sifapano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu U suluzi mali, a shwa Mulen'a ka,",
+        "A itoboha mi a shwa, kuli ni puluswe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fa sifapano ne ni boni liseli,",
+        "Ni mulwalo mwa pilu wa lulwa (wa lulwa),",
+        "Ka tumelo na bona liseli, mi cwale ni se ni tabile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ne' li ka likezo zaka, ha shwile fa kota,",
+        "Makeke. Lilato, musa, ki ze fitisisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fa sifapano ne ni boni liseli,",
+        "Ni mulwalo mwa pilu wa lulwa (wa lulwa),",
+        "Ka tumelo na bona liseli, mi cwale ni se ni tabile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maikuto a maswabi, ha koni ku lifa,",
+        "Ki na yo Mulena ni ta ni li fela fela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fa sifapano ne ni boni liseli,",
+        "Ni mulwalo mwa pilu wa lulwa (wa lulwa),",
+        "Ka tumelo na bona liseli, mi cwale ni se ni tabile."
+      ]
+    }
+  ],
+  "revision": 1
+}

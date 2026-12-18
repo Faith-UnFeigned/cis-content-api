@@ -1,0 +1,50 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Nkaigwa Yeso Ogokwana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkaigwa Yeso ogokwana",
+        "\"Ninchwo otimoke;",
+        "Ikaransa kwarosire,",
+        "Bweegek' ase nde.\"",
+        "Inkamochiera ndosete,",
+        "Nde n'omoichano!",
+        "Akang'a obotimoko,",
+        "Ere ongokirie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkaigwa Yeso ogokwana,",
+        "\"Nigo nkorua bosa;",
+        "Amache ya Obogima,",
+        "Yanywe obe moyo\".",
+        "Ngacha ase Yeso nkanywa",
+        "'Nsoko y'obogima;",
+        "Erang'o yan' egasira,",
+        "Nigo nche nde moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkaigwa Yeso ogokwana,",
+        "\"Ninche Omobaso;",
+        "Ondigererie Orabe,",
+        "Orabe botambe\".",
+        "Nkamorigereria Yeso",
+        "'kang' eng'enang'eni",
+        "Nintare as'oborabu,",
+        "Nkore orogendo."
+      ]
+    }
+  ],
+  "revision": 2
+}

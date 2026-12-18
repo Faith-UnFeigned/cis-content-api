@@ -1,0 +1,59 @@
+{
+  "index": "199",
+  "number": 199,
+  "title": "Upendo ni Furaha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Upendo ni furaha, ni kweli desturi,",
+        "Yake kuzisahihisha njia zetu zote."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yu pendo, tu watoto wake.",
+        "Yu pendo, mwana wa Mungu,",
+        "Na sisi tupendane, kama Baba Mungu,",
+        "Amri yake ndiyo hii, kupendana sana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Duniani huzuni, ugonjwa mauti,",
+        "Kwa pendo tuwafariji wenye mahitaji."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yu pendo, tu watoto wake.",
+        "Yu pendo, mwana wa Mungu,",
+        "Na sisi tupendane, kama Baba Mungu,",
+        "Amri yake ndiyo hii, kupendana sana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na atakapokuja, kutuchukua juu,",
+        "Tutaimbia milele pendo lake Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yu pendo, tu watoto wake.",
+        "Yu pendo, mwana wa Mungu,",
+        "Na sisi tupendane, kama Baba Mungu,",
+        "Amri yake ndiyo hii, kupendana sana."
+      ]
+    }
+  ],
+  "revision": 1
+}

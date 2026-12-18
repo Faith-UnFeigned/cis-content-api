@@ -1,0 +1,44 @@
+{
+  "index": "355",
+  "number": 355,
+  "title": "'Kwegena Kw'Abatata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Kwegena kwa abatata!",
+        "Nonya bachandetwe moko,",
+        "Chinkoro chiaito chiagoka,",
+        "Gotwaigure ring'an erio,",
+        "Okwegena ogochenu!",
+        "Ntwegene goik' amakweri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Batata ase chichela",
+        "'Basibor' ase chinkoro,",
+        "Mogoko ki abana babo,",
+        "Baisa gokwa bun'abaise,",
+        "Okwegena ogochenu!",
+        "Ntwegene goik' amakweri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Kwegwena kwa aoatat!",
+        "Ntwanch' abasani, babisa,",
+        "Ntorandie Yeso kobua;",
+        "'S'obogima n'amang'ana,",
+        "Okwegena ogochenu!",
+        "Ntwegene goik' amakweri."
+      ]
+    }
+  ],
+  "revision": 2
+}

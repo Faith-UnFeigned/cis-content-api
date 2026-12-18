@@ -1,0 +1,38 @@
+{
+  "index": "348",
+  "number": 348,
+  "title": "Nakuba Namhla Thina Siphilile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nakuba namhla thina siphilile,",
+        "Singathi ngomso sibe sesifile,",
+        "Imini zokuphila asizazi;",
+        "Imini yokubhubha asiyazi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ukufa kuyabhaqa kwa kudala:",
+        "Angaba yedwa onokwaluphala:",
+        "Abatsha nabo bayabhaqwa futhi;",
+        "Nangeli lixa kungafika kuthi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yivani, nani booni, nikhumbule,",
+        "Ilizwi eli niliphula-phule;",
+        "Nibuye nonke ezoonweni zenu,",
+        "Kubek’ ithemba ekufeni kwenu."
+      ]
+    }
+  ],
+  "revision": 1
+}

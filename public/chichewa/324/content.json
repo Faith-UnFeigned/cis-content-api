@@ -1,0 +1,85 @@
+{
+  "index": "324",
+  "number": 324,
+  "title": "T’yimbe Nyimbo Yotikondwetsa",
+  "title_english": "Let Us Sing A Song That Will Cheer Us",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "T’yimbe nyimbo yotikondwetsa m’njiramo,",
+        "Tidzafika kwathu msangatu;",
+        "Ndipo posacedwa usiku ’dzapita,",
+        "Posacedwa tidzafikako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Posacedwatu posacedwatu,",
+        "Tidzafika tsidyalo",
+        "\"Dzakomana\" fe potha anamondwewa",
+        "Posacedwa tidzafikako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tidzagwira ntchito imene tipeza",
+        "Tidzafika kwathu kwathu msangatu",
+        "Adzatilimbitsa mwa nsisi zacezo",
+        "Posacedwa tidzafikako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Posacedwatu posacedwatu,",
+        "Tidzafika tsidyalo",
+        "\"Dzakomana\" fe potha anamondwewa",
+        "Posacedwa tidzafikako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tidzakonza njira kwa anthu otopa,",
+        "Tidzafika kwathu msangatu",
+        "Tidzakopa anthu m’cikondi caceco",
+        "Posacedwa tidzafikako"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Posacedwatu posacedwatu,",
+        "Tidzafika tsidyalo",
+        "\"Dzakomana\" fe potha anamondwewa",
+        "Posacedwa tidzafikako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tidzapumuladi pa tsidya la myanja",
+        "Tidzafika kwathu msangatu",
+        "Anthu sadzalira mu mzinda wowala",
+        "Posacedwa tidzafikako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Posacedwatu posacedwatu,",
+        "Tidzafika tsidyalo",
+        "\"Dzakomana\" fe potha anamondwewa",
+        "Posacedwa tidzafikako."
+      ]
+    }
+  ],
+  "revision": 1
+}

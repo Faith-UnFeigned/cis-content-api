@@ -1,0 +1,28 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Vader, Ons Dank U Vir Die Nag",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vader, ons dank U vir die nag",
+        "En vir die môredou se prag,",
+        "Vir rus en voedsel wat ons kry,",
+        "Vir alles wat die dag verbly."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mag ons aan and're doen en sê,",
+        "Wat U, o Heer, van ons wil hê.",
+        "Maak ons in werk en spel en lag",
+        "Meer liefdevol van dag tot dag."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Desponta o Sol",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Desponta o Sol, e eu venho a Ti,",
+        "Senhor dos altos Céus;",
+        "Ouvir-me-ás a voz aqui,",
+        "A voz dos rogos meus?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bem cedo, ó Pai, irás me ouvir,",
+        "Sim, desde o arrebol;",
+        "Com Tua mão me conduzir;",
+        "Até o pôr-do-sol."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E quando enfim voltar Jesus,",
+        "Com glória e resplendor;",
+        "Que eu possa então, brilhando em luz,",
+        "Subir ao lar de amor."
+      ]
+    }
+  ],
+  "revision": 1
+}

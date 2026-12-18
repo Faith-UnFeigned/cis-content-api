@@ -1,0 +1,68 @@
+{
+  "index": "177",
+  "number": 177,
+  "title": "Lefatshing Ja Lesedi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lefatshing Ja Lesedi \"Motse O Teng Gone. \"",
+        "Ga o kake wa feta \"Ga go bosigo teng\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Modim’o tla phimola Dikeledi le loso,",
+        "Ga go balwe dingwaga (nako), \"Ga go bosigo teng. \""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dikgoro Tsa Perela Di Mo \"Motsing Ole,\"",
+        "Mebila kea gouda, \"Ga go bosigo\" teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Modim’o tla phimola Dikeledi le loso,",
+        "Ga go balwe dingwaga (nako), \"Ga go bosigo teng. \""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dikgoro Ga Di Tswalwe, Gone \"Motsing Ole,\"",
+        "Go noka ya botshelo, \"Ga go bosigo\" teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Modim’o tla phimola Dikeledi le loso,",
+        "Ga go balwe dingwaga (nako), \"Ga go bosigo teng. \""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ga Ba Tlhoke Letsatsi, Gone \"Motsing Ole.\"",
+        "Kwana ke lesedi teng, \"Ga go bosigo\" teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Modim’o tla phimola Dikeledi le loso,",
+        "Ga go balwe dingwaga (nako), \"Ga go bosigo teng. \""
+      ]
+    }
+  ],
+  "revision": 1
+}

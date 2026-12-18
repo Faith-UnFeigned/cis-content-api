@@ -1,0 +1,72 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Tsemelelang Le Eme",
+  "title_english": "Firmly Stand For God",
+  "hymnal_references": "CS 509",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsemelang le eme Moreneng",
+        "Le ka gare ga hlakahlakano:",
+        "Ke swika fela le nang le maatla",
+        "Mo golweng le sera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re emeng leswikeng",
+        "Re tsepame swikeng",
+        "Swika leo e leng Kreste",
+        "Ge re kgotlelela re tlo",
+        "Tšwelela sehlopheng",
+        "se yang Godimong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsemelelang le eme golokeng",
+        "Pelo di seke tša huduega",
+        "Ke Kreste fela a tlo re thušang",
+        "Re le badiradibe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re emeng leswikeng",
+        "Re tsepame swikeng",
+        "Swika leo e leng Kreste",
+        "Ge re kgotlelela re tlo",
+        "Tšwelela sehlopheng",
+        "se yang Godimong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsemelelang le eme nneteng",
+        "Le ge 'imela e feta tšohle",
+        "Ke swika fela le re fang matla",
+        "Ge go phetilwe tšohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re emeng leswikeng",
+        "Re tsepame swikeng",
+        "Swika leo e leng Kreste",
+        "Ge re kgotlelela re tlo",
+        "Tšwelela sehlopheng",
+        "se yang Godimong"
+      ]
+    }
+  ]
+}

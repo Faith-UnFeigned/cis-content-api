@@ -1,0 +1,59 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Nsoromma Biara Bɛto Dwom",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nsoromma biara bɛto dwom;",
+        "'Bɔde 'kɛse ne nkumaa;",
+        "Mommra mmɛkamfo s'ro Hen' no,",
+        "Wɔ din biarā a minim mu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S'ro Nyame, fam Nipa;",
+        "Kronkron ne din a minim."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "B're a 'bɔde nyinaa Hen' no,",
+        "Wɔwoo No 'sase so no,",
+        "Na nipadua no yɛ kronkron,",
+        "Na awo no yɛ kronkron."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S'ro Nyame, fam Nipa;",
+        "Kronkron ne din a minim."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nsoromma ahorow nyinaa,",
+        "'Bɔde 'kɛse ne nkumaa;",
+        "Mommra mmɛkamfo s'ro Hen' no,",
+        "Wɔ din biarā a munim mu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S'ro Nyame, fam Nipa;",
+        "Kronkron ne din a minim."
+      ]
+    }
+  ],
+  "revision": 1
+}

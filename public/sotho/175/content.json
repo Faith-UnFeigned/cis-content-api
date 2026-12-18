@@ -1,0 +1,38 @@
+{
+  "index": "175",
+  "number": 175,
+  "title": "’Moloki Joaloka Molisa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’Moloki joaloka molisa, Re hule ka bonolo;",
+        "Re je makhulong a matle, Re likisetse lesaka.",
+        "Jesu ea le’hlohonolo, Uena U re rekile,",
+        "Jesu ea le’hlohonolo, Uena U re rekile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re ba Hao reetse metsoalle, U lise tsela ’rona",
+        "U re lise le bokhopong, Re batle re lahlehile,",
+        "Jesu ea le’hlohonolo, Uena U re rekile,",
+        "Jesu ea le’hlohonolo, Uena U re rekile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U re ts’episitse hore, U tla re amohela;",
+        "Mohau o tla re lokolla, O be o re matlafatse,",
+        "Jesu ea le’hlohonolo, Uena U re rekile,",
+        "Jesu ea le’hlohonolo, Uena U re rekile."
+      ]
+    }
+  ],
+  "revision": 1
+}

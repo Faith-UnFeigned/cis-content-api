@@ -1,0 +1,83 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Ndi A da Hayani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndo vha ndo xela ndi kule, zwino ndo vhuya,",
+        "Ndo neta nga zwivhi zwanga, Yesu ndi a da."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi a da hayani; ndo no tou neta,",
+        "Ntanganedze nga lufuno, Yesu ndi a da."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndo tshinya nga Maanda Yesu, ndi a di-nyadza.",
+        "Ndi a lila lwa vhutungu, Yesu ndi a da."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi a da hayani; ndo no tou neta,",
+        "Ntanganedze nga lufuno, Yesu ndi a da."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndo neta nga u pambuwa, ndo vhuya hafhu,",
+        "Ndo fulufhela lufuno, mphe tshilidzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi a da hayani; ndo no tou neta,",
+        "Ntanganedze nga lufuno, Yesu ndi a da."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mbilu yanga yo lemelwa, ndo neta tshothe.",
+        "Ndi di-nekedza kha Yesu, ndo vhuya tshothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi a da hayani; ndo no tou neta,",
+        "Ntanganedze nga lufuno, Yesu ndi a da."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "ntanzwe namusi Murena, Ndi da ha Yesu,",
+        "Ndi tshene vhunga Mahada, Yesu ndo vhuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi a da hayani; ndo no tou neta,",
+        "Ntanganedze nga lufuno, Yesu ndi a da."
+      ]
+    }
+  ],
+  "revision": 1
+}

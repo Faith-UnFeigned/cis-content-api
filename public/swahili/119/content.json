@@ -1,0 +1,68 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Yesu Anasema",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu anasema, “Wewe huna nguvu,",
+        "Kesha ukaombe, na uje mwanangu.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alilipa bei, nawiwa naye,",
+        "Dhambi ilitia waa, aliiondoa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bwana nimeona, uwezo wako tu,",
+        "Waweza takasa, mioyo michafu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alilipa bei, nawiwa naye,",
+        "Dhambi ilitia waa, aliiondoa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sina kitu chema, kudai neema,",
+        "Hivi nitafua, mavazi kwa damu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alilipa bei, nawiwa naye,",
+        "Dhambi ilitia waa, aliiondoa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ninaposimama, juu ya mawingu,",
+        "Taji nitaweka, miguuni pa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alilipa bei, nawiwa naye,",
+        "Dhambi ilitia waa, aliiondoa."
+      ]
+    }
+  ],
+  "revision": 1
+}

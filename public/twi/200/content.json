@@ -1,0 +1,80 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "A W'rade Reba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aw'rade reba, ma 'yi nyɛ",
+        "Ne mmae no ho ah'rusi dwom;",
+        "Sɛ yehyia na yɛtete mų a,",
+        "Ma 'yi nyɛ koma mu nkyea."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aw'rade reba, ma 'yi nyɛ",
+        "Ne mmae no ho ah'rusi dwom,",
+        "Ne mmae no ho ah'rusi dwom."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aw'rade reba, pae mu ka,",
+        "Wɔ wiase afanan nyinaa;",
+        "Yɛ ntɛm ka anigye no",
+        "Sɛnea N'adɔfo w'rɛ renhow."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aw'rade reba, ma 'yi nyɛ",
+        "Ne mmae no ho ah'rusi dwom,",
+        "Ne mmae no ho ah'rusi dwom."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aw'rade reba no ntɛm so,",
+        "N'atemmu nyinaa begyina;",
+        "Obi ntum' nguan mfi N'abufuwm',",
+        "Nea ɔnnante kwan teaa noso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aw'rade reba, ma 'yi nyɛ",
+        "Ne mmae no ho ah'rusi dwom,",
+        "Ne mmae no ho ah'rusi dwom."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Sase ne ne mfomso dodo",
+        "Bɛdan ato anuonyam nnwom;",
+        "Yɛne 'bɔde nyinaa bebom",
+        "Ato 'h'rusi nnwom hann man nom'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aw'rade reba, ma 'yi nyɛ",
+        "Ne mmae no ho ah'rusi dwom,",
+        "Ne mmae no ho ah'rusi dwom."
+      ]
+    }
+  ],
+  "revision": 1
+}

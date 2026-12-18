@@ -1,0 +1,59 @@
+{
+  "index": "546",
+  "number": 546,
+  "title": "Santo sábado, bendito",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Santo sábado, bendito,",
+        "joya de la creación,",
+        "que trasciende todo cambio,",
+        "es eterna bendición."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Santo sábado de Dios,",
+        "para el hombre lo creó."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "El pecado y la tristeza",
+        "pronto no existirán.",
+        "Pero el sábado es eterno,",
+        "y por siempre durará."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Santo sábado de Dios,",
+        "para el hombre lo creó."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "El reposo verdadero",
+        "hoy buscamos, Dios, en ti.",
+        "Que la paz del día santo,",
+        "sea un remanso aquí."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Santo sábado de Dios,",
+        "para el hombre lo creó."
+      ]
+    }
+  ],
+  "revision": 1
+}

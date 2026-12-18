@@ -1,0 +1,32 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Tiyisa Moya Wanga",
+  "title_english": "My Soul Be On Your Guard",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tiyisa Moya Wanga; Valala Vatele;",
+        "Mavandla Ya Vudoho; Ya Wena Ku Ndzi Wisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rirhandzu Hi Xi Khongelo; Nyimpi Yita Hela;",
+        "Rhamba Xona Xikwembu; Nyimpini Hi Masiku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loko U Nga Si Hlula; Hloma Wo Matlharhi,",
+        "Nyimpfi Yo Yi Ta Hela; U Ta Kuma Yo Harhi."
+      ]
+    }
+  ]
+}

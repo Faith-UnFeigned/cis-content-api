@@ -1,0 +1,104 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Ke Go Hloka Nako Tšohle",
+  "title_english": "I Need Thee Every Hour",
+  "hymnal_references": "AH 222 CH 258",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kea go hloka hle",
+        "Mokgethwa-kgethwa",
+        "Ga go lentšu le",
+        "kang go nkhomotša"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea go hloka Jeso",
+        "ka dinako tšohle",
+        "Ntshegofatse Mpholosi",
+        "ke tla go wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kea go hioka hle",
+        "Dula hleng ga ka",
+        "Teko ga dimphenye",
+        "ge o le gona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea go hloka Jeso",
+        "ka dinako tšohle",
+        "Ntshegofatse Mpholosi",
+        "ke tla go wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kea go hloka hle",
+        "thabong, bohlokong",
+        "E tla ka pejana",
+        "Dula le nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea go hloka Jeso",
+        "ka dinako tšohle",
+        "Ntshegofatse Mpholosi",
+        "ke tla go wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kea go hloka hle",
+        "O tle gonthuta",
+        "Masot 'a tshepiso",
+        "o ntshollele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea go hloka Jeso",
+        "ka dinako tšohle",
+        "Ntshegofatse Mpholosi",
+        "ke tla go wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kea go hloka hle",
+        "Wen 'o Mokgethwa",
+        "Ntire wa Gago",
+        "Morw 'a Modimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea go hloka Jeso",
+        "ka dinako tšohle",
+        "Ntshegofatse Mpholosi",
+        "ke tla go wena"
+      ]
+    }
+  ]
+}

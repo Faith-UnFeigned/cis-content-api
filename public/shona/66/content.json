@@ -1,0 +1,62 @@
+{
+  "index": "066",
+  "number": 66,
+  "title": "Musi Werufaro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musi wakanakisisa",
+        "Apo ndakakusarudza",
+        "Mwoyo wangu wafarira",
+        "Mwari wangu naM’ponesi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musi werufaro, Jesu wandisamba mwoyo",
+        "Wandidzidzisa kurinda, Nekufara kunamata",
+        "Musi werufaro, Jesu wandisamba mwoyo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rapera’ro, basa guru,",
+        "Ndiri waTenzi, ngewangu",
+        "Andipfuwa, ndatewera",
+        "Ndafara mukudaidzwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musi werufaro, Jesu wandisamba mwoyo",
+        "Wandidzidzisa kurinda, Nekufara kunamata",
+        "Musi werufaro, Jesu wandisamba mwoyo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zvino zorora mwoyo’wo",
+        "Funga ngeizvi zviro zvo",
+        "Usapatsane naTenzi",
+        "Ndiye une zviro zvese"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musi werufaro, Jesu wandisamba mwoyo",
+        "Wandidzidzisa kurinda, Nekufara kunamata",
+        "Musi werufaro, Jesu wandisamba mwoyo"
+      ]
+    }
+  ],
+  "revision": 1
+}

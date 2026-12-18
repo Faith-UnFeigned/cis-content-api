@@ -1,0 +1,78 @@
+{
+  "index": "158",
+  "number": 158,
+  "title": "Masika A Dziko Ayandika",
+  "title_english": "Hasten On, Glad Day",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Masika a dziko ayandikatu,",
+        "Aitana Mbuye okololawo;",
+        "Ndi minda yayera pa dziko lonse,",
+        "Ndi mwini zotuta wayandikanso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Dzanitu msanga, Tengatu zotuta;",
+        "Mdzatitenge ’fe, Kwathuko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "(Alto, Tenor, and Bass):",
+        "Idzanitu angelo, msangatu;",
+        "Tengerani zotuta mmwambamo.",
+        "Mudzatengetu ife, kunkatu,",
+        "Kwathu mmwambamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Dzanitu msanga, Tengatu zotuta;",
+        "Mdzatitenge ’fe, Kwathuko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E, tsiku lopanda misozi konse,",
+        "Layandika kudza mothamangatu;",
+        "Akubalalika ndi uchimowo,",
+        "Mwasonkhetu nthawi isanathei."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Dzanitu msanga, Tengatu zotuta;",
+        "Mdzatitenge ’fe, Kwathuko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ikomatu ntchito ya chikondicho,",
+        "Kasupe wosaphwa wa kumwambako;",
+        "Chikonditu ndicho chiitana ’fe,",
+        "Chigwiritsa ntchito, chibalitsatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Dzanitu msanga, Tengatu zotuta;",
+        "Mdzatitenge ’fe, Kwathuko."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Jesu Nimbatairio Niwe (NZK 16)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ nĩmbatairio nĩwe, Ndĩ kĩonje ndĩ mũthĩnĩ,",
+        "Nyita guoko ũndongorĩe, Na ũhĩngũre maĩtho"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O hingo, O hingo, Jesũ nĩmbataĩrĩo nĩwe,",
+        "O hingo, O hingo, Mwathanĩ O ndongoragie"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Huumba na ũhorerĩ waku, Ndihumbĩte o mehia,",
+        "Na ũnyonie wonje wakwa, Na ũnyonĩe kũhoya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O hingo, O hingo, Jesũ nĩmbataĩrĩo nĩwe,",
+        "O hingo, O hingo, Mwathanĩ O ndongoragie"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wandoongorĩa ndĩĩtigĩra, No ndĩ nyiki nĩngũgwa;",
+        "Ngwenda tũtwaranage nawe, ũmũrĩkĩre njĩra."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O hingo, O hingo, Jesũ nĩmbataĩrĩo nĩwe,",
+        "O hingo, O hingo, Mwathanĩ O ndongoragie"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Namo marĩa mangĩndũnga, Mĩtheko kana kĩeha,",
+        "Ndĩrĩĩhocagĩa harĩ we, Ngaĩgũa gĩkeno ngoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O hingo, O hingo, Jesũ nĩmbataĩrĩo nĩwe,",
+        "O hingo, O hingo, Mwathanĩ O ndongoragie"
+      ]
+    }
+  ],
+  "revision": 1
+}

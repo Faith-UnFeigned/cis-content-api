@@ -1,0 +1,53 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Nkosi Ndive",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi, ndive ngezibele, Ezesisa ezobom;",
+        "Ozigalelayo wena, Mazifike zize kum.",
+        "Zize kum, zize kum, Mazifike zize kum."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndingadlulwa Nkosi, Bawo! Ndingashiywa, Nkosi yam!",
+        "Ndinezono, entliziyweni, kodwa noko yiza kum.",
+        "Yiza kum, yiza kum, Kodwa noko yiza kum."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndingadlulwa O Msindisi!  Ndingalahlwa, Nkosi yam!",
+        "Uyibiza, ndiyanqwena, ’Zundibize ndize nam,",
+        "Ndize nam, ndize nam, ’Zundibize ndize nam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndingadlulwa Moy’ Ongcwele!  Ndingashiywa, Nkosi yam!",
+        "Mandibone mina mfama, Theth’ ilizwi phezu kwam",
+        "Phezu kwam, phezu kwam, Theth’ ilizwi phezu kwam"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Olothando lwaKho, Thixo, Elogazi, Nkosi yam!",
+        "Izibele ZaKho zonke, Mazihlale apha kum",
+        "Apha kum, apha kum, Mazihlale apha kum."
+      ]
+    }
+  ],
+  "revision": 1
+}

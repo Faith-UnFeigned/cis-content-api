@@ -1,0 +1,80 @@
+{
+  "index": "501",
+  "number": 501,
+  "title": "’Tis the Blessed Hour of Prayer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’Tis the blessed hour of prayer, when our hearts lowly bend,",
+        "And we gather to Jesus, our Saviour and Friend;",
+        "If we come to Him in faith, His protection to share,",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Blessed hour of prayer, Blessed hour of prayer,",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "’Tis the blessed hour of prayer, when the Saviour draws near,",
+        "With a tender compassion His children to hear;",
+        "When He tells us we may cast at His feet every care,",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Blessed hour of prayer, Blessed hour of prayer,",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "’Tis the blessed hour of prayer, when the tempted and tried",
+        "To the Saviour who loves them their sorrows confide;",
+        "With a sympathizing heart He removes every care;",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Blessed hour of prayer, Blessed hour of prayer,",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "At the blessed hour of prayer, trusting Him we believe,",
+        "That the blessings we’re needing we’ll surely receive;",
+        "In the fulness of this trust we shall lose every care;",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Blessed hour of prayer, Blessed hour of prayer,",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    }
+  ],
+  "revision": 1
+}

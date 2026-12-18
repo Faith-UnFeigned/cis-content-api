@@ -1,0 +1,84 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Nyasae Oito Negetare",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyasae oito, negetare,",
+        "'Botamero emechando,",
+        "'Gokonyeka kore ang'e,",
+        "Emechando ende yonsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Getare gototimokia,",
+        "'Kiriri gokenderera,",
+        "'Morai as'orogendo,",
+        "'Botamero emechando."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Botuko, mobaso nere,",
+        "'Botamero emechando,",
+        "Igo titokoiroka,",
+        "Ekiagera are naintwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Getare gototimokia,",
+        "'Kiriri gokenderera,",
+        "'Morai as'orogendo,",
+        "'Botamero emechando."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Mechand' ende netonyora,",
+        "'Botamero emechando,",
+        "Twamanyire nomorendi,",
+        "Oyore ang'e botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Getare gototimokia,",
+        "'Kiriri gokenderera,",
+        "'Morai as'orogendo,",
+        "'Botamero emechando."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nyasae negekengano,",
+        "'Botamero emechando,",
+        "Amatuk' onsi norwaki,",
+        "Oyore ang'e botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Getare gototimokia,",
+        "'Kiriri gokenderera,",
+        "'Morai as'orogendo,",
+        "'Botamero emechando."
+      ]
+    }
+  ],
+  "revision": 2
+}

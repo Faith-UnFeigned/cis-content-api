@@ -1,0 +1,53 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Lisikelelwe Igama",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O ukutsholoza ngalo Igama layo i-Nkosi;",
+        "Bubukhosi obunjalo, Igama layo i-Nkosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lisikelelwe, lisikelwe Igama layo i-Nkosi;",
+        "Lisikelelwe, lisikelwe Igama layo i-Nkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu amandla akulo, Igama layo i-Nkosi;",
+        "Yingoma yokuhlatyelwa, Igama layo i-Nkosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lisikelelwe, lisikelwe Igama layo i-Nkosi;",
+        "Lisikelelwe, lisikelwe Igama layo i-Nkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Liphelisa konk’ ukona, Igama layo i-Nkosi;",
+        "Lithembekile ke lona, Igama layo i-Nkosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lisikelelwe, lisikelwe Igama layo i-Nkosi;",
+        "Lisikelelwe, lisikelwe Igama layo i-Nkosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

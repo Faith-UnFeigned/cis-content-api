@@ -1,0 +1,53 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Re Ke Ke Ra Arohana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thabong re kopana le metsoalle ka nakonyana,",
+        "Empa ho tla ts’oabo ea hore re tla arohana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leholimong ha ho ’arohanoe; arohanoe;",
+        "Fats’eng le letle la thabo, ha ho arohanoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ts’epo e teng ha baratuoa ba re: “Salang hantle”",
+        "Ha tsohle li fetile; re tla lula teng kaofela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leholimong ha ho ’arohanoe; arohanoe;",
+        "Fats’eng le letle la thabo, ha ho arohanoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ho teng “salang—hantle,” lehaeng lane le letle,",
+        "Empa pina tsa thabo le khotso li tla binoa teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leholimong ha ho ’arohanoe; arohanoe;",
+        "Fats’eng le letle la thabo, ha ho arohanoe."
+      ]
+    }
+  ],
+  "revision": 1
+}

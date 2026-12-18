@@ -1,0 +1,84 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Okogacherwa Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "\"Okogacherwa Yeso,\"",
+        "Na nguru chia Nyasae",
+        "Ndendwe korw' ebimoa,",
+        "Ntare buna Yeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndendwe as' Omonene,",
+        "Ngw' as' amagor' Aye",
+        "Tingwenereti, kende, kende,",
+        "Obe bionsi Ase nde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "\"Okogacherwa Yeso,\"",
+        "Nkore bun' anchete",
+        "Imbe oyoye bori,",
+        "nkore emeremo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndendwe as' Omonene,",
+        "Ngw' as' amagor' Aye",
+        "Tingwenereti, kende, kende,",
+        "Obe bionsi Ase nde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "\"Okogacherwa Yeso,\"",
+        "Ngachwe korwa ense",
+        "Moitongo as' omoika,",
+        "'Mochenu as' enkoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndendwe as' Omonene,",
+        "Ngw' as' amagor' Aye",
+        "Tingwenereti, kende, kende,",
+        "Obe bionsi Ase nde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "\"Okogacherwa Yeso,\"",
+        "Nimb' oyoye bori",
+        "Mbe oyoye botambe,",
+        "Mbe oyoye bweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndendwe as' Omonene,",
+        "Ngw' as' amagor' Aye",
+        "Tingwenereti, kende, kende,",
+        "Obe bionsi Ase nde."
+      ]
+    }
+  ],
+  "revision": 2
+}

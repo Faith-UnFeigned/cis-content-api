@@ -1,0 +1,39 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Yesu Nicibusa Cine",
+  "title_english": "What A Friend We Have In Jesus!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu ni Cibusa cine, Atufwilile ifwe!",
+        "Nomba tungasenda fyonse, Kuli Lesa mwipepo:",
+        "Lintu tulecule cibi, Mutende tuleposa,",
+        "Ifi fyonse pa mulandu, Twafilwa ukupepa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bushe tuletunkwa cibi, Satana atucusha?",
+        "Tatwanashiwe kul ' ifi, Tutwale kwa Katula;",
+        "Tapali umbi nga Yesu, Atwafwa kuli fyonse,",
+        "Alishiba tulenaka, Akatupela maka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwe Katula watemwikwa. Umfwa ipepo lyesu;",
+        "Fintu fyonse fyatucusha. Tuleta kuli Imwe:",
+        "Bantu besu batulabe, Yesu takatulabe;",
+        "Mumaboko atwikata, Tusanga umutende."
+      ]
+    }
+  ],
+  "revision": 1
+}

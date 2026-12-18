@@ -1,0 +1,27 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "Mpepe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, ke lapetse letsatsi! Ha bapholosoa bohle Sione,",
+        "Apereng tse ts’oeu, lehaeeng la bona le letle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O mpe mpe u nkise Sione,",
+        "Mpepe u nkise motseng oa thato oa bahalaleli.",
+        "Ke tla utloa lihaleluja, mats’oele a li bina;",
+        "Moea le oona o thabile Le bona bakhethoa.",
+        "Thabelang letsatsi lela, le ratoang ke baeti,",
+        "Le tla felisa le mahloko, phomolong ea Moetsi."
+      ]
+    }
+  ],
+  "revision": 1
+}

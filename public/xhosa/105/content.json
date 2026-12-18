@@ -1,0 +1,59 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Unako Ukukhulula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kude nakufuphi niya khuluwa;",
+        "Nonke enivayo niya khululwa;",
+        "Emlilweni nase ntshabalalweni,",
+        "Womkhulul’ u-Yesu wonke ozayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unokukhulula, ukwa sindisa",
+        "Xa, umzalwana wam, enokukholwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kunokwenzeka-na? Ningakhululwa?",
+        "Likho na igunya? Ndinga khululwa?",
+        "Ndixelel’ inene, U-Krist’ owa lingwa,",
+        "Anga ndikhulula ku-Sathana lo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unokukhulula, ukwa sindisa",
+        "Xa, umzalwana wam, enokukholwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wena woyikayo, Uya khululwa!",
+        "Uyamkhonz’ u-Yesu? Wokusindisa.",
+        "Ungoyik’ u-Sathan,’ yiya ku-Yesu,",
+        "Pheza ukoyika, khalipha, ume."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unokukhulula, ukwa sindisa",
+        "Xa, umzalwana wam, enokukholwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

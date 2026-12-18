@@ -1,0 +1,83 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Muhumbulo Wavhudi.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muhumbulo muswa ngavhe u tshi nndela,",
+        "Zwino ndo no vha tsini na u swika hayani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo no vha tsini na haya,",
+        "Ndo no vha tsini-tsini zwino u fhira zwa kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsini khotsi-anga na haya ha vhudi,",
+        "Ndi tsini na khulunoni, henengei tadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo no vha tsini na haya,",
+        "Ndo no vha tsini-tsini zwino u fhira zwa kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsini na u swika nda rulwa mihwalo,",
+        "Ndi tshi sia dzikhakhathi, ndi yo wana khare."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo no vha tsini na haya,",
+        "Ndo no vha tsini-tsini zwino u fhira zwa kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vhukati ha swiswi, madumbu vhusiku,",
+        "Hu mbo taha mulambo u isaho tshedzani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo no vha tsini na haya,",
+        "Ndo no vha tsini-tsini zwino u fhira zwa kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Khotsi, tika lutendo lwanga lu khwathe,",
+        "’Si nditshe ndi ndothe khunzikhunzini ya lufu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo no vha tsini na haya,",
+        "Ndo no vha tsini-tsini zwino u fhira zwa kale."
+      ]
+    }
+  ],
+  "revision": 1
+}

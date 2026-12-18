@@ -1,0 +1,56 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Ke Sekole Sa Sabata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Sekole Sa Sabata: Se Se Ntle Bogolo,",
+        "Pelo ya me ya itumela, Gaeng ja Sabata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabata... (montle) Yo sego;....(Montle)...",
+        "Sabata... (montle) Yo sego;....(Montle)...",
+        "Pelo ya me ya itumela, Gaeng ja Sabata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Fano Ke Simolotseng, Go Bona Botshelo;",
+        "Fano ka senka se sentle, Ke gae ja Sabata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabata... (montle) Yo sego;....(Montle)...",
+        "Sabata... (montle) Yo sego;....(Montle)...",
+        "Pelo ya me ya itumela, Gaeng ja Sabata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fano Jeso Ka Lorato, A Mpiletsa Go Tla,",
+        "Mme ke Mo itlhaolele, Gaeng je ja Sabata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabata... (montle) Yo sego;....(Montle)...",
+        "Sabata... (montle) Yo sego;....(Montle)...",
+        "Pelo ya me ya itumela, Gaeng ja Sabata."
+      ]
+    }
+  ],
+  "revision": 1
+}

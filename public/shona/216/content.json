@@ -1,0 +1,62 @@
+{
+  "index": "216",
+  "number": 216,
+  "title": "Handisi Ndega",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Handisiri ndega kwete ndina Jesu",
+        "Anondifadza ini, nokuti aneni",
+        "Handizoshayi shamwari ndina Jesu",
+        "Ini ndinopinduka, Iye haapinduki"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Handisiri ndega ndina Jesu",
+        "Watsidza kusandis’ya",
+        "Kundisiya ini ndega, ini ndega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Handineti, kwete, ndakamutsamira",
+        "Mweya wangu wofara, kuzorora kwa’ri",
+        "Handi zvibatsiri, kuti ndiri ndega",
+        "Asi ndinaye Jesu, akandichengeta"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Handisiri ndega ndina Jesu",
+        "Watsidza kusandis’ya",
+        "Kundisiya ini ndega, ini ndega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hunde ndarindira, Ati ndirindire",
+        "Ndashama kuti Tenzi ngenyi Anonoka",
+        "Hunde ndinofara Rufaro rukuru",
+        "Ndine nheyo yeidi, Iri Tenzi wangu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Handisiri ndega ndina Jesu",
+        "Watsidza kusandis’ya",
+        "Kundisiya ini ndega, ini ndega"
+      ]
+    }
+  ],
+  "revision": 1
+}

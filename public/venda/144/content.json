@@ -1,0 +1,68 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Ndila Yanga I Ya Gonya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndila yanga I ya gonya, misi yothe I ya gonya,",
+        "Ndi rabela nga dakalo, Murena ndi da ha Iwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntakuse ndi ime Yesu, nga lutendo ndi de na nne,",
+        "U fhirisa zwa u thoma, Murena ndi ya tadulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A thi funi u vha afha, hu re na u tima-tima,",
+        "Naho vhanwe vha nga dzula, nyise shangoni tadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntakuse ndi ime Yesu, nga lutendo ndi de na nne,",
+        "U fhirisa zwa u thoma, Murena ndi ya tadulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi tshidzwe-vho nga tshilidzi, kha zwikwekwe zwa sathane,",
+        "Ndi a tenda nga zwirendo zwa luimbo lwa vhakhethwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntakuse ndi ime Yesu, nga lutendo ndi de na nne,",
+        "U fhirisa zwa u thoma, Murena ndi ya tadulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi tama-vho ngei tadulu, uri ndi vhone vhugala,",
+        "Ndi rabela u vha hone, ntakule Murena wanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntakuse ndi ime Yesu, nga lutendo ndi de na nne,",
+        "U fhirisa zwa u thoma, Murena ndi ya tadulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

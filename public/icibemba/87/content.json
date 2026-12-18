@@ -1,0 +1,60 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Kuli Imwe Tata Twaisa Ilelo",
+  "title_english": "Father We Come To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuli Imwe Tata twaisa ilelo,",
+        "Mwe ilinga lyesu twapapata;",
+        "Mu calo camfimfi, takuli lubuto,",
+        "Mutusansamusha Tata wesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuli Imwe Tata tuleisa",
+        "Ku mapepo yesu mumfwe nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mupusushe ifwe ku bupulumushi,",
+        "Ube linga lyesu insiku pe;",
+        "Tunaka no mwenso na balwani besu,",
+        "Tulemufwaisha kutukosha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuli Imwe Tata tuleisa",
+        "Ku mapepo yesu mumfwe nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mutupale lelo mucikuku cenu,",
+        "Mututangilile ku mweo pe,",
+        "Na mu nshita shesu shonse mwituleka,",
+        "Pela icifulo ku mobe pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuli Imwe Tata tuleisa",
+        "Ku mapepo yesu mumfwe nomba."
+      ]
+    }
+  ],
+  "revision": 1
+}

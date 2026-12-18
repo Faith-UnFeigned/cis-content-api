@@ -1,0 +1,85 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Nkgogele Kgauswi",
+  "title_english": "I Am Thine O Lord",
+  "hymnal_references": "CH 594",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke wa 'go Jeso, Ke kwa ntšu la 'go",
+        "Le mpotša ka lerato",
+        "Mme ke kganyoga go rotoga",
+        "Ke be kgauswi le wena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkatametše kgauswi Morena",
+        "Le sefapano sa 'Go",
+        "Nkatametše kgauswi Morena",
+        "Hlakoreng le hlabilweng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkgethe Morena ke go šomele",
+        "Ka matla a makgethwa",
+        "A moya waka o lebe Wena",
+        "Ke dire thato ya 'Go"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkatametše kgauswi Morena",
+        "Le sefapano sa 'Go",
+        "Nkatametše kgauswi Morena",
+        "Hlakoreng le hlabilweng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Go monate nakwana ye ke leng",
+        "Teroneng ya bogoši",
+        "Ge ke khuname ke le thapelong",
+        "Ke bolela segwera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkatametše kgauswi Morena",
+        "Le sefapano sa 'Go",
+        "Nkatametše kgauswi Morena",
+        "Hlakoreng le hlabilweng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Go lerato leo le tseneletšeng",
+        "Ka mošola go noka",
+        "Go maiphihlelo a thabo kgolo",
+        "Boikhutšong le Morena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkatametše kgauswi Morena",
+        "Le sefapano sa 'Go",
+        "Nkatametše kgauswi Morena",
+        "Hlakoreng le hlabilweng"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "index": "084",
+  "number": 84,
+  "title": "Dumisani uNkulunkulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dumisan’ uNkulunkulu,",
+        "Osiph’ iz’busiso zonke!",
+        "Nani mabandl’ aphezulu,",
+        "Dumisani Yena nonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si ngabantu beNkosi, beNkosi, beNkosi,",
+        "Si ngabantu beNkosi, Si culel’ iNkosi.",
+        "Jesu nguMongameli, Si lindele Msindisi,",
+        "Sohlabela ngohambo, NguY’ uMhlabelisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wozani si y’ekhaya, Ekhaya, ekhaya,",
+        "Wozani si y’ekhaya, khubo le phesheya.",
+        "Wozani si y’ekhaya, Si bonane laphaya,",
+        "Jesu si yahlabela, Seku duz’ ekhaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngokuthaba sovuma, Sovuma, sovuma,",
+        "Ngokuthaba sovuma, ‘Sihambi khuluma.",
+        "Ba muhlophe nabansundu, Bonke be,",
+        "nengoma; Behlabela noJesu, eJerusalema."
+      ]
+    }
+  ],
+  "revision": 1
+}

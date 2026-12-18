@@ -1,0 +1,38 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Kena, Kena, Kena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kena, kena, kena! Ndate Ya maata!",
+        "Lwa ku lumba i Sali kakusasana;",
+        "Kena, kena, kena! Ya musa, Ya maata!",
+        "Ndate ya busa mita ni mita"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kena, kena, kena! Ee, mang'eloi!",
+        "A nza showelela pila lubona;",
+        "Bo lule bo lule ba lapela Wena;",
+        "Wa kale, Wa cwale, Wa kamita"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kena, kena, kena! U ipatile!",
+        "Ni haili u sa boniwi ki mutu;",
+        "Kono U kenile, ha kun a u sili,",
+        "Ya maata, Ya lilato ni tweko."
+      ]
+    }
+  ],
+  "revision": 1
+}

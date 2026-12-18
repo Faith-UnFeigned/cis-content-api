@@ -1,0 +1,64 @@
+{
+  "index": "239",
+  "number": 239,
+  "title": "Udiniwe Na?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Udiniwe? Utyhafile? Unosizi na?",
+        "\"Yiza kum,\" utsho uYesu, \"uphumle.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unawo na amanxeba Umkhokeli wam?",
+        "Enyaweni, ezandlen’ ecaleni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Unaso na isithsaba entloko yaKhe?",
+        "Ew’ unaso isithsaba, Sameva."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndimfumene ndamlandela, Ndozuza ntoni?",
+        "Au! Usizi, ubunzim’ Iinyembezi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Xa ndibambelela kuYe, Ndozuza ntoni?",
+        "Ndohlala ngokonwaba NaY’ eKhaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Xa ndithi makandamkele, Angala yini?",
+        "Akangekhe kude Kudlule konke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Ndimthembile ndamlandela, Ndobusiswa na?",
+        "Abangcwele bathi, \"Ewe, kunjalo!\""
+      ]
+    }
+  ],
+  "revision": 1
+}

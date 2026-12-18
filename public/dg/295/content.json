@@ -1,0 +1,59 @@
+{
+  "index": "295",
+  "number": 295,
+  "title": "Je passerai ma vie",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "Je passerai ma vie",
+        "À dire à tous mes frères que tu es bon.",
+        "Oui, je passerai ma vie",
+        "À dire à tous mes frères que tu es bon."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oh ! donne à mon cœur",
+        "Le rythme de ta joie,",
+        "Ô Seigneur, avec moi !",
+        "Oh ! donne à ma joie",
+        "Le rythme de ton cœur,",
+        "Ô Seigneur !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Je passerai ma vie",
+        "À dire à tous mes frères que tu es bon.",
+        "Oui, je passerai ma vie",
+        "À dire à tous mes frères que tu es bon."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Donne à ma chanson",
+        "Le rythme de ta vie,",
+        "Ô Seigneur, mon ami !",
+        "Oh ! donne à ma vie",
+        "Le rythme des chansons",
+        "De moissons !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Je passerai ma vie",
+        "À dire à tous mes frères que tu es bon.",
+        "Oui, je passerai ma vie",
+        "À dire à tous mes frères que tu es bon."
+      ]
+    }
+  ],
+  "revision": 1
+}

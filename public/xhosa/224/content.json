@@ -1,0 +1,53 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Izibane Mazivuthe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inceba yoBawo wethu Iyakhazimla njalo;",
+        "Thina uthe masigcine Izibane zivutha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izibane mazivuthe, Zikhanyise nakude!",
+        "Wothi ngoko usindise Udway’ olusindwayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Isono sitsho kwamnyama, Ayagquma amaza;",
+        "Iintsizana zikhangele Ukukhany’ elunxwemen’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izibane mazivuthe, Zikhanyise nakude!",
+        "Wothi ngoko usindise Udway’ olusindwayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lungis’ isibane saKho, ’Kuze kukhany’ elwandle;",
+        "Kwabo basing’ elunxwemen’, Bangaduk’ ebumnyamen’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izibane mazivuthe, Zikhanyise nakude!",
+        "Wothi ngoko usindise Udway’ olusindwayo."
+      ]
+    }
+  ],
+  "revision": 1
+}

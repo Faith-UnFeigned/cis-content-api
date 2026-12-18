@@ -1,0 +1,68 @@
+{
+  "index": "273",
+  "number": 273,
+  "title": "Ni Bona Lindinda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni bona siliba cwale, sa mali a Jesu;",
+        "Mulena Jesu U maata, kwa ku lu pulusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bona siliba cwale, na i kwiseza mwa ten';",
+        "Lumbeni Jesu, Wa kenisa, Wa kenisa, Wa kenisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Se ni bona pupo ye nca, ka mali a Jesu;",
+        "Ten' mo libi za fela, ku sona siliba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bona siliba cwale, na i kwiseza mwa ten';",
+        "Lumbeni Jesu, Wa kenisa, Wa kenisa, Wa kenisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni tatuhela mwa 'seli, le li kwa halimu;",
+        "Ka pilu ye kenisizwe, Jesu U mwa ten'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bona siliba cwale, na i kwiseza mwa ten';",
+        "Lumbeni Jesu, Wa kenisa, Wa kenisa, Wa kenisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ki makazo ku utwa mali a na suluhile;",
+        "Mi ni ziba Jesu feela, Yena Ya ni shwezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bona siliba cwale, na i kwiseza mwa ten';",
+        "Lumbeni Jesu, Wa kenisa, Wa kenisa, Wa kenisa."
+      ]
+    }
+  ],
+  "revision": 1
+}

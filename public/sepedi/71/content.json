@@ -1,0 +1,78 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Na Ke Ngwadilwe?",
+  "title_english": "Is My Name Written There?",
+  "hymnal_references": "AH 281 CH 617",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ga ke' iše felo khumo",
+        "Le ge e le gauta",
+        "Ke hloka legodimo",
+        "Ke tsene lešakeng",
+        "Bukung kgolo ya pušo",
+        "Gona legodimong",
+        "O ko mpotše Mmoloki",
+        "A ke ngwadilwe nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ke ngwadilwe nna",
+        "Bukung tšweu ya 'Go",
+        "Bukung kgolo ya mmušo",
+        "A ke ngwadilwe nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dibe tšaka di tletše",
+        "Bja ka 'šabašaba",
+        "Eupša madi a' Mmoloki",
+        "Wona a ntekane",
+        "Go na le ditshepišo",
+        "Tihakeng tše phatsimang",
+        "'Lege di le khubedu",
+        "Di tlo šhweufala'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ke ngwadilwe nna",
+        "Bukung tšweu ya 'Go",
+        "Bukung kgolo ya mmušo",
+        "A ke ngwadilwe nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Motse mobotsebotse",
+        "Felo ga lesedi",
+        "Moo ba halaleditšweng",
+        "Ba aparo tše tšhweu",
+        "Mo bobe bo sa tseneng",
+        "Go senya tše botse",
+        "Go nale mangeloi",
+        "A hlokometšego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ke ngwadilwe nna",
+        "Bukung tšweu ya 'Go",
+        "Bukung kgolo ya mmušo",
+        "A ke ngwadilwe nna"
+      ]
+    }
+  ]
+}

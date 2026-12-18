@@ -1,0 +1,47 @@
+{
+  "index": "502",
+  "number": 502,
+  "title": "Veille et prie",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Veille et prie et sois fervent,",
+        "Combats sans relâche,",
+        "Animé d'un zèle ardent",
+        "Pour ta sainte tâche !",
+        "Ne crains rien, Jésus vient,",
+        "Quand le mal menace,",
+        "T'armer de sa grâce."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Veille et prie et sois aimant,",
+        "Marche à sa lumière,",
+        "Et poursuis fidèlement,",
+        "Ta noble carrière.",
+        "Son amour, chaque jour,",
+        "Sera ta défense",
+        "Et ta récompense."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Veille et prie et, confiant,",
+        "Relève la tête,",
+        "Va, demande au Tout-Puissant",
+        "Une paix parfaite.",
+        "Avec lui pour appui,",
+        "Sûre est la victoire.",
+        "À lui soit la gloire !"
+      ]
+    }
+  ],
+  "revision": 1
+}

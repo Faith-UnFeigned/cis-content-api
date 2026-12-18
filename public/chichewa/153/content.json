@@ -1,0 +1,39 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Sindipemphera Mbuyanga",
+  "title_english": "Just For Today",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sindipemphera, Mbuyanga, Za mawazo;",
+        "Mndipulumutse m’tchimolo Lero lokha;",
+        "Mau ndisalankhulenso Oipawo;",
+        "Msungetu mlomo wangawu, Lero lino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dzagwira ntchito yanuyo, Ndzapemphanso;",
+        "Ndikhala wachifundoyo, Lero lokha;",
+        "Mundithandize, Mbuyanga, Kumvera ’Nu;",
+        "Kuti ndidzipereketu Pa leroli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngatitu moyo wangawo Utha ndithu;",
+        "M’malonjezano anuwo Ndikhalebe;",
+        "Sindipemphera, Mbuyanga, Za mawazo;",
+        "M’ndisunge m’manja mwanumo Pa leroli."
+      ]
+    }
+  ],
+  "revision": 1
+}

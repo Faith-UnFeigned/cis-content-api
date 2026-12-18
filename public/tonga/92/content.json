@@ -1,0 +1,54 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "U Ta Lubi Insabata",
+  "title_english": "Don't Forget The Sabbath",
+  "hymnal_references": "CS 250 AH 380 CH 653 SDAH 388",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U ta ilub Insabata yakwe Mwami, I la inda mazuba onse kubotesya;",
+        "I la tu letela ku lyokezya kubotu, I la salala a ku botu kwa kujulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bola, bola, bola, Insabata imbotu,",
+        "Bola, bola, bola, Insabata imbotu,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lomya Insabata, lumba Leza sunu, Mufutuli, u li nzila ya kufutuka;",
+        "Kuti twa mu cilila Mwami munyik&#213; eyi Ula kutu pa itinti lya kufutuka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bola, bola, bola, Insabata imbotu,",
+        "Bola, bola, bola, Insabata imbotu,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Buzuba bwa kukomana bulomene, tuimbile Jesu mwenzyinyina a bana;",
+        "Mufutuli uli lo menye cinicini, wa ka tu syomya, ku ka la mu myoyo yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bola, bola, bola, Insabata imbotu,",
+        "Bola, bola, bola, Insabata imbotu,"
+      ]
+    }
+  ]
+}

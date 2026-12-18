@@ -1,0 +1,42 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Twakugatha Ngai.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twakũgaatha Ngai, na Mwana na wendo,",
+        "Nĩatũkuĩrĩire, na agĩthiĩ igũrũ,",
+        "Haleluya! Twakũgatha, Haleluya! Amen",
+        "Haleluya! Twakũgaatha, tũraathime rĩu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twakũgaatha Ngai, Na Roho Mũtheru,",
+        "Nĩatũkũũrire Mwathani Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tũgaathe Jesũ, nĩatũkuĩrĩire,",
+        "Nĩatũkũũrire agĩtũhonokia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Twakũgatha Ngai, tondũ wa tha ciaku,",
+        "Tũhe Roho waku Ngoro-inĩ ciitũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

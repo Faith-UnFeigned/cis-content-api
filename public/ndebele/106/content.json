@@ -1,0 +1,56 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Yakhela Edwaleni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si bokwakh’ eDwaleni lethu, Lona laphakad’ uJesu;",
+        "Khona si yokuma kulona, Si ngaw’ ekulingweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokwakhela, (Si zokwakhel’ eDwaleni Lelo)",
+        "Sakh’ eDwaleni (Sakh’ e Dwalen’ eliqinileyo)",
+        "Sakh’ eDwalen’ eliqinileyo, uKrestu onamandla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kukhon’ abak’ es’ hlabathini: Ngabakhela emfuyweni.",
+        "Ba qaphel’ udumo lomhlaba Nokwakhela kokubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokwakhela, (Si zokwakhel’ eDwaleni Lelo)",
+        "Sakh’ eDwaleni (Sakh’ e Dwalen’ eliqinileyo)",
+        "Sakh’ eDwalen’ eliqinileyo, uKrestu onamandla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O! Dwala eliqinileyo, Masakhele phezu kwAkho.",
+        "Wena Themb’ elingapheliyo, Li Themba loSindiso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokwakhela, (Si zokwakhel’ eDwaleni Lelo)",
+        "Sakh’ eDwaleni (Sakh’ e Dwalen’ eliqinileyo)",
+        "Sakh’ eDwalen’ eliqinileyo, uKrestu onamandla."
+      ]
+    }
+  ],
+  "revision": 1
+}

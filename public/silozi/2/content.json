@@ -1,0 +1,56 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "A Binele Hape Ku 'Na",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A binele hape ku 'na, manzwi a bupilo;",
+        "Ni bone bunde bwa ona, manzwi a bupilo;",
+        "Manzwi a munati, ni lute swanelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Manzw'a mande a komosa, Manzwi a bupilo;",
+        "Manzw'a mande a komosa, Manzwi a bupilo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu, U fa ba ban'ata, Manzwi a bupilo;",
+        "Muezalibi, mamela, Manzwi a bupilo;",
+        "A faniwa feela, lu ye kwa halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Manzw'a mande a komosa, Manzwi a bupilo;",
+        "Manzw'a mande a komosa, Manzwi a bupilo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zibisa pizo ya Jesu, Manzwi a bupilo;",
+        "I fa swalelo ni kozo, Manzwi a bupilo;",
+        "Jesu mupulusi, kenisa kamita"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Manzw'a mande a komosa, Manzwi a bupilo;",
+        "Manzw'a mande a komosa, Manzwi a bupilo."
+      ]
+    }
+  ],
+  "revision": 1
+}

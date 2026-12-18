@@ -1,0 +1,66 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "E Swanetse Konyana",
+  "title_english": "Worthy, Worthy Is The Lamb",
+  "hymnal_references": "AH 145 CH 168",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E swanetše Konyana",
+        "E swanetše Konyana",
+        "E swanetše Konyana",
+        "E hlabilweng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumo haleluya!",
+        "Theto haleluya!",
+        "Tumo haleluya!",
+        "Go konyana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mphološi mmušo o tle!",
+        "Fetšiša mmus 'a sebe",
+        "Tliša boikhutšo bja",
+        "'Go, Konyana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumo haleluya!",
+        "Theto haleluya!",
+        "Tumo haleluya!",
+        "Go konyana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eke re ka motheetša!",
+        "Re rate re tumiše",
+        "Go filela Sione",
+        "Go konyana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumo haleluya!",
+        "Theto haleluya!",
+        "Tumo haleluya!",
+        "Go konyana"
+      ]
+    }
+  ]
+}

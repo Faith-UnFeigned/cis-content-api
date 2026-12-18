@@ -1,0 +1,35 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Supremo Criador",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Supremo Criador, do bem és manancial;",
+        "Com Tua graça e Teu amor livraste-me do mal:",
+        "Com Tua graça e Teu amor livraste-me do mal."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Feitura Tua sou; de Ti a vida vem;",
+        "O Teu maravilhoso amor me ampara e me sustém;",
+        "O Teu maravilhoso amor me ampara e me sustém."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Que sempre Teu poder impere, Ó Deus, aqui;",
+        "E faz-me sempre ser fiel me unindo, Ó Deus, a ti;",
+        "E faz-me sempre ser fiel me unindo, ó Deus, a Ti."
+      ]
+    }
+  ],
+  "revision": 1
+}

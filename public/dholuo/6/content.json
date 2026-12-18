@@ -1,0 +1,77 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Wuonwa, Wabironi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wuonwa, wabironi,",
+        "konyruok waongego",
+        "In e kar konyruokwa,",
+        "wasayoi;",
+        "Kwapogore kodi,",
+        "to waneno chandruok;",
+        "Wuonwa, mond` ihowa,",
+        "ka ma wantie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wuonwa wabironi,",
+        "wan to wanyap",
+        "Kik iwewa kendwa",
+        "Wuonwa, winjwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ritwa kuom wasikwa,",
+        "ritwa e chandruokwa",
+        "Warwa e masiche,",
+        "kwaluongoi.",
+        "Chunywa ochandore,",
+        "wadwaro tekoni",
+        "Wakwayoi chutho,",
+        "miwa teko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wuonwa wabironi,",
+        "wan to wanyap",
+        "Kik iwewa kendwa",
+        "Wuonwa, winjwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ng`wononi imiwa,",
+        "wabed magi chutho,",
+        "Chunywa mond` iriti,",
+        "ka wan e wuoth.",
+        "Telnwa, wakwayoi,",
+        "nyaka watiek wuodhwa",
+        "Nyaka wadonj polo",
+        "mar dak kodi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wuonwa wabironi,",
+        "wan to wanyap",
+        "Kik iwewa kendwa",
+        "Wuonwa, winjwa."
+      ]
+    }
+  ],
+  "revision": 2
+}

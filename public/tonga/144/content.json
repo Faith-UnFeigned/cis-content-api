@@ -1,0 +1,69 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Cilawo Ciinda Eci",
+  "title_english": "Higher Ground",
+  "hymnal_references": "CS 489 AH 317 CH 631 SDAH 625",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndayendesya mumalundu, Ndatanta mazuba onse,",
+        "Nda paila nendi enda, Leza ndikwele kujulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leza kondi bweza njime, Mulusyomyo, munyik &#212;eyo;",
+        "Cilawo ci inda eci, Leza ndikwele Kujulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nsiyandi ku kala mumo, Muli kupeng&#212;akuyowa;",
+        "Banji bala yanda muno, Ime ndayanda kujulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leza kondi bweza njime, Mulusyomyo, munyik &#212;eyo;",
+        "Cilawo ci inda eci, Leza ndikwele Kujulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyanda kuya kuli Leza, Satani na ndi katazya;",
+        "Mbokuli lu syomo lwangu, Lwamvwa lwimbo lwa ku julu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leza kondi bweza njime, Mulusyomyo, munyik &#212;eyo;",
+        "Cilawo ci inda eci, Leza ndikwele Kujulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndayanda kuya kujulu, Kubona bulemu oko;",
+        "Pesi njaku pailisya, Limwi nkasike kujulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leza kondi bweza njime, Mulusyomyo, munyik &#212;eyo;",
+        "Cilawo ci inda eci, Leza ndikwele Kujulu."
+      ]
+    }
+  ]
+}

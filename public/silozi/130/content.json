@@ -1,0 +1,59 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Kupuzo Ya Galilea",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Liiba ha (Liiba ha) nze li lila (nze li lila),",
+        "Li li ku be (Li li ku be) hande ku na (hande ku na),",
+        "Ni hupule (Ni hupule) Mulena'ka ( Mulena'ka),",
+        "Ni nahane (Ni nahane) kwa Galilea (kwa Galilea)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa Galilea, Kwa Galilea, ko Jesu na lata ten'",
+        "Kwa Galilea, Kwa Galilea, u to ni binela hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lipalisa (Lipalisa) ze buheha (ze buheha),",
+        "Linyunywani (Linyunywani) li boka ten' (li boka ten'),",
+        "Li tumisa ( li tumisa) za zazi le (za zazi le),",
+        "Litumbo za (litumbo za) kwa Galilea (kwa Galilea)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa Galilea, Kwa Galilea, ko Jesu na lata ten'",
+        "Kwa Galilea, Kwa Galilea, u to ni binela hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ni bala ( ha ni bala) za kwa ten' (za kwa ten'),",
+        "Ka za Jesu (ka za Jesu) fa liwate (fa liwate),",
+        "Na lakaza (na lakaza) nako ye nw'(nako ye nw')",
+        "Ku mulate- (ku mu late-) - lela kwa ten' (lela kwa ten')."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa Galilea, Kwa Galilea, ko Jesu na lata ten'",
+        "Kwa Galilea, Kwa Galilea, u to ni binela hape."
+      ]
+    }
+  ],
+  "revision": 1
+}

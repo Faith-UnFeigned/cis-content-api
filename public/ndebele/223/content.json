@@ -1,0 +1,83 @@
+{
+  "index": "223",
+  "number": 223,
+  "title": "Ngiyamuzwa Umsindisi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi yamuzwa uMsindisi Engibiza ngoMlandela;",
+        "Endlebeni ath’ amazwi Nsuku zonke, ungilandele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi zothath’ isiphambano uMsindisi ngi Mlandele;",
+        "Laph’ engiholela khona Ngi be naYe yonke indlela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Noma indlela imnyama Nezinyawo zi khathele,",
+        "Inhliziyo iyakhanya Nxa ngi Mlandela yonk’indlela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi zothath’ isiphambano uMsindisi ngi Mlandele;",
+        "Laph’ engiholela khona Ngi be naYe yonke indlela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "UJesu engendulele Izulu li yakhazimla,",
+        "Ngi nikwe amandl’ amanye Nxa ngi Mlandela yonk’ indlela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi zothath’ isiphambano uMsindisi ngi Mlandele;",
+        "Laph’ engiholela khona Ngi be naYe yonke indlela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngi hole esigodini U ngi phakele ukudla;",
+        "Nkosi, nginced’ ebubini Nxa ngi landela yonk’ indlela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi zothath’ isiphambano uMsindisi ngi Mlandele;",
+        "Laph’ engiholela khona Ngi be naYe yonke indlela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Z’u ngi thwale ngenhliziyo U nami owAkho umsa;",
+        "Z’u ngi gone ngezingalo Nxa ngi landela yonk’ indlela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi zothath’ isiphambano uMsindisi ngi Mlandele;",
+        "Laph’ engiholela khona Ngi be naYe yonke indlela."
+      ]
+    }
+  ],
+  "revision": 1
+}

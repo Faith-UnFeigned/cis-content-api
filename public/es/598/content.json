@@ -1,0 +1,59 @@
+{
+  "index": "598",
+  "number": 598,
+  "title": "Cristo, yo te seguiré",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cristo, yo te seguiré;",
+        "óigote llamándome;",
+        "vengo a ti con fe y amor,",
+        "y a tu mansión, Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yo te seguiré, yo te seguiré,",
+        "yo te seguiré, bendito Salvador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mis ojuelos no verán;",
+        "mis piecitos errarán;",
+        "débil me hallo en el vaivén;",
+        "mas tú eres mi sostén."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yo te seguiré, yo te seguiré,",
+        "yo te seguiré, bendito Salvador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cuando solo y triste estoy",
+        "siempre a ti, Jesús, yo voy;",
+        "y ¡qué gozo es para mí,",
+        "seguirte siempre a ti!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yo te seguiré, yo te seguiré,",
+        "yo te seguiré, bendito Salvador."
+      ]
+    }
+  ],
+  "revision": 1
+}

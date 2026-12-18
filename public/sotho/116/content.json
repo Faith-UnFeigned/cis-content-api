@@ -1,0 +1,48 @@
+{
+  "index": "116",
+  "number": 116,
+  "title": "Ha U Re Letho Ka Jesu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U tletse litakatso, ha u na tulo ea Jesu?",
+        "U ts’oeroe ke lefats’e, ha u na tulo ea Jesu.",
+        "Bona O eme monyako, O nts’a kokota joalo;",
+        "Utloa ha a u qeka, ha u na tulo ea Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U ntse U senya nako, ha u sebeletse Jesu?",
+        "U senya matla a Hae, ha u sebeletse Jesu.",
+        "Ha u loants’e sebe na, U leke ho sokolla;",
+        "U sa tlise le ea mong, ha u sebeletsse Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U batla tsa lefats’e, ha u na nako ea Jesu?",
+        "Mosebetsi o motle, ha u na nako ea Jesu.",
+        "Boiketlo le leruo, U batla mafeela-feela,",
+        "U loana ho ithabisa, ha u na nako ea Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Makhapetla ’lefeela, ha ho tholoa’a Jesu?",
+        "Ha u na letho liathleng, ha ho tholoan’a Jesu.",
+        "Ha u boloke letho, Ha fumane tefo;",
+        "Ha u na eona thabo, Ha u kopana le Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

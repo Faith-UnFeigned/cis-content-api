@@ -1,0 +1,56 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Elona Gama Lingcwele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Igama elithandwayo, Elona laziwa ndim,",
+        "Elanikwayo ngu-Yise ku-Nyana amthandayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lelona lingcwele (lingcwele), lelona lingcwele (lingcwele);",
+        "Laphuma ku-Yise lez’ emhlaben’ Leza nezithunywa,",
+        "Ngexa lobusuku (busuku),  Elogama lika-Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kum liza nentsikelelo, Ndize ndenze intsholo,",
+        "Ndivuma igama laKhe, Ndixel’ incasa yalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lelona lingcwele (lingcwele), lelona lingcwele (lingcwele);",
+        "Laphuma ku-Yise lez’ emhlaben’ Leza nezithunywa,",
+        "Ngexa lobusuku (busuku),  Elogama lika-Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nditsholoze nam ingoma, Kuba endikhulule,",
+        "Ndibonge ngonaphakade, Elo gama longame."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lelona lingcwele (lingcwele), lelona lingcwele (lingcwele);",
+        "Laphuma ku-Yise lez’ emhlaben’ Leza nezithunywa,",
+        "Ngexa lobusuku (busuku),  Elogama lika-Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

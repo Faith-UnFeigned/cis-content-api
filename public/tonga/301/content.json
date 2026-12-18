@@ -1,0 +1,49 @@
+{
+  "index": "301",
+  "number": 301,
+  "title": "Munyina Sumina",
+  "title_english": "O Brother Be Faithful",
+  "hymnal_references": "CH 173 AH 404 SDAH 602",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mukwesu syomeka Jesu &#212;laboola oyo ngotwalindilila,",
+        "Kufwamba tunjile munzi umweka, Kwiimba lwiimbo lwakuzunda",
+        "Mukwesu syomeka ku mufutuli Nkaambo nzi ncotasyomeki",
+        "Luyando lupati olutamani, wakafwa kutufula"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Munzi wa golide ulibambidwe Kuli baabo basyomeka,",
+        "Milyango ilindila kujalulwa Tunjile mukulyokezya,",
+        "Mukwesu syomeka tatukokkala mukupenga amukusa,",
+        "Musinze wakuusa lino wamana tunjile mukusalala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mukwesu syomeka Jesu ulaboola, Mwami Mulengi Singuzu",
+        "Izyuulu zyabangeli zyilanguwe, Amaluba akuzunda,",
+        "Mukwesu syomeka lino ulamvwa, Ijwi lya Mwami lilaamba,",
+        "Mulanda usyomeka watambulwa Mukukkomana kwa Mwami"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Myaka mibotu yakupona lyoonse, lyotondezya  kusyomeka",
+        "Kukkomana a musyini umweka kuyogusya imisozi",
+        "Mukwesu cisyomyo cili masimpe, Cilindilila bakasunkwa",
+        "Kulela antoomwe aba kazunda, A Jesu kutakamani."
+      ]
+    }
+  ]
+}

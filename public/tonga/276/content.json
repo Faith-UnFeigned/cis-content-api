@@ -1,0 +1,49 @@
+{
+  "index": "276",
+  "number": 276,
+  "title": "Wandiyandaula",
+  "title_english": "Seeking For Me",
+  "hymnal_references": "CS 75",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu Muvuni mu Betelehemu, Wakazyalilwa muciba kuya;",
+        "Alilumbwe izina lya Mwami, Wakafwida ime,",
+        "Wandiyandaula, Wandiyandaula,",
+        "Alilumbwe izina lya Mwami, Wakafwida ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu Muvuni a Kalivali, Wakabbadela kuula ndime;",
+        "Kuti ndi anguluke mucibi, Wakafwida ime",
+        "Wakafwida ime wakafwida ime,",
+        "Kuti ndiangulike mucibi, Wakafwida ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu Muvuni webo wakale, Wakandiyanda azibi zyangu;",
+        "Akundi tola mu munzi wako, Ulaita ime,",
+        "Ula ita ime, Ula ita ime,",
+        "Akundi tola mu munzi wako, Ula ita ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu Muvuni uya kubola, Mucisyomyo cakwe ulaboola;",
+        "Ndiya kumubona kaseluka, Ku bolela ime,",
+        "Kubolela ime, Kubolela ime",
+        "Ndiya kumubona kaseluka, Kubolela ime."
+      ]
+    }
+  ]
+}

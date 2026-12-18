@@ -1,0 +1,65 @@
+{
+  "index": "311",
+  "number": 311,
+  "title": "Nzila Ya Hae Ni Wena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U lata ku pilela Jesu U twekile?",
+        "U ta zamaya ni Yena mwa nzila?",
+        "Kapa U mu siyela mulwalo a nosi?",
+        "Lumela tato ya Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maata a Hae a ta ku fetula;",
+        "Mali A hae ku lukulula,",
+        "Lilato la Hae li ku bonise",
+        "Nzila mo swanezi ku zamaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na U ka mu siya kuli A ku kulule?",
+        "U lata kozo, u siya zote nji?",
+        "U lata ku puluswa mi u sike wa wa?",
+        "Lumela tato ya Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maata a Hae a ta ku fetula;",
+        "Mali A hae ku lukulula,",
+        "Lilato la Hae li ku bonise",
+        "Nzila mo swanezi ku zamaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U tokwa pumulo mwa mubuso Wa Hae nji?",
+        "Kana u ta paka niti ya Hae nji?",
+        "Kana u ka sebeza ka busepahali?",
+        "Lumela tato ya Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maata a Hae a ta ku fetula;",
+        "Mali A hae ku lukulula,",
+        "Lilato la Hae li ku bonise",
+        "Nzila mo swanezi ku zamaya."
+      ]
+    }
+  ],
+  "revision": 1
+}

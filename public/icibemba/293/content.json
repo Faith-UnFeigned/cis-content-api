@@ -1,0 +1,39 @@
+{
+  "index": "293",
+  "number": 293,
+  "title": "Kunta, Kunta",
+  "title_english": "Knocking, Knocking",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kunta, Kunia niw'ani-? Linda linda cawama,",
+        "Mulendo mweni ni Mfu-mu, Tatwatala tumumo--na",
+        "Wapapa umutima. Bushe teti wisule-?",
+        "Bushe teti wisule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kunta, Kunta ep'ali-, Linda. Linda cawama-,",
+        "Lelo cibi naciko-sa Nseku shakosha ici-bi",
+        "Mishimba naifula, Cibi cakakatila-.",
+        "Nacikano kwisuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kunta, Kunta ep'ali-, Linda, Linda cawama-,",
+        "Walashilwe ‘li pa mwi-nshi, Ku mutwe afwele myu--nga",
+        "Menso yalolekesha, Alepembela iwe-,",
+        "Bushe teti wisule."
+      ]
+    }
+  ],
+  "revision": 1
+}

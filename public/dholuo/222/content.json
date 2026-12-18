@@ -1,0 +1,62 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Paro Achiel Mamit",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Paro achiel mamit,",
+        "Osiko e chunya;",
+        "Ndalo sudo machiegini,",
+        "Ma nadonj e polo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Achiegini donjo thurwa;",
+        "Koro achiegni donjo,",
+        "Ndalo odong` matin."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E dala mar Wuora,",
+        "Nitie udi mang`eny;",
+        "Kom-duong` Nyasaye ni kanyono,",
+        "En kar bet Yesu Ruoth."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Achiegini donjo thurwa;",
+        "Koro achiegni donjo,",
+        "Ndalo odong` matin."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka tichna orumo,",
+        "Masira gi kuyo;",
+        "Nadonj e dala mar Wuora,",
+        "Nosidhna osimbo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Achiegini donjo thurwa;",
+        "Koro achiegni donjo,",
+        "Ndalo odong` matin."
+      ]
+    }
+  ],
+  "revision": 2
+}

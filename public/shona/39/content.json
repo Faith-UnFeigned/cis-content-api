@@ -1,0 +1,80 @@
+{
+  "index": "039",
+  "number": 39,
+  "title": "Dombo Rine Simba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rukariro urwo rwangu,",
+        "Rusimbire kuna Kristu,",
+        "Handidawiri nemunhu,",
+        "Asi muzita raJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinomira kuna Jesu,",
+        "Ndiye Dombo, nheyo yangu,",
+        "Zvimwe ndichanyura zvangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuti avigwa ngedima,",
+        "Tsitsi dzake ndogarira",
+        "Mumhepo huru yesimba,",
+        "Ruoko rwake ndobata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinomira kuna Jesu,",
+        "Ndiye Dombo, nheyo yangu,",
+        "Zvimwe ndichanyura zvangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chirangano chake icho,",
+        "Nechitsidzo cheropa’ro,",
+        "Zvinondipa rusimbiro,",
+        "Pakati pematambudzo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinomira kuna Jesu,",
+        "Ndiye Dombo, nheyo yangu,",
+        "Zvimwe ndichanyura zvangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Apo anenge ouya,",
+        "Netsuri ichazoridzwa,",
+        "Ndinoda kuti ndimire,",
+        "NaJesu parudyi rwake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinomira kuna Jesu,",
+        "Ndiye Dombo, nheyo yangu,",
+        "Zvimwe ndichanyura zvangu"
+      ]
+    }
+  ],
+  "revision": 1
+}

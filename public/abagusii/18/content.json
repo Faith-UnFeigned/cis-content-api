@@ -1,0 +1,65 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Omotoria Torae Ntwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Omotoria torae ntwe,",
+        "otorende kegima;",
+        "Toe 'ndagera engiya,",
+        "Tobe riicho riao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes' omuya, Yes' omuya,",
+        "Aye gwatogorire;",
+        "Yes' omuya, Yes' omuya,",
+        "Aye gwatogorire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Intwe naba' omosani,",
+        "Totang'ane enchera;",
+        "Torende riicho riao,",
+        "Torigie titosira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes' omuya, Yes' omuya,",
+        "Toigwe ogosaba;",
+        "Yes' omuya, Yes' omuya,",
+        "Toigwe ogosaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwarire eira twanche,",
+        "Natoba abasaria;",
+        "Nonyare gotwabera ntwe,",
+        "tosibie n'amanyinga;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes' omuya, Yes' omuya,",
+        "Natokoiranere;",
+        "Yes' omuya, Yes' omuya,",
+        "Natokoiranere."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,38 @@
+{
+  "index": "154",
+  "number": 154,
+  "title": "Lizazi La Pumulo Ni Tabo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lizazi la pumulo, 'zazi la ku taba,",
+        "Mulyani wa maswabi, le linde hahulu;",
+        "Ka lona ba lumeli ba ba mu lapela,",
+        "Ba bina 'U kenile,' ku Ndate wa mita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U likamba le linde, le li tokomezwi,",
+        "U simu ye nwisezwa, ka mezi a mande,",
+        "U siliba se sinde, sa ba ba nyolilwe,",
+        "Ki fo lu nangelela, naha ya sepiso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lizazi le linde-nde, 'zazi la lilato,",
+        "Zazi la ku hupula, za kwa litooma;",
+        "Lu fumana muhau; ka lizazi leo,",
+        "Lu sa bata pumulo mwa mandu a mande."
+      ]
+    }
+  ],
+  "revision": 1
+}

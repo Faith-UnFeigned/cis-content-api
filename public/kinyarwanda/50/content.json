@@ -1,0 +1,64 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Har'Igihugu Cyiza Cyane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Har'igihugu cyiza cyane,",
+        "Twasezeraniwe n'Imana;",
+        "Tugitegereze twizera,",
+        "Ko Dat'akitubonereza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aheza (aheza) mw'ijuru (mw'ijuru),",
+        "Tuzahurirayo bagenzi.",
+        "Aheza (aheza) mw'ijuru (mw'ijuru),",
+        "Tuzahurirayo bagenzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuzaririmbira mw'ijuru,",
+        "Indirimbo z'abanyahirwe.",
+        "Ntituzongera kubabara,",
+        "Tuzaba dushiz'agahinda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aheza (aheza) mw'ijuru (mw'ijuru),",
+        "Tuzahurirayo bagenzi.",
+        "Aheza (aheza) mw'ijuru (mw'ijuru),",
+        "Tuzahurirayo bagenzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tuzasingiza Data cyane,",
+        "Ku mbabazi yatugiriye,",
+        "No ku buntu bw'urukundo rwe,",
+        "N'umugisha yatwungukiye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aheza (aheza) mw'ijuru (mw'ijuru),",
+        "Tuzahurirayo bagenzi.",
+        "Aheza (aheza) mw'ijuru (mw'ijuru),",
+        "Tuzahurirayo bagenzi."
+      ]
+    }
+  ]
+}

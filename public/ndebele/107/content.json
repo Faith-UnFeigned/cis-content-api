@@ -1,0 +1,59 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Ngi Tshele Indaba ka Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi tshel’ indaba ka Yesu, Yilob’ enhliziyweni;",
+        "Ngi tshel’ indab’ eligugu Ehlamusa kamnandi.",
+        "Iculo lezingelozi  Mhlan’ ezalwa uJesu,",
+        "Dumo ngakweliPhezulu Nokuthul’ emhlabeni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi tshel’ indaba ka Jesu Yilob’ enhliziyweni;",
+        "Ngi tshel’ indaba eligugu Ehlamusa kamnandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wazil’ eyedwa ehlane Yish’ ubunzima bAkhe;",
+        "Elingwa ngezono zethu Wanqob’ ekugcineni.",
+        "Yisho umsebenzi wAkhe  Yish’ ubunzima bAkhe,",
+        "Wadelwa wezw’ ubuhlungu  Engenakhay’ empofu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi tshel’ indaba ka Jesu Yilob’ enhliziyweni;",
+        "Ngi tshel’ indaba eligugu Ehlamusa kamnandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yisho nges’ phambano sAkhe  Nomunyu wobuhlungu;",
+        "Yisho nangethuna lAkhe Yisho ngovuko lwAkhe.",
+        "Ngi thintwa yisis’ es’khulu Sicacile kakhulu,",
+        "Yi phinde kimi lendaba Yokungihlawulela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi tshel’ indaba ka Jesu Yilob’ enhliziyweni;",
+        "Ngi tshel’ indaba eligugu Ehlamusa kamnandi."
+      ]
+    }
+  ],
+  "revision": 1
+}

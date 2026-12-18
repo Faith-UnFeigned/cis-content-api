@@ -1,0 +1,68 @@
+{
+  "index": "259",
+  "number": 259,
+  "title": "Tichasangana Mhiri Kwe Rwizi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tichasangana parwizi, Uko kusina bopoto?",
+        "Kune kupenya narini, Nerufaro rwemweya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichazosangana, mhiriyo kweuru rwizi",
+        "Uko kusina dambudzo, Tosanganayo here?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tosangana pachitsuwa, Apo mhepo yazopera",
+        "Tosangana nerufaro, Pamahombekombeyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichazosangana, mhiriyo kweuru rwizi",
+        "Uko kusina dambudzo, Tosanganayo here?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tozosangana kumusha, Kwazara nekupenya",
+        "Kwakavakwa nematombo, Nezvinokosha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichazosangana, mhiriyo kweuru rwizi",
+        "Uko kusina dambudzo, Tosanganayo here?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tozosangana naTenzi, Apo achauya pano?",
+        "Tingazive rudo rwake, Nekuzogara naye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichazosangana, mhiriyo kweuru rwizi",
+        "Uko kusina dambudzo, Tosanganayo here?"
+      ]
+    }
+  ],
+  "revision": 1
+}

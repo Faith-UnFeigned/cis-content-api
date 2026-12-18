@@ -1,0 +1,39 @@
+{
+  "index": "282",
+  "number": 282,
+  "title": "Mingoli Zikwi Khumi",
+  "title_english": "Ten Thousand Harps",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha! Mingoli ndi maunso Alemekeza m’mwamba;",
+        "Yesu m’mwambamo akondwa; Alamula ponsepo;",
+        "Ali pa mpando uko; Yesu alamulira",
+        "Aliluya! Aliluya! Aliluya! Amen"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Krona wanu sabvulidwa, Mfumu yolemerera;",
+        "Cikondi canu cosatha, Kwa anthu onse;",
+        "Anthu anu okondwa Adzaona nkhopeyo",
+        "Aliluya! Aliluya! Aliluya! Amen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ambuye idzani msanga tsikulo tilisowa",
+        "Kudzamvetsera tsikulo, m’mwamba ndi dziko zatha’",
+        "Tidzaliza mingoli Ulemu kwa Mfumuyo.",
+        "Aliluya! Aliluya! Aliluya! Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

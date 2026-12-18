@@ -1,0 +1,68 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "U-ke Waya KuJesu Na?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U-ke waya kuJesu wahlanziswa? U gezil’ egazin’ leWundlu?",
+        "U yawuthemba umusa wAkhe na? U gezil’ egazin’ leWundlu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U mhlope... Njengeqhwa...?  U gezil’ egazin’ leWundlu?",
+        "Inhliziyo yakh’ imhlophe njengeqhwa? U gezil’ egazin’ leWundlu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U yahamb’ imihla yonke noJesu? U gezil’ egazin’ leWundlu?",
+        "U yaphumla njalo-njalo kuKrestu - U gezil’ egazin’ leWundlu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U mhlope... Njengeqhwa...?  U gezil’ egazin’ leWundlu?",
+        "Inhliziyo yakh’ imhlophe njengeqhwa? U gezil’ egazin’ leWundlu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nxa uMyen’ ebuya u yobamhlope? U gezil’ egazin’ leWundlu?",
+        "Nezindlu, kambe, u suzilindeke? U gezil’ egazin’ leWundlu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U mhlope... Njengeqhwa...?  U gezil’ egazin’ leWundlu?",
+        "Inhliziyo yakh’ imhlophe njengeqhwa? U gezil’ egazin’ leWundlu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lahla ingub’ eyoniwe yisono U gezw’ egazini leWundlu?",
+        "U khona uMthombo ogelezayo, Woza egazini leWundlu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U mhlope... Njengeqhwa...?  U gezil’ egazin’ leWundlu?",
+        "Inhliziyo yakh’ imhlophe njengeqhwa? U gezil’ egazin’ leWundlu"
+      ]
+    }
+  ],
+  "revision": 1
+}

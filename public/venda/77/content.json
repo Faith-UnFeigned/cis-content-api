@@ -1,0 +1,76 @@
+{
+  "index": "077",
+  "number": 77,
+  "title": "Mafhungo A tadulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mafungo a tadulu, a a ntakadzesa;",
+        "Na lufuno lwa hone, lune lwa ntakadzesa,",
+        "Luno lu na tshilidzi, luno lu na ngoho,",
+        "Ndi a fushea nne, u fhirisa zwothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mafhungo a tadulu, zwo naka u a pfa-vho,",
+        "Nga Yesu Mukololo, Ene ndi Mutshidzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mafhungo a tadulu, ndi a mangadzaho;",
+        "Lufuno lwa hone, lu fhirisa na dzindoro,",
+        "Zwo naka u tevhela, we a tshidza nne,",
+        "Ndi zwine nda di renda, nd i renda kufuno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mafhungo a tadulu, zwo naka u a pfa-vho,",
+        "Nga Yesu Mukololo, Ene ndi Mutshidzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thi fhidzi u imba, mafhungo a difhaho,",
+        "Naho a dovhololwa, a kha di do takadza,",
+        "Zwo naka ri sa shayi, mafhungo madifha,",
+        "Mafhungo a u tshidza, Manwalo Makhethwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mafhungo a tadulu, zwo naka u a pfa-vho,",
+        "Nga Yesu Mukololo, Ene ndi Mutshidzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mafhungo a difhaho, a a ntakadza,",
+        "Ndi pfa ndala khulu, ya mafhungo awe Yesu,",
+        "Na ngei makoleni, ndi do imba hone,",
+        "Mafhungo a lufuno, mafhungo a kale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mafhungo a tadulu, zwo naka u a pfa-vho,",
+        "Nga Yesu Mukololo, Ene ndi Mutshidzi."
+      ]
+    }
+  ],
+  "revision": 1
+}

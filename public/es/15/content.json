@@ -1,0 +1,65 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Loámoste, ¡oh Dios!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Loámoste, ¡oh Dios!,",
+        "con alegre canción,",
+        "porque en Cristo tu Hijo",
+        "nos diste perdón."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Aleluya! Te alabamos.",
+        "¡Cuán grande es tu amor!",
+        "¡Aleluya! Te adoramos,",
+        "bendito Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A ti, oh Señor,",
+        "que tu trono de luz",
+        "has dejado por darnos",
+        "perdón en la cruz,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Aleluya! Te alabamos.",
+        "¡Cuán grande es tu amor!",
+        "¡Aleluya! Te adoramos,",
+        "bendito Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Te damos loor,",
+        "santo Consolador,",
+        "que nos llenas de gozo",
+        "y santo valor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Aleluya! Te alabamos.",
+        "¡Cuán grande es tu amor!",
+        "¡Aleluya! Te adoramos,",
+        "bendito Señor."
+      ]
+    }
+  ],
+  "revision": 1
+}

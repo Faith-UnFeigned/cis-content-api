@@ -1,0 +1,64 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Yesu Akwita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu akwita akwita wewe, uje leo, uje leo,",
+        "Kwani kusita akwita wewe, unatanga upeo,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Msikie, msikie, Yesu akwita, ujitoe moyo sasa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Waliochoka na wapumzike, uje leo, uje leo,",
+        "Wenye mizigo wenye huzuni, wapate mapumziko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Msikie, msikie, Yesu akwita, ujitoe moyo sasa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anakungoja uliye yote, uje leo, uje leo,",
+        "Uliyekosa usijifiche, woshwe uvikwe nguo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Msikie, msikie, Yesu akwita, ujitoe moyo sasa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu asihi wakawiao, waje leo, waje leo,",
+        "Watafurahi waaminio, amka upesi njoo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Msikie, msikie, Yesu akwita, ujitoe moyo sasa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "A Botsalano, Boitumelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Botsalano, Boitumelo,",
+        "Mo mabogong a bosakhutleng;",
+        "A go masego, kagiso ya me,",
+        "Mo mabogong a bosakhutleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ikaege (go Jeso Morena)",
+        "O bolokege ka gotlhe",
+        "Ikaege (go Jeso Morena)",
+        "Mo mabogong a bosakhutleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Monate Go Tsama’a Loetong Lo,",
+        "Mo mabogong a bosakhutleng",
+        "Go lesedi jang tseleng ka metlha,",
+        "Mo mabogong a bosakhutleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ikaege (go Jeso Morena)",
+        "O bolokege ka gotlhe",
+        "Ikaege (go Jeso Morena)",
+        "Mo mabogong a bosakhutleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke Tla Tshaba Eng, Ke Boife Eng,",
+        "Mo mabogong a bosakhutleng?",
+        "Ke na le kagiso mo Moreneng,",
+        "Mo mabogong a busakhutleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ikaege (go Jeso Morena)",
+        "O bolokege ka gotlhe",
+        "Ikaege (go Jeso Morena)",
+        "Mo mabogong a bosakhutleng"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,56 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Wakunditemwaso",
+  "title_english": "He Loves Me Too",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chiuta wakupwerera tuyuni twa m'dera,",
+        "Usange wakututemwa wakunditemwaso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakutemwa, wakutemwa,",
+        "wakutemwa ine, Wakutemwa tunthu",
+        "tose wakunditemwaso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakutozga tumaluwa kuti tununkhire,",
+        "Wakututemweska nadi wakunditemwaso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakutemwa, wakutemwa,",
+        "wakutemwa ine, Wakutemwa tunthu",
+        "tose wakunditemwaso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chiuta wakalenga tuyuni na vya m'charu,",
+        "Ntha wawaluwenge ana wakutemwa wose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakutemwa, wakutemwa,",
+        "wakutemwa ine, Wakutemwa tunthu",
+        "tose wakunditemwaso."
+      ]
+    }
+  ]
+}

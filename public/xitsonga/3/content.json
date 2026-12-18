@@ -1,0 +1,64 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Hi Ta Vonana Hi Mahlo",
+  "title_english": "Face To Face With My Saviour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Ta Vonana Hi Mahlo, Na Yena Hosi Yesu;",
+        "N’ta Tsakela Ku N’wi Vona, Yesu La Ndzi Feleke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Vonana Hi Mahlo, Ndzhaku ka Tinyeleti, Eku Kwetsimeni Kakwe, Hi N’wi Vona Hi Mahlo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sweswi Ndzi Vona Hi Tsandze, Leri Ndzi Sirhelaka,",
+        "Ra Ta Siku Leronghasi, Ra Ku Kwetsima Kakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Vonana Hi Mahlo, Ndzhaku ka Tinyeleti, Eku Kwetsimeni Kakwe, Hi N’wi Vona Hi Mahlo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Ta Tsaka Ku N’wi Vona, Ku Ta Hela Maxangu,",
+        "Tindlela To Homboloka, Ti Ta Lulamisiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Vonana Hi Mahlo, Ndzhaku ka Tinyeleti, Eku Kwetsimeni Kakwe, Hi N’wi Vona Hi Mahlo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hi Ta Vonana Hi Mahlo, Na Yena Mukutsuri,",
+        "Hi Ta Vonana Hinkweru, Na Yena Muponisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Vonana Hi Mahlo, Ndzhaku ka Tinyeleti, Eku Kwetsimeni Kakwe, Hi N’wi Vona Hi Mahlo."
+      ]
+    }
+  ]
+}

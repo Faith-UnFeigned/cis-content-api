@@ -1,0 +1,48 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Robala Segong Go Jeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Robala Segong Go Jeso,",
+        "Mo go seng ope yo’ lelang;",
+        "Boikhutsong jwa tidimalo,",
+        "Jo bo sa sengweng ke mmaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Robalela Mo Go Jeso,",
+        "Kotselong e e monate",
+        "Go ikhutsa boitshepong,",
+        "Tsholofelong e sa khutleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Robala Kagisong Ya ’Gwe,",
+        "Yo’ tsogo ya ’Gwe ’leng sego",
+        "Ga go poifo, tatlhego",
+        "Mo nonofong ya Mmoloki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Robala Mme O Tla Tsoga,",
+        "Naka lo gelebetega;",
+        "Foo o phatlole bobipo",
+        "Mme o tsoge ka bosasweng."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,56 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Ni Siku Kuu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni siku kuu, siku ile, ya kumkiri Mwokozi,",
+        "Moyo umejaa tele, kunyamaza hauwezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siku kuu! Siku kuu! ya kuoshwa dhambi zangu kuu,",
+        "Hukesha na kuomba tu, ananiongoza miguu,",
+        "Siku kuu! siku kuu! ya kuoshwa dhambi zangu kuu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tumekwisha kupatana, mimi wake, yeye wangu,",
+        "Na sasa nitamwandama, nikiri neno la Mungu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siku kuu! Siku kuu! ya kuoshwa dhambi zangu kuu,",
+        "Hukesha na kuomba tu, ananiongoza miguu,",
+        "Siku kuu! siku kuu! ya kuoshwa dhambi zangu kuu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moyo tulia kwa Bwana, kiini cha raha yako,",
+        "Huna njia mbili tena, uwe naye uendako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siku kuu! Siku kuu! ya kuoshwa dhambi zangu kuu,",
+        "Hukesha na kuomba tu, ananiongoza miguu,",
+        "Siku kuu! siku kuu! ya kuoshwa dhambi zangu kuu."
+      ]
+    }
+  ],
+  "revision": 1
+}

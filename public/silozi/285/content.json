@@ -1,0 +1,68 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Ni Kwa Lulezwi Munyako",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munyako u kwaluluzwi, ki munyako o benya;",
+        "Ku benya kwa sifapano, ko ku tiswa ki Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
+        "Ku na, ku na, u kwalulezwi na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Munyako u kwalulezwi, ba ba bata puluso,",
+        "Baluwi ni bafusana, nib a mifuta-futa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
+        "Ku na, ku na, u kwalulezwi na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zamaya mwa hal'a lila, munyako u kwaluzwi;",
+        "Amuhela sifapano, u fumane mushukwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
+        "Ku na, ku na, u kwalulezwi na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwani mwa buse bwa nuka, lu lula sifapano;",
+        "Lu nge husi ya bulena, lu mu late hahulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
+        "Ku na, ku na, u kwalulezwi na."
+      ]
+    }
+  ],
+  "revision": 1
+}

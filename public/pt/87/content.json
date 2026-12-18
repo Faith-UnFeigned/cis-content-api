@@ -1,0 +1,48 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "O Meu Pastor é o Bom Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "0 meu Pastor é o bom Jesus,",
+        "Jamais me deixará.",
+        "Às águas calmas me conduz,",
+        "E me protegerá."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesus minh'alma quer nutrir,",
+        "Em pastos de amor;",
+        "E meu caminho dirigir,",
+        "Por onde quer que for."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Com Seu cajado e Seu bordão",
+        "Jesus me guardará;",
+        "E quando em vale de aflição,",
+        "Consolo me dará."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Com óleo puro vem me ungir;",
+        "Não mais terei temor.",
+        "E para sempre habitarei",
+        "Na casa do Senhor."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,39 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Yesu Araduhamagara!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yes'araduhamagara, Ashaka kudukiza,",
+        "Atubwiz'ijwi rye ati: Mukristo nkurikira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yes'araduhamagara, Ngo tuve mu by'iyi si,",
+        "Araduhamagar'ati: Mukristo nkunda cyane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iyo tumerewe neza, Cyangwa se tubabaye,",
+        "Araduhamagar'ati: Mukristo nkunda rwose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yes'araduhamagara, Mwami turakwitabye,",
+        "Duhe kukumvira, Tugukunde kuruta byose."
+      ]
+    }
+  ]
+}

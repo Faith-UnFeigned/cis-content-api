@@ -1,0 +1,40 @@
+{
+  "index": "047",
+  "number": 47,
+  "title": "Ni Heri Kifungo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni heri kifungo kinachotufunga,",
+        "Mioyo yetu kwa pendo pendo la Kikristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbele ya Baba tunatoa sala,",
+        "Hofu nia masumbufu yetu ni mamoja."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tunavishiriki matata na shida,",
+        "Na mara nyingi twatoa chozi la fanaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tunapoachana moyoni twalia,",
+        "Lakini tutakutana mwisho mbinguni."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Oh Dios, mi soberano Rey",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oh Dios, mi soberano Rey;",
+        "a ti daré loor;",
+        "tu nombre yo exaltaré,",
+        "santísimo Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tus obras evidencia son",
+        "de tu infinito amor,",
+        "y cantan con alegre voz",
+        "las glorias del Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aquel que busca salvación,",
+        "en Cristo la hallará;",
+        "y su ferviente petición",
+        "él pronto atenderá."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Eternamente durará",
+        "el reino del Señor.",
+        "Allí sus siervos gozarán",
+        "la plenitud de amor."
+      ]
+    }
+  ],
+  "revision": 1
+}

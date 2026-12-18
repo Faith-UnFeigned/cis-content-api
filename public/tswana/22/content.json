@@ -1,0 +1,64 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Morena Ke Utlwa Masego",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena Ke Utlwa Masego A O Ntse O A Nesa;",
+        "A kgorisa ba nyorilweng, A ke a nnele le nna,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E le nna, e le nna, A ke a nnele le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rara Yo O Pelonomi, Se Mphete Nna Moleofi;",
+        "Mme lefa O ka Wa mpheta Se fete le masego."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E le nna, e le nna, A ke a nnele le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Ke Ntse Ke Letse Sebeng? Mme Ke Go Hutsafatsa?",
+        "Ke ntse ke le wa lefatshe? Intshwarele mpoloka:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E le nna, e le nna, A ke a nnele le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Se Mphete Mo’a O Boitshepo, O Ka Bontsha Difofu;",
+        "Supa neo ya ga Jeso Bua kagiso go nna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E le nna, e le nna, A ke a nnele le nna"
+      ]
+    }
+  ],
+  "revision": 1
+}

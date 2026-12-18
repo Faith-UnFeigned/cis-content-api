@@ -1,0 +1,84 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "Musilisi Mupati",
+  "title_english": "The Great Physician",
+  "hymnal_references": "CS 94 AH 118 CH 530 SDAH 254",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musilisi ulafwafwi, Siluse Mwami Jesu,",
+        "Ula kanana mu moyo, Mumvwe jwi lyakwe Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lwiimbo lubotu lwakwe, Mu mulaka utafwi,",
+        "Lulayina bunene, Jesu &#212;lelekedwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zibi wazilekelela, Mumvwe jwi lyakwe Jesu,",
+        "Koya &#212;kumuna kujulu, Nsame musyin&#213; a Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lwiimbo lubotu lwakwe, Mu mulaka utafwi,",
+        "Lulayina bunene, Jesu &#212;lelekedwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Alumbwe mwana mbelele, Ndakondwa muli Jesu,",
+        "Ndali yanda elyo zina lya Mufutuli Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lwiimbo lubotu lwakwe, Mu mulaka utafwi,",
+        "Lulayina bunene, Jesu &#212;lelekedwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ligusya kuyowa &#212;bubi, Zina lya Mwami Jesu,",
+        "Moyo wangu ula yanda, Kumvwa zina lya Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lwiimbo lubotu lwakwe, Mu mulaka utafwi,",
+        "Lulayina bunene, Jesu &#212;lelekedwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Naya kuleta musyini, Wabuumi a bulemu,",
+        "Tukal &#212;ansi tukanane, Makan &#212;alufutuko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lwiimbo lubotu lwakwe, Mu mulaka utafwi,",
+        "Lulayina bunene, Jesu &#212;lelekedwe."
+      ]
+    }
+  ]
+}

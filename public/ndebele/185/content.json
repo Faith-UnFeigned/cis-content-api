@@ -1,0 +1,38 @@
+{
+  "index": "185",
+  "number": 185,
+  "title": "Ukuba Khona",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si yokhuluma ngekhaya, Nelizw’ elivundileyo,",
+        "Ilizwe lakhona lihle, Nokuhlala khona kuhle!",
+        "Si khuluma ngezindlela; Nangendong’ ezikhanyayo,",
+        "Li yamangalisa lona Kunjan’ ukuhlala khona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si yasho akuko sono, Nosizi nokuhlupheka;",
+        "Laph’ izilingo azikho, Kunjan’ ukuhlala khona!",
+        "Si yakhuluma ngothando, Nezingub’ ezambathwayo.",
+        "Ibandla loqobo lile, O kuhl’ ukuhlala khona!."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi lungile lapha mina; Ngize ngi ye ezulwini,",
+        "Masinyane ngi zokuzwa, Ubumnandi bakhona le.",
+        "Si zohamb’ emasimini, Ngobukhosi obukhulu,",
+        "Izingelosi za khona, Kanye noJesu ngokwAkhe."
+      ]
+    }
+  ],
+  "revision": 1
+}

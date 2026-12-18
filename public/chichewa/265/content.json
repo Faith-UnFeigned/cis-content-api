@@ -1,0 +1,49 @@
+{
+  "index": "265",
+  "number": 265,
+  "title": "Mtenderewo",
+  "title_english": "Peace, Perfect Peace",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mtenderewo, m’dziko la mdimali;",
+        "Mwazi wa Yesu unong’oneza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mtenderewo, m’ntchito zocuruka;",
+        "Ntchito ya Yesu ndiko kupuma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mtenderewo, m’bvuto lotizinga;",
+        "Mtendere uli mwa Yesu yekha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mtenderewo, anga ali m’tari",
+        "Yesu asunga ine ndi iwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mtenderewo, uli m’tsogolomo;",
+        "Tidziwa Yesu ali pa mpando."
+      ]
+    }
+  ],
+  "revision": 1
+}

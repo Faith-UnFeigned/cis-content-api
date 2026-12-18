@@ -1,0 +1,45 @@
+{
+  "index": "166",
+  "number": 166,
+  "title": "Ibbwe Lya Misela",
+  "title_english": "Rock Of Ages",
+  "hymnal_references": "CS 654 AH 237 CH 474 SDAH 300",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Bbwe ilya misela, Ndisise mulindiwe;",
+        "Imenda, abulowa, Akazwa muli ndiwe",
+        "Agusye zibi zyangu, Ndisambe nditube bu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Milimo yangu yoonse tikwe kundisalazya",
+        "Kuyandisisya kwangu, Niba misozi izwe",
+        "Takwe kumana zibi, Pele iwe O Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kunyina ncendaleta, Ndajata kuciingano;",
+        "Nsikwe cintu ndivumbe, Ndimubi kondigwasya,",
+        "Andiunke kumenda, Kondisanzya Muvuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lwendo lwangu ndamana, Zibi zyonse Ndakoma;",
+        "Elyo ndaya Kujulu, Cuuno cako ndabona,",
+        "O Bbwe ilya misela ndisise mulindiwe."
+      ]
+    }
+  ]
+}

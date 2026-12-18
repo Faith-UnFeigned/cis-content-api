@@ -1,0 +1,38 @@
+{
+  "index": "302",
+  "number": 302,
+  "title": "Ni Utwa Linzwi La Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni utwa linzwi la Jesu, li li 'to pumule;",
+        "Ha u katezi lobala fa sifuba sa ka',",
+        "Na taha ku Mupulusi ni nze ni katezi,",
+        "Na fumana pumulo ten', mi A ni tabisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni utwa linzwi la Jesu, li li, 'ni ta feela,",
+        "U iname unwe mezi, mezi a pilisa'.",
+        "Na taha ka mupulusi, ku to nwa kwa mezi,",
+        "Mi na to fezwa linyolwa, cwale ni ku Yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni utwile Jesu a li, 'ki 'seli la 'fasi;",
+        "Taha kwanu kwa liseli, 'seli la lifasi',",
+        "Na talimela ku Jesu Yena 'seli la ka,",
+        "Ni ta zamaya mwa 'seli ni feze lieto."
+      ]
+    }
+  ],
+  "revision": 1
+}

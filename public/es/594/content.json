@@ -1,0 +1,38 @@
+{
+  "index": "594",
+  "number": 594,
+  "title": "Señor, gracias por mi hogar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Horas alegres hay",
+        "en la niñez feliz,",
+        "mientras mamá vigila fiel.",
+        "Señor gracias, por mi hogar"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Horas inquietas hay",
+        "cuando hay que decidir:",
+        "sabios consejos recibir,",
+        "Señor, gracias por mi hogar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Horas serenas hay",
+        "para reflexionar,",
+        "y agradecidos hoy decir:",
+        "Señor, gracias por mi hogar."
+      ]
+    }
+  ],
+  "revision": 1
+}

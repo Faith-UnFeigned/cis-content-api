@@ -1,0 +1,42 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Wena Muvumbi Wanga",
+  "title_english": "My Maker And My King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wena Muvumbi Wanga, Swanga I Swaku;",
+        "Xihlovo Xa Ku Hanana, Xi Na Minkateko; Xihlovo Xa Ku Hanana, Xina Minkateko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Xivumbiwa Xaku, Wa Ndzi Hanyisa;",
+        "U Hanana Ku Tlurisa Ku Khensa Ka Mina;",
+        "U Hanana Ku Tlurisa Ku Khensa Ka Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hinkwaswo I Swa Wena, A Ndzi Na Nchumu;",
+        "Ndzi Na Ku Khensa Ntsena, I Nyiko Yintsongo;",
+        "Mbilu Ya Ku Khensa Ntsena, I Nyiko Yitsongo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hosi, Ndzi Pfuxelele Hi Nsovo Waku;",
+        "Masiku Hinkwawo, Ku Navela Hi Marito; Masiku Hinkwawo, Ku Navela Hi Marito."
+      ]
+    }
+  ]
+}

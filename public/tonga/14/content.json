@@ -1,0 +1,63 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Mvwa Mali Aloka",
+  "title_english": "Hear The Pennies Dropping",
+  "hymnal_references": "CS 573",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mvwa mali aloka",
+        "Komvwa mbwa loka",
+        "Onse ngokwa Jesu",
+        "Ula kwa tola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwele ngwele ngwele ngwele",
+        "Telela loka onse ngakwe Jesu",
+        "Uya kwa tola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngwele ngwele lyonse",
+        "Bonse a bana",
+        "Nzipengo zya Jesu",
+        "Bapa bana &#212;Kwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwele ngwele ngwele ngwele",
+        "Telela loka onse ngakwe Jesu",
+        "Uya kwa tola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngwele ngwele &#212;tupe",
+        "Milumbo yesu",
+        "Ku Mwana &#212;kwe Leza",
+        "Ula I yanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwele ngwele ngwele ngwele",
+        "Telela loka onse ngakwe Jesu",
+        "Uya kwa tola."
+      ]
+    }
+  ]
+}

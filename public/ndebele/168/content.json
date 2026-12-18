@@ -1,0 +1,48 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "UJehova, Ng’uMelusi Wami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "uJehova u ng’uMelusi wami",
+        "Emadlelweni’ amahle ngi yondliwa",
+        "U yangiholela ngasemanzini",
+        "Nomphefumulo wami u buyiswe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi holwa endleleni yokulunga",
+        "Nanxa ngi hambayo esigodini",
+        "A ngi yikwesab’ ithunzi lokufa",
+        "Ngokuba, Wena Jehova, u nami"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wena wendlala esam’ isithebe",
+        "Emehlweni azo zonke izitha",
+        "Ikhanda lami u ligcobisile",
+        "Yaze indebe yami yachichima"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Impel’ inhlanhla i yangilandela",
+        "Ngazoke zonke izinsuku zami",
+        "Ngi yakuhlal’ endlini ka Jehova",
+        "Kuze kube sekupheleni kwami"
+      ]
+    }
+  ],
+  "revision": 1
+}

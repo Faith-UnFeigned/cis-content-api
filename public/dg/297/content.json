@@ -1,0 +1,38 @@
+{
+  "index": "297",
+  "number": 297,
+  "title": "L'immense grâce...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "L'immense grâce de Jésus,",
+        "Sublime don de Dieu,",
+        "M'a retrouvé, pécheur perdu,",
+        "J'étais si malheureux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "C'est par sa grâce que mon cœur",
+        "Connaît enfin la paix;",
+        "Ô jour béni, quand le Seigneur",
+        "Paya tous mes forfaits."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Combien de pièges, de dangers,",
+        "Ralentissent mes pas,",
+        "Mais, dans sa grâce; il vient m'aider,",
+        "Il me prend dans ses bras."
+      ]
+    }
+  ],
+  "revision": 1
+}

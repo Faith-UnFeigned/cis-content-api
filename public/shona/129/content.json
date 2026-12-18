@@ -1,0 +1,50 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Jesu Huya Utikomborere",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu imi mati \"Pakaungana, Wawiri, watatu, munozowapo\"",
+        "Tinomudaira, Tomunamata; Jesu uyai muzotikomborera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu u-ya uzo tikombo-rere Je-su kombo-rera, Ugare petyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Je-su makasangana nesu kare Asi iwa ne-su nekumagumo",
+        "Uya Muponesi, mutipe tsitsi; Tenzi tigashire; tino namata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu u-ya uzo tikombo-rere Je-su kombo-rera, Ugare petyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ita mazwi edu amuimbire Inzwa zvikumbiro zvedu kunemwi;",
+        "Simbisa rudairo rwedu kunemwi, Chenesai rudo nzira ijeke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu u-ya uzo tikombo-rere Je-su kombo-rera, Ugare petyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

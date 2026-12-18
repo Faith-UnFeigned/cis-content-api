@@ -1,0 +1,48 @@
+{
+  "index": "161",
+  "number": 161,
+  "title": "Ndina M'bwezi Muweme",
+  "title_english": "My Lord And I",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndina m'bwezi muweme wakunditemweska,",
+        "Wakunditemwa nkhanira kwambula kudonda,",
+        "Nane nkhufwasa mwa lyo wawenge pafupi,",
+        "Tikukhalira pamo Fumu yane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyengo zinji nkhuvuka lyo wakumanya,",
+        "Nkhuyegamira pa lyo nkhukhumba wovwiri,",
+        "Wakurongozga m'ungweru pakwenda pa charu,",
+        "Tikwendera lumoza Fumu yane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhum'phalira masuzgo na para nakondwa,",
+        "Nkhuphala vya kund'kondweska na vya kun'kwiyiska,",
+        "Wakundipa chakuchita na kuchita kwake,",
+        "Tikuyowoyeskana Fumu Yane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wakumanya nkhukhumba kupindula yunji,",
+        "Ntheura nkhukayowoya za chitemwa chake,",
+        "Na kukapharazga mazgu na vya nyitwa yake",
+        "Tikutewete pamo Fumu yane."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "I Nkarhi Wo Khongela",
+  "title_english": "Tis The Blessed Hour Of Prayer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I Nkarhi Wo Khongela, Ha Titsongahata, Hi Tshinela Ka Yesu, Muferi Werhu;",
+        "Hi Ku Pfumela Yesu, Hi Ta Hlayiseka, U Tlhavula Wo Tsana, Ka Yesu I Ntsako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkarhi Wo Khongela, Wu Tele Nkateko;",
+        "Wu Tlhavula Wo Tsana, Wu N’wi Nyika Ku Tsaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I Nkarhi Wo Khongela, Yesu U Kusuhi, Ku Yingisa Vana Vakwe Hi Rirhandzu;",
+        "Swivilelo, Swirilo Wa Swi Amukela,",
+        "U Tlhavula Wo Tsana, U Hi Nyika Ntsako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkarhi Wo Khongela, Wu Tele Nkateko;",
+        "Wu Tlhavula Wo Tsana, Wu N’wi Nyika Ku Tsaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I Nkarhi Wo Khongela, Miringweni Yerhu, N’wi Byele Maxangu, Minkarhalo Yaku;",
+        "U Na Mbilu Ya Nsovo, U Ta Ku Wisisa,",
+        "U Tlhavula Wo Tsana, A N’wi Nyika Ntsako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkarhi Wo Khongela, Wu Tele Nkateko;",
+        "Wu Tlhavula Wo Tsana, Wu N’wi Nyika Ku Tsaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hi Nkarhi Wo Khongela, Hi Tshemba Ka Yesu, U Ta Hi Katekisa, No Hi Wisa Mbilu;",
+        "Loko Hi Tshemba Yesu, Hi Ta Tiyisiwa,",
+        "U Tlhavula Wo Tsana, U N’wi Nyika Ntsako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkarhi Wo Khongela, Wu Tele Nkateko;",
+        "Wu Tlhavula Wo Tsana, Wu N’wi Nyika Ku Tsaka."
+      ]
+    }
+  ]
+}

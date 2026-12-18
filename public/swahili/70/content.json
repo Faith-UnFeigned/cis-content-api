@@ -1,0 +1,76 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "Wapenzi wa Bwana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wapenzi wa Bwana, ije raha yenu,",
+        "Imbeni nyimbo za raha, imbeni nyimbo za raha,",
+        "Za ibada yenu, za ibada yenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twenenda Zayuni, mji mzuri Zayuni,",
+        "Twenenda juu Zayuni,",
+        "Ni maskani ya Mungu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wasiimbe wao wasioamini,",
+        "Watoto wa Mungu ndio, watoto wa Mungu ndio,",
+        "Waimbao chini, waimbao chini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twenenda Zayuni, mji mzuri Zayuni,",
+        "Twenenda juu Zayuni,",
+        "Ni maskani ya Mungu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twaona rohoni, baraka za Mungu,",
+        "Tusijafika mbinguni, tusijafika mbinguni,",
+        "Kwenye utukufu, kwenye utukufu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twenenda Zayuni, mji mzuri Zayuni,",
+        "Twenenda juu Zayuni,",
+        "Ni maskani ya Mungu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tutakapomwona, masumbuko basi,",
+        "Huwa maji ya uzima, huwa maji ya uzima.",
+        "Furaha halisi, furaha halisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twenenda Zayuni, mji mzuri Zayuni,",
+        "Twenenda juu Zayuni,",
+        "Ni maskani ya Mungu."
+      ]
+    }
+  ],
+  "revision": 1
+}

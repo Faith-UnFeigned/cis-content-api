@@ -1,0 +1,39 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Sunu Lyalo",
+  "title_english": "Just For Today",
+  "hymnal_references": "CS 563 AH 270 CH 604",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tali mapenzi aciza nce paila,",
+        "Kondigusya zibi zyonse, sunu pele,",
+        "Ndisale majwi akwaamba, Ziindi zyonse,",
+        "Sunu lyalo ndi jale mulomo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiya kukubelekela akukomba,",
+        "Kube luse mumilimo, Sunu pele;",
+        "Ndi cite luyando lwako, Nditelele,",
+        "Sunu lyalo ndizumine, Ndibe wako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nakuti O buumi bwangu, Bulamana,",
+        "Muzisyomyo zyako zyonse, Ndijanike,",
+        "Tali mapenzi a ciza, Nce paila;",
+        "Sunu lyalo ndisololela, O Mwami."
+      ]
+    }
+  ]
+}

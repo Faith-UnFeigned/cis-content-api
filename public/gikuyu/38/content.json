@@ -1,0 +1,64 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Nguinira Wendo Wake (NZK 31)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩarĩri (niarĩri) re maithori,",
+        "Na ndirĩ (na ndirĩ) ndĩrarĩra;",
+        "O na kuo (o na kuo)gũthaithana,",
+        "Nĩathaithanagĩra."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngũinĩra wendo wake;",
+        "Ngũkumia wendo wake.",
+        "Akuire nyone muoyo,",
+        "Ngũinĩra wendo wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Igũrũ (iguru) na thĩ hihi!",
+        "Mwamenya (mwamenya) mehia makwa?",
+        "Mooru ma (mooru ma), Nowe Jesũ,",
+        "Nĩathambĩtie mothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngũinĩra wendo wake;",
+        "Ngũkumia wendo wake.",
+        "Akuire nyone muoyo,",
+        "Ngũinĩra wendo wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndirĩ nda (ndirĩ nda) gwĩka wega, nawe no (nawe no) ũnyendete,",
+        "Njoya na (njoya na) ũndũngorie,",
+        "ũndeithie ngwendage."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngũinĩra wendo wake;",
+        "Ngũkumia wendo wake.",
+        "Akuire nyone muoyo,",
+        "Ngũinĩra wendo wake."
+      ]
+    }
+  ],
+  "revision": 1
+}

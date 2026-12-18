@@ -1,0 +1,44 @@
+{
+  "index": "175",
+  "number": 175,
+  "title": "Ved a Cristo, que se acerca",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ved a Cristo, que se acerca",
+        "con gloriosa majestad.",
+        "Los que aguardan su regreso",
+        "dicen: \"Este es nuestro Dios,",
+        "lo hemos esperado siempre,",
+        "él es quien nos salvará\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Los que duermen en el polvo",
+        "se levantan por doquier.",
+        "Los poderes del maligno",
+        "no los pueden retener.",
+        "Pecadores descuidados,",
+        "¿qué destino encontrarán?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Y entonces los salvados",
+        "entrarán en la mansión.",
+        "Jesucristo los recibe",
+        "y les da coronación:",
+        "\"Bien, buen siervo; fiel serviste;",
+        "entra al gozo del Señor\"."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Ngoatha Bohobe Ba Bophelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngoathele bohobe ba bophelo.",
+        "Morena joaloka ha U ngoatha,",
+        "Mahobe pel’a leoatle. Ka buka",
+        "Ea ’nete, Kea U batla Khosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tiisa ’nete e senotsoeng,",
+        "Joaloka ha u entse Galilea.",
+        "Ha ho kheloho mehala e oele.",
+        "Ke U neha tsohle tsa ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mantsoe a Hau ke moea le",
+        "Bophelo. Ke akofela kutlo.",
+        "Kea ts’erema ke Uena thuso’a ka,",
+        "Ho mamela ntsoe la Hau ho nea hlolo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Vuwa Muya Wanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vuwa khuthalela Yesu, shuma iya phanda;",
+        "Vha ralo-vho makoleni, khuthalela khare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ili ipfi ndi la Yesu, li vhidzelelaho;",
+        "Ndi a nea malamba, kha vho khuthalaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi vhanzhi vhare dzithanzi, Vha U tanzilela;",
+        "Litsha dzindila dza fhano, Lilala tadulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ri do dzheniswa nga Yesu, Wa dzothe dzitshakha;",
+        "Ri do vhea phanda hawe, malamba ashu-vho"
+      ]
+    }
+  ],
+  "revision": 1
+}

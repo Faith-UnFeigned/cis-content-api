@@ -1,0 +1,48 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Xikwembu Muhlayisi",
+  "title_english": "O God, Our Help",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xikwembu U Muhlayisi, Ntshembho Lowo Tiya; U Khokholo Ra masiku,",
+        "U Kaya Ra Hina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ehansi Ka Xiluvelo, Hi Hlayisekile;",
+        "Hi Voko Ra Wena Ntsena, Wa Hi Sirhelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntumbuluxo Wa Misava, Na To Tintshava;",
+        "U Swi Endlile Hi Rito, Wa Hi Sirhelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gidi Ra Malembe Kaku, Ya Fana na Siku;",
+        "Ya Komile Bya Vurhongo, Ni Vusiku Byin’we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Xikwembu U Muhlayisi Ntshembho Lowo Tiya;",
+        "Ku Kondza Hi Ya Fika Kaya, Yesu Hi Letele."
+      ]
+    }
+  ]
+}

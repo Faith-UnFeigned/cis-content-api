@@ -1,0 +1,59 @@
+{
+  "index": "239",
+  "number": 239,
+  "title": "Exulta, Meu Coração",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Exulta, meu coração,",
+        "No dom que do Céu desceu,",
+        "Pois Deus nos deu a salvação",
+        "Por Cristo que morreu!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantai! Cantai!",
+        "A Cristo louvores dai!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Do coro angelical,",
+        "Por terra e pelo Céu,",
+        "Soou um hino divinal,",
+        "De Cristo que venceu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantai! Cantai!",
+        "A Cristo louvores dai!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Exulta, meu coração!",
+        "Vencido está o mal.",
+        "Eis, rompe o dia da salvação,",
+        "E a paz é eternal."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantai! Cantai!",
+        "A Cristo louvores dai!"
+      ]
+    }
+  ],
+  "revision": 1
+}

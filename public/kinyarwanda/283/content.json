@@ -1,0 +1,35 @@
+{
+  "index": "283",
+  "number": 283,
+  "title": "Dutegerej'Igitondo Cyiza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dutegerej'igitondo cyiza, Tuzabon'abacu twabuze,",
+        "Nibwo bazakanguka, Tuban'iteka ryose,",
+        "Ntabwo tuzongera gutandukana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ubw'impanda izaba ivuze, Ibituro bizakingurwa,",
+        "Abera babivemo, Ntibazongera gupfa,",
+        "Abera bazahabw'indi mibiri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Igitondo kiri hafi cyane,",
+        "Bagenzi mwe bugiye gucya,",
+        "Umucyo w'itangaza, Uturasire twese,",
+        "N'umunsi w'ihumure kuri twese."
+      ]
+    }
+  ]
+}

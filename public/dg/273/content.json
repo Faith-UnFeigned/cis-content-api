@@ -1,0 +1,44 @@
+{
+  "index": "273",
+  "number": 273,
+  "title": "Je vivais sans foi...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Je vivais sans foi, sans Dieu,",
+        "Quand Jésus m’ouvrit les cieux;",
+        "Son amour était plus fort",
+        "Que les chaînes de la mort;",
+        "En Jésus glorifié",
+        "Par la foi je revivrai."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Son incomparable amour",
+        "Est le plus puissant secours;",
+        "Plus profond que l’océan,",
+        "Sans égal dans son élan;",
+        "C’est pour moi qu’il est venu",
+        "Et je ne le quitte plus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh! combien je suis heureux",
+        "Quand je marche avec mon Dieu;",
+        "Si je me confie en lui,",
+        "Il dissipe mes soucis;",
+        "Car Jésus m’a tout donné :",
+        "Le bonheur, la liberté."
+      ]
+    }
+  ],
+  "revision": 1
+}

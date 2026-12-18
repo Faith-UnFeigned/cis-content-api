@@ -1,0 +1,65 @@
+{
+  "index": "606",
+  "number": 606,
+  "title": "Llama Jesús, el Buen Pastor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Llama Jesús, el Buen Pastor,",
+        "a los corderos con amor.",
+        "Tantas ovejas lejos van,",
+        "de su redil vagando están."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Búscalos, llámalos,",
+        "los niñitos trae al Salvador.",
+        "Búscalos, llámalos,",
+        "los niñitos trae a Cristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "¿Quién al Pastor ayudará",
+        "y a los corderos buscará?",
+        "¿Quién al redil los traerá,",
+        "do protegidos los tendrá?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Búscalos, llámalos,",
+        "los niñitos trae al Salvador.",
+        "Búscalos, llámalos,",
+        "los niñitos trae a Cristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Por el desierto lejos van,",
+        "y en el frío errando están.",
+        "Pues, el Señor te dice a ti:",
+        "\"Mis corderitos trae a mí\"."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Búscalos, llámalos,",
+        "los niñitos trae al Salvador.",
+        "Búscalos, llámalos,",
+        "los niñitos trae a Cristo."
+      ]
+    }
+  ],
+  "revision": 1
+}

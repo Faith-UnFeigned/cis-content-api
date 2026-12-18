@@ -1,0 +1,93 @@
+{
+  "index": "238",
+  "number": 238,
+  "title": "Bugi' Engoma",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bugi'engoma twora n'echinguru,",
+        "Yeso nache naende;",
+        "'Bagendi goka, tera mochenge,",
+        "Yeso nache naende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkoiran'are, Nkoiran'are'",
+        "Yeso nache naende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chisororo chiarw' as'ebitunwa,",
+        "Yeso nache naende;",
+        "Ngoch'ar'ere n'obonen' obonge,",
+        "Yeso nache naende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkoiran'are, Nkoiran'are'",
+        "Yeso nache naende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndirandigwe n'emerindo nyancha,",
+        "Yeso nache naende;",
+        "Rirandigw' as' abanto bonsi pi,",
+        "Yeso nache naende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkoiran'are, Nkoiran'are'",
+        "Yeso nache naende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chiburuburu chiatworokirie,",
+        "Yeso nache naende;",
+        "Mechando yabeire 'nsinyo chionsi,",
+        "Yeso nache naende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkoiran'are, Nkoiran'are'",
+        "Yeso nache naende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "'Bisaku bionsi biabeanire,",
+        "Yeso nache naende;",
+        "Rora chisemi chiamentekire,",
+        "Yeso nache naende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkoiran'are, Nkoiran'are'",
+        "Yeso nache naende."
+      ]
+    }
+  ],
+  "revision": 2
+}

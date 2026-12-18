@@ -1,0 +1,59 @@
+{
+  "index": "203",
+  "number": 203,
+  "title": "Mooko-ini Ma Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mooko-inĩ ma Jesũ, hakuhĩ nawe We,",
+        "Nĩ ho ngwenda gũikaraga, ngoro ĩhuurũkage.",
+        "Araika igũrũ, matitigaga kũina,",
+        "Tondũ nĩmaikaraga, hamwe na Mwathani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mooko-inĩ ma Jesũ, hakuhĩ nake we,",
+        "Nĩho ngwenda gũikaraga, Ngoro ĩhuurũkage."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mooko-inĩ ma Jesũ, gũtirĩ mogwati,",
+        "Ma kũndigithania nake, Kana gũthĩĩnagia,",
+        "Gũkaya, na kũrĩra, kana gũthaanganagia,",
+        "Gũtirĩ ingĩĩtigĩra, ndĩ hamwe na Jesũ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mooko-inĩ ma Jesũ, hakuhĩ nake we,",
+        "Nĩho ngwenda gũikaraga, Ngoro ĩhuurũkage."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tũikare mooko-inĩ, ma Mwathani Jesũ,",
+        "Nĩguo atũhe hinya, tũtooragie Shaitani,",
+        "Mũthenya na ũtukũ, tũtũũre hamwe nake,",
+        "O nginya tũkamuona, kwa Ngai igũrũ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mooko-inĩ ma Jesũ, hakuhĩ nake we,",
+        "Nĩho ngwenda gũikaraga, Ngoro ĩhuurũkage."
+      ]
+    }
+  ],
+  "revision": 1
+}

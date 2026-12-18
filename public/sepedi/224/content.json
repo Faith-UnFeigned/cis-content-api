@@ -1,0 +1,66 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Tshubang Mabone",
+  "title_english": "Let The Lower Lights Be Burning",
+  "hymnal_references": "CH 628",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Phadima mogau wa Tate",
+        "Ntlong ya 'Gwe ya lesedi",
+        "Mme rena o re laela",
+        "Go gaša 'sedi bathong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgantšhang mabone'a lena",
+        "A ye kgole mo bathong",
+        "Ba ba lelerang leswiswing",
+        "Ba tle ba bolokege"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Swiswi la sebe le gona",
+        "Go tšutliša maphotho",
+        "Ba letilego ka tshepo",
+        "Lesedi mo go lona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgantšhang mabone'a lena",
+        "A ye kgole mo bathong",
+        "Ba ba lelerang leswiswing",
+        "Ba tle ba bolokege"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tšhuba leone ngwanešo",
+        "Emongwe o sefefong",
+        "O leka go phopholetša",
+        "Leswiswing wa timela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgantšhang mabone'a lena",
+        "A ye kgole mo bathong",
+        "Ba ba lelerang leswiswing",
+        "Ba tle ba bolokege"
+      ]
+    }
+  ]
+}

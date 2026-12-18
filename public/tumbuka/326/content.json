@@ -1,0 +1,59 @@
+{
+  "index": "326",
+  "number": 326,
+  "title": "Mpingo Wa Tawakhristu",
+  "title_english": "We're A Little Christian Band",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpingo wa tawakhristu",
+        "'mwe tikukondwa mwa Fumu,",
+        "Tikuruta kuchanya",
+        "'mwe tikukondwa mwa Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muponoski mtirongozgenge makora,",
+        "Pakuruta uko kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tikuyenda makora",
+        "'mwe tikukondwa mwa Fumu,",
+        "Tikuthereska mwani",
+        "'mwe tikukondwa mwa Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muponoski mtirongozgenge makora,",
+        "Pakuruta uko kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sono sono tam'njira",
+        "'mwe tikukondwa mwa Fumu,",
+        "Tamukuwala mphumphu",
+        "'mwe tikukondwa mwa Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muponoski mtirongozgenge makora,",
+        "Pakuruta uko kuchanya."
+      ]
+    }
+  ]
+}

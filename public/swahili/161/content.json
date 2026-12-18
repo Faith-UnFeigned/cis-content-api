@@ -1,0 +1,78 @@
+{
+  "index": "161",
+  "number": 161,
+  "title": "Piga Panda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Piga panda na ya makelele, Yesu yuaja tena,",
+        "Ipaze sauti imba sana, Yesu yuaja tena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anakuja, anakuja, Yesu yuaja tena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Itoe mwangwi sana vilima, Yesu yuaja tena,",
+        "Yuaja kwa utukufu mwingi, Yesu yuaja tena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anakuja, anakuja, Yesu yuaja tena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Itangazwe mahali po pote, Yesu yuaja tena.",
+        "Mwokozi aliyetufilia, Yesu yuaja tena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anakuja, anakuja, Yesu yuaja tena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kuona machafuko twajua, Yesu yuaja tena,",
+        "Mataifa yakasiriana, Yesu yuaja tena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anakuja, anakuja, Yesu yuaja tena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Maradhi hofu hutuhubiri, Yesu yuaja tena.",
+        "Taabu, njaa hutulilia, Yesu yuaja tena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anakuja, anakuja, Yesu yuaja tena."
+      ]
+    }
+  ],
+  "revision": 1
+}

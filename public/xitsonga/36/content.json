@@ -1,0 +1,33 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Ndzi Langute Wena",
+  "title_english": "My Faith Looks Up To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Langute Wena, Nyimpfana Ya Xikwembu",
+        "Muponisi, Yingisa Xirilo Ndzi Hlantswi Swidyoho,",
+        "Ndzi Basise, Ku Sukela Sweswi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tintswalo Ta Wena, A Ti Ndzi Tiyise, Ndza Ku Rhandza, Hikuva U Ndzi Fele,",
+        "Rirhandzu Ranga, Ri Nga Heli, Ri Kula Ri Andza"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndlela Ya Munyama, Ni Ku Saseka, Ndzi Fambise, Susa Wo Munyama,",
+        "Sula Mihloti, Ndza Lahleka U Nga Ndzi Tshiki"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Ndinqaba Kwingalo ZikaYesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwingalo zikaYesu Ndizimela khona,",
+        "Ndambesw’ uthando lwaKhe, Ndiphumle kamnandi.",
+        "Yiv’ izwe lengelosi, Yiv’ ingom’ emnandi,",
+        "Phakathi kobukhosi, Phesheya kolwandle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwingalo zikaYesu, Ndizimela khona,",
+        "Ndambesw’ uthando lwaKhe, Ndiphumle kamnandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwingalo zikaYesu, Ndilahl’ amaxhala;",
+        "Ndisind’ ezilingweni Nakwisono sonke.",
+        "Ndibaleke usizi, Ndishiy’ uloyiko,",
+        "Zimbalwa izilingo Nenyembezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwingalo zikaYesu, Ndizimela khona,",
+        "Ndambesw’ uthando lwaKhe, Ndiphumle kamnandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu wokuphephela, Yesu wandifela,",
+        "KwiLiwa laphakade, Ndoma ndingasuki;",
+        "Ndoma ndinyamezele Kudlul’ ubusuku,",
+        "Kude kuvel’ intsasa Kolo lwandle luhle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwingalo zikaYesu, Ndizimela khona,",
+        "Ndambesw’ uthando lwaKhe, Ndiphumle kamnandi."
+      ]
+    }
+  ],
+  "revision": 1
+}

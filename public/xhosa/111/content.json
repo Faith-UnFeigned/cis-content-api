@@ -1,0 +1,83 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Noko Amnye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Akukho sihlobo njengo-Yesu, Nasinye! Nasinye!",
+        "Engekho onokusiphilisa, AkaKho noyedwa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yen’ uzaz’ zonk’ inzima zethu. Wokhokela ’de kuphele.",
+        "Akukho sihlobo njengo-Yesu, Nasinye! Nasinye!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akukh’ onje ngaYe ngobungcwele, AkaKho noyedwa!",
+        "Engekho nonje ukululama, AkaKho noyedwa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yen’ uzaz’ zonk’ inzima zethu. Wokhokela ’de kuphele.",
+        "Akukho sihlobo njengo-Yesu, Nasinye! Nasinye!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Akukho yure akude nathi, Ayikho neyodwa!",
+        "Akukho busuk’ akude nathi, Abukho banunye!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yen’ uzaz’ zonk’ inzima zethu. Wokhokela ’de kuphele.",
+        "Akukho sihlobo njengo-Yesu, Nasinye! Nasinye!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wakha washiya ingcwele nini? Ayikho neyodwa!",
+        "Kwa nomoni owakha wamala? AkaKho noyedwa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yen’ uzaz’ zonk’ inzima zethu. Wokhokela ’de kuphele.",
+        "Akukho sihlobo njengo-Yesu, Nasinye! Nasinye!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Sakhe saKho isipho esinje? Asikho nasinye!",
+        "Wosivimba indaw’ ezulwini? Nakanye! Nakanye!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yen’ uzaz’ zonk’ inzima zethu. Wokhokela ’de kuphele.",
+        "Akukho sihlobo njengo-Yesu, Nasinye! Nasinye!"
+      ]
+    }
+  ],
+  "revision": 1
+}

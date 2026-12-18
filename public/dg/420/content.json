@@ -1,0 +1,63 @@
+{
+  "index": "420",
+  "number": 420,
+  "title": "Plus haut que l'azur...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Plus haut que l'azur des cieux,",
+        "Espoir, espoir si doux !",
+        "Est un pays merveilleux,",
+        "Espoir, espoir si doux !",
+        "Là, Jésus réunira",
+        "Ceux que la mort sépara !",
+        "Le soleil de Dieu luira.",
+        "Espoir, espoir si doux !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Là-haut cessent les douleurs,",
+        "Espoir, espoir si doux !",
+        "Dieu séchera tous les pleurs.",
+        "Espoir, espoir si doux !",
+        "Qu'ils sont beaux, les saints palais,",
+        "Asile éternel de paix",
+        "Où la mort n'entre jamais !",
+        "Espoir, espoir si doux !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Là-haut, radieux espoir !",
+        "Espoir, espoir si doux !",
+        "Ce sera le grand revoir.",
+        "Espoir, espoir si doux !",
+        "Rassemblés près du Seigneur,",
+        "Nous jouirons d'un bonheur",
+        "Éternel en sa splendeur.",
+        "Espoir, espoir si doux !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Là-haut, sur la harpe d'or,",
+        "Espoir, espoir si doux !",
+        "Unis dans un saint transport,",
+        "Espoir, espoir si doux !",
+        "Les élus n'ont qu'un seul vœu,",
+        "Exalter l'Amour de Dieu,",
+        "L'Amour, l'amour de Dieu."
+      ]
+    }
+  ],
+  "revision": 1
+}

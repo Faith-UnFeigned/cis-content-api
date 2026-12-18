@@ -1,0 +1,59 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "S’ Ineele Thaelong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "S’ Ineele Thaelong, Gonne Ke Teofo,",
+        "Phenyo ’tla go thusa Go gapa mongwe,",
+        "O tlhabane senna, Fenya dithato,",
+        "O lebe go Jeso, O tla’ fetisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kopa Mmoloki thuso, Kgomotso le nametso;",
+        "O rata go go thusa, O tla ’O fetisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Nyatse Bakgopo, Le Dithogako,",
+        "O tlotle Modimo, Se nyats’ina ’Gwe.",
+        "O nne mo tlhoafalong, Bopelonoming,",
+        "O lebe go Jeso, O tla ’ fetisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kopa Mmoloki thuso, Kgomotso le nametso;",
+        "O rata go go thusa, O tla ’O fetisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Modimo O Fa Yo’ Fenyang Serwalo,",
+        "Re fenya tumelong, Lefa re ka wa;",
+        "Mmoloki wa rona, Tla re nonotsha,",
+        "O lebe go Jeso, O tla ’fetisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kopa Mmoloki thuso, Kgomotso le nametso;",
+        "O rata go go thusa, O tla ’O fetisa."
+      ]
+    }
+  ],
+  "revision": 1
+}

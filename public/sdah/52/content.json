@@ -1,0 +1,38 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Now the Day Is Over",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Now the day is over,",
+        "Night is drawing nigh,",
+        "Shadows of the evening",
+        "Steal across the sky."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Father, give the weary",
+        "Calm and sweet repose;",
+        "With Thy tenderest blessing",
+        "May our eyelids close."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Through the long night watches,",
+        "May Thine angels spread",
+        "Their white wings above me,",
+        "watching round my bed."
+      ]
+    }
+  ],
+  "revision": 1
+}

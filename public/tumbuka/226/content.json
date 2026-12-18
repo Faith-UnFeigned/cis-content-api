@@ -1,0 +1,38 @@
+{
+  "index": "226",
+  "number": 226,
+  "title": "Pachoko choko Kukopeka",
+  "title_english": "Almost Persuaded",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pachoko choko kugomezga",
+        "achoko choko kumzomera,",
+        "Yunji wakuti nthe, 'Ruta Mzimu Mtuwa,",
+        "Nditi ndikucheme dazi linji."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pachoko choko Iza sono",
+        "achoko choko 'ngazerezga,",
+        "Yesu wakuchema wangelo walipo,",
+        "Wanji wakuromba wize sono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pachoko choko vuna 'mala",
+        "achoko choko soka liza,",
+        "Kutondeka kwiza ndi soka likulu,",
+        "Wamkulira nadi 'mwe ndachedwa."
+      ]
+    }
+  ]
+}

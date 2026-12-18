@@ -1,0 +1,83 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "nanga Khulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nanga khulu ndi Murena, Yesu u na tshilidzi;",
+        "U vusa mbilu yo faho, ipfani ipfi lawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda dzina la Yesu, ndi dzina li takadzaho;",
+        "Mu huliseni nothe, Yesu ndi Mukhethwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zwivhi zwothe zwo hangelwa, ipfani ipfi lawe;",
+        "Ri tshimbile nga mulalo, ri do fhiwa dzikhare."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda dzina la Yesu, ndi dzina li takadzaho;",
+        "Mu huliseni nothe, Yesu ndi Mukhethwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kha ri rende Ngwana rothe, ri tende Yesu rothe;",
+        "Ndi a funa dzina ili, la Yesu Muphulusi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda dzina la Yesu, ndi dzina li takadzaho;",
+        "Mu huliseni nothe, Yesu ndi Mukhethwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dzina ili li pandela, U ofha hanga hothe;",
+        "Muya wanga u takadzwa, nga dzina la Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda dzina la Yesu, ndi dzina li takadzaho;",
+        "Mu huliseni nothe, Yesu ndi Mukhethwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Na musi a tshi do vhuya, na khare dza vhutshilo;",
+        "Ra dzula nae Murena, ra amba nga u tshidzwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda dzina la Yesu, ndi dzina li takadzaho;",
+        "Mu huliseni nothe, Yesu ndi Mukhethwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

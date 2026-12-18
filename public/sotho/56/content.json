@@ -1,0 +1,83 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Ke Lelerile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke lelerile Morena, Ke se ke tla hae;",
+        "Tse tsa sebe ke li tetse , Nate U nthole."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla hae, Ke tla hae,",
+        "Ha ke sa solla, Mpulele leholimo; Ntate U nthole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke sentse lilemo tse ntle, Ke se ke tla hae.",
+        "Ketla ke lla ka likhapha, Ntate U nthole."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla hae, Ke tla hae,",
+        "Ha ke sa solla, Mpulele leholimo; Ntate U nthole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ke ne ke lahlehile, Ke se ke tla hae,",
+        "U nkise teng leholimong; Ntate U nthole"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla hae, Ke tla hae,",
+        "Ha ke sa solla, Mpulele leholimo; Ntate U nthole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pelo ea ka e sitiloe, Ke se ke tla hae.",
+        "Joale ke fumane Jesu, Ntate U nthole."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla hae, Ke tla hae,",
+        "Ha ke sa solla, Mpulele leholimo; Ntate U nthole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ke hloka mali a hae, Ke se ke tla hae;,",
+        "Ntlhapise ke soeufale, Ntate U nthole"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla hae, Ke tla hae,",
+        "Ha ke sa solla, Mpulele leholimo; Ntate U nthole."
+      ]
+    }
+  ],
+  "revision": 1
+}

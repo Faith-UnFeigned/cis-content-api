@@ -1,0 +1,65 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "'S'Omogoko Natomokerere",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'S'omogoko natomokorere,",
+        "Omonen'emerem'emiya;",
+        "Kende gionsi bun'Er'arachike,",
+        "'S'okwegena natogekore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Korera (Korera) Yeso,",
+        "As'omogoko (ee) As'omogoko,",
+        "Korera (Korera) Yeso,",
+        "'S'omogond'oy'as'ense."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'S'omogoko ntoteb'omogano,",
+        "Bw'obwanchani bway'as'abanto;",
+        "Krist' ore oborabu bwa Tata,",
+        "Natoe ogosesenigwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Korera (Korera) Yeso,",
+        "As'omogoko (ee) As'omogoko,",
+        "Korera (Korera) Yeso,",
+        "'S'omogond'oy'as'ense."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'S'oboitongo tomotunye Yeso,",
+        "Totare chincher'atarete;",
+        "Toirani' abasiru as'Omotoria,",
+        "Baror' Emanwa ya Nyasae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Korera (Korera) Yeso,",
+        "As'omogoko (ee) As'omogoko,",
+        "Korera (Korera) Yeso,",
+        "'S'omogond'oy'as'ense."
+      ]
+    }
+  ],
+  "revision": 2
+}

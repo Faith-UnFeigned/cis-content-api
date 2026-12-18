@@ -1,0 +1,66 @@
+{
+  "index": "199",
+  "number": 199,
+  "title": "Natotelwe Lesa",
+  "title_english": "To God Be The Glory",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Natotelwe Lesa, pafint' a cita;",
+        "Atemenwe calo apele mwane;",
+        "Uwa tufwilile elambo lyesu,",
+        "Atwiswilyo mulu 'fwe twingile mo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imbileni Mfumu, calo cumfwe naco,",
+        "Imbileni Mfumu bantu basekele;",
+        "Isa kuli Tata, mu mwana wakwe;",
+        "Tumupyo lulumbi, pafint' acita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ubwe bulubulo bwa mumulopa!",
+        "Ebulayo bwine ku wa sumina",
+        "No muntu wabipa nga a sumina,",
+        "lilya fye lapila ena elelwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imbileni Mfumu, calo cumfwe naco,",
+        "Imbileni Mfumu bantu basekele;",
+        "Isa kuli Tata, mu mwana wakwe;",
+        "Tumupyo lulumbi, pafint' acita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fikulwa citile fya tufundisha,",
+        "Nefwe twasekela mu mwana wakwe;",
+        "Lelo tukacila muku sekela ilyo",
+        "Yeswa kesa kwisa tusenda"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imbileni Mfumu, calo cumfwe naco,",
+        "Imbileni Mfumu bantu basekele;",
+        "Isa kuli Tata, mu mwana wakwe;",
+        "Tumupyo lulumbi, pafint' acita."
+      ]
+    }
+  ],
+  "revision": 1
+}

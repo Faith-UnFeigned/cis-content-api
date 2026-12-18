@@ -1,0 +1,84 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Ndichaimba Ne Rudo RwaJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndicha i...mbira Jesu Iye wa...kandidisa",
+        "(Ndicha-i...)     (Iye wa...)",
+        "Akari...siyadenga Akafa pa Kari-va-ri",
+        "(Akari...)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndoimba...rudo rwaJesu, Ndomuku...dzanarini",
+        "(Ndoimba...)       (Ndomuku...)",
+        "Wakandi...fira ini Ndoimba rudo rwake",
+        "(Wakandi...)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndisati...ndachema Jesu aka...ndichemera",
+        "(Ndisati     Suaka)",
+        "Ndisati...ndanamata Akandi namatira",
+        "(Ndisati)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndoimba...rudo rwaJesu, Ndomuku...dzanarini",
+        "(Ndoimba...)       (Ndomuku...)",
+        "Wakandi...fira ini Ndoimba rudo rwake",
+        "(Wakandi...)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Okudza...makwerudo Hakuzi...kanwikwese",
+        "(Okudza...)\t     (Hakuzi...)",
+        "Kutizwi...tema zvangu Zvacheneswa sechero",
+        "(Kutizwi)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndoimba...rudo rwaJesu, Ndomuku...dzanarini",
+        "(Ndoimba...)       (Ndomuku...)",
+        "Wakandi...fira ini Ndoimba rudo rwake",
+        "(Wakandi...)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Handina...rudo rwaJesu Ndomuku...dza narini",
+        "(Handina)   (koaka)",
+        "Tenzi mwo...yo waneta Ndizadzeyi nerudo",
+        "(Tenzimwo)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndoimba...rudo rwaJesu, Ndomuku...dzanarini",
+        "(Ndoimba...)       (Ndomuku...)",
+        "Wakandi...fira ini Ndoimba rudo rwake",
+        "(Wakandi...)"
+      ]
+    }
+  ],
+  "revision": 1
+}

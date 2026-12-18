@@ -1,0 +1,39 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Gwira Zinchito Zake",
+  "title_english": "Work, For The Night Is Coming",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gwira zintchito zake, Mdima ukudzatu,",
+        "Yamba mmamawa ndithu, Kuli kuchatu.",
+        "Gwiranso msana monse, Mpaka madzulowo.",
+        "Gwira, usiku udza, Posachedwatu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gwira zintchito zake, Mdima ukudzatu,",
+        "Gwira masana onse, Kusanadei.",
+        "Udzapumula bwino, Potha zintchitozo,",
+        "Gwira, usiku udza, posachedwatu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mkhristu gwiratu ntchito, Mdima ukudzatu,",
+        "Dzuwa lapita kale, Msanga kuda bi!",
+        "Gwira madzulodzulo, Usanagonetu,",
+        "Msanga zintchito zonse Tere zithatu."
+      ]
+    }
+  ],
+  "revision": 1
+}

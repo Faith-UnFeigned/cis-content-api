@@ -1,0 +1,68 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Nuestro sol se pone ya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nuestro sol se pone ya,",
+        "todo en calma quedará;",
+        "la plegaria levantad",
+        "que bendiga la bondad",
+        "de nuestro Dios."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Santo, santo, santo, Señor Jehová!",
+        "Cielo y tierra de tu amor",
+        "llenos hoy están, Señor,",
+        "¡loor a ti!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "¡Oh Señor!, tu protección",
+        "dale ahora al corazón;",
+        "dale aquella dulce paz",
+        "que a los tuyos siempre das",
+        "con plenitud."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Santo, santo, santo, Señor Jehová!",
+        "Cielo y tierra de tu amor",
+        "llenos hoy están, Señor,",
+        "¡loor a ti!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "¡Oh Señor!, que al descansar",
+        "pueda en ti seguro estar,",
+        "y mañana, mi deber",
+        "pueda alegre y fiel hacer",
+        "en tu loor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Santo, santo, santo, Señor Jehová!",
+        "Cielo y tierra de tu amor",
+        "llenos hoy están, Señor,",
+        "¡loor a ti!"
+      ]
+    }
+  ],
+  "revision": 1
+}

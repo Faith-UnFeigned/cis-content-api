@@ -1,0 +1,83 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Dukoran'Umwete",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dukoran'umwete, dukorer'Imana!",
+        "Twihute dukurikiz'Umwami wacu!",
+        "Ijambo rye niryo riduh'imbaraga;",
+        "Tugir'umwete mwinshi tumuyoboke!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dukore (dukore), dukore (dukore),",
+        "dukore (dukore), Dukore (dukore).",
+        "Twizere (twizere), twitonde (twitonde),",
+        "Duhore twitez'Umwami!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dukoran'umwete! duhaz'abashonje!",
+        "Tuyobor'abaremby'aho bakirira.",
+        "Niko kwamamaz'inkuru y'Umukiza,",
+        "Dukomeze twiratan'umusaraba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dukore (dukore), dukore (dukore),",
+        "dukore (dukore), Dukore (dukore).",
+        "Twizere (twizere), twitonde (twitonde),",
+        "Duhore twitez'Umwami!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dukoran'umwete, dutarure bose!",
+        "Kukw'ingoma zo hasi zizahanguka.",
+        "Kand'Uwitek'azasingizwa na bose,",
+        "Abera bazaririmba ko bakize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dukore (dukore), dukore (dukore),",
+        "dukore (dukore), Dukore (dukore).",
+        "Twizere (twizere), twitonde (twitonde),",
+        "Duhore twitez'Umwami!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dukoran'umwete, Dutebuts'Umwami!",
+        "Kukw'igihe cy'isarura kiri hafi.",
+        "Tujye gutur'iwabo w'abacunguwe,",
+        "Tuzahora turirimb'uko twakize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dukore (dukore), dukore (dukore),",
+        "dukore (dukore), Dukore (dukore).",
+        "Twizere (twizere), twitonde (twitonde),",
+        "Duhore twitez'Umwami!"
+      ]
+    }
+  ]
+}

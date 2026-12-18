@@ -1,0 +1,69 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Mwami Wesu",
+  "title_english": "Our King",
+  "hymnal_references": "CS 256",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twa imba sunu inyimbo yesu imbotu,",
+        "Tula imbila Mwami, &#212;nzila ya kufutuka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la imba nkubotu kwa Mwami,",
+        "Tula imba colwe cakwe Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na ka li munyika wa li ku yanda bana,",
+        "U li kujulu pesi u la tu yandisya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la imba nkubotu kwa Mwami,",
+        "Tula imba colwe cakwe Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tu la yanda ku telela kambo ka Jesu,",
+        "Milimo yakwe yonse wa kali munyika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la imba nkubotu kwa Mwami,",
+        "Tula imba colwe cakwe Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu wesu twa vuntama kumbele kwako,",
+        "Twa lomba Jesu utu gwasye ku ku yanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la imba nkubotu kwa Mwami,",
+        "Tula imba colwe cakwe Mwami."
+      ]
+    }
+  ]
+}

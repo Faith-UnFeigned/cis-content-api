@@ -1,0 +1,32 @@
+{
+  "index": "253",
+  "number": 253,
+  "title": "O Bitsa Likonyana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Molisa oa Iseraele, O eme oa bitsa,",
+        "Utloang o bitsa konyana, me oa li sikara."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O re: \\\"Le ba le seng ba tle, Le se ba thibele,",
+        "Hobane Moren’o tletse le ho ba pholosa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Morena re ba tlisitse, Bana ka teboho!",
+        "Ke ka thabo re leng ba Hao, Le bona ke ba Hau"
+      ]
+    }
+  ],
+  "revision": 1
+}

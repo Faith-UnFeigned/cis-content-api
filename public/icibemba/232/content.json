@@ -1,0 +1,45 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Nshakakushe",
+  "title_english": "I Will Never Leave Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nshakakushe nkaba nobe, Nshakabale nkutamfya;",
+        "Nkalakwensha, nkakusunga. Pamulandu wa luse;",
+        "Wi latina, wilatina, We konke shiwi lyandi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nge fipupu fyakushinga. Ulenjita mwipepo;",
+        "Nakula kufukatila, Nokusungwa kwa cine;",
+        "Mumesho nakula kwafwa, Nkabushe nshila yobe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngo lwelele lwabutisha, Na'po ‘li palebeka;",
+        "Kusekela ngo mumana, Wamona 'ti fyawama;",
+        "Nakulaba na iwe pe, Nkasungo kwenda kobe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ilyo mweo wabipisha, Mwaba nokutwishika;",
+        "Matunko nga yafulisha, Ndetuma ulubuto;",
+        "No luunga lwakutemwa, muli ne ukacimfya"
+      ]
+    }
+  ],
+  "revision": 1
+}

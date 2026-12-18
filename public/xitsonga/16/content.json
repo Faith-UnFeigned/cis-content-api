@@ -1,0 +1,53 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Ndzi Hlambile Mandla",
+  "title_english": "I Washed My Hands",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Hlambile Mandla, Ya Basile Swinene;",
+        "Ndzima Nyika Yesu, Kuva Switirho Swakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Milenge Yanga, Ti Voneleni;",
+        "Ndzi Yiseni Hinkwaswo; Ku Nga Na Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Byele Tindleve, Ku Yingisa Swinene,",
+        "Eka Leswinene; Hinkwaswo Swa Mavoko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Milenge Yanga, Ti Voneleni;",
+        "Ndzi Yiseni Hinkwaswo; Ku Nga Na Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Langutisile, Swiendlo Swa Mavoko;",
+        "Kuma Susa Khombyen, Hi Ku Rhandza Ka Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Milenge Yanga, Ti Voneleni;",
+        "Ndzi Yiseni Hinkwaswo; Ku Nga Na Yesu."
+      ]
+    }
+  ]
+}

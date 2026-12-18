@@ -1,0 +1,60 @@
+{
+  "index": "295",
+  "number": 295,
+  "title": "Kolizya Mukunga Wa Nkondo",
+  "title_english": "Sound The Battle Cry",
+  "hymnal_references": "CS 510 CH 499 AH 469 SDAH 614",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Atu libambe kulwana mubi, Tu lwanine Mufutuli;",
+        "Bweza zilwanyo tuime tonse, Muyume mujwi lyakwe Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Basimamba nyamuna ndembela,",
+        "Muli bambe amu swangane,",
+        "Twiimbe nyimbo zya lumamba lwakwe",
+        "Klistu ngo musololi wesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuyume tonse kulwana mubi, Tumu tondezya kasimpe,",
+        "Intobo yesu nku kusalala, Mu kasimpe tuya kukoma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Basimamba nyamuna ndembela,",
+        "Muli bambe amu swangane,",
+        "Twiimbe nyimbo zya lumamba lwakwe",
+        "Klistu ngo musololi wesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwami wa bonse kotu telela, No tukuita Siluse,",
+        "Nkondo yamana tonse twa zunda, Tupe musyini utamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Basimamba nyamuna ndembela,",
+        "Muli bambe amu swangane,",
+        "Twiimbe nyimbo zya lumamba lwakwe",
+        "Klistu ngo musololi wesu."
+      ]
+    }
+  ]
+}

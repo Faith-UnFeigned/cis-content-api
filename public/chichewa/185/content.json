@@ -1,0 +1,39 @@
+{
+  "index": "185",
+  "number": 185,
+  "title": "Tinena Za Dziko Lija",
+  "title_english": "To Be There",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tinena za dziko lija, Lokoma ndi lowalalo;",
+        "Tinena ubwino wake, Tidzazizwa pofikako,",
+        "Tinena miseu yake, Makomanso a ngalewo;",
+        "Zokoma zosaneneka, Tidzazizwa pofikapo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinena zomasukatu M’uchimo ndi m’mayesowo;",
+        "Kusiya mavuto onse, Tidzazizwa pofikako.",
+        "Tinena chikondi chawo, Zovala za oyerawo,",
+        "Za mpingo wa onka mmwamba, Tidzazizwa pofikako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mukonze mu mtima mwanga, Ngakhale ndiyesedwatu,",
+        "Nanenso ndidziwe ndithu Khalidwe la kumwambako.",
+        "Pomwepo mu dziko lija, Lokoma ndi lowalalo,",
+        "’Dzayenda ndi angelowo, Ndi Yesu adzakhalako"
+      ]
+    }
+  ],
+  "revision": 1
+}

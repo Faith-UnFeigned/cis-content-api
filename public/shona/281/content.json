@@ -1,0 +1,53 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "Inopenya Iye Zvino",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyenyedzi yakabud’ usiku,  Yakapenya nembiri huru",
+        "Yakatungamira vazivi ,  Kuna M’ponesi kudanga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inopenya, iye zvino, Ichikupenya nyenyedzi!",
+        "Inopenya, iye zvino, Yeruponeso, nyenyedzi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vakaziviswa nenzvi redi, M’nguva yeiyi nyeredzi;",
+        "Vakateera nyenyedziyo, Yayipenya iri Kristu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inopenya, iye zvino, Ichikupenya nyenyedzi!",
+        "Inopenya, iye zvino, Yeruponeso, nyenyedzi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tinoiteera sevakare, Mwenje wenyika wataurwa;",
+        "Tinoteera mwenje wayo, Dakara tisvike kudenga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inopenya, iye zvino, Ichikupenya nyenyedzi!",
+        "Inopenya, iye zvino, Yeruponeso, nyenyedzi"
+      ]
+    }
+  ],
+  "revision": 1
+}

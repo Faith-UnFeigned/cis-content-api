@@ -1,0 +1,94 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "Mpumulo Kwa Otopa",
+  "title_english": "Rest For The Weary",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwao Mkristu kwa ulemu, Ndi malo a mpumulo;",
+        "Mpulumutsi anapita komwe Mtima ufuna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpumulo kwa otopa, Mpumulo kwa otopa,",
+        "Mpumulo kwa otopa; Mukapumadi;",
+        "Patsidya pa Yordano, M’minda ya Edeneyo",
+        "Muli mtengo wa moyo, Mukapumadi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akundimangira nyumba  Idzakhala muyaya",
+        "Ndidzakhalitsatu uko, M’dzikolo la cimwemwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpumulo kwa otopa, Mpumulo kwa otopa,",
+        "Mpumulo kwa otopa; Mukapumadi;",
+        "Patsidya pa Yordano, M’minda ya Edeneyo",
+        "Muli mtengo wa moyo, Mukapumadi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zowawa sizidzalowa, Cisoni kulibenso;",
+        "Koma m’kati mwa mtendere, Ndidzabvala korona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpumulo kwa otopa, Mpumulo kwa otopa,",
+        "Mpumulo kwa otopa; Mukapumadi;",
+        "Patsidya pa Yordano, M’minda ya Edeneyo",
+        "Muli mtengo wa moyo, Mukapumadi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Imfa idzamarizidwa, Tsoka lidzacotsedwa;",
+        "Adzapfuula mokondwa Pa tsiku la mdzukiro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpumulo kwa otopa, Mpumulo kwa otopa,",
+        "Mpumulo kwa otopa; Mukapumadi;",
+        "Patsidya pa Yordano, M’minda ya Edeneyo",
+        "Muli mtengo wa moyo, Mukapumadi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yimbani olowa m’Mwamba, Yimbani cigonjetso,",
+        "Mukadzalowa m’ziyoni, Khoma mudzaliona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpumulo kwa otopa, Mpumulo kwa otopa,",
+        "Mpumulo kwa otopa; Mukapumadi;",
+        "Patsidya pa Yordano, M’minda ya Edeneyo",
+        "Muli mtengo wa moyo, Mukapumadi."
+      ]
+    }
+  ],
+  "revision": 1
+}

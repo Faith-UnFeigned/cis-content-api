@@ -1,0 +1,84 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Toenda KuZion",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uyai imwi mwese munodisa Tenzi",
+        "Tinoimba rwiyo rwake",
+        "Tinoimba rwiyo rwake",
+        "Nekumira patyo nechigaro chake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Toenda kumusha,",
+        "Musha waMwari kudenga",
+        "Toenda kuZioni",
+        "Kwakanakisa kwaMwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tese tinoimba tinoziva Mwari",
+        "Tiri vana vekudenga",
+        "Tiri vana vekudenga",
+        "Totaura idi, Totaura idi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Toenda kumusha,",
+        "Musha waMwari kudenga",
+        "Toenda kuZioni",
+        "Kwakanakisa kwaMwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tinofara pano ngezvake zvaMwari",
+        "Tisati tasvika apo",
+        "Tisati tasvika apo",
+        "Musha weZioni, Musha weZioni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Toenda kumusha,",
+        "Musha waMwari kudenga",
+        "Toenda kuZioni",
+        "Kwakanakisa kwaMwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngatiimbe kwazvo, tinorega kutya",
+        "Totewera Immanuel",
+        "Totewera Immanuel",
+        "Kunyika kudenga, Kunyika kudenga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Toenda kumusha,",
+        "Musha waMwari kudenga",
+        "Toenda kuZioni",
+        "Kwakanakisa kwaMwari"
+      ]
+    }
+  ],
+  "revision": 1
+}

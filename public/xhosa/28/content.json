@@ -1,0 +1,48 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "Thabatha Ixesha Ukuba Ngcwele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thabatha ixesha ukuba ngcwele,",
+        "Soloko ukuye ngelizwi laKhe;",
+        "Yiba nobuhlobo, siz’ imilwelwe,",
+        "Ungazilibali intsikelelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thabatha ixesha emsebenzini,",
+        "Zenzele ixesha no-Yesu yedwa;",
+        "Khangela ku-Yesu wofana naYe,",
+        "Izihlobo zaKho zombona kuwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thabatha ixesha wokukhokela,",
+        "Landel’ emva kwaKhe noba kuhlani;",
+        "Ekuvuyisweni nasentsizini,",
+        "Zingisa ku-Yesu themb’ izwi laKhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Thabatha ixesha, Zol’ umphefumlo;",
+        "Zonke iingcamango Zilaulwe nguYe;",
+        "Wokukhokelela kumthomb’ wothando;",
+        "Kwangokumsinyane, Woba phezulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

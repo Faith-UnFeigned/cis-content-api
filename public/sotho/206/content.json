@@ -1,0 +1,38 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "Uena U Entseng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke u shoetse Uena Ka tla ts’olla mali",
+        "Hore O bolokoe O tsositsoe lefung,",
+        "Ka itella Uena! Uena U mphile eng?",
+        "Ka itella Uena! Uena U mphile eng?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tlung ea Ntate ’seling, Khalalelo ea ka,",
+        "Li setse lefifing, Batho ba timetseng;",
+        "Ke li sietse Uena u nts’ietseng na",
+        "Ke li sietse Uena, Uena U ts’ietseng?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke hlokofaletse uena, Ho feta puo",
+        "Bohlokong bo boholo, Ho u nts’a lebitleng;",
+        "Ke u jaretse tsohle, U njaretse eng na?",
+        "Ke u jaretse tsohle, Uena U njaretse eng?"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,83 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Nter' Obwanchani Bwa Nyasae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nter' obwanchani bwa Nyasae,",
+        "'Moik' oy' omeny' ase nde",
+        "Goichan' ogokor' omogoko,",
+        "Nyaber' ebibe biane.",
+        "'Mosunte noba omonene,",
+        "otebire nabe nainche",
+        "'Ng' oborabu 's' ekiriri,",
+        "'Kieni ribaga rie ribu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ongokirie (ongokirie)",
+        "as' obororo ('s'obororo)",
+        "'Ng' obwanchani ('ng'obwanchani)",
+        "nseri' obwoba (nseri' obwoba)",
+        "'Ng'a Borabu 's' ekiriri,",
+        "Kieni ribaga rie ribu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nter' obwanchani bw'Omotoria,",
+        "'chandeget' as' omote",
+        "'Bobisi bw'okoba kwaye oo,",
+        "Nche mbe omosibore",
+        "'Gacha gotori' abanyaibibe,",
+        "Chinkoro echi chiarosire",
+        "'Ng'a 'mogoko 's'okweumia,",
+        "Kieni ribaga rie ribu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ongokirie (ongokirie)",
+        "as' obororo ('s'obororo)",
+        "'Ng' obwanchani ('ng'obwanchani)",
+        "nseri' obwoba (nseri' obwoba)",
+        "'Ng'a Borabu 's' ekiriri,",
+        "Kieni ribaga rie ribu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nintere obuya bw'enchili,",
+        "Ekoreta obuya",
+        "'Kong'a mogoko n'oborabu,",
+        "And' onsi ase ndabe",
+        "'Mboyi' eyanga y'omogok' oye,",
+        "Kero nde nobwob' obonge",
+        "Bong'a borabu, kiriri,",
+        "Kieni ribaga rie ribu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ongokirie (ongokirie)",
+        "as' obororo ('s'obororo)",
+        "'Ng' obwanchani ('ng'obwanchani)",
+        "nseri' obwoba (nseri' obwoba)",
+        "'Ng'a Borabu 's' ekiriri,",
+        "Kieni ribaga rie ribu."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,53 @@
+{
+  "index": "289",
+  "number": 289,
+  "title": "Ni Lwale",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni nyolezwi lizazi leo! Batu ba puluswa,",
+        "Ba apezi zende ze sweu, mwa Sione o kanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ise kwa lit'oma ni ise,",
+        "Ni ise kwa munzi wa lilato, kwa munzi wa baketwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni yo utwa haleluya, ye zwa kwa bun'ata,",
+        "Ni na ni ta yo opela kwa pina ya tabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ise kwa lit'oma ni ise,",
+        "Ni ise kwa munzi wa lilato, kwa munzi wa baketwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu tabele lizazi leo, le ba lata baeti,",
+        "Le li ta felisa mioko, mukiti wa pupo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ise kwa lit'oma ni ise,",
+        "Ni ise kwa munzi wa lilato, kwa munzi wa baketwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

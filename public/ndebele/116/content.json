@@ -1,0 +1,48 @@
+{
+  "index": "116",
+  "number": 116,
+  "title": "Akukho Lutho Luka Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U gcwele inhlupheko, Kanandawo uJesu?",
+        "U thunjiwe ng’umhlaba Kanandawo uJesu?",
+        "Nangu u mi emnyango Yiloku unqonqotha!",
+        "Yizwa u yakuncenga U nendaw’ uJesu na?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U cita isikhathi, Wenzela uJesu na?",
+        "U yaqeda amandla, Wenzela uJesu na?",
+        "Awuling’ukunqoba, Nokusindis’ abantu;",
+        "Nokubuyis’ umduki Kambe wenzel’ uJesu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U fun’ imfuyo yezve K’unathuba ngoJesu?",
+        "U zihlalele kahle K’unathuba ngoJesu?",
+        "U zama ukuhlala Nobucebi bomhlaba,",
+        "U thokoza ngeze nje A wunak’ uJesu na?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U thwele amahlamvu Ka naz’thelo ngoJesu?",
+        "Cha, nas’thung’ esandleni K’unas’thelo ngoJesu?",
+        "Wena u nako konke Kwokwenelis’ uJesu;",
+        "Kepha wojabha nako Msuku efik’ uJesu?"
+      ]
+    }
+  ],
+  "revision": 1
+}

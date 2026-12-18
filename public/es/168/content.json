@@ -1,0 +1,84 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "El Rey que viene",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "El Rey que viene cerca está,",
+        "el mismo que en la cruz murió;",
+        "mas solo viene esta vez",
+        "por los que rescató."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;",
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "De su venida vemos ya",
+        "señales muchas por doquier,",
+        "y pronto el alba eternal",
+        "podrán los pueblos ver."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;",
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pues no contéis con gozo y paz:",
+        "aquí las luchas seguirán;",
+        "mas cuando vuelva el Salvador,",
+        "eterno fin tendrán."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;",
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Entonces nuestro hogar será",
+        "la tierra nueva, eternal;",
+        "la muerte nunca entrará,",
+        "pues todo es inmortal."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;",
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ]
+    }
+  ],
+  "revision": 1
+}

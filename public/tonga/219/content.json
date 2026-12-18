@@ -1,0 +1,39 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Ndisololele Jehova",
+  "title_english": "Guide Me O Thou Great Jehova",
+  "hymnal_references": "CS 706 CH 409 AH 303 SDAH 538",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndisololele Jehova, ndili mwenzu munyika;",
+        "Ula&#213;nguzu me nsi jisi, Ndalomba kuli ndiwe,",
+        "Mufutuli, Mufutuli, Ndiwe conde ciyumu (ciyumu);",
+        "Ndiwe conde ciyumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kojula &#212;tinti libotu, Ndinywe menda abumi;",
+        "Ndisololele Jehova, Mukwenda kwangu konse,",
+        "Munununi, Munununi, Ndiwe inguzu zya ngu;",
+        "Ndiwe inguzu zya ngu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuti ndasika Jordani, gusya kuyowa kwangu:",
+        "Undisi ndikile Mwami, Ndisike ku Kenani",
+        "Nyimbo zya kulumbaizya, Nyimbo zya Mwami wesu;",
+        "Ndila kulumbaizya."
+      ]
+    }
+  ]
+}

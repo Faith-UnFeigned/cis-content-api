@@ -1,0 +1,78 @@
+{
+  "index": "421",
+  "number": 421,
+  "title": "Quand j'étais seul",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Quand j'étais seul, rejeté, qu'as-tu fait, qu'as-tu fait ?",
+        "Quand j'étais seul, rejeté, qu'as-tu fait ?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Peu m'importe ton nom, ta religion, ta couleur : je suis là."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "J'avais soif et j'avais faim, qu'as-tu fait, qu'as-tu fait ?",
+        "J'avais soif et j'avais faim, qu'as-tu fait ?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Peu m'importe ton nom, ta religion, ta couleur : je suis là."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "J'avais froid sans un foyer, qu'as-tu fait, qu'as-tu fait ?",
+        "J'avais froid sans un foyer, qu'as-tu fait ?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Peu m'importe ton nom, ta religion, ta couleur : je suis là."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Quand j'étais si malade, qu'as-tu fait, qu'as-tu fait ?",
+        "Quand j'étais si malade, qu'as-tu fait ?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Peu m'importe ton nom, ta religion, ta couleur : je suis là."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Tout au long de ton chemin, je suis là, je suis là.",
+        "Tout au long de ton chemin, je suis là."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Peu m'importe ton nom, ta religion, ta couleur : je suis là."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Tatu Kaandani",
+  "title_english": "With Friends On Earth",
+  "hymnal_references": "CS 866",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nitujisi benzuma mu nyika imbotu yesu",
+        "Ku fwambana tulaandana &#212;mbabo mu kuusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tatu ka &#212;ndani kujulu, Tatu kaandani",
+        "Munyika imbotu kuya, Tatu kaandani"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A benzuma bafwa tulasyoma, cisyomyo ciya",
+        "Kuti nyika &#212;yi yamana yonse, Tuya kuswana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tatu ka &#212;ndani kujulu, Tatu kaandani",
+        "Munyika imbotu kuya, Tatu kaandani"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Akwimba nyimbo zya kukomana nkambo Twaswana",
+        "Tatu kaandani alimwi munyika imbotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tatu ka &#212;ndani kujulu, Tatu kaandani",
+        "Munyika imbotu kuya, Tatu kaandani"
+      ]
+    }
+  ]
+}

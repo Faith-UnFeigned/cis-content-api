@@ -1,0 +1,53 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Onako Ukukhulula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Memezela ngamandl’ okukhulula Ukukhulula abahloniphayo;",
+        "Emlilweni wokulahlwa kwezoni uJesu u zokhulula ozayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U nokukhulula U nensindiso;",
+        "Uma, mufowethu, U mkholw’ uJesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A ngakhulula u qinisile na? A khona amandla a ngangisiza?",
+        "Ngi tshele u Krestu owabethelwa A ngangikhulula kuSathani na?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U nokukhulula U nensindiso;",
+        "Uma, mufowethu, U mkholw’ uJesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A ngakhulula! Mana isibindi U ngesabi, bambelela kuJesu;",
+        "U ngesabi, bambelela kuJesu Khaul’ ukungabaza, yimi kuYe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U nokukhulula U nensindiso;",
+        "Uma, mufowethu, U mkholw’ uJesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

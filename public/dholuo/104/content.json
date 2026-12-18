@@ -1,0 +1,72 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "Wagedi e Lwanda Mangima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wagedi e lwanda mangima,",
+        "kuom Yesu lwanda mochwere;",
+        "En kar Konyruokwa",
+        "e piny marach,",
+        "ka yamb temruok okudho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Waged e Lwanda,",
+        "(Waged e Lwanda, Lwanda motegno),",
+        "Waged e... Lwanda.",
+        "waged e lwanda,",
+        "Lwanda motegno,",
+        "Kristo e Lwandano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moko gedo kuom kuoyo mayom,",
+        "Gigeno mwandu mar pinyni;",
+        "Moko ketore kuom timbe piny,",
+        "kuom morne to gi gombo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Waged e Lwanda,",
+        "(Waged e Lwanda, Lwanda motegno),",
+        "Waged e... Lwanda.",
+        "waged e lwanda,",
+        "Lwanda motegno,",
+        "Kristo e Lwandano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wageduru kuom Lwanda matek,",
+        "en mise ma ok nomukre;",
+        "En gi migeno ma nyaka chieng`,",
+        "Genruok mar warruok marwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Waged e Lwanda,",
+        "(Waged e Lwanda, Lwanda motegno),",
+        "Waged e... Lwanda.",
+        "waged e lwanda,",
+        "Lwanda motegno,",
+        "Kristo e Lwandano."
+      ]
+    }
+  ],
+  "revision": 2
+}

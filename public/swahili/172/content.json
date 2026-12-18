@@ -1,0 +1,83 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "Mfalme Wetu Atuita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfalme wetu atuita, tukae karamuni kwake,",
+        "Itakuwaje nasi kule, Bwana ajapo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana ajapo ndugu, Bwana ajapo,",
+        "Itakuwaje na sisi, Bwana akija?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Atavikwa vizuri sana, taji badala ya miiba,",
+        "Kweli tukeo la fahari, Bwana ajapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana ajapo ndugu, Bwana ajapo,",
+        "Itakuwaje na sisi, Bwana akija?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwa furaha awakubali, wenye mavazi ya arusi,",
+        "Tu wa heri tukimridhisha, Bwana ajapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana ajapo ndugu, Bwana ajapo,",
+        "Itakuwaje na sisi, Bwana akija?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kutakuwako na utengo, watalia waliomwasi,",
+        "Cha kutisha kipindi kile, Kristo ajapo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana ajapo ndugu, Bwana ajapo,",
+        "Itakuwaje na sisi, Bwana akija?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mfalme utupe neema, sisi tunapokungojea,",
+        "Tusiogope kukuona, ujapo Bwana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana ajapo ndugu, Bwana ajapo,",
+        "Itakuwaje na sisi, Bwana akija?"
+      ]
+    }
+  ],
+  "revision": 1
+}

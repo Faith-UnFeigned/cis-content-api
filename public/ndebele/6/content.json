@@ -1,0 +1,68 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Lindani, Bangcwele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lindani, khaliphanini;  Bonani iziboniso,",
+        "Kanyisani izibani; Ngob’ uJes’ u lusindiso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza! Jes’ u yeza! U yeza, u zangodumo!",
+        "UJesu u zakubusa, U yeza ngosindiso!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Isithembiso seNkosi; Umusa owathengwayo,",
+        "Zon’ izembatho zegazi; Zi sitshel’ indaba yazo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza! Jes’ u yeza! U yeza, u zangodumo!",
+        "UJesu u zakubusa, U yeza ngosindiso!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Im’buso I yachitheka; Yizw’ amasond’ egedleza.",
+        "Ngomsa owandile landa; Icilongo li mpempeza!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza! Jes’ u yeza! U yeza, u zangodumo!",
+        "UJesu u zakubusa, U yeza ngosindiso!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zoni, uKrest’ u yanxusa; KuYise u sanimele",
+        "Phangisan’ u khon’ umusa; Angakathi; Ku phelile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza! Jes’ u yeza! U yeza, u zangodumo!",
+        "UJesu u zakubusa, U yeza ngosindiso!"
+      ]
+    }
+  ],
+  "revision": 1
+}

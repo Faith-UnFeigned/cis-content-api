@@ -1,0 +1,77 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Kina Nzila",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sina ngu ye fa malundu ye zwile ku zenw'i;",
+        "Ni ta fumana cwani nzila ye liba kwa hae;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki  na Nzila, Niti, Bupilo,",
+        "S & A",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Ki na Nzila, Niti, Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "T & B",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka ku saba butata se niya ku Mulimu,",
+        "Batu bali, kwanu ni kwale, ni ki ifi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki  na Nzila, Niti, Bupilo,",
+        "S & A",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Ki na Nzila, Niti, Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "T & B",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na taha ku kreste, Nzila, Niti ni Bupilo,",
+        "U ka ni isa ku Ndate munzi wa kamita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki  na Nzila, Niti, Bupilo,",
+        "S & A",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Ki na Nzila, Niti, Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "T & B",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,"
+      ]
+    }
+  ],
+  "revision": 1
+}

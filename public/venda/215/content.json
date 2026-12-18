@@ -1,0 +1,72 @@
+{
+  "index": "215",
+  "number": 215,
+  "title": "Lindela U Songo Gungula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Haya hu sa shandukiho, Hu si na na zwidinaho;",
+        "Ndi hayani ha mulalo, Ndi ’nyi a sa hu funiho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lindela u songo gungula,",
+        "Lindela u di tukufhadze",
+        "U lindele u songo gungula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muhwalo u tshi lemela, Wo u newa nga Murena.",
+        "Fungelela u si nete, Linda a vhuye a swike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lindela u songo gungula,",
+        "Lindela u di tukufhadze",
+        "U lindele u songo gungula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musi ndila i na mipfa, U sedze kha Ene Yesu,",
+        "Musi mbilu i vhutungu, Zwo di ralo na kha Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lindela u songo gungula,",
+        "Lindela u di tukufhadze",
+        "U lindele u songo gungula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nangwe zwi tshi khou vhavha, Wa tou nga a u vhonwi;",
+        "duvha lone li do swika, Linda u songo gungula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lindela u songo gungula,",
+        "Lindela u di tukufhadze",
+        "U lindele u songo gungula."
+      ]
+    }
+  ],
+  "revision": 1
+}

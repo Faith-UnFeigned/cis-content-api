@@ -1,0 +1,47 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Mfasha Ngo Ndusheho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfasha ngo ndusheho kugukunda,",
+        "Icyo nicyo ngusaba mpfukamye.",
+        "Mbigusabye cyane mfasha Mwami Yesu,",
+        "Ngo ndusheho kugukunda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nashats'iby'iyi si ngo nezerwe,",
+        "Ubu ndabiretse, Ng'ump'ibyiza.",
+        "Icyo nsaba gusa, Mfasha Mwami Yesu,",
+        "Ngo ndusheho kugukunda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mfit'umubabaro n'agahinda,",
+        "Nzishimira cyan'intumwa zawe.",
+        "Iyo ndirimbana nazo biramfasha,",
+        "Nkarushaho kugukunda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mu marembera y'ubu bugingo,",
+        "Nzagushima cyane ngusingize.",
+        "Nzakuririmbira maze mvuge nsenga,",
+        "Ngo ndusheho kugukunda."
+      ]
+    }
+  ]
+}

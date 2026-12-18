@@ -1,0 +1,47 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Inkolo Yami I Bheka Phezulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi yabheka kuWe,",
+        "U ngi hlawulele",
+        "Nkosi yami,",
+        "Kaloku ma uzwe,",
+        "Ngi khuleka kuWe",
+        "U ngi thukulule,",
+        "Ezonweni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ingathi umusa,",
+        "U ngangiqinisa",
+        "Ngi kukhonze,",
+        "Vus’ uthando lwami,",
+        "Wena, Nkosi, yami",
+        "Ngako konk’ okwami,",
+        "Ngi kukhonze"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nxa ku mnyama kimi,",
+        "Ni bona usizi",
+        "Olunzima",
+        "Ngi phelekezele,",
+        "U xosh’ ubumnyama",
+        "Ukuze ngi fike,",
+        "Ezulwini"
+      ]
+    }
+  ],
+  "revision": 1
+}

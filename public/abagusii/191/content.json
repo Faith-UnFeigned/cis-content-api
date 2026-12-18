@@ -1,0 +1,48 @@
+{
+  "index": "191",
+  "number": 191,
+  "title": "Monen' Omorisia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Monen' Omorisia tinkoremerwa;",
+        "Antimoki'as'obonyansi obobese;",
+        "Ondair' ensemo amach' amaya;",
+        "Nigo akong'irania na komboria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ning'et' ase rigoko ri' amakweri;",
+        "Aye nomorendi, tindi n'obwoba;",
+        "Nondisie n'enyimbo buya kegima;",
+        "Tinkoba n'obobe, Kor' amo nainche."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nondageri' ekero nden' emechando;",
+        "Ninyore ebisio ebinge mono;",
+        "Nong'ak' amaguta omotwe one;",
+        "Tinkoboria kende biaisanire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Buya n'amabera kwabing'eire;",
+        "Bimbwatie botambe erio nkorore;",
+        "Mbwati' encher' abakoro baetete;",
+        "Goik' ens' engiya, bogambi bwao."
+      ]
+    }
+  ],
+  "revision": 2
+}

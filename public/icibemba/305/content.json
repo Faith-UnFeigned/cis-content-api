@@ -1,0 +1,69 @@
+{
+  "index": "305",
+  "number": 305,
+  "title": "Bushe Ndi Mushilikale?",
+  "title_english": "A Soldier Of The Cross",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushe ndi mushilikale, Kakonka wa Mpanga?",
+        "Bushe nkatina munshila no kuba ne nsoni?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ishina, ilya wama, Wene amfwilile,",
+        "Mucikuku nkapokela icitebo candi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bushe nje mumulu mulya, Mushili macusho,",
+        "Ilyo bambi balecula mu fimana monse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ishina, ilya wama, Wene amfwilile,",
+        "Mucikuku nkapokela icitebo candi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bushe balwani balipo? Bushe nkalwe nabo?",
+        "Bushe calo ni cibusa cinsukile m‘mulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ishina, ilya wama, Wene amfwilile,",
+        "Mucikuku nkapokela icitebo candi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kulwa kwandi kwiba kwa fye, Unkoseshe Mfumu,",
+        "Nkashipikisha macusho mu mashiwi yenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ishina, ilya wama, Wene amfwilile,",
+        "Mucikuku nkapokela icitebo candi."
+      ]
+    }
+  ],
+  "revision": 1
+}

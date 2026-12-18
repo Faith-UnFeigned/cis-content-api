@@ -1,0 +1,38 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Jesus Walked This Lonesome Valley",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesus walked this lonesome valley;",
+        "He had to walk it by Himself.",
+        "O nobody else could walk it for Him.",
+        "He had to walk it by Himself."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I must go and stand my trial.",
+        "I have to stand it by myself.",
+        "O nobody else could stand it for me.",
+        "I have to stand it by myself."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesus walked this lonesome valley;",
+        "He had to walk it by Himself.",
+        "O nobody else could walk it for Him.",
+        "He had to walk it by Himself."
+      ]
+    }
+  ],
+  "revision": 1
+}

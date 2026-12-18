@@ -1,0 +1,60 @@
+{
+  "index": "375",
+  "number": 375,
+  "title": "Moi et ma maison",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "Moi et ma maison, nous servirons l'Éternel.",
+        "Moi et ma maison, nous servirons le Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Qu'il est doux de célébrer ton nom, réunis en famille.",
+        "Qu'il est doux de célébrer ton nom, réunis en famille."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moi et ma maison, nous servirons l'Éternel.",
+        "Moi et ma maison, nous servirons le Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Qu'il est bon de goûter à ta paix, unis dans ton amour.",
+        "Qu'il est bon de goûter à ta paix, unis dans ton amour."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moi et ma maison, nous servirons l'Éternel.",
+        "Moi et ma maison, nous servirons le Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Qu'il est beau de prier en famille, dans ta communion.",
+        "Qu'il est beau de prier en famille, dans ta communion."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moi et ma maison, nous servirons l'Éternel.",
+        "Moi et ma maison, nous servirons le Seigneur."
+      ]
+    }
+  ],
+  "revision": 1
+}

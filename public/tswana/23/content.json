@@ -1,0 +1,84 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Tla Go Nna Mo’a Boitshepo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tla Go Nna Mo’a Boitshepo,",
+        "Ntlhatswa pelo e roromang;",
+        "Ntlatsa boleyong jwa Gago,",
+        "Tla mme O ntlatse janong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntlatse, mme janong,",
+        "Jeso tla ntlatse janong,",
+        "Ntlatsa boleyong jwa Gago,",
+        "Tla, mme O ntlatse janong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Ka Ntlatsa Moya ’Nolo",
+        "Lefa ke sa itse jang",
+        "Mme ke tlhoka Wena thata,",
+        "Tla mme O ntlatse janong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntlatse, mme janong,",
+        "Jeso tla ntlatse janong,",
+        "Ntlatsa boleyong jwa Gago,",
+        "Tla, mme O ntlatse janong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke Tla Ke Tletse Bokoa",
+        "’Naong tse di boitshepo;",
+        "Moya o segofaditsweng,",
+        "Ntlatsa lorato janong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntlatse, mme janong,",
+        "Jeso tla ntlatse janong,",
+        "Ntlatsa boleyong jwa Gago,",
+        "Tla, mme O ntlatse janong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntlhatswa Nkgomotsa, Mpoloka;",
+        "O tlhatswe pelo ya me;",
+        "Oa gomotsa, Oa boloka,",
+        "O ntse O tlatsa janong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntlatse, mme janong,",
+        "Jeso tla ntlatse janong,",
+        "Ntlatsa boleyong jwa Gago,",
+        "Tla, mme O ntlatse janong"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Ri do Awela Madini A Vhutshilo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ri do awela madini, a bvaho tshisimani,",
+        "Afho Yesu o lindela, ri do mu vhona hone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do awela mulamboni, ri do mu vhona henefho,",
+        "Ri awela mulamboni, madini a vhutshilo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ro no neta nga u tshimbila, ri do di awela,",
+        "Hu na muungo wa madi, ri do tamba henefho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do awela mulamboni, ri do mu vhona henefho,",
+        "Ri awela mulamboni, madini a vhutshilo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Idani kha Ene Yesu, a no do ni fha Maanda,",
+        "Ndi Ene madi a vhutshilo, inwa u pfeledze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do awela mulamboni, ri do mu vhona henefho,",
+        "Ri awela mulamboni, madini a vhutshilo."
+      ]
+    }
+  ],
+  "revision": 1
+}

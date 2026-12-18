@@ -1,0 +1,85 @@
+{
+  "index": "214",
+  "number": 214,
+  "title": "A Jeso Wa Hlokomela?",
+  "title_english": "Does Jesus Care?",
+  "hymnal_references": "CH 613",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Jeso 'a hlokomela ge ke",
+        "Kwa bohloko pelong?",
+        "Ke le mathateng, Le pitlaganong",
+        "Mme ke lapišwa ke tsela?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke'a tseba oa hlokomela",
+        "Go kgoma pelo ya 'Gwe",
+        "Dinakong tše thata ke a tseba",
+        "O nhlokomela kudu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Jeso o hlokomela",
+        "Ge tsela e le leswiswing?",
+        "Ge tšatši le phirima bošego",
+        "A o dula a le kgauswi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke'a tseba oa hlokomela",
+        "Go kgoma pelo ya 'Gwe",
+        "Dinakong tše thata ke a tseba",
+        "O nhlokomela kudu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Jeso o hlokomela",
+        "Ge meleko e nhlagela?",
+        "Pelong e bohloko ke sa kgaotše",
+        "Ke lla bošego bjohle?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke'a tseba oa hlokomela",
+        "Go kgoma pelo ya 'Gwe",
+        "Dinakong tše thata ke a tseba",
+        "O nhlokomela kudu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A Jeso o hlokomela ge",
+        "Ke re šala moratwa?",
+        "Pelo ya ka eke ya phatloga",
+        "A tše di a mo kgoma?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke'a tseba oa hlokomela",
+        "Go kgoma pelo ya 'Gwe",
+        "Dinakong tše thata ke a tseba",
+        "O nhlokomela kudu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "index": "265",
+  "number": 265,
+  "title": "Khotso! Khotso!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khotso, khotso, fats’eng le la sebe, Mali a Jesu a re fa khotso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khotso, khotso, khathatsong ea tsela, ts’ebelets’a Jesu ke;phomolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khotso, khotso, ha u ferekane, Sefubeng sa Jesu ke phomolong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Khotso, khotso, baratuoa ba ile, Ho Jesu re bolokiloe bohle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Khotso, khotso, lefu le re sirang, Empa Jes’O felisitse lefu."
+      ]
+    }
+  ],
+  "revision": 1
+}

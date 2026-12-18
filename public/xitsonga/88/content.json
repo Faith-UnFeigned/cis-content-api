@@ -1,0 +1,64 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "U Nga Ndzi Hundzi We Yesu",
+  "title_english": "Pass Me Not O Gentle Saviour!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U Nga Ndzi Hundzi We Yesu, Xirilwen Xanga,",
+        "Loko U Vitana Van’wana, U Nga Ndzi Siyi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu! Yesu! Ndza Ku Khongela, Loko U Vitana Van’wana, U Ndzi Tsundzuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xiluvelweni Xa Nsovo, Ndzi Ta Ntshuxeka,",
+        "Ndzi Khinsame Hi Mihloti, Ndzi Tsetselele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu! Yesu! Ndza Ku Khongela, Loko U Vitana Van’wana, U Ndzi Tsundzuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sweswi I Nkarhi Wo Leha, Ndzi Ku Tshembile,",
+        "Horisa Moya Wa Mina, U Ndzi Ponisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu! Yesu! Ndza Ku Khongela, Loko U Vitana Van’wana, U Ndzi Tsundzuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U Muchaveleri Wanga, Tlhelo Vutomi,",
+        "Etilweni Ne Misaven, Ndzi Tshembe Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu! Yesu! Ndza Ku Khongela, Loko U Vitana Van’wana, U Ndzi Tsundzuka."
+      ]
+    }
+  ]
+}

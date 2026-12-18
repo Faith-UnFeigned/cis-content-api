@@ -1,0 +1,44 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Kufamba NaMwari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O bvumai ndifambe nemwi",
+        "Sezvakaita Inoki",
+        "Mubate ruwoko rwangu",
+        "Nditaurirane nemwi",
+        "Kana nzira yoshayikwa",
+        "Ndibvumei ndifambe nemwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Handingambo fambi ndega",
+        "Dutu ririkuvuvuta",
+        "Mirawu yakateiwa",
+        "Wawengi wanondi yedza",
+        "Ese aya matambudzo",
+        "Tenzi bvumai ndifambe nemi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuti mandipa zororo",
+        "Zvepasi zvinova nhando",
+        "Ndozofamba neku-shinga",
+        "Ndotakura muchinjiko",
+        "Dakara ndione Zioni",
+        "Tenzi bvumai ndifambe nemi"
+      ]
+    }
+  ],
+  "revision": 1
+}

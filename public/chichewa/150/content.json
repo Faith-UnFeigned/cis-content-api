@@ -1,0 +1,85 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Okunkhawo Ali Kuti?",
+  "title_english": "Where Are The Reapers?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Okunkhawo alitu kutiko?",
+        "Amene akunkhatu zabwino?",
+        "Kuchoka mu dziko loipali,",
+        "Pochita ndi mau a Mlunguyo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndanitu adze kudzakunkha,",
+        "Kusonkhanitsira anthu m’mwambamo?",
+        "Ndi yani atithandizeko,",
+        "Pofunafuna zobalazo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pitani mu mphambano monsemo,",
+        "Funani mupezemo abwino;",
+        "Pitani kwa anthu ponse ponse,",
+        "Musonkhanitsire kumwambako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndanitu adze kudzakunkha,",
+        "Kusonkhanitsira anthu m’mwambamo?",
+        "Ndi yani atithandizeko,",
+        "Pofunafuna zobalazo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zobala zakhwima ponse ponse,",
+        "Za m’dzikomu zilindira ife.",
+        "Okunkha achepa ku ntchitoyi,",
+        "Zambiri zidzaonongekatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndanitu adze kudzakunkha,",
+        "Kusonkhanitsira anthu m’mwambamo?",
+        "Ndi yani atithandizeko,",
+        "Pofunafuna zobalazo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Anthuni idzani ndi zidazo,",
+        "Kudzasonkhanitsa za m’mundamo;",
+        "Gwiranibe mpaka Ambuyeyo,",
+        "Adzabwera ali kukondwatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndanitu adze kudzakunkha,",
+        "Kusonkhanitsira anthu m’mwambamo?",
+        "Ndi yani atithandizeko,",
+        "Pofunafuna zobalazo?"
+      ]
+    }
+  ],
+  "revision": 1
+}

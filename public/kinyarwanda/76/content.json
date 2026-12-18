@@ -1,0 +1,79 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Kiz'Abanyabyaha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kiz'abanyabyaha, Rwaz'abarwayi!",
+        "Ubarokor'ibyago n'urupfu!",
+        "Habur'abahabye! Byuts'abaguye!",
+        "Babwire ko Yes'azi gukiza!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kiz'abanyabyaha,",
+        "Rwaz'abarwayi!",
+        "Yes'umunyambabaz'arakiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Abamushungera, Nabo ntabanga.",
+        "Ategerez'abicuza rwose,",
+        "Bahate bihane, Jy'ubasabira!",
+        "Nibizer'azabababarira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kiz'abanyabyaha,",
+        "Rwaz'abarwayi!",
+        "Yes'umunyambabaz'arakiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Toz'abazimiye! Be kuzuyaza.",
+        "Barek'irari ry'ibidakwiye!",
+        "Buzur'urukundo, Bagire neza.",
+        "Bagarukir'uwabacunguye!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kiz'abanyabyaha,",
+        "Rwaz'abarwayi!",
+        "Yes'umunyambabaz'arakiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kiz'abanyabyaha! Biragukwiye.",
+        "Umwam'azaguhet'imbaraga,",
+        "Bos'ubayobore mu nzira ntoya!",
+        "Menyesh'indushyi ko zarokowe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kiz'abanyabyaha,",
+        "Rwaz'abarwayi!",
+        "Yes'umunyambabaz'arakiza."
+      ]
+    }
+  ]
+}

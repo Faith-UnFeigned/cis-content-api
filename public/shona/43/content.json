@@ -1,0 +1,48 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Kurara Kuna Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Anorara kuna Jesu,",
+        "Hama inodiwa yedu,",
+        "Ruzororo rwakanaka,",
+        "Hakwanise kutambudzwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anorara kuna Jesu,",
+        "Wagadzirirwa upenyu",
+        "Warara nerusimbiro,",
+        "Hwekumutswa naJesu’wo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anorara kuna Jesu,",
+        "Pamwe nevamwe’vo vedu,",
+        "Apo Jesu anomutsa,",
+        "Havazochemi nekutya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Anorara kuna Jesu,",
+        "Asi tsuri’yo yaKristu,",
+        "Icharira kuvamutsa,",
+        "Kuti vaende kudenga"
+      ]
+    }
+  ],
+  "revision": 1
+}

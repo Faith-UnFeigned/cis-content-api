@@ -1,0 +1,36 @@
+{
+  "index": "254",
+  "number": 254,
+  "title": "Lumba Zina Lya Jehova",
+  "title_english": "Praise Ye Jehov's Name",
+  "hymnal_references": "CS 260",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amulumbaizye zina lya Jehova mu mukombe,",
+        "Mwami wa kujulu Mwami waluyando",
+        "O Mwami siluse Mwami singuzu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuimbile Mwami impeta zilile, Koonse koonse,",
+        "Tumulumbaizye munyimbo zibotu, Zina litamani,",
+        "A tumulumbe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twakulumbaizya munyimbo tulombe ku sanzigwa,",
+        "Wakalenga zyoonse tumulumbaizye,",
+        "Mwami utamani tumulumbe."
+      ]
+    }
+  ]
+}

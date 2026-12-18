@@ -1,0 +1,71 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Adwaro Bedo Nyathi Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Adwaro bedo nyathi Yesu;",
+        "Nyisa yo, nyisa yo;",
+        "Datim chikni duto, Jawarna,",
+        "Konya tinende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mari chuth (Ruodhwa),",
+        "Mari chuth (Ruodhwa),",
+        "Mari chutho asingo;",
+        "Mari chuth (Ruodhwa),",
+        "Mari chuth (Ruodhwa),",
+        "Mari chutho koroni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pith gi duong` mar piny odok nono,",
+        "Mak Intie, mak Intie;",
+        "Anawe giduto ni Nyingi,",
+        "Mwanduna ni ma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mari chuth (Ruodhwa),",
+        "Mari chuth (Ruodhwa),",
+        "Mari chutho asingo;",
+        "Mari chuth (Ruodhwa),",
+        "Mari chuth (Ruodhwa),",
+        "Mari chutho koroni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kawito gik mantie e piny ka,",
+        "Sud buta, sud buta;",
+        "Gik masiko duto ni kodi,",
+        "Ma okonya ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mari chuth (Ruodhwa),",
+        "Mari chuth (Ruodhwa),",
+        "Mari chutho asingo;",
+        "Mari chuth (Ruodhwa),",
+        "Mari chuth (Ruodhwa),",
+        "Mari chutho koroni."
+      ]
+    }
+  ],
+  "revision": 2
+}

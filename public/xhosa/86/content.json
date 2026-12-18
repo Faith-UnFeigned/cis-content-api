@@ -1,0 +1,48 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "O Nqula Ukumkani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dumisa iNkosi eyingcwele,",
+        "Bonga ngothando lwaY’ olukhulu;",
+        "Likhaka lethu, U-Nyangelemihla,",
+        "Ohlala ebuhleni obungcwele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xela ngothando, vuma ngofefe,",
+        "Owambeth’ ukukhanya phezulu;",
+        "Xa izulu liduma qondisisa,",
+        "Indlela, yaKhe inokoyikeka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ukondla kwaKho, nguban’ ongatsho!",
+        "Kusemhlotsheni kuse moyeni;",
+        "Kuya qukuqela ezintabeni,",
+        "Kuyithoba imvula nemibethe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Singabantwana bothuli thina;",
+        "KuWe sinethemb’ elinamandla;",
+        "Au! Inceba nothando lwaKho kuthi!",
+        "Sihlobo, Mkhuseli wethu, Somandla!"
+      ]
+    }
+  ],
+  "revision": 1
+}

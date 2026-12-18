@@ -1,0 +1,53 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "Iguai Mugaambo Mbeeca Ikigaamba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Igua Mũgambo, Mbeca ikĩgamba.",
+        "Ciothe nĩ cia Jesũ, Nĩaciamũkĩre."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩiragamba Nĩiragamba, Ciigue ikĩgamba,",
+        "Ciothe nĩ cia Jesũ, Nĩaciamũkĩre."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩũgambe o kũgamba, ciume moko-inĩ,",
+        "Nĩ Jesũ tũrahe, Tondũ tũrĩ ake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩiragamba Nĩiragamba, Ciigue ikĩgamba,",
+        "Ciothe nĩ cia Jesũ, Nĩaciamũkĩre."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mũgambo ũcio wacio nĩguo kĩheo",
+        "Kĩrĩa tureheire Jesũ mũtwendi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩiragamba Nĩiragamba, Ciigue ikĩgamba,",
+        "Ciothe nĩ cia Jesũ, Nĩaciamũkĩre."
+      ]
+    }
+  ],
+  "revision": 1
+}

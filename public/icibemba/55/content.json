@@ -1,0 +1,69 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Bushe Waya Kuli Yesu Kusambwa?",
+  "title_english": "Have You Been To Jesus!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushe waya kuli Yesu kusambwa. Mum’lopa wa Yesu wamweo?",
+        "Wasumina cine cine m'cikuku, Wasambwa mum’lopa wa Yesu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasambwa ... mum'lopa ... Wabuta wa Mwana wa Mpanga ... ?",
+        "Bushe fyakufwala fyenu fyabuta? Kanshi musambwe mu mulopa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bushe ule enda pe pe ne Mfumu, Mum'lopa wa Mwana wa Mpanga?",
+        "Uletusha pa lupanda lwa Mfumu, Wasambwa mum’lopa wa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasambwa ... mum'lopa ... Wabuta wa Mwana wa Mpanga ... ?",
+        "Bushe fyakufwala fyenu fyabuta? Kanshi musambwe mu mulopa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lintu Shibwinga akesa ni shani, Bushe ukaba mutuntulu?",
+        "Bushe ukaba waiteyanisha? Sambeni mum‘lopa wa Yesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasambwa ... mum'lopa ... Wabuta wa Mwana wa Mpanga ... ?",
+        "Bushe fyakufwala fyenu fyabuta? Kanshi musambwe mu mulopa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fuleni fyakufwala ifyakale, Musambe mum‘lopa wa Mpanga;",
+        "Kafukauka kaliko musambe, Sambeni mum’lopa wa Mpanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasambwa ... mum'lopa ... Wabuta wa Mwana wa Mpanga ... ?",
+        "Bushe fyakufwala fyenu fyabuta? Kanshi musambwe mu mulopa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,39 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Bwenzi Lathu Ndiye Yesu",
+  "title_english": "What A Friend We Have In Jesus!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bwenzi lathu ndiye Yesu, Atikonda ifetu,",
+        "Zifunsiro zathu zonse, Tipemphere Mbuyathu;",
+        "Mtima phe tisowa tonse, Zitivuta chabeko,",
+        "Kaamba sitimanka konse Kumpemphera Mlunguyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tili nazo zotiyesa, Zitidetsa nkhawamu,",
+        "Tisadandaule chabe, Timpemphere Mbuyathu;",
+        "Kodi tikaona wina, Timkhulupiriramo?",
+        "Yesu atidziwa bwino, Timpemphere yekhayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kodi tikulema nazo, Zotiwawa m’mtimamo,",
+        "Atipulumutsa Yesu, Timpemphere Iyeyu.",
+        "Kodi akuthawa m’bale, Pempheratu bwenzilo,",
+        "Akusunga mkono mwake, Udzapumuliramo."
+      ]
+    }
+  ],
+  "revision": 1
+}

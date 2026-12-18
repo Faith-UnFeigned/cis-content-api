@@ -1,0 +1,68 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Ndi Zwandani Zwa Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi zwandani zwa Yesu, nne ndo tsireledzwa,",
+        "Nga lufuno lwa Yesu, Muya wanga rula.",
+        "Ipfani vha tshi khoda, Vharunwa nga nyimbo",
+        "Phanda ha khulunoni, ngei seli ha lwanzhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zwandani zwawe Yesu,",
+        "nne ndo tsireledzwa;",
+        "Nga kufuno lwa Yesu,",
+        "Muya wanga rula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi zwandani zwa Yesu,",
+        "Ndo tshidzwa vhuvhini,",
+        "Milingo ya shango,",
+        "Tshivhi a tshi nkoni.",
+        "Ndo bviswa zwivhi zwothe, ndo bviswa kha nyofho",
+        "Milingo mituku, mitodzi a si minzhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zwandani zwawe Yesu,",
+        "nne ndo tsireledzwa;",
+        "Nga kufuno lwa Yesu,",
+        "Muya wanga rula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu mutsireledzi, Murena o mpfela",
+        "Yesu Randalamo, Ndi fulufhela iwe;",
+        "Ndo u lindela iwe, Nangwe hu vhusiku",
+        "Ndi do vhona mutsho,",
+        "Tivhani la musuku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zwandani zwawe Yesu,",
+        "nne ndo tsireledzwa;",
+        "Nga kufuno lwa Yesu,",
+        "Muya wanga rula."
+      ]
+    }
+  ],
+  "revision": 1
+}

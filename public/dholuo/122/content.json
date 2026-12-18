@@ -1,0 +1,50 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Kidira Chieng` Mar Yueyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kidira chieng` mar yueyo,",
+        "En chieng` maler mar mor;",
+        "Morunwa chieng` malong`o,",
+        "Moloyo duto te;",
+        "To ji ma nyaka nene,",
+        "Gipako ka giwer,",
+        "Maler, Maler, Maler,",
+        "To Nyasaye achiel mang`won."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En chieng` maduogo chunywa,",
+        "Mariembo wach malit;",
+        "En puoth Nyasaye",
+        "malong`o Motimo pi mokuwe;",
+        "En soko mak oduono,",
+        "Mochwernwa pi mang`ich;",
+        "En chieng` momiwa neno",
+        "Piny ma nomiwa ku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "To tinde wach malerno",
+        "Okonyo jo mojony;",
+        "Nyasaye oluongo joge,",
+        "Gichokore kaachiel;",
+        "Giwinjo wach me polo,",
+        "Ogolo richogi;",
+        "Oyueyo chunygi bende,",
+        "Chieng`no gimor adier."
+      ]
+    }
+  ],
+  "revision": 2
+}

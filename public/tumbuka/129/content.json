@@ -1,0 +1,59 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Yesu Mkapangana",
+  "title_english": "Jesus, Come And Bless",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu mkapangana kuli kose 'mwe,",
+        "Watatu wongana muti muweko,",
+        "Tikumgomezgani kumtamikani,",
+        "Yesu mtitumbike mujirongore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu mtitumbike pakumsopani,",
+        "Yesu mtitumbike muwe pafupi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu mwawa nase kunyuma kose,",
+        "Tikumukhumbani muwenge nase,",
+        "Mwize imwe mtaski m lusungu winu,",
+        "Mtipulike ise mutitumbike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu mtitumbike pakumsopani,",
+        "Yesu mtitumbike muwe pafupi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu mutovwire timwimbireni,",
+        "Mukuromba kwithu imwe mpulike,",
+        "Chigomezgo chithu m'chikuzge ndimwe,",
+        "Mutipe chitemwa m'ungweru winu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu mtitumbike pakumsopani,",
+        "Yesu mtitumbike muwe pafupi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "index": "158",
+  "number": 158,
+  "title": "Shesha Suku Olumnandi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ukuvunwa kwomhlaba ku sondele",
+        "iNkosi i biza abavuni baYo",
+        "Kude neduz’ amabel’ a vithiwe",
+        "A vuthiwe a lindel’ isibuya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sondez’ usuku, Thuth’ izinyanda",
+        "Sondez’ usuku ekhaya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ukusa okungenantsizi lezo",
+        "Ku yasondela imnyak’ i qhubeka",
+        "Amabele a hatshulwe isono",
+        "Mawabuthwe kungakabi busika"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sondez’ usuku, Thuth’ izinyanda",
+        "Sondez’ usuku ekhaya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku mnandi ukusebenza ngothando",
+        "Umful’ ongashi womthombo wezulu",
+        "Si menywa, si qutshwa yilo uthando",
+        "Lon’ oluthel’ izithelo kakhulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sondez’ usuku, Thuth’ izinyanda",
+        "Sondez’ usuku ekhaya"
+      ]
+    }
+  ],
+  "revision": 1
+}

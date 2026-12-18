@@ -1,0 +1,72 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Re Thaba Leratong",
+  "title_english": "It's Love That Makes Us Happy",
+  "hymnal_references": "AH 454 CS 567",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re thabišwa ke 'rato",
+        "Tsela e bonolo",
+        "Le re thusa le kgopolong",
+        "Mogau go bangwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke Modimo ya tletšego rato",
+        "Re ba 'Gwe re swana le Yena",
+        "Re thabišwa ke 'rato",
+        "Tsela e bonolo",
+        "Le re thusa le kgopolong",
+        "Mogau go bangwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fase le tletše dibe",
+        "Lehu le tshenyego",
+        "Ka lerato re tlo leka",
+        "go sokolla bangwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke Modimo ya tletšego rato",
+        "Re ba 'Gwe re swana le Yena",
+        "Re thabišwa ke 'rato",
+        "Tsela e bonolo",
+        "Le re thusa le kgopolong",
+        "Mogau go bangwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge bophelo bo fela",
+        "Re bitšwa godimo",
+        "košaya rena e tlo ba",
+        "Ka gosafelego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke Modimo ya tletšego rato",
+        "Re ba 'Gwe re swana le Yena",
+        "Re thabišwa ke 'rato",
+        "Tsela e bonolo",
+        "Le re thusa le kgopolong",
+        "Mogau go bangwe"
+      ]
+    }
+  ]
+}

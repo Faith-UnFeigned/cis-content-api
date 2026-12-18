@@ -1,0 +1,53 @@
+{
+  "index": "277",
+  "number": 277,
+  "title": "Ni Etelele Mupulusi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulena etelela, ni si latehi nzila,",
+        "Na iketa ku Wena, mi ni be mwa lilato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Etelela Mupulusi ka bunolo,",
+        "Etelela ka musa, mwa nzila kamukana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U sisabelo sa ka, mandinda a halifa,",
+        "Na iketa ku Wena, ki Wena sepo yaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Etelela Mupulusi ka bunolo,",
+        "Etelela ka musa, mwa nzila kamukana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu ni etelele ni mwa hal'a miliko,",
+        "Ni ta fita halimu, ko ku sina sililo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Etelela Mupulusi ka bunolo,",
+        "Etelela ka musa, mwa nzila kamukana."
+      ]
+    }
+  ],
+  "revision": 1
+}

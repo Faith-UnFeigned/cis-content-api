@@ -1,0 +1,38 @@
+{
+  "index": "187",
+  "number": 187,
+  "title": "Our Parting Hymn.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Saviour, again to thy dear name we raise,",
+        "With one accord our parting hymn of praise;",
+        "We stand to bless thee ere our worship cease,",
+        "Thee, lowly kneeling, wait thy word of peace."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Grant us thy peace upon our homeward way;",
+        "With thee began, with thee shall end the day;",
+        "Guard thou the lips from sin, the heart from shame,",
+        "That in this house have called upon thy name."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Grant us thy peace thro’-out our early life,",
+        "Our balm in sorrow, and our stay in strife,",
+        "Then when thy voice shall bid our conflict cease,",
+        "Call us, O Lord, to thine eternal peace."
+      ]
+    }
+  ],
+  "revision": 1
+}

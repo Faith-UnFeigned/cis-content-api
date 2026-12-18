@@ -1,0 +1,69 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Msandipitirire Yesu",
+  "title_english": "Pass Me Not!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Msandipitirire Yesu, Ndikupemphani.",
+        "Muli kudalitsa ena, Mndidalitse ’ne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Mbuye, Mundimveretu.",
+        "Mmene muitana ena, Msandilekatu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndigwadira Inu, Yesu, Musandikane;",
+        "Ndikalapatu machimo, Ndidzachita mwayi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Mbuye, Mundimveretu.",
+        "Mmene muitana ena, Msandilekatu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhope yanu ndifunitsa, Sindiyenera;",
+        "Mtima wanga muchiritsa, Nthenda zangazi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Mbuye, Mundimveretu.",
+        "Mmene muitana ena, Msandilekatu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu ndinutu chitsime, Cha chimwemwecho;",
+        "Sindifuna wina konse, Koma Inutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Mbuye, Mundimveretu.",
+        "Mmene muitana ena, Msandilekatu."
+      ]
+    }
+  ],
+  "revision": 1
+}

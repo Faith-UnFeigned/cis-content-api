@@ -1,0 +1,47 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Mor Ni Jopiny",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mor ni jopiny Ruoth noduogi!",
+        "Piny mond` oruak Ruodhe,",
+        "To ji losne chunygi chutho;",
+        "Polo gi piny pake,",
+        "polo gi piny pake,",
+        "Polo gi piny pako Ruodhwa.",
+        "(Polo gi piny pake)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mor ni jopiny Ruoth enolo!",
+        "Ji mondo gidende;",
+        "Pinje, nembe, gode, pewe,",
+        "Dwoko gi dwol mamor,",
+        "Dwoko gi dwol mamor,",
+        "Dwoko gi dwol mamor chutho.",
+        "(Dwoko gi dwol mamor)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Obiro loyo piny gi kuwe,",
+        "To ogend piny nong`e,",
+        "Duong`ne madier gi loch mokuwe,",
+        "Gi herane maduong`,",
+        "Gi herane maduong`,",
+        "Gi herano maduong` mar Ruoth.",
+        "(Gi herane maduong`)."
+      ]
+    }
+  ],
+  "revision": 2
+}

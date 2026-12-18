@@ -1,0 +1,53 @@
+{
+  "index": "314",
+  "number": 314,
+  "title": "Ibbwe Lilamfu Lindinda",
+  "title_english": "The Rock That Is Higher",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cimwi cindi &#212;nga kwasiya, nzila yaba &#212;mabbwe manji,",
+        "Akupenga kwaindilila, kwakozya luwo lupati."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andiulukile kwi Bbwe, Kwi Bbwe lilamfu lindinda,",
+        "Andiulukile kwiBbwe, kwiBbwe lilamfu lindinda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bumwi buzuba mbulamfu, amaulu alalema,",
+        "Mukwenda kwa kufutuka, cimvule ce bbwe ncilamfu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andiulukile kwi Bbwe, Kwi Bbwe lilamfu lindinda,",
+        "Andiulukile kwiBbwe, kwiBbwe lilamfu lindinda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Andikale munsi lya bbwe, mucoolwe amukupenga,",
+        "Nonditanta mucilundu, Nondienda mumusena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andiulukile kwi Bbwe, Kwi Bbwe lilamfu lindinda,",
+        "Andiulukile kwiBbwe, kwiBbwe lilamfu lindinda."
+      ]
+    }
+  ]
+}

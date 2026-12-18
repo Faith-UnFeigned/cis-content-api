@@ -1,0 +1,71 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Ngiyadlula Es’godini",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngiyadlul’ es’godini",
+        "Okuthiwa sisodwa",
+        "Kimina yiso isigodi",
+        "Sika Bhewula",
+        "Kodwa ngifumana kukhon’",
+        "Imbali ngendlela",
+        "UMsindisi useduze kwami",
+        "Yonk’ indlela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sigodi sase Bhewula, uligugu kimi",
+        "goba ngibona khashana izwe elilodwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akuna thunzi elenza",
+        "Mnyama endleleni",
+        "Ngob’ imisebe yobukhos’",
+        "Iyayi khanyisa",
+        "Kusahutshwa kamnandi",
+        "Ezulwini laphaya",
+        "Kuqhamuk’ iphimb’",
+        "Es’godini ingethabise"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sigodi sase Bhewula, uligugu kimi",
+        "goba ngibona khashana izwe elilodwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngihamba ngithokozel’",
+        "Ukukhanya komuzi",
+        "Nsuku zonke ngijabule",
+        "Kukhanye kakhulu",
+        "S’god’ esihle sas’ Edeni",
+        "Umnandi emini",
+        "Enhliziyweni yokhathele",
+        "Ngamanz’ apholile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sigodi sase Bhewula, uligugu kimi",
+        "goba ngibona khashana izwe elilodwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

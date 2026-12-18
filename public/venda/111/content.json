@@ -1,0 +1,83 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "A Huna munwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi nnyi khonani i ngaho Yesu? A huna! A huna!",
+        "A nga fhodzaho malwadze ashu? A huna! A huna!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a divha mathupho ashu, Nga Ene a do fheliswa,",
+        "Ndi nnyi khonani i ngaho Yesu, A huna! A huna!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A huna munwe a re Mukhethwa,A huna! A huna!",
+        "E mu dzia u di-tukufhadza, A huna! A huna!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a divha mathupho ashu, Nga Ene a do fheliswa,",
+        "Ndi nnyi khonani i ngaho Yesu, A huna! A huna!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha koni u vha kule na rine, ha koni, ha funi!",
+        "Na vhusiku u tsini na rine, u tsini na rine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a divha mathupho ashu, Nga Ene a do fheliswa,",
+        "Ndi nnyi khonani i ngaho Yesu, A huna! A huna!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "No vhuya na pfa a tshi ni hana? Ho ngo ni landula!",
+        "Ha ngo vhuya a hana mutshinyi, haho na muthihi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a divha mathupho ashu, Nga Ene a do fheliswa,",
+        "Ndi nnyi khonani i ngaho Yesu, A huna! A huna!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Naa hu na mpho i fhiraho Yesu? A huna! A huna!",
+        "U do ri hana makoleni naa? Ha nga do ri hana!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a divha mathupho ashu, Nga Ene a do fheliswa,",
+        "Ndi nnyi khonani i ngaho Yesu, A huna! A huna!"
+      ]
+    }
+  ],
+  "revision": 1
+}

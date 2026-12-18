@@ -1,0 +1,59 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Ndi do Fhira Govhani la Kanana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi do fhira govhani li no pfi ndi likhethwa;",
+        "Kha nne ndi lone govha lila la Kanana.",
+        "Hune nda pfa mafhungo a takadzaho mbilu;",
+        "Mutshidzi U tsini na nne lwendoni lwothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iwe govha la Kanana U thikho ya nne.",
+        "Ngauri ndi vhona shango ili ndi tshe kule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A huna gole disaho swiswi ndilani;",
+        "Ngauri tshedza tsha Murena tsho i tshenisa.",
+        "Hu kha di imbelelwa lu divhaho tadulu;",
+        "Hu pfala luimbo lu ntakadzaho nandi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iwe govha la Kanana U thikho ya nne.",
+        "Ngauri ndi vhona shango ili ndi tshe kule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi tshimbila ndo takalela tshedza tshavhudi;",
+        "maduvha othe ndi do di dzula ndo takala.",
+        "Ndi sendela-vho dzikhoroni dza muvhuso;",
+        "Nga ndila i yaho muvhusoni wa tadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iwe govha la Kanana U thikho ya nne.",
+        "Ngauri ndi vhona shango ili ndi tshe kule."
+      ]
+    }
+  ],
+  "revision": 1
+}

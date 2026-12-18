@@ -1,0 +1,71 @@
+{
+  "index": "126",
+  "number": 126,
+  "title": "Kidich Nyasaye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kidich Nyasaye, ndalo mamor,",
+        "Meduru paro Jakonywa;",
+        "To tinende waweyo tich",
+        "Kaka Nyasaye nowachonwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Paruru, kawuono,",
+        "Kaka Nyasaye nochweyo piny;",
+        "Ka nochweyo polo gi piny,",
+        "Koro eka nodiro En;",
+        "Wan bende tinende,",
+        "wachokre diro gi Nyasaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyasaye nowachonwa niya;",
+        "Atieko gwedho Sabato;",
+        "To wadwaro mondo Nyasaye",
+        "Omednwa gweth mare tinde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Paruru, kawuono,",
+        "Kaka Nyasaye nochweyo piny;",
+        "Ka nochweyo polo gi piny,",
+        "Koro eka nodiro En;",
+        "Wan bende tinende,",
+        "wachokre diro gi Nyasaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Keturu chunyu kuom Yesu,",
+        "To en nomiu kuwe mare;",
+        "Nitie wang`yo moro bende,",
+        "To en modwaro witowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Paruru, kawuono,",
+        "Kaka Nyasaye nochweyo piny;",
+        "Ka nochweyo polo gi piny,",
+        "Koro eka nodiro En;",
+        "Wan bende tinende,",
+        "wachokre diro gi Nyasaye."
+      ]
+    }
+  ],
+  "revision": 2
+}

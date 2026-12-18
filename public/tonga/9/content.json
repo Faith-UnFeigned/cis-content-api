@@ -1,0 +1,79 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Jesu Ula Bool’ Alimwi",
+  "title_english": "Lift Up The Trumpet",
+  "hymnal_references": "CS 929 AH 406 CH 541 SDAH 213",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lizya impeta imvwike konse Jes’ ula bol’ alimwi",
+        "A mukomane benzu muimbe Jes’ ula bol’ alimwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mwini,Jesu mwini, Jes’ ulabol’ alimwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kambuka mu malundu onse Jes’ ulabol’ alimwi",
+        "Mwana mbelele ubol’ abwami Jes’ ula bol’ alimwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mwini,Jesu mwini, Jes’ ulabol’ alimwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lwizi kambauka nguzu zyakwe,Jes’ ula bol’ alimwi.",
+        "Inkomwe zitelele mulumbe Jes’ ula bol’ alimwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mwini,Jesu mwini, Jes’ ulabol’ alimwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "‘Mpuwo zya nyika zyambila bantu Jes’ ula bol’ alimwi.",
+        "Mas’ abilila lino twa zyiba Jes’ ula bol’ alimwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mwini,Jesu mwini, Jes’ ulabol’ alimwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "‘Mikowa yabilila twa zyiba Jes’ ulabol’ alimwi.",
+        "Myuwo tumbizi twaindilila Jes’ ulabol’ alimwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mwini,Jesu mwini, Jes’ ulabol’ alimwi"
+      ]
+    }
+  ]
+}

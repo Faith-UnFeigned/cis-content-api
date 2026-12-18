@@ -1,0 +1,65 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Tuhaandaga Gwakia (NZK 55)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tũhandaga gwakĩa na mĩthenya yothe,",
+        "Nginya o hwaĩ-inĩ mbeũ cia wendo,",
+        "Na nĩ twetereire hingo ya kũgetha.",
+        "Tũgakenera ma magetha maitũ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Magetha maitũ, magetha maitũ,",
+        "Tũgakenera ma magetha maitũ.",
+        "Magetha maitũ, magetha maitũ,",
+        "Tũgakenera ma magetha maitũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tũhande riũa-inĩ, ona ciĩruru-inĩ,",
+        "Heho na rũhuho tũcitorie biũ,",
+        "Thutha-inĩ nĩtũrĩnina wĩra witũ,",
+        "Tũgakenera ma magetha maitũ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Magetha maitũ, magetha maitũ,",
+        "Tũgakenera ma magetha maitũ.",
+        "Magetha maitũ, magetha maitũ,",
+        "Tũgakenera ma magetha maitũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tũhandĩre Mwathani mĩthenya yothe,",
+        "Hĩndĩ ya mathĩĩna ona maithori,",
+        "Maithori maathira, niagatwamũkĩra,",
+        "Tũgakenera ma magetha maitũ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Magetha maitũ, magetha maitũ,",
+        "Tũgakenera ma magetha maitũ.",
+        "Magetha maitũ, magetha maitũ,",
+        "Tũgakenera ma magetha maitũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

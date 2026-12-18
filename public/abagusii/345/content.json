@@ -1,0 +1,84 @@
+{
+  "index": "345",
+  "number": 345,
+  "title": "Kira Tegerera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kira tegera,",
+        "'Kemonyo nkere,",
+        "Kira tegerera,",
+        "Toigwe ring'ana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tara ng'or'Omonene",
+        "nao Are aa,",
+        "Tara ng'or'Ateba,",
+        "Tosuke ang'e."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kira tegerera,",
+        "N'achenu aas'aa,",
+        "'Matabau atebe",
+        "Ng'ana ri'obuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tara ng'or'Omonene",
+        "nao Are aa,",
+        "Tara ng'or'Ateba,",
+        "Tosuke ang'e."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kira tegerera,",
+        "Torw'ogosaba,",
+        "Tun'ay'Edeni,",
+        "Tosange amo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tara ng'or'Omonene",
+        "nao Are aa,",
+        "Tara ng'or'Ateba,",
+        "Tosuke ang'e."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kira tegerera,",
+        "Amaber'Aye,",
+        "Kira tegerera,",
+        "Gany'Omonene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tara ng'or'Omonene",
+        "nao Are aa,",
+        "Tara ng'or'Ateba,",
+        "Tosuke ang'e."
+      ]
+    }
+  ],
+  "revision": 2
+}

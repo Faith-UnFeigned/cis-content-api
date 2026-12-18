@@ -1,0 +1,42 @@
+{
+  "index": "162",
+  "number": 162,
+  "title": "Nzila Yoonse",
+  "title_english": "All The Way",
+  "hymnal_references": "CS 611 AH 296 CH 259 SDAH 516",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu undisololela ncinzi ncitikabone?",
+        "Nditakondwi luse lwakwe oyo undiembela?",
+        "Kuumuna mulu syomo muli nguwe ndikale;",
+        "Ndilizi taku mapenzi kuti Jesu kaliko;",
+        "Ndilizi taku mapenzi kuti Jesu kaliko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu undisololela ula ndikomanisya,",
+        "Mu luse lwakwe ndazunda mujwi lyakwe ndayuma;",
+        "Nendiwa mu lwendo lwangu, Nakuba ndanetuka",
+        "Ndila nywa menda abuumi, Kuzwa mu Bbwe lyakale,",
+        "Ndila nywa menda abuumi, Kuzwa mu Bbwe lyakale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu undisololela, Mu luyando lupati,",
+        "Ula ndipa kulyokezya, Mu munzi wakwa Taata,",
+        "Ndaakuba &#212;buumi butafwi, Nkaulukile nkuko;",
+        "Olu lwiimbo lwangu lyoonse, Jesu wakanditola",
+        "Olu lwiimbo lwangu lyoonse, Jesu wakanditola."
+      ]
+    }
+  ]
+}

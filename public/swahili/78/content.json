@@ -1,0 +1,38 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "Mpaka Lini Bwana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpaka lini Bwana, utakaa mbali?",
+        "Kumetuchosha moyo, kukawia hivi,",
+        "Utatujia lini, ili tufurahi,",
+        "Katika ile nuru, kuja kutukufu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mpaka lini Yesu, utaacha watu,",
+        "Uliowakomboa, wawe na mashaka?",
+        "Wachache waamini, kwamba utarudi,",
+        "Wachache wa tayari, Bwana kukulaki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Waamshe watu wako, tangaza ujumbe,",
+        "“Mwe watakatifu, Bwana yu karibu,”",
+        "Utatujia lini, ili tufurahi,",
+        "Katika ile nuru, kuja kutukufu?"
+      ]
+    }
+  ],
+  "revision": 1
+}

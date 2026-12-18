@@ -1,0 +1,50 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "Li Fanele iWundlu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lifanele iWundlu! Lifanele iWundlu! Lifanele iWundlu! Lahlatshwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dumo Aleluya! Mbonge Aleluya!",
+        "Dumo Aleluya! I Wundlu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Msindisi leth’ umbuso Uzoqeda izono Letha umbuso wAkho oNgcwele!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dumo Aleluya! Mbonge Aleluya!",
+        "Dumo Aleluya! I Wundlu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ingathi singahlala siMthanda, siMdumisa Size sifik’ eZion’ siMbone"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dumo Aleluya! Mbonge Aleluya!",
+        "Dumo Aleluya! I Wundlu!"
+      ]
+    }
+  ],
+  "revision": 1
+}

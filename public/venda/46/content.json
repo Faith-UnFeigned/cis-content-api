@@ -1,0 +1,56 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "U Dovhe U Nyimbele ’vho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U dovhe u nyimbele-vho, maipfi a vhutshilo,",
+        "Vhudi hao ndi vhu vhone, maipfi a vhutshilo,",
+        "Ndi maipfi avhudi, a ’funza na nne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maipfi avhudi-vhudi, a a ri mangadza,",
+        "Maipfi avhudi-vhudi, a a ri mangadza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu vhanwe o vha nea, maipfi a vhutshilo.",
+        "Mutshinyi u a vhidzwa-vho, nga ipfi la vhutshilo,",
+        "U fhiwa nga fhedzi, li isa litadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maipfi avhudi-vhudi, a a ri mangadza,",
+        "Maipfi avhudi-vhudi, a a ri mangadza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vhudzani-ha vhathu vhothe, maipfi a vhutshilo,",
+        "One a disa mulalo, Yesu ndi Mutshidzi,",
+        "U kona U tanzwa na mbilu dzashu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maipfi avhudi-vhudi, a a ri mangadza,",
+        "Maipfi avhudi-vhudi, a a ri mangadza."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "211",
+  "number": 211,
+  "title": "Zi Yeza Izibusiso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zi yeza izibusiso Yiso isithembiso,",
+        "Ku ya kuvela umusa Nothando KuMsindisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izibusiso, Izibusiso zethu,",
+        "U yasiwela umusa, Si cela iz’busiso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ziyeza izibusiso, Sothol’ imvuselelo,",
+        "Phezu kwentaba Ni yezwa Izulu se liyana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izibusiso, Izibusiso zethu,",
+        "U yasiwela umusa, Si cela iz’busiso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zi yeza izibusiso Mazize kithi,",
+        "Nkosi Gcwalisa izethembiso Nkosi, u si qinise"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izibusiso, Izibusiso zethu,",
+        "U yasiwela umusa, Si cela iz’busiso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zi yeza izibusiso Size si vum’ izono,",
+        "Ku hle zi ze khona lapha Si hlanze Jesu namhla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izibusiso, Izibusiso zethu,",
+        "U yasiwela umusa, Si cela iz’busiso"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,77 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Tinke Ife Ku Ntchito Ya Mulungu",
+  "title_english": "To The Work!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tinke ife ku ntchito ya Ambuye;",
+        "Tizitsata mapazi a Mbuye Yesu.",
+        "Mau ake adzapatsa mphamvu yake,",
+        "Ndipo ndi mtima wonse tigwire ntchito."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gwirani ntchitoyo, Gwirani ntchitoyo,",
+        "Mpakatu Yesuyo, Adzabweranso mdzikoli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinke ife ku ntchito ya Mlungu wathu,",
+        "Yakudyetsa, Kumwetsa osowa onse.",
+        "Ndi mbendela ya mtanda tidzayendatu,",
+        "Pakulalika chipulumutso chake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gwirani ntchitoyo, Gwirani ntchitoyo,",
+        "Mpakatu Yesuyo, Adzabweranso mdzikoli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tinke ife ku ntchito ya Mlungu wathu,",
+        "Ntchito ya kuchenjeza ilipo lero;",
+        "Ndi kwa anthu a mdima a mdziko lino,",
+        "Ndi kukweza Ambuye Ndi Mfumu yathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gwirani ntchitoyo, Gwirani ntchitoyo,",
+        "Mpakatu Yesuyo, Adzabweranso mdzikoli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tichitebe ntchito za Mlungu wathu,",
+        "Posachedwa Ambuye adzabweranso;",
+        "Ndipo ife tidzanka kumwamba naye,",
+        "Nyimbo zathu zokoma tidzayimbabe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gwirani ntchitoyo, Gwirani ntchitoyo,",
+        "Mpakatu Yesuyo, Adzabweranso mdzikoli."
+      ]
+    }
+  ],
+  "revision": 1
+}

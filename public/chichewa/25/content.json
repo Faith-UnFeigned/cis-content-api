@@ -1,0 +1,69 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Ndipereka Zonse",
+  "title_english": "All To Jesus I Surrender",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndipereka zonse kwa Yesu, Zonse mwa ufulu;",
+        "Ndidzamkonda Iye koposa, Tsiku lili lonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiperekatu, zonse kwa Yesu;",
+        "Zonse kwanu ndipereka dalitsenitu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndipereka zonse kwa Yesu, Pa mapazi ake;",
+        "Zadziko ndazikana zonse, Nditengeni Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiperekatu, zonse kwa Yesu;",
+        "Zonse kwanu ndipereka dalitsenitu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndipereka zonse kwa Yesu, Ndikhale wanutu,",
+        "Ndimve Mzimu wanu ndidziwe, Kuti ndinu wanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiperekatu, zonse kwa Yesu;",
+        "Zonse kwanu ndipereka dalitsenitu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndipereka zonse kwa Yesu, Wandipatsa mphamvu.",
+        "Ndikondwera chipulumutso! Nditama dzinalo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiperekatu, zonse kwa Yesu;",
+        "Zonse kwanu ndipereka dalitsenitu."
+      ]
+    }
+  ],
+  "revision": 1
+}

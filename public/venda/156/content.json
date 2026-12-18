@@ -1,0 +1,59 @@
+{
+  "index": "156",
+  "number": 156,
+  "title": "Maipfi A Tsinyuwo Ni Si A Bule",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Maipfi a tsinyuwo ho ngo fanela u bulwa,",
+        "Mbilu kha i thivhele a sa vhaise vhanwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Mulayo wawe ndi wa lufuno,",
+        "Vhana ipfani ipfi la khotsi.’",
+        "’Mulayo wawe ndi wa lufuno,",
+        "Vhana ’pfani ipfi lawe.’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lufuno lu na vhutshena vhushaka ndi vhukhethwa,",
+        "Fhedzi zwi nga di tshinyiwa nga lone ipfi livhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Mulayo wawe ndi wa lufuno,",
+        "Vhana ipfani ipfi la khotsi.’",
+        "’Mulayo wawe ndi wa lufuno,",
+        "Vhana ’pfani ipfi lawe.’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U khakha hu di itiwa nga muhumbulo muvhi,",
+        "Vhushaka vhu fhedzwa nga ipfi lithihi la mbiti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Mulayo wawe ndi wa lufuno,",
+        "Vhana ipfani ipfi la khotsi.’",
+        "’Mulayo wawe ndi wa lufuno,",
+        "Vhana ’pfani ipfi lawe.’"
+      ]
+    }
+  ],
+  "revision": 1
+}

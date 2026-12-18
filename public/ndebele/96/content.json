@@ -1,0 +1,38 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Thokozel’ Ilanga Loluphumula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si thokozel’ ilanga",
+        "Esinikiw’ ezweni;",
+        "Si yalibingelela",
+        "Li vela ezulwini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Usuku loku phumula",
+        "Im’zuzu yal’imnandi;",
+        "I pholis’ ukukhala",
+        "Uz’ u qedw’ umsebenzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ilang’ eliligugu",
+        "Lokuthobel’ inkonzo;",
+        "Li vus’ is’phukuphuku",
+        "Lehlis’ izibusiso."
+      ]
+    }
+  ],
+  "revision": 1
+}

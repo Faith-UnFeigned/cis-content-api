@@ -1,0 +1,65 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Mukriste Pfuka",
+  "title_english": "No Christian, Awake",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mukriste Pfuka, Yesu Wa Lerisa, Tamela Xitlhangu Emavokweni,",
+        "Kongoma Muringi, Tiya Kongoma, Phaphuka U Langutana Na Nala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima Tserha, Tiya Mbilu, Tani Hi Nhenha, Kongoma Nala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khombo Ri Nga Fika U Tivonela,",
+        "U Nga Hundzuluki, Kongoma Mahlwen, Nala Wa Munyama, U Ta Hluriwa. Phaphuka U Langutana Na Nala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima Tserha, Tiya Mbilu, Tani Hi Nhenha, Kongoma Nala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Matimba Lwela Ndlela Ya Hosi, Hi Matimba Lwana Ku Fika Makumu,",
+        "Hatlisa, Landzela, Wa Ku Lerisa, Phaphuka U Languta Na Nala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima Tserha, Tiya Mbilu, Tani Hi Nhenha, Kongoma Nala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U Nga Kanakani U Le Kusuhi,",
+        "U Ta Ku Khongotela, Hi Tintswalo,",
+        "A Kambexa Rirhandzu Swanga Nambu, Phaphuka U Langute Na Nala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima Tserha, Tiya Mbilu, Tani Hi Nhenha, Kongoma Nala."
+      ]
+    }
+  ]
+}

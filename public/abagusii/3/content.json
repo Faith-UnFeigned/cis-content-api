@@ -1,0 +1,65 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Motogie Tat'Okorir' Amanene",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Motogie Tat'okorir' amanene,",
+        "Agancha'ens agato' Omwan'oye,",
+        "Akerua gokwa atosibi' ebibe,",
+        "Oyoranche anyore Obogima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mobake 'Monene, Ense emoigwe,",
+        "Mobake 'Monene, Abanto bagoke;",
+        "Inchwo ase Tata Yes'abarete,",
+        "Momotogie okorir' amanene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Okoborigwa ogoikeranu,",
+        "oyobwanchire nare na eira",
+        "Mosari'onde bwensi oramwegene,",
+        "Kegim'ere nanyore okwaberwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mobake 'Monene, Ense emoigwe,",
+        "Mobake 'Monene, Abanto bagoke;",
+        "Inchwo ase Tata Yes'abarete,",
+        "Momotogie okorir' amanene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Okorire na kwegeri'amanene,",
+        "Twagokire ime y'Omwana Yeso,",
+        "Nkob'ogokumia 'bochenu, 'bonene,",
+        "Tomoroche gator'as' orogendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mobake 'Monene, Ense emoigwe,",
+        "Mobake 'Monene, Abanto bagoke;",
+        "Inchwo ase Tata Yes'abarete,",
+        "Momotogie okorir' amanene."
+      ]
+    }
+  ],
+  "revision": 2
+}

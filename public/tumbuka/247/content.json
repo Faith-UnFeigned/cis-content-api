@@ -1,0 +1,66 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Mabelu Kucha",
+  "title_english": "Ring The Bells",
+  "hymnal_references": "CS 29",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mabelu kuchanya! kuli chimwemwe,",
+        "Para wakwananga wazgoka,",
+        "Dada wakumtemerera ku nthowa,",
+        "Mwana wakuzgewa wawera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "WangeLo iakwimba kuchanya,",
+        "Ntchindi, ntchindi na viding'indi",
+        "Wakuwombokwa wavwaLikika tu!",
+        "Na ntchindi wakwimbira Fumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mabelu kuchanya! kuli chimwemwe,",
+        "Wakuzgewa wang'anamuka,",
+        "Wakwananga wawezgeka k'heni,",
+        "Wababikaso mhanya uno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "WangeLo iakwimba kuchanya,",
+        "Ntchindi, ntchindi na viding'indi",
+        "Wakuwombokwa wavwaLikika tu!",
+        "Na ntchindi wakwimbira Fumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mabelu kuchanya! ch'phikiro sono,",
+        "wangelo wakwimba nkhanira,",
+        "Mtandazge chimwemwe ku wakwananga,",
+        "Munthu yumoza wababiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "WangeLo iakwimba kuchanya,",
+        "Ntchindi, ntchindi na viding'indi",
+        "Wakuwombokwa wavwaLikika tu!",
+        "Na ntchindi wakwimbira Fumu."
+      ]
+    }
+  ]
+}

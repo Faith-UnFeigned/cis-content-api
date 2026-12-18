@@ -1,0 +1,38 @@
+{
+  "index": "095",
+  "number": 95,
+  "title": "Si Londiwe Esontweni Elidlule",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi u si londile esontwen’ elidlule,",
+        "Si cel’ izibusiso lapha endlini kuWe.",
+        "Lalihle lelilanga!, Li khomba okuzayo.",
+        "Lalihle lelilanga!, Li khomba okuzayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nxa si cela umusa ngebizo loMsindisi;",
+        "Veza ubuso bAkho, uze u si sindise;",
+        "Siphe khona namhlanje, ukuphumula kwethu.",
+        "Siphe khona namhlanje, ukuphumula kwethu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Malandisw’ ivangeli kuzo zonke izoni;",
+        "Si bone izithelo khona enhliziyweni.",
+        "Ukuze iSabatha, li hlale li ngelethu.",
+        "Size si finyelele ekubuseni kwethu."
+      ]
+    }
+  ],
+  "revision": 1
+}

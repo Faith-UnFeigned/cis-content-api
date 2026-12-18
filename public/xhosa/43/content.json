@@ -1,0 +1,48 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Ukulala ku-Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ulele ku-Yesu yena,",
+        "Apho kunga khalwa khona;",
+        "Uzuz’ ubuthongo yena,",
+        "Ange dutywe ngabo khona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ulele ku-Yesu zole,",
+        "Ulele njal’ elindele;",
+        "Yen ekholwa ekhangele,",
+        "Une themba elingcwele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ulele ku-Yesu, cwaka,",
+        "Ulele ekuphumleni;",
+        "U-Msindisi onamandla,",
+        "Uya kumbiza ngalo mhla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ulele ku-Yesu i-Nkos’;",
+        "Wod’ avuswe ngu-Msindisi;",
+        "Ingcwaba asiloyiki,",
+        "Lakuvulwa ngu-Mphilisi."
+      ]
+    }
+  ],
+  "revision": 1
+}

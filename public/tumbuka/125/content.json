@@ -1,0 +1,65 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Pali Zuwa Pa Lupiri",
+  "title_english": "Sunlight In The Heart",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pali zuwa pa lupiri pali zuwa pa nyanja,",
+        "Ungweru ukuwoneka na pa utheka wuwo.",
+        "Kweni ungweru ukulu uli mu mtima wane,",
+        "Fumu mukukhala mumo mbungweru winu pera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ungweru, ungweru wa zu wa,",
+        "Ungweru wa mu mtima,",
+        "Yesu wafumye chitima,",
+        "MuLi zuwa mu mtima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndati ndireke chitima na vyakuvwala vyane,",
+        "Mndivwalikenge chimwemwe nakundipa 'ne nchindi,",
+        "Ndipo kwithu kwa kutowa uko mwandinozgera,",
+        "Nkhukhumbiska kufikako nditimrondezganinge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ungweru, ungweru wa zu wa,",
+        "Ungweru wa mu mtima,",
+        "Yesu wafumye chitima,",
+        "MuLi zuwa mu mtima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fumu yane mwandigula umoyo wane ngwinu,",
+        "Nyali ya chitemwa chinu yimgolerani imwe,",
+        "Ndipo kwithu kwa kutowa uko mwandinozgera,",
+        "Nkhukhumbiska kufikako nditimrondezganinge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ungweru, ungweru wa zu wa,",
+        "Ungweru wa mu mtima,",
+        "Yesu wafumye chitima,",
+        "MuLi zuwa mu mtima."
+      ]
+    }
+  ]
+}

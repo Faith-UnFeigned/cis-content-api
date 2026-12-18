@@ -1,0 +1,37 @@
+{
+  "index": "345",
+  "number": 345,
+  "title": "Yesu Araguhamagara!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yes'arahamagara, Munyabyaha ngwino,",
+        "Ubu turagusabira, Nyamuna ngwino,",
+        "Arakwiteze munyabyaha, Ngwino, Ngwino,",
+        "N'igihe cyo kumumenya, Nyamuna ngwino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nib'uremerewe n'ibyaha, Ngwino, Ngwino,",
+        "Yesu aragutur'uwo mutwaro ngwino,",
+        "Yesu n'umunyebambe, Munyabyaha ngwino,",
+        "Niwe wagucunguye, Munyabyaha ngwino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umv'ubury'akwinginga, Munyabyaha ngwino,",
+        "Ngwin'araguh'umugisha, Nyamuna ngwino,",
+        "Araguhamagara, Munyabyaha ngwino,",
+        "Ubu turagusabira, Nyamuna ngwino."
+      ]
+    }
+  ]
+}

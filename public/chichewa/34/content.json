@@ -1,0 +1,69 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Pokhala Mtendere",
+  "title_english": "When Peace Like A River",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pokhala mtendere mu mtimangamu, Pamene ndisaukanso,",
+        "Pamene mabvuto ndi akurudi, Moyo wangawu ngwabwinotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyowu (Moyowu) uli phee (uli phee).",
+        "Moyo wangawu ngwabwinotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngakhale Satana atizunza ’fe, Chiripo chitonthozocho;",
+        "Chifundo cha Kristu anafera ’fe, Kundipatsa ’ne moyo wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyowu (Moyowu) uli phee (uli phee).",
+        "Moyo wangawu ngwabwinotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uchimo unapachikidwa pomwe, Pa mtanda wa Yesu Mbuye,",
+        "Machimo angawo anatherapo, Mbuye wanga ndiyamika ’Nu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyowu (Moyowu) uli phee (uli phee).",
+        "Moyo wangawu ngwabwinotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ambuyathu tikhumba tsiku lija, Limene tidzaona ’Nu,",
+        "Lipenga limveke, tidzakondwatu, Pakukomana ndi Yesuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyowu (Moyowu) uli phee (uli phee).",
+        "Moyo wangawu ngwabwinotu."
+      ]
+    }
+  ],
+  "revision": 1
+}

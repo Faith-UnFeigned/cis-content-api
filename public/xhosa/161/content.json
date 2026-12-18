@@ -1,0 +1,48 @@
+{
+  "index": "161",
+  "number": 161,
+  "title": "Mna ne-Nkosi Yam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndino-Mhlobo wodidi, Ndimthanda kakhulu,",
+        "Undithantasa ngothando, Uthembekile kum;",
+        "’Ndinge hlali kude naYe, Ndingaba kufuphi,",
+        "Ngoko sihlala kunye ne-Nkosi yam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiyatyhafa, ndidinwe, Undazi ndingento,",
+        "Az’ andayamise kuye, ena luncedo lwam;",
+        "Nguy’ ondikhokhel’ endlelen’, Kukhanye kamnandi;",
+        "Ngoko sihamba kunye ne-Nkosi yam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndimxela zonk’ intsizi, Kwa nokuvuya kwam,",
+        "Nako ukukholiswa kwam, Nokukhathazayo;",
+        "Yena uthi mandenze nje, Nohlobo lokwenza,",
+        "Ngoko sithetha kunye ne-Nkosi yam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uyalaz’ unxano lwam, Lokuzuza umntu,",
+        "Uthi ngoko andithume, Ngelizwi lothando,",
+        "Ndazise ngothando lwakhe, Nangokufa kwaKhe,",
+        "Sisebenza kunye-ke ne-Nkosi yam."
+      ]
+    }
+  ],
+  "revision": 1
+}

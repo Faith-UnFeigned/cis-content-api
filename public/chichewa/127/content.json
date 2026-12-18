@@ -1,0 +1,54 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Mulungu Asamalabe",
+  "title_english": "He Loves Me, Too",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulungu asamalabe Mbalame zonsezo;",
+        "Ngatitu azikondadi, Akonda inenso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andikonda, andikonda, Akonda inenso;",
+        "Akonda zinthu zonsezo, Akonda inenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Maluwa mthengo monsemo Apanga Mbuyeyo;",
+        "Ngatitu awakondadi, Akonda inenso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andikonda, andikonda, Akonda inenso;",
+        "Akonda zinthu zonsezo, Akonda inenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulungu, mlengi wathuyo Apanga zonsezo;",
+        "Samaiwala ana ’ke, Akonda onsewo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andikonda, andikonda, Akonda inenso;",
+        "Akonda zinthu zonsezo, Akonda inenso."
+      ]
+    }
+  ],
+  "revision": 1
+}

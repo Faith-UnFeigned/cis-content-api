@@ -1,0 +1,83 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Namwandama Bwana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Namwandama Bwana, kwa alilonena, njia zangu huning’azia",
+        "Na nikimridhisha, atanidumisha, taamini nitii pia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuamini, njia pekee ni hii,",
+        "Ya furaha kwa Yesu, amini ukatii."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Giza sina kwangu, wala hata wingu, yeye mara huviondoa,",
+        "Woga wasiwasi, sononeko basi, huamini nitii pia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuamini, njia pekee ni hii,",
+        "Ya furaha kwa Yesu, amini ukatii."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Masumbuko yote, sikitiko lote, kwa mapenzi hunilipia,",
+        "Baa dhara dhiki, vivyo hubariki, taamini nitii pia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuamini, njia pekee ni hii,",
+        "Ya furaha kwa Yesu, amini ukatii."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mimi sitajua, raha sawasawa, ila yote Yesu kumtoa,",
+        "Napata fadhili, na radhi kamili, taamini nitii pia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuamini, njia pekee ni hii,",
+        "Ya furaha kwa Yesu, amini ukatii."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nitamfurahia, na kumtumaini, majumbani na njia-njia;",
+        "Agizo natenda; nikitumwa huenda, huamini, nitii pia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuamini, njia pekee ni hii,",
+        "Ya furaha kwa Yesu, amini ukatii."
+      ]
+    }
+  ],
+  "revision": 1
+}

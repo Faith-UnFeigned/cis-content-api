@@ -1,0 +1,66 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Nako Ya Gobuna",
+  "title_english": "Harvest Time",
+  "hymnal_references": "CH 627",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yo a tšwago a dutše",
+        "A lla, Ka peu ya lerato",
+        "A se lape a robala",
+        "O humana tšhegofatšo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlokomela ge wena molemi!",
+        "Mabele a budule",
+        "Bona mašemo a šweufetše",
+        "Puno e kgauswi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Go wa phoka ya godimo",
+        "Letšatši le hlabile",
+        "Go nea tše hlokegago",
+        "Go bakgethwa bohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlokomela ge wena molemi!",
+        "Mabele a budule",
+        "Bona mašemo a šweufetše",
+        "Puno e kgauswi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bjala peu o se lape",
+        "O se ke wa boifa",
+        "Tiišetša sekhwi bothateng",
+        "O tlo buna tše botse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlokomela ge wena molemi!",
+        "Mabele a budule",
+        "Bona mašemo a šweufetše",
+        "Puno e kgauswi"
+      ]
+    }
+  ]
+}

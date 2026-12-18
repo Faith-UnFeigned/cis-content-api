@@ -1,0 +1,99 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Tshepa O Theetse",
+  "title_english": "Trust And Obey",
+  "hymnal_references": "CH 582",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ge re sepela le Morena leseding",
+        "Kgalalelo tumišo tseleng",
+        "Re dire that' wa 'Gwe o tlo ba le rena",
+        "Ge re tshepa gape re mokwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshep 'o theetse ga",
+        "go tselapedi ya go thaba",
+        "Moreneng, Ka ntle le go mokwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga go na moriti, ga go na le leru",
+        "Go myemyela ga 'Gwe di toge",
+        "Ga go okaokwe ga go na poifo",
+        "Tšohle re tshepa re Mokwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshep 'o theetse ga",
+        "go tselapedi ya go thaba",
+        "Moreneng, Ka ntle le go mokwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ga go na morwalo ga go na manyami",
+        "Eupša tšohle o di lefile",
+        "Ga go na sello le go selekega",
+        "Go kaone ge re tshepa re kwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshep 'o theetse ga",
+        "go tselapedi ya go thaba",
+        "Moreneng, Ka ntle le go mokwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ga re na sešupo sa rato la gagwe",
+        "Ge re sešo re lahle tšohle",
+        "Toko a re bontshe, Lethabo a re fe",
+        "Tšohle go ba tshepang ba kwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshep 'o theetse ga",
+        "go tselapedi ya go thaba",
+        "Moreneng, Ka ntle le go mokwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Le go mo direleng, Re dule dinaong",
+        "Go ba re sepele le yena",
+        "A laele re dire, A rome re yentshe",
+        "Re se tšhoge, Re kwe re tshepe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshep 'o theetse ga",
+        "go tselapedi ya go thaba",
+        "Moreneng, Ka ntle le go mokwa"
+      ]
+    }
+  ]
+}

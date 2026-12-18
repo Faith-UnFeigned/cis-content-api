@@ -1,0 +1,40 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Ekusuhi Na Wena Hosi",
+  "title_english": "Nearer Still Nearer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekusuhi Na Wena Hosi, Ndzi Tshinete Wena Mponisi;",
+        "Ndzi Vukarhe Xifuven Xaku, U Ndzi Hlayisa Eku Wiseni, U Ndzi Hlayisa Eku Wiseni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Hava Nchumu Ku Nyikela, Handle Ka Mbilu Leya Manyala; Ndzi Tengise Hi Ngati Ya Wena,",
+        "Yesu Wena Muponisi Wanga, Ndza Titshineta Ndzi Amukele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Lava Ku Va N’wana Waku, Sweswi Ndzi Hambana Na Vudyoho;",
+        "Ndzi Tshika Vubihi Hinkwabyo, Ndzi Lava Yesu La Vambiweke, Ndzi Lava Yesu La Vambiweke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndzi Ta Ka Wena Ndza Ha Hanya, Ndzi Ko Ndzi Nghena Ku Kwetsimeni;",
+        "Ndzi Tshama Kona Hi Masiku, Ekusuhani Na Wena Hosi, Ekusuhani Na Wena Hosi."
+      ]
+    }
+  ]
+}

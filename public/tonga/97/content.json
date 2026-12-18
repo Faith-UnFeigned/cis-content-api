@@ -1,0 +1,49 @@
+{
+  "index": "097",
+  "number": 97,
+  "title": "Juse U Vuna",
+  "title_english": "We Have Heard",
+  "hymnal_references": "CS 78 AH 196 CH 637 SDAH 340",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Telela ku komana, uvuna, uvuna;",
+        "Ko mwaya ku komana, u vuna, u vuna",
+        "Tolaka&#213;mbo ku masi, konse kwitala lwizi",
+        "Koya ookwamba Mwami, u vuna, u vuna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kompolola bunene, u vuna, u vuna,",
+        "Ko bambila ba bisyi, u vuna, u vuna,",
+        "Ko imbisya ziluzi, awebo lwizi vuwa",
+        "Inyika I la kwimba, u vuna, u vuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Koimbisya mumamba, u vuna, u vuna;",
+        "A lufu lwakwe Jesu, u vuna, u vuna;",
+        "Uimbe mangolezya, no ulomba luzyalo",
+        "Imba ku koma cumbwe, u vuna, u vuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Luwo a lu ambisye, u vuna, u vuna;",
+        "Masi akomanisye, u vuna, uvuna;",
+        "Mo mpolole ku vunwa, malundu o milindi",
+        "A lwimbo lwa ku koma, u vuna, u vuna."
+      ]
+    }
+  ]
+}

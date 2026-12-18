@@ -1,0 +1,44 @@
+{
+  "index": "236",
+  "number": 236,
+  "title": "Mosa Oa Hae O Lerato.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsohela thabong moea oa ka ’Me, Bina poko ea Molopolli,",
+        "O batla thoko ho ’na, Rato la hae le mosa,",
+        "Moea oa hae, Moea oa Hae, Ke lerato le leholo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A mpona ke le ts’enyehong, ’Me a nthata hona teng,",
+        "A mpoloka tahlehong, Mosa oa Hae o lerato.",
+        "Mosa oa ae, Mosa oa Hae, Ke lerato le leholo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Leha lira li le ngata, Lefu le thiba tsela,",
+        "O nkhula ka ka paballo, Mosa oa hae o lerato,",
+        "Mosa oa Hae, Ke lerato le leholo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha tsietsi joale ka leru, Le lets’o e tla e luma,",
+        "O ema haaufi le ’na, Mosa oa Hae o lerato,",
+        "Mosa oa Hae, Mosa oa Hae, Ke lerato le leholo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,39 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "Ambuye Wathu Yesu, Mubwera Liti?",
+  "title_english": "How Long",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ambuye wathu Yesu, Mubwera liti ko?",
+        "Mitima yatopadi, Muchedweranji ko?",
+        "Lidzadza liti tsiku Lonyezimiralo,",
+        "Limene anthu anu Adzakondweranso?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Musiya mpaka liti, Ee, nyumba yanuyo?",
+        "Mwachedwachedwa, Mbuye, Ambiri agwatu;",
+        "Agwidwa ndi za dziko, Antchito anuwo;",
+        "Atsalatu pang’ono Oyang’anira ’Nu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dzutsani anthu anu, Tumani mauwo;",
+        "Anene anthu onse, Akudza Mbuyeyo!",
+        "Ziyake nyali zathu, Tivale bwinotu.",
+        "Tikonze mtima wathu, Kuona Mbuyeyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

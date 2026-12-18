@@ -1,0 +1,29 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Tiyeni Akhristu",
+  "title_english": "Onward, Christian Soldiers!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tiyeni, wakhristu, tipote homwa,",
+        "Yesu nkhoswe yithu yikurongozga,",
+        "Fumu yakuchanya yatinenera,",
+        "Na ndembera zake zikudangira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakhristu tiyeni, tipote homwa,",
+        "Yesu nkhoswe yithu yikurongozga.",
+        "Awo mba Satana wakuchimbira,",
+        "Mpingo wa wakhristu ukuwaruska,",
+        "Atana wakopa para tikwimba,",
+        "Koreskani sumu, mwa'bali withu."
+      ]
+    }
+  ]
+}

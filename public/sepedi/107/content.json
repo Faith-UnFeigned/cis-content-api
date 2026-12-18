@@ -1,0 +1,78 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Mpotše Taba Ka Jeso",
+  "title_english": "Tell Me The Story Of Jesus.",
+  "hymnal_references": "AH 82 CH 534",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpotše taba ka ga Jeso",
+        "E ngwale pelong ya ka",
+        "Mpotše mafoko 'a mabose",
+        "A fetago le todi",
+        "Mpotše koš'a mangeloi",
+        "Ge Jeso a belegwa",
+        "Kgalalelo go Modimo",
+        "Khutšo e be lefaseng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpotše taba ka ga Jeso",
+        "E ngwale pelong ya ka",
+        "Mpotše mafoko 'a mabose",
+        "A fetago le todi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A ila dijo 'ganateng",
+        "Bolela matšatši ao",
+        "A lekwa dibeng tša rena",
+        "Mme a fenya pheletšong",
+        "Bolela mešomo ya Gwe",
+        "Le mathata a Gagwe",
+        "A nyatšiwa a hlorišwa",
+        "A se na gae a hloka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpotše taba ka ga Jeso",
+        "E ngwale pelong ya ka",
+        "Mpotše mafoko 'a mabose",
+        "A fetago le todi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bolela papolo ya 'Gwe",
+        "A kwešwa le bohloko",
+        "Bolela ka bitla la 'Gwe",
+        "Bolela tsogo ya'Gwe",
+        "Lerato le le bonolo",
+        "Le bonagala botse",
+        "Nke ke lle ge o seba",
+        "Rato la phološ' oa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpotše taba ka ga Jeso",
+        "E ngwale pelong ya ka",
+        "Mpotše mafoko 'a mabose",
+        "A fetago le todi"
+      ]
+    }
+  ]
+}

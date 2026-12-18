@@ -1,0 +1,76 @@
+{
+  "index": "353",
+  "number": 353,
+  "title": "Mu Maboko Ya Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mu maboko ya Yesu,",
+        "Ndi mu gituza cye!",
+        "Mpabon'umunezero,",
+        "Kubw'urukundo rwe.",
+        "Mbega ngo ndaririmba,",
+        "Nk'abamarayika:",
+        "Aho hantu heza,",
+        "Ku Nyanja ya Yasipi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu maboko ya Yesu,",
+        "Ndi mu gituza cye;",
+        "Mpabon'umunezero,",
+        "Kubw'urukundo rwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu maboko ya Yesu,",
+        "Anyitaho rwose;",
+        "Ntsind'ibigeragezo,",
+        "Ni ho nesh'icyaha.",
+        "Mu maboko ya Yesu,",
+        "Hehe n'umubabaro!",
+        "Ntabwo ngishidikanya,",
+        "Yes'amar'ubwoba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu maboko ya Yesu,",
+        "Ndi mu gituza cye;",
+        "Mpabon'umunezero,",
+        "Kubw'urukundo rwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu Mukunzi wanjye,",
+        "Wowe nihishamo;",
+        "Ni wowe niringira,",
+        "Wowe wampfiriye.",
+        "Gitare gikomeye,",
+        "Ndagutegereje;",
+        "Nuza ku manywa cyangwa",
+        "nijor'uzanjyana!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu maboko ya Yesu,",
+        "Ndi mu gituza cye;",
+        "Mpabon'umunezero,",
+        "Kubw'urukundo rwe."
+      ]
+    }
+  ]
+}

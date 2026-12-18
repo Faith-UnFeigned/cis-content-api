@@ -1,0 +1,48 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Sun Of My Soul",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sun of my soul, O Saviour dear!",
+        "It is not night if thou be near:",
+        "O may no earth-born arise",
+        "To hide thee from thy servants eyes"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "When soft the dews of kindly sleep",
+        "My weary eyelids gently steep,",
+        "Be my last thought-how sweet to rest",
+        "Forever on my Savior’s breast!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abide with me from morn till eve,",
+        "For without thee I cannot live;",
+        "Abide with me when night is nigh,",
+        "For without thee I dare not die."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Be near and bless me when I wake,",
+        "Ere thro` the world my way I take;",
+        "Till in the ocean of thy love",
+        "I lose myself in heaven above."
+      ]
+    }
+  ],
+  "revision": 1
+}

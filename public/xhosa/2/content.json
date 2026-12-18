@@ -1,0 +1,72 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Emnyango",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "i-Nkosi seyisemnyango, Eyathwala umnqamlezo;",
+        "Ngoku abalungileyo, Baya phila ngayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Emnyango . . . emnyango. . . i-Nkosi ifikil’ emnyango;",
+        "Iyeza, iyeza, Seyifikil’ emnyango.",
+        "(Iyeza iNkosi, Iyeza iNkosi; Seyifikil’ emnyango)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Into zonke zibonisa, ’kuza kwayo kusondele;",
+        "Siza kubona kamsinya, Ukuza kokusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Emnyango . . . emnyango. . . i-Nkosi ifikil’ emnyango;",
+        "Iyeza, iyeza, Seyifikil’ emnyango.",
+        "(Iyeza iNkosi, Iyeza iNkosi; Seyifikil’ emnyango)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ninga khangel’ emhlabeni, Inkathazo azipheli;",
+        "Kuza kufik’ uMsindisi, Abhangis’ ukufa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Emnyango . . . emnyango. . . i-Nkosi ifikil’ emnyango;",
+        "Iyeza, iyeza, Seyifikil’ emnyango.",
+        "(Iyeza iNkosi, Iyeza iNkosi; Seyifikil’ emnyango)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Khona ezweni elitsha, Sosoloko singabatsha;",
+        "Apho kungekho nkathazo, Kude kube nini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Emnyango . . . emnyango. . . i-Nkosi ifikil’ emnyango;",
+        "Iyeza, iyeza, Seyifikil’ emnyango.",
+        "(Iyeza iNkosi, Iyeza iNkosi; Seyifikil’ emnyango)"
+      ]
+    }
+  ],
+  "revision": 1
+}

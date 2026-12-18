@@ -1,0 +1,98 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Rejoice, Ye Pure In Heart!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rejoice, ye pure in heart!",
+        "Rejoice, give thanks, and sing;",
+        "Your festal banner wave on high,",
+        "The cross of Christ your King."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rejoice! Rejoice!",
+        "Rejoice, give thanks, and sing!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "With voice as full and strong",
+        "As ocean’s surging praise,",
+        "Send forth the sturdy hymns of old,",
+        "The psalms of ancient days."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rejoice! Rejoice!",
+        "Rejoice, give thanks, and sing!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "With all the angel choirs,",
+        "With all the saints on earth",
+        "Pour out the strains of joy and bliss,",
+        "True rapture, noblest mirth."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rejoice! Rejoice!",
+        "Rejoice, give thanks, and sing!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yes, on through life’s long path,",
+        "Still chanting as ye go;",
+        "From youth to age, by night and day,",
+        "In gladness and in woe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rejoice! Rejoice!",
+        "Rejoice, give thanks, and sing!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Praise Him who reigns on high,",
+        "The Lord whom we adore",
+        "The Father, Son, and Holy Ghost",
+        "One God forevermore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rejoice! Rejoice!",
+        "Rejoice, give thanks, and sing!"
+      ]
+    }
+  ],
+  "revision": 1
+}

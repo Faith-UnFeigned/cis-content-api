@@ -1,0 +1,77 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Yima Mbuli Sicamba",
+  "title_english": "Stand Like The Brave",
+  "hymnal_references": "CS 508 AH 367 CH 576 SDAH 610",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Buka mu Klistu Mwami Ula kwita,",
+        "Ubweze zilwanyo mu manza ako;",
+        "Kulwana musunki ca kuta yowa,",
+        "Ube sicamba umutande mubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uta yoowi, Uta yoowi, Uta yoowi,",
+        "Umu tande mubi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cenjela, yuma lwana, Uta yoowi;",
+        "Uta cebi yuma, koya Sinkondo,",
+        "Babi ba musinze naa waba koma;",
+        "Ube Sicamba umu tande mubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uta yoowi, Uta yoowi, Uta yoowi,",
+        "Umu tande mubi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulumbe wa Mwami uunke koonse;",
+        "Koyuma kolwana limwi ukone,",
+        "Aku sololele koonse nkwayanda;",
+        "Ube Sicamba umu tandemubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uta yoowi, Uta yoowi, Uta yoowi,",
+        "Umu tande mubi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Musololi uli afwafwi tonka;",
+        "Siluse ula tupa kukomana,",
+        "A luyando lwini wa ka tuyanda;",
+        "Ube Sicamba umu tande mubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uta yoowi, Uta yoowi, Uta yoowi,",
+        "Umu tande mubi."
+      ]
+    }
+  ]
+}

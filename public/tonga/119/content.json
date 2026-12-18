@@ -1,0 +1,69 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Guwo Lisanzya",
+  "title_english": "The Cleansing Wave",
+  "hymnal_references": "CS 110 AH 375 CH 598 SDAH 332",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lino ndabona iguwo, Mwiinzo utasimpi",
+        "Jesu Mwami utuvuna waka fwida toonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndabona tinti libotu ndinjile, Linditubye bu,",
+        "Alumbwe Mwami mubotu, A tinti linditubye bu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndabona cilengwa cipya, Bulowa buvuna",
+        "Cilaamba buumi bumana, Bukunka a meenda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndabona tinti libotu ndinjile, Linditubye bu,",
+        "Alumbwe Mwami mubotu, A tinti linditubye bu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndaenda mukusalala, Ndasiya zya nyika,",
+        "Moyo wangu wakomana kutambula Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndabona tinti libotu ndinjile, Linditubye bu,",
+        "Alumbwe Mwami mubotu, A tinti linditubye bu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Luse lukankamanisya, Watila bulowa,",
+        "Jesu alike ulizyi wakafwida ime."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndabona tinti libotu ndinjile, Linditubye bu,",
+        "Alumbwe Mwami mubotu, A tinti linditubye bu."
+      ]
+    }
+  ]
+}

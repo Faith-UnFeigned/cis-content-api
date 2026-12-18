@@ -1,0 +1,35 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Nitembee Nawe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nitembee nawe Mungu, alivyotembea Henoko,",
+        "Mkono wangu uushike, unene nami kwa pole,",
+        "Ingawa njia siioni, Yesu nitembee nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siwezi tembea pekee, pana dhoruba angani,",
+        "Mitego ya miguu elfu, adui wengi hufichwa,",
+        "Uitulize bahari, Yesu nitembee nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ukinishika mkono, anasa kwangu hasara,",
+        "Kwa nguvu nitasafiri, ‘tautwika msalaba,",
+        "Hata mji wa Sayuni, Yesu nitembee nawe."
+      ]
+    }
+  ],
+  "revision": 1
+}

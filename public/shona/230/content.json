@@ -1,0 +1,65 @@
+{
+  "index": "230",
+  "number": 230,
+  "title": "Ini Ndini Nzira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tese taita sehwayi dzapumhuka kure;",
+        "Ndingaona senyi nzira yekuva mudanga?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi...rinzira...,Idi...upenyu...",
+        "(Ndirinzira, ndirinzira, Ndirinzira Idi upenyu)",
+        "Hawu uyi kuna Baba asineni.",
+        "Ndiri...rinzira...,Idi...upenyu...",
+        "(Ndirinzira, ndirinzura, Ndirinzira Idi upenyu)",
+        "Hawu uyi kuna Baba aineni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndatenderedzwa nenhamo Mwari anondinzwa;",
+        "Apo wazhinji wochema, Ndoziva senyi idi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi...rinzira...,Idi...upenyu...",
+        "(Ndirinzira, ndirinzira, Ndirinzira Idi upenyu)",
+        "Hawu uyi kuna Baba asineni.",
+        "Ndiri...rinzira...,Idi...upenyu...",
+        "(Ndirinzira, ndirinzura, Ndirinzira Idi upenyu)",
+        "Hawu uyi kuna Baba aineni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuna Kristu nzira nedi, Handicha pumhuki;",
+        "Ondi isa kuna Baba; Kumusha wembiri"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi...rinzira...,Idi...upenyu...",
+        "(Ndirinzira, ndirinzira, Ndirinzira Idi upenyu)",
+        "Hawu uyi kuna Baba asineni.",
+        "Ndiri...rinzira...,Idi...upenyu...",
+        "(Ndirinzira, ndirinzura, Ndirinzira Idi upenyu)",
+        "Hawu uyi kuna Baba aineni."
+      ]
+    }
+  ],
+  "revision": 1
+}

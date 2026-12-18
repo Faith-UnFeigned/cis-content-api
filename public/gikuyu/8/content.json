@@ -1,0 +1,44 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Njigua Ngikaya (NZK 8)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Njigua ngĩkaya, Njiguĩra tha, Ndũhiũhe, Mũkũũri Mũnene,",
+        "Ngoro yakwa rĩu nĩwe yetereire, ũka ũka rĩu",
+        "Ndũire njũrũraga irĩma-inĩ,",
+        "Ndorire ngiuma gwitũ mũcĩĩ",
+        "Njoya ũnjokie kiugũ-inĩ giaku kĩega",
+        "ũka ũka rĩu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndaraga nja Ndirĩ nyũmba, Ndũkĩhiũhe, Mũkũũri Mũnene,",
+        "Ingĩkuona no njigue ta ndĩ na muoyo, ũka ũka rĩu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngũigua ndĩ nyiki, O na nganoga, Hiũha, Mũkũũri Mũnene,",
+        "Ngwenda gũkuona, Na tũcemanie nawe, ũka ũka rĩu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndũgite ngoro Hehenjeku, Ndũhiũhe, Mũkũũri Mũnene,",
+        "Njigua ngĩkaya, ngũkũhoya ũhiuhe, ũka ũka rĩu."
+      ]
+    }
+  ],
+  "revision": 1
+}

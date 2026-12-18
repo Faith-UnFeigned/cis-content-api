@@ -1,0 +1,49 @@
+{
+  "index": "283",
+  "number": 283,
+  "title": "Kodi Ndiwe? Kodi Ndine?",
+  "title_english": "Shall You? Shall I?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wina adzalowa pakhomo, Msanga posacedwa,",
+        "Adzadya za ulemelero, Kodi Ndiwe? Kodi ndine?",
+        "Podzakondwerera kosatha; Kodi ndiwe? Kodi Ndine?",
+        "Wina adzayenda m’miseu, Nadzakhalandi masomphenya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wina adzatula katundu, Msanga Posacedwa",
+        "Nadzalandiratu korona, Kodi ndiwe? Kondi ndine?",
+        "Wina adzaonatu Mfumu, Atamasuka ku zadziko,",
+        "Nadzakondwa naye k osatha; Kodi ndiwe? Kodi ndine?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wina ’dzagogoda citseko, Msanga Posacedwa",
+        "Nadzamvatu, Sindikudziwa, Kodi Ndiwe? Kodi ndine?",
+        "Poitana sadzamu yankha, Citseko citatsekedwatu,",
+        "Ndipo sadzalandira mphotho; Kodi ndiwe? Kodi ndine?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wina adzaimbatu nyimbo, Msanga posacedwa",
+        "Pamodzi ndi owomboledwa, Kodi ndiwe, kodi ndine?",
+        "Wina adzakakondwerera, Ndi okondedwa pa dookolo,",
+        "Ataomboledwa kosatha; kodi ndiwe? Kodi ndine?"
+      ]
+    }
+  ],
+  "revision": 1
+}

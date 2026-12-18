@@ -1,0 +1,68 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Ke Ea U rata Morena.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke ea U rata Morena, o feta lefats’e;",
+        "Hoba U mphile khotso, E sa senyeheng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ho’a boleloa hohle, Ka ’rato le ntletseng.",
+        "Ha h’oa boleloa hohle, Mali A ntlhatsoitseng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U haufi ho fetisa, Bohle ba lefats’e;",
+        "Khopolo ea Hao e monate Ho fetisa pina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ho’a boleloa hohle, Ka ’rato le ntletseng.",
+        "Ha h’oa boleloa hohle, Mali A ntlhatsoitseng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U mphile le eona thabo, ’Me ke tla nyakalla;",
+        "Kantle ho lerato la Hao, Ke lula ka ts’oabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ho’a boleloa hohle, Ka ’rato le ntletseng.",
+        "Ha h’oa boleloa hohle, Mali A ntlhatsoitseng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "’Moloki e motle oa ka, Ho tla lula joang teng;",
+        "Ha tsela ena e le ntle, Ha kena le Uena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ho’a boleloa hohle, Ka ’rato le ntletseng.",
+        "Ha h’oa boleloa hohle, Mali A ntlhatsoitseng."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,60 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Kusalala Mumoyo",
+  "title_english": "There Is Sunlight In The Heart",
+  "hymnal_references": "CS 229 AH 256 CH 612",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kula sa&#213;la a cilundu, Kulasalal &#213;alwizyi;",
+        "Kulasalala kula mweka, Acibanda cibotu,",
+        "Pesi kusalala kwini kuzuzya moyo onse,",
+        "Nkaambo mwakal &#212;omo Jesu, Mula salala lyonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusalala o kusalala, Kusalala mu moyo,",
+        "Jesu wagusya kupenga, Nkusalala mu moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndasowa kupenga kwangu, Mbuli cisani cibi,",
+        "Mbondisakizya kuloma, Wandizuzya Kulumba,",
+        "Aku munzi wa bulemu, Ngowaka ndijanina,",
+        "Moyo wangu ula unka, Moyo ula cilila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusalala o kusalala, Kusalala mu moyo,",
+        "Jesu wagusya kupenga, Nkusalala mu moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mufutuli wandi ula, Abuumi bwangu bonse,",
+        "Kusalala kwa luyando, Kusalalile ndime,",
+        "Aku munzi wa bulemu, Ngowaka ndijanina,",
+        "Moyo wangu ula unka, Moyo ula cilila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusalala o kusalala, Kusalala mu moyo,",
+        "Jesu wagusya kupenga, Nkusalala mu moyo."
+      ]
+    }
+  ]
+}

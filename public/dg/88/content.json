@@ -1,0 +1,45 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Du haut des cieux",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Du haut des cieux, Jésus vient dans sa gloire,",
+        "Tous ses élus peuvent le contempler.",
+        "Au chœur des anges,",
+        "Nos voix se mélangent.",
+        "Gloire à toi Seigneur!",
+        "Amen, alléluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nous jouirons du fruit de sa victoire,",
+        "Car notre roi vient pour nous libérer.",
+        "Au chœur des anges,",
+        "Nos voix se mélangent.",
+        "Gloire à toi Seigneur!",
+        "Amen, alléluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "De nos douleurs, il n’est plus de mémoire,",
+        "À son triomphe, il veut nous associer.",
+        "Au chœur des anges,",
+        "Nos voix se mélangent.",
+        "Gloire à toi Seigneur!",
+        "Amen, alléluia!",
+        "Amen, alléluia!"
+      ]
+    }
+  ],
+  "revision": 1
+}

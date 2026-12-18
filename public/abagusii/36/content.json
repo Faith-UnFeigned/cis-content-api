@@ -1,0 +1,48 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Yeso Nagwanchire Aye Noyone",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yeso nagwanchire, Aye noyone;",
+        "Natigir' ebibe nchiche as'ore,",
+        "'Moboria one, naye ogontoria;",
+        "Onye nagwanchete, Rirorio mbono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nagwanchire bun'Aye kwanyanchete;",
+        "'Kabogori' ebibe aria kalwari,",
+        "Ngwanch'as'okobek'engata y'amagwa;",
+        "Onye nagwanchete rirorio mbono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngwanch'as'obogima, n'as'amakweri;",
+        "Naende ngotogie, buna nde moyo,",
+        "Nintebe komberete ang'e gokwa;",
+        "Onye nagwanchete, Rirorio mbono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Bomenyo bw'omogok' otakoera;",
+        "Ngosasime botambe agwo Igoro,",
+        "Nintere n'egutw' ekomekameka;",
+        "Onye nagwanchete, Riririo mbono."
+      ]
+    }
+  ],
+  "revision": 2
+}

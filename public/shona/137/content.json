@@ -1,0 +1,76 @@
+{
+  "index": "137",
+  "number": 137,
+  "title": "Tora Hako Pasi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ungatore hako pasi",
+        "Nerufaro rwaro rwese",
+        "Asi ndipe hangu Jesu",
+        "Anogara narini"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsitsi dzake dzakadzama, Nerudorwo rukuru",
+        "Rununuro rwakakomba, Chitsidzo che upenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ungatora hako pasi",
+        "Undipe hangu Jesu",
+        "Anondi nyaradza mweya",
+        "Naya ndinozoimba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsitsi dzake dzakadzama, Nerudorwo rukuru",
+        "Rununuro rwakakomba, Chitsidzo che upenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ungatora hako pasi",
+        "Undipe hangu Jesu",
+        "Ndione kufara kwake",
+        "Kondifadza munzira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsitsi dzake dzakadzama, Nerudorwo rukuru",
+        "Rununuro rwakakomba, Chitsidzo che upenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ungatora hako pasi",
+        "Undipe hangu Jesu",
+        "Ndinosimbira m’chinjiko",
+        "Dakara ndimuone"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsitsi dzake dzakadzama, Nerudorwo rukuru",
+        "Rununuro rwakakomba, Chitsidzo che upenyu"
+      ]
+    }
+  ],
+  "revision": 1
+}

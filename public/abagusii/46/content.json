@@ -1,0 +1,65 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Nkoro Nere N'Omogoko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkoro nere n'omogoko;",
+        "Gankomotogi' Omonene",
+        "Ning' orabotogie rende;",
+        "Obwanchani 'obo bw' ogokumia?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Obwanchani bw'ogokumia",
+        "Bw'ogokumia bwa Yeso",
+        "Obwanchani, bw'ogokumia",
+        "Bw'ogokumia bwa Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nere okong'a' mogoko;",
+        "Omorembe Oborabu",
+        "'Riogo 'nguru ase enkoro;",
+        "Obwanchani' obobw' ogokumia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Obwanchani bw'ogokumia",
+        "Bw'ogokumia bwa Yeso",
+        "Obwanchani, bw'ogokumia",
+        "Bw'ogokumia bwa Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Onyigwe gankorangeria;",
+        "Onyimokie, 'kero nkogwa",
+        "'S'obogima, nas'ogokwa;",
+        "N'obwanchani 'obo bw' ogokumia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Obwanchani bw'ogokumia",
+        "Bw'ogokumia bwa Yeso",
+        "Obwanchani, bw'ogokumia",
+        "Bw'ogokumia bwa Yeso."
+      ]
+    }
+  ],
+  "revision": 2
+}

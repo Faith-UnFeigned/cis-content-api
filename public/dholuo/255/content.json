@@ -1,0 +1,67 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Ka Tichwa Oserumo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ka tichwa oserumo, ka wasetieko ng`wewa;",
+        "Mi nyithindi, yueyoni,",
+        "nyaka chieng`, Wuonwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwasetieko lwenjewa,",
+        "koseneg jasikwa;",
+        "Eka wanayud kuomi,",
+        "kuwe ma nyaka chieng`."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka mudho me piny norum,",
+        "ka ndalo Ruodhwa noru;",
+        "Mondo wane chieng` mari,",
+        "Ler ma nyaka chieng`."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chieng` ma chunywa noyud mor,",
+        "nikech kuyo orumo;",
+        "Ywe pi wang`wa, miwa mor,",
+        "Mor ma nyaka chieng`."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ka ji timonwa malit,",
+        "Mi watim machal Yesu;",
+        "Puonjwa herani maler,",
+        "Hera mochwere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Kaw ngimawa orumo,",
+        "kendo liel oruakowa;",
+        "Ruodh ngima mond` imiwa,",
+        "ngima mochwere."
+      ]
+    }
+  ],
+  "revision": 2
+}

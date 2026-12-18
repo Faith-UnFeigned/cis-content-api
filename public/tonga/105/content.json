@@ -1,0 +1,57 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Ulakwaangulula",
+  "title_english": "Able To Deliver",
+  "hymnal_references": "CS 30",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami ujisi nguzu, Kompolola konse, Ulaangulula,",
+        "Boonse bamu lomba,  Bali mumulilo, Aba soweka,",
+        "Jesu ula futusya bamu zumina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulaangulula, Ulakufutusya",
+        "Na wazumina musa, Na wamukendwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwami ujisi nguzu, Hena ulagwasya, Hena ula nguzu,",
+        "Zya kundinununa? Nda&#213;mbile masimpe nguwaka bambulwa,",
+        "Ula nguzu kugusya ntambo zya mubi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulaangulula, Ulakufutusya",
+        "Na wazumina musa, Na wamukendwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwami ujisi nguzu uta yo&#213;wi, Yuma ula munyonena,",
+        "Ula kuvuna, Uta yo&#213;wi mubi kojatisya Jesu,",
+        "Utalengauli nyonena Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulaangulula, Ulakufutusya",
+        "Na wazumina musa, Na wamukendwa."
+      ]
+    }
+  ]
+}

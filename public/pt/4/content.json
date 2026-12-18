@@ -1,0 +1,38 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Louvor ao Trino Deus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ó anjos e homens, dai a Deus louvores,",
+        "Pois Sua graça dá aos pecadores.",
+        "Ó firmamento, Céus, e mar e Terra,",
+        "Sim, dai louvor a Deus!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vós, ó remidos, dai louvor a Cristo,",
+        "Tal sacrifício, oh! jamais foi visto!",
+        "A Sua morte Seu amor revela,",
+        "Sim, adorai Jesus!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Quão insondável é o amor divino!",
+        "O Santo Espírito ilumina o mundo;",
+        "É tão sublime, luz ao peregrino,",
+        "Luz que ao Céu conduz!"
+      ]
+    }
+  ],
+  "revision": 1
+}

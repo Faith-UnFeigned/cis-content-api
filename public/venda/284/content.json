@@ -1,0 +1,59 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Musi maduvha A Tshi Fhira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu na vha no ri li tshi kovhela, vha vha na vhubva;",
+        "Hu na vhathuphei musi duvha li tshi kovhela,",
+        "vhanwe vha phuphudzika musi duvha li tshi kovhela;",
+        "Zwivhuya ri nga ita duvha li tshi kovhela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kovhela ¦ kovhela¦ kovhela¦ kovhela;",
+        "Na zwivhuya ri nga zwi ita li tshi kovhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vhubva vhu songo vha hone musi li tshi kovhela;",
+        "Khofheni hu penye musi duvha li tshi kovhela,",
+        "Hu pfala tshililo tsha muthu o huvhalaho;",
+        "Thusa vha waho musi duvha li tshi kovhela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kovhela ¦ kovhela¦ kovhela¦ kovhela;",
+        "Na zwivhuya ri nga zwi ita li tshi kovhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lufuno lu vuwe musi duvha li tshi kovhela;",
+        "Zwothe ri zwi hangwe musi duvha li tshi kovhela,",
+        "Ri zwale mbeu yavhudi, i pakate khula;",
+        "Dzi do takadza musi duvha li this kovhela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kovhela ¦ kovhela¦ kovhela¦ kovhela;",
+        "Na zwivhuya ri nga zwi ita li tshi kovhela."
+      ]
+    }
+  ],
+  "revision": 1
+}

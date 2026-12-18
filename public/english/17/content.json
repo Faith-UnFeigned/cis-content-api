@@ -1,0 +1,65 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Tis Love That Makes Us Happy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "`Tis love that makes us happy, `Tis love that smoothes the way;",
+        "It helps us “mind “,it makes us kind to others everyday"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "God is love; we’re his little children.",
+        "God is love, we would be like him.",
+        "`Tis love that makes us happy,",
+        "`Tis love that smoothes our way",
+        "It helps “mind “it makes us kind",
+        "To others everyday."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "This world is full of sorrow, Of sickness, death and sin;",
+        "With loving hearts we’ll do our part, And try some soul to win."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "God is love; we’re his little children.",
+        "God is love, we would be like him.",
+        "`Tis love that makes us happy,",
+        "`Tis love that smoothes our way",
+        "It helps “mind “it makes us kind",
+        "To others everyday."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "And when this life is over, And we are called above,",
+        "Our song shall be eternally, Of Jesus and his love."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "God is love; we’re his little children.",
+        "God is love, we would be like him.",
+        "`Tis love that makes us happy,",
+        "`Tis love that smoothes our way",
+        "It helps “mind “it makes us kind",
+        "To others everyday."
+      ]
+    }
+  ],
+  "revision": 1
+}

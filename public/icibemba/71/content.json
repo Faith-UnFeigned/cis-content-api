@@ -1,0 +1,60 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Bushe Ishina Lyandi Lyalilembwa Uko?",
+  "title_english": "Is My Name Written There?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfumu nshisakamana na fyuma kuno,",
+        "Ndeiteyanishisha kwingila ku mulu;",
+        "Muli buku lya mweo lyalembwa ku mulu,",
+        "Njeba nomba Katula 'shina lyandi uko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bushe shina lyandi lyalilembwa uko?",
+        "Bushe ishina lyandi mwi buku lya mweo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwe Mupusushi wandi ububi bwafula,",
+        "Lelo mulopa wenu wabutishe tutu;",
+        "Ubulayo bwapalwa kuli ifwe babi,",
+        "\"Nangu bubi bwafula ndemusamba.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bushe shina lyandi lyalilembwa uko?",
+        "Bushe ishina lyandi mwi buku lya mweo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umusumba wawama mayanda yabuta,",
+        "Na bantu bamushilo bafwikwa fisuma,",
+        "Mpulumushi takuli mu bufumu ubo;",
+        "Njeba nomba Katula 'shina lyandi uko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bushe shina lyandi lyalilembwa uko?",
+        "Bushe ishina lyandi mwi buku lya mweo?"
+      ]
+    }
+  ],
+  "revision": 1
+}

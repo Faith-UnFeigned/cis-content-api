@@ -1,0 +1,53 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "’Nno Bo Teng Jwa Tidimalo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nno Bo Teng Jwa Tidimalo, Gaufi Modimong,",
+        "Kwa sebe se sa tshwenyeng teng, Gaufi Modimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Morekolodi, Yo tswang kwa Modimo,",
+        "Tshegetsa, re letile, Gaufi Modimong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "’Nno Bo Teng Jwa Kgomotso Ntle, Gaufi Modimong,",
+        "Nno jo re bonang Mmoloki Gaufi Modimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Morekolodi, Yo tswang kwa Modimo,",
+        "Tshegetsa, re letile, Gaufi Modimong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nno Bo Teng Jwa Kgololego, Gaufi Modimong,",
+        "Kwa boipelong, kagisong, Gaufi Modimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Morekolodi, Yo tswang kwa Modimo,",
+        "Tshegetsa, re letile, Gaufi Modimong."
+      ]
+    }
+  ],
+  "revision": 1
+}

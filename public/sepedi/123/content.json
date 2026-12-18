@@ -1,0 +1,66 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Leina Le Le Halalelang",
+  "title_english": "The Holiest Name",
+  "hymnal_references": "CS 217",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Leina le lebotse gohle",
+        "Monate pelong ya ka",
+        "Le ile la newa ke Tate",
+        "Morwa 'Gwe ya ratwago"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ina le halalelang",
+        "Le tšwang molomong wa Tate Godimo",
+        "Le tlišwa ke mangeloi",
+        "Bošego, Ke leina la Jeso:"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le tliša tše botse go nna",
+        "Ke lona koša ya ka",
+        "Ke tumiša ina la 'Gwe",
+        "Ke le bušeletša gape"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ina le halalelang",
+        "Le tšwang molomong wa Tate Godimo",
+        "Le tlišwa ke mangeloi",
+        "Bošego, Ke leina la Jeso:"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nke nka opela",
+        "Thekollo ya Gage",
+        "Ditumišo ka bosafelego",
+        "Leineng le legolo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ina le halalelang",
+        "Le tšwang molomong wa Tate Godimo",
+        "Le tlišwa ke mangeloi",
+        "Bošego, Ke leina la Jeso:"
+      ]
+    }
+  ]
+}

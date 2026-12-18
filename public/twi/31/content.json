@@ -1,0 +1,48 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Me Kra, Kamfo Aw'rade Kɛseyɛ",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Me kra, kamfo Aw'rade kɛseyɛ:",
+        "Ne nhy'ra pii ma me honhom nya nkanyan;",
+        "N'asɛm mu bɔhyɛ ma me ahoɔden;",
+        "Me koma, bɔ 'se 'Gyenkwa Nyame mu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Me kra, kamfo Ne din no kɛseyɛ:",
+        "Ky'rɛ Ne tumi, nea Ne basa ayɛ;",
+        "N'adɔe wɔ hɔ awo ntoatoaso ny'naam',",
+        "Ne din kronkron, Aw'rade Tumfo no."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Me kra, kamfo Ne tumi kɛseyɛ:",
+        "Atumfo de wɔn anuonyam to nkyɛn;",
+        "Ahantan koma ne ɔpɛ ny'naa guan,",
+        "Nea 'kɔm de mee, wɔma 'wiɛmfo so."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Me kra, kamfo N'asɛm no anuonyam:",
+        "Ne bɔhyɛ tim hɔ, N'adɔe wɔ hɔ daa;",
+        "Me kra, kamfo Aw'rade kɛseyɛ",
+        "Ky'rɛ awo ntoatoaso kosi daapem."
+      ]
+    }
+  ],
+  "revision": 1
+}

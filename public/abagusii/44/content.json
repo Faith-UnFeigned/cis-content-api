@@ -1,0 +1,103 @@
+{
+  "index": "044",
+  "number": 44,
+  "title": "Naborigwe, Naki Ndararie!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naborigwe naki ndararie!",
+        "As'amanyinga y'engondi",
+        "Koborigw' as' amaber' aye,",
+        "Nabeir' omwan'oye bori."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koborigwa!",
+        "As'amanyinga y'eng'ondi",
+        "Koborigwa!",
+        "Nabeir'omwan' oye bori."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koborigwa ngok' ase Yeso,",
+        "Kobua buna ndakwane",
+        "Oborabu bw'okoba kwaye,",
+        "Nabomenye nainche bori."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koborigwa!",
+        "As'amanyinga y'eng'ondi",
+        "Koborigwa!",
+        "Nabeir'omwan' oye bori."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndengereri' Omoboria one,",
+        "Morengererie botambe",
+        "Nter' ekiagera tingokira,",
+        "Eganga neb'obwanchani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koborigwa!",
+        "As'amanyinga y'eng'ondi",
+        "Koborigwa!",
+        "Nabeir'omwan' oye bori."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nindore as' obuya bwaye,",
+        "'ngokiri' as'amachik' aye",
+        "'Yokondenda ker' ase ndabe,",
+        "kong' amatera botuko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koborigwa!",
+        "As'amanyinga y'eng'ondi",
+        "Koborigwa!",
+        "Nabeir'omwan' oye bori."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Inche nagacheirwe egutwa,",
+        "Yabekirwe ang'e igoro",
+        "'Kero toraikeranigwe,",
+        "Erio as'are nimbeo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koborigwa!",
+        "As'amanyinga y'eng'ondi",
+        "Koborigwa!",
+        "Nabeir'omwan' oye bori."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,67 @@
+{
+  "index": "511",
+  "number": 511,
+  "title": "Oh! Que Belos Hinos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oh! que belos hinos cantam lá nos Céus!",
+        "É que o filho mau, ao lar voltou!",
+        "Vede lá ao longe o Pai já abraçar",
+        "Esse filho que Ele tanto amou."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Glória, anjos mil entoam lá!",
+        "Glória, ouvem-se, as harpas já!",
+        "É o santo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "dando o seu louvor,",
+        "Pois se converteu um pecador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Oh! que belos hinos cantam lá nos Céus!",
+        "Pois se converteu um pecador!",
+        "Alma revoltosa, convertida a Deus,",
+        "Deixa o mundo e volta ao Pai de amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "dando o seu louvor,",
+        "Pois se converteu um pecador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh! arrependidos, hoje festejai,",
+        "Como os anjos fazem com fervor!",
+        "Ide pressurosos, vós, e anunciai,",
+        "Que se resgatou um pecador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "dando o seu louvor,",
+        "Pois se converteu um pecador."
+      ]
+    }
+  ],
+  "revision": 1
+}

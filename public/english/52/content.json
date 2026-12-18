@@ -1,0 +1,28 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Come, Thou Fount Of Every Blessing.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Come, thou fount of every blessing,Tune my heart to sing thy grace;",
+        "Streams of mercy, never ceasing, call for songs of loudest praise.",
+        "Teach me ever to adore thee, may I still thy goodness prove,",
+        "While the hope of endless glory, Fills my heart with joy and love."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O, to grace how great a debtor, daily I’m constrained to be!",
+        "Let thy goodness like a fetter; Bind me closer still to thee;",
+        "Prone to wander, Lord I feel it, Prone to leave the God I love,",
+        "Here’s my heart, O, take and seal it; Seal it for thy courts above."
+      ]
+    }
+  ],
+  "revision": 1
+}

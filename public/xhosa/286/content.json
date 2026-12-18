@@ -1,0 +1,56 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "O! Ndithwale",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikhangele kolo suku xa abathengwayo",
+        "BeseZiyon ngezimhlophe, Kwikhaya lovuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Ndithwale, ndithwalel’ eZiyon’;",
+        "Ndithwale undise kumzi wothando;",
+        "Kumzi wabangcwele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiyakuva izihlwele Zithi: Haleluya!",
+        "Ndihlangane nalo mkhosi Ukuvum’ ingoma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Ndithwale, ndithwalel’ eZiyon’;",
+        "Ndithwale undise kumzi wothando;",
+        "Kumzi wabangcwele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Au! uvuyo! ngalo mini, Kuba isondele,",
+        "Zophela zonk’ iinyembezi, wovuya uMdali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Ndithwale, ndithwalel’ eZiyon’;",
+        "Ndithwale undise kumzi wothando;",
+        "Kumzi wabangcwele."
+      ]
+    }
+  ],
+  "revision": 1
+}

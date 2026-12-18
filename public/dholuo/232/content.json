@@ -1,0 +1,48 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "In Wang`yorwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "In wang`yorwa; wabironi",
+        "Kwaringo keth gi tho;",
+        "Kendo ng`a modwaro wuoro",
+        "Nyak` odware kuomi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "In Adiera; Wachni kende",
+        "Nyalo miwa rieko;",
+        "Puonj madieri oa kuomi,",
+        "In ma Japwodh chunywa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "In ngimawa; liel",
+        "ma notur Ohulo tekoni;",
+        "Tho kata liel ok",
+        "anonyal Jogo magenoi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "In yo, Adiera, gi Ngima;",
+        "Puonjwa wang`e yorno;",
+        "Konywa warit adierano,",
+        "Miwa ngimani, Ruoth."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,93 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Jesu Unouya-Zve!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ridzanyi Tsuri neizwi guru;",
+        "Jesu unouya zve!",
+        "Farai vafambi, tendai, imbanyi;",
+        "Jesu unouya zve!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unouya, unouya,",
+        "Jesu unouya zve!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ungiranyizve makomo imwi;",
+        "Jesu unouya zve!",
+        "Nyenye yakafa ive nembiri;",
+        "Jesu unouya zve!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unouya, unouya,",
+        "Jesu unouya zve!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyanza taura nemananda’yo;",
+        "Jesu unouya zve!",
+        "Apo pajecha kunyika dzese;",
+        "Jesu unouya zve!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unouya, unouya,",
+        "Jesu unouya zve!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pasi rinoti nekuteneka;",
+        "Jesu unouya zve!",
+        "Champupuri’cho nekuvhuvhuta;",
+        "Jesu unouya zve!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unouya, unouya,",
+        "Jesu unouya zve!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndudzi dzepasi dzinoshatirwa;",
+        "Jesu unouya zve!",
+        "Ngwaru hwawanda, vanhu vafamba;",
+        "Jesu unouya zve!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unouya, unouya,",
+        "Jesu unouya zve!"
+      ]
+    }
+  ],
+  "revision": 1
+}

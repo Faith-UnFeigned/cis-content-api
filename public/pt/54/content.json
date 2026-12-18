@@ -1,0 +1,65 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "A Doce História",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Alegro-me em proclamar a história de Jesus,",
+        "Que veio lá da glória, morrer na amarga cruz!",
+        "Sim, quero proclamá-la, pois ela satisfaz",
+        "Anseios de minh'alma, e enche-me de paz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh! doce e bela história",
+        "De Cristo, o Salvador!",
+        "De Sua eterna graça,",
+        "De Seu imenso amor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Desejo sempre repetir a história desse amor;",
+        "Que trouxe nova vida. Oh! glória ao Salvador!",
+        "E Cristo ainda hoje, com terna compaixão",
+        "Procura pecadores e dá-lhes o perdão!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh! doce e bela história",
+        "De Cristo, o Salvador!",
+        "De Sua eterna graça,",
+        "De Seu imenso amor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sim, dessa história vou falar pra sempre, com fervor,",
+        "Pois muitos inda vivem nas trevas e na dor.",
+        "E mesmo lá na glória, no bom e eterno lar,",
+        "Tão linda e doce história eu hei de celebrar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh! doce e bela história",
+        "De Cristo, o Salvador!",
+        "De Sua eterna graça,",
+        "De Seu imenso amor!"
+      ]
+    }
+  ],
+  "revision": 1
+}

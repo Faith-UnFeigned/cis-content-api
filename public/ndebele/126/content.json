@@ -1,0 +1,72 @@
+{
+  "index": "126",
+  "number": 126,
+  "title": "Seloko Ngahlengwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi nengom’ engiy’ thandayo; Seloko ngahlengwa.",
+        "YeNkos’ eyangihlengayo; Seloko ngahlengwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Seloko ngahlengwa, Seloko ngahlengwa,",
+        "Ngi dumisa iNkosi, Seloko ngahlengwa,",
+        "Ngi dumis’ uMsindisi wami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi noKrest’ obongekayo; Seloko ngahlengwa.",
+        "Ngi fun’ eyAkhe intando; Seloko ngahlengwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Seloko ngahlengwa, Seloko ngahlengwa,",
+        "Ngi dumisa iNkosi, Seloko ngahlengwa,",
+        "Ngi dumis’ uMsindisi wami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "‘Ngi nofakaz’ okhanyayo; Seloko ngahlengwa.",
+        "Oxosh’ umnyama novalo; Seloko ngahlengwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Seloko ngahlengwa, Seloko ngahlengwa,",
+        "Ngi dumisa iNkosi, Seloko ngahlengwa,",
+        "Ngi dumis’ uMsindisi wami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngi lungiselwa ikhaya; Seloko ngahlengwa",
+        "Phakade lapho ngohlala; Seloko ngahlengwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Seloko ngahlengwa, Seloko ngahlengwa,",
+        "Ngi dumisa iNkosi, Seloko ngahlengwa,",
+        "Ngi dumis’ uMsindisi wami."
+      ]
+    }
+  ],
+  "revision": 1
+}

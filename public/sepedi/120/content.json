@@ -1,0 +1,66 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Ke A Dumela",
+  "title_english": "I Do Believe",
+  "hymnal_references": "AH 202 CH 670",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tate ke leba go Wena",
+        "Ga go mo nka thušwang",
+        "Ge Wena o nteseletša",
+        "Ke tlo ya kae na?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjale ke na le tumelo",
+        "Gore Jes 'o nkhwetše",
+        "A tšholola madi a 'Gwe",
+        "Go ntokolla sebeng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke dumela go Morwa 'Go",
+        "Ya nkwešago maatla",
+        "A ntokolle dikganyogong",
+        "Nakong e swanetšeng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjale ke na le tumelo",
+        "Gore Jes 'o nkhwetše",
+        "A tšholola madi a 'Gwe",
+        "Go ntokolla sebeng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mong 'a tumelo go Wena",
+        "Ke laletša mahlo",
+        "Ke amogele mpho yeo, Ke",
+        "Phele ka yona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjale ke na le tumelo",
+        "Gore Jes 'o nkhwetše",
+        "A tšholola madi a 'Gwe",
+        "Go ntokolla sebeng"
+      ]
+    }
+  ]
+}

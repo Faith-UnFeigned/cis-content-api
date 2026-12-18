@@ -1,0 +1,49 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Nsovo Wa Hosi Voninga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nsovo Wa Hosi Voninga, Wu Huma E-Tilweni,",
+        "U HI Nyiketile Ntirho, Wo Voninga Misava."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pfurhisani Timboningo, Voningani, Makorhwen, Wo Hela Ntamu Elwandle, Leswaku A Ta Pona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I Munyama Wa Vudyoho, Ku HUnga Na Xidzedze,",
+        "Khale Hi Rindzele Ntsena, Timboni Hlalukweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pfurhisani Timboningo, Voningani, Makorhwen, Wo Hela Ntamu Elwandle, Leswaku A Ta Pona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pfurhisani Timboningo, Ku Nga Va Na Vatluti, Lava Lavaka Hlaluko,",
+        "Munyamen Wa Vusiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pfurhisani Timboningo, Voningani, Makorhwen, Wo Hela Ntamu Elwandle, Leswaku A Ta Pona."
+      ]
+    }
+  ]
+}

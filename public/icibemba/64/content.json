@@ -1,0 +1,73 @@
+{
+  "index": "064",
+  "number": 64,
+  "title": "Bushe Mulenaka No Bulanda",
+  "title_english": "Are You Weary",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushe mulenaka no bulanda? Mwebeni Yesu;",
+        "Mwebeni Yesu; Bushe ubuseko bwenu bwaya?",
+        "Mwebeni Yesu eka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwebeni Yesu, mwebeni Yesu, E cibusa mupepi;",
+        "Tapali umbi pamo nga Yesu, Mwebeni Yesu eka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bushe minsoshi ilepona pe? Mwebeni Yesu,",
+        "Mwebeni Yesu; Imitima yenu muli bubi?",
+        "Mwebeni Yesu eka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwebeni Yesu, mwebeni Yesu, E cibusa mupepi;",
+        "Tapali umbi pamo nga Yesu, Mwebeni Yesu eka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bushe muli nomwenso ukufwa? Mwebeni Yesu,",
+        "Mwebeni Yesu; Mulepembela 'kwisa kwa Kristu?",
+        "Mwebeni Yesu eka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwebeni Yesu, mwebeni Yesu, E cibusa mupepi;",
+        "Tapali umbi pamo nga Yesu, Mwebeni Yesu eka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bushe muletina amalanda? Mwebeni Yesu,",
+        "Mwebeni Yesu; Mulelangulukila mailo?",
+        "Mwebeni Yesu eka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwebeni Yesu, mwebeni Yesu, E cibusa mupepi;",
+        "Tapali umbi pamo nga Yesu, Mwebeni Yesu eka"
+      ]
+    }
+  ],
+  "revision": 1
+}

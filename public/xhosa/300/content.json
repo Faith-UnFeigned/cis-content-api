@@ -1,0 +1,93 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "Ikhaya Lokuphumla Abadiniweyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwelo khaya labangwele, Kukh’ izwe lokuphumla;",
+        "Msindisi waya khon’ apho, Ukufez’ umnqweno wam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kukhona ukuphumla, Kukhona ukuphumla;",
+        "Kulungiselwe wena Udiniweyo.",
+        "Ngaphesheya kweJordane, Kumyezo wase-Eden,",
+        "Apho kukh’ umthi wobom’, Kukh’ ukuphumla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Undilungisel’ indawo Eyakuma phakade;",
+        "Ndizohlala ndingadluli Kwikhaya elingcwele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kukhona ukuphumla, Kukhona ukuphumla;",
+        "Kulungiselwe wena Udiniweyo.",
+        "Ngaphesheya kweJordane, Kumyezo wase-Eden,",
+        "Apho kukh’ umthi wobom’, Kukh’ ukuphumla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Apho akukho buhlungu, Lusizi, nakugula;",
+        "Khona ndothwal’ isithsaba Soloyis’ olukhulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kukhona ukuphumla, Kukhona ukuphumla;",
+        "Kulungiselwe wena Udiniweyo.",
+        "Ngaphesheya kweJordane, Kumyezo wase-Eden,",
+        "Apho kukh’ umthi wobom’, Kukh’ ukuphumla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ukufa kuza kuphela, Sophila naphakade;",
+        "Hlabelan’ ingom’ emnandi, Nihlangulw’ ekufeni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kukhona ukuphumla, Kukhona ukuphumla;",
+        "Kulungiselwe wena Udiniweyo.",
+        "Ngaphesheya kweJordane, Kumyezo wase-Eden,",
+        "Apho kukh’ umthi wobom’, Kukh’ ukuphumla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Zindlamafa zobukhosi, Vuyani ngoloyiso;",
+        "Amasango avuliwe, ’Ziyon’ ivuliwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kukhona ukuphumla, Kukhona ukuphumla;",
+        "Kulungiselwe wena Udiniweyo.",
+        "Ngaphesheya kweJordane, Kumyezo wase-Eden,",
+        "Apho kukh’ umthi wobom’, Kukh’ ukuphumla."
+      ]
+    }
+  ],
+  "revision": 1
+}

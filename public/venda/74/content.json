@@ -1,0 +1,59 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Ri A Zwala Mbeu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ri a zwala mbeu, mbeu yo lugaho,",
+        "Matsheloni, masiari na madekwana,",
+        "Ro rindela-vho tshifhinga tsha u kana,",
+        "Ri do takala ro hwala mikano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ro hwala khano, ro hwala khano,",
+        "Ri do takala ro hwala mikano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ri a zwala mbeu maduvhani othe,",
+        "A ri nga ofhi khuli ya vhusiku,",
+        "Ro swika mafheleloni a mushumo,",
+        "Ri do takala ro hwala mikano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ro hwala khano, ro hwala khano,",
+        "Ri do takala ro hwala mikano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri zwalela Murena nga mitodzi,",
+        "Huno rine a ri ofhi vhuleme,",
+        "Ho fhela zwililo ri do mu vhona-vho,",
+        "Ri do takala ro hwala mikano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ro hwala khano, ro hwala khano,",
+        "Ri do takala ro hwala mikano."
+      ]
+    }
+  ],
+  "revision": 1
+}

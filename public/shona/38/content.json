@@ -1,0 +1,65 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Mira Padombo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Miriranyi’wo kuna Jehova,",
+        "Mukutambudzwa zvemuurombo,",
+        "IDombo rega rinopa simba,",
+        "Muyedzi ari pedyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Miranyi paDombo, simbiranyi apo,",
+        "Dombo ndiKristu ega,",
+        "Kuti takurira tichazomira,",
+        "Nechita chichaponeswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Miriranyi mese kururama,",
+        "Moyo ushinge nerudawiro",
+        "IDombo rega rinokurira,",
+        "Zvitema zvepasi’po"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Miranyi paDombo, simbiranyi apo,",
+        "Dombo ndiKristu ega,",
+        "Kuti takurira tichazomira,",
+        "Nechita chichaponeswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Miranyi mese muidi’ro,",
+        "Kana ranonoka richakura,",
+        "IDombo rega rinotipa’wo",
+        "Kuzorora kudenga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Miranyi paDombo, simbiranyi apo,",
+        "Dombo ndiKristu ega,",
+        "Kuti takurira tichazomira,",
+        "Nechita chichaponeswa"
+      ]
+    }
+  ],
+  "revision": 1
+}

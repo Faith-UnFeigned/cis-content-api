@@ -1,0 +1,60 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Uzeni Nthano Yakale",
+  "title_english": "Tell Me The Old, Old Story",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uze nthano yakale, Ya za kumwambako,",
+        "Za Yesu wacifundo, Za Yesu wokonda;",
+        "Pang’ono pang’onotu, monga kwa kamwana,",
+        "Poti ndiri wotopa, wopanda thandizo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nthano yakale uze, Nthano yakale uze,",
+        "Nthano yakale uze, Ya Yesu wokonda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pang’ono ndi pang’ono, Motsimikizadi;",
+        "Pakuti ndaipadi, Yesu nandifera;",
+        "Nthano yonseyo uze, Musacite mphwayi,",
+        "M’nthawi yonse ya bvuto, Andisangalatsa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nthano yakale uze, Nthano yakale uze,",
+        "Nthano yakale uze, Ya Yesu wokonda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nenatu yomwe ija, Ukhala ndi mantha,",
+        "Kuti dziko loipa, Ndilikondetsetsa;",
+        "Ulemu wa dzikowu Uyamba m’moyomu,",
+        "Uze nthano yakale; Yesu akuciza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nthano yakale uze, Nthano yakale uze,",
+        "Nthano yakale uze, Ya Yesu wokonda."
+      ]
+    }
+  ],
+  "revision": 1
+}

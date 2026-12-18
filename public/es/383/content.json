@@ -1,0 +1,38 @@
+{
+  "index": "383",
+  "number": 383,
+  "title": "Habla a tu Dios de mañana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Habla a tu Dios de mañana,",
+        "háblale al mediodía;",
+        "habla a tu Dios en la noche,",
+        "y dale tu corazón."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Oye a tu Dios de mañana,",
+        "óyele al mediodía;",
+        "oye a tu Dios en la noche,",
+        "y dale tu corazón."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Venga el Señor de mañana,",
+        "venga en el mediodía;",
+        "venga el Señor en la noche,",
+        "prepara tu corazón."
+      ]
+    }
+  ],
+  "revision": 1
+}

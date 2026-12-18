@@ -1,0 +1,74 @@
+{
+  "index": "264",
+  "number": 264,
+  "title": "Nere Ens' Engiya Kobua",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nere ens'engiya kobua,",
+        "As'okwegena twayerora;",
+        "Tata nigo atoganyete,",
+        "Gotoroseria obomenyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ns'engiya ---- botambe ------",
+        "('Ns'engiya bota - botambe)",
+        "Toumeran'engegu-engiya",
+        "(botambe)",
+        "'Ns'engiya ---- botambe ------",
+        "(Ns'engiya bota---- botambe)",
+        "Toumeran'engegu engiya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Natotere ari' as'engegu,",
+        "Amater'amay' abachenu;",
+        "Ntokoba nobororo rinde,",
+        "Gose kogania gotimoka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ns'engiya ---- botambe ------",
+        "('Ns'engiya bota - botambe)",
+        "Toumeran'engegu-engiya",
+        "(botambe)",
+        "'Ns'engiya ---- botambe ------",
+        "(Ns'engiya bota---- botambe)",
+        "Toumeran'engegu engiya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ase Tat' omuy'ore igoro,",
+        "Natomobake tomotogie,",
+        "As'ekeegwa ki'obwanchani",
+        "N'ebisio atosesenirie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ns'engiya ---- botambe ------",
+        "('Ns'engiya bota - botambe)",
+        "Toumeran'engegu-engiya",
+        "(botambe)",
+        "'Ns'engiya ---- botambe ------",
+        "(Ns'engiya bota---- botambe)",
+        "Toumeran'engegu engiya."
+      ]
+    }
+  ],
+  "revision": 2
+}

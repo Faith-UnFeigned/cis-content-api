@@ -1,0 +1,38 @@
+{
+  "index": "226",
+  "number": 226,
+  "title": "Ndanga Ndada Kuva Mudairi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndanga ndoda; kuva m’dairi,",
+        "Ndanga ndoda, kuva MuKristu,",
+        "Wakaipa oti; Enda hako Mweya,",
+        "Ne umwezve, musi uchauya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wange wo’da; Uya nhasizve;",
+        "Wange wo’da; Usa dzokeba,",
+        "Jesu odaidza, ngirosi dza’petyo,",
+        "Wonamatirwa, mufambi uya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wange wo’da; wononokazve;",
+        "Wange wo’da; Asi wasara,",
+        "Hazvikubatsiri, iwe wazoraswa!",
+        "Zvonzwisa urombo, \"Ndarasiwa'"
+      ]
+    }
+  ],
+  "revision": 1
+}

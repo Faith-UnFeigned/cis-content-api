@@ -1,0 +1,59 @@
+{
+  "index": "158",
+  "number": 158,
+  "title": "Akofa Tsatsi La Thabo.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kotulo ea lefats’e e haufi,",
+        "Morena bitsa bakotuli ba Hao.",
+        "Hole le haufi koro e butsoitse;",
+        "E se e loketse ho ke’ngoa seotlong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akofa... tsatsi thotang...mangata;",
+        "Akofa... tsatsi re iseng mangata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moso ola o sa khutleng thabong,",
+        "O nts’o atamela ka lilemo;",
+        "Koro ee qhalantsoeng ke sona sebe,",
+        "E phuthoe hlabula le e-so fete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akofa... tsatsi thotang...mangata;",
+        "Akofa... tsatsi re iseng mangata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ho hotle ho sebetsa ka lerato,",
+        "Nokana e teng e tsoang leholimong,",
+        "Ke lerato leo le re emelang,",
+        "Ts’imong boinehelong bo re makatsang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akofa... tsatsi thotang...mangata;",
+        "Akofa... tsatsi re iseng mangata."
+      ]
+    }
+  ],
+  "revision": 1
+}

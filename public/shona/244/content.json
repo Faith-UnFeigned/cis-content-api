@@ -1,0 +1,64 @@
+{
+  "index": "244",
+  "number": 244,
+  "title": "Uya Kuna Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuna Jesu, kuna Jesu, Kuna Jesu zvino",
+        "Zvino uya kuna Jesu,Kuna Jesu zvino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuponeswa, kuponeswa,Kuponeswa zvino",
+        "Zvino uya kuna Jesu,Kuponeswa zvino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Akwanisa, akwanisa,Akwanisa zvino",
+        "Zvino uya kuna Jesu, Akwanisa zvino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wadaidzwa, wadaidzwa, Wadaidzwa zvino",
+        "Zvino uya kuna Jesu,Arindira zvino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Arindira, arindira,Arindira zvino",
+        "Zvino uya kuna Jesu, Arindira zvino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Musimbire, musimbire,Musimbire zvino",
+        "Zvino uya kuna Jesu,Musimbire zvino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Komborerwa, kombrerwa,Komborerwa zvino;",
+        "Zvino uya kuna Jesu,Komborerwa zvino;"
+      ]
+    }
+  ],
+  "revision": 1
+}

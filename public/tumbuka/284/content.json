@@ -1,0 +1,60 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Mazuwa Ghakuruta",
+  "title_english": "While The Days Ar",
+  "hymnal_references": "CS 486",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuli wanthu wavitima mazuwa ghakuruta,",
+        "Kuli wanthu wakuvuka mazuwa ghakuruta,",
+        "Nga tawasanguluska palwendo lwa kuchanya,",
+        "Viweme tichitenge mazuwa ghakuruta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazu wa gharuta mazuwa gharuta,",
+        "Viweme tichitenge mazu wa ghakuruta"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tileke kukhala waka mazuwa ghakuruta,",
+        "Tiwe wakUsanguluka mazuwa ghakuruta,",
+        "Charu chazula wofi vitima na masozi,",
+        "Mumovwire munyinu mazuwa ghakuruta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazu wa gharuta mazuwa gharuta,",
+        "Viweme tichitenge mazu wa ghakuruta"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kutemwa kwatigumanya mazuwa ghakuruta,",
+        "Wanji wakhala kunyuma mazuwa ghakuruta,",
+        "Kweni mbuto tasewa zimere posepose,",
+        "Mitima yisangwenge mazuwa ghakuruta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazu wa gharuta mazuwa gharuta,",
+        "Viweme tichitenge mazu wa ghakuruta"
+      ]
+    }
+  ]
+}

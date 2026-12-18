@@ -1,0 +1,84 @@
+{
+  "index": "259",
+  "number": 259,
+  "title": "Re Tla Rakana Moseja",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re Tla Rakana Moseja, Kwa Go Se Yong Dintelo?",
+        "Kgalalelong e sa khutleng, Kwa go seng bofutsana?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re tla rakana, Re tla rakana moseja?",
+        "A re tla rakana gone, Kwa go se yong dintelo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re Tla Rakana Tsibogong, Re Fetile Difefong?",
+        "Re tlhome seitsetsepetso, tsibogong ja godimong?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re tla rakana, Re tla rakana moseja?",
+        "A re tla rakana gone, Kwa go se yong dintelo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Tla Rakana Kwa Motseng, Kagong Tse Di Phatsemang?",
+        "Marakong a jasepera’ O o agetsweng rona?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re tla rakana, Re tla rakana moseja?",
+        "A re tla rakana gone, Kwa go se yong dintelo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Re Rakane Le Mmoloki, F’a Tla Go Tsaya Ba ’Gwe?",
+        "A re tla itse tshwaro ya ’Gwe, Re nne teronong ya ’Gwe?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re tla rakana, Re tla rakana moseja?",
+        "A re tla rakana gone, Kwa go se yong dintelo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "CHORUS YA BOFELO",
+        "E re tla rakana, Re tla rakana moseja.",
+        "E re tla rakana gone, Kwa go se yong dintelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re tla rakana, Re tla rakana moseja?",
+        "A re tla rakana gone, Kwa go se yong dintelo?"
+      ]
+    }
+  ],
+  "revision": 1
+}

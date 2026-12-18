@@ -1,0 +1,38 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Yeso Ng'Endagera Y'obogima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yeso ng'endagera Y'obogima,",
+        "Buna gwakorete ang'e nyancha;",
+        "As'amarik'ao ninkorigie,",
+        "Nkoro nekoganetie, \"Ring'ana!\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Seseni'ekeene namanyire,",
+        "Buna gwaseseneti'omogati;",
+        "'Bosomba bosire n'ebisibo,",
+        "Nyore omorembe ase bionsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Mang'an'ao Moika n'obogima,",
+        "Ko tindi na nguru chi'okoigwera;",
+        "Naye ogokonywa n'obogima,",
+        "Nganetie nyigwer'amang'an'ao"
+      ]
+    }
+  ],
+  "revision": 2
+}

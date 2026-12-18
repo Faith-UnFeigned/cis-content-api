@@ -1,0 +1,53 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "Ifanele Imvana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ifanele iMvana, Ifanele iMvana;",
+        "Ifanele iMvana, Yahlatywa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dumo, Haleluya! Mbonge Halelua!",
+        "Dumo, Haleluya! KwiMvana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ubukumkani baKho Mabufike bulaule,",
+        "Kuphele obesono, O, Mvana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dumo, Haleluya! Mbonge Halelua!",
+        "Dumo, Haleluya! KwiMvana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ingathi singahlala Simthanda simdumisa,",
+        "Side sifik’ eZiyon’ Simbone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dumo, Haleluya! Mbonge Halelua!",
+        "Dumo, Haleluya! KwiMvana."
+      ]
+    }
+  ],
+  "revision": 1
+}

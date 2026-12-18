@@ -1,0 +1,50 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Ruodha Dak Ipogna Kuon Mar Ngima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ruodha, dak ipogna",
+        "kuon mar ngima,",
+        "Kaka nipogo kuon",
+        "ni jo machon;",
+        "Asomo Wachni, Ruoth,",
+        "kadwaroi;",
+        "Chunya ogomboi,",
+        "Wach Mangima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gwedh Wachni, koro Ruoth,",
+        "masewinjo;",
+        "Kaka nigwedho kuon",
+        "ni jo machon;",
+        "Pidha gi Wach mari,",
+        "ayud teko;",
+        "Eka nayud kuomi",
+        "konyruok duto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wecheni gin ngima,",
+        "Miwachona;",
+        "Adwaro timogi",
+        "to an ayom,",
+        "In kende, konyruokna;",
+        "In ngimana",
+        "kawinjo wachni,",
+        "Ruoth nalo lwenj chuny."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,33 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Ndzi Twile Rito Ra Yesu",
+  "title_english": "I Heard The Voice Of Jesus Say",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Twile Rito Ra Yesu Ri Ku:",
+        "“Tana Wisa, Tiseketele Ka Mina, Wena Mukarhali”; Ndzi Tile Ka Muponisi, Ndzi Nga Koti Nchumu, U Ndzi Nyikile Ku WIsa, A Ndzi Nyika Ntsako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Twile Rito Rakwe Ri Ku: “Ndzi Ku Nyika Ntsena,",
+        "La Nga Ni Tora Hi Lawa Mati Ya Vutomi”; Ndzi Te Ka Yesu Ku Ta Nwa Mati Yo Hanyisa, Se Ndzi Pfuxeleriwile, Ndzi Hanya Ka Yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Twe Rito Rakwe Ri Ku: “Ndzi Ku Vonakala,",
+        "Tana Ku Vonakaleni u Ta Kuma Ntsako”; Ndzi Langute Ka Yesu, Muhluleri Wanga,",
+        "Ndzi Ta Famba Ndzi Tiphina, Masiku Hinkwawo."
+      ]
+    }
+  ]
+}

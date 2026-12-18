@@ -1,0 +1,65 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Hu Na Shango La-vhudi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu na shango la-vhudi-vhudi,",
+        "Ri vho vhona na tshedza tshalo,",
+        "Khotsi-ashu u henengei,",
+        "O ri lugisela vhudzulo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Henengei tadulu ....",
+        "Ri do kuvhangana henengei,",
+        "Henengei tadulu ....",
+        "Ri do kuvhangana henengei."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ri do imbelela dzithendo,",
+        "Nyimbo dza Murena washu-vho",
+        "A hu nga do vha na matungu,",
+        "Khalo shango la u awela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Henengei tadulu ....",
+        "Ri do kuvhangana henengei,",
+        "Henengei tadulu ....",
+        "Ri do kuvhangana henengei."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nga mulandu wa hei mpho,",
+        "Na dziphathutshedzo dza hone,",
+        "Ri do imbelela dzithendo,",
+        "Ha khotsi-ashu wa tadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Henengei tadulu ....",
+        "Ri do kuvhangana henengei,",
+        "Henengei tadulu ....",
+        "Ri do kuvhangana henengei."
+      ]
+    }
+  ],
+  "revision": 1
+}

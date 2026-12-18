@@ -1,0 +1,64 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "Inhliziyo Ehlanziweyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Into engiyifisayo,  Indlela yam’eqondile;",
+        "Nezilingo zi yashisa, Ng’hlambulule, ng’hlambulule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi hlambulule phakathi, Noma ngomlilo ngovuma;Noma ku njani, Angali Isono ma sif’ impela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nxa ngi bona ukukhanya, Ngi yathaba emoyeni;",
+        "Ngi fun’ inhliziyo entsha Kuhle kimi, kuhle kimi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi hlambulule phakathi, Noma ngomlilo ngovuma;Noma ku njani, Angali Isono ma sif’ impela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi fis’ ukudel’ okubi, Ngi nomthwalo, se ngi file;",
+        "Ubuhle kimina buphi? Ngi ngcolile, ngi ngcolile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi hlambulule phakathi, Noma ngomlilo ngovuma;Noma ku njani, Angali Isono ma sif’ impela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uma kuthe lenhliziyo, Ya thand’ ukukulandela;",
+        "Ng’enze ngibe ngophilayo Ngibe ngcwele, ngibe ngcwele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi hlambulule phakathi, Noma ngomlilo ngovuma;Noma ku njani, Angali Isono ma sif’ impela."
+      ]
+    }
+  ],
+  "revision": 1
+}

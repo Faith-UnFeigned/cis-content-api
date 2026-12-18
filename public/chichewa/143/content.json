@@ -1,0 +1,36 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Mbuye Mtipititse",
+  "title_english": "Lord Dismiss Us",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbuye, mtipititse tonse, Ndi dalitso lanulo;",
+        "Mwa chikondi chanu, Mbuye, Mutipatse nsisizo.",
+        "Mutitsitsimutse ife Pakuyenda m’dzikoli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tiyamika Inu, Mbuye, Kamba ka uthengawu;",
+        "Mphatso za chipulumutso Zidzazetu mtimamu,",
+        "Kuti ife tikhalebe Okhulupirikawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nsiku zathu zonse, Mbuye, Tipereka kwanuko;",
+        "Mutilimbikitse, Mbuye, Kuti tisatopei,",
+        "Mpaka tidzaone tonse, Ulemerero wanu."
+      ]
+    }
+  ],
+  "revision": 1
+}

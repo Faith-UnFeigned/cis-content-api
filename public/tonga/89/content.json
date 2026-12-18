@@ -1,0 +1,39 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Ciindi Cibotu Ca Kupaila",
+  "title_english": "Sweet Hour Of Prayer",
+  "hymnal_references": "CS 741 AH 267 CH 316 SDAH 478",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ciindi ca ku mupaila Cila ndilesya kunyona,",
+        "Cilandi &#212;ta kuya kwakwe, Kulomba nkwe ndiya ndisya;",
+        "Muzindi zya ku penge sya Kanji ndajana ku vunwa",
+        "Ndazwa mu sunko lya mubi, Mu ciindi ca ku paila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ciindi ca ku mu paila Mababa alanditola,",
+        "Kuli oyo usyomeka, Kuleleka moyo wangu",
+        "Ula ndi &#212;ta kumuyanda, Nku kondwa majwi akwe,",
+        "Ndi la kuya kulinguwe Mu ciindi caku paila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ciindi ca ku mu paila Kondi komanisya iwe",
+        "Limwi ndi kaye kujulu Ndi kaulukile nkuko,",
+        "Amubili uta boli; Ndila kupegwa kubotu",
+        "Ndi la ku imba mukwenda Ko cisyite kopaila."
+      ]
+    }
+  ]
+}

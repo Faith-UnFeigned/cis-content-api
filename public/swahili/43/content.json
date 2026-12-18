@@ -1,0 +1,53 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Furaha Gani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Furaha gani na ushiriki, nikimtegemea Yesu tu,",
+        "Baraka gani tena amani, nikimtegemea Yesu tu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tegemea, salama bila hatari,",
+        "Tegemea, tegemea Mwokozi Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nitaiweza njia nyembamba, nikimtegemea Yesu tu,",
+        "Njia ‘tazidi kuwa rahisi, nikimtegea Yesu tu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tegemea, salama bila hatari,",
+        "Tegemea, tegemea Mwokozi Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sina sababu ya kuogopa, nikimtegemea Yesu tu,",
+        "Atakuwa karibu daima, nikimtegemea Yesu tu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tegemea, salama bila hatari,",
+        "Tegemea, tegemea Mwokozi Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

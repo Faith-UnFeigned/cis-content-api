@@ -1,0 +1,79 @@
+{
+  "index": "244",
+  "number": 244,
+  "title": "Tla Go Jeso",
+  "title_english": "Come To Jesus",
+  "hymnal_references": "CS 179",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tla go Jeso, Tla go Jeso",
+        "Tla go Jeso bjale",
+        "Bjale tla go Jeso",
+        "Tla go Jeso Bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Oa boloka, Oa boloka",
+        "Oa boloka bjale",
+        "Bjale wa boloka",
+        "Oa boloka bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A ka kgona, A ka kgona",
+        "A ka kgona bjale",
+        "Bjale a ka kgona",
+        "A ka kgona bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bitša yena, Bitša yena",
+        "Bitša yena bjale",
+        "Bjale bitša yena",
+        "Bitša yena bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "O letile, O letile",
+        "O letile bjale",
+        "Bjale o letile",
+        "O letile bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "O mo tshepe, O mo tshepe",
+        "O mo tshepe bjale",
+        "Bjale o mo tshepe",
+        "O motshepe bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Šegofatšwa, Šegofatšwa",
+        "Šegofatšwa bjale",
+        "Bjale Šegofatšwa",
+        "Šegofatšwa bjale"
+      ]
+    }
+  ]
+}

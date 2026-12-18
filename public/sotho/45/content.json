@@ -1,0 +1,80 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Mphe Bibele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mphe Bibele naleli ea ho khanya,",
+        "Ho khothatsa molahlehi fefong;",
+        "Ha ho teng fefo see se ka le patang.",
+        "Hoba Jesu O tlil’lo pholosa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe Bibele molaetsa o ts’epehang,",
+        "Leseli la Hao le tla ntsamaisa;",
+        "Molao, ts’episo lerato hammoho,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mphe Bibele molaetsa O ts’epehang,",
+        "Leseli la Hao le ntsamaise;",
+        "Molao, ts’episo lerato hammoho,",
+        "Ho fihlela bosiu bo nyamela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe Bibele molaetsa o ts’epehang,",
+        "Leseli la Hao le tla ntsamaisa;",
+        "Molao, ts’episo lerato hammoho,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mphe Bibele ’me mponesetse tsela,",
+        "Nthute kotsi ea mebuso ena;",
+        "’Bone lane la poloko le tuke,",
+        "Le bonesetse tsela ea khotso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe Bibele molaetsa o ts’epehang,",
+        "Leseli la Hao le tla ntsamaisa;",
+        "Molao, ts’episo lerato hammoho,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mphe Bibele lebone la bophelo,",
+        "Le phahamise ’bitleng le butsoeng;",
+        "Mponts’e leseli le tsoang leholimong,",
+        "Mponts’e khalalelo ea Jordane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe Bibele molaetsa o ts’epehang,",
+        "Leseli la Hao le tla ntsamaisa;",
+        "Molao, ts’episo lerato hammoho,"
+      ]
+    }
+  ],
+  "revision": 1
+}

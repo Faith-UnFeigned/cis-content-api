@@ -1,0 +1,72 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Ba Kai Ba Kutuli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ba kai bakutuli ba ba tisa man'ata a mande a zwa 'simu,",
+        "Kutulen' ka litipa za niti, mu sebeze mane Jesu A te."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba ba kutula bona ba kai?",
+        "Ba to sebeleza Jesu mwa simu;",
+        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zwelen' lipatelo mu ba zume, mabele a ten' hala lihula,",
+        "Kenen' linzila mi mu ba tise, mu ba putele hae kwa halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba ba kutula bona ba kai?",
+        "Ba to sebeleza Jesu mwa simu;",
+        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Masimu a buzwize kai ni kai, lifasi li yemezi kutulo,",
+        "Bakutuli ki ba ba nyinyani, mi musebezi ki o mutuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba ba kutula bona ba kai?",
+        "Ba to sebeleza Jesu mwa simu;",
+        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mina batu mute ni litipa, mu kubukanye mabele 'moho;",
+        "Sebezen' mane Jesu a tahe, mu to abelwa kwa tabo ya Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba ba kutula bona ba kai?",
+        "Ba to sebeleza Jesu mwa simu;",
+        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
+      ]
+    }
+  ],
+  "revision": 1
+}

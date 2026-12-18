@@ -1,0 +1,69 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Tswalo Se Teng Se Aegilwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tswalo Se Teng Se Aegilweng,",
+        "Marang a tswang ka sone,",
+        "A tswa mokgorong kgakala, Loratong lwa Mmoloki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A boutlwelo botlhoko; Le nna ke buletswe kgoro?",
+        "Le nna, le nna? A e buletswe le nna?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tswalo Se Buletswe Botlhe, Ba Ba Batlang Poloko;",
+        "Bahumi, Bahumanegi, Ba ditso le merafe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A boutlwelo botlhoko; Le nna ke buletswe kgoro?",
+        "Le nna, le nna? A e buletswe le nna?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tswelelang Gare Ga Baba; Fa Tswalo Se Sa Butswe,",
+        "Ka mokgoro tsa’ng serwalo, Sesupo sa lorato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A boutlwelo botlhoko; Le nna ke buletswe kgoro?",
+        "Le nna, le nna? A e buletswe le nna?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Moseja Ole Wa Noka Re Tla Rola Mokgoro,",
+        "Re tsee rwalo sa botshelo, Re Mo rate godimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A boutlwelo botlhoko; Le nna ke buletswe kgoro?",
+        "Le nna, le nna? A e buletswe le nna?"
+      ]
+    }
+  ],
+  "revision": 1
+}

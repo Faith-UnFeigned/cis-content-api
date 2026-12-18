@@ -1,0 +1,59 @@
+{
+  "index": "158",
+  "number": 158,
+  "title": "Kurumidzanyi Zuva Renyu Rakanaka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kupura kwepasi kwaswedera",
+        "Tenzi anodana vacheki vake",
+        "Kure nepetyo mapfunde aibva",
+        "Aibva kuti apinzwe mudura"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Swendedza musi, Takura mwanda",
+        "Swendedza musi, kumusha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mangwanani asina kuchenaba",
+        "Arikukasika kuswedera",
+        "Mapfunde akaraswa muchitema",
+        "Ngaaunganidzwe nguva ichipo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Swendedza musi, Takura mwanda",
+        "Swendedza musi, kumusha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zvanaka kusevenza nerudo,",
+        "Tsime rakanaka rekudenga",
+        "Tokokwa tosundwa neurwu rudo",
+        "Runotipa michero yakawanda"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Swendedza musi, Takura mwanda",
+        "Swendedza musi, kumusha"
+      ]
+    }
+  ],
+  "revision": 1
+}

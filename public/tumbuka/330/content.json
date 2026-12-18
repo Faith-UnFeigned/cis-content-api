@@ -1,0 +1,35 @@
+{
+  "index": "330",
+  "number": 330,
+  "title": "Chindika Chiuta Dada",
+  "title_english": "Glory Be To God The Father",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chindika Chiuta, Dada chindikaso na Mwana,",
+        "Chindika Chiuta, Mzimu wose pamo njumoza,",
+        "Chindikani, chindikani Chiuta withu ndiyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M'chindike wakatitemwa nakutisuka m'mtima,",
+        "Wakatiwombola tose tikakhale na lyo,",
+        "Chindikani, chindikani Yesu Mwana-mberere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chindikani Fumu yithu Fumu, mulengi withu,",
+        "Wakuruska wanthu wose pasi na kuchanyaso,",
+        "Chindikani, chindikani 'mwe Themba la Mathemba."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "index": "254",
+  "number": 254,
+  "title": "Lumbanyeni Shina Lyakwa Jehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lumbanyeni shina ilyakwa Jehova, lumbanyeni",
+        "Imeni mumwimbile mweba ku mulu,",
+        "Ni Leso waluse, lumbanyeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Natwimbile Mfumu Mapenga yomfwike konse konse,",
+        "Natumucindike mu nyimbo shisuma,",
+        "Lumbuleni shina tumwimbile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lyo mulemwimbila kusheni ciunda, mwimbileni,",
+        "Mwebalemwimbila cindikeni Mfumu,",
+        "Natumucindike, tumwimbile."
+      ]
+    }
+  ],
+  "revision": 1
+}

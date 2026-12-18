@@ -1,0 +1,68 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Zuwa Likunjira Mwe",
+  "title_english": "Day Is Dying In The West",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zuwa likunjira 'mwe Fumu yitipumuzge;",
+        "Lindizgani m'kuromba nyali zikugolera na kuwala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtuwa, mtuwa, Fumu ya mipingo;",
+        "Vya m'chanya na vyapasi vikumutamikani Mwankhongono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwene umoyo ndimwe mwazu.a pose pose;",
+        "Mtiwunganye tawinu m'lukutu lwinu sono lwa mutende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtuwa, mtuwa, Fumu ya mipingo;",
+        "Vya m'chanya na vyapasi vikumutamikani Mwankhongono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usange mfwiri wiza mukutifukatira;",
+        "M'uchizi winu Fumu, mitima yithu yikwere kwa imwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtuwa, mtuwa, Fumu ya mipingo;",
+        "Vya m'chanya na vyapasi vikumutamikani Mwankhongono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Para tafwa pacharu, ntha tikuwona kanthu;",
+        "Fumu mkutemwa kwinu mzakatiwuskeso pa mlenjí wura."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtuwa, mtuwa, Fumu ya mipingo;",
+        "Vya m'chanya na vyapasi vikumutamikani Mwankhongono."
+      ]
+    }
+  ]
+}

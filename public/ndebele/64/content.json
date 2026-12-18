@@ -1,0 +1,68 @@
+{
+  "index": "064",
+  "number": 64,
+  "title": "Tshela uJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U duniwe, u dabukile na? Tshela uJesu, tshela uJesu.",
+        "U nosizi olungapholi na? Tshela Yena uJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshela uJesu, tshela uJesu, NguYe uMhlobo wakho;",
+        "Awunaye omunye umhlobo, Tshela uJesu wakho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zi yathonta izinyembezi na? Tshela uJesu, tshela uJesu.",
+        "U nezono kade zafihlwa na? Tshela Yena uJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshela uJesu, tshela uJesu, NguYe uMhlobo wakho;",
+        "Awunaye omunye umhlobo, Tshela uJesu wakho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U nosizi enhliziyweni na?  Tshela uJesu, tshela uJesu;",
+        "Inhliziyo I phishekile na? Tshela Yena uJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshela uJesu, tshela uJesu, NguYe uMhlobo wakho;",
+        "Awunaye omunye umhlobo, Tshela uJesu wakho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U yesab’ ukufa kweliba na?  Tshela uJesu, tshela uJesu;",
+        "U khalela uMbuso wAkhe na? Tshela Yena uJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshela uJesu, tshela uJesu, NguYe uMhlobo wakho;",
+        "Awunaye omunye umhlobo, Tshela uJesu wakho."
+      ]
+    }
+  ],
+  "revision": 1
+}

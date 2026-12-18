@@ -1,0 +1,35 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Mwokozi Kama Mchunga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwokozi kama mchunga, utuongoze leo,",
+        "Ututume malishoni, fanya tayari boma,",
+        "Bwana Yesu peke yako, umetuvuta kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tu wako uwe rafiki, uwe mlinzi wetu,",
+        "Kundi lako ulilinde, tusivutwe na dhambi,",
+        "Bwana Yesu tusikie, tukiomba samehe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umetuahidi kwamba utakubali watu,",
+        "Utawahurumia na, utawapa neema,",
+        "Bwana Yesu tunapenda, kuwa wako mapema."
+      ]
+    }
+  ],
+  "revision": 1
+}

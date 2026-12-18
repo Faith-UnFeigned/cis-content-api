@@ -1,0 +1,44 @@
+{
+  "index": "322",
+  "number": 322,
+  "title": "Lizwi Linamandla",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lizwi linamandla, Liviwa bumnyama, Bubaleke;",
+        "Siyakubongoza, Ngeli lizwi laKho,",
+        "Langa lingazisa Ukhanyiso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wena wezisayo, Ngamaphiko aKho, Impiliso;",
+        "Kwabo baf’ ingqondo, Nakwa bazimfama,",
+        "Yithi kubo bonke: Makukhanye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moya wenyaniso, Hobe lobungcwele, Phaphazela;",
+        "Wanqumle amanzi, Kwand’ ufefe lwaKho;",
+        "Kuyo lentsunguzi Makukhanye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mtriniti ongcwele, Ozukekileyo, Solufefe;",
+        "Luthand’ olukhulu, Lwambes’ izwe lonke;",
+        "Yithi ngamandl’ aKho: Makukhanye."
+      ]
+    }
+  ],
+  "revision": 1
+}

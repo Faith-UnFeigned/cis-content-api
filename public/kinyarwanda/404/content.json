@@ -1,0 +1,64 @@
+{
+  "index": "404",
+  "number": 404,
+  "title": "Mucunguzi Mwiza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndareb'Umucunguzi wanjye,",
+        "Azamukan'intimba nyinshi!",
+        "Ku musozi wa Kaluvari,",
+        "Bamwikorej'umusaraba!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndareb'Umucunguzi wanjye,",
+        "Ababaye; Agan'i Kaluvari.",
+        "Yatew'intimba n'ibyaha byanjye;",
+        "Yarambabarijwe ngo nkire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Data mwiza, bababarire!",
+        "Ni ko yasabiy'abagome.",
+        "Amaraso y'arameneka,",
+        "Azir'ibyaha byanjye nawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndareb'Umucunguzi wanjye,",
+        "Ababaye; Agan'i Kaluvari.",
+        "Yatew'intimba n'ibyaha byanjye;",
+        "Yarambabarijwe ngo nkire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yes'Umucunguz'arankunda;",
+        "Kubw'ibyo nanjye ndamukunda.",
+        "Nzahora muhimbaz'iteka!",
+        "Yarancunguye, nahimbazwe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndareb'Umucunguzi wanjye,",
+        "Ababaye; Agan'i Kaluvari.",
+        "Yatew'intimba n'ibyaha byanjye;",
+        "Yarambabarijwe ngo nkire."
+      ]
+    }
+  ]
+}

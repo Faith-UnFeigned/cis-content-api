@@ -1,0 +1,50 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Enhlanganweni Wa Vanhu Vambirhi",
+  "title_english": "Jesus Thou Hast Promised",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Enhlanganweni Wa Vanhu Vambirhi, Vitweni Ra Wena, U Ta Va Kona;",
+        "Emikhongelweni, Ne Matsalweni, Yesu Katekisa, U Tshembisile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tana Katekisa, Vana Va Wena Tshama Ekusuhi, Hi Katekise!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu Hi Hlangene, Nkarhi Wa Khale, Ku Fika Makumu, U Nga Hi Siyi;",
+        "Tana Muponisi, Hi Tsetselele, Sweswi Ha Khongela, Hi Amukele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tana Katekisa, Vana Va Wena Tshama Ekusuhi, Hi Katekise!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Hlantswe Marito, Yo Ku Tlangela, Swikombelo Swerhu, Swi Amukele;",
+        "Hi Nyike Ku Tshemba Na Ripfumelo, HI Nyike Rirhandzu, Hi Voningele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tana Katekisa, Vana Va Wena Tshama Ekusuhi, Hi Katekise!"
+      ]
+    }
+  ]
+}

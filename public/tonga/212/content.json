@@ -1,0 +1,76 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Luumuno Lubotu",
+  "title_english": "Sweet Peace",
+  "hymnal_references": "CS 208 AH 253 CH 609",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndakamvwa mu moyo wangu (wangu);",
+        "Kukomana muli ndime (ndime)",
+        "Ndila imba ulumuno, Cipego ca luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku-u-mu-na cipego ca kujulu,",
+        "Olu nduumuno lwini, Cipego ca luyamdo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muli Klistu wa lumuno (Klistu);",
+        "Mu lufu ndasalazigwa (ime),",
+        "Takuli inzina imbi,",
+        "Acipego ca luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku-u-mu-na cipego ca kujulu,",
+        "Olu nduumuno lwini, Cipego ca luyamdo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nenda kazumina Jesu (Jesu)",
+        "Mu moyo ndakakomana,",
+        "Buvubi ndaka bujana,",
+        "Acipego ca luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku-u-mu-na cipego ca kujulu,",
+        "Olu nduumuno lwini, Cipego ca luyamdo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muli Jesu ndakomana,",
+        "Nendi enda awe lyonse,",
+        "Taku cimbi nduumuno,",
+        "Acipego ca luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku-u-mu-na cipego ca kujulu,",
+        "Olu nduumuno lwini, Cipego ca luyamdo."
+      ]
+    }
+  ]
+}

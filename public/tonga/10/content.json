@@ -1,0 +1,70 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Tu La Ku Swana Mulonga",
+  "title_english": "Shall We Gather?",
+  "hymnal_references": "CS 907 AH 430 CH 555 SDAH 432",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tu la ku swana &#212;mulonga Nko ba enda bangele;",
+        "Menda a la enda lyoonse Ku cuno cakwe Mwami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku swana &#212;mulonga, ku mulonga mubotu mubotu;",
+        "Tu swangane a basalilwe Ku mulonga a Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A nkomwe yawo mulonga, Menda a la mwekesya,",
+        "Tu la kwenda mu ku lumba, Buzuba bu tamani"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku swana &#212;mulonga, ku mulonga mubotu mubotu;",
+        "Tu swangane a basalilwe Ku mulonga a Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "No tu taninga sika ko, Tu la tula mikuli;",
+        "Luse lu la ku tu vuna, Tu la pegwa misyini,",
+        "myoyo iyakutulumba lwiimbo lwakuumuna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku swana &#212;mulonga, ku mulonga mubotu mubotu;",
+        "Tu swangane a basalilwe Ku mulonga a Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tu la ku fwamba ku sika, Musinzo u la mana,",
+        "Myoyo I la ku seka ko buzuba butamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku swana &#212;mulonga, ku mulonga mubotu mubotu;",
+        "Tu swangane a basalilwe Ku mulonga a Leza."
+      ]
+    }
+  ]
+}

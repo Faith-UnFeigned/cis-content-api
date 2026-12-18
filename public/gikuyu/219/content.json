@@ -1,0 +1,46 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Jesu Muhonokia (NZK 167)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ Mũhonokia atũũraga muoyo,",
+        "Niĩ nĩ njũũĩ atĩ arĩ hamwe na niĩ,",
+        "Njiguaga mũgaambo ngaiguĩrũo tha nĩwe,",
+        "Akoragwo na niĩ hĩndĩ ciothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee ho, Ee ho Ee muoyo Mwathani,",
+        "Aceeraga, na akaria na niĩ hĩndĩ ciothe,",
+        "Ee ho,Ee ho aheane muoyo!",
+        "Na nĩ njũũĩ ũguo nĩguo, Ee ho thĩ-inĩ wakwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "ũgitĩri wake ũroneka o wega,",
+        "Magũrũ o na maanoga, ndingĩkua ngoro,",
+        "Na nĩangiragia ngoima kĩhuuhũkanio-inĩ,",
+        "Na rĩrĩa agacooka nĩngamuona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee ho, Ee ho Ee muoyo Mwathani,",
+        "Aceeraga, na akaria na niĩ hĩndĩ ciothe,",
+        "Ee ho,Ee ho aheane muoyo!",
+        "Na nĩ njũũĩ ũguo nĩguo, Ee ho thĩ-inĩ wakwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

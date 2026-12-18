@@ -1,0 +1,54 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Wapimwa Wapeluka",
+  "title_english": "Weighed And Wanting",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lintu Kapingula 'ka-tu-pima fya mu mutima,",
+        "Bushe tukaba baci-ne, Nangula ifinangwa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wabika 'we pa cipimo, Na-upelu-ka;",
+        "Nupimwa ne shiwi lyakwe, Na-upelu-ka,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tukomfwe shiwi lyaku-ti, \"Wacita bwino iwe,\"",
+        "Nangu bushe tukomfwa-’ti, \"Iwe naupeluka.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wabika 'we pa cipimo, Na-upelu-ka;",
+        "Nupimwa ne shiwi lyakwe, Na-upelu-ka,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Natumumfwile Mupa-shi, IIy' aletupapata,",
+        "Nga twacelwa tukomfwa-’ti, \"Inshita nomba yapwa.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wabika 'we pa cipimo, Na-upelu-ka;",
+        "Nupimwa ne shiwi lyakwe, Na-upelu-ka,"
+      ]
+    }
+  ],
+  "revision": 1
+}

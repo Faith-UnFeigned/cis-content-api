@@ -1,0 +1,50 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Pour allumer un feu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pour allumer un feu,",
+        "Il suffit d’une flamme.",
+        "Sa chaleur et son feu",
+        "S’étendent et se propagent.",
+        "L’amour de Dieu est comme un feu",
+        "Quand il est avec toi.",
+        "Par sa chaleur, par sa douceur,",
+        "Tu veux le partager."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Quand le printemps est là,",
+        "C’est la vie qui s’éveille,",
+        "Dans les champs, dans les bois,",
+        "Tout commence à renaître.",
+        "L’amour de Dieu est un printemps,",
+        "Quand il est dans ton cœur.",
+        "Par sa fraîcheur, par sa douceur,",
+        "Tu veux le partager."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh, je voudrais pour toi",
+        "Partager ce message.",
+        "Partout où tu iras,",
+        "Il sera ton partage.",
+        "Je veux le crier sur les toits,",
+        "Je veux chanter ma joie.",
+        "Le Dieu d’amour est avec moi,",
+        "Je veux le partager."
+      ]
+    }
+  ],
+  "revision": 1
+}

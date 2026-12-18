@@ -1,0 +1,68 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Ucango Luvulelwe Mna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kukh’ ucang’ oluvul’ weyo, Kwisango elinomtha;",
+        "Ovela emnqamlezweni, Utyhil’ uthando lweNkos’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Nzulu yenceba! Ingab’ olo cango luvulelwe mna?",
+        "Mna lo, mna lo? Luvulwe ngenxa yam?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cango luvulelwe bonke, Abafun’ usindiso;",
+        "Zizonk’ iindidi zabantu, Zonk’ izizwe nentlanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Nzulu yenceba! Ingab’ olo cango luvulelwe mna?",
+        "Mna lo, mna lo? Luvulwe ngenxa yam?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thyobozan’ elutshabeni, Ngoku kusavuliwe;",
+        "Nas’ isithsaba silwelen, Siluphau lothando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Nzulu yenceba! Ingab’ olo cango luvulelwe mna?",
+        "Mna lo, mna lo? Luvulwe ngenxa yam?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Phesheya komlambo sobek’ Iminqamlezo yethu,",
+        "Sithwal’ isithsaba sobom, Somthanda ezulwini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Nzulu yenceba! Ingab’ olo cango luvulelwe mna?",
+        "Mna lo, mna lo? Luvulwe ngenxa yam?"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,103 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Nditimrondezgani",
+  "title_english": "I Will Follow Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nditimrondezgani Fumu,",
+        "Kose uko mukuya,",
+        "Kose uko mukurazga,",
+        "Nditimurondezgani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nditimrondezgani Fumu,",
+        "Imwe mukandifwira,",
+        "Nanga wose wampateni,",
+        "Nditimurondezgani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nanga m'nthowa muwe minga,",
+        "Ndipo njamswaswayira,",
+        "Namweso mukenda mumo,",
+        "Nditimurondezgani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nditimrondezgani Fumu,",
+        "Imwe mukandifwira,",
+        "Nanga wose wampateni,",
+        "Nditimurondezgani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nanga ine ndisuzgike,",
+        "Naviyezgo vinandi,",
+        "Fumu namwe mkayezgeka,",
+        "Nditimurondezgani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nditimrondezgani Fumu,",
+        "Imwe mukandifwira,",
+        "Nanga wose wampateni,",
+        "Nditimurondezgani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nanga ndisuzgike viwi,",
+        "Ntha tindimukaneni,",
+        "Mkasuzgika kwakuruska",
+        "Nditimurondezgani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nditimrondezgani Fumu,",
+        "Imwe mukandifwira,",
+        "Nanga wose wampateni,",
+        "Nditimurondezgani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "M'vimphupulu na mwakofya",
+        "Mutindirongozgenge,",
+        "Mkambuka mmayigha kale,",
+        "Nditimurondezgani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nditimrondezgani Fumu,",
+        "Imwe mukandifwira,",
+        "Nanga wose wampateni,",
+        "Nditimurondezgani."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Xihlovo Xa Minkateko",
+  "title_english": "Come, Thou Fount Of Every Blessing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xihlovo Xa Minkateko, Ndzi Dyondzise Ku Yimba,",
+        "Swinambyana Swa Tintswalo, Swi Dzuna Hi Tinsimu,",
+        "Ndzi Dyondzise Ku Gandzela, Na Vunene Bya Wena, Tshemba Leri Ro Kwetsima, Tata Mbilu Ya Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Aka Khokholo Ranga Hi Ku Pfuna Hi Wena,",
+        "Hi Tintswalo Ndzi Ta Fika, Kwale Kaya Etilwen, Yesu U Ndzi Lava Loko Ndza Ha Ri Ku Lahleken,",
+        "U Ndzi Kutsule Khombyeni Hi Ngati Leya Nkoka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Ni Nandzu Lowukulu Etintswalwen Ta Wena,",
+        "Ndzi Bohelele Ka Wena Hi Vunene Bya Wena,",
+        "Ndzi Nga Lahleka Ndzi Suka Malwandleni Ya Wena, Hikwalaho Teka Mbilu Yanga Yesu Yi Funghe."
+      ]
+    }
+  ]
+}

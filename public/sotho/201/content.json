@@ -1,0 +1,84 @@
+{
+  "index": "201",
+  "number": 201,
+  "title": "A Nqaolla",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke ne ts’ohile pel’a Jehova,",
+        "Tlase sekoting moo libe li nkhuletseng.",
+        "Ka hoa ho Jehova tebetebeng,",
+        "A ’nyollela letsatsing ka bonolo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A nqaolla tebetebeng,",
+        "Maoto a a beha lefikeng,",
+        "A bea Sefela moeeng oa ka,",
+        "Ke sa poko, Haleluja!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A mpeha lefikeng pel’a Hae,",
+        "Maoto a ka teng a tiile,",
+        "Ha nka ke ka oa a ke sa lutse teng,",
+        "Ke eme ke be ke bone moqhaka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A nqaolla tebetebeng,",
+        "Maoto a a beha lefikeng,",
+        "A bea Sefela moeeng oa ka,",
+        "Ke sa poko, Haleluja!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A mpha sefela se secha sa pako,",
+        "Ke tla se bina ka nako tsohle,",
+        "Ke thabile ke tokolohong,",
+        "Ke tla boka Molopolli oa ka!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A nqaolla tebetebeng,",
+        "Maoto a a beha lefikeng,",
+        "A bea Sefela moeeng oa ka,",
+        "Ke sa poko, Haleluja!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke tla bina tsa mohau oa hae,",
+        "Ke mo rorise bohle ba mo tsebe,",
+        "Ke tla rorisa poloko ka hohle,",
+        "Bohle ba utloa ba ts’epe Molimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A nqaolla tebetebeng,",
+        "Maoto a a beha lefikeng,",
+        "A bea Sefela moeeng oa ka,",
+        "Ke sa poko, Haleluja!"
+      ]
+    }
+  ],
+  "revision": 1
+}

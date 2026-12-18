@@ -1,0 +1,64 @@
+{
+  "index": "451",
+  "number": 451,
+  "title": "Kwibera Hafi Ya Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwibera hafi ya Yesu,",
+        "Kwibera mu bwiza bwe;",
+        "Kwibera mu murimo we,",
+        "ni bwo numva ntekanye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwibera hafi ya Yesu,",
+        "Ni byo numva nifuza;",
+        "Buri gihe mbane na we,",
+        "Mpore ndi kumwe na we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwibera hafi ya Yesu,",
+        "Nta cyabasha kuntanya,",
+        "N'urukundo n'ubuntu bye,",
+        "Mpore hafi ya Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwibera hafi ya Yesu,",
+        "Ni byo numva nifuza;",
+        "Buri gihe mbane na we,",
+        "Mpore ndi kumwe na we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwibera hafi ya Yesu,",
+        "Mbasha gukiranuka;",
+        "Mbwir'aband'iby'ineza ye,",
+        "Nkurikiz'iby'ashaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwibera hafi ya Yesu,",
+        "Ni byo numva nifuza;",
+        "Buri gihe mbane na we,",
+        "Mpore ndi kumwe na we."
+      ]
+    }
+  ]
+}

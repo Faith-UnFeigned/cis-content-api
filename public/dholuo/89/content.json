@@ -1,0 +1,65 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "En Madhiyo Tich Gi Chandruok",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "En madhiyo tich gi chandruok,",
+        "Ka oting`o koth hera,",
+        "Ok ojogi kata nindo,",
+        "Nikech ng`wono mar Nyasaye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Neuru cham man e puothe,",
+        "Ka gidongo maber ngang`;",
+        "Neuru puothe two koro,",
+        "Nikech keyo chiegini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muya mar Nyasaye, lor kuomwa,",
+        "Rieny maler machalo chieng`,",
+        "Ni mondo wanyag olembe",
+        "Gi teko mar Nyarombo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Neuru cham man e puothe,",
+        "Ka gidongo maber ngang`;",
+        "Neuru puothe two koro,",
+        "Nikech keyo chiegini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kik iol kuom chuoyo kodhi,",
+        "Kik ibed gi luoro ngang`;",
+        "Bedi janeno madieri,",
+        "Iniyud mor kuom Ruodhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Neuru cham man e puothe,",
+        "Ka gidongo maber ngang`;",
+        "Neuru puothe two koro,",
+        "Nikech keyo chiegini."
+      ]
+    }
+  ],
+  "revision": 2
+}

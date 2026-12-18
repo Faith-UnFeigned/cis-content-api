@@ -1,0 +1,64 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Ku Nghena Mbilwini Yanga",
+  "title_english": "There Comes To My Heart One Sweet Strain",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Nghena Mbilwini Yanga (Yanga), Ntsako Lowo Hlamarisa (Risa);",
+        "Ndza Dzunisa Kambe Na Kambe, Nyiko Yo Huma Kakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku Rhula Nyiko, Yo Huma Tilweni; I Ya Rirhandzu Ra Yesu, Ya Hlamarisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku Rhula Ku Ta Na Yesu (Yesu), U Fe Matshan’weni Yanga (Yanga);",
+        "Mhamba Leyi Kutsulaka, Vutomi Byi Nga Herik’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku Rhula Nyiko, Yo Huma Tilweni; I Ya Rirhandzu Ra Yesu, Ya Hlamarisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loko Ndzi N’wi Amukela (Kela), Leswaku I Hosi Yanga (Yanga);",
+        "U Ndzi Nyike Rifuwo, Ndzamukele Ku Rhula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku Rhula Nyiko, Yo Huma Tilweni; I Ya Rirhandzu Ra Yesu, Ya Hlamarisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hosini Ku Tshama Ku Rhula (Rhula), Ndzi Ta Namarhela Yena (Yena)",
+        "A Ndzi Naveri Swin’wana, Handle Ka Ko Ku Rhula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku Rhula Nyiko, Yo Huma Tilweni; I Ya Rirhandzu Ra Yesu, Ya Hlamarisa."
+      ]
+    }
+  ]
+}

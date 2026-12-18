@@ -1,0 +1,52 @@
+{
+  "index": "243",
+  "number": 243,
+  "title": "Vuka, Moya Wami Vuka!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vuka moya vuka! Thintit’ ukwesala.",
+        "Umhlatshel’ ob’hlungu, Uvezelwe mina.",
+        "Es’hlalwen’ uJes’ ung’mele;",
+        "Es’hlalwen’ uJes’ ung’mele;",
+        "Ngilotshiw’ esandlen’ sAkhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uhlel’ ezulwini, Ukunginxusela.",
+        "Ngothand’ ol’hlengayo, Negaz’ el’ncengayo.",
+        "Igazi lAkhe las’thenga;",
+        "Igazi lAkhe las’thenga;",
+        "Lifafaz’ is’hlalo somsa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mahlan’ amanxeba, Ahlatshw’ eKhalvari.",
+        "Ahlal’ ekhuleka, Ayang’ khulumela.",
+        "Athi mxolele, mxolele;",
+        "Athi mxolele, mxolele;",
+        "Angafi ophendukayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uyis’umzw’ encenga Ogcotshiwe wAkhe.",
+        "Angefulathele iNdodana yAkhe.",
+        "NoMoya uyamuzwela;",
+        "NoMoya uyamuzwela;",
+        "Uthi, ngizelwe yiNkosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

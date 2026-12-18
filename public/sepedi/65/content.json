@@ -1,0 +1,84 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Go Botse Go Tshepa Jeso",
+  "hymnal_references": "CH 588",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go botse go tshepa Jeso",
+        "Go theetša ntšu la gage",
+        "Le go boloka tshepišo",
+        "go rialo Morena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Jeso kea mo tshepa",
+        "Ke mo lekile gohle",
+        "Jeso, Jeso ya rategang",
+        "ruri ke tshepa wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Go botse go tshepa Jeso",
+        "Go tshepa madi a 'Gwe",
+        "Ka tumelo go hlwekišwa",
+        "Mading a Gagwe fela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Jeso kea mo tshepa",
+        "Ke mo lekile gohle",
+        "Jeso, Jeso ya rategang",
+        "ruri ke tshepa wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E go botse go mo tshepa",
+        "Go tlogela le dibe",
+        "Go Jeso go itšeela",
+        "Bophelo, thabo, khutšo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Jeso kea mo tshepa",
+        "Ke mo lekile gohle",
+        "Jeso, Jeso ya rategang",
+        "ruri ke tshepa wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke thabetše go mo tshepa",
+        "Jeso M'phološi wa ka",
+        "Mme ke tseba o na le nna",
+        "O tlo ba le nna gohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Jeso kea mo tshepa",
+        "Ke mo lekile gohle",
+        "Jeso, Jeso ya rategang",
+        "ruri ke tshepa wena"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Yesu Ndokulandela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu ndokulandela, Ndikuva undibiza.",
+        "Ngothando nokuthemba, Ndoz’ undis’ ekhaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokulandela, Ndokulandela,",
+        "Ndokulandela apho uyaKhona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "’Mehlo akangeboni, Iinyawo zilahleke;",
+        "Ndingatyhafa ndidinwe, Wen’ ungamandla am."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokulandela, Ndokulandela,",
+        "Ndokulandela apho uyaKhona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nokuba ndinosizi, Ndichaswe nasisono,",
+        "Ngesibindi ndokulwa, Xa ndikulandela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokulandela, Ndokulandela,",
+        "Ndokulandela apho uyaKhona."
+      ]
+    }
+  ],
+  "revision": 1
+}

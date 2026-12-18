@@ -1,0 +1,54 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Ndetontonkanya ‘ne",
+  "title_english": "One Sweetly Solemn Thought",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndetontonkanya 'ne Libili libili;",
+        "Napalama kwesu lelo, Nomba ndi mupepi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Napalama, napalama, Napalama kwesu",
+        "Lelo, Nomba ndi mupepi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Napalama ng'anda, Yakwa Tata wandi;",
+        "Ne cipuna eakwa Yesu, Nomba ndi mupepi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Napalama, napalama, Napalama kwesu",
+        "Lelo, Nomba ndi mupepi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Napalama kwesu nkayatula cipe,",
+        "No bulanda bwandi bonse, Nkafwala citebo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Napalama, napalama, Napalama kwesu",
+        "Lelo, Nomba ndi mupepi."
+      ]
+    }
+  ],
+  "revision": 1
+}

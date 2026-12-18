@@ -1,0 +1,54 @@
+{
+  "index": "334",
+  "number": 334,
+  "title": "Mmene Ine Ndisauka",
+  "title_english": "When The Storms Of Life",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mnene ine ndisauka Ndi zoipa zangazo",
+        "Ndidzapita kwa Mulungu, Adzandilandiratu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlungu adzalandira, Iye ndiye Atate wanga,",
+        "Watumiza Mwana wace, Anandifera kalelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngati atsamwali anga sandikonda ine bi.",
+        "Ndikhulupirire Mlungu, Iye sandikanai."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlungu adzalandira, Iye ndiye Atate wanga,",
+        "Watumiza Mwana wace, Anandifera kalelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pansi pano ndiri mlendo, Kwathu ndi kumwambako,",
+        "Mmene adzabwera Yesu Ndidzapita komweko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlungu adzalandira, Iye ndiye Atate wanga,",
+        "Watumiza Mwana wace, Anandifera kalelo."
+      ]
+    }
+  ],
+  "revision": 1
+}

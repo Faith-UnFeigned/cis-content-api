@@ -1,0 +1,65 @@
+{
+  "index": "267",
+  "number": 267,
+  "title": "Ngokor' Emeremo n'Amatemwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngokor' emeremo n'amatemwa,",
+        "Nimb'as'engegu ekomekameka;",
+        "Mb'ang'e n'Omonene ngosasima,",
+        "Miaka yonsi n'obonen' ase nde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ig' erabe, obonene,",
+        "obonene, obonene",
+        "'S'obuya nimorore obosio",
+        "Neb' obonene, 'bonen' ase nde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "As' ekeegwa ki'obuya bwaye,",
+        "Naeirwe ribaga aria igoro;",
+        "Kobao ndore obosio bwaye,",
+        "Miaka yonsi n'obonen' ase nde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ig' erabe, obonene,",
+        "obonene, obonene",
+        "'S'obuya nimorore obosio",
+        "Neb' obonene, 'bonen' ase nde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Basani mbabe' aba nanchete,",
+        "Mogok' omonge ong'etanane;",
+        "'Manyir' omogoko bw'Omotoria,",
+        "Miaka yonsi n'obonen' ase nde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ig' erabe, obonene,",
+        "obonene, obonene",
+        "'S'obuya nimorore obosio",
+        "Neb' obonene, 'bonen' ase nde."
+      ]
+    }
+  ],
+  "revision": 2
+}

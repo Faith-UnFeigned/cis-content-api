@@ -1,0 +1,54 @@
+{
+  "index": "295",
+  "number": 295,
+  "title": "Lisheni Penga Lya Bulwi",
+  "title_english": "Sound The Battle Cry",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lisheni penga, mona mulwani, Imyeni ulu-unga lwakwe;",
+        "Buleni ifilwilo, mukose, Mwi shiwi lyakwe lya mushilo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akuyeni mwe bashilikale, Teyanyeni shiwi lipita;",
+        "Akuyeni no kwimba Hosana! Chilongoshi ‘mwine ni Kristu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tukose bonse twanshe mulwani, Tuye kuntanshi, tucimfye.",
+        "Inkwela yesu e shiwi lyakwe, Tukamucimfya umulwani"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akuyeni mwe bashilikale, Teyanyeni shiwi lipita;",
+        "Akuyeni no kwimba Hosana! Chilongoshi ‘mwine ni Kristu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lesa wa bonse tukutikeni, Lyo tulekwita wa luse;",
+        "Ngo bulwi bwapwa, bonse twacimfya, Twafwikwe citebo ca bwansho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akuyeni mwe bashilikale, Teyanyeni shiwi lipita;",
+        "Akuyeni no kwimba Hosana! Chilongoshi ‘mwine ni Kristu."
+      ]
+    }
+  ],
+  "revision": 1
+}

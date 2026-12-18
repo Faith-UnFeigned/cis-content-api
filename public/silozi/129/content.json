@@ -1,0 +1,53 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Kupulo Ye Nde-nde",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kupulo ye nde-nde, i nze i ta ku na;",
+        "Munzi u'nzi fa kaufi ku fita sapili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fa kaufi ni kwa munzi;",
+        "Ki fa kaufi kacenu, ku fita sapili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kaufi ni Ndate, kwa mandu a mande;",
+        "Fa kaufi ni lubona, kwa mezi a mande."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fa kaufi ni kwa munzi;",
+        "Ki fa kaufi kacenu, ku fita sapili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Se' li ku funduka, na lula mutiyo;",
+        "Ni ku siya matomola, ni y'o nga mushukwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fa kaufi ni kwa munzi;",
+        "Ki fa kaufi kacenu, ku fita sapili."
+      ]
+    }
+  ],
+  "revision": 1
+}

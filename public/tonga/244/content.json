@@ -1,0 +1,65 @@
+{
+  "index": "244",
+  "number": 244,
+  "title": "Boola Kuli Jesu",
+  "title_english": "Come To Jesus",
+  "hymnal_references": "CS 179",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Za kwa Jesu, Za kwa Jesu,Za kwa Jesu lino,",
+        "Lino za kwa Jesu, Za kwa Jesu lino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aku vune aku vune a ku vune lino",
+        "Lino akuvune aku vune lino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ula nguzu, ula nguzu, ula nguzu lyonse,",
+        "Lyonse ula nguzu, Ula nguzu lyonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ko muita komuita komuita lino,",
+        "Lino ko muita, ko muita lino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ula linda, ula linda, ula linda lino,",
+        "Lino ula linda, ula linda lino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ko musyoma ko musyoma ko musyoma lino",
+        "Lino ko musyoma ko musyoma lino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Ula kupa zileleko,ula kuleleka,",
+        "Lino ula kupa,  Ula kuleleka."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "O Nthwale",
+  "title_english": "Bear Me On",
+  "hymnal_references": "CS 946",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke goletše tšatši leo!",
+        "Ge ba rekolotšwego",
+        "Ba apere tše tšhweu Sione",
+        "Gae la lethabo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nthwale, nthwale nkiše Sione",
+        "Nthwale o nkiše motseng wa thabo",
+        "Motse wa bakgethwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke tlo kwa di haleluya",
+        "Go tšwa mašabašabeng",
+        "Moya le wona o thakgetše",
+        "Le bona bakgethwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nthwale, nthwale nkiše Sione",
+        "Nthwale o nkiše motseng wa thabo",
+        "Motse wa bakgethwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thabelang tšatši leo",
+        "Le ratwang ke bafeti",
+        "Le tlo fediša le mahloko",
+        "Ba khutše Mohloding"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nthwale, nthwale nkiše Sione",
+        "Nthwale o nkiše motseng wa thabo",
+        "Motse wa bakgethwa"
+      ]
+    }
+  ]
+}

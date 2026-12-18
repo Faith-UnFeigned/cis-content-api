@@ -1,0 +1,41 @@
+{
+  "index": "308",
+  "number": 308,
+  "title": "Polenga Dzikoli",
+  "title_english": "Let There Be Light",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Polenga dzikoli, Pakumva Inudi, Kwayeratu;",
+        "Mumve pemperoli, Ndipo pamenepa, Palibe mauwo, Muwaletu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inu wakudzatu Kuwaciritsadi A nthendawo;",
+        "Kupatsa moyowo, Kuona m’masomo, pa anthu onsewo, Muwaletu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mzimu woonadi, Ndi wa cikondico, Idzanitu",
+        "Mwamba mulengemo, Pali za mdimazo, Pa dziko ponsepo, Muwaletu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Inu Atatuwo, Wodala Mlunguyo, Timveretu,",
+        "Malengedwewo, Mdima ukhalamo, Mutume mauwo Muwaletu"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,52 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Uyang’ane Mdaniyo",
+  "title_english": "Stand Like The Brave",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mkhristuwe dzuka! Alamula Mbuye;",
+        "Tenga cikopa, ndi lupanga m’dzanja,",
+        "Ukomane naye, usamuope",
+        "Ulimbe Mtima, Myang’ane mdaniyo.",
+        "Limba Mtima, Limba Mtima,",
+        "Limba Mtima, Pom’yang’ana mdani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zoopsa ziripo, ucenjeretu,",
+        "Usafulatire, ungapwekekwe;",
+        "Unyinji wa ’dani, udzagonjetsa,",
+        "Ulimbe Mtima, M’yang’ane mdaniyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntchito ya Mbuyako uiteteze;",
+        "Dzukatu mwa cangu nkhondoyo ithe;",
+        "Akakulamula, pita mwa cangu,",
+        "Ulimbe Mtima M’yang’ane mdaniyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pita limbikira, suli wekhai,",
+        "Mwayi apatsa, cisangalatsonso;",
+        "Mwayi apatsa, cisangalatsonso;",
+        "Cikondi cace ngati mtsinje m’tengo;",
+        "Ulimbe Mtima M’yang’ane mdaniyo"
+      ]
+    }
+  ],
+  "revision": 1
+}

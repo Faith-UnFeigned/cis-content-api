@@ -1,0 +1,65 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "De su trono, mi Jesús",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "De su trono, mi Jesús,",
+        "a morir aquí bajó,",
+        "y clavado en la cruz,",
+        "mis pecados él pagó."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sí, Cristo me ama;",
+        "sí, Cristo me ama;",
+        "sí, Cristo me ama,",
+        "la Biblia dice así."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bien me quiere el Salvador",
+        "que sufrió por mi maldad.",
+        "¡Te bendigo, mi Señor,",
+        "reconozco tu bondad!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sí, Cristo me ama;",
+        "sí, Cristo me ama;",
+        "sí, Cristo me ama,",
+        "la Biblia dice así."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Guarda fiel mi corazón",
+        "tú, que velas sobre mí;",
+        "y con toda devoción",
+        "haz que viva yo por ti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sí, Cristo me ama;",
+        "sí, Cristo me ama;",
+        "sí, Cristo me ama,",
+        "la Biblia dice así."
+      ]
+    }
+  ],
+  "revision": 1
+}

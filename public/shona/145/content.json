@@ -1,0 +1,62 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Usakumbire Kuregererwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Usade kuregererwa kune basa",
+        "Mira usewenze, kwese ungaiswe",
+        "Kukona kwake kuri kupiwa iwe",
+        "Gashira uwane basa rekudenga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O huya… usawe senyope,O huya… mira",
+        "usewenze; Usade kuregererwa",
+        "Ungazonzwi achiti kunewe, hauchina basa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Usade kuregererwa, wadaidzwa",
+        "Chikasika iwe kuita basaro",
+        "Minda yatoibva vacheki vashoma",
+        "Farira kuita basa rake Tenzi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O huya… usawe senyope,O huya… mira",
+        "usewenze; Usade kuregererwa",
+        "Ungazonzwi achiti kunewe, hauchina basa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usade kuregererwa",
+        "Kunengozi mukunonoka kuita basa rake",
+        "Uchinyengererwa neinzwi raTenzi",
+        "Jesu anemutsa uya uponeswe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O huya… usawe senyope,O huya… mira",
+        "usewenze; Usade kuregererwa",
+        "Ungazonzwi achiti kunewe, hauchina basa"
+      ]
+    }
+  ],
+  "revision": 1
+}

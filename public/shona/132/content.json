@@ -1,0 +1,80 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Petyo Ne Muchinjiko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Petyo nemuchinjiko",
+        "Pane tsime kwaro",
+        "Mvura yekurapa",
+        "Yabva kuna Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Petyo, Petyo nem’chinjiko wenyu",
+        "Ndipo panozorora",
+        "Mwoyo wangu wese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Petyo nemuchinjiko",
+        "Mutsa wandiwana",
+        "Apo ndajekeserwa",
+        "Kupenya kwaJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Petyo, Petyo nem’chinjiko wenyu",
+        "Ndipo panozorora",
+        "Mwoyo wangu wese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Petyo nemuchinjiko",
+        "Ndonuona Jesu",
+        "Ndibatsire kufamba",
+        "Mumabvute awo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Petyo, Petyo nem’chinjiko wenyu",
+        "Ndipo panozorora",
+        "Mwoyo wangu wese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Petyo nemuchinjiko",
+        "Ndorinda ndowimba",
+        "Dakara ndizoswika",
+        "Mhiriyo kwerizi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Petyo, Petyo nem’chinjiko wenyu",
+        "Ndipo panozorora",
+        "Mwoyo wangu wese"
+      ]
+    }
+  ],
+  "revision": 1
+}

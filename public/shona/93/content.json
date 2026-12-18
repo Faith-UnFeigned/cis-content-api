@@ -1,0 +1,38 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "Musi Wekuzorora Nerufaro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musi wekuzorora, musi werufaro,",
+        "Musi wekubatsira vakanaka avo,",
+        "Musi’wo zvengirozi dzichiri kukudza,",
+        "Ozopfugama pamberi paMwari, Jehova"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Musi wekubatsira avo vatambudzwa,",
+        "Semunda wakanaka, Edeni yoyera,",
+        "Setsime yerufaro mupasi renyota,",
+        "Musi’wo sepaPisgah, toona kudenga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musi wekutondera basa reMusiki,",
+        "Musi kutipangidza, todisa zva Mwari,",
+        "Musi wekutipazvo zvimwe zvakanaka,",
+        "Totsvaka ruzororo, rwe musha kudenga"
+      ]
+    }
+  ],
+  "revision": 1
+}

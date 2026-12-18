@@ -1,0 +1,69 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Jesu U La Boola",
+  "title_english": "Watch, Ye Saints",
+  "hymnal_references": "CS 877 AH 415 CH 549 SDAH 598",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A mu linde basalilwe, Kujulu ku la zungana;",
+        "Malampe enu ka yaka, Mu a bambe, u la bola"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu lange, ula bola, Jesu u bola a bwami!",
+        "U bola a bwami bunji, Mu lange u la bola"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu yeye cisyomyo cakwe, U la pailila bakwe;",
+        "Zikobelo zya sazyingwa a mu bule kambo kakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu lange, ula bola, Jesu u bola a bwami!",
+        "U bola a bwami bunji, Mu lange u la bola"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Malelo a la zungana, Tolela! u la ku bola;",
+        "Kambauka luse lwakwe, I tana lila impeta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu lange, ula bola, Jesu u bola a bwami!",
+        "U bola a bwami bunji, Mu lange u la bola"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu wa mwita, babisyi; U ci kombelela babi;",
+        "Mufwambe na ta na leka, Cindi ci taninga mana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu lange, ula bola, Jesu u bola a bwami!",
+        "U bola a bwami bunji, Mu lange u la bola"
+      ]
+    }
+  ]
+}

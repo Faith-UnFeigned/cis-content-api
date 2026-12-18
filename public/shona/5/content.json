@@ -1,0 +1,64 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Kure Senyi Kumusha?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A kurekure kumusha?",
+        "Ndabvunza murindi, ati,",
+        "Usiku hurikupera,",
+        "Kwakuda kuyedza.",
+        "Usacheme, kurumidza,",
+        "Mutewere, kusimbira;",
+        "Muchasvika mukupenya",
+        "Hakuna kupera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndabvunza kune mukani,",
+        "Anerwiyo rwekushinga,",
+        "Ngekushinga ndinokana,",
+        "Hondo ichapera.",
+        "Musacheme, mutiwire,",
+        "Dakara basa rapera,",
+        "Tinoziva tinechipo,",
+        "Kuti takurira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndabvunzazve pasi, zuva,",
+        "Zvese zvakandipindura;",
+        "Nguva irikundopera,",
+        "Jesu anouya.",
+        "Musacheme, zviwoniso,",
+        "Zve zviri kutinyewera,",
+        "Zvisikwa zvese zvinoda",
+        "Tsuri imborira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tiripedyo nekumusha,",
+        "Kunofadza kutondera",
+        "Chifara’ imwi vafambi,",
+        "Bvisanyi’wo kutya.",
+        "Musacheme, tisangane",
+        "Apo kusina kuneta,",
+        "Zviyedzo’zvo zvakapera,",
+        "Tasvika kumusha."
+      ]
+    }
+  ],
+  "revision": 1
+}

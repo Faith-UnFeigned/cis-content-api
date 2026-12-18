@@ -1,0 +1,50 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Ya Tlhavile Egangeni",
+  "title_english": "There Is Sunlight On The Hilltop",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ya Tlhavile Egangeni Na Le Lwandle Masana, Miseve Yi Tlhave Emadyelweni Ya Rihlaza;",
+        "Mina Ndzi Na Rivoningo Ra Ntamu Embilwini, Ri Huma Ka Muponisi La Tshameke Ka Mina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Masana Lama Xongeke, Masana Embilwini; Yesu U Susa Gome Hi Masana Mbilwini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ntshurini Ndzi Siya Gome Bya Nguvu Leya Khale, Ndzi Ta Ambexiwa Ntsako Ndzi Tala Ku Vonga;",
+        "Kona Kaya Ro Kwetsima Hi Nsovo Wa Ndzi Nyika, Tlhandluka Mbilu Ya Mina, Moya Wanga Landzela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Masana Lama Xongeke, Masana Embilwini; Yesu U Susa Gome Hi Masana Mbilwini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu U Ndzi Kutsurile, Se Ndzi Wa Yena Ntsena, Rivoningo Ra Rirhandzu A Ri Ku Kwetsimise;",
+        "Kaya Leri Kwetsimaka, U Ndzi Nyike Nsovo, Tlhandluka Mbilu Ya Mina, Moya Wanga Landzela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Masana Lama Xongeke, Masana Embilwini; Yesu U Susa Gome Hi Masana Mbilwini."
+      ]
+    }
+  ]
+}

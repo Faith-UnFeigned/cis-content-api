@@ -1,0 +1,48 @@
+{
+  "index": "314",
+  "number": 314,
+  "title": "Cristo, Rey omnipotente",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cristo, Rey omnipotente,",
+        "victorioso ascendió;",
+        "con sus manos extendidas",
+        "impartiendo bendición.",
+        "Fue de ángeles su hueste",
+        "cuando al cielo ascendió;",
+        "cuando al cielo ascendió."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vio Daniel la hora del Juicio",
+        "y los libros del Señor.",
+        "En su trono Dios espera",
+        "que descienda el Redentor.",
+        "Ya se acerca, ya se acerca,",
+        "en las nubes viene ya;",
+        "en las nubes viene ya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cúmplese lo revelado,",
+        "la trompeta suena ya.",
+        "Buenos, malos, se",
+        "deslumbran",
+        "al mirar su majestad.",
+        "Ya regresa, ya regresa,",
+        "en las nubes viene ya;",
+        "en las nubes viene ya."
+      ]
+    }
+  ],
+  "revision": 1
+}

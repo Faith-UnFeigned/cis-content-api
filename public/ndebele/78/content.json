@@ -1,0 +1,65 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "Cingani Abalahlekileyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cingani abalahlekileyo,",
+        "Ba nxuseni ngowaYo umsa;",
+        "Ba phen’ amazwi aphilisayo,",
+        "Athi; Wozani kimi namhla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hambani le! E... zintabeni zonke...",
+        "Nibalethe... a... badukile bonke...m Emhlambi...",
+        "ni wo... Mhlengi, Mhlengi wami... m",
+        "Jesu li Wu...mndlu Wundlu lezoni…"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cingani abalahlekileyo,",
+        "Ba qhubeleni kuY’ uJesu,",
+        "Ba donseni ngendlel’ ebuyayo,",
+        "Yona eya k’uNkulunkulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hambani le! E... zintabeni zonke...",
+        "Nibalethe... a... badukile bonke...m Emhlambi...",
+        "ni wo... Mhlengi, Mhlengi wami... m",
+        "Jesu li Wu...mndlu Wundlu lezoni…"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lok’ uJesu u se ngi bizile,",
+        "Ngi zolandela ‘mihla yonke;",
+        "Ngi qaphel’ ofayo, nay’ owile,",
+        "Ba qondiswe k’uJesu bonke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hambani le! E... zintabeni zonke...",
+        "Nibalethe... a... badukile bonke...m Emhlambi...",
+        "ni wo... Mhlengi, Mhlengi wami... m",
+        "Jesu li Wu...mndlu Wundlu lezoni…"
+      ]
+    }
+  ],
+  "revision": 1
+}

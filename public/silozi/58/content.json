@@ -1,0 +1,38 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "Isi Nzila Ya Ka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nzila ya Mulena ni ha i fifala,",
+        "Hoha ka lizoho, ni ketele nzila,",
+        "A ni iketeli, ni ketele Wena,",
+        "Ni ketele Ndate, ni zameye hande."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni fe muso wa Hao, nzila ibe ya Hao,",
+        "Ye liba ku Wena mi ni si latehi,",
+        "Nga bupilo bwa ka butaze ka tabo,",
+        "I ketele ze nde, mo U ka bonela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni ketele lifu, bupilo, mizwale,",
+        "Wena ni ketele, bufume nji tala,",
+        "Ni si iketeli nto ifi ni ifi,",
+        "U ni zamaise mwa lika kaufela."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Imwe Tumalundi",
+  "title_english": "I Wash My Hands",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndasamba m'mawoko ghane, ndatuwiskika,",
+        "Nkhughapereka ghose ku mlimo wa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imwe tumalundi mwende makora,",
+        "Mngatirongozganga m'nthowa ziheni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Makutu ghapulike, zuwa lose ill,",
+        "Mawoko ghachitenge milimo yiweme."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imwe tumalundi mwende makora,",
+        "Mngatirongozganga m'nthowa ziheni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maso ghalawiskenge mlimo wawo wose,",
+        "Ghaleke zakwananga Yesu walongozge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imwe tumalundi mwende makora,",
+        "Mngatirongozganga m'nthowa ziheni."
+      ]
+    }
+  ]
+}

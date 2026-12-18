@@ -1,0 +1,44 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Nyasae Nintare N' Aye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyasae nintare Naye,",
+        "Bun' Enoku atarete;",
+        "Mbwate okoboko kwane,",
+        "Inkwane n' Aye boronge;",
+        "Nintaror' enchera buya;",
+        "Yeso, ntare amo Naye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tingotara inche bweka,",
+        "Mwaga nomotindi bori;",
+        "Amatemwa abuchire,",
+        "Ababisa nabange bo;",
+        "Kiria emerindo nyancha,",
+        "Omonene! ntare Naye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Korambwate okoboko,",
+        "Ense tekombera kende;",
+        "Nintare nde omoremu,",
+        "Goika ng'ik' Omoerio;",
+        "Ndore omochie Zayoni,",
+        "Omotoria, ntare Naye."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,54 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Où est l’amour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Où est l’amour, dans la nuit du monde?",
+        "Tel un vautour, la mort fait sa ronde.",
+        "Où est l’amour, dans la nuit du monde?",
+        "Le ciel est lourd, la mort vagabonde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mort, où est ta victoire?",
+        "Où est ton aiguillon?",
+        "Jésus soit loué,",
+        "Ton amour nous a délivrés.",
+        "Mort, où est ta victoire?",
+        "Où est ton aiguillon?",
+        "Jésus soit loué,",
+        "Ton amour nous a délivrés."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ne pleure plus dans la nuit du monde,",
+        "La mort vaincue, s’enfuit moribonde.",
+        "Ne pleure plus dans la nuit du monde,",
+        "La mort n’est plus, la vie inonde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mort, où est ta victoire?",
+        "Où est ton aiguillon?",
+        "Jésus soit loué,",
+        "Ton amour nous a délivrés.",
+        "Mort, où est ta victoire?",
+        "Où est ton aiguillon?",
+        "Jésus soit loué,",
+        "Ton amour nous a délivrés."
+      ]
+    }
+  ],
+  "revision": 1
+}

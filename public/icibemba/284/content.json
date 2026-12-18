@@ -1,0 +1,60 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Ilyo Inshiku Shileya",
+  "title_english": "While The Days Are Going By",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kulya bantu balecula, Ilyo nshiku shileya;",
+        "Kuli bambi abalefwa, Ilyo nshiku shileya:",
+        "'Fwe tubakoseleshe. Bonse bali mu nshila,",
+        "Tulecite fisuma, Ilyo nshiku shileya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shileya (shileya), Shileya (shileya), Shileya (shileya),",
+        "Shileya (shileya), Tulecite fisuma ilyo nshiku shileya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Te nshita iyakwikala, Ilyo nshiku shileya;",
+        "Mpumi yobe ibekeshe, Ilyo nshiku shileya:",
+        "Icalo ca malanda, Macusho no kulila,",
+        "Twafwe bonse balewa, Ilyo nshiku shileya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shileya (shileya), Shileya (shileya), Shileya (shileya),",
+        "Shileya (shileya), Tulecite fisuma ilyo nshiku shileya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imyando ya kutemwana, Ilyo nshiku shileya,",
+        "Tatuleisakamana, Ilyo nshiku shileya;",
+        "Lelo mbuto shisuma Isho ifwe twabyele,",
+        "Shiletusansamusha. Ilyo nshiku shileya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shileya (shileya), Shileya (shileya), Shileya (shileya),",
+        "Shileya (shileya), Tulecite fisuma ilyo nshiku shileya"
+      ]
+    }
+  ],
+  "revision": 1
+}

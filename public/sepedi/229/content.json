@@ -1,0 +1,78 @@
+{
+  "index": "229",
+  "number": 229,
+  "title": "Ke Mang Ya Lego Moreneng",
+  "title_english": "Who Is On The Lord's Side",
+  "hymnal_references": "CS 59",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke mang wa Moreneng? Tsemelela",
+        "Mahlakoreng a mabedi, O eme kae?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgetha bjale",
+        "Botse goba bobe o eme kae?",
+        "Kgetha bjale",
+        "Botse goba bobe o eme kae?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "T&B",
+        "Ke mang ya lego Moreneng",
+        "Botseng goba bobeng o eme kae?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgetha bjale",
+        "Botse goba bobe o eme kae?",
+        "Kgetha bjale",
+        "Botse goba bobe o eme kae?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bontši ga bo kgethe botse",
+        "Mme ga se sona sa nepagalo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgetha bjale",
+        "Botse goba bobe o eme kae?",
+        "Kgetha bjale",
+        "Botse goba bobe o eme kae?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ema Moreneng, Ka lebaka mang?",
+        "Phološo e gona kwa pele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgetha bjale",
+        "Botse goba bobe o eme kae?",
+        "Kgetha bjale",
+        "Botse goba bobe o eme kae?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Sindidzakusiya",
+  "title_english": "I Will Never Leave Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sindidzakusiya konse, Sindidzakukananso;",
+        "Ndzatsogola ndzakusunga, Mongwa mwa dzina langa;",
+        "Musaope coipaco, pomvera malangizo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mphepo zikaomba mkuntho, upemphere kwa Ine;",
+        "Ndidzakufungata iwe, Kukusamala bwino;",
+        "Poyesedwa konyazitsa, Ndidzakuyendetsa bwino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mlengalenga pong’azima pakakoma ponsepo,",
+        "Madyerero osasowa, Zokondweretsa zokha;",
+        "Ndidzakhala nawe ndithu, Ndi kuti usacimwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngati ndadodometsedwa, Ndi nkhawa ndi cisoni,",
+        "Ngakhaletu kuli nkhungu, Ndidzakuunikira,",
+        "Mbendera yokwezekayi, Ya cikondi canga njo."
+      ]
+    }
+  ],
+  "revision": 1
+}

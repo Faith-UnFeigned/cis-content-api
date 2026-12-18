@@ -1,0 +1,84 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "M’titsitsimutse",
+  "title_english": "We Praise Thee, O God",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tiyamika’Nu Mulungu wokonda,",
+        "Chifukwa cha Yesu Mwana wanuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, tidzamtama, Haleluya, Amen;",
+        "Haleluya timpembedza, Mulungu wathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tiyamikira, Mulungu wamphamvu;",
+        "Chifukwa cha Mzimu wanu Woyera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, tidzamtama, Haleluya, Amen;",
+        "Haleluya timpembedza, Mulungu wathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tiyamikira, Mwana wa Nkhosayo,",
+        "Yemwe anafera zoipa zathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, tidzamtama, Haleluya, Amen;",
+        "Haleluya timpembedza, Mulungu wathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tiyamika’Nu, Mlungu wa chisomo,",
+        "Munatigula ndi mwazi wanuwo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, tidzamtama, Haleluya, Amen;",
+        "Haleluya timpembedza, Mulungu wathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "M’titsitsimutse, Ndi chikondi chanu,",
+        "M’tiyatse ndi moto wa Mzimu wanu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, tidzamtama, Haleluya, Amen;",
+        "Haleluya timpembedza, Mulungu wathu."
+      ]
+    }
+  ],
+  "revision": 1
+}

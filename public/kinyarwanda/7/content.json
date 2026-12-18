@@ -1,0 +1,58 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Ubwo Yes'Azagaruka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ubwo Yes'azagaruka, Kujyan'abe bose,",
+        "Bemeye kumuyoboka, N'abatoni be."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bazaka nk'inyenyeri,",
+        "Zitatse kw'ikamba rye;",
+        "Bazatangaza cyane,",
+        "Bakize rwose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ubw'azaza gukorany'abo yatoye bose,",
+        "Bera baboneye rwose, B'abatoni be."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bazaka nk'inyenyeri,",
+        "Zitatse kw'ikamba rye;",
+        "Bazatangaza cyane,",
+        "Bakize rwose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yemwe bana! Yemwe bana! Bakund'Umukiza;",
+        "Abakunda, abakunda, Nk'abatoni be."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bazaka nk'inyenyeri,",
+        "Zitatse kw'ikamba rye;",
+        "Bazatangaza cyane,",
+        "Bakize rwose."
+      ]
+    }
+  ]
+}

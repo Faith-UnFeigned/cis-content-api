@@ -1,0 +1,38 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Ilizwi Lika-Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lith’ ilizwi lika-Yesu, \"Yiza kum uphumle;",
+        "Hlala wen’ udiniweyo, Esifubeni sam.\"",
+        "Ndiza ku-Yesu ndinjalo--Ndijacwe lusizi;",
+        "Kukh’ ukuphumla kuye lo, Uya ndivuyisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lith’ ilizwi lika-Yesu, \"Yabona ndikupha;",
+        "Amanzi agqib’ unxano, Thoba uwasele.\"",
+        "Ndize ku-yesu ndasela, Kulomlambo wobom;",
+        "Laphel’ unxano lwam lonke, Ngok’ ndiphila kuYe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lith’ ilizwi lika-Yesu, \"Ndilukhanyiselo.",
+        "Bheka kum, ukhanyiselwe, Uqaqambe njalo.\"",
+        "Ndenze njalo, ndafumana Ukhanyo lwelanga;",
+        "Ndohamba kolo khanyo ke, Ndide ndilufeze."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ke Tla U Latela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke tla latela ’Moloki, Hohle moo A nkisang teng’",
+        "Moo A eang ke tla ea teng, E Morena ke tla ea"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela ’Moloki, Ea nchoeteng sefapanong;",
+        "Leha ba bang ba u lahla, Ka mohau ke latele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Leha ke le khathatsehong, Ke lekoa habohloko;",
+        "Ke hopola le ka Uena, ’Me ke tla ke thabile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela ’Moloki, Ea nchoeteng sefapanong;",
+        "Leha ba bang ba u lahla, Ka mohau ke latele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ke leba nqa Jordane, Serameng le botebong;",
+        "U ts’etse pele ho ’na, ’Me ke tla ho latela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela ’Moloki, Ea nchoeteng sefapanong;",
+        "Leha ba bang ba u lahla, Ka mohau ke latele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha u ka ntlohella botubong, Ke le mo bofutsaneng;",
+        "U ne u se na lehae, ’Me ke ea ho latela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela ’Moloki, Ea nchoeteng sefapanong;",
+        "Leha ba bang ba u lahla, Ka mohau ke latele."
+      ]
+    }
+  ],
+  "revision": 1
+}

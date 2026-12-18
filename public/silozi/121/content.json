@@ -1,0 +1,65 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Ku Na Ni Ya Latile Ku Ni Shwela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku na ni ya latile ku ni shwela,",
+        "Kuli nay a cwana ni pile,",
+        "Mi na latile ku ya fa sifapano,",
+        "Kuli a ni swalele libi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li kokotezwi fa sifapano sa Hae,",
+        "Mi U latile kuli lwala,",
+        "Ka pilu-butuku A ya sifapano;",
+        "Ten' a lwala libi za ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U musa, lilato ni pilu telele;",
+        "Ha tapisa pilu ye maswe,",
+        "Ha kun a nyazo, na ziba ni kuluzwi,",
+        "Libi za ka li kokotezwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li kokotezwi fa sifapano sa Hae,",
+        "Mi U latile kuli lwala,",
+        "Ka pilu-butuku A ya sifapano;",
+        "Ten' a lwala libi za ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni ta kumalela Mupulusi waka,",
+        "Mi ni ta zamaya ka tabo,",
+        "Ka lipina mwa mulomo ni mwa pilu,",
+        "Kakuli ni swalezwi libi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li kokotezwi fa sifapano sa Hae,",
+        "Mi U latile kuli lwala,",
+        "Ka pilu-butuku A ya sifapano;",
+        "Ten' a lwala libi za ka."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "305",
+  "number": 305,
+  "title": "Bwanchani Mbori Bun'obwa Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Bwanchani mbori bun'obwa",
+        "Yeso, Botakoremerwa;",
+        "Goika toso'ase riicho",
+        "ri'Omoremb'o Nyasae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwanchani bwa Yeso,",
+        "Botakorengeka;",
+        "Iran'as'obwanchani omosiru,",
+        "Yes'ogosoroire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Riso ndiri buna eria Yeso,",
+        "Rikorora are;",
+        "'Motayayi takoru'as'oborabu,",
+        "Kogosira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwanchani bwa Yeso,",
+        "Botakorengeka;",
+        "Iran'as'obwanchani omosiru,",
+        "Yes'ogosoroire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Riogi ndiri buna eria Yeso,",
+        "Eriansu risera;",
+        "Bun'eriogi riensok' ekwongora,",
+        "'Kero Ki'omorakera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwanchani bwa Yeso,",
+        "Botakorengeka;",
+        "Iran'as'obwanchani omosiru,",
+        "Yes'ogosoroire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Nkoro teri buna eya Yeso,",
+        "Eichir'obwanchani;",
+        "Mbori boror'enkorekoigwa,",
+        "Er'atamanyeti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwanchani bwa Yeso,",
+        "Botakorengeka;",
+        "Iran'as'obwanchani omosiru,",
+        "Yes'ogosoroire."
+      ]
+    }
+  ],
+  "revision": 2
+}

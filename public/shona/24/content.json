@@ -1,0 +1,93 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Ndinokushaya Nguva",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndichiri kushaya, Tenzi wangu,",
+        "Hakuna izwizve kunga renyu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndoshaya nekushaya,",
+        "Tenzi ndokushaya,",
+        "Zvino mundikomborere,",
+        "Ndinouya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndichiri kushaya, Garai pedyo,",
+        "Handiputswi apo muripano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndoshaya nekushaya,",
+        "Tenzi ndokushaya,",
+        "Zvino mundikomborere,",
+        "Ndinouya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndichiri kushaya, Mudambudzo,",
+        "Kana ndikushaya, Murufaro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndoshaya nekushaya,",
+        "Tenzi ndokushaya,",
+        "Zvino mundikomborere,",
+        "Ndinouya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndichiri kushaya, Ndikudisa,",
+        "Nezvitsidzo zvenyu munondipa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndoshaya nekushaya,",
+        "Tenzi ndokushaya,",
+        "Zvino mundikomborere,",
+        "Ndinouya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndichiri kushaya, Munoera,",
+        "Ndinova wenyu’di, Mwakanaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndoshaya nekushaya,",
+        "Tenzi ndokushaya,",
+        "Zvino mundikomborere,",
+        "Ndinouya."
+      ]
+    }
+  ],
+  "revision": 1
+}

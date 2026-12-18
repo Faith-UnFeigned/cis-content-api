@@ -1,0 +1,49 @@
+{
+  "index": "480",
+  "number": 480,
+  "title": "Tweze Mwami Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tweze Mwami Yesu,",
+        "Tweze Mwami Yesu;",
+        "Tweze Mwami Yesu,",
+        "Kugez'ubw'uzatujyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tub'abiringirwa,",
+        "Mw'izina rya Yesu;",
+        "Tub'abiringirwa,",
+        "Kugez'ubw'uzatujyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ducishwe bugufi,",
+        "Mw'izina rya Yesu;",
+        "Ducishwe bugufi,",
+        "Kugez'ubw'uzatujyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Twuzuz'urukundo,",
+        "Mw'izina rya Yesu;",
+        "Twuzuz'urukundo,",
+        "Kugez'ubw'uzagaruka;",
+        "Tumere nkawe Mwami,",
+        "Kugez'ubw'uzatujyana."
+      ]
+    }
+  ]
+}

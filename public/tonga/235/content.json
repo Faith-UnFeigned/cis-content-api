@@ -1,0 +1,49 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Alimwi Buzuba Bwa Sika",
+  "title_english": "Again The Day Returns",
+  "hymnal_references": "CS 380 AH 391 CH 466",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Buzuba busalala bwa sika,",
+        "Mwami wa lenga nyika wa bu leleka;",
+        "Swe to bakwe milimo tu taciti,",
+        "Mu buzuba bubotu bwa Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tu setekanye Nsabata ya Mwami,",
+        "Twiye luyando lwakwe a ku mucilila;",
+        "Uya kumvwa mipailo njo tu pa,",
+        "Notu imba mu kulumbaizya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwami wesu ko tumvwa no tuita,",
+        "Tu tumine luse lwako twa kulombesya;",
+        "Kotu yumya mu myoyo twa paila,",
+        "Janza lyako litu sololele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Taata wesu muli ndiwe twaita,",
+        "Ndiwe ciyubilo twalombesya tu vune;",
+        "Ndiwe nzila tu tondezye kasimpe,",
+        "Mwami wesu kube kutamani."
+      ]
+    }
+  ]
+}

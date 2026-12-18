@@ -1,0 +1,48 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Jesu Njabulo Yenhliziyo Enothando",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu Mthandi wenhliziyo,",
+        "Muthimbo wokusindisa;",
+        "Ku lazo zonke izinto",
+        "Si yakukhalela thina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu u y’isinkwa sethu,",
+        "Si nike si phile ngaso,",
+        "Si zonatha emthonjeni,",
+        "Ukuze si kholisiswe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu sazalw’ esonweni,",
+        "Sa si banjwe ekufeni;",
+        "Si kholwa ngamandla Akho,",
+        "Ukusisindisa ngAwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu woz’ u hlale nathi,",
+        "Lungis’ ukuphila kwethu;",
+        "Xosh’ ubumnyama besono,",
+        "Ku sal’ ezwen’ ukukhanya."
+      ]
+    }
+  ],
+  "revision": 1
+}

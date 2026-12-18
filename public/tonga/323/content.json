@@ -1,0 +1,40 @@
+{
+  "index": "323",
+  "number": 323,
+  "title": "Ciindi Ca Ku Paila",
+  "title_english": "The Hour Of Prayer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkocili ciindi cibotu, Mbobwacela likabbile;",
+        "Mbuli ciindi cindiita ku paila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cabota cifumofumo, Kwabota amangolezya;",
+        "Ndaluba nyika nondaya kupaila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ali ceeco ndaba &#212;nguzu, Ndapaila kubisya;",
+        "Elyo wandikomanisya aku julu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Limwi Leza ndikasike, Kunyina ciindi cibotu;",
+        "Mbuli ciindi cakuya kukupaila."
+      ]
+    }
+  ]
+}

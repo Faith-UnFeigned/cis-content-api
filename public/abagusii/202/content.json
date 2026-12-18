@@ -1,0 +1,68 @@
+{
+  "index": "202",
+  "number": 202,
+  "title": "Ntererie Roik' Abaminto",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nterene riok'abaminto,",
+        "Mang'an' obogima",
+        "Ndore obosera bwaye,",
+        "Mang'an' obogima",
+        "Amang'an' amaya,",
+        "Nyegeri' okwegena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Namasera, y'ogokumia;",
+        "Mang'an'obogima,",
+        "Mamasera, yo'ogokumia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yes 'omuya otoeire,",
+        "Mang'an'obogima",
+        "Monyabibe tegerera,",
+        "Mang'an' obogima",
+        "Otoeire bosa,",
+        "Tong'uswe gochia nka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Namasera, y'ogokumia;",
+        "Mang'an'obogima,",
+        "Mamasera, yo'ogokumia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tiga bono toyarandie,",
+        "Mang'an' obogima",
+        "'Korua kwabera, Morembe,",
+        "Mang'an' obogima",
+        "Yeso Omoboria,",
+        "Tochene botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Namasera, y'ogokumia;",
+        "Mang'an'obogima,",
+        "Mamasera, yo'ogokumia."
+      ]
+    }
+  ],
+  "revision": 2
+}

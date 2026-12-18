@@ -1,0 +1,65 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Tens Vida em Olhar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tens vida em olhar para a cruz de amor;",
+        "Disse Jesus: \"Olhai pra Mim.\"",
+        "Ouro e bens perdem seu valor",
+        "Na glória que vem dessa cruz, oh, sim."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Num olhar tens vida, sim,",
+        "Num olhar à cruz de amor;",
+        "Bênçãos há e salvação,",
+        "Num olhar ao Salvador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Amável sorriso em Seu rosto vi",
+        "Quando eu olhei a rude cruz;",
+        "Tudo mudou ao prostrar-me ali,",
+        "Poder inundou-me e celeste luz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Num olhar tens vida, sim,",
+        "Num olhar à cruz de amor;",
+        "Bênçãos há e salvação,",
+        "Num olhar ao Salvador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Olhando pra cruz sempre confiarei",
+        "Em Seu poder, em Seu amor.",
+        "Nunca vencido do mal serei,",
+        "Pois tenho comigo meu Salvador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Num olhar tens vida, sim,",
+        "Num olhar à cruz de amor;",
+        "Bênçãos há e salvação,",
+        "Num olhar ao Salvador."
+      ]
+    }
+  ],
+  "revision": 1
+}

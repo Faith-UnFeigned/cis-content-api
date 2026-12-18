@@ -1,0 +1,89 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Kwana N'enkoro Yane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwana nenkoro yane,",
+        "Ontebi' amangana;",
+        "Nyigwe enkoro ime,",
+        "\"Tori aye bweka\";",
+        "Igor' cnkoro yane,",
+        "Nyigwe riogi riao;",
+        "Erio ngotogie aye,",
+        "Nchenge ime yao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omonyerere ngora",
+        "N'obwanchani bwao;",
+        "Mbe omobui bori",
+        "otari n'ebibe;",
+        "Kwana nainch' Omonene",
+        "N'Obwanchani bwao;",
+        "Omonyerere ng'ora",
+        "\"Tori aye bweka\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwana n'abana bao,",
+        "Enchera enchenu;",
+        "Baichorie Omogoko,",
+        "Barende barabe,",
+        "Baru' Obogim' as'ore",
+        "bonda bwao boche;",
+        "Omonene oito nchuo,",
+        "karansa na intwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omonyerere ngora",
+        "N'obwanchani bwao;",
+        "Mbe omobui bori",
+        "otari n'ebibe;",
+        "Kwana nainch' Omonene",
+        "N'Obwanchani bwao;",
+        "Omonyerere ng'ora",
+        "\"Tori aye bweka\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Okwane buna kare",
+        "gwakwanete ense;",
+        "Nindigetie nkomanye,",
+        "Erio ntar' as'ore;",
+        "Nyorokia ngosik' aye",
+        "nkobake botambe;",
+        "Mbwatie ayorigetie,",
+        "'Matuko nde moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omonyerere ngora",
+        "N'obwanchani bwao;",
+        "Mbe omobui bori",
+        "otari n'ebibe;",
+        "Kwana nainch' Omonene",
+        "N'Obwanchani bwao;",
+        "Omonyerere ng'ora",
+        "\"Tori aye bweka\"."
+      ]
+    }
+  ],
+  "revision": 2
+}

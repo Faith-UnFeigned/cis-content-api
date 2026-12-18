@@ -1,0 +1,48 @@
+{
+  "index": "116",
+  "number": 116,
+  "title": "Nento Ku-Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Unamaxhal’ umxhelo, Akanandaw’ u-Yesu?",
+        "Ubanjiswe zibatha, Akanandaw’ uYesu?",
+        "Bona nanko emnyango, Emana enkqonkqoza;",
+        "Mphulaphul’ ebongoza; Akanandaw’ u-Yesu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mus’ ukuchith’ ixesha, Unga msebenzela-na?",
+        "Ngamandl’ owaphiweyo, Unga msebenzela-na?",
+        "Ison’ akusoyisi, Akuzuzi ’mphefumlo,",
+        "Obhadulayo yena; ’Ngamsebenzel’ u-Yesu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngenxa yobu butyebi, Akanaxesh’ u-Yesu?",
+        "Uvimb’ izinto zonke, Akanaxesh’ u-Yesu?",
+        "’Ziyolo nobutyebi, ’zinto ozifunayo,",
+        "Ufun’ ezizezaKho; Akanaxesh’ uYesu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ingamagqabi odwa, Ziphina iziqhamo?",
+        "Akunaz’ izithungu, Ziphina iziqhamo?",
+        "Akunalo nokhozo, akusebenzanga-nto,",
+        "Akusayi kugcoba X’ uhlangana no-Yesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

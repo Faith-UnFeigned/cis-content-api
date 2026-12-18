@@ -1,0 +1,48 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Isiphambano Esimangalisayo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi bhek’ esiphambanweni",
+        "Lapho kwafela iNkosi;",
+        "Ku yize yonk’ imfuyo yam’",
+        "Ngi nengwa ukuzidla kwam’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si bona kuzo izandla,",
+        "Nezinyawo amanxeba;",
+        "Zabhotshozwa ngenxa yethu",
+        "Yeka uthand’ olungaka!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mina nga ngi lahlekile;",
+        "Ngathol’ ukuthethelelwa.",
+        "Yala, ngi ngazibabazi",
+        "Kodwa esiphambanweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ma ngi nawo wonk’ umhlaba;",
+        "Kunga ngumnikel’ omncane.",
+        "Ngenxa yothand’ olungaka!",
+        "Ngomnik’ ukuphila kwami."
+      ]
+    }
+  ],
+  "revision": 1
+}

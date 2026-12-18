@@ -1,0 +1,48 @@
+{
+  "index": "276",
+  "number": 276,
+  "title": "Kudaidza Iwe Neni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu M’ponesi weBeterehem! Waberekwa m’urombo, mudanga",
+        "O cha’va chiro chinoshamisa, Kutsvaka iwe neni",
+        "Kutsvak’ iwe neni, Kutsvak’ iwe neni",
+        "O cha’va chiro chinoshamisa, Kutsvak’ iwe neni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu M’ponesi paKarivari, Waripa m’ngava ndasunungurwa",
+        "O cha’va chiro chinoshamisa, Kundifira ini",
+        "Kundifira ini,  Kundifira ini",
+        "O cha’va chiro chinoshamisa, Kundifira ini"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu M’ponesi, uyo wekare Apo ndange ndichikupumhuka",
+        "Akanyengerera mweya wangu  Kudaidza ini",
+        "Kudaidza ini, Kudaidza ini",
+        "Akanyengerera mweya wangu, Kudaidza ini"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu M’ponesi odzika pasi Chitsidzo chakanaka tinoda",
+        "Ndichamuona odzika pasi, Odzikira ini",
+        "Odzikira ini, Odzikira ini",
+        "Ndichamuona odzika pasi Odzikira ini"
+      ]
+    }
+  ],
+  "revision": 1
+}

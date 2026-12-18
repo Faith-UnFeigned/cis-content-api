@@ -1,0 +1,53 @@
+{
+  "index": "282",
+  "number": 282,
+  "title": "Ni Hupula Kalvari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwa ka ni isa ni ka ya, ni itutile ku sepa;",
+        "Ni 'ne ni hupula kuli, U shwezi na fa kalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ki Mueteleli, U ni supeza mwa nzila;",
+        "Mulikani ya sepeha, ni hupula fa kalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni tabela mulao wa Hae, U ni hoha ka lizoho,",
+        "Li munati 'lato la Hae, ku tumisiwe kalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ki Mueteleli, U ni supeza mwa nzila;",
+        "Mulikani ya sepeha, ni hupula fa kalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni zamaye ka bundume, Jesu a li fa kaufi;",
+        "Ni sepa ku bona Jesu, mulikani ka kalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ki Mueteleli, U ni supeza mwa nzila;",
+        "Mulikani ya sepeha, ni hupula fa kalvari."
+      ]
+    }
+  ],
+  "revision": 1
+}

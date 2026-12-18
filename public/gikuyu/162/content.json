@@ -1,0 +1,35 @@
+{
+  "index": "162",
+  "number": 162,
+  "title": "Thiini Wa Eehia Othe (NZK 121)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thĩinĩ wa eehia othe, Ndĩ mũtoongoria wao,",
+        "Tiga Jesũ okire, Agĩkua nĩ ũndũ wakwa,",
+        "Nĩaitire thakame, Nĩguo ngatũũra muoyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "ũyũ nĩ wendo wake, Nĩ wendo mũnene ma,",
+        "Wendo ũrĩa mũrikĩrũ, wendo ũtarĩ mũthia,",
+        "Wendo ũrĩa wanjaririe, Hĩndĩ ĩrĩa itamwendeete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O na ndĩ mwĩhia mũno, Kristo nĩanjiganĩte,",
+        "Nĩoĩ mathĩĩna makwa, Ndarĩra, akarĩra,",
+        "O na mbaara-inĩ yakwa, Nowe ũgitĩri wakwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

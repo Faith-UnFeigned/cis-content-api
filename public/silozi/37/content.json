@@ -1,0 +1,53 @@
+{
+  "index": "037",
+  "number": 37,
+  "title": "Ha Ki Bulikani Kwa Butuna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha ki bulikani kwa butuna, ku yendamena fa mazoho;",
+        "Ha ki limbuyoti kwa butuna, ku yendamena fa mazoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ye 'nda'me'na, Ni piliswa mwa likozi;",
+        "Ye 'nda'me'na, Ni yendamene fa mazoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ki bunde ku ba mwa nzila ye, ku yendamena fa mazoho;",
+        "Mawe, nzila ya iponahaza, ku yendamena fa mazoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ye 'nda'me'na, Ni piliswa mwa likozi;",
+        "Ye 'nda'me'na, Ni yendamene fa mazoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kana ni ka saba sika man'i? ku yendamena fa mazoho;",
+        "Ni na ni kozo ni Mulena' ka, Ku yendamena fa mazoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ye 'nda'me'na, Ni piliswa mwa likozi;",
+        "Ye 'nda'me'na, Ni yendamene fa mazoho."
+      ]
+    }
+  ],
+  "revision": 1
+}

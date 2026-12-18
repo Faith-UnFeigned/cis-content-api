@@ -1,0 +1,53 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "NiKuri Bururi Mwega Ma (NZK 180)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩkũrĩ bũrũri mwega ma, na tũngĩtĩkia twawona,",
+        "Amu Ngai nĩatũire o kuo, atũthondekagĩra mũciĩ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Igũrũ kwa Jesũ, nĩtũgacemania o kuo,",
+        "Igũrũ kwa Baba, nĩtũgacemania o kuo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩtũkaina nyĩmbo njega, iria cia andũ atheru,",
+        "O na mo maroho maitũ, matikaigua ruo rĩngĩ"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Igũrũ kwa Jesũ, nĩtũgacemania o kuo,",
+        "Igũrũ kwa Baba, nĩtũgacemania o kuo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩtũgathage Ithe witũ, tũmũcokagĩrie mũhera,",
+        "Tondũ nĩ wendo wake mwene, ũtũmaga tũkenagio."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Igũrũ kwa Jesũ, nĩtũgacemania o kuo,",
+        "Igũrũ kwa Baba, nĩtũgacemania o kuo."
+      ]
+    }
+  ],
+  "revision": 1
+}

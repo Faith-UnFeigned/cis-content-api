@@ -1,0 +1,39 @@
+{
+  "index": "313",
+  "number": 313,
+  "title": "Pa Ubatizo",
+  "title_english": "Prayer At Baptism",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Atate muwapenye Anzathu onsewo;",
+        "Abvomereza dzina La Yesu Kristuyo;",
+        "Alonjezetsa lero Kutsata Mbuyeyo,",
+        "Mwathangatire iwo Asabwererenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Onsewa afa ndithu M’zoipa zawozo;",
+        "Tsopano aikidwa Ndi Kristu m’mandamo;",
+        "Auke iwo onse Kuyenda nayeyo;",
+        "Aphe nthawi zonse Ndi kudya mauwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muwalimbitse, Mbuye, Kuyenda m’njirayi,",
+        "Ndi kugonetsa mdani Masiku onsewo;",
+        "Muwathangate iwo Kukopa enawo,",
+        "Amene ali kufa M’zoipa zawozo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Sabato Mari, Ruoth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sabato mari, Ruoth, Jogi ruako gi mor;",
+        "Kwarito winjo wach mari Chunywa mondo paki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wamor kuom ndaloni Ma isewalo, Ruoth; Wanaheri,",
+        "Wanadendi, In Ruodh polo malo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jogi maler, gwedhgi! Bed kodwa kwalemo;",
+        "Ruoth, miwa mor kuom yueyoni, Kwarito chieng` maler."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kidich piny korumo, Kwadar a thurwa ka;",
+        "Miwa dir kodi nyaka chieng` E dalani maler."
+      ]
+    }
+  ],
+  "revision": 2
+}

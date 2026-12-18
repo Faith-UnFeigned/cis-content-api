@@ -1,0 +1,56 @@
+{
+  "index": "293",
+  "number": 293,
+  "title": "Ni Na Ni Pina Ye Ni Lata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni na ni pina ye latwa, samba ni puluswa,",
+        "Ya Mupulusi Mulena, 'samba ni puluswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Samba ni puluswa, 'samba ni puluswa",
+        "Ni lolise Mulena, 'samba ni puluswa",
+        "Ni lolise Mulimu wa ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U ten' Jesu ya kolwisa, 'samba ni puluswa",
+        "Ni ta eza tato ya Hae, 'samba ni puluswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Samba ni puluswa, 'samba ni puluswa",
+        "Ni lolise Mulena, 'samba ni puluswa",
+        "Ni lolise Mulimu wa ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni na ni paki ya tiile, 'samba ni puluswa",
+        "Mo ni ta y'o ina mita, 'samba ni puluswa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Samba ni puluswa, 'samba ni puluswa",
+        "Ni lolise Mulena, 'samba ni puluswa",
+        "Ni lolise Mulimu wa ka."
+      ]
+    }
+  ],
+  "revision": 1
+}

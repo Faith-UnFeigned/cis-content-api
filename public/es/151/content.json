@@ -1,0 +1,44 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Por eso lo amo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "El que me amó vino una vez",
+        "a nuestro mundo a padecer;",
+        "sobre la cruz me rescató",
+        "y su amistad me demostró."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Por eso lo amo, por eso lo",
+        "espero,",
+        "por eso me entrego a mi Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "El que me amó vendrá otra vez;",
+        "todos los ojos lo han de ver,",
+        "todas las voces se alzarán",
+        "y a Jesús aclamarán."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Por eso lo amo, por eso lo",
+        "espero,",
+        "por eso me entrego a mi Señor."
+      ]
+    }
+  ],
+  "revision": 1
+}

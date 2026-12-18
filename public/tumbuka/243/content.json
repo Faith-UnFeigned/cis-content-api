@@ -1,0 +1,49 @@
+{
+  "index": "243",
+  "number": 243,
+  "title": "Wuka Mzimu Wane",
+  "title_english": "Arise, My Soul,",
+  "hymnal_references": "CS 123",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wuka moyo wane fumya wofi wako,",
+        "Sembe ya mundopa chifukwa cha ine,",
+        "Yikwima m'malo mwa ine pa chizumbe cha mwenecho,",
+        "Zina lane lalembeka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuchanya walipo wakund'weyerera,",
+        "Chitemwa cha lyo chikuthiska ndopa,",
+        "Wakatifwira tose 'mwe wakatifwira tose 'mwe,",
+        "Nakumija pa chizumbe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vilonda vinkhondi vikamupweteka,",
+        "Ndivyo malurombo ghakundinenera,",
+        "Nakuti, \"Mgowoke Dada\" nakuti, \"Mgowoke Dada.\"",
+        "Wakuzomera ndipone."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dada wakump'lika mwimiliri wake,",
+        "Wangamkana cha yose wiza kwa lyo,",
+        "Mzimu wakuzomereZga Mzimu wakuzomerezga,",
+        "Ndababiwa mwa Chiuta."
+      ]
+    }
+  ]
+}

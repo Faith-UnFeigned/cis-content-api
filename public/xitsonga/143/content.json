@@ -1,0 +1,35 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Hosi Ha Famba",
+  "title_english": "Lord, Dismiss Us With Thy Blessing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hosi Ha Famba Hi He Minkateko, U Hi Tata Hi Ntsako;",
+        "Hi Nyike Rirhandzu, Hlula Hi Nsovo, U Hi Pfuxelela Yesu;",
+        "Hi He Matimba Yo Tiyisela, Hi Famba Emananga Ya vutomi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha Khensa No Dzunisa Wena Yesu, Hikwalaho Ka Vhangeli;",
+        "Mihandzu Ya Kona Ku Hlawuriwa, Yi Vonakala Ka Hina;",
+        "A Hi Tshembhekeni NKarhi Hinkwawo, Hi Hanya Entiyisweni Wa Yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loko Masiku Ya Hina Yo Hanya, Ya Andza Emisaveni;",
+        "Hi Nyika Ntsako, Ntshembo Na Matimba, Hi Khana Hi Nga Karhali;",
+        "Ku Kondza Hi Ta Vona Ku kwetsima, Loko Wo Matilo Ya Pfuleka."
+      ]
+    }
+  ]
+}

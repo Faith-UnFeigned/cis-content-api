@@ -1,0 +1,68 @@
+{
+  "index": "308",
+  "number": 308,
+  "title": "Nibe Ni Muliululi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni tokwa muliululi, ya ta ni zamaisa;",
+        "Ni mu bate fa kaufi, a ni beye mazoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ni sabi bu maswe, a ni ise kwa lata.",
+        "Ni ta ya ni sa tongoki, nit a mu latelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni tokwa muliululi, ni tiye mwa tumelo;",
+        "Ki yena ya omba-omba, mo ku sa koni mutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ni sabi bu maswe, a ni ise kwa lata.",
+        "Ni ta ya ni sa tongoki, nit a mu latelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni tokwa muliululi, mwa bupilo bo bwa ka;",
+        "Mwa ng'alelwa ni mwa tabo, mwa ndwa ni mwa muzeko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ni sabi bu maswe, a ni ise kwa lata.",
+        "Ni ta ya ni sa tongoki, nit a mu latelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni tokwa muliululi, ya ni supeza nzila;",
+        "Ni yo fita kwa Jodani, ni yo fita mwa buse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ni sabi bu maswe, a ni ise kwa lata.",
+        "Ni ta ya ni sa tongoki, nit a mu latelela."
+      ]
+    }
+  ],
+  "revision": 1
+}

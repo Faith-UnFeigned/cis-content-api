@@ -1,0 +1,68 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Morekolodi Wa Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morekolodi Wa Me, O Kopelo Ya Me,",
+        "Mmoloki Monkgomotsi, Ke le mafutsaneng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morekolodi wa me, Ke opela Wena;",
+        "Ga ke na tsala epe, E e tshwanang le Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Tsholofelo Ya Me, Ka Dingwaga Tsotlhe,",
+        "Fa lefifi le mpipa, Keledi di rotha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morekolodi wa me, Ke opela Wena;",
+        "Ga ke na tsala epe, E e tshwanang le Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke Ikanya Mmoloki Tsala Ya Me Ruri,",
+        "Gonne ke ya Go rata Bogolo go tsotlhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morekolodi wa me, Ke opela Wena;",
+        "Ga ke na tsala epe, E e tshwanang le Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O Boitumelo Jwa Me Fatshing Je Ja Sebe,",
+        "O tla nna boitumelo Jwa me legodimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morekolodi wa me, Ke opela Wena;",
+        "Ga ke na tsala epe, E e tshwanang le Wena."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,80 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Jesus, The Light Of The World.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hark! The herald angels sing,",
+        "Jesus, the Light of the world;",
+        "Glory to the new born King,",
+        "Jesus, the Light of the world."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Come where the dewdrops of mercy are bright,",
+        "Shine all around us by day and by night,",
+        "Jesus, the light of the world."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Joyful, all ye nations rise,",
+        "Jesus, the Light of the world;",
+        "Join the triumphs of the skies,",
+        "Jesus, the Light of the world."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Come where the dewdrops of mercy are bright,",
+        "Shine all around us by day and by night,",
+        "Jesus, the light of the world."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Christ by highest heav’n adored,",
+        "Jesus, the Light of the world;",
+        "Christ, the everlasting Lord,",
+        "Jesus, the Light of the world."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Come where the dewdrops of mercy are bright,",
+        "Shine all around us by day and by night,",
+        "Jesus, the light of the world."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hail the heav’n born Prince of Peace",
+        "Jesus, the Light of the world;",
+        "Hail the sun of righteousness,",
+        "Jesus the Light of the world."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Come where the dewdrops of mercy are bright,",
+        "Shine all around us by day and by night,",
+        "Jesus, the light of the world."
+      ]
+    }
+  ],
+  "revision": 1
+}

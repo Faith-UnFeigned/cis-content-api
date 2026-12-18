@@ -1,0 +1,76 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Vuthela Icingo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mlindi, vuthel’ icilongo,Xwayis’ abadukile;",
+        "Lowoozway’ icilingo, Angaphenduk’ aphile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vuthel’ icilongo, mlindi",
+        "iNkos’ ithi; Vuthela…",
+        "Li vuthelefuthi-futhi;",
+        "Bonkebangasindiswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Li khalis’ eziqogweni, Endaweningendawo;",
+        "Ba solwandlememezani: Indaba yokuphila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vuthel’ icilongo, mlindi",
+        "iNkos’ ithi; Vuthela…",
+        "Li vuthelefuthi-futhi;",
+        "Bonkebangasindiswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yimemezeendleleni, Yith’ “Into zilungile;”",
+        "Ku semnyamaemhlabeni, uBab’ u silindile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vuthel’ icilongo, mlindi",
+        "iNkos’ ithi; Vuthela…",
+        "Li vuthelefuthi-futhi;",
+        "Bonkebangasindiswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Batsheleabasindwayo, uJes’ u yabanxusa.",
+        "U yashokwabamdingayo: “Wozaniniphiliswe.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vuthel’ icilongo, mlindi",
+        "iNkos’ ithi; Vuthela…",
+        "Li vuthelefuthi-futhi;",
+        "Bonkebangasindiswa"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "366",
+  "number": 366,
+  "title": "O Anjo do Senhor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O anjo do Senhor se acampa",
+        "Ao redor dos que O temem;",
+        "Ele os guarda dia e noite,",
+        "Sem cessar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó nuvem luzente, nuvem de glória,",
+        "Guia, guia-nos ao Céu!",
+        "O nuvem luzente, nuvem de glória,",
+        "Guia, guia-nos ao Céu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Quando em temores e perigos,",
+        "O Senhor nos tem guardado;",
+        "Sob as Suas santas asas,",
+        "Temos paz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó nuvem luzente, nuvem de glória,",
+        "Guia, guia-nos ao Céu!",
+        "O nuvem luzente, nuvem de glória,",
+        "Guia, guia-nos ao Céu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Em Tua direção confiamos,",
+        "Através deste deserto,",
+        "Té à Canaã chegarmos,",
+        "Lá no Céu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó nuvem luzente, nuvem de glória,",
+        "Guia, guia-nos ao Céu!",
+        "O nuvem luzente, nuvem de glória,",
+        "Guia, guia-nos ao Céu!"
+      ]
+    }
+  ],
+  "revision": 1
+}

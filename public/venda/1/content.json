@@ -1,0 +1,68 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Tholi Lidza Phalaphala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tholi lidza phalaphala, vhathu kha vha kaidzwe;",
+        "Vhane vha pfa mafhungo, vha rembuluwe vha tshile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "tholi lidza phalaphala, lidza i tou pfala;",
+        "Mudzimu U a u ruma, uri vha tshile vhothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lidza i pfiwe nga vhothe, u ime na kha thavha,",
+        "Vhidzelela na kha malwanzhe, mafhungo a vhutshilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "tholi lidza phalaphala, lidza i tou pfala;",
+        "Mudzimu U a u ruma, uri vha tshile vhothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kha i pfale dzindevheni, dza kha vha re swiswini;",
+        "I ri zwothe zwo lugiswa, khotsi o ri lindela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "tholi lidza phalaphala, lidza i tou pfala;",
+        "Mudzimu U a u ruma, uri vha tshile vhothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vhudza vhane vha lemelwa, vhane vha lila Yesu;",
+        "Murena u khou vhidza, Ida zwino u tshile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "tholi lidza phalaphala, lidza i tou pfala;",
+        "Mudzimu U a u ruma, uri vha tshile vhothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

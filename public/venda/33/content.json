@@ -1,0 +1,68 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "O Nthanga Phanda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "nthanga phanda Murena, U mphumudza matunguni,",
+        "Kha zwothe zwine nda ita, tshanda tshawe tshi kha nne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu u do di nkokodza, nga Tshawe tshanda tshihulu,",
+        "Musi a tshi khou nkokodza na nne ndi do di tevhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na musi hu tshi da swiswi, naho hu dzikhakhathini,",
+        "A thi ofhi a thi tshuwi, nga u’ Murena u na nne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu u do di nkokodza, nga Tshawe tshanda tshihulu,",
+        "Musi a tshi khou nkokodza na nne ndi do di tevhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A thi nadzo mbilaelo, tshanga ndi u kondelela,",
+        "Kha zwothe ndi dakaloni, nga u’ Murena U na nne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu u do di nkokodza, nga Tshawe tshanda tshihulu,",
+        "Musi a tshi khou nkokodza na nne ndi do di tevhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Musi ndo fhedza mushumo, ndi do vha o takalaho,",
+        "A thi tsha ofha na lufu, ndi do wela Yorodane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu u do di nkokodza, nga Tshawe tshanda tshihulu,",
+        "Musi a tshi khou nkokodza na nne ndi do di tevhela."
+      ]
+    }
+  ],
+  "revision": 1
+}

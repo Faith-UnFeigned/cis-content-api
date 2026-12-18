@@ -1,0 +1,40 @@
+{
+  "index": "187",
+  "number": 187,
+  "title": "Kufariki Naye Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kufariki naye Yesu, usingizi wenye heri,",
+        "Raha isiyofujika, kwa majonzi na adui."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kufariki naye Yesu, lo ya kubwaga simanzi",
+        "Na kulala na amani, hata Bwana awatuze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kufariki naye Yesu, heri watakaoamshwa,",
+        "Wataona siku ile, utukufu wake Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kufariki naye Yesu, wataamka aitapo,",
+        "Watapasua kaburi, na kutoka watukufu."
+      ]
+    }
+  ],
+  "revision": 1
+}

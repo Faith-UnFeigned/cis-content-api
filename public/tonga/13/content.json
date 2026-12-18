@@ -1,0 +1,60 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Mbuli Caanda Ci La Tuba Bu",
+  "title_english": "Lord Jesus, I Long To Be Perfectly Whole",
+  "hymnal_references": "CS 64 AH 200 CH 592 SDAH 318",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Mwami ndayanda ku maninina",
+        "Ndayanda kuti u kale mu moyo,",
+        "Ko ingusya mizimo yonse yangu",
+        "Ko ndi sanzya ndi tube mbuli canda"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuli canda ci la tuba bu,",
+        "E ndi sanzye, ndi tube mbuli canda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu ko ndi langa noli ku julu",
+        "Ndi gwasye, nda yanda kuli sungula,",
+        "Nda lisungula, ndi tambule Jesu,",
+        "Nda lisungula, ndi ta mbule Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuli canda ci la tuba bu,",
+        "E ndi sanzye, ndi tube mbuli canda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwami nda linda a kubi kilila,",
+        "Ko bola ko ndilenga moyo mupya;",
+        "A ba kuyanda to kwe ku ba kasya,",
+        "A baku yanda to kwe ku ba kasya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuli canda ci la tuba bu,",
+        "E ndi sanzye, ndi tube mbuli canda"
+      ]
+    }
+  ]
+}

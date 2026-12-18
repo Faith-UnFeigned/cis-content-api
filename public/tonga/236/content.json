@@ -1,0 +1,65 @@
+{
+  "index": "236",
+  "number": 236,
+  "title": "Luyando Lutaulwi",
+  "title_english": "His Loving Kindness",
+  "hymnal_references": "CS 367",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Buuka moyo wangu imba Uyimbile Munununi,",
+        "Ndielede Ku Mwimbila Luyando O lutaulwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luyando lubotu lwini, Luyando O lutaulwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wandibona nda bisyigwa Wandi yanda nendiboobo,",
+        "Wandi futusya mukubi Luyando o lutaulwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luyando lubotu lwini, Luyando O lutaulwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Niba vula aba penzyi Nzila ne isunkwa kubi,",
+        "Ula kwenzya moyo wangu Luyando O lutaulwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luyando lubotu lwini, Luyando O lutaulwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ninda bomba mu kupenga Kupenga kupati pati",
+        "Lyoonse ula kala ame Luyando O lutaulwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luyando lubotu lwini, Luyando O lutaulwi."
+      ]
+    }
+  ]
+}

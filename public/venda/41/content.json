@@ -1,0 +1,68 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "Mudzimu A Vhe Na Inwi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "1.Mudzimu a vhe na’nwi nothe, a ni tshimbidze nga ndila,",
+        "A ni vhiele luhura, ri dovhe ri vhonane hafhu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri de ri tangane, phanda ha Yesu hafhu,",
+        "Ri de ri tangane, Mudzimu a vhe na ’nwi nothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mudzimu a vhe na’nwi nothe, ni vhe tshilidzini tshawe,",
+        "A ni fhe zwiliwa zwawe, ri dovhe ri vhonane hafhu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri de ri tangane, phanda ha Yesu hafhu,",
+        "Ri de ri tangane, Mudzimu a vhe na ’nwi nothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mudzimu a vhe na’nwi nothe, matunguni a milingo,",
+        "A tou ni kuvhatedza, ri dovhe ri tangane hafhu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri de ri tangane, phanda ha Yesu hafhu,",
+        "Ri de ri tangane, Mudzimu a vhe na ’nwi nothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mudzimu a vhe na’nwi ’nothe, A ni dadze nga lufuno,",
+        "Ni tsireledzwe kha lufu, Mudzimu a vhe na’’nwi nothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri de ri tangane, phanda ha Yesu hafhu,",
+        "Ri de ri tangane, Mudzimu a vhe na ’nwi nothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

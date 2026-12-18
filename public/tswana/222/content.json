@@ -1,0 +1,59 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Ke Polokong Mabogong A Jeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Polokong Mabogong, Fubeng Sa Ga Jeso,",
+        "Tshireletso loratong, Ke ikhutsa sentle.",
+        "Utlwa mantsw’a ba’ngele, A a tlang kwa go nna,",
+        "A tswa kwa kgalalelong, ’Watleng ja jas’pera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke polokong mabogong Fubeng sa ga Jeso,",
+        "Tshireletso loratong, Ke ikhutsa sentle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Polokong Go Jeso, Polokong Tshenyegong;",
+        "Dithaelong tsa lefatshe ’Ba ga se nntshe kotsi,",
+        "Kgololo bofutsaneng, Kgololo mo poifong;",
+        "Thaelo ga di sa le kae, E , le dikeledi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke polokong mabogong Fubeng sa ga Jeso,",
+        "Tshireletso loratong, Ke ikhutsa sentle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jeso Tshireletso’a Me, Jeso O N’a Ntshwela,",
+        "Mo Lefikeng ja Metlha, Ke tla ikhanya teng.",
+        "A ke lete boitshokong, Sigo bo bo fete,",
+        "Ke be ke bone moso, Tsibogong ja gouda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke polokong mabogong Fubeng sa ga Jeso,",
+        "Tshireletso loratong, Ke ikhutsa sentle."
+      ]
+    }
+  ],
+  "revision": 1
+}

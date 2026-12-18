@@ -1,0 +1,60 @@
+{
+  "index": "227",
+  "number": 227,
+  "title": "Pa Mtanda",
+  "title_english": "At The Cross",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ambuye mwazi nakhetsa, Mfumu yanga nifa,",
+        "Naperekera mutuwo Mbozi ngati ine!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pa mtanda, pa mtanda ndaona kuwala,",
+        "Colemetsa mtimanga cacoka;",
+        "Mwa cikhulupiriro ndiona,",
+        "Ndikondwera kosaleka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anabuula pa mtengo, Ndi zoipa zanga;",
+        "Kuya cisomo citere, Cikondi cakuya!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pa mtanda, pa mtanda ndaona kuwala,",
+        "Colemetsa mtimanga cacoka;",
+        "Mwa cikhulupiriro ndiona,",
+        "Ndikondwera kosaleka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nzosatheka kubwezera Cikondi cotere;",
+        "Ndingodzipereka Mbuye, Zokhazo ndicita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pa mtanda, pa mtanda ndaona kuwala,",
+        "Colemetsa mtimanga cacoka;",
+        "Mwa cikhulupiriro ndiona,",
+        "Ndikondwera kosaleka."
+      ]
+    }
+  ],
+  "revision": 1
+}

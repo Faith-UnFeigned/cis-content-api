@@ -1,0 +1,48 @@
+{
+  "index": "097",
+  "number": 97,
+  "title": "Jesu Unoponesa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tanzwa kunakisisa, Jesu aponesa",
+        "Iro soko taura, Jesu aponesa",
+        "Zivisa nyika dzese, kumhiri’yo kwenyanza",
+        "Tenzi anotituma, Jesu aponesa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tumiranyi panyanza, Jesu aponesa",
+        "Udzanyi vanyangadzi, Jesu aponesa",
+        "Imbanyi’vo zvitsuwa, kana vari panyanza",
+        "Pasi richazorinzwa, Jesu aponesa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imbanyi mudambudzo, Jesu aponesa",
+        "Ngeupenyu nerufu, Jesu aponesa",
+        "Imbanyi nekupfawa, moyo unoda mutsa",
+        "Imbiranyi paguva, Jesu aponesa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ipa inzwi pamweya, Jesu aponesa",
+        "Kuti ndudzi dzizoda, Jesu aponesa",
+        "Daidza kuponeswa, mumakomo neninga",
+        "Rwiyo rwekukurira, Jesu aponesa"
+      ]
+    }
+  ],
+  "revision": 1
+}

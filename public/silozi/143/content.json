@@ -1,0 +1,68 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Lila Pala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muluti, u lize pala, U ilize hahulu;",
+        "Ya ta utwa bulumiwa, a fetuhe a pile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muluti, u lize pala, U ilize hahulu;",
+        "Mulimu U li, U lize! Ba te ba lukuluhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I lilise fa malundu, Mwa mishitu, mabala;",
+        "Ba mawate huweleza, puluso ya sibili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muluti, u lize pala, U ilize hahulu;",
+        "Mulimu U li, U lize! Ba te ba lukuluhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I lilise mwa nzila, Mwa maneku a mansu;",
+        "Ili, lika li lukile, Ndate Usa litezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muluti, u lize pala, U ilize hahulu;",
+        "Mulimu U li, U lize! Ba te ba lukuluhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zibisa ba ba imezwi, Ba ba bata Mulena;",
+        "Zibisa pizo ya jesu, yeli, 'A mu te ku 'Na'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muluti, u lize pala, U ilize hahulu;",
+        "Mulimu U li, U lize! Ba te ba lukuluhe."
+      ]
+    }
+  ],
+  "revision": 1
+}

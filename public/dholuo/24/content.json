@@ -1,0 +1,84 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Jawarna To Ni Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jawarna to ni Yesu,",
+        "En morna gi wenda;",
+        "Ohoyoa gi wachne,",
+        "ka chunya okuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jawarna to ni Yesu;",
+        "Anapake kawer;",
+        "Osiepna moro onge,",
+        "moheroa ka En."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu ni ng`a mageno,",
+        "ndalo duto Entie;",
+        "Ka piny otimo mudho,",
+        "Lerne omenyoa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jawarna to ni Yesu;",
+        "Anapake kawer;",
+        "Osiepna moro onge,",
+        "moheroa ka En."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Agenoi Jawarna,",
+        "Osiep mageno chuth;",
+        "Yandi ahero bayo,",
+        "koro abet buti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jawarna to ni Yesu;",
+        "Anapake kawer;",
+        "Osiepna moro onge,",
+        "moheroa ka En."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "In e wenda gi morna,",
+        "E pinyni mar chandruok;",
+        "In e wenda gi morna,",
+        "kadonjo e polo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jawarna to ni Yesu;",
+        "Anapake kawer;",
+        "Osiepna moro onge,",
+        "moheroa ka En."
+      ]
+    }
+  ],
+  "revision": 2
+}

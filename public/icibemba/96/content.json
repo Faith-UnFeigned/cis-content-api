@@ -1,0 +1,39 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Sabata Lya Temwikwa",
+  "title_english": "Welcome, Welcome, Day Of Rest",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sabata lyatemwikwa,",
+        "Lyatupelwe mu luse;",
+        "Isa nomba kuli 'fwe,",
+        "Kasuba ka kwa Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kasuba kakutusha,",
+        "No kutasha Yehofa;",
+        "Kapelwa kutupala;",
+        "No kubwesha kwa Lesa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kasuba kamushilo,",
+        "No kutota Katula;",
+        "Sabata lyatemwikwa;",
+        "Mapalo yafulisha."
+      ]
+    }
+  ],
+  "revision": 1
+}

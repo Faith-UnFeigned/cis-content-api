@@ -1,0 +1,65 @@
+{
+  "index": "057",
+  "number": 57,
+  "title": "Lowo Ozwayo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lowo ozwayo maka memeze;",
+        "Ivangeli ma li zungeze izwe.",
+        "Lapho ku khon’ abantu ku menyezwe,",
+        "Othandayo mak’ eze!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Low’ othandayo, makasheshise;",
+        "A memezel’ indab’ ezintabeni,",
+        "uBab’ uyabiza odukileyo,",
+        "Othandayo mak’ eze!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wena ozayo sheshisa phela;",
+        "Umnyango u savuliwe, wongena.",
+        "uJesu u thi: \"Ngi yiNdlela mina\";",
+        "Othandayo mak’ eze"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Low’ othandayo, makasheshise;",
+        "A memezel’ indab’ ezintabeni,",
+        "uBab’ uyabiza odukileyo,",
+        "Othandayo mak’ eze!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Low’ ovumayo nas’ is’thembiso;",
+        "Kuy’ osithandayo se si me njalo.",
+        "Si yiMpilo enhle eme phakade;",
+        "Othandayo mak’ eze!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Low’ othandayo, makasheshise;",
+        "A memezel’ indab’ ezintabeni,",
+        "uBab’ uyabiza odukileyo,",
+        "Othandayo mak’ eze!"
+      ]
+    }
+  ],
+  "revision": 1
+}

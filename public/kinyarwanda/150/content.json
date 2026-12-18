@@ -1,0 +1,83 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Mbes'Abasaruzi Bari He?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbes'abasaruzi bari hehe,",
+        "Bo gusarur'abakiranutsi?",
+        "Babangir'ukurink'imihoro,",
+        "Kandi ntibab'ar'abanyabute."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abasaruzi se bari he?",
+        "Ngo bafatanye natwe gusarura,",
+        "Maze twishime, Turi kumwe,",
+        "Isarura nirirangira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mushakire mu mihana yose;",
+        "Nubw'urwiri rwarenga ku ngano;",
+        "Muzishake kuko zirurimo,",
+        "Zose muzisarurir'Imana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abasaruzi se bari he?",
+        "Ngo bafatanye natwe gusarura,",
+        "Maze twishime, Turi kumwe,",
+        "Isarura nirirangira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dor'imirima yereye rimwe,",
+        "Kandi bose bitez'isarura;",
+        "Arikw'abasaruzi ni bake,",
+        "Umurimo wab'urabasaze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abasaruzi se bari he?",
+        "Ngo bafatanye natwe gusarura,",
+        "Maze twishime, Turi kumwe,",
+        "Isarura nirirangira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwa bantu mwe, Mwahur'imihoro!",
+        "Musarur'igihe kirageze!",
+        "Mushishikare Umwam'araje;",
+        "Dor'abazaniy'ingororano!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abasaruzi se bari he?",
+        "Ngo bafatanye natwe gusarura,",
+        "Maze twishime, Turi kumwe,",
+        "Isarura nirirangira."
+      ]
+    }
+  ]
+}

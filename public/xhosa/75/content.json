@@ -1,0 +1,53 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Baziseni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiv’ ilizwi lo-Malusi, Kude entlango emnyama,",
+        "Libiz’ izimvu ze-Nkosi Ezikude nesibaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zingeniseni-ke Zingeniseni ku-Yesu;",
+        "Zingeniseni-ke, Zingeniseni ku-Ye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngubani ozakuhamba Ukufuna abaduki?",
+        "Ngubani owobalanda Beze apha banga bhubhi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zingeniseni-ke Zingeniseni ku-Yesu;",
+        "Zingeniseni-ke, Zingeniseni ku-Ye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yivan’ ukukhala kwabo Ezintabeni ezinde;",
+        "U-Yes’ u-Msindisi waKho Uthi \"Buyisa izimvu.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zingeniseni-ke Zingeniseni ku-Yesu;",
+        "Zingeniseni-ke, Zingeniseni ku-Ye"
+      ]
+    }
+  ],
+  "revision": 1
+}

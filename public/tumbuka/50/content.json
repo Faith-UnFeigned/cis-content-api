@@ -1,0 +1,65 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Kuli Charu Chiweme",
+  "title_english": "There's A Land",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuli Charu chiweme nadi,",
+        "Uko kuli wadada wane,",
+        "Warutako mponoski kale,",
+        "Ndipo ine nkhupukwa nane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhupukwa kuya'ko,",
+        "Kuti nkhawe na Khristu, Fumu,",
+        "Nkhupukwa kuya'ko,",
+        "Kuti nkhawe na Khristu, Fumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vitumbiko vilipo pasi,",
+        "Kweni kura ku Fumu yane,",
+        "Kukuruska viweme vyose,",
+        "Ndipo ine nkhupukwa nane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhupukwa kuya'ko,",
+        "Kuti nkhawe na Khristu, Fumu,",
+        "Nkhupukwa kuya'ko,",
+        "Kuti nkhawe na Khristu, Fumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nadi kuli chimango kura,",
+        "Nakusangwa pamoza na yo,",
+        "Mukutemwa kwenecho pera,",
+        "Ndipo ine nkhupukwa nane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhupukwa kuya'ko,",
+        "Kuti nkhawe na Khristu, Fumu,",
+        "Nkhupukwa kuya'ko,",
+        "Kuti nkhawe na Khristu, Fumu."
+      ]
+    }
+  ]
+}

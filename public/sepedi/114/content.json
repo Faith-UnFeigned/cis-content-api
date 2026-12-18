@@ -1,0 +1,85 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Sefero Se Buletšwe Nna",
+  "title_english": "The Gate Ajar For Me",
+  "hymnal_references": "AH 177 CH 561",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go na le 'fero se butšweng",
+        "Menyako e halalelang",
+        "Hlasedi la sefapano",
+        "Kutullo ya lerato"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O mokakang mogau wona",
+        "Sefero se buletšwe nna",
+        "Le nna, le nna?",
+        "Se buletšwe le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fero seo se buletšwe",
+        "Bohle ba tlago phološong",
+        "Bahumi, bahloki",
+        "Le bahlanka le magoši"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O mokakang mogau wona",
+        "Sefero se buletšwe nna",
+        "Le nna, le nna?",
+        "Se buletšwe le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dirang ka pejana",
+        "Ge sefero se sa butšwe",
+        "Amogela sefapano",
+        "Pontsho yeo ya lerato"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O mokakang mogau wona",
+        "Sefero se buletšwe nna",
+        "Le nna, le nna?",
+        "Se buletšwe le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mošola re tlo rola",
+        "Sefapano sa bjale",
+        "Re rwale mphapahlogo",
+        "Bophelong ratong la 'Gwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O mokakang mogau wona",
+        "Sefero se buletšwe nna",
+        "Le nna, le nna?",
+        "Se buletšwe le nna"
+      ]
+    }
+  ]
+}

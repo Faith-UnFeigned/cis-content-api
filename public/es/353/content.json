@@ -1,0 +1,68 @@
+{
+  "index": "353",
+  "number": 353,
+  "title": "Suenan melodías en mi ser",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesús me dio un dulce canto,",
+        "desde el cielo lo envió;",
+        "jamás se oyó más dulce música",
+        "que este canto de amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Suenan melodías en mi ser.",
+        "Sí, suena un cantar, en tono",
+        "celestial.",
+        "Suenan melodías en mi ser.",
+        "Sí, suenan en mi corazón."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En el Calvario dio su vida",
+        "por salvarme mi Jesús.",
+        "Pagó mis culpas y perdón me dio,",
+        "me llenó de gozo y luz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Suenan melodías en mi ser.",
+        "Sí, suena un cantar, en tono",
+        "celestial.",
+        "Suenan melodías en mi ser.",
+        "Sí, suenan en mi corazón."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Será el tema allá en la gloria",
+        "de mi eterna adoración.",
+        "Será gloriosa la armonía",
+        "con la hueste angelical."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Suenan melodías en mi ser.",
+        "Sí, suena un cantar, en tono",
+        "celestial.",
+        "Suenan melodías en mi ser.",
+        "Sí, suenan en mi corazón."
+      ]
+    }
+  ],
+  "revision": 1
+}

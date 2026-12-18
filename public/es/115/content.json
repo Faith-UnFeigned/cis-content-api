@@ -1,0 +1,30 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "¡Oh, cuán grande amor!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "¡Oh, cuán grande amor!",
+        "¡Oh, cuán grande amor!",
+        "¡Oh, qué maravilla!",
+        "Es mío, Señor,",
+        "¡qué maravilla de amor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "¡Oh, cuán grande amor!",
+        "¡Tan grande es, Señor,",
+        "que a mi alma cautiva",
+        "para el Salvador!",
+        "¡Qué maravilla de amor!"
+      ]
+    }
+  ],
+  "revision": 1
+}

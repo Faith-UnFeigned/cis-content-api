@@ -1,0 +1,68 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Yesu Obiro Ka Kendo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu obiro ka kendo, Yesu ma notho Kalwari;",
+        "Obiro omo jo moyie, Mondo gidhi polo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Obiro, obiro, Birone koro ochiegini;",
+        "Ee, obiro; ee, obiro; obiro machiegini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Waneno tim mang`eny e piny Mapuonjowa wach birone;",
+        "Chieng`no obiro mana ru Ma wanadhi polo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Obiro, obiro, Birone koro ochiegini;",
+        "Ee, obiro; ee, obiro; obiro machiegini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndalo mang`eny to lweny nitie; To pinje ok noyudi kuwe;",
+        "Nyaka Jawarwa wir` e piny, Mond` oterwa polo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Obiro, obiro, Birone koro ochiegini;",
+        "Ee, obiro; ee, obiro; obiro machiegini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Eka e piny maber, manyien, Wanabedi ma nyaka chieng`;",
+        "Ok wanachak waketh kendo, To wanamor pile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Obiro, obiro, Birone koro ochiegini;",
+        "Ee, obiro; ee, obiro; obiro machiegini."
+      ]
+    }
+  ],
+  "revision": 2
+}

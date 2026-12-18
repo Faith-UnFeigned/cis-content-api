@@ -1,0 +1,51 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "Naledi E Ntle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naledi E Ntle Ya Tswa ’Sigong, Ka Lesedi Ja Boitsheko;",
+        "Ya goga banna ba botlhale Go bona ’lao jwa Mmoloki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Sa phatsima, ’sa phatsima, Naledi’a polok’a Modimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba Bonye Fokung Boammaruri, ’Ne Le Nako Ya Go",
+        "phatsima;",
+        "Ba latela sedi ja yone, Kreste naledi ya moso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Sa phatsima, ’sa phatsima, Naledi’a polok’a Modimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Tla Latela Jaaka Bone, \"Lesedi Ja Lefatshe’ Jotlhe;",
+        "Re tla latela seding ja ’Gwe Go ya kwa gae legodimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Sa phatsima, ’sa phatsima, Naledi’a polok’a Modimo."
+      ]
+    }
+  ],
+  "revision": 1
+}

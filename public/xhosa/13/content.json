@@ -1,0 +1,76 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Mhlophe Kune-Khephu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Nkosi, ndinga ndinga gqibelela;",
+        "Ndithanda ukuba uhlale nam,",
+        "Yaphula zonke izithixo zam,",
+        "Ndihlambe ndibe mhlophe kune-Khephu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune-Khephu, kwo, kune-khephu!",
+        "Ndihlambe ndibe mhlophe kune-khephu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu ndiqondele use zulwini,",
+        "Ndincede ndizenz’ idini lenene;",
+        "Ndiya zinikela ngokuphelela,",
+        "Ndihlambe ndibe mhlophe kune-khephu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune-Khephu, kwo, kune-khephu!",
+        "Ndihlambe ndibe mhlophe kune-khephu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu ndiya zithoba ndikucenga",
+        "Enyaweni zaKho ezinenxeba,",
+        "Ndizinikela noko endinako,",
+        "Ndihlambe ndibe mhlophe kune-khephu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune-Khephu, kwo, kune-khephu!",
+        "Ndihlambe ndibe mhlophe kune-khephu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu ndilinda ngomond’ ozeleyo;",
+        "Yiza ndidale intliziyo entsha;",
+        "Kulowo ukufunayo akwali,",
+        "Ndihlambe ndibe mhlophe kune-khephu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune-Khephu, kwo, kune-khephu!",
+        "Ndihlambe ndibe mhlophe kune-khephu."
+      ]
+    }
+  ],
+  "revision": 1
+}

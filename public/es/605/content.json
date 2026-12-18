@@ -1,0 +1,27 @@
+{
+  "index": "605",
+  "number": 605,
+  "title": "Jesús tiene tiempo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mientras Jesús enseñaba a la gente,",
+        "madres traían sus niños a él.",
+        "\"Salgan, no estorben\", dijeron algunos;",
+        "\"no tiene tiempo, salid\"."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Por favor, den lugar, que se acerquen a mí;",
+        "vengan ya, sin temor, pues los quiero recibir.",
+        "Para dar bendición tengo tiempo y amor;",
+        "de los niños mi reino será\"."
+      ]
+    }
+  ],
+  "revision": 1
+}

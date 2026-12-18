@@ -1,0 +1,65 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "De Manhã Bem Cedo Busco",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "De manhã bem cedo busco,",
+        "De Jesus, a direção,",
+        "Pra seguir sempre Seus passos,",
+        "No conforto ou na aflição."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ele me ama, Ele me ama,",
+        "Cristo me ama, bem o sei.",
+        "Tenho a prova no Calvário;",
+        "Para sempre ama-lo-ei."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eu, embora pequenino,",
+        "Obedeço ao Seu mandar.",
+        "Sigo a estrada que Ele mostra,",
+        "Sem temer nem hesitar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ele me ama, Ele me ama,",
+        "Cristo me ama, bem o sei.",
+        "Tenho a prova no Calvário;",
+        "Para sempre ama-lo-ei."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ele é forte, me protege,",
+        "E me guarda de pecar.",
+        "Se tentado corro a Ele,",
+        "Que me livra sem tardar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ele me ama, Ele me ama,",
+        "Cristo me ama, bem o sei.",
+        "Tenho a prova no Calvário;",
+        "Para sempre ama-lo-ei."
+      ]
+    }
+  ],
+  "revision": 1
+}

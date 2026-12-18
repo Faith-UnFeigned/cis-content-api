@@ -1,0 +1,38 @@
+{
+  "index": "358",
+  "number": 358,
+  "title": "Ari'As' Obweri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ari'as'obweri borere mbwareo,",
+        "Omwan'oyo Yeso nao araire,",
+        "Ching'enang'eni chikamomoreka,",
+        "Ase Yes'arareret' obonyansi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chiombe chikwana chiatura Omwana,",
+        "Ko Omwana Yeso tari korera;",
+        "Nche ningwanchete Yeso ndigererie,",
+        "Mbesie Yeso goika mambia bokie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbere ang'Omonene nasabire,",
+        "Ombwate, Onyanche nagosabire;",
+        "Osesenie abana orendete,",
+        "Nario toragwener' agwo igoro."
+      ]
+    }
+  ],
+  "revision": 2
+}

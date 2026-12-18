@@ -1,0 +1,65 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Hay vida en mirar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hay vida en mirar a la santa cruz.",
+        "Dice Jesús: \"Miradme a mí\".",
+        "Nada el mundo y sus glorias son;",
+        "tesoros brillantes se ven allí."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, mirad, pues hallaréis",
+        "vida eterna allá en la cruz!",
+        "Salvación recibiréis",
+        "en el Redentor, Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Y cuando miré a mi Salvador,",
+        "dulces sonrisas él me dio;",
+        "hoy del maligno soy vencedor,",
+        "mirando a la cruz do Jesús murió."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, mirad, pues hallaréis",
+        "vida eterna allá en la cruz!",
+        "Salvación recibiréis",
+        "en el Redentor, Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mirando a Jesús, siempre confiaré",
+        "en sus promesas y poder;",
+        "nunca vencido del mal seré;",
+        "el Cielo me ayuda a obedecer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, mirad, pues hallaréis",
+        "vida eterna allá en la cruz!",
+        "Salvación recibiréis",
+        "en el Redentor, Jesús."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,60 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Mumaboko Yakwa Yesu",
+  "title_english": "Safe The Arms Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nindamwa bwino mwandi mumaboko yakwe;",
+        "Na mukutemwa kwakwe nakulatusha mo,",
+        "Bangeli baleimba ciunda ndeumfwa",
+        "Mu mabala yasuma kwishilya Iya bemba-."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njikale muli Yesu mumaboko yakwe;",
+        "Na mukutemwa kwakwe nakulatushamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nindamwa bwino mwandi teti nsakamane;",
+        "Kufuma kumatunko, Teti mbe no bubi",
+        "Mpokololwe ku bubi pamo na ku mwenso,",
+        "Matunko ya nono nokulila konse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njikale muli Yesu mumaboko yakwe;",
+        "Na mukutemwa kwakwe nakulatushamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu e cubo candi, wene amfwilile,",
+        "Pa libwe lya kaele, ndecetekela pe",
+        "Nakulalolela, ukusuka buce",
+        "Nsuke nkamumone pa cabu ca Golide."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njikale muli Yesu mumaboko yakwe;",
+        "Na mukutemwa kwakwe nakulatushamo."
+      ]
+    }
+  ],
+  "revision": 1
+}

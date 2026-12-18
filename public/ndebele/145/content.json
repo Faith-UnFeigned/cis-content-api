@@ -1,0 +1,53 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Ungazenz’ Izaba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ungazenz’ izaba, ku khon’ umsebenzi, Lungela ukwenza iNkos’ ekushoyo;",
+        "Ukunxusa kwaYo, ku qondiswe kuwe, Yamkel’ uze wenze umsebenzi waYo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wozake (namhla) uz’ u ngalanduli, Wozake (namhla) lungel’ umsebenzi;",
+        "Uz’ u ngalanduli, Khothiw’ ezulwini: \"Wal’ intando Yami; Waliw’ ezulwini!\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ungazenz’ izaba, namhla u yabizwa; Kade u ngavumi, pangis’ u lalele;",
+        "Ku vuthw’ amasimu, akukho muvumi, Ma u thobe wena, wenzele iNkosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wozake (namhla) uz’ u ngalanduli, Wozake (namhla) lungel’ umsebenzi;",
+        "Uz’ u ngalanduli, Khothiw’ ezulwini: \"Wal’ intando Yami; Waliw’ ezulwini!\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ungazenz’ izaba, balekel’ ingozi, Ncuthando loniwe, lu muka phakade;",
+        "Uma u sancengwa, u tshelwa ngezulu, UJes’ esancenga: \"Woz’ u thethelelwe!\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wozake (namhla) uz’ u ngalanduli, Wozake (namhla) lungel’ umsebenzi;",
+        "Uz’ u ngalanduli, Khothiw’ ezulwini: \"Wal’ intando Yami; Waliw’ ezulwini!\""
+      ]
+    }
+  ],
+  "revision": 1
+}

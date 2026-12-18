@@ -1,0 +1,49 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Ge Ke Hlatloba Sefapano",
+  "title_english": "When I Survey The Wondrous Cross",
+  "hymnal_references": "CH 120",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ge ke hlatloba fapano",
+        "Moo Morena a nkhwetšego",
+        "'Humi bjaka ke lefela",
+        "Mme ke nyatša boikgogomošo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bona hlogong, diatleng",
+        "dinaong,Maswabi lerato mmogo",
+        "Di kile tša kopanywa neng",
+        "Le mmitlwa go faphahlogo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge nna ke be ke timetše",
+        "Ka humana go swarelwa",
+        "Bjale nka se ikgogomoše",
+        "Ke phološwa ke sefapano"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge nka fana ka 'tsopa le",
+        "Go ka be go sa lekana",
+        "Lerato le lekgethwa",
+        "Le nyaka bophelo bja ka"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "index": "308",
+  "number": 308,
+  "title": "Umukiza Aragutegereje",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umukiza aragutegereje,",
+        "Ntiwamusanga none?",
+        "Ntaby'isi bigomba kumukuvutsa,",
+        "Mbes'ub'uribaz'iki ?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umukiz'aragutegereje,",
+        "Aragutegereje,",
+        "Ngw'arebe ko wemera gukingura,",
+        "Mbeg'ubury'abyifuza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nshuti ter'intambw'ugan'Umukiza,",
+        "Agutez'ibiganza,",
+        "N'umwemerera arakuruhura,",
+        "Muban'iteka ryose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umukiz'aragutegereje,",
+        "Aragutegereje,",
+        "Ngw'arebe ko wemera gukingura,",
+        "Mbeg'ubury'abyifuza."
+      ]
+    }
+  ]
+}

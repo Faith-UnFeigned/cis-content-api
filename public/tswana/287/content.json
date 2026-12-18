@@ -1,0 +1,38 @@
+{
+  "index": "287",
+  "number": 287,
+  "title": "Mo Nakong Ya Teko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mo Nakong Ya Teko Rara Nnonotsha;",
+        "Ke se ’Go itatole Ka tswa go Wena.",
+        "Mpona ke reketla, O mpitse sesha,",
+        "O se ntese ka wa Ratong lwa Gago."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka Tse Di Ditsweng ’Fatshe Je Le Ka",
+        "Leka go nkgogela, Go ntira Kotsi;",
+        "Rara ntshegetsa ka Rato lwa Gago;",
+        "Thiba baba ba me Le Kgatlheg’a me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Tshwaro Ya ’Go E Ka Mpha Tlalelo,",
+        "Kana bofutsana, Mo tseleng ya me:",
+        "Nna’a atla sa Go ke Tshware ka metlha;",
+        "Ke latlhele ’rwalo Wa me go Wena."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Ikhaya Lami LeSabatha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Isikolo seSabatha,",
+        "Si thandeka kimi;",
+        "Inhliziyo i qaphele",
+        "Umhla weSabatha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabatha ... elihle...,",
+        "Sabatha...  elihle...",
+        "Inhliziyo iqaphele,",
+        "Umhla weSabatha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lapha ngaqala, ngabona",
+        "Indlela yobomi;",
+        "Lapha ngacinga okuhle,",
+        "Ngazuza ikhaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabatha ... elihle...,",
+        "Sabatha...  elihle...",
+        "Inhliziyo iqaphele,",
+        "Umhla weSabatha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wayemi khona uJesu,",
+        "Wangibiza Yena;",
+        "Ukuba ngi nkhethe Yena",
+        "NeSabatha lAkhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabatha ... elihle...,",
+        "Sabatha...  elihle...",
+        "Inhliziyo iqaphele,",
+        "Umhla weSabatha"
+      ]
+    }
+  ],
+  "revision": 1
+}

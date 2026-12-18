@@ -1,0 +1,57 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Imba Kabili Kuli 'Ne",
+  "title_english": "Sing Them Over Again",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imba kabili kuli'ne Mashiwi ya mweo;",
+        "Nangu kuwama kwayako, Mashiwi ya mweo,",
+        "Mashiwi ya wama, Ya tusambilisha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ayawama, ayawama, Mashiwi ya mweo;",
+        "Ayawama, ayawama, Mashiwi ya mweo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu abapele bonse, Mashiwi ya mweo;",
+        "We kabifya umfwo bwite, Mashiwi ya mweo,",
+        "Yapelwa kul’ifwe, Kututwala ku mulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ayawama, ayawama, Mashiwi ya mweo;",
+        "Ayawama, ayawama, Mashiwi ya mweo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tume ciunda ce landwe, Mashiwi ya mweo;",
+        "Yaleta bonse mutende, Mashiwi ya mweo,",
+        "Yesu e Katula, Atubutishishe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ayawama, ayawama, Mashiwi ya mweo;",
+        "Ayawama, ayawama, Mashiwi ya mweo."
+      ]
+    }
+  ],
+  "revision": 1
+}

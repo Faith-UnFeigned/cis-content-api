@@ -1,0 +1,68 @@
+{
+  "index": "169",
+  "number": 169,
+  "title": "Lu Ta Kopana Mwa Buse Bwa Nuka Nji",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lu ta kopana mwa buse, mo ku si na lin'ungwa?",
+        "Mwa kanya ya kamita, mo ku sina matomola?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta kopana nji? Lu ta kopana mwa buse?",
+        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu ta kopana kwa nuka, moyo ha u kuzize?",
+        "Kikuli lu ka yo fweka, fa likamba le linde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta kopana nji? Lu ta kopana mwa buse?",
+        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu ta kopana mwa munzi, kwa miyaho ye benya?",
+        "Ya mamota a Jasipa, A yahilwe  ki Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta kopana nji? Lu ta kopana mwa buse?",
+        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lu ta kopana ni kreste, ha ta ku to nga ba Hae?",
+        "Na lu ta ziba sishemo, lu ine fa lubona?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta kopana nji? Lu ta kopana mwa buse?",
+        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
+      ]
+    }
+  ],
+  "revision": 1
+}

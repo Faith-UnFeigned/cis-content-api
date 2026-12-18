@@ -1,0 +1,38 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Ndinoimba Simba Guru raMwari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndoimba simba raMwari, wakwidza makomo,",
+        "Waparadzira nyanza’yo, wavaka kumsoro, ,",
+        "Ungwaru hwaita zuva kutonga sikati,",
+        "Mwedzi upenye usiku, nedzese nyenyedzi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndoimba mutsa waTenzi, wagadzira chidyo,",
+        "Wakasika zviro zvese, ngeinzwi rake’ro,",
+        "Tenzi zvishamiso zvenyu zvinoonekwa’yo,",
+        "Ndinozviona kwese’ko, zvimwe nekum’soro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Miti yese nemaruva, zvinokudza Imwi,",
+        "Makore nechampupuri zvatumirwa neMwi,",
+        "Zvisikwa zvese ndezvenyu, Munozvichengeta,",
+        "Zviro zvese pasi pano, zvese Munoziva"
+      ]
+    }
+  ],
+  "revision": 1
+}

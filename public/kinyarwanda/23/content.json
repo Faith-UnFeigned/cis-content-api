@@ -1,0 +1,83 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Untambe Hejuru Mwuka Wera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Untambe hejuru Mwuka Wera,",
+        "Ngo mpirwe nawe!",
+        "Nyuzuz'umugisha wawe,",
+        "Ngwino ngwin'unyuzure!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyuzura! nyuzura!",
+        "Yesu ngwin'unyuzure!",
+        "Nyuzuz'umugisha wawe!",
+        "Ngwino ngwin'unyuzure!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ushobora kunyuzura,",
+        "Ariko sinz'uburyo.",
+        "Ndagushaka Mwuka Wera,",
+        "Ngwino ngwin'unyuzure!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyuzura! nyuzura!",
+        "Yesu ngwin'unyuzure!",
+        "Nyuzuz'umugisha wawe!",
+        "Ngwino ngwin'unyuzure!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sinkomeye ndababaye,",
+        "Ndunam'imbere yawe.",
+        "Mwuka mwiza wo mw ijuru,",
+        "Mp'urukundo nyuzura."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyuzura! nyuzura!",
+        "Yesu ngwin'unyuzure!",
+        "Nyuzuz'umugisha wawe!",
+        "Ngwino ngwin'unyuzure!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngwin'unyeze kand'unkize!",
+        "Tuz'umutima wanjye!",
+        "Niw'umpumuriz'unkiza,",
+        "Unyuzure rwos'ubu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyuzura! nyuzura!",
+        "Yesu ngwin'unyuzure!",
+        "Nyuzuz'umugisha wawe!",
+        "Ngwino ngwin'unyuzure!"
+      ]
+    }
+  ]
+}

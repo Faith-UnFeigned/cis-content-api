@@ -1,0 +1,38 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Murena A Thi Rabeli Zwa Matshelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murena a thi rabeli zwa matshelo,",
+        "Ndi si wele vhuvhini kha la namusi,",
+        "Ndi sa ambi tshithu nga u sa humbula,",
+        "U vhee luswayo lwau mulomoni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi do shuma nga Maanda ndi tshi rabela,",
+        "Ndi do vha muvhuya nda di-tukufhadza.",
+        "Mphe Maanda uri ndi di-tukufhadze,",
+        "Ndi di-nekedza tshothe kha la namusi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Arali nne ndi tshi nga fa namusi,",
+        "Kha ndi di-tike nga fulufhelo lau,",
+        "Murena thi rabeleli zwa matshelo,",
+        "Nndise ndi tshimbile na Iwe namusi."
+      ]
+    }
+  ],
+  "revision": 1
+}

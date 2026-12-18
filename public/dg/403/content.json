@@ -1,0 +1,56 @@
+{
+  "index": "403",
+  "number": 403,
+  "title": "Seigneur, tu nous partages",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Seigneur, tu nous partages ton corps et ton sang,",
+        "Seigneur, tu nous partages ton corps et ton sang,",
+        "Et nous allons, tout joyeux, vers toi, en chantant :"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu es le Dieu fidèle, éternellement,",
+        "Tu es le Dieu fidèle, éternellement !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "L’amour que tu nous donnes nous a libérés,",
+        "L’amour que tu nous donnes nous a libérés,",
+        "Et nous marchons vers la sainteté de ton nom."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu es le Dieu fidèle, éternellement,",
+        "Tu es le Dieu fidèle, éternellement !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tu as tracé la route qui mène à toi,",
+        "Tu as tracé la route qui mène à toi,",
+        "Et nous allons, invitant le monde à ta joie :"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu es le Dieu fidèle, éternellement,",
+        "Tu es le Dieu fidèle, éternellement !"
+      ]
+    }
+  ],
+  "revision": 1
+}

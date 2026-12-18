@@ -1,0 +1,83 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Ambuye, Ndiri Kudza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndasocherera kutali, Mbuye ndibwera;",
+        "Ndayenda m’njira za mdima; Mbuye ndibwera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzako! Ndidzako! Ndili kudzako!",
+        "Ndi chifundo cha Mbuye; Ndili kudzako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndamwaza zaka zambiri, Mbuye ndibwera.",
+        "Ndilapa ndithu machimo, Mbuye ndibwera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzako! Ndidzako! Ndili kudzako!",
+        "Ndi chifundo cha Mbuye; Ndili kudzako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndatopa nazo zoipa, Mbuye ndibwera.",
+        "Ndimvera mau anuwo, Mbuye ndibwera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzako! Ndidzako! Ndili kudzako!",
+        "Ndi chifundo cha Mbuye; Ndili kudzako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mtima wanga uwawadi, Mbuye ndibwera,",
+        "Mundichiritsa Mbuy’anga; Mbuye ndibwera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzako! Ndidzako! Ndili kudzako!",
+        "Ndi chifundo cha Mbuye; Ndili kudzako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndisowa mwazi  wanuwo, Mbuye ndibwera;",
+        "Munditsuke ndiyere mbu, Mbuye ndibwera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzako! Ndidzako! Ndili kudzako!",
+        "Ndi chifundo cha Mbuye; Ndili kudzako."
+      ]
+    }
+  ],
+  "revision": 1
+}

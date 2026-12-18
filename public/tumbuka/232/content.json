@@ -1,0 +1,44 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Ine Ntha Tindikuleke",
+  "title_english": "I Will Never Leave Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ine ntha tindikuleke inya ntha ndikukane,",
+        "Nditikurongozge iwe mulusungu lwa ine,",
+        "Ungopanga mauheni undigomezge ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Para mphepo zikukuntha urombenge kwa ine,",
+        "Nditi ndikuvumbatire kukusunga makora,",
+        "Muviyezgo vya mu charu mutindirongozgenge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Para m'chanya mkung'anima pali pose pawala,",
+        "Vyakutikondwereska mbwe! vyose viweme pera,",
+        "Ine nditi ndiwe nawe ndikurongozge kwenda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Usange wazizikika na kwenjerwa mu mtima,",
+        "Mnyankhuwinda wa visuzgo nditikuwalirenge,",
+        "Na ndembera ya chitemwa chane yikwezgekenge"
+      ]
+    }
+  ]
+}

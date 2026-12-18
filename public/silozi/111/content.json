@@ -1,0 +1,72 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Ku Lila Ha Kuni Pulusi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha ni pulusiwi, ka ku sulula mioko,",
+        "Ha i felisi sabo, ha i tapisi sibi,",
+        "Ha i ni pulusi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu A ni lilela, A shwa fa sifapano,",
+        "U ka ni lukulula, ni ku ni pulusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ni pulusiwi ka misebezi ya ka,",
+        "Mihupula ye minde ha i ni ezi bunde,",
+        "Ha i ni pulusi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu A ni lilela, A shwa fa sifapano,",
+        "U ka ni lukulula, ni ku ni pulusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ni lika-lika ha nina ku puluswa,",
+        "Ni teeleza za musa ha ni liyeha na shwa,",
+        "Tiyeho ki lifu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu A ni lilela, A shwa fa sifapano,",
+        "U ka ni lukulula, ni ku ni pulusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tumelo ya tusa ni sepe ku mwan'a Hao,",
+        "Ni sepe za ezize, ni sabele ku yena,",
+        "Tumelo ya tusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu A ni lilela, A shwa fa sifapano,",
+        "U ka ni lukulula, ni ku ni pulusa."
+      ]
+    }
+  ],
+  "revision": 1
+}

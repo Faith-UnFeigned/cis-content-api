@@ -1,0 +1,64 @@
+{
+  "index": "288",
+  "number": 288,
+  "title": "Entends-tu le chant joyeux?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Entends-tu le chant joyeux ?",
+        "Jésus sauve aujourd'hui !",
+        "Il retentit en tous lieux;",
+        "Jésus sauve aujourd'hui !",
+        "C'est un cri de délivrance,",
+        "Un cantique d'espérance,",
+        "Qui remplit l'espace immense :",
+        "Jésus sauve aujourd'hui !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Partout élève la voix :",
+        "Jésus sauve aujourd'hui !",
+        "Vaillant héraut de la croix,",
+        "Jésus sauve aujourd'hui !",
+        "À parler, Jésus t'appelle,",
+        "Répands au loin la nouvelle,",
+        "En connais-tu de plus belle ?",
+        "Jésus sauve aujourd'hui !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Répète au pécheur contrit :",
+        "Jésus sauve aujourd'hui !",
+        "Ceux que le mal asservit,",
+        "Jésus sauve aujourd'hui !",
+        "Va jusqu'à l'île lointaine,",
+        "Briser du captif la chaîne,",
+        "Redire aux cœurs dans la peine :",
+        "Jésus sauve aujourd'hui !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jusqu'aux confins des déserts,",
+        "Jésus sauve aujourd'hui !",
+        "Jusque par-delà les mers,",
+        "Jésus sauve aujourd'hui !",
+        "Que d'un pôle à l'autre pôle",
+        "Coure la sainte Parole",
+        "Qui relève, instruit, console :",
+        "Jésus sauve aujourd'hui !"
+      ]
+    }
+  ],
+  "revision": 1
+}

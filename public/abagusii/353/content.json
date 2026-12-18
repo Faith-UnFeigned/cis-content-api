@@ -1,0 +1,50 @@
+{
+  "index": "353",
+  "number": 353,
+  "title": "Nimenye As' Egetunwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nimenye as' egetunwa,",
+        "As' omobaso 'muya;",
+        "'Mochie bw'obuya obonge,",
+        "Aase ay'omogambi.",
+        "Ens' ere n' omoik' omuya,",
+        "Ebisicha bikwama,",
+        "Ase engegu y'ensoko,",
+        "bitari kwoma rinde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Natonywe 'mache 'chinsoko,",
+        "Ense 'nyia toramenye;",
+        "Amache ay'obogima",
+        "Tonywe toisaneke;",
+        "Titokoba na erang'o,",
+        "Gose 'gwechanda konde",
+        "Gatwanyorire emonga,",
+        "Etari gosareka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moinyore 'mosalaba,",
+        "'Monene abambetwe,",
+        "Ase emechando y'ense,",
+        "Atworokie enchera;",
+        "Monene 'torangeirie,",
+        "Yoimokie 'mosalaba,",
+        "Nakoroseirie 'nchera,",
+        "Oraike Igoro."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,39 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "Wandi Citila Nzi?",
+  "title_english": "What Hast Thou Done For Me?",
+  "hymnal_references": "CS 96 AH 178 CH 230",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda kafwila ndiwe, ndatila bulowa;",
+        "Kuti ufutuke uta fwi alimwi,",
+        "Nda kakupa kufutuka, hena wandi panzi?",
+        "Nda kakupa kufutuka, hena wandi panzi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Munzi wa Tata, a bwami bwangu bonse;",
+        "Nda kasiila &#212;nyika, kwenda muku penga,",
+        "Ndakakusiila konse, wandi siila nzi?",
+        "Nda kakusiila konse, wandi siila nzi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndaka kupengela, O kuta ambiki;",
+        "kupenga kupati, ku ku angulula,",
+        "Ndaka fwila a Cingano, Wandi citila nzi?",
+        "Ndaka fwila a Cingano, Wandi citila nzi?"
+      ]
+    }
+  ]
+}

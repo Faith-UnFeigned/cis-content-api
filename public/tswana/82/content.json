@@ -1,0 +1,38 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "Morena Mo Mosong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena Mo Mosong O Tla",
+        "Utlwa lentswe ja me;",
+        "Go wena ke tla lebisa,",
+        "Merapelo ya me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mo’a Wa Gago O Nkgogele",
+        "Ditseleng tsa tshiamo:",
+        "Tsela tsotlhe tsa tirelo",
+        "Di thokgamisiwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Batho Ba ’Go Ratang Ba Tla",
+        "Bona tsholofetso;",
+        "Modimo Mothatayotlhe,",
+        "O tla ba femela."
+      ]
+    }
+  ],
+  "revision": 1
+}

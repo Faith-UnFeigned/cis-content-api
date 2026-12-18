@@ -1,0 +1,38 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Go Boitshepo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go Boitshepo Morena Modimo.",
+        "Mosong o mogolo re tla G’opelela;",
+        "O boitshepo O tshwaro mme O thata,",
+        "Ke Modimo le ka bosakhutleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Baengele Ba Re, O Boitshepo,",
+        "Ba latlhela fatshe dirwalo tsa bone",
+        "Boidiidi bo obamela Wena,",
+        "Yo’ ntseng jana le ka bosakhutleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wena O Boitshepo Le Lefifing,",
+        "Lefa matlho a batho a sa Gobone;",
+        "O ntse O le boitshepo O le Wesi,",
+        "Mo nonofong, loratong, boitshekong."
+      ]
+    }
+  ],
+  "revision": 1
+}

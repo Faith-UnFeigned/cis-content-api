@@ -1,0 +1,66 @@
+{
+  "index": "077",
+  "number": 77,
+  "title": "Kufunafuna Otaikawo",
+  "title_english": "Seeking The Lost",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kufunatu E! ndi mtina wonse,",
+        "Kufuna akusocherawo;",
+        "Lalika kuti Yesu anati,",
+        "Idzani nonse kwa Inetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pitanitu (inde) konse konseko,",
+        "Mukabwere ndi (anthu) osochera;",
+        "M’khola lake la (Yesu) Mpulumutsi.",
+        "Nafera’Ye anthu (E) ochimwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kufunatu ndi kutsogolera,",
+        "Anthu ofoka’wo kwa Yesu;",
+        "Kutsogolera njira yabwino,",
+        "Yonka ku moyotu wosatha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pitanitu (inde) konse konseko,",
+        "Mukabwere ndi (anthu) osochera;",
+        "M’khola lake la (Yesu) Mpulumutsi.",
+        "Nafera’Ye anthu (E) ochimwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tidzitero ponka kulalika,",
+        "Kutsata Yesu tsiku n’tsiku;",
+        "Ndi kuthangata ofoka onse,",
+        "Kuwatsogolera kwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pitanitu (inde) konse konseko,",
+        "Mukabwere ndi (anthu) osochera;",
+        "M’khola lake la (Yesu) Mpulumutsi.",
+        "Nafera’Ye anthu (E) ochimwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,35 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Ke Tsamaea Le Molimo.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntlohele ke tsamaee le Uena, Molimo joale ka Enoke;",
+        "U nts’oare ka letsoho la Hau, U bue ka bonolo le ’na.",
+        "Leha ke sa bone tsela, Jesu U tsamaee le ’na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ke tsamaea ke le mong, Sefefo se halefile;",
+        "Fifi le nts’oara maotong, Lira li ntaletse haufi;",
+        "U khutsisitse leoatle Morena tsamaea le ’na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ke phomola ho Uena, Tsa lefats’e ke lefeela;",
+        "Ke nka leeto ka sebete, Ke tla phahamisa ’fapano",
+        "Ke be ke bone Sione, ’Moloki A tsamaea le ’na."
+      ]
+    }
+  ],
+  "revision": 1
+}

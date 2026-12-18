@@ -1,0 +1,60 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Ponse Ponse Naye Yesu",
+  "title_english": "Anywhere With Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ponse ponse naye Yesu ndzapita,",
+        "Ponse ponse anditsogolera ’ne.",
+        "Pakapanda Iye sindikondwai,",
+        "Ponse ponse naye sindiopatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ponsepo, ponsepo, sindiopai,",
+        "Ponse ponse naye ndidzapitapo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ponse ponse Yesu ali ndi ine,",
+        "Nkana ena andisiye m’dzikoli.",
+        "Nkana njira yanga ili yoopsa,",
+        "Ponse ponse ndimyamika Yesuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ponsepo, ponsepo, sindiopai,",
+        "Ponse ponse naye ndidzapitapo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ponsepo ndi Yesu ndidzagonatu,",
+        "Mmene mdima undiphimba ineyo.",
+        "Ndziwa kuti ndidzauka tsikulo.",
+        "Ponsepo ndi Yesu ndiko kwathuko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ponsepo, ponsepo, sindiopai,",
+        "Ponse ponse naye ndidzapitapo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,66 @@
+{
+  "index": "077",
+  "number": 77,
+  "title": "Nda Yanda Ku Amba Kaambo",
+  "title_english": "I Love To The Story",
+  "hymnal_references": "CS 476 AH 95 CH 518 SDAH 457",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda yanda kwamba kambo Ka zi tali bonyi,",
+        "Jesu a colwe cakwe A luyando lwakwe",
+        "Nda yanda kwamba kambo, Mbwe ndi zyi kasimpe",
+        "Ka la ndi komanisya Kuli zintu zyonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda yanda kwamba kambo,",
+        "Ka la ba colwe cangu,",
+        "Kwamba kambo ka kale",
+        "Ka luyando lwakwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nda yanda kwamba kambo, Ka la inda konse",
+        "Nko tu yanda ku yeya Mu kulota kwesu;",
+        "Nda yanda kwamba kambo, Aka ka ndi vuna",
+        "Nce ndi &#212;mba kambo kaka Kuli iwe lino."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda yanda kwamba kambo,",
+        "Ka la ba colwe cangu,",
+        "Kwamba kambo ka kale",
+        "Ka luyando lwakwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda yanda kwamba kambo Kainu, kukamba",
+        "Lyonse ni nda kanana, ka inda ku bota;",
+        "Nda yanda kwamba kambo, Bamwi ba tana mvwa,",
+        "Kambo ka kufutuka MwiBuku lya Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda yanda kwamba kambo,",
+        "Ka la ba colwe cangu,",
+        "Kwamba kambo ka kale",
+        "Ka luyando lwakwe"
+      ]
+    }
+  ]
+}

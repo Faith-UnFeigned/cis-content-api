@@ -1,0 +1,66 @@
+{
+  "index": "134",
+  "number": 134,
+  "title": "Lerato Le Makatšago La Jeso",
+  "title_english": "Wonderful Love Of Jesus",
+  "hymnal_references": "AH 123 CH 650",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "‘Felong la godimo",
+        "Ke tumiše ka ntšu la ka",
+        "Ke mang ya ka opelago tumišo",
+        "'Ratong la Jeso?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rato lekhwi le makatsang",
+        "Ke rato la ga Jeso",
+        "Rato lekhwi le makatsang",
+        "Ke rato la ga Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke thabo mo mosegareng",
+        "Ke khutšo le mo leswiswing",
+        "Ke phodišo le tiišetšo",
+        "Lona lerato la ga Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rato lekhwi le makatsang",
+        "Ke rato la ga Jeso",
+        "Rato lekhwi le makatsang",
+        "Ke rato la ga Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tshwarelo, tshepo go nna",
+        "Ke thušo ya ka ge ke ewa",
+        "Bophelong le lehung",
+        "Tšohle ke rato la ga Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rato lekhwi le makatsang",
+        "Ke rato la ga Jeso",
+        "Rato lekhwi le makatsang",
+        "Ke rato la ga Jeso"
+      ]
+    }
+  ]
+}

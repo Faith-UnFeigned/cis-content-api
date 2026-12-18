@@ -1,0 +1,44 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Every Star Shall Sing A Carol",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Every star shall sing a carol;",
+        "Every creature, high or low,",
+        "Come and praise the King of heaven",
+        "By whatever name you know.",
+        "God above, Man below,",
+        "Holy is the name I know."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "When the King of all creation",
+        "Had a cradle on the earth,",
+        "Holy was the human body,",
+        "Holy was the human birth.",
+        "God above, Man below,",
+        "Holy is the name I know."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Every star and every planet,",
+        "Every creature, high or low,",
+        "Come and praise the King of heaven",
+        "By whatever name you know.",
+        "God above, Man below,",
+        "Holy is the name I know."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,87 @@
+{
+  "index": "177",
+  "number": 177,
+  "title": "M'charu Chambula Chisi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M'charu chambula chisi muli msumba mula;",
+        "Ncharu ntha nchakumala kulije usiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wamkufyura masozi,",
+        "(wamkufyura masozi);",
+        "KuLijeso na nyifwa,",
+        "(kuLije nthenda, nyifwa),",
+        "Myaka ntha wakupenda,",
+        "(myaka ntha wakupenda kura);",
+        "KuLje usiku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vipata ndi vya ngale mumusumba uwo;",
+        "Miseu nja golide, kulije usiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wamkufyura masozi,",
+        "(wamkufyura masozi);",
+        "KuLijeso na nyifwa,",
+        "(kuLije nthenda, nyifwa),",
+        "Myaka ntha wakupenda,",
+        "(myaka ntha wakupenda kura);",
+        "KuLje usiku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vipata ntha wamjala mumusumba uwo;",
+        "Kuli mronga wa moyo kulije usiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wamkufyura masozi,",
+        "(wamkufyura masozi);",
+        "KuLijeso na nyifwa,",
+        "(kuLije nthenda, nyifwa),",
+        "Myaka ntha wakupenda,",
+        "(myaka ntha wakupenda kura);",
+        "KuLje usiku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zuwa lilije nchito mumusumba uwo;",
+        "Ungweru ndi mwenecho kulije usiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wamkufyura masozi,",
+        "(wamkufyura masozi);",
+        "KuLijeso na nyifwa,",
+        "(kuLije nthenda, nyifwa),",
+        "Myaka ntha wakupenda,",
+        "(myaka ntha wakupenda kura);",
+        "KuLje usiku."
+      ]
+    }
+  ]
+}

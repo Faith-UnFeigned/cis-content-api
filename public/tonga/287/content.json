@@ -1,0 +1,40 @@
+{
+  "index": "287",
+  "number": 287,
+  "title": "Muciindi Camasunko",
+  "title_english": "In The Hour Of Trail",
+  "hymnal_references": "CS 709 AH 277 CH 327 SDAH 491",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mumasunko angu Tata ndiyumye,",
+        "Kuti ntasoweki akukusiya,",
+        "Na ndatempauka kondijata luboko,",
+        "Ndapaila Taata utandisiyi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zya munyika zibi Ziya Kumana,",
+        "Buvubi bwanyika bujaya moyo,",
+        "Muluse ndiimike Taata ndi Mwana wako,",
+        "Bubi bwangu gusya akuyandisya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndipe luse lwako gusya kupenga;",
+        "Mukuciswa kwangu nendi munyika,",
+        "Janza lyako liyumu linditole kwako,",
+        "Ndibe Mwana wako ndisolole.",
+        "Ameni."
+      ]
+    }
+  ]
+}

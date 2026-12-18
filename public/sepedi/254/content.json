@@ -1,0 +1,42 @@
+{
+  "index": "254",
+  "number": 254,
+  "title": "Tumišang Leina La Jehofa",
+  "title_english": "Praise Ye Jehova's Name",
+  "hymnal_references": "CS 260",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tumišang Jehofa",
+        "Mo reteng makgotleng",
+        "Mo hlompheng godimong godimo",
+        "Tumišang lerato",
+        "Kgaugelo ya 'Gwe",
+        "E ka ka maatla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bjale phalafala e tumiše phenyo",
+        "Tumišong ya 'we go Ile harepa",
+        "Tšeo di dumago gabotse",
+        "Tumišang kopelong 'ina la 'Gwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge le mo reta tumišong",
+        "Tumišang ka hlale",
+        "Tše botse! O nea bophelo",
+        "Meoya yohle e tumiše Yena",
+        "Tumišang Jehofa"
+      ]
+    }
+  ]
+}

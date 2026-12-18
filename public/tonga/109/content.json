@@ -1,0 +1,54 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Tweelekwa Twaceya",
+  "title_english": "Weighed And Wanting",
+  "hymnal_references": "CS 49",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami uya ku tweeleka, A Muluwo mupati,",
+        "Hena tuya ku syomeka, Na tuya kusoweka?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tweelekwa &#212;celesyo ca kwe, Tonse twalela,",
+        "Twaelekwa a Mulawo, Tonse twalela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sena tuya kumvwa majwi, &#210;mutwanga O syomeka,&#211;",
+        "Antela majwi a yoosya, &#210;Omubisyi wa lela.&#211;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tweelekwa &#212;celesyo ca kwe, Tonse twalela,",
+        "Twaelekwa a Mulawo, Tonse twalela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sena twa teelela Muya? No twalomba luzyalo;",
+        "Na twamuka kuteelela, Limwi tuka zimine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tweelekwa &#212;celesyo ca kwe, Tonse twalela,",
+        "Twaelekwa a Mulawo, Tonse twalela."
+      ]
+    }
+  ]
+}

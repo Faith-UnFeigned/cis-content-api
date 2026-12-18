@@ -1,0 +1,60 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Njebo Mulumbe Wa Yesu",
+  "title_english": "Tell Me The Story Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Njeba mulumbe wa Yesu, Ulembe pa mutima:",
+        "Njeba mulumbe usuma. Ndeutemwisha kumfwa",
+        "Njeba ifyo baimbile, ilyo Yesu afyelwe,",
+        "Ululumbi kuli Lesa, No mutende ku bantu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njeba mulumbe wa Yesu, Ulembe pa mutima;",
+        "Njeba mulumbe usuma, Ndeutemwisha kumfwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Talile mu ciswebebe, Njeba fya nshita ilya;",
+        "Atunkwa ku bubi bwesu, lelo alianshishe:",
+        "Njeba conse acitile, Njeba bulanda bwakwe,",
+        "Asalwilwe, acushiwe; Ushakwete ing'anda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njeba mulumbe wa Yesu, Ulembe pa mutima;",
+        "Njeba mulumbe usuma, Ndeutemwisha kumfwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Njeba ine fya lupanda, Apo Yesu' aculile;",
+        "Njeba munshinshi alele, Nefyo atutubwike;",
+        "Umulumbe wa kutemwa, Ndemona nomba bwino,",
+        "Webe kuli ine nomba, Kutemwa kwandubwile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njeba mulumbe wa Yesu, Ulembe pa mutima;",
+        "Njeba mulumbe usuma, Ndeutemwisha kumfwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

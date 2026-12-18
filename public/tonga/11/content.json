@@ -1,0 +1,54 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ndi La Ku Ku Cilila",
+  "title_english": "I Will Follow Thee",
+  "hymnal_references": "CS 409 AH 282 CH 266 SDAH 623",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi la ku cilila Jesu Konse na kuba buti;",
+        "Nko ya ndi la ku cilila, Mwami ndiku cilile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi la ku cilila Jesu, Wa ka ndi fwida ime;",
+        "Kuti bonse ba ku siya, Ndi la ku ku cilila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuti &#212;nzila I la mamvwa, Ne I siya bunene,",
+        "Wa enda kumbele kwangu, Ndi la ku ku cilila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi la ku cilila Jesu, Wa ka ndi fwida ime;",
+        "Kuti bonse ba ku siya, Ndi la ku ku cilila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ne ndi penga cinicini Ne ndi sunkwa bunene,",
+        "Nda yeya wa ka pengesya, Nda seka ku cilila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi la ku cilila Jesu, Wa ka ndi fwida ime;",
+        "Kuti bonse ba ku siya, Ndi la ku ku cilila."
+      ]
+    }
+  ]
+}

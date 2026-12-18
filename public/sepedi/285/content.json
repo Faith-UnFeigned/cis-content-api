@@ -1,0 +1,66 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Felo Le Gona La Goikhutša",
+  "title_english": "There Is A Place Of Quiet Rest",
+  "hymnal_references": "CH 681",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Felo le ntshe la goikhutša",
+        "Go yena Modimo",
+        "Moo sebe se sa tshwenyego",
+        "Go yena Modimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Morekolodi",
+        "E 'a tswang go Tate",
+        "Re sware re letile",
+        "Kgauswi le Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Felo le ntshe la khomotšo",
+        "Kgauswi le Modimo",
+        "Moo re kopanang le Jeso",
+        "Kgausi le Modimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Morekolodi",
+        "E 'a tswang go Tate",
+        "Re sware re letile",
+        "Kgauswi le Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Felo le ntshe tokologong",
+        "Kgauswi le Modimo",
+        "Felo la thabo le khutšo",
+        "Go Yena Modimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Morekolodi",
+        "E 'a tswang go Tate",
+        "Re sware re letile",
+        "Kgauswi le Modimo"
+      ]
+    }
+  ]
+}

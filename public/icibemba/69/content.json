@@ -1,0 +1,59 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Amenshi Ya Mweo Yaliko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amenshi ya mweo yaliko, Mukafukauka;",
+        "Kwena Yesu aletulinda, Ukutuposhako"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amenshi ya mweo yaliko,",
+        "Menshi ya mweo yaliko;",
+        "Menshi ya mweo yaliko.",
+        "Muli kafukauka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ilintu twanaka no lwendo, Catuwamina 'fwe;",
+        "Ukutusha kuli amenshi, Yantu yakesuka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amenshi ya mweo yaliko,",
+        "Menshi ya mweo yaliko;",
+        "Menshi ya mweo yaliko.",
+        "Muli kafukauka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Isa kuli Kristu e Menshi, Akakukosesha;",
+        "Isa sonda Yesu musuma, Cilaka cikapwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amenshi ya mweo yaliko,",
+        "Menshi ya mweo yaliko;",
+        "Menshi ya mweo yaliko.",
+        "Muli kafukauka."
+      ]
+    }
+  ],
+  "revision": 1
+}

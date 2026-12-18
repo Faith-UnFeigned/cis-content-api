@@ -1,0 +1,85 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Ndine Wanuyo",
+  "title_english": "I Am Thine, O Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndine wanuyo, ndamva mauwo,",
+        "A chikondi chanucho;",
+        "Mundikoketu mfupi ndinuyo,",
+        "Mwa chikhulupirocho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mndisendeze (mfupi), mfupi mbuyanga,",
+        "Ndi pa mtanda wanuwo;",
+        "Mndisendeze mfupi, Mbuye wanga ’Nu,",
+        "Ndi pa mwazi wanuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M’ntchito yanu mndipatulire ’ne,",
+        "Mwa chisomo chanucho;",
+        "Moyo wangawo uyang’ane ’Nu,",
+        "Ndichitetu zanuzo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mndisendeze (mfupi), mfupi mbuyanga,",
+        "Ndi pa mtanda wanuwo;",
+        "Mndisendeze mfupi, Mbuye wanga ’Nu,",
+        "Ndi pa mwazi wanuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndikondwera ’ne pakupitatu,",
+        "Kugwadira Mbuyeyo;",
+        "Pakunenatu naye mserimo,",
+        "Monga bwenzi langalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mndisendeze (mfupi), mfupi mbuyanga,",
+        "Ndi pa mtanda wanuwo;",
+        "Mndisendeze mfupi, Mbuye wanga ’Nu,",
+        "Ndi pa mwazi wanuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sindidziwatu za chikondicho,",
+        "Mpaka n’dzanke tsidyalo;",
+        "Sindifikira za chimwemwecho,",
+        "Mpaka n’dzanke kwanuko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mndisendeze (mfupi), mfupi mbuyanga,",
+        "Ndi pa mtanda wanuwo;",
+        "Mndisendeze mfupi, Mbuye wanga ’Nu,",
+        "Ndi pa mwazi wanuwo."
+      ]
+    }
+  ],
+  "revision": 1
+}

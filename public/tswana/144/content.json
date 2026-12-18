@@ -1,0 +1,68 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Ke Mo Tseleng Ya Godimo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Mo Tseleng Ya Godimo, Ka Metlha Ke Ya Tlhatloga;",
+        "Ke rapela ke ya gone, \"Morena ntlhoma godimo.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena ntsholetsa ke eme, Ka tumelo legodimong,",
+        "Godimo go gaisa fano, Morena ntlhoma godimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga Ke Na Keletso Go Nna Ngongoregong Le Poifong,",
+        "Lefa bangwe ba go rata, Ke rapelela godimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena ntsholetsa ke eme, Ka tumelo legodimong,",
+        "Godimo go gaisa fano, Morena ntlhoma godimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke Senka Go Nna ’Godimong, Lefa Satane A Mphula;",
+        "Ka tumelo ke utlwile, Kopelo ya baitshepi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena ntsholetsa ke eme, Ka tumelo legodimong,",
+        "Godimo go gaisa fano, Morena ntlhoma godimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke Senka Go Ya ’Godimong, Ke Bone Teng Kgalalelo;",
+        "Ke rapelela ’godimo, Morena nkisa ’godimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena ntsholetsa ke eme, Ka tumelo legodimong,",
+        "Godimo go gaisa fano, Morena ntlhoma godimo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Go Opela Ka Dipuo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go Opela Ka Dipuo: Go Sego Leina Ja Jeso:",
+        "Kgalalelo ya Modimo, Go sego leina ja Jeso:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ga sego leina, Go sego leina, Go sego leina ja Jeso.",
+        "Ga sego leina, Go sego leina, Go sego leina ja Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jeso Yo O Re Gomotsang, Go Sego Leina Ja Jeso:",
+        "Ke pina go moleofi, Go sego leina ja Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ga sego leina, Go sego leina, Go sego leina ja Jeso.",
+        "Ga sego leina, Go sego leina, Go sego leina ja Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Thuba Thata Ya Sebe, Go Sego Leina Ja Jeso:",
+        "Re tlhapa mading a Gagwe, Go sego leina ja Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ga sego leina, Go sego leina, Go sego leina ja Jeso.",
+        "Ga sego leina, Go sego leina, Go sego leina ja Jeso."
+      ]
+    }
+  ],
+  "revision": 1
+}

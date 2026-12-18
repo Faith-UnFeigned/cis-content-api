@@ -1,0 +1,56 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Tugwaka Iguru Ria Ruaro (NZK 72)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tũgwaka igũrũ rĩa rũaro, Nĩ Jesũ Rũaro rũa tene;",
+        "Nĩtũũmagĩrĩriei ithũũngũthia, kĩhuuhũkanio gĩoka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tũgwaka igũrũ (Tũgwaka igũrũ rĩa Rũaro)",
+        "Tũgwaka igũrũ (Tũgwaka igũrũ rĩa Rũaro)",
+        "Tũgwaka igũrũ rĩa Rũaro, igũrũ rĩake Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Angĩ maakaga tĩĩri-inĩ, tĩĩri wa gũũkũ thĩ ĩno;",
+        "Nao angĩ mũngũtũko-inĩ, wa ikeno cia mehia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tũgwaka igũrũ (Tũgwaka igũrũ rĩa Rũaro)",
+        "Tũgwaka igũrũ (Tũgwaka igũrũ rĩa Rũaro)",
+        "Tũgwaka igũrũ rĩa Rũaro, igũrũ rĩake Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wee nawe aka hau Rũaro-inĩ; Gĩtina kĩrũmu kĩa ma,",
+        "Mwĩhoko waku nĩũgũtũũra, Mwĩhoko wa ũhonokio."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tũgwaka igũrũ (Tũgwaka igũrũ rĩa Rũaro)",
+        "Tũgwaka igũrũ (Tũgwaka igũrũ rĩa Rũaro)",
+        "Tũgwaka igũrũ rĩa Rũaro, igũrũ rĩake Jesũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

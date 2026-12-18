@@ -1,0 +1,50 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Nter' Okobua Kwa Nyasae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nter' okobua kwa Nyasae,",
+        "Gwatong' ebitunwa,",
+        "Kwaara chinyancha chionsi,",
+        "kwaagacha Igoro;",
+        "Bong'aini bwaye bwachika,",
+        "Risase kobara;",
+        "Motienyi, ching'enang'eni,",
+        "nkoigwera bire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nter' obuya bw'Omonene,",
+        "Bwaret' endagera;",
+        "'Kabitonga nering'ana,",
+        "kabikor' ebiya,",
+        "'Monen' a'makumia ao,",
+        "Aichir' ense yonsi!",
+        "Nonya nas'ense ngotacha,",
+        "N'erioba igoro!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Mote tori ense aa,",
+        "otagokobaka;",
+        "'Mare aichora n'omwaga,",
+        "Gokwayachikire;",
+        "Bionsi bire moyo",
+        "obo nay'okobirenda;",
+        "Ense teri torebise,",
+        "Nyasae otarore."
+      ]
+    }
+  ],
+  "revision": 2
+}

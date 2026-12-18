@@ -1,0 +1,44 @@
+{
+  "index": "351",
+  "number": 351,
+  "title": "Yo tengo gozo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yo tengo gozo, gozo, en mi",
+        "corazón;",
+        "en mi corazón, en mi corazón;",
+        "yo tengo gozo, gozo, en mi",
+        "corazón.",
+        "¡Gloria sea a nuestro Dios!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yo tengo gozo, paz y alegría en mi",
+        "corazón;",
+        "en mi corazón, en mi corazón;",
+        "yo tengo gozo, paz y alegría en mi",
+        "corazón.",
+        "¡Gloria sea a nuestro Dios!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yo tengo a Cristo, a Cristo en mi",
+        "corazón;",
+        "en mi corazón; en mi corazón;",
+        "yo tengo a Cristo, a Cristo en mi",
+        "corazón.",
+        "¡Gloria sea a nuestro Dios!"
+      ]
+    }
+  ],
+  "revision": 1
+}

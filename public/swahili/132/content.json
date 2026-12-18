@@ -1,0 +1,48 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Bwana ni Mchunga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bwana ni mchunga sitahitaji,",
+        "Majani mabichi malisho yangu.",
+        "Ananinywesha maji matulivu,",
+        "Atanirudisha nikipotea."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nipitapo bondeni mwa mauti,",
+        "U mlinzi wangu sitaogopa,",
+        "Fimbo yako yatosha kunilinda,",
+        "Ukinifariji sina hasara."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kati ya mateso meza waandaa,",
+        "Na kikombe changu kinafurika,",
+        "Umenipaka kichwani mafuta,",
+        "Nitaulizaje zaidi kwako?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wema na fadhili zinifuate,",
+        "Siku zangu zote hata milele,",
+        "Nami nitakaa nyumbani mwa Bwana,",
+        "Katika ufalme wa pendo lake."
+      ]
+    }
+  ],
+  "revision": 1
+}

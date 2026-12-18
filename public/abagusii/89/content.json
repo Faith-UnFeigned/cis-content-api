@@ -1,0 +1,65 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Gosimekr' Amarigo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gosimeker' amariga,",
+        "'Mbusur'as' 'obwanchani;",
+        "Takorosa na korara,",
+        "Nonyor' obuya bwaye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rigereria ense yonsi,",
+        "Rigesa ndire ang'e;",
+        "Ror' endagera yamire,",
+        "Rigesa ng'ang'e rire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngotw' ere korwa Igoro,",
+        "'Borabu bw'omobaso;",
+        "Emete yonsi nayame,",
+        "Ne chinguru chia Nyasae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rigereria ense yonsi,",
+        "Rigesa ndire ang'e;",
+        "Ror' endagera yamire,",
+        "Rigesa ng'ang'e rire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Toros' as'ogosimeka.",
+        "Tobaisa koiroka;",
+        "Nonyor' emechand' emenge,",
+        "Nogese n'omochengo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rigereria ense yonsi,",
+        "Rigesa ndire ang'e;",
+        "Ror' endagera yamire,",
+        "Rigesa ng'ang'e rire."
+      ]
+    }
+  ],
+  "revision": 2
+}

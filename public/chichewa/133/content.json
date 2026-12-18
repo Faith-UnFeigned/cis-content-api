@@ -1,0 +1,45 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Ndiyende Nanu Mulungu",
+  "title_english": "Walking With God",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiyende nanu Mlungu ’Nu,",
+        "Mongatu Enoke kalelo;",
+        "Mndigwire dzanja langalo,",
+        "Mulankhule ndi inenso;",
+        "Ngakhale sindionatu,",
+        "Ndiyende ndinu, Mbuyanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sin’funa kwenda ndekhatu,",
+        "Namondwe amaombabe;",
+        "Misampha inditchera ’ne,",
+        "Adani andizinganso;",
+        "Mutontholetse nyanjayo,",
+        "Ndiyende ndinu, Mbuyanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mukandigwira dzanjali,",
+        "Nditayatu za dzikoli;",
+        "Ndzayenda molimbikatu,",
+        "Ndzasenza mtanda wangawo;",
+        "Mpakatu ndzanke m’mwambamo,",
+        "Ndiyende ndinu, Mbuyanga."
+      ]
+    }
+  ],
+  "revision": 1
+}

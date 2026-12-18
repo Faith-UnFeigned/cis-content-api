@@ -1,0 +1,68 @@
+{
+  "index": "177",
+  "number": 177,
+  "title": "Akukho Busuku Khona",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwelozwe lokukhanya Kukho umzi omhle,",
+        "Awunakuz’ uguge, Akukho busuku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-Thixo wozisula Inyembez’ emehlweni,",
+        "Nay’ iminyaka khona Ayisoz’ iphele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngamasang’ e-perile, Apho kumzi omhle,",
+        "I-strato zi-golide, Akukho busuku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-Thixo wozisula Inyembez’ emehlweni,",
+        "Nay’ iminyaka khona Ayisoz’ iphele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "’Masango akavalwa, Apho kumzi omhle,",
+        "Kukho nomlambo wobom, Akukho busuku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-Thixo wozisula Inyembez’ emehlweni,",
+        "Nay’ iminyaka khona Ayisoz’ iphele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Langa alifuneki, Apho kumzi omhle;",
+        "Yi-Mvana ekukhanya, Akukho busuku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-Thixo wozisula Inyembez’ emehlweni,",
+        "Nay’ iminyaka khona Ayisoz’ iphele."
+      ]
+    }
+  ],
+  "revision": 1
+}

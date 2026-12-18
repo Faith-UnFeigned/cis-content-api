@@ -1,0 +1,64 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Yesu Muponisi Wanga",
+  "title_english": "O Jesus My Redeemer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Muponisi Wanga, Wena Ntsako Wanga;",
+        "Ndzi Yimbelela Wena, Swirilweni Swanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Muponisi Wanga Ndzi Tlangela Wena; Munghana A Ndzi Na Ye, Wo Fana Na Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Ku Tshemba Ka Mina, Minkarhi Hinkwayo;",
+        "Hi Nkarhi Wa Munyama, U Risimu Ranga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Muponisi Wanga Ndzi Tlangela Wena; Munghana A Ndzi Na Ye, Wo Fana Na Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Tshemba Eka Wena, Mufambisi Wanga;",
+        "Kunene Wa Rhandzeka, Ka Vanhu Hinkwavo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Muponisi Wanga Ndzi Tlangela Wena; Munghana A Ndzi Na Ye, Wo Fana Na Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U Risimu Ra Ntsako, Kwala Misaveni;",
+        "U Risimu Ra Ntsako, Henhla Etilweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Muponisi Wanga Ndzi Tlangela Wena; Munghana A Ndzi Na Ye, Wo Fana Na Wena."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ke Tlo Latela M'phološi",
+  "title_english": "I Will Follow Thee My Saviour",
+  "hymnal_references": "AH 282 CH 266",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke tlo latela M'phološi",
+        "gohle mo a nkisago",
+        "Mo a yang ke tlo latela",
+        "ee Morena ke ye ntshe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tlo latela M'phološi",
+        "yo'a ntshololetseng madi",
+        "Le ge bangwe ba go lathla",
+        "nna ke tlo go latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le ge tsela e le mmitlwa",
+        "Mme e sa bonagale",
+        "O e sepetse ka pele",
+        "Ka thabo ke latela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tlo latela M'phološi",
+        "yo'a ntshololetseng madi",
+        "Le ge bangwe ba go lathla",
+        "nna ke tlo go latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le gare ga matshwenyego",
+        "ke wela le ditekong",
+        "Le wen 'o kile wa lekwa",
+        "ka gona ke latela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tlo latela M'phološi",
+        "yo'a ntshololetseng madi",
+        "Le ge bangwe ba go lathla",
+        "nna ke tlo go latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O ntshepetša tlaisegong",
+        "Mmogo le boditaneng",
+        "Wena o kile wa hloka",
+        "ka gona ke latela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tlo latela M'phološi",
+        "yo'a ntshololetseng madi",
+        "Le ge bangwe ba go lathla",
+        "nna ke tlo go latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ge Jordane ka maphotho",
+        "e tonya le go tshosa",
+        "O e wetse pele ga ka",
+        "lenna ke tlo latela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tlo latela M'phološi",
+        "yo'a ntshololetseng madi",
+        "Le ge bangwe ba go lathla",
+        "nna ke tlo go latela"
+      ]
+    }
+  ]
+}

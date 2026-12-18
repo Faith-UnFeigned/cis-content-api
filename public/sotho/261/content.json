@@ -1,0 +1,53 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Edeneng Moo Botleng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khohlo e ntle ea Edene, Monate boikhutsong,",
+        "Lipelong tse hlomohileng, Utloang phoka la Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khohlo e ntle ea Edene, Lehaeng la bahloeki,",
+        "Hangata ha ke tsieloa, Ke lora phomolo ’a Hau."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pelong e u tsetselelang, Ho benya letsatsi,",
+        "La pina ea mangeloi, A binang hole koa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khohlo e ntle ea Edene, Lehaeng la bahloeki,",
+        "Hangata ha ke tsieloa, Ke lora phomolo ’a Hau."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hae le teng la ’Moloki, Hlopheng se hlatsoitsoeng,",
+        "Lefats’eng la khalalelo, khabola pina e ncha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khohlo e ntle ea Edene, Lehaeng la bahloeki,",
+        "Hangata ha ke tsieloa, Ke lora phomolo ’a Hau."
+      ]
+    }
+  ],
+  "revision": 1
+}

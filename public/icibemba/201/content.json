@@ -1,0 +1,49 @@
+{
+  "index": "201",
+  "number": 201,
+  "title": "Amfumishe Mo",
+  "title_english": "He Brought Me Out",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muti-ma wandi wabifya ku Mfumu;",
+        "Mpulu-mushi sha-ntwele mu cilindi;",
+        "Ali-mpuswishe ukufuma ku-mfwa,",
+        "Nali-lile ku Mfumu ku-mfumya mo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ambi-kile pepi nankwe pa libwe;",
+        "Naku-laika-la na Wene lyonse;",
+        "Teti-ngwile mu fibi 'lyo ndi nankwe,",
+        "Mulu-se lwakwe nkakwate cite-bo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ampe-le lwimbo lupya lwa-malumbo;",
+        "Naku-lamulu-mbanya i-ne lyonse;",
+        "Mulyu buseko mu muti-ma wandi,",
+        "Noku-lalumba Mupusushi wandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Naku-laimba 'fya luse kuli 'we;",
+        "Naku-lamwimbi-la bonse bamone;",
+        "Naku-laimba fya lupu-sukilo,",
+        "Bengi bomfwe shiwi bamusumine."
+      ]
+    }
+  ],
+  "revision": 1
+}

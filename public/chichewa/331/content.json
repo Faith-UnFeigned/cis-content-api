@@ -1,0 +1,84 @@
+{
+  "index": "331",
+  "number": 331,
+  "title": "Tamani Mlungu Mtimamo",
+  "title_english": "Praise The Lord, O My Soul",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tamani Mlungu mtimamo, Wakundifera pansipo,",
+        "Nafafaniza chimolo, Nanditengera dipole."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wandiombola inetu, Potaya mwazi wacewo",
+        "Timlemekeza Iyetu, Wotipilira dipole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinasocera kalelo, Ndamkana Iye Yesuyo",
+        "Koma ndiyimba leroli, Wandiombola inedi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wandiombola inetu, Potaya mwazi wacewo",
+        "Timlemekeza Iyetu, Wotipilira dipole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cikondwerero ciripo, Popenyetsetsa Yesuyo,",
+        "Pa mtanda pace pomwepo, Pakundifera inenso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wandiombola inetu, Potaya mwazi wacewo",
+        "Timlemekeza Iyetu, Wotipilira dipole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndiribe ntchito zangazo, Kukoma Mtima wangawo",
+        "Anandiyesa inetu, Wakulungama Yesuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wandiombola inetu, Potaya mwazi wacewo",
+        "Timlemekeza Iyetu, Wotipilira dipole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Tsono mubwere inunso, Mombolo wanu ndiyedi",
+        "Apulumutsa onsewo, Okhulupira Yesuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wandiombola inetu, Potaya mwazi wacewo",
+        "Timlemekeza Iyetu, Wotipilira dipole"
+      ]
+    }
+  ],
+  "revision": 1
+}

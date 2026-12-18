@@ -1,0 +1,40 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "Dzunisani Hosi N’we Matilo",
+  "title_english": "O Worship The King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzunisani Hosi N’we Matilo, Yimbani Ta Rirhandzu Ra Yona,",
+        "Hi Yena Xitlhangy Xa Hina Ntsena, U Tele Ku Kwetsima No Dzuniwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vulani Ta Matimba Ya Yena, La Mbaleke Ku Kwetsima Kakwe,",
+        "Vukari Byakwe Ngi I Xihuhuri, Ndlela Yakwe Yi Fana Na Bubutsa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku Hlayisa Ka Wena Ka Eneta, Ku Vonakala Ni Le Mpfhukeni, Etintshaveni Ni Le Magangeni,",
+        "Ku Kona Ni Le Mberheni Ya Mixo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lava Tsaneke Emisaveni,",
+        "Va Tshemba Ka Matimba Ya Wena, Tintswalo Taku A Ti Na Makumu, U Muvumbi Ni Muhlayisi Werhu."
+      ]
+    }
+  ]
+}

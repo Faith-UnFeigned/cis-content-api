@@ -1,0 +1,40 @@
+{
+  "index": "307",
+  "number": 307,
+  "title": "Munthu Wa Vitima",
+  "title_english": "Man Of Sorrow",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munthu wa vitima 'mwe Zina lake ndi Yesu,",
+        "Linyake ndi Mponoski Haleluya ndimwe Fumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakayuyulika 'mwe wakafwa pa mphinjika,",
+        "Ndiyo wakandithaska Haleluya ndimwe Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wakapayikika 'mwe nakumalizga mlimo,",
+        "Wakakwera kuchanya Haleluya ndimwe Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wamukwizaso ndiyo kwizakatola wake,",
+        "Tayamkwimba zisumu Haleluya ndimwe Yesu."
+      ]
+    }
+  ]
+}

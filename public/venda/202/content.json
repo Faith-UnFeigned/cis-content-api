@@ -1,0 +1,36 @@
+{
+  "index": "202",
+  "number": 202,
+  "title": "Yesu Mutshidzi Nndededze (Nkhwale)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Mutshidzi nkhwale kha vhutshilo ha khombo;",
+        "Magabelo na matombo zwi a ntshenusa.",
+        "Tshisumba-ndila tshi bva kha iwe, Yesu nkhwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sa mme a tshi fhumudza nwana,",
+        "U fhumudza lwanzhe;",
+        "Na magabelo a a U pfa u tshi ri: ’Tshete.’",
+        "Muvhuso u mangadzaho lwanzhe, Yesu nkhwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khunzikhunzini hu na mubvumo u ofhisaho:",
+        "U tsini na mulalo, Ndi di-tika nga Iwe,",
+        "Ndi pfe U tshi ri: ’U si ofhe ndi do u bvisa.’"
+      ]
+    }
+  ],
+  "revision": 1
+}

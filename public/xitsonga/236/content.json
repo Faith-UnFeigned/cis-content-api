@@ -1,0 +1,65 @@
+{
+  "index": "236",
+  "number": 236,
+  "title": "Masangwen Ya Ntsako",
+  "title_english": "His Loving Kindness",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Masangwen Ya Ntsako, Pfuka Moya Wanga Dzunisa Yesu,",
+        "U Fanele Ku Dzuniwa, U Na Rirhandzu Ngopfu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rirhandzu Ra Nsovo Na Malwandla, A Wu Ndzi Hakerisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Ndzi Kumile Vubihin,",
+        "U Ndzi Rhandzile Ndzi Ri Tano, U Ndzi Ponisile,",
+        "Hi Ro Rirhandzu Na Malwandla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rirhandzu Ra Nsovo Na Malwandla, A Wu Ndzi Hakerisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hambi Valala, Misava Na Ku Fa, Swi Nga Ndzi Kaneta,",
+        "U Hlayisa Moya Wanga, Hi Matimba Ya Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rirhandzu Ra Nsovo Na Malwandla, A Wu Ndzi Hakerisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Maxangwini Wa Ndzi Rhendzela, Ndzi Heleriwa Hi Moya,",
+        "U Kusuhi Na Ku Ndzi Ntshuxa, Hi Ku Lulama Kaku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rirhandzu Ra Nsovo Na Malwandla, A Wu Ndzi Hakerisi."
+      ]
+    }
+  ]
+}

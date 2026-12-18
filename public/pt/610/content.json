@@ -1,0 +1,36 @@
+{
+  "index": "610",
+  "number": 610,
+  "title": "Améns",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A. Amém"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "B. Amém"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "C. Amém, Amém, Amém"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "D. Amém, Amém, Amém"
+      ]
+    }
+  ],
+  "revision": 1
+}

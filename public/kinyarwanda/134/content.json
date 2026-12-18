@@ -1,0 +1,64 @@
+{
+  "index": "134",
+  "number": 134,
+  "title": "Icyampa Nkarangurura",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Icyampa nkarangurura,",
+        "Ngahimbaz'Umwami wanjye,",
+        "Ariko ni nde wabasha",
+        "kuririmb'ishimwe rya Yesu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Urukundo ruhebuje!",
+        "Urukundo rwa Yesu!",
+        "Urukundo ruhebuje!",
+        "Urukundo rwa Yesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Niwe munezero wanjye,",
+        "Ni naw'umpesh'amahoro.",
+        "Mu makuba no mu byago,",
+        "Yesu niw'umber'ihumure."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Urukundo ruhebuje!",
+        "Urukundo rwa Yesu!",
+        "Urukundo ruhebuje!",
+        "Urukundo rwa Yesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Niwe byiringiro byanjye,",
+        "Byo kuzahabw'ubugingo.",
+        "Mu mwijim'amber'umucyo,",
+        "Yesu niw'umber'ihumure."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Urukundo ruhebuje!",
+        "Urukundo rwa Yesu!",
+        "Urukundo ruhebuje!",
+        "Urukundo rwa Yesu!"
+      ]
+    }
+  ]
+}

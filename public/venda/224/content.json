@@ -1,0 +1,53 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "denzhe Kha li Duge",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshilidzi tsha khotsi-ashu, tshi penya nduni yawe,",
+        "rine ro laiwa uri ri vhonetshele vhanwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fungani madenzhe anu, Hu vhonetshelwe tshothe,",
+        "A e swiswini dindini, A wane-vho u tshidzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Swiswi lo diswa nga tshivhi, ho dala dzitshengelo,",
+        "Ndi kale ro lavhelesa, u vhona tshedza tshawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fungani madenzhe anu, Hu vhonetshelwe tshothe,",
+        "A e swiswini dindini, A wane-vho u tshidzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fungani luvhone lwanu, munwe are swiswini,",
+        "Lindela u vhone tshedza, na u swika hayani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fungani madenzhe anu, Hu vhonetshelwe tshothe,",
+        "A e swiswini dindini, A wane-vho u tshidzwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

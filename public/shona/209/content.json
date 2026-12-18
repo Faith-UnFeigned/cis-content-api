@@ -1,0 +1,48 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "O, Kufamba Na Mwari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kufamba pamwe naMwari",
+        "Kufamba kwek’denga",
+        "Murimwenje unopenya",
+        "M’nzira yekudenga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dzika njiva inoyera",
+        "M’tumwi wakanaka",
+        "Ndinochiwenga chitema",
+        "Cha’mubvisa k’neni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndakafara m’urunyararo",
+        "Ndichikutondera!",
+        "Ndasara ndisina chiro",
+        "Pasi harindipi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndibatsire kukurira",
+        "Zvinondifadzazvo",
+        "Ngandizvikurire ndinamate",
+        "Imwi chete"
+      ]
+    }
+  ],
+  "revision": 1
+}

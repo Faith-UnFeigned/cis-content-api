@@ -1,0 +1,65 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Far And Near.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Far and near the fields are teeming,",
+        "With the sheaves of ripened grain;",
+        "Far and near their gold is gleaming,",
+        "O’er the sunny slope and plain."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lord of harvest, send forth reapers!",
+        "Hear us, Lord, to thee we cry,",
+        "Send them now the sheaves to gather,",
+        "Ere the harvest time pass by."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Send them forth with morn’s first beaming,",
+        "Send them in the moon tide’s glare;",
+        "When the sun’s last rays are streaming,",
+        "Bid them gather ev’ry where."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lord of harvest, send forth reapers!",
+        "Hear us, Lord, to thee we cry,",
+        "Send them now the sheaves to gather,",
+        "Ere the harvest time pass by."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O thou whom thy Lord is sending,",
+        "Gather now the sheaves of gold;",
+        "Heav’nward then at evening wending,",
+        "Thou shalt come with joy untold."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lord of harvest, send forth reapers!",
+        "Hear us, Lord, to thee we cry,",
+        "Send them now the sheaves to gather,",
+        "Ere the harvest time pass by."
+      ]
+    }
+  ],
+  "revision": 1
+}

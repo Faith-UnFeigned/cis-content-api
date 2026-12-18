@@ -1,0 +1,36 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Andi Ende",
+  "title_english": "O Let Me Walk",
+  "hymnal_references": "CS 295 AH 284 CH 395 SDAH 554",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndenda &#212;ndiwe Leza wangu, Mbuli Enoki wakale;",
+        "Ndijate mujanza lyako, Ndiswanganye muli ndiwe,",
+        "Nokuba nsiboni nzila, O Jesu ndeende andiwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nsikonzyi kweenda endike, Myuwo ilaunga konse;",
+        "Masunko manji munzila, Basinkondo bal &#212;afwaafwi,",
+        "Ndiwe bukali bwa lwizi, O Mwami ndeende andiwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na ndajata muli ndiwe, Nsikatolwi azya nyika;",
+        "Acamba ndiyakuenda, Ndiya kubweza Ciingano,",
+        "Limwi Zioni nkabone, Muvuni ndeende audiwe."
+      ]
+    }
+  ]
+}

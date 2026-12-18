@@ -1,0 +1,98 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Yesu Wakuchema",
+  "title_english": "Jesus Is Calling",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu wakuchema iwe nadi,",
+        "mhanya uno, mhanya uno,",
+        "Watayikirachi m ball wane,",
+        "wazgeweramo m'thondo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakuchema, mhanya uno,",
+        "Yesu wakukuchema",
+        "me mhanya uno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakuchema mhanya uno,",
+        "wakuchema mhanya uno,",
+        "Yesu wakukuchema we sono,",
+        "kukuchema iwe sono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakuchema, mhanya uno,",
+        "Yesu wakukuchema",
+        "me mhanya uno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu wachema wakuvuka 'we",
+        "mhanya uno, mhanyauno,",
+        "Thula katundu wako pa lyo,",
+        "lyo ntha wakukane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakuchema, mhanya uno,",
+        "Yesu wakukuchema",
+        "me mhanya uno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu wakulindilira iwe",
+        "mhanya uno, mhanya uno,",
+        "Wize nazo zakwananga zako,",
+        "ungaziulikanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakuchema, mhanya uno,",
+        "Yesu wakukuchema",
+        "me mhanya uno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yesu Fumu wakuweyerera,",
+        "mhanya uno, mhanya uno,",
+        "Wachipulikano Wizamkondwa,",
+        "pakwiza Fumu Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakuchema, mhanya uno,",
+        "Yesu wakukuchema",
+        "me mhanya uno."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "Ngi Yeza Nkosi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi zwa izwi lAkho ‘Nkosi Li ngibiza",
+        "Ngize ngi hlamb’ egazini LoMsindisi wami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yeza, Nkosi Ngi yeza kuWe",
+        "Ma ngi gezwe ngi bemhle Egazini lAkho"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi swele amandla Wen’ u naw’ impela",
+        "Eyam’ insila I hlanzwe Ngize ngi bemhlophe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yeza, Nkosi Ngi yeza kuWe",
+        "Ma ngi gezwe ngi bemhle Egazini lAkho"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi bizwa nguJesu Ngothand’ olukhulu",
+        "Ngethembe ekuthuleni KuWe ezulwini"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yeza, Nkosi Ngi yeza kuWe",
+        "Ma ngi gezwe ngi bemhle Egazini lAkho"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dumo kuligazi! Hlonipha lomusa",
+        "Dumo kuY’ iNkos’ uKrestu! U ngamandla ethu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yeza, Nkosi Ngi yeza kuWe",
+        "Ma ngi gezwe ngi bemhle Egazini lAkho"
+      ]
+    }
+  ],
+  "revision": 1
+}

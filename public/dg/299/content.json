@@ -1,0 +1,38 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "À toi, mon Dieu, je me donne",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "À toi, mon Dieu, je me donne,",
+        "Je me donne tout entier !",
+        "Ton amour est ma couronne",
+        "Ta force est mon bouclier."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Je te donne mes journées",
+        "Mes succès ou mes revers.",
+        "Je te donne mes années",
+        "Mes printemps et mes hivers."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dans la joie ou la souffrance,",
+        "Je veux te suivre en tout lieu.",
+        "Toute ma vie à l'avance,",
+        "Je te l'apporte, ô mon Dieu."
+      ]
+    }
+  ],
+  "revision": 1
+}

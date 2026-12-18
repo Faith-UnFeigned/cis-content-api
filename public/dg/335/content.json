@@ -1,0 +1,44 @@
+{
+  "index": "335",
+  "number": 335,
+  "title": "Pour triompher...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pour triompher dans les combats,",
+        "Quelle est notre force ici-bas ?",
+        "Quelle est la divine lumière",
+        "Qui nous dirige et nous éclaire",
+        "Dans la nuit sombre de l'erreur ?",
+        "C'est la parole du Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Quelle est l'épée à deux tranchants,",
+        "Qui sonde l'âme du méchant",
+        "Qui met à jour bien des mobiles,",
+        "Dont l'aveu est si difficile,",
+        "Et qui pénètre au fond du cœur?",
+        "C'est la parole du Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Que ta parole habite en moi,",
+        "Éclaire et ranime ma foi,",
+        "Et que telle une source pure,",
+        "Elle m'abreuve et me rassure.",
+        "Je veux devenir un vainqueur,",
+        "Par ta parole, ô Seigneur !"
+      ]
+    }
+  ],
+  "revision": 1
+}

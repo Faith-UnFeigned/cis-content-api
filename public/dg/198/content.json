@@ -1,0 +1,48 @@
+{
+  "index": "198",
+  "number": 198,
+  "title": "Je viens, Seigneur, au soir",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Je viens, Seigneur, au soir d'une journée",
+        "Qu'en ton amour tu m'as encor donnée,",
+        "Je viens chercher le regard de ta face,",
+        "Ta paix, ta grâce."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "De tes bienfaits tu couronnes ma vie,",
+        "Et dans ce jour ma coupe en fut remplie;",
+        "J'adore, ô Dieu, ta bonté paternelle,",
+        "Ta main fidèle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mais trop souvent encore je t'offense",
+        "Prolonge, ô Dieu, ta longue patience.",
+        "Vois, ton enfant à tes pieds s'humilie :",
+        "Pardonne, oublie!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Et quand viendra pour moi la nuit dernière,",
+        "Quand finira ma terrestre carrière,",
+        "Que je m'endorme en paix, dans ta lumière.",
+        "Ô divin Père."
+      ]
+    }
+  ],
+  "revision": 1
+}

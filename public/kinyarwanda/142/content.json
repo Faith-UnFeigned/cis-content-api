@@ -1,0 +1,47 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Mbeg'Umuns'Urush'Indi Kwera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbeg'umuns'urush'indi kwera;",
+        "Niwo wa karindwi!",
+        "Ng'uratuma ndek'iby'isi,",
+        "Nkibwir'iby'ijuru!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbeg'uyu munsi wa karindwi,",
+        "Turuhukiramo,",
+        "Ng'uradutera kuramya Data,",
+        "Wo mw'ijuru!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni mutyo turamy'Uhoraho,",
+        "Watuzirikanye,",
+        "Agaherakw'akaduha,",
+        "Uyu munsi wera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Niw'utugobotor'ibyaha,",
+        "Bikaducikaho,",
+        "Kukw'atugirir'ubuntu,",
+        "Buvuye mw'ijuru."
+      ]
+    }
+  ]
+}

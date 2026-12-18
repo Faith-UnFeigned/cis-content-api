@@ -1,0 +1,50 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Mavokweni Ya Yesu",
+  "title_english": "Safe In The Arms Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mavokweni Ya Yesu, Ndzi Hlayisekile, Erirhandzwini Rakwe, Ndzi Ta Wisa Kona,",
+        "Yingisani Tintsumi, Risimu Ro Dzuna, Xikarhi Ka Vukosi, Lwandlen Ra Xivoni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mavokweni Ya Yesu, Ndzi Ta Hlayiseka, Erirhandzweni Rakwe, Ndzi Ta Wisa Kona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mabokweni Ya Yesu, Swo Kurha Ku Hava, Miringo Na Vudyoho, Swo Biha Ku Hava, Tingana, Vusiwana, Nkanankano, Lunya,",
+        "Mihloti Na Maxangu, Nchavo A Swi Kona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mavokweni Ya Yesu, Ndzi Ta Hlayiseka, Erirhandzweni Rakwe, Ndzi Ta Wisa Kona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu Khokholo Ranga, Muferi Wa Mina, Ndzi Ta Tshembhela Kona, Kaku Hi Masiku,",
+        "Vusiku Byi Ta Hundza, Ndzi Nge Lahli Ntshembho, Ku KOndza Ku Ta Tlhava, Mixo Wo Saseka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mavokweni Ya Yesu, Ndzi Ta Hlayiseka, Erirhandzweni Rakwe, Ndzi Ta Wisa Kona."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "index": "271",
+  "number": 271,
+  "title": "Nangu Fye Shakashika",
+  "title_english": "Though Your Sins Be As Scarlet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nangu fye sha-kashika shikabuta nge mpemba,",
+        "Nangu fye sha-kashika shikabuta nge mpemba",
+        "Nangu shaka., shiki-sha Shikabutisha;",
+        "Nangu fye sha-kashika, Nangu fye sha-kashika,",
+        "Shikabuta nge mpemba, Shikabuta nge mpemba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "lshiwi li-lekwita. Bwelela kuli Yesu,",
+        "Ishiwi li-lekwita, Bwelela kuli Yesu;",
+        "Alikwati sho lu-se no kute-mwisha:",
+        "Ishiwi li-lekwita, Ishiwi li-lekwita,",
+        "Bwelela kuli Lesa, Bwelela kuli Lesa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Kakwele-la-ububi. Takabwibukisheko,",
+        "'Kakwele-la-ububi, Takabwibukisheko;",
+        "Lolesheni .. kul i - 'ne, Asosa Lesa,",
+        "'Kakwele-la-ububi . kakwele-la-ububi;",
+        "Takabwi-bukisheko, Takabwi bukisheko"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,83 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Wena Kea Go Batla",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wena Kea Go Batla, Jeso Yo Bolokang;",
+        "Lentswe ke ja Gago, Je le gomotsang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Wena kea Go batla Ka dinako tsotlhe.",
+        "Ntshegofatsa Mmoloki, Ke tla go Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wena Kea Go Batla, Nna Gaufi Le Nna;",
+        "Thaelo kea di fenya, Fa O le gaufi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Wena kea Go batla Ka dinako tsotlhe.",
+        "Ntshegofatsa Mmoloki, Ke tla go Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wena Kea Go Batla, Thabong Le Botlhokung;",
+        "Tla jana mme O nne, Botshelo lefela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Wena kea Go batla Ka dinako tsotlhe.",
+        "Ntshegofatsa Mmoloki, Ke tla go Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wena Kea Go Batla, Nthute Thato Ya ’Go;",
+        "Diragatsa go nna Tsholofetso ya ’Go"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Wena kea Go batla Ka dinako tsotlhe.",
+        "Ntshegofatsa Mmoloki, Ke tla go Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Wena Kea Go Batla, Wena Yo Boitshepo;",
+        "Ao ntira wa Gago Morw’a Modimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Wena kea Go batla Ka dinako tsotlhe.",
+        "Ntshegofatsa Mmoloki, Ke tla go Wena."
+      ]
+    }
+  ],
+  "revision": 1
+}

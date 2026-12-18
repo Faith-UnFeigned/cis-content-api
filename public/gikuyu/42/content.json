@@ -1,0 +1,56 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Uhoro Wa Muoyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "ũhoro wa muoyo, Nĩ wa Mwathani Jesũ,",
+        "Ningĩ nĩ wa hinya ma, gũtũtoongoragia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na maũndũ mooru, mangĩtũkuhĩrĩria,",
+        "Jesũ nĩwe mũhoti, Wa gũtũhonokia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hĩndĩ ya magerio, Nĩwe mũtũteithia,",
+        "Tũngĩmũkaĩra ma, nĩegũtũhonokia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mũndũ ũmwĩhokete, ndangĩaga gũkena,",
+        "Tondũ ũtheri wake, arĩ naguo mwene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "ũtoonga wa thĩ ĩno, Ndũngĩtũnyamarũra,",
+        "No thaayũ wa Mwathani, ndũrĩ na mũhaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Matukũ maathira, Magũtũũra gũũkũ thĩ,",
+        "Tũgatũũra na Jesũ, tene ona tene."
+      ]
+    }
+  ],
+  "revision": 1
+}

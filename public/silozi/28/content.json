@@ -1,0 +1,32 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "Ehe, Ehe, Lizazi La Pumulo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ehe, ehe Sabata, Ye filwe mwa lifasi;",
+        "Taha mwa ngana ya ka, liseli la 'lihalimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lizazi la pumulo, a ku fite ka bunde;",
+        "U mulyani wa luna, mane ha lu kotoka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lizazi le li tuna, lizazi la tapelo;",
+        "Le li fa mutu ngana, ha ki matohonolo!"
+      ]
+    }
+  ],
+  "revision": 1
+}

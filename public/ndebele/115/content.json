@@ -1,0 +1,82 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "Inyanga Enkulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inyanga enkul’ iyeza Onesisa uJesu.U khulum’ indleb’ ivuswe, Imlalele uJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iphimbo elimnandi, Li sho kahle ulimi!",
+        "Yaze yamnand’ingoma, Jesu!, yebo, Jesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zonk’ izono zi xolelwe Zwan’ izwi lika Jesu.",
+        "Phezulu mawenyukele Thwel’ umqhele noJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iphimbo elimnandi, Li sho kahle ulimi!",
+        "Yaze yamnand’ingoma, Jesu!, yebo, Jesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Udumo kuYo Imvana Se ngi yamkhol’ uJesu,",
+        "Ngi thanda lona igama Igama lika Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iphimbo elimnandi, Li sho kahle ulimi!",
+        "Yaze yamnand’ingoma, Jesu!, yebo, Jesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Akukh’ onga xosh’ uvalo Ngaphandle kwAkh’ uJesu,",
+        "May’ u yadel’ umphefumlo U thembela kuJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iphimbo elimnandi, Li sho kahle ulimi!",
+        "Yaze yamnand’ingoma, Jesu!, yebo, Jesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nxase fika naw’ umqhele Umqhele wobukhosi,",
+        "Si yakuhlala ngakuYe Si xoxe ngosindiso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iphimbo elimnandi, Li sho kahle ulimi!",
+        "Yaze yamnand’ingoma, Jesu!, yebo, Jesu!"
+      ]
+    }
+  ],
+  "revision": 1
+}

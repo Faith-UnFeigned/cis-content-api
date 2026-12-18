@@ -1,0 +1,56 @@
+{
+  "index": "297",
+  "number": 297,
+  "title": "Zvakaroverwa Pamuchinjiko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwava noumwe wakafa panzwimbo yangu, Kuti mweya sowang’ upone",
+        "Wabvuma kufamba m’nzira yemuchinjiko, Kuti asunungure ini"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvakaroverwa’po, Pam’chinjiko wake",
+        "O zvizhinji sey’ atakura!, Nekurwadzwa kose;",
+        "Jesu atakura, zvese zvitema zvangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anemutsa, rudo, nenyasha kuneni, Anochenesa mwoyo wangu",
+        "Handichina kuraswa, ngasununguka, Zvaroverwa pam’chinjiko"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvakaroverwa’po, Pam’chinjiko wake",
+        "O zvizhinji sey’ atakura!, Nekurwadzwa kose;",
+        "Jesu atakura, zvese zvitema zvangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndichabatirira kuna muponesi, Ndichafara ndiri murwendo",
+        "Ndine rwiyo momwoyo nepamuromo, Zvitema zvangu zvazobviswa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvakaroverwa’po, Pam’chinjiko wake",
+        "O zvizhinji sey’ atakura!, Nekurwadzwa kose;",
+        "Jesu atakura, zvese zvitema zvangu"
+      ]
+    }
+  ],
+  "revision": 1
+}

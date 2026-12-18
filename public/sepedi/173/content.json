@@ -1,0 +1,64 @@
+{
+  "index": "173",
+  "number": 173,
+  "title": "A Tumelo",
+  "title_english": "O For A Faith",
+  "hymnal_references": "CH 245",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A tumelo e sa felego",
+        "Le bontšhing bja dira",
+        "E sa senywego ke",
+        "Bodidi le bohloki",
+        "Bodidi le bohloki"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yeo e sa ngongoregelego",
+        "thupa ya golokišwa",
+        "Mme nakong ya bohloko",
+        "E tshepe Modimo",
+        "O tshepe Modimo fela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tumelo yeo e phadimago",
+        "Ge diteko di etla",
+        "Mme mo kotsing ga go na",
+        "Poifo, Ga go pelaelo",
+        "Ga go pelaelo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ditšhikinyego tša lefase",
+        "Gadi e šikinye",
+        "Ga e fenywe ke bobe",
+        "Le boradia bja bjona",
+        "Le boradia bja bjona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Morena mphe tumelo ye",
+        "Le ge nka tlelwa ke eng",
+        "Gona mo ke tlo kwa",
+        "Bose bja kwa gae",
+        "Bose bja kwa gae"
+      ]
+    }
+  ]
+}

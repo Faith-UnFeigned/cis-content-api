@@ -1,0 +1,71 @@
+{
+  "index": "288",
+  "number": 288,
+  "title": "'Bwanchani Bwatogokia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bwanchani bwatogokia,",
+        "'Toroseri' enchera;",
+        "Botoinyoria kob'abaya,",
+        "'S'abande botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyasae, Ere n'obwanchani,",
+        "Naintwe, Nabaye tore;",
+        "Bwanchani bwatogokia,",
+        "'Toroseri'enchera;",
+        "Botoinyoria kob'abaya",
+        "'S'abande botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ens' ey'omoichano,",
+        "'Borwair' amakweri;",
+        "'S'obwanchani natoteme,",
+        "Gokonya chinkoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyasae, Ere n'obwanchani,",
+        "Naintwe, Nabaye tore;",
+        "Bwanchani bwatogokia,",
+        "'Toroseri'enchera;",
+        "Botoinyoria kob'abaya",
+        "'S'abande botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amatuk'akoera,",
+        "Tokoirwa igoro;",
+        "Natoter'agwo botambe,",
+        "'Bwanchani bwa Yeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyasae, Ere n'obwanchani,",
+        "Naintwe, Nabaye tore;",
+        "Bwanchani bwatogokia,",
+        "'Toroseri'enchera;",
+        "Botoinyoria kob'abaya",
+        "'S'abande botambe."
+      ]
+    }
+  ],
+  "revision": 2
+}

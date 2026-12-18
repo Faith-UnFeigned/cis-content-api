@@ -1,0 +1,70 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Har'Izina Rihebuje",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Har'izina rihebuje,",
+        "Rirut'ayandi yose nzi;",
+        "Ni ry'Imana yaturemye",
+        "yis'Umwana way'ikunda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ryo zina ryera (izina);",
+        "Ni ryo zina ryera (ryera de)!",
+        "Ryakomotse ku Mana, Riza mw'isi,",
+        "Maze riririmbwa (izina)",
+        "n'abamarayika (ryera de).",
+        "Iryo zina n'irya Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Niryo rimpesh'umugisha;",
+        "Nkunda kuryogez'iteka.",
+        "Simpwema kuriririmba,",
+        "Mvug'ukuntu rihebuje."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ryo zina ryera (izina);",
+        "Ni ryo zina ryera (ryera de)!",
+        "Ryakomotse ku Mana, Riza mw'isi,",
+        "Maze riririmbwa (izina)",
+        "n'abamarayika (ryera de).",
+        "Iryo zina n'irya Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Icyampa nkaririmbana",
+        "n'abamarayika bera,",
+        "Nkajya nsingiza rya zina",
+        "rihebuj'ayandi yose!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ryo zina ryera (izina);",
+        "Ni ryo zina ryera (ryera de)!",
+        "Ryakomotse ku Mana, Riza mw'isi,",
+        "Maze riririmbwa (izina)",
+        "n'abamarayika (ryera de).",
+        "Iryo zina n'irya Yesu."
+      ]
+    }
+  ]
+}

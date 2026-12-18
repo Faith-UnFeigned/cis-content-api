@@ -1,0 +1,84 @@
+{
+  "index": "373",
+  "number": 373,
+  "title": "Mi Redentor es Cristo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mi Redentor es Cristo,",
+        "mi gozo y mi canción;",
+        "me salva, y me consuela",
+        "en horas de aflicción."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, Salvador bendito,",
+        "mi canto elevo a ti;",
+        "cual tú no tengo amigo",
+        "que me ame tanto aquí!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En todos mis afanes",
+        "alivio y luz me das;",
+        "aunque ande en negras sombras",
+        "no dudaré jamás."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, Salvador bendito,",
+        "mi canto elevo a ti;",
+        "cual tú no tengo amigo",
+        "que me ame tanto aquí!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesús, en ti confío,",
+        "amigo y guía fiel;",
+        "te quiero más que al mundo",
+        "y cuanto se halla en él."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, Salvador bendito,",
+        "mi canto elevo a ti;",
+        "cual tú no tengo amigo",
+        "que me ame tanto aquí!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Serás de mi alma el gozo",
+        "aquí donde hay maldad;",
+        "también serás mi dicha",
+        "allá en la eternidad."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, Salvador bendito,",
+        "mi canto elevo a ti;",
+        "cual tú no tengo amigo",
+        "que me ame tanto aquí!"
+      ]
+    }
+  ],
+  "revision": 1
+}

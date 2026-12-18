@@ -1,0 +1,64 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Les cieux et la terre",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Les cieux et la terre",
+        "Célèbrent en choeur",
+        "La gloire du Père,",
+        "Du Dieu créateur.",
+        "Qu’il est redoutable",
+        "Dans sa majesté!",
+        "Qu’il est admirable",
+        "Dans sa charité!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "C’est lui qui nous donne",
+        "Le printemps joyeux,",
+        "Les fruits de l’automne,",
+        "L’été radieux.",
+        "Largesse infinie",
+        "Que rien ne tarit,",
+        "Sa main rassasie",
+        "Tout être qui vit."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "La vive lumière",
+        "Des cieux enflammés,",
+        "L’ombre et le mystère",
+        "Des bois embaumés,",
+        "Le flot qui murmure,",
+        "Le jour et la nuit,",
+        "Tout dans la nature",
+        "Nous parle de lui."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mais, ô Dieu suprême,",
+        "Plus que tous tes dons,",
+        "C’est ton amour même",
+        "Que nous adorons.",
+        "Ô source éternelle",
+        "De grâce et de paix,",
+        "Ton peuple fidèle",
+        "Te loue à jamais."
+      ]
+    }
+  ],
+  "revision": 1
+}

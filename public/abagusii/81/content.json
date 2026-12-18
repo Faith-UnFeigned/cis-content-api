@@ -1,0 +1,38 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Kor' Emeremo Mboire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kor' emeremo mboire, oyekore mambia;",
+        "Kora korime rire, As' ebisicha",
+        "Yekore kobogokia, Risase korire",
+        "Kora bwango naboire, Ker' otakore."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kor' emeremo mboire, Yekore mobaso",
+        "Kera ensa yekore, Bwang' otimoke",
+        "'Kero gi'ensakia nyora, Egent' okogacha",
+        "Kor' emeremo mboire, Ker' otakore."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kor' emeremo mboire, kora kobokoira;",
+        "Kamasas' akomesa, 'Tuko riaeta",
+        "Masase akorima, Atabare rinde",
+        "Ker' omosunt' ogocha, Ker' otakore."
+      ]
+    }
+  ],
+  "revision": 2
+}

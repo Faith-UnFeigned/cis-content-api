@@ -1,0 +1,48 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Heiland, Strek U Hande Helend",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Heiland, strek U hande helend",
+        "In die aanduur oor ons uit;",
+        "Eerdat soete sluimer strelend",
+        "Ons vermoeide oë sluit."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Waar U waak deur donker nagte,",
+        "Rus ons sag en komnmervry;",
+        "O, hoe soet is die gedagte",
+        "Dat geen nag ons van U skei!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Self wanneer verwoesting om ons",
+        "Wandel en die pyle val,",
+        "Vrees ons nie, want kyk, rondom ons",
+        "Staan die eng'lewagte pal."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "As die dood vannag ons woning",
+        "Skielik, onverwags betree,",
+        "Wek ons weer, o hemelkoning,",
+        "Met onsterflikheid beklee."
+      ]
+    }
+  ],
+  "revision": 1
+}

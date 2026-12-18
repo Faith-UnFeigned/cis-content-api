@@ -1,0 +1,37 @@
+{
+  "index": "325",
+  "number": 325,
+  "title": "Impanda Iravuze",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Impanda iravuze, Nimwumve, Nimwumve,",
+        "Ivugira mw'ijuru, Yesu araje,",
+        "Wow'uhunikira, Ngah'umva, Ngah'umva,",
+        "Kanguka, Ubyuke, Umwam'araje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ese ntimwumv'impanda, Nimwumve, Nimwumve,",
+        "Umugen'arayumva, Yes'ari hafi ,",
+        "N'ibyishimo byinshi, Nimwumve, Nimwumve,",
+        "Araririmb'ati: Yes'ari hafi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Impanda iravuze, Nimwumve, Nimwumve,",
+        "Nimubyuke bwakeye, Umukw'araje,",
+        "N'ibyishimo byinshi, Nimwumve, Nimwumve,",
+        "Ngaho itegure, Dore araje."
+      ]
+    }
+  ]
+}

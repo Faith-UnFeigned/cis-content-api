@@ -1,0 +1,57 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Tidzamangatu Pa Thanthwe",
+  "title_english": "Build On The Rock",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tidzamangatu pa thanthwelo, Pa thanthwe losatha Yesu,",
+        "Tidzaima nji wosagwanso, Pa nthawi ya namondwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzamangatu (tidzamangatu),",
+        "Mwa Mbuyathuyo (mwa Mbuyathuyo);",
+        "Timanga pa thanthwe lolimbalo, Pa Yesu Khristuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Alipo amanga pa mchenga, Pa chuma cha dziko lino;",
+        "Ndi ena amanga m’tchimolo, Zokoma za pa dziko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzamangatu (tidzamangatu),",
+        "Mwa Mbuyathuyo (mwa Mbuyathuyo);",
+        "Timanga pa thanthwe lolimbalo, Pa Yesu Khristuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mangani pa thanthwe Khristuyo, Maziko olimbalimba;",
+        "Ndichotu chiyembekezero Cha chip’ulumutso chathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzamangatu (tidzamangatu),",
+        "Mwa Mbuyathuyo (mwa Mbuyathuyo);",
+        "Timanga pa thanthwe lolimbalo, Pa Yesu Khristuyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

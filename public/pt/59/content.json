@@ -1,0 +1,38 @@
+{
+  "index": "059",
+  "number": 59,
+  "title": "'Stavas Lá?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Stavas lá, ao pregarem meu Jesus?",
+        "'Stavas lá, ao pregarem meu Jesus?",
+        "Oh! nisto pensando, quanto tremo, tremo, tremo!",
+        "'Stavas lá, ao pregarem meu Jesus?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Stavas lá, quando o Sol não quis brilhar?",
+        "'Stavas lá, quando o Sol não quis brilhar?",
+        "Oh! nisto pensando, quanto tremo, tremo, tremo!",
+        "'Stavas lá, quando o Sol não quis brilhar?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Stavas lá, quando Ele ressurgiu?",
+        "'Stavas lá, quando Ele ressurgiu?",
+        "Oh! nisto pensando, quanto tremo, tremo, tremo!",
+        "'Stavas lá, quando Ele ressurgiu?"
+      ]
+    }
+  ],
+  "revision": 1
+}

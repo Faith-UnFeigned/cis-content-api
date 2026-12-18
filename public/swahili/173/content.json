@@ -1,0 +1,59 @@
+{
+  "index": "173",
+  "number": 173,
+  "title": "Hatujui Saa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hatujui saa ya kuja kwa Bwana, lakini dalili zasema",
+        "karibu, Atakaporudi lakini kwa kweli, hatujui saa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Atakuja, kwa vile tukeshe,",
+        "Atakuja, Mwokozi aleluya,",
+        "Atakuja kwa fahari, ya baba yake,",
+        "Hatujui saa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pana nuru kwao wapendao haki, pana kweli katika chuo",
+        "cha Mungu, Unabii hufundisha kuja kwake, hatujui saa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Atakuja, kwa vile tukeshe,",
+        "Atakuja, Mwokozi aleluya,",
+        "Atakuja kwa fahari, ya baba yake,",
+        "Hatujui saa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tutakesha na tutaomba daima, tutafanya kazi mpaka",
+        "akija, Tutaimba na tutasoma ishara, hatujui saa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Atakuja, kwa vile tukeshe,",
+        "Atakuja, Mwokozi aleluya,",
+        "Atakuja kwa fahari, ya baba yake,",
+        "Hatujui saa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "306",
+  "number": 306,
+  "title": "Pakeuru, Un Nyithindo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pakeuru, un nyithindo duto,",
+        "En hera, En hera;",
+        "Pakeuru, un nyithindo duto,",
+        "En hera, En hera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hereuru un nyithindo duto,",
+        "En hera, En hera;",
+        "Hereuru, un nyithindo duto,",
+        "En hera, En hera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Luweuru, un nyithindo duto,",
+        "En hera, En hera;",
+        "Luweuru, un nyithindo duto,",
+        "En hera, En hera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Un nyithindo, ruak Yesu e chunyu,",
+        "En hera, En hera;",
+        "Un nyithindo, ruak Yesu e chunyu,",
+        "En hera, En hera."
+      ]
+    }
+  ],
+  "revision": 2
+}

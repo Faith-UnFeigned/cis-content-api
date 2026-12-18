@@ -1,0 +1,84 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "'Gw' Ekerero Nyoroki' Amabera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Gw' ekerero nyoroki'amabera",
+        "Omotoria inchuo;",
+        "Moy'orosire nkogania oche",
+        "Omotoria inchuo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natarire ense eye embe,",
+        "Natarir'are korwa nka,",
+        "Nyoyi'ong'iranie ase obweri,",
+        "Omotoria inchuo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tindi n'ase ndebise botuko",
+        "Omotoria inchuo;",
+        "Nay'obogim'okong'omobaso",
+        "Omotoria inchuo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natarire ense eye embe,",
+        "Natarir'are korwa nka,",
+        "Nyoyi'ong'iranie ase obweri,",
+        "Omotoria inchuo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inche bweka narosir'enchera,",
+        "Omotoria inchuo;",
+        "Narora omosasoko as'ore,",
+        "Omotoria inchuo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natarire ense eye embe,",
+        "Natarir'are korwa nka,",
+        "Nyoyi'ong'iranie ase obweri,",
+        "Omotoria inchuo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tori kwanga Omoyo bwerure,",
+        "Omotoria inchuo;",
+        "'Gwa'gosaba n'okorera kwane,",
+        "Omotoria inchuo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natarire ense eye embe,",
+        "Natarir'are korwa nka,",
+        "Nyoyi'ong'iranie ase obweri,",
+        "Omotoria inchuo."
+      ]
+    }
+  ],
+  "revision": 2
+}

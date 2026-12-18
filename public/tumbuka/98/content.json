@@ -1,0 +1,84 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Mponoski Mukhale Nane",
+  "title_english": "I Must Have The Saviour With Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mponoski mukhale nane,",
+        "ntha ndingenda pandekha,",
+        "Muwenge pafupi nane,",
+        "m'ndikore woko lane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtima we reka kopa (mwe kopa),",
+        "Tiwakurongozgenge (rongozga),",
+        "Uleke kusinginika,",
+        "para ukumrondezga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chigomezgo chane ichi,",
+        "nchakutepeta nadi,",
+        "Wakundikhwimiska ndiyo,",
+        "namazgu ghake pera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtima we reka kopa (mwe kopa),",
+        "Tiwakurongozgenge (rongozga),",
+        "Uleke kusinginika,",
+        "para ukumrondezga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mponoski mukhale nane,",
+        "ndende m'nthowa ya moyo,",
+        "Mndovwire pa nkhondo iyi,",
+        "yakuyezgeka kwane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtima we reka kopa (mwe kopa),",
+        "Tiwakurongozgenge (rongozga),",
+        "Uleke kusinginika,",
+        "para ukumrondezga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mponoski mukhale nane,",
+        "mundirongozgenge swi",
+        "Ndisuke ndikafikeko,",
+        "kusirya la muronga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtima we reka kopa (mwe kopa),",
+        "Tiwakurongozgenge (rongozga),",
+        "Uleke kusinginika,",
+        "para ukumrondezga."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Zaninge Imwe Mose",
+  "title_english": "Come, We That Love The Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zaninge mose'mwe mukutemwa Yesu,",
+        "Timwimbirenge zisumu,",
+        "Timwimbirenge zisumu,",
+        "Ku chizumbe chake, ku chizumbe chake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tendenge ('mwe) pamoza,",
+        "kuruta kuya kuchanya,",
+        "Wakhristu 'mwe tikuruta (ruta)",
+        "ku Ziyoni wakutowa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wanandi wakana kumwimbira Yesu,",
+        "Ise wake timwimbire,",
+        "ise wake timwimbire,",
+        "Kumchindika iyo kumchindika",
+        "iyo Ise nga mba Khristu,",
+        "tikondwenge m'charu,",
+        "Kwakuruska wanthu wanji,",
+        "kwakuruska wanthu wanji,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tendenge ('mwe) pamoza,",
+        "kuruta kuya kuchanya,",
+        "Wakhristu 'mwe tikuruta (ruta)",
+        "ku Ziyoni wakutowa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tindafike kura, tindafike kura.",
+        "Timbe na chimwemwe,",
+        "masozi ghomire, Pakwenda kuya kuchanya,",
+        "pakwenda kuya Kuchanya,",
+        "Ku charu chiweme, ku charu chiweme"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tendenge ('mwe) pamoza,",
+        "kuruta kuya kuchanya,",
+        "Wakhristu 'mwe tikuruta (ruta)",
+        "ku Ziyoni wakutowa."
+      ]
+    }
+  ]
+}

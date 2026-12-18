@@ -1,0 +1,48 @@
+{
+  "index": "095",
+  "number": 95,
+  "title": "Re Dule Bekeng E Nngwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re Dule Bekeng E Nngwe Modimo O Re Goga;",
+        "Janong re senke tshego, Re Mo lete gompieno,",
+        "Tsatsi je le molemo, tshwano ya bosakhutleng,",
+        "Tsatsi je le molemo, tshwano ya bosakhutleng,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jaaka Re Senka Tshwaro, Mo Ineng Ja Mmoloki,",
+        "O re bontshe tetlanyo, O re tlose boleo,",
+        "Re latlhile lefatshe, Re ikhutse tsatsing je,",
+        "Re latlhile lefatshe, Re ikhutse tsatsing je,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fa Re Tla Go Go Baka, Re Utlwe Boteng Jwa Go,",
+        "Re bone kgalalelo Fa re le kgorong tsa Go;",
+        "O re nee Morena Modiro o sa khutleng",
+        "O re nee Morena Modiro o sa khutleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A Lefoko Ja Gago Le Fenye Baleofi;",
+        "Le gomotse baitshepi, Le lere kgololego;",
+        "Go nne jalo Sabateng Re bo re buse Nao,",
+        "Go nne jalo Sabateng, Re bo re buse Nao."
+      ]
+    }
+  ],
+  "revision": 1
+}

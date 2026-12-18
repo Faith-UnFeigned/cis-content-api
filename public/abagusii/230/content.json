@@ -1,0 +1,84 @@
+{
+  "index": "230",
+  "number": 230,
+  "title": "K'emechando Y'ens' Egocha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "K'emechando y'ens'egocha,",
+        "'Segi nyancha na ense;",
+        "Nindigi 'as' obotamero,",
+        "'Se kiriri kia Nyasae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nambise nche, Nambise nche",
+        "Ase ntanyor' emechando,",
+        "Nambise nche, Nambise nche",
+        "'Se kiriri kia Nyasae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Karandeter' emechando,",
+        "Ninsemerie Igoro;",
+        "'S' obwanchani, nandongeyie,",
+        "Takworoki' endamwamu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nambise nche, Nambise nche",
+        "Ase ntanyor' emechando,",
+        "Nambise nche, Nambise nche",
+        "'Se kiriri kia Nyasae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ababisa bakondigia,",
+        "Saitani ondigetie;",
+        "Yeso aonchor' amabe,",
+        "Kob'omogok' omonge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nambise nche, Nambise nche",
+        "Ase ntanyor' emechando,",
+        "Nambise nche, Nambise nche",
+        "'Se kiriri kia Nyasae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kobogori' omosalaba,",
+        "Ndor'emechando y'ense;",
+        "Yes'orendet 'Omoy' one,",
+        "Tagontiga nche nsire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nambise nche, Nambise nche",
+        "Ase ntanyor' emechando,",
+        "Nambise nche, Nambise nche",
+        "'Se kiriri kia Nyasae."
+      ]
+    }
+  ],
+  "revision": 2
+}

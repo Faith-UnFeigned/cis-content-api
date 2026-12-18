@@ -1,0 +1,40 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Waphela Umsebenzi Wentsuku Ezintandathu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuphelil’ ukusebenza, Sesiqala i-Sabatha;",
+        "Yiza Moy’ uzokuvuya Ngolusuku walukhetha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yiza sibonge i-Nkosi Ngokuphumla okumnandi;",
+        "Intsikelelo mawethu Zabekwa nguy’ u-Mkhululi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zingathi ezingcamango Zethu zibonge u-Thixo;",
+        "Ukuze yen’ okholwayo Amkelisw’ okwabhalwayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ukuvuy’ entliziyweni Kulithemba emhlabeni,",
+        "Elanikwa ebandleni, Lavela kuY’ ezulwini."
+      ]
+    }
+  ],
+  "revision": 1
+}

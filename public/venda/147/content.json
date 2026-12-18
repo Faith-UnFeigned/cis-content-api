@@ -1,0 +1,65 @@
+{
+  "index": "147",
+  "number": 147,
+  "title": "Ntsendedze Tsini Hau Khotsi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntsendedze tsini hau Khotsi,",
+        "U nkuvhatedze-vho.",
+        "Nkuvhatedze zwandani zwau,",
+        "Ndi awele kha Iwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntsendedze nga lufuno,",
+        "Nkokodzele tadulu.",
+        "Ntsendedze tsini,",
+        "Ndi de khotsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsini-tsini hau Murena,",
+        "Ndi si u tutshele.",
+        "Ndi takalela u vha tsini,",
+        "Ndi hone ndo fushea."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntsendedze nga lufuno,",
+        "Nkokodzele tadulu.",
+        "Ntsendedze tsini,",
+        "Ndi de khotsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi sendedzwe nga Muya wau,",
+        "Ndi fane na Iwe.",
+        "Mvuse, ntanzwe ndi bve tshika,",
+        "Kha ndi vhe muvhuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntsendedze nga lufuno,",
+        "Nkokodzele tadulu.",
+        "Ntsendedze tsini,",
+        "Ndi de khotsi."
+      ]
+    }
+  ],
+  "revision": 1
+}

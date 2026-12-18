@@ -1,0 +1,85 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Jeso O Lefile",
+  "title_english": "Jesus Paid It All",
+  "hymnal_references": "CS 107",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke kwa M'phološ 'a re",
+        "O fokola maatla",
+        "Dula o rapela",
+        "Hwetša tšohle go nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jes 'o lefile",
+        "Ke filwe tšohle",
+        "Sebe se ngaparetše",
+        "O ntlhatswitše sohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bjale Moren 'a ka",
+        "Bona madi a 'Go",
+        "A fetolang lepher 'a",
+        "Tološa pelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jes 'o lefile",
+        "Ke filwe tšohle",
+        "Sebe se ngaparetše",
+        "O ntlhatswitše sohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ga go selo gonna",
+        "Se ka gaugelwang",
+        "Ke hlatšwa aparo",
+        "Mading a konyana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jes 'o lefile",
+        "Ke filwe tšohle",
+        "Sebe se ngaparetše",
+        "O ntlhatswitše sohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke ema teroneng",
+        "Ke yo 'a phethagetšeng",
+        "Ke tlo rola tšohle",
+        "Naong tša go Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jes 'o lefile",
+        "Ke filwe tšohle",
+        "Sebe se ngaparetše",
+        "O ntlhatswitše sohle"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Hosi Yesu U Le Nyangwen’",
+  "title_english": "The Coming King Is At The Door",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hosi Yesu U Le Nyangwen, La Nga Rhwala Xihambano;",
+        "Sweswi Lava Lulameke, Va ta Ponisiwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enyangwen, Enyangwen, Hosi Yesu U le Nyangwen; Yesu Wa Ta, Yesu Wa Ta, Yesu U le Nyangwen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Swikombiso Swa Kombisa, Leswaku Yesu Wa Vuya;",
+        "Hi Ta Hatla Hi N’wi Vona, Hosi Ya Matilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enyangwen, Enyangwen, Hosi Yesu U le Nyangwen; Yesu Wa Ta, Yesu Wa Ta, Yesu U le Nyangwen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Langutani Misaveni, Ku Hlupheka A Ku Heli;",
+        "Ku Kondza Ku Fika Hosi, Yi Ta Swi Herisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enyangwen, Enyangwen, Hosi Yesu U le Nyangwen; Yesu Wa Ta, Yesu Wa Ta, Yesu U le Nyangwen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kwale Tikweni Lerintshwa. Hi ta Hanya Evuntsweni, Lava Faka Va Nga Ha Fi;",
+        "Masiku Hinkwawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enyangwen, Enyangwen, Hosi Yesu U le Nyangwen; Yesu Wa Ta, Yesu Wa Ta, Yesu U le Nyangwen."
+      ]
+    }
+  ]
+}

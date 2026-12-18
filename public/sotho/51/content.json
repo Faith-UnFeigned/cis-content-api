@@ -1,0 +1,60 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Re Kolobetse",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re kolobetse ka matla a Hao, Ke lerato, la Morena ’Moloki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ea u rapela Morena Jesu, Ka ’rato le moea re kolobetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Har’a ts’oanela, re silafetse Re hlatsoe moo ts’ileng ea sebe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ea u rapela Morena Jesu, Ka ’rato le moea re kolobetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moea oa leholimo theoha; Re kopa mohau re tle haufi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ea u rapela Morena Jesu, Ka ’rato le moea re kolobetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mamelang ’ntsoe le tsoang holimo, Le re: U moratuoa Oa nkhahlisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ea u rapela Morena Jesu, Ka ’rato le moea re kolobetse."
+      ]
+    }
+  ],
+  "revision": 1
+}

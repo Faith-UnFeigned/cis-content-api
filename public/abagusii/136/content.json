@@ -1,0 +1,65 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "'Megondo Yamire Mono",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Megondo yamire mono,",
+        "'Ndagera yarabire,",
+        "Ande onsi yarabire,",
+        "'Magoko n'ebirubo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Monene tom' abagesi",
+        "igw' ekerero giaito",
+        "Basangererie rigesa,",
+        "Emeremo eere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bagende kero bogokia,",
+        "Na mobaso bagende,",
+        "Goika erioba rigwe,",
+        "Basangererie onsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Monene tom' abagesi",
+        "igw' ekerero giaito",
+        "Basangererie rigesa,",
+        "Emeremo eere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abamwatomirwe Reta",
+        "okwama kwain' okuya,",
+        "Mogoroba so' asare",
+        "N'omogok' omonene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Monene tom' abagesi",
+        "igw' ekerero giaito",
+        "Basangererie rigesa,",
+        "Emeremo eere."
+      ]
+    }
+  ],
+  "revision": 2
+}

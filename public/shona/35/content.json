@@ -1,0 +1,59 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Kutsamira Mumaoko Asingagumi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tine ukama, tine kufara,",
+        "Kutsamira m’maoko ake,",
+        "Chikomborero, runyararo’wo,",
+        "Kutsamira m’maoko ake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kutsamira, Mumaoko’iwo aJesu,",
+        "Kutsamira, Mumaoko ake aJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kunotapira kufamba m’nzira,",
+        "Kutsamira m’maoko ake,",
+        "Nzira yapenya, zuva nezuva,",
+        "Kutsamira m’maoko ake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kutsamira, Mumaoko’iwo aJesu,",
+        "Kutsamira, Mumaoko ake aJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chinyi ndinotya, nekutizira?",
+        "Kutsamira m’maoko ake,",
+        "Ngerunyararo, Tenzi wapedyo,",
+        "Kutsamira m’maoko ake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kutsamira, Mumaoko’iwo aJesu,",
+        "Kutsamira, Mumaoko ake aJesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

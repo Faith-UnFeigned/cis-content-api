@@ -1,0 +1,66 @@
+{
+  "index": "199",
+  "number": 199,
+  "title": "Go Retwe Morena",
+  "title_english": "To God Be The Glory",
+  "hymnal_references": "AH 144 CH 647",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go retwe Modimo tirong tše kgolo",
+        "A rata lefase a re fa Jeso",
+        "A neela bophelo re tle re phele",
+        "A bula mojako gore re tsene"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumišang! Morena lefase le mokwe",
+        "Tumišang Morena thabang lena batho",
+        "Etlang go Tate ka yena morwa",
+        "Le mo tumišeng ka tše dikgolo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tokologo e rekwago ka madi",
+        "Ke tshepišo ya 'Gwe go ya dumelang",
+        "Mosenyi le ge a ka ba mobe bjang",
+        "Ge a dumela pelong wa swarelwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumišang! Morena lefase le mokwe",
+        "Tumišang Morena thabang lena batho",
+        "Etlang go Tate ka yena morwa",
+        "Le mo tumišeng ka tše dikgolo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O dirile tše kgolo le go ruta",
+        "Ke thabo e kgolo ka yena morwa",
+        "Go tlo ba botse go be mo go golo",
+        "Šetše re rotoga le yena Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumišang! Morena lefase le mokwe",
+        "Tumišang Morena thabang lena batho",
+        "Etlang go Tate ka yena morwa",
+        "Le mo tumišeng ka tše dikgolo"
+      ]
+    }
+  ]
+}

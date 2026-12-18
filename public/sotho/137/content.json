@@ -1,0 +1,68 @@
+{
+  "index": "137",
+  "number": 137,
+  "title": "Mphe  Jesu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nka lefats’e U mphe Jesu, Tsa lona ha se letho;",
+        "Lerato la Hae le lutse lilemo joalo joalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bophahamo ba mohau! Bophara ba lerato!",
+        "Botlalo ba tokoloho, Ts’episo e sa feleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nka lefats’e u mphe Jesu, Khothatso e ntle moeeng;",
+        "’Moloki u ntlhokometse, Ke bina le bothateng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bophahamo ba mohau! Bophara ba lerato!",
+        "Botlalo ba tokoloho, Ts’episo e sa feleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nka lefats’e u mphe Jesu Ke bone le nyakallo;",
+        "’Me leetong la ka lohle, Seli le tla nchabela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bophahamo ba mohau! Bophara ba lerato!",
+        "Botlalo ba tokoloho, Ts’episo e sa feleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nka lefats’e, u mphe Jesu, Ke ts’epe sefapano;",
+        "Ke bone pono e khanyang, Re shebane le Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bophahamo ba mohau! Bophara ba lerato!",
+        "Botlalo ba tokoloho, Ts’episo e sa feleng."
+      ]
+    }
+  ],
+  "revision": 1
+}

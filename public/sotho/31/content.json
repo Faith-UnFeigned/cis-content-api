@@ -1,0 +1,40 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Tsatsi La Moea Oa Ka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsatsi la moea oa ka ’Moloki, Ha ho bosiu ha u le teng;",
+        "Ho se ke hoa ba teng maru, Ho U pata mahlong a ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ke tleloa ke boroko, Mahlo a ka a otsela;",
+        "Mohopolo oa ka fubeng, Sa ’Moloki O tla phomola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lula le ’na mantsiboeng, Ha ke le mong nke ke ka phela;",
+        "Lula le ’na ka bosiu, Hoba ha ke batle ho shoa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntlhohonolofatse mesong, Ke tsamaee mo lefats’eng;",
+        "Leratong la Hao ke be ke, Kene hona teng leholimong."
+      ]
+    }
+  ],
+  "revision": 1
+}

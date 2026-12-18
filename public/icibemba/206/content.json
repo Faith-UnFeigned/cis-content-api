@@ -1,0 +1,39 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "Cintu Nshi Wancitila?",
+  "title_english": "What Hast Thou Done For Me?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nafwi-lile iwe wine, Wala-nciti-la nshi?",
+        "Kuti ulu-buke, Uku-fuma ku mfwa,",
+        "N'ine naku-fwili-le 'we, Wala-nciti-la nshi?",
+        "Nafwi-lile iwe wine, Wala-nciti-la nshi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ng'anda yakwa Tata, No lu-lumbi lwandi;",
+        "Nai-shile panshi, Uku-ti ‘ne ncule,",
+        "Fyonse fine nafi-shile, Bushe finshi washa?",
+        "Fyonse fi na-lifi-shile, Bushe finshi washa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nali kucu-lile, Ifyo nshinga-landa,",
+        "Uku-cula konse, Kuti upu-suke,",
+        "Naku-sende-le fi fyonse, Finshi wala-senda?",
+        "Naku-sendele fi fyonse, Finshi wala-senda?"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,34 @@
+{
+  "index": "204",
+  "number": 204,
+  "title": "Kuria Guothe Angienda Thii",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kũrĩa guothe angĩenda thiĩ, ndikarega o rĩ o rĩ,",
+        "Tondũ nĩngũririkana, we nĩanguĩrĩire kalwarĩ.",
+        "Jesũ nĩarĩndongoragia, ũtukũ o na mũthenya,",
+        "Nĩ mwendwa wakwa wa ngoro, Ndaririkana Kalwarĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩnyendete watho wake, Anyitĩte guoko gwakwa,",
+        "Nĩngenagio nĩ thakame iyo yaitirũo Kalwarĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nganja o na guoya ndirĩ, Mũhoonokia e hakuhĩ,",
+        "Njĩrĩgĩrĩire ngamuona, Nĩ mũrata wa Kalwarĩ."
+      ]
+    }
+  ],
+  "revision": 1
+}

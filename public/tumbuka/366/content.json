@@ -1,0 +1,82 @@
+{
+  "index": "366",
+  "number": 366,
+  "title": "Hena Mwana Wa Mberere",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hena, Mwana wa Mberere",
+        "Wakuyegha zakwanga zithu zose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwana -mberere -watiyeghera",
+        "zakwananga zithu zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakayegha m'thupi lake",
+        "Wakawura kuzgorako pakumkoma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwana -mberere -watiyeghera",
+        "zakwananga zithu zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Alawiska pa mpinjika",
+        "Umo lyo wakasuzgikira ise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwana -mberere -watiyeghera",
+        "zakwananga zithu zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Apulikizga cilagho",
+        "Umo lyo wakasidikira nadi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwana -mberere -watiyeghera",
+        "zakwananga zithu zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndopa zake ndizo ndimba",
+        "Umo zakwananga zithu zikubira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwana -mberere -watiyeghera",
+        "zakwananga zithu zose."
+      ]
+    }
+  ]
+}

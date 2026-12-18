@@ -1,0 +1,44 @@
+{
+  "index": "190",
+  "number": 190,
+  "title": "Comme au premier jour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Comme au premier jour le jour se lève.",
+        "Un chant de rêve",
+        "S'élève aux cieux.",
+        "En ce nouveau jour, dans ta lumière,",
+        "En toi j'espère,",
+        "Seigneur, mon Dieu !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dès le matin clair vient la rosée ;",
+        "L'herbe enchantée",
+        "Lève ses brins.",
+        "L'oiseau dans les airs te glorifie,",
+        "Je te confie",
+        "Mes lendemains."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Et la lumière donne naissance",
+        "À l'espérance,",
+        "Jour de bonheur !",
+        "Tout est prière, aussi j’aspire",
+        "À te redire :",
+        "Merci Seigneur !"
+      ]
+    }
+  ],
+  "revision": 1
+}

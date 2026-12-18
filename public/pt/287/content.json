@@ -1,0 +1,38 @@
+{
+  "index": "287",
+  "number": 287,
+  "title": "Minha Entrega",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cristo, bom Mestre, eis meu querer:",
+        "Tua vontade sempre cumprir;",
+        "Faze-me forte para vencer",
+        "Duras fraquezas que possam vir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cristo, bom Mestre, eis meu querer:",
+        "Mais santidade sempre buscar;",
+        "Faze-me firme, dá-me poder",
+        "Para a verdade nunca deixar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cristo, bom Mestre, eis meu querer:",
+        "Todas as minhas faltas vencer;",
+        "Faze-me rijo para lutar,",
+        "Para a vitória sempre ganhar."
+      ]
+    }
+  ],
+  "revision": 1
+}

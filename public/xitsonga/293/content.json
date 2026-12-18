@@ -1,0 +1,33 @@
+{
+  "index": "293",
+  "number": 293,
+  "title": "Gogo! Gogo! I Mani?",
+  "title_english": "Knocking, Knocking",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gogo! Gogo! I Mani? U Rindzele Ka Khwatsi,",
+        "I Muhundzi Hosi Yanga, Ya Nsovo Wu Tlurisaka, Moya Wanga Wu Pfulele, Yi Pfuleke Yo Nyangwa, Leswaku Yi Ta Nghena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gogo! Gogo! U Kona, U Na Mbilu Yo Leha, Rivanti A Ri Pfuleki,",
+        "Ku Tlhume Ngopfu Nhova, Hi Timitsu To Tiya, Nhova Yi Tsondzerile,",
+        "Ya To Tinxaka Hinkwato."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gogo! Gogo! Hi Yena, U Rindzile Na Sweswi,",
+        "U Na Yo Harhi Ya Mitwa, Henhla Ka Nhloko Ya Yena, Languta U Rindzile, Wa N’wi Alela Xana, Muponisi Wa Wena?"
+      ]
+    }
+  ]
+}

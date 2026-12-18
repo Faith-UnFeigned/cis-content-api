@@ -1,0 +1,38 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Yinye Inkolo Nomthetho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yinye inkolo noMthetho",
+        "Hhay’ iz’nkolo eziningi",
+        "Inkol’ eme kuyi njongo",
+        "Emthethweni ingasuki"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O, Nkosi, sithethelele",
+        "Siwonil’ uMthetho wAkho",
+        "Wona muhle uphelele",
+        "Kepha siwonil’ unjalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thethelel’ inkohlakalo",
+        "Usus’ amabal’ amabi",
+        "Sisize sibamb’ uMthetho",
+        "Ngay’ iNdodana singoni"
+      ]
+    }
+  ],
+  "revision": 1
+}

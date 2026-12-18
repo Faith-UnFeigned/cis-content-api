@@ -1,0 +1,84 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Iye Anonditungamira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wanditungamira Jesu,",
+        "Ngemazwi ake emutsa",
+        "Zvese’zvo ndinozoita,",
+        "Iye anotungamira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iye anditungamira,",
+        "Ngeruoko wandibata,",
+        "Ini ndinomutevera,",
+        "Kuti anotungamira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kana ndabatwa nenhamo,",
+        "Zvimwe ndichafara kwazvo,",
+        "Nerunyararo, dambudzo,",
+        "Anova nerubatsiro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iye anditungamira,",
+        "Ngeruoko wandibata,",
+        "Ini ndinomutevera,",
+        "Kuti anotungamira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tenzi, ndibate ngesimba,",
+        "Ndizvo handigurugute,",
+        "Kwese ndiri ndichafara,",
+        "Mwari anotungamira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iye anditungamira,",
+        "Ngeruoko wandibata,",
+        "Ini ndinomutevera,",
+        "Kuti anotungamira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kuti basa razopera,",
+        "Zvese newe ndakurira,",
+        "Kana rufu handizotyi,",
+        "Kuti Mwari achineni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iye anditungamira,",
+        "Ngeruoko wandibata,",
+        "Ini ndinomutevera,",
+        "Kuti anotungamira"
+      ]
+    }
+  ],
+  "revision": 1
+}

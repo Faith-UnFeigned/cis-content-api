@@ -1,0 +1,100 @@
+{
+  "index": "077",
+  "number": 77,
+  "title": "Ngi Thanda Ukulanda Indaba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I mnandi, O! i mnandi,",
+        "Indaba yezulu,",
+        "Nayo yothando lwAkhe,",
+        "Ku mnandi ukuyisho;",
+        "I nomusa nothando,",
+        "Yona yeqiniso,",
+        "I suthis’ ukufisa,",
+        "Yodwa nje kuphela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku mnand’ ukuyilanda;",
+        "Ngohuba naphezulu,",
+        "NgoJesu nobukosi,",
+        "Nothando nomusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I mnandi O! i mnandi,",
+        "Iyamangalisa,",
+        "I dlula namaphupho,",
+        "Indaba yothando;",
+        "Ku mnand’ ukuyilanda,",
+        "Yangisiza mina,",
+        "Ngako ngi yayilanda,",
+        "Indaba yothando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku mnand’ ukuyilanda;",
+        "Ngohuba naphezulu,",
+        "NgoJesu nobukosi,",
+        "Nothando nomusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I mnandi O! i mnandi,",
+        "Ngi yiphinda njalo,",
+        "Nangokuphindwa kwayo,",
+        "Bu yand’ ubumnandi;",
+        "Ku mnand’ ukuxoxela,",
+        "Abangayaziyo,",
+        "Lendaba yensindiso,",
+        "Ekuyo iM’bhalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku mnand’ ukuyilanda;",
+        "Ngohuba naphezulu,",
+        "NgoJesu nobukosi,",
+        "Nothando nomusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "I mnandi O! i mnandi,",
+        "Kakhulu kithina,",
+        "Ngi yilambele nami,",
+        "Ngenhliziyo yami,",
+        "Ngohuba ezulwini,",
+        "Yon’ ingoma entsha,",
+        "Indaba yon’ endala,",
+        "Indaba yakade."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku mnand’ ukuyilanda;",
+        "Ngohuba naphezulu,",
+        "NgoJesu nobukosi,",
+        "Nothando nomusa."
+      ]
+    }
+  ],
+  "revision": 1
+}

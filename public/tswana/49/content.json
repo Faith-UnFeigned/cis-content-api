@@ -1,0 +1,53 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Go Tla Mogopolo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go Tla Mogopolo, Go Nna O Masisi;",
+        "Ke gaufi gae gompieno Go gaisa gale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gaufi gae, Legae ja me;",
+        "Gaufi gae gompieno, Go gaisa gale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gaufi Tlung Ya Rara, Kwa Mannong A Mantsi;",
+        "Gaufi kwa Jeso O busang, Lewatleng je lentle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gaufi gae, Legae ja me;",
+        "Gaufi gae gompieno, Go gaisa gale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke Gaufi Go Gae, Ke Rola Morwalo,",
+        "Mokgoro wa bohutsana, ke rwala serwalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gaufi gae, Legae ja me;",
+        "Gaufi gae gompieno, Go gaisa gale."
+      ]
+    }
+  ],
+  "revision": 1
+}

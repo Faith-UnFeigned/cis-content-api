@@ -1,0 +1,80 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Mosalab' Omotori' Agakwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Mosalab' Omotori' agakwa,",
+        "'Gwo nkarera nsibigw'ebibe,",
+        "'Manying'ay' agansibi 'enkoro,",
+        "moe 'bonene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moe 'bonene, 'Moe 'bonene,",
+        "Manying'ay' agansibi'enkoro,",
+        "Moe 'bonene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nchera y'ogokumi' antoririe,",
+        "Yes'omenyete ime yane,",
+        "Agw'omosalab'ombogoirie",
+        "'moe bonene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moe 'bonene, 'Moe 'bonene,",
+        "Manying'ay' agansibi'enkoro,",
+        "Moe 'bonene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ensok'engiya y'ogotoria,",
+        "nagokire gosoa ime,",
+        "Yeso antoria na gonchena,",
+        "moe 'bonene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moe 'bonene, 'Moe 'bonene,",
+        "Manying'ay' agansibi'enkoro,",
+        "Moe 'bonene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nchwo 's'ensok'entenenk' engiya,",
+        "karu'enkoro ya' eyi'entaka",
+        "Soa 'me rer'oikeranigwe",
+        "'moe bonene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moe 'bonene, 'Moe 'bonene,",
+        "Manying'ay' agansibi'enkoro,",
+        "Moe 'bonene."
+      ]
+    }
+  ],
+  "revision": 2
+}

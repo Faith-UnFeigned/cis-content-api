@@ -1,0 +1,61 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Kufunga Kamwezve",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kufunga kamwezve,",
+        "Kuchiri kuuya,",
+        "Ndiri pedyo kudenga’ro,",
+        "Kupinda kare’ko"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiri pedyo, Ndiri pedyo,",
+        "Ndiri pedyo kudenga’ro,",
+        "Kupinda kare’ko"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kumba kwaBaba,",
+        "Kune imba zhinji,",
+        "Nekune icho chigaro",
+        "ChaJesu M’ponesi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiri pedyo, Ndiri pedyo,",
+        "Ndiri pedyo kudenga’ro,",
+        "Kupinda kare’ko"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pedyo kuenda’po, Pedyo kuzorora,",
+        "Pedyo kusiya dambudzo,",
+        "Pedyo pekufara"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiri pedyo, Ndiri pedyo,",
+        "Ndiri pedyo kudenga’ro,",
+        "Kupinda kare’ko"
+      ]
+    }
+  ],
+  "revision": 1
+}

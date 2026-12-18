@@ -1,0 +1,82 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Chamkuwa Chimwemwe",
+  "title_english": "What A Fellovwship",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chamkuwa nadi chimwemwe kura;",
+        "Pakweghama m'mawoko ghake;",
+        "Vitumbiko 'mwe vya kwa Chiuta;",
+        "Pakweghama m'mawoko ghake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakweghama, wati",
+        "Wandifighirire Muvyakofya",
+        "Pakweghama m'mawoko ghake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "B&T",
+        "Pakweghamira, pakweghamira,",
+        "Wati wandifighirire,",
+        "Muvyakofya 'mwe,",
+        "Muvyakofya 'mwe,",
+        "Pakweghama m'mawoko ghake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakweghama, wati",
+        "Wandifighirire Muvyakofya",
+        "Pakweghama m'mawoko ghake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Njakunozga 'mwe nthowa ya Fumu,",
+        "Pakweghama mmawoko",
+        "Njakungweruka nthowa ya Yesu,",
+        "Pakweghama m'mawoko ghake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakweghama, wati",
+        "Wandifighirire Muvyakofya",
+        "Pakweghama m'mawoko ghake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Palije icho ndingachiwopa",
+        "Pakweghama m'mawoko ghake,",
+        "Ndiri na mtende pakwenda nayo,",
+        "Pakweghama m'mawoko ghake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakweghama, wati",
+        "Wandifighirire Muvyakofya",
+        "Pakweghama m'mawoko ghake"
+      ]
+    }
+  ]
+}

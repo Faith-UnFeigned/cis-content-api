@@ -1,0 +1,84 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Otorangeiri' Omogambi Oito",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Otorangeiri' Omogambi oito,",
+        "Toikarans' as' enyangi yaye;",
+        "Naki erabe ase tore,",
+        "Ere kagocha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ere kagocha minto,",
+        "'Mogambi kagocha,",
+        "Naki erab' ase tore,",
+        "Ere kagocha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nabekerw' obonene bwaye,",
+        "Egutwa ribaga ri'amagwa;",
+        "Kororekane ogosikwa,",
+        "Ere kagocha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ere kagocha minto,",
+        "'Mogambi kagocha,",
+        "Naki erab' ase tore,",
+        "Ere kagocha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bun'ekomesa engaki eyio,",
+        "'Bia bobisi birorekane;",
+        "Tororekane buna tore,",
+        "Ere kagocha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ere kagocha minto,",
+        "'Mogambi kagocha,",
+        "Naki erab' ase tore,",
+        "Ere kagocha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nagokere abatorigwe,",
+        "Babegete chianga chi'enyangi;",
+        "Naki ere buy' as' ababui,",
+        "Ere kagocha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ere kagocha minto,",
+        "'Mogambi kagocha,",
+        "Naki erab' ase tore,",
+        "Ere kagocha."
+      ]
+    }
+  ],
+  "revision": 2
+}

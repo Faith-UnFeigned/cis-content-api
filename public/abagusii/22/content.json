@@ -1,0 +1,84 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Tong'etani' Omotori' One",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tong'etani' Omotori' one,",
+        "'Gwa kangosaba;",
+        "Gokorangeria abande,",
+        "Takong'etania."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeso, Yeso,",
+        "'Gwa kangosaba;",
+        "Gokorangeria abande,",
+        "Takong'etania."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'S'ekerogo ki'amabera,",
+        "Ntimokereo;",
+        "Ntung'ame as' oboitongo,",
+        "Nkonye nyegene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeso, Yeso,",
+        "'Gwa kangosaba;",
+        "Gokorangeria abande,",
+        "Takong'etania."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nsemereti' Obuya bwao;",
+        "Nkoror' Obosio;",
+        "Ngweni' omoy'osaregete,",
+        "Ntori' as' obuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeso, Yeso,",
+        "'Gwa kangosaba;",
+        "Gokorangeria abande,",
+        "Takong'etania."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Naye ore omoremia,",
+        "Kobua bionsi;",
+        "Kai ar'oyomoreng'aine,",
+        "Nse nonyaigoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeso, Yeso,",
+        "'Gwa kangosaba;",
+        "Gokorangeria abande,",
+        "Takong'etania."
+      ]
+    }
+  ],
+  "revision": 2
+}

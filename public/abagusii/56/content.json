@@ -1,0 +1,76 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Nere Embura Engiya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nere embura engiya",
+        "'Gotwa koret' ebisio;",
+        "Goisanekia ab'erang'o",
+        "'Monene nainche ntwerie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nonya nche Nonya nche,",
+        "Tig'amatoim' angwere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tong'etania Tat'omuya;",
+        "nimba omonyabibe",
+        "Amaber' ao botambe",
+        "'Monene Onyorokie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nonya nche Nonya nche,",
+        "Tig'amatoim' angwere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Natebanir'as'ebibe",
+        "nkogechia na gokwanga,",
+        "Ense nigo ensibete,",
+        "Nyaber' erind'onkonye!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nonya nche Nonya nche,",
+        "Tig'amatoim' angwere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tong'etani' Omoik' omuya,",
+        "'Nkoru'ore okorora,",
+        "Ooroki' Obuya bwa Yeso,",
+        "ntebie ay'Omorembe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nonya nche Nonya nche,",
+        "Tig'amatoim' angwere."
+      ]
+    }
+  ],
+  "revision": 2
+}

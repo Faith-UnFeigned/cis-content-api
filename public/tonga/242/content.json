@@ -1,0 +1,41 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Lwa Lelekwa Luswaanganyo",
+  "title_english": "Blest Be The Tie",
+  "hymnal_references": "CS 416 AH481 CH 432 SDAH 380",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yalelekwa &#212;ntambo, Iswanganya myoyo,",
+        "Luyando lwakwe ndwa tupa Nduyanda lwa Julu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku cuno ca Tata, Twapaila tonse,",
+        "Ku yowa &#212;lusyomo lwesu, Aku komanisya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tugwasye mikuli, Twalomba Siluse,",
+        "Notu enda mu musinzo tujate luboko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Notwaandana a bamwi, Mu myoyo twapenga,",
+        "Pesi tuya ku swangana, Kunyika imbotu."
+      ]
+    }
+  ]
+}

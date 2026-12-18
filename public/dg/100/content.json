@@ -1,0 +1,59 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Oh! quand serai-je...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oh! quand serai-je avec Jésus au ciel pour toujours",
+        "Pour entendre la trompette en ce jour-là?",
+        "Boire à la source vive son éternel amour",
+        "Et entendre la trompette en ce jour-là."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alléluia, je monterai dans les hauts cieux.",
+        "La trompette sonnera en ce jour-là."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Revêts pour ton armure : foi, espérance, amour,",
+        "Pour entendre la trompette en ce jour-là.",
+        "Que ce combat s’achève tout à la fin de tes jours",
+        "Pour entendre la trompette en ce jour-là."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alléluia, je monterai dans les hauts cieux.",
+        "La trompette sonnera en ce jour-là."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Entends-tu les louanges des saints victorieux",
+        "Et le son de la trompette en ce jour-là?",
+        "« Jésus, Seigneur et frère, Gloire à toi dans les cieux! »",
+        "Pour toi sonne la trompette en ce jour-là."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alléluia, je monterai dans les hauts cieux.",
+        "La trompette sonnera en ce jour-là."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,60 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Galile",
+  "title_english": "Galilee",
+  "hymnal_references": "CS 247",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ilalila (ilalila) nziba yakwe (nziba yakwe)",
+        "Mangolezya (manglezya) a kwe Mwami (akwe Mwami)",
+        "Citondezya (citondezya) kusanzigwa (kusanzigwa)",
+        "Cindiyezya (cindiyezya) ku Galile (kugalile)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Galile, ku Galile Jesu O&#213;nkwakatufwida",
+        "O Galile, ku Galile bola kocindiimbila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mucibanda (mucibanda) camaluba (camaluba)",
+        "I bayuni (ibayuni) balaimba (balaimba)",
+        "Mucifumo (mucifumo) balaimba (balaimba)",
+        "Kuimbisya (kuimbisya) mugalile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Galile, ku Galile Jesu O&#213;nkwakatufwida",
+        "O Galile, ku Galile bola kocindiimbila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndilaiya (ndilaiya) mumangwalo (mumangwalo)",
+        "Mbwalanduka (mbwalanduka) imulwizi (imulwizi)",
+        "Ndayandisya (ndayandisya) ikuziba (ikuziba)",
+        "Kucilila (akucilila) kugalile (kugalile)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Galile, ku Galile Jesu O&#213;nkwakatufwida",
+        "O Galile, ku Galile bola kocindiimbila."
+      ]
+    }
+  ]
+}

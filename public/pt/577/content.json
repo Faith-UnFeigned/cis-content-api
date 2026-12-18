@@ -1,0 +1,45 @@
+{
+  "index": "577",
+  "number": 577,
+  "title": "Santo És, Senhor",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "Santo, santo, santo, santo és, Senhor.",
+        "Santo, santo, santo, Deus e Criador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Terra e céus formaste para o Teu louvor.",
+        "Santo, santo, santo, sumo benfeitor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Santo, santo, santo, santo és, Senhor.",
+        "Santo, santo, santo, Deus e Criador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Teu, Senhor, é o reino, Teu é o poder,",
+        "Tua é a glória, para sempre, amém!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Santo, santo, santo, santo és, Senhor.",
+        "Santo, santo, santo, Deus e Criador."
+      ]
+    }
+  ],
+  "revision": 1
+}

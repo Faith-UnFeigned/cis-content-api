@@ -1,0 +1,63 @@
+{
+  "index": "186",
+  "number": 186,
+  "title": "Komvwa Mwami Ula Ita",
+  "title_english": "Hark The Saviour's Voice Calling",
+  "hymnal_references": "CS 743",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Komvwa Mwami ulaita, Tambula luse lwa Jesu;",
+        "Ciindi naci kombelezya, Bweza ciingano cakwe,",
+        "Utalangi zya munyika, Zyonse zila kumana",
+        "Nyamuna ciingano"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Komvwa ijwi lila kwiita, Zuba litana Bbila,",
+        "Kusalala kwakwe Jesu, Kusalazye nzila zyako,",
+        "Jesu nje nzila ya buumi &#208; tola ciingano"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Komvwa Mwami wa luyando, Waka fwila bantu bonse;",
+        "Kuti bonse bafutuke, Balanga kuli nguwe,",
+        "Ijwi lyakwe Mufutuli, Lila kuita kwakwe &#208;",
+        "Nyamuna ciingano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Komvwa ijwi lila kwiita, Zuba litana Bbila,",
+        "Kusalala kwakwe Jesu, Kusalazye nzila zyako,",
+        "Jesu nje nzila ya buumi &#208; tola ciingano"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Komvwa Mwami ulaita, Uciita moyo wako,",
+        "Mutambule Mufutuli, Mwami wa Lufutuko;",
+        "Mazuba ako mu nyika, Tali manji bunene &#208;",
+        "Nyamuna ciingano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Komvwa ijwi lila kwiita, Zuba litana Bbila,",
+        "Kusalala kwakwe Jesu, Kusalazye nzila zyako,",
+        "Jesu nje nzila ya buumi &#208; tola ciingano"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Na Ta Kwa Sifapano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na ta kwa sifapano, ni nze nili sibofu;",
+        "Tutu ki matakala, ha ni luwa bupilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ku sepa, Mulena, Ngunyana ye tabilwe;",
+        "Na kubama fa fasi, ni pilise Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni ku lilezi kale, sibi si ni busize;",
+        "Mulena U li ku 'na, 'ni ta takula libi'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ku sepa, Mulena, Ngunyana ye tabilwe;",
+        "Na kubama fa fasi, ni pilise Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni ku fa lika zaka, nako ni za lifasi;",
+        "Bupilo ni mubili, ki za Jesu kamita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ku sepa, Mulena, Ngunyana ye tabilwe;",
+        "Na kubama fa fasi, ni pilise Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni sepa lisepiso, Ni se ni utwa mali;",
+        "Ni wela mwa maluli, Ni takiswa ni Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ku sepa, Mulena, Ngunyana ye tabilwe;",
+        "Na kubama fa fasi, ni pilise Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Jesu wa ta ! na taba! Ni se ni petehile;",
+        "Ni se ni folisizwe, kanya, kanya ku Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ku sepa, Mulena, Ngunyana ye tabilwe;",
+        "Na kubama fa fasi, ni pilise Mulena."
+      ]
+    }
+  ],
+  "revision": 1
+}

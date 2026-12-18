@@ -1,0 +1,59 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Yiza Yesu Usithamsanqele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wena Yes’ udinge Abo bambalwa",
+        "Bathe bahlangana, Nawe wobaKho;",
+        "Sikholwa li-Lizwi, Siya thandaza;",
+        "Yiz’ uthamsanqele, Nkosi zityhile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu thamsanqela, nanku silapha;",
+        "Yesu thamsanqela, yiba kufuphi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngawo amaxesha Awadlulayo",
+        "Wamana unathi, Solok’ unathi;",
+        "Yiza O Msindisi, Usibabale;",
+        "Sive usamkele Ekuthandazen’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu thamsanqela, nanku silapha;",
+        "Yesu thamsanqela, yiba kufuphi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hlab’ amazwi ethu Akudumise;",
+        "Sive xa sicela Sijonge kuWe;",
+        "Qinisa ukholo Khanyis’ ithemba;",
+        "Lube nyul’ uthando, Nendlel’ icace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu thamsanqela, nanku silapha;",
+        "Yesu thamsanqela, yiba kufuphi."
+      ]
+    }
+  ],
+  "revision": 1
+}

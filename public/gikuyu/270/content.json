@@ -1,0 +1,32 @@
+{
+  "index": "270",
+  "number": 270,
+  "title": "Mbuku Ikuuga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbuku ĩkuuga Ngai nĩ wendo",
+        "Mbuku ĩkuuga nagai nĩ wendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbuku ĩkuuga tũtuge andũ",
+        "Mbuku ĩkuuga tũtuge andũ"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbuku ĩkuuga tũheanage",
+        "Mbuku ĩkuuga tũheanage."
+      ]
+    }
+  ],
+  "revision": 1
+}

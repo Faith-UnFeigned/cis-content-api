@@ -1,0 +1,43 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Mokgethwa! Mokgethwa! Mokgethwa",
+  "title_english": "Holy, Holy Holy",
+  "hymnal_references": "AH 30 CH 73",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kgethwa! Kgethwa! Kgethwa!",
+        "Morena Modimo, E sa le",
+        "Mesong re tlo G'opelela",
+        "Kgethwa! Kgethwa! Kgethwa!",
+        "O mogau le maatla",
+        "O Modimo le ka bosafelego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kgethwa! Kgethwa! Kgethwa!",
+        "Mangeloi tumišong, A lahlela",
+        "Fase mphapahlog'a ona",
+        "Dikete-kete di khunama pel'a 'Go",
+        "Wena o gona ka bosafelego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kgethwa! Kgethwal Kgethwa!",
+        "Le mo leswiswing, Le ge",
+        "Mahlo 'a batho a sa bone",
+        "Ga go e mongwe e mokgethwa ke wena",
+        "Maatleng, leratong o phethagetše"
+      ]
+    }
+  ]
+}

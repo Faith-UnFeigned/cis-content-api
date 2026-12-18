@@ -1,0 +1,71 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Ar 'As' Egetunwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ar' as' egetunwa",
+        "nor' omosalaba,",
+        "Bw' emechando n'obosoku;",
+        "Naywanchir' Omote,",
+        "S'omuy' Omosera,",
+        "Gatokwer' abanyabibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoker' omosalaba oria,",
+        "bobui bwane mbeke inse",
+        "Nintarer' omosalab' oria,",
+        "Kaa nyoonchoreri' egutwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Omosalab' oria,",
+        "ochayire n'ense,",
+        "Nore nomong'us' ase nde;",
+        "Ng'ondi ya Nyasae,",
+        "Gatig'obonene,",
+        "Koyoira aria kalwari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoker' omosalaba oria,",
+        "bobui bwane mbeke inse",
+        "Nintarer' omosalab' oria,",
+        "Kaa nyoonchoreri' egutwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'S' Omosalab' oria,",
+        "Nimbe Omwegenwa,",
+        "Nyimoki' obosoku bwaye,",
+        "Erio nandangerie,",
+        "gochia nka igoro,",
+        "'Nsange obonene bwaye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoker' omosalaba oria,",
+        "bobui bwane mbeke inse",
+        "Nintarer' omosalab' oria,",
+        "Kaa nyoonchoreri' egutwa."
+      ]
+    }
+  ],
+  "revision": 2
+}

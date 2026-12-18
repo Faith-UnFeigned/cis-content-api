@@ -1,0 +1,68 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Jesu ’Seli La Lefats’e",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mangeloi haa bina, Jesu seli lefats’eng;",
+        "Khalalelo Moreneng, Jesu seli lefats’eng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tsam’a seling le letle, Tlong phatsimong ealehlohonolo;",
+        "Le re phatsimela nakong tsohle, Jesu seli lefats’eng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsohang bohle ka thabo, Jesu se li lefats’eng;",
+        "Tlong hlolong le holimo, Jesu se lefatse’eng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tsam’a seling le letle, Tlong phatsimong ealehlohonolo;",
+        "Le re phatsimela nakong tsohle, Jesu seli lefats’eng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kreste O khabisitsoe, Jesu seli lefats’eng;",
+        "Moren’a ea sa feleng, Jesu seli lefats’eng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tsam’a seling le letle, Tlong phatsimong ealehlohonolo;",
+        "Le re phatsimela nakong tsohle, Jesu seli lefats’eng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bokang Moren’a ea sa feleng, Jesu seli lefats’eng.",
+        "Bokang tsatsi la toka, Jesu seli lefats’eng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tsam’a seling le letle, Tlong phatsimong ealehlohonolo;",
+        "Le re phatsimela nakong tsohle, Jesu seli lefats’eng."
+      ]
+    }
+  ],
+  "revision": 1
+}

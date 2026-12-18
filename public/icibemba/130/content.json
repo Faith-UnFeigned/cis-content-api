@@ -1,0 +1,77 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Ndiwenu Mfumu",
+  "title_english": "I Am Thine O Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi wenu Mfumu. naumfwe shiwi. lyanjeba kumutemwa;",
+        "Lelo ndefwaya kupalamina. Pepi pepi mwe Mfumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpalamine pepi mwe Mfumu.",
+        "palya 'po mwamfwilile.",
+        "Mpalamine pepi mwe Mfumu.",
+        "Palya 'po mwandashilwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kanjipe cipya kumubombela, Mpelwe maka cikuku;",
+        "Mpunamine ko mubusumino, Ndoshe ‘mo mufwaila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpalamine pepi mwe Mfumu.",
+        "palya 'po mwamfwilile.",
+        "Mpalamine pepi mwe Mfumu.",
+        "Palya 'po mwandashilwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eyawame nshita napepamo, Ilyo mifukamina;",
+        "Na ine nsoshanye nemwe Lesa, Fyo nsosa ne cibusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpalamine pepi mwe Mfumu.",
+        "palya 'po mwamfwilile.",
+        "Mpalamine pepi mwe Mfumu.",
+        "Palya 'po mwandashilwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kwabako kutemwa nshingeshiba, Kanwe Iyo nkaye shilya;",
+        "Kwabakwe nseko nshingakumamo, kano ntushe muli 'Mwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpalamine pepi mwe Mfumu.",
+        "palya 'po mwamfwilile.",
+        "Mpalamine pepi mwe Mfumu.",
+        "Palya 'po mwandashilwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

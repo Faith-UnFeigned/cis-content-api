@@ -1,0 +1,68 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "nne Ndo Vhetshelwa Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’Ndo vhetshelwa Yesu.’ Nga Maanda a Mudzimu,",
+        "Kha nne a hu na tshithu, Ndi tevhela Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’nne ndo vhetshelwa Yesu.’ Murena ndi wau,",
+        "A thi tami tshithu na tshithihi, Iwe u ’zwothe.’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "’Ndo vhetshelwa Yesu.’ Ndi do shuma nga-lo,",
+        "Dakalo ndi si litshe, U tevhedza zwothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’nne ndo vhetshelwa Yesu.’ Murena ndi wau,",
+        "A thi tami tshithu na tshithihi, Iwe u ’zwothe.’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "’Ndo vhetshelwa Yesu.’ Khsa ndi di-tukufhadze,",
+        "Ndi vhe na vhulenda, Ndi zwi litshe zwa shango."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’nne ndo vhetshelwa Yesu.’ Murena ndi wau,",
+        "A thi tami tshithu na tshithihi, Iwe u ’zwothe.’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "’Ndo vhetshelwa Yesu.’ Ndi wawe vhukuma,",
+        "Ndi vhe wawe tshothe, U swika vhufheloni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’nne ndo vhetshelwa Yesu.’ Murena ndi wau,",
+        "A thi tami tshithu na tshithihi, Iwe u ’zwothe.’"
+      ]
+    }
+  ],
+  "revision": 1
+}

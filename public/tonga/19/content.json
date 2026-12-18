@@ -1,0 +1,33 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Muya Ko Li Bamba",
+  "title_english": "My Soul Be On Thy Guard",
+  "hymnal_references": "CS 788 SDAH 605 CH 358",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muya ko li bamba! Mbanji ba ku lwana;",
+        "Nkamu ya mubi I sola Ku ku nyanga colwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ko linda, ko lwana! U ta yowi, ima!",
+        "Ko lwana mazuba onse, Lomba ku gwasyigwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U ta &#212;mbi wa koma, U ta biki ntobo,",
+        "Ta kwe ku mana u ta na, Ku pegwa musyini."
+      ]
+    }
+  ]
+}

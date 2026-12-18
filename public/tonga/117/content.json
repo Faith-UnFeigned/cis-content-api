@@ -1,0 +1,44 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "Ndaboola Mwami",
+  "title_english": "I Am Coming Lord",
+  "hymnal_references": "CS 101 AH 173 CH 224",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndamvwa ijwi lyako, Lindiita kwako,",
+        "Mubulowa ndisanzigwe, Ubo ba Kalivali.",
+        "CIIINDULULO:",
+        "Ndaboola Mwami, Ndaboola lino Ndisanzye,",
+        "Mubulowa ubo bwa Kalivali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kunyina nce jisi, Ulakundiyumya, bubi bwangu",
+        "Ubusanzye bube busalala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngu Jesu undiita mu luyando lwakwe,",
+        "Kuti ndi musyome bwini Mulengi wa zyoonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tulumbe bulowa, luse lufutusya,",
+        "Cipego Klistu watupa, Tube mbuli nguwe."
+      ]
+    }
+  ]
+}

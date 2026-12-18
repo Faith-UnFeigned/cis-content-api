@@ -1,0 +1,84 @@
+{
+  "index": "173",
+  "number": 173,
+  "title": "Korabe Nyancha Ime",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Korabe nyancha ime as'omwaga,",
+        "Aroro okage gwaisire gokwa;",
+        "Chaka kobara ebisio obwate,",
+        "Nokumie mon' obuya bwa Nyasae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bar' ebisio, 'kemo ekemo,",
+        "Many' eki Nyasa' atomire,",
+        "Bar' ebisio, 'kemo ekemo,",
+        "Nokumie 'buya bwa Nyasae mono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Korabe kwarosire n'egurube,",
+        "Gokwarengereirie kwabuirwe,",
+        "Chaka kobara ebiso obwate,",
+        "'Mogoko ay' ogotera nonyore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bar' ebisio, 'kemo ekemo,",
+        "Many' eki Nyasa' atomire,",
+        "Bar' ebisio, 'kemo ekemo,",
+        "Nokumie 'buya bwa Nyasae mono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ker'okorora enibo y'abande,",
+        "Inyor' eira y'enibo ya Kristo,",
+        "Bar'ebisi' otagore ne chibesa,",
+        "Ng'eria yao nenka ere igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bar' ebisio, 'kemo ekemo,",
+        "Many' eki Nyasa' atomire,",
+        "Bar' ebisio, 'kemo ekemo,",
+        "Nokumie 'buya bwa Nyasae mono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Igo as'esegi tagoichana,",
+        "Nyasa'ere bwanchire gotokonya,",
+        "Bar'ebisio 'malaika mbabeo,",
+        "Mbagokonye goika omoerio."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bar' ebisio, 'kemo ekemo,",
+        "Many' eki Nyasa' atomire,",
+        "Bar' ebisio, 'kemo ekemo,",
+        "Nokumie 'buya bwa Nyasae mono."
+      ]
+    }
+  ],
+  "revision": 2
+}

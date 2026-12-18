@@ -1,0 +1,53 @@
+{
+  "index": "290",
+  "number": 290,
+  "title": "Sebenzela uJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thaba! Siya sebenzel’ iNkosi Siya vuma ukuyenzela",
+        "Konke ekushoyo Yona kithi; Sizo kwenza ngokuphelele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ngaWe-ke! Sizoqhubeka, Ngokuthokoza",
+        "U sibusise Emsebenzini wAkho"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngokwenama siyashumayela, Ngothando lwaYo ezizweni",
+        "NoJes’ ubukhosi buka; Yise Uzothela izibusiso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ngaWe-ke! Sizoqhubeka, Ngokuthokoza",
+        "U sibusise Emsebenzini wAkho"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngothuthoba silandel’ iNkosi; Siyahamba ngokuphelela",
+        "Siyabaqondisa abeduki, Kulo iWundlu laY’iNkosi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ngaWe-ke! Sizoqhubeka, Ngokuthokoza",
+        "U sibusise Emsebenzini wAkho"
+      ]
+    }
+  ],
+  "revision": 1
+}

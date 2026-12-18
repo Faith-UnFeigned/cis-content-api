@@ -1,0 +1,84 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ndidzakutsatani",
+  "title_english": "I Will Follow Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndidzakutsatani Mbuye, Kuli konse mupita;",
+        "Ndidzakutsatani Mbuye, Inde n’dzakutsatani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzakutsatani Mbuye, Yemwe munandifera;",
+        "Ngakhale akukaneni, Ndidzakutsatani ’Nu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkana njira ndi ya minga Yopanda matakadzo,",
+        "Mukandikonzera Ine, Mokondwa n’dzatsata ’nu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzakutsatani Mbuye, Yemwe munandifera;",
+        "Ngakhale akukaneni, Ndidzakutsatani ’Nu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkana chisautso chidza, Kapena ndiyesedwa;",
+        "Mbuyenso anayesedwa, Ndidzamtsata mokondwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzakutsatani Mbuye, Yemwe munandifera;",
+        "Ngakhale akukaneni, Ndidzakutsatani ’Nu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkana ndipeze mavuto, Sindidzakukanani;",
+        "Mnazunzidwanso koopsa Ndidzatsatabe Inu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzakutsatani Mbuye, Yemwe munandifera;",
+        "Ngakhale akukaneni, Ndidzakutsatani ’Nu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "M’mafunde ndi mozamamo, Mudzanditsogolera;",
+        "M’nayenda m’mafunde kale, Ndidzakutsatani ’Nu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzakutsatani Mbuye, Yemwe munandifera;",
+        "Ngakhale akukaneni, Ndidzakutsatani ’Nu."
+      ]
+    }
+  ],
+  "revision": 1
+}

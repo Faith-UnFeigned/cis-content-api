@@ -1,0 +1,56 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "¡Oh Pastor divino, escucha!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "¡Oh Pastor divino!, escucha",
+        "a los que en este buen lugar,",
+        "como ovejas, congregados",
+        "te venimos a buscar.",
+        "Ven, oh Cristo; ven oh Cristo,",
+        "tu rebaño a apacentar"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Al perdido en el pecado,",
+        "su peligro harás sentir,",
+        "llama al pobre seducido,",
+        "déjale tu voz oír.",
+        "Al enfermo, al enfermo,",
+        "pronto dígnate acudir"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Guía al triste y fatigado,",
+        "al aprisco del Señor,",
+        "cría al tierno corderito,",
+        "a tu lado, buen Pastor,",
+        "con los pastos, con los pastos",
+        "de celeste y dulce amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "¡Oh Jesús!, escucha el ruego",
+        "y esta humilde petición.",
+        "Ven a henchir a tu rebaño",
+        "de sincera devoción.",
+        "Cantaremos, cantaremos",
+        "tu benigna protección."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,52 @@
+{
+  "index": "319",
+  "number": 319,
+  "title": "Mepɛ Sɛ Meyɛ Kristoni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mepɛ sɛ meyɛ Kristoni",
+        "Me komam', me komam';",
+        "Mepɛ sɛ meyɛ Kristoni",
+        "Me komam', Me komam', Me komam',",
+        "Mepɛ sɛ meyɛ Kristoni Me komam'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'W'ra, mepɛ sɛ meyɛ dɔfo",
+        "Me komam', me komam',",
+        "'W'ra, mepɛ sɛ meyɛ dɔfo",
+        "Me komam', Me komam', Me komam',",
+        "'W'ra, mepɛ sɛ meyɛ dɔfo Me komam'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'W'ra, mepɛ sɛ meyɛ Kronkron",
+        "Me komam', me komam',",
+        "'W'ra, mepɛ sɛ meyɛ Kronkron",
+        "Me komam', Me komam', Me komam',",
+        "'W'ra, mepɛ sɛ meyɛ Kronkron Me komam'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'W'ra, mepɛ sɛ mesɛ Yesu",
+        "Me komam', me komam',",
+        "'W'ra, mepɛ sɛ mesɛ Yesu",
+        "Me komam', Me komam', Me komam',",
+        "'W'ra, mepɛ sɛ mesɛ Yesu Me komam'."
+      ]
+    }
+  ],
+  "revision": 1
+}

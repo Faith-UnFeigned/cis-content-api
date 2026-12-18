@@ -1,0 +1,35 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "O Ntese Ke Tsamaye Nao",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Ntese Ke Tsamaye Nao, Modimo Jaaka Enoke;",
+        "O tshware seatla sa me, O bue ka bonolo le nna;",
+        "Lefa ke sa bone tsela, Jeso O tsamaye le nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga Ke Tsamae Ke Le Nosi; Sefefo Se Galefile;",
+        "Diru di ntshwara dinaong, Baba ba ntaletse gaufi;",
+        "O didimatse lewatle Morena tsamaya le nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fa Ke Ikhutsa Go Wena, Tsa Lefatshe Ke Lefela,",
+        "Ke eta ka pelokgale, Ke tla tsholetsa mokgoro,",
+        "Ke be ke bone Sione, Mmoloki tsamaya le nna."
+      ]
+    }
+  ],
+  "revision": 1
+}

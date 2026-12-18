@@ -1,0 +1,83 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Re Ya Go Baka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re Ya Go Baka Modimo Ka Morwa",
+        "Ka Jeso Yo’ suleng mme O tsogile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Halelujah kgalalelo, Haleluja amen",
+        "Haleluja kgalalelo, Re tsose gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re Ya Go Baka Modimo Ka Moya",
+        "’Sedi je le re bontshitseng Mmoloki"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Halelujah kgalalelo, Haleluja amen",
+        "Haleluja kgalalelo, Re tsose gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kgalalelo Go Kwana E Tlhabilweng",
+        "Yo’ belegeng dibe tsotlhe tsa rona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Halelujah kgalalelo, Haleluja amen",
+        "Haleluja kgalalelo, Re tsose gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kgalalelo Go Modimo O Tshwaro,",
+        "Yo’ re rekileng A re etelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Halelujah kgalalelo, Haleluja amen",
+        "Haleluja kgalalelo, Re tsose gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Re Tsose Gape Re Tlatse Lorato,",
+        "Re tsosiwe ka molelo wa godimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Halelujah kgalalelo, Haleluja amen",
+        "Haleluja kgalalelo, Re tsose gape"
+      ]
+    }
+  ],
+  "revision": 1
+}

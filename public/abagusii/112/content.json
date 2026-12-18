@@ -1,0 +1,64 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Tenena Ase Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenena ase Yeso,",
+        "Abarwani baye,",
+        "'Moki' ebendera igoro,",
+        "Tebaisa kobugwa!",
+        "Morae mogand' oye,",
+        "Bobui as'obobui",
+        "Mobabu' ababisa",
+        "Erio Krist' agambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tenena ase Yeso,",
+        "Igwera engoma,",
+        "Esegi yarorire,",
+        "'tuko ri' Obobui",
+        "Abaye mokorere,",
+        "korwani' ababisa",
+        "Remereri' emechando,",
+        "Ogokwa nokoba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tenena ase Yeso,",
+        "'Se chinguru chiaye",
+        "Naki amabok' aino,",
+        "Takobaisana;",
+        "Bek' enguba y'Enchili,",
+        "Gesa mogosaba;",
+        "'S'emerem' egotoka,",
+        "Timoirana nyuma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tenena ase Yeso,",
+        "Esegi neere;",
+        "Rero nario esegi,",
+        "ankio nobobui",
+        "Ere Oyorabue,",
+        "Gutwa y'obogima",
+        "Er'amo n'Omorwoti,",
+        "Mbagambe botambe."
+      ]
+    }
+  ],
+  "revision": 2
+}

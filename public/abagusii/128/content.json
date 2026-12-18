@@ -1,0 +1,48 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Rituko Richenu Mono",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rituko richenu mono,",
+        "Riatongetwe na Nyasae,",
+        "Totimoke rituko riaye,",
+        "Natosesenigwe mono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twatimokir' Esabato,",
+        "Twagokire gosasima;",
+        "N'ogotera tomobake,",
+        "Ase obwanchani bwaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tobake Nyasae mono,",
+        "Ase Yeso Omotoria;",
+        "Ase amanyinga aye,",
+        "Twanyorire okwabera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Kina ki'ebibe nogokwa,",
+        "Atokweret' Omotoria;",
+        "Tobwat' amachiko Aye,",
+        "Titosari' amang'an' Aye."
+      ]
+    }
+  ],
+  "revision": 2
+}

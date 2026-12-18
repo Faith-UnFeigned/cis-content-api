@@ -1,0 +1,69 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Lishisheni Ulupenga",
+  "title_english": "Watchman Blow Your Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lishisheni ulupenga. Mucenjeshe na bonse:",
+        "Bonse baleumfwe landwe, Babwelela ku mwabo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lishisheni ulupenga, Lishisheni konse fye; ",
+        "Lesa atupela bonse, Kusose landwe lyakwe "
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lishisheni pa mapili. Mumfimfi mumalungu:",
+        "Na kabinge pa fimana. Yesu e Mupusushi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lishisheni ulupenga, Lishisheni konse fye; ",
+        "Lesa atupela bonse, Kusose landwe lyakwe "
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lishisheni mumisebo. Kuli bonse baluba",
+        "Bebeni bonse beshibe, Tata atupembela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lishisheni ulupenga, Lishisheni konse fye; ",
+        "Lesa atupela bonse, Kusose landwe lyakwe "
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Abo bonse bafininwa, Banaka no bulanda;",
+        "Yesu ni Katula wabo. Alebelo kutusha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lishisheni ulupenga, Lishisheni konse fye; ",
+        "Lesa atupela bonse, Kusose landwe lyakwe "
+      ]
+    }
+  ],
+  "revision": 1
+}

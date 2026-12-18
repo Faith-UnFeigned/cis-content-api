@@ -1,0 +1,55 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Musiki Na Mambo Wangu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musiki mambo wangu",
+        "Zvese ngezvenyu",
+        "Chipo chenyu ndiro",
+        "Tsime rezvikomborero",
+        "Chipo chenyu ndiro",
+        "Tsime rezvikomborero"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ini chisikwa chenyu",
+        "Kune zvipo zvenyu",
+        "Rukudzo rwangu harunga",
+        "Kwani zvipo zvenyu",
+        "Rukudzo rwangu harunga",
+        "Kwani zvipo zvenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tenzi ndomupenyi",
+        "Zvese zviri zvenyuRudo rwenyu runoda",
+        "Mwoyo, chipo chiduku",
+        "Rudo rwenyu runoda",
+        "Mwoyo, chipo chiduku"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zadza mweya wangu",
+        "Nesimba remutsa",
+        "Manzwi nezvidiso zvangu",
+        "Zvese zvive zvenyu",
+        "Manzwi nezvidiso zvangu",
+        "Zvese zvive zvenyu"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Nkugomezga Imwe",
+  "title_english": "My Faith Looks Up To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhugomezga imwe,",
+        "Mwana wa Chiuta, muponoski;",
+        "Mpulike nkhuromba, mufumye uheni",
+        "Kufuma kulero ndiwe winu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mundipe uchizi,",
+        "Undikhomeskenge, m'ndipamphuske;",
+        "Umo mkandifwira, ndimo kuwirenge",
+        "Kutemweska kwane nga ndi moto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakwenda mu chisi,",
+        "Vitima mu mtima, mundikore;",
+        "Chisi chiukepo, vitima vimare;",
+        "Ntha nditisoweso kuli Imwe."
+      ]
+    }
+  ]
+}

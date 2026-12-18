@@ -1,0 +1,38 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Sejas Louvado",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sejas louvado, Rei Criador da natura!",
+        "Louva, minha alma, louva com zelo e ternura!",
+        "Louva ao Senhor pelo insondável amor,",
+        "Cálido amor que perdura!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sejas louvado, Tu que o Universo conduzes!",
+        "Sob Tuas asas, paz e conforto produzes!",
+        "Haja louvor pelo Teu dom redentor,",
+        "Príncipe eterno das luzes!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sejas louvado, pelo cuidado paterno!",
+        "sobre a verdade ergues Teu reino superno!",
+        "Teu, o louvor seja somente, Senhor,",
+        "Por Teu amor sempiterno!"
+      ]
+    }
+  ],
+  "revision": 1
+}

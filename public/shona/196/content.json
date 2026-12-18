@@ -1,0 +1,68 @@
+{
+  "index": "196",
+  "number": 196,
+  "title": "Simba Riri Muropa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ungasununguke muchitema? Riripo simba mumaropa;",
+        "Ungakurire here chitema? Riripo simba muropa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune simba rinoshamisa, Muropa reNyenye...",
+        "Kune simba rinoshamisa, Mumaropa’wo eNyennye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ungasununguke mukuchiwa? Riripo simba, mumaropa",
+        "Uya paKalvari unochena Riripo simba muropa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune simba rinoshamisa, Muropa reNyenye...",
+        "Kune simba rinoshamisa, Mumaropa’wo eNyennye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munoda kucheneswa sechando Riripo simba, mumaropa,",
+        "Mavara asambwa neroparo Riripo simba muropa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune simba rinoshamisa, Muropa reNyenye...",
+        "Kune simba rinoshamisa, Mumaropa’wo eNyennye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Munoda here kumushandira! Riripo simba mumaropa;",
+        "Unoda kuimba nekukudza; Riripo simba muropa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune simba rinoshamisa, Muropa reNyenye...",
+        "Kune simba rinoshamisa, Mumaropa’wo eNyennye."
+      ]
+    }
+  ],
+  "revision": 1
+}

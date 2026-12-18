@@ -1,0 +1,85 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Jeso 'sedi La Lefase",
+  "title_english": "Jesus, The Light Of The World",
+  "hymnal_references": "CS 313",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mangeloi ge 'a opela",
+        "Jeso 'sedi lefaseng",
+        "Kgalalelo Moreneng",
+        "Jeso 'sedi lefaseng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tsama 'a 'seding Le le botse",
+        "Tlang mo phadimong ya tšhegofatšo",
+        "Le re phadimele nako tšohle",
+        "Jeso sedi la 'fase"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsogang bohle ka 'thabo",
+        "Jeso 'sedi la 'fase",
+        "Tlang phenong ya godimo",
+        "Jeso 'edi la 'fase"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tsama 'a 'seding Le le botse",
+        "Tlang mo phadimong ya tšhegofatšo",
+        "Le re phadimele nako tšohle",
+        "Jeso sedi la 'fase"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kreste o kgabišitšwe",
+        "Jeso 'sedi lefaseng",
+        "Moren'a bosafelego",
+        "Jeso 'sedi lefaseng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tsama 'a 'seding Le le botse",
+        "Tlang mo phadimong ya tšhegofatšo",
+        "Le re phadimele nako tšohle",
+        "Jeso sedi la 'fase"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Retang Kgoši ya khutšo",
+        "Jeso 'sedi la 'fase",
+        "Retang tšatši la toka",
+        "Jeso 'sedi la 'fase"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tsama 'a 'seding Le le botse",
+        "Tlang mo phadimong ya tšhegofatšo",
+        "Le re phadimele nako tšohle",
+        "Jeso sedi la 'fase"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "index": "077",
+  "number": 77,
+  "title": "A Hi Landzeni La Vo Lahleka",
+  "title_english": "Seeking The Lost",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Hi Landzeni La Vo Lahleka, Hi Va Vuyisa Tintswalweni,",
+        "Hi Va Nyika Marito Ya Yesu, La Nge Tanani Namuntlha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fambani Kulekule Etintshaveni, Mi Va Vuyisa Lava Nga Lahleka, Entlhambini Wa Muponisi Werhu, Yesu La Feleke Vaendla Swivi.",
+        "Bass:\tFambani Kulekule Etintshaveni Va Vuyiseni",
+        "Entlhambini Va Lava Lahlekeke Yesu Nyimpfana Ya Vudyohi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Hi Landzeni Lavo Lahleka, Mi Va Vuyisa Eka Yesu,",
+        "Mi Va Kombeta Ndlela Yo Vuya, Leyi Yaka Eka Xikwembu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fambani Kulekule Etintshaveni, Mi Va Vuyisa Lava Nga Lahleka, Entlhambini Wa Muponisi Werhu, Yesu La Feleke Vaendla Swivi.",
+        "Bass:\tFambani Kulekule Etintshaveni Va Vuyiseni",
+        "Entlhambini Va Lava Lahlekeke Yesu Nyimpfana Ya Vudyohi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loko Yesu A Va Vitanile,",
+        "Va Ta N’wi Landza Hi Minkarhi, A Hi landzeni Lava Lovaka, Va Vuya Hinkwavo Ka Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fambani Kulekule Etintshaveni, Mi Va Vuyisa Lava Nga Lahleka, Entlhambini Wa Muponisi Werhu, Yesu La Feleke Vaendla Swivi.",
+        "Bass:\tFambani Kulekule Etintshaveni Va Vuyiseni",
+        "Entlhambini Va Lava Lahlekeke Yesu Nyimpfana Ya Vudyohi."
+      ]
+    }
+  ]
+}

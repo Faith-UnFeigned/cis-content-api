@@ -1,0 +1,61 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Aho Njyanye Na Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aho njyanye na Yesu mb'amahoro,",
+        "Ahw'anyobora hose mur'iyi si.",
+        "Aho njya tutajyanye nta kinyura,",
+        "Iyo njyanye na Yesu ntacyo ntinya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aho njyanye nawe,",
+        "nta kintinyisha,",
+        "Aho njyanye na Yesu mb'amahoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aho njyanye na Yesu sinigunga,",
+        "Nubw'izindi nshuti zampemukira;",
+        "Nubw'anyobora mu nzir'iruhije,",
+        "Aho njyanye na Yesu ndanezerwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aho njyanye nawe,",
+        "nta kintinyisha,",
+        "Aho njyanye na Yesu mb'amahoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Njyanye na Yesu sinatiny'urupfu,",
+        "N'iyo ngoswe n'umwijima w'icyago,",
+        "Nzi ko nzakanguk'ubutazongera,",
+        "Kujarajarira mur'iy'isi mbi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aho njyanye nawe,",
+        "nta kintinyisha,",
+        "Aho njyanye na Yesu mb'amahoro."
+      ]
+    }
+  ]
+}

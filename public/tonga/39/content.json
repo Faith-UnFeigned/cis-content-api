@@ -1,0 +1,69 @@
+{
+  "index": "039",
+  "number": 39,
+  "title": "Bwe Liyumu",
+  "title_english": "My Hope Is Built",
+  "hymnal_references": "CS 294 AH 212 CH 581 SDAH 522",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kulangila kwangu konse, Kuli mu bulowa bwakwe,",
+        "Ndasyoma Jesu  a like, Nguwa ka ndi salulula"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu alike, ndiBbwe oyu",
+        "Zimana nsi zi yandi pe, Zimana nsi zi yandi pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na mu dima wa musisa, Ndajata luse luyumu;",
+        "Na kuba ma penzyi abe, Nda tijila kuli nguwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu alike, ndiBbwe oyu",
+        "Zimana nsi zi yandi pe, Zimana nsi zi yandi pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bulow&#213; acizuminano, Zindi vuna muma sunko;",
+        "Bamwi ni bawa kucibi, Ndiya kukala a nguwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu alike, ndiBbwe oyu",
+        "Zimana nsi zi yandi pe, Zimana nsi zi yandi pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A kubola a mukunga, Ndayanda a kantambule,",
+        "Nsisamide bululami, Nsi takwe kaambo awalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu alike, ndiBbwe oyu",
+        "Zimana nsi zi yandi pe, Zimana nsi zi yandi pe."
+      ]
+    }
+  ]
+}

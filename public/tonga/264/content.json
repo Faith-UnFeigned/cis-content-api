@@ -1,0 +1,89 @@
+{
+  "index": "264",
+  "number": 264,
+  "title": "Buzuba Busalala",
+  "title_english": "Holy Day Jehovah's Rest",
+  "hymnal_references": "AH 381 CH 654",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Buzuba busalala, Bwa mvwiki ya kulenga",
+        "Bumaninzya imvwiki, Leza watupa tonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bola, bola, bola, bola, Buzuba bwa nSabata,",
+        "(Bola, bola, bola, bola, bola, bola, bola, bola)",
+        "Leza wa buleleka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mazuba cisambomwe, Wakamana mulilo,",
+        "Buzuba bwa ciloba, Twa lyokezya anguwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bola, bola, bola, bola, Buzuba bwa nSabata,",
+        "(Bola, bola, bola, bola, bola, bola, bola, bola)",
+        "Leza wa buleleka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Banji babusandula, Bakomba mubutanzi,",
+        "Jula Bbuku uzyibe, Baibele lya kaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bola, bola, bola, bola, Buzuba bwa nSabata,",
+        "(Bola, bola, bola, bola, bola, bola, bola, bola)",
+        "Leza wa buleleka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bazyi kasimpe bati, Muntu wa busandula,",
+        "Kuzwa ku malemgelo, nSabata njiya Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bola, bola, bola, bola, Buzuba bwa nSabata,",
+        "(Bola, bola, bola, bola, bola, bola, bola, bola)",
+        "Leza wa buleleka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nenda yiya mwi Bbuku, Ndazyiba I nSabata,",
+        "Elyo nda mucilila, Kunyina nzila imbi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bola, bola, bola, bola, Buzuba bwa nSabata,",
+        "(Bola, bola, bola, bola, bola, bola, bola, bola)",
+        "Leza wa buleleka."
+      ]
+    }
+  ]
+}

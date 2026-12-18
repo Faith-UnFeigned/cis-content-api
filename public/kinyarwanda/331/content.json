@@ -1,0 +1,27 @@
+{
+  "index": "331",
+  "number": 331,
+  "title": "Mwuka Wera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aha hantu har'amahoro,",
+        "Kandi hari n'Umwuka Wera w'Uhoraho,",
+        "Kandi n'umuntu wese uhari,",
+        "Afit'umunezero mwinshi bihebuje."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwuka Wera We, We numa nziza,",
+        "Ubane natwe, Utwuzuz'urukundo,",
+        "Turaguhimbaza kuk'uduhira,",
+        "Turataha tudashidikanya",
+        "yuko duhiriwe twese."
+      ]
+    }
+  ]
+}

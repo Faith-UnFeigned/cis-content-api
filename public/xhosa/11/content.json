@@ -1,0 +1,83 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ndiza Kukulandela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndokulandela msindisi, Ngawo onke amaxa;",
+        "Xa ukhoyo ndolandela, Ewe, ndokulandela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokulandela Msindisi, Waphalaza igazi;",
+        "Noxa bonke bekudela, Ngothando ndolandela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nox’ indlela inameva, Igqunywe emanzini;",
+        "Leyo ndlela wayihamba, Ngako ndokulandela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokulandela Msindisi, Waphalaza igazi;",
+        "Noxa bonke bekudela, Ngothando ndolandela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nakuzo ezi nkathazo Ndilingeka kanzima;",
+        "Nkos’ uyayazi nendlela, Ngako ndokulandela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokulandela Msindisi, Waphalaza igazi;",
+        "Noxa bonke bekudela, Ngothando ndolandela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Naxa ndiv’ ukhathazeko, ndinguy’ odeliweyo;",
+        "wena wahlungiswayo nje, Ngako ndokulandela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokulandela Msindisi, Waphalaza igazi;",
+        "Noxa bonke bekudela, Ngothando ndolandela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Naxa umlambo uzele, Ndowuwela ndinaWe;",
+        "Wena wahamba elwandle, Ngako ndokulandela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokulandela Msindisi, Waphalaza igazi;",
+        "Noxa bonke bekudela, Ngothando ndolandela."
+      ]
+    }
+  ],
+  "revision": 1
+}

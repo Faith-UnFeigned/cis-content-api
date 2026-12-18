@@ -1,0 +1,44 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Cristo Vem",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cristo vem com grande majestade",
+        "Sua obra terminar.",
+        "Oh, louvai o Rei da eternidade",
+        "Que virá aqui reinar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rei da paz, sim, vem reinar",
+        "E vem levar-nos para o lar.",
+        "Vem, Senhor Jesus, reinar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Já se ouve o clarinar nos ares",
+        "Da trombeta angelical,",
+        "Que anuncia em todos os lugares",
+        "O chamado divinal."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rei da paz, sim, vem reinar",
+        "E vem levar-nos para o lar.",
+        "Vem, Senhor Jesus, reinar."
+      ]
+    }
+  ],
+  "revision": 1
+}

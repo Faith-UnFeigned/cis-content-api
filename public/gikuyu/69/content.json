@@ -1,0 +1,40 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Nihari Mwihoko Wa Goro (NZK 162)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩharĩ mwĩhoko, wa goro mũno ma,",
+        "Gũkĩra ikeno cia thĩĩno, Iria itarĩ kĩene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwĩ na njata theru, Irutaga ũtheri,",
+        "Kũrĩ ithuĩ hĩndĩ ya gĩkuũ, Na nĩyo kũriũka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngoro ciarũario, gwĩtigĩra, ngaanja;",
+        "Mũgaambo nĩ ũtwĩraga, Ngai nĩatwendeete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mũgaambo nĩũroiga uumĩte Kalvari,",
+        "Njata nĩ ũtheri wa igũrũ, Na mwĩhoko witũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

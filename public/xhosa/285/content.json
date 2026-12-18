@@ -1,0 +1,53 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Kukho Indawo Yokuphumla",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kukho indawo yophumlo, Kufuphi kubawo;",
+        "Aph’ isono singahluphi, Kufuphi kuBawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! Yesu, Msindis’ omhle Ovela kuBawo,",
+        "Sibambe silindile, Kufuphi kuBawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kukho indawo emnandi, Kufuphi kuBawo;",
+        "Apho kukho uMsindisi, Kufuphi kuBawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! Yesu, Msindis’ omhle Ovela kuBawo,",
+        "Sibambe silindile, Kufuphi kuBawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kukh’ indawo yolonwabo, Kufuphi kuBawo;",
+        "Ndawo yoxolo novuyo, Kufuphi kuBawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! Yesu, Msindis’ omhle Ovela kuBawo,",
+        "Sibambe silindile, Kufuphi kuBawo."
+      ]
+    }
+  ],
+  "revision": 1
+}

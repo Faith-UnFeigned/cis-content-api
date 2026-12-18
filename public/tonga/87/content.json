@@ -1,0 +1,51 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Tata Twa Boola Kulindiwe",
+  "title_english": "Father We Come To Thee",
+  "hymnal_references": "CS 526 AH 244 CH 599",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tata, tulabola Ta tukwe Mugwasyi Ndiwe ciyubilo, Tuula kwita;",
+        "Nyika ila siya Nakuti kotako; Ba muko manisyi Tata wesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tata, tula bola, ta tu siyi, Twa bola tu vune, Tula lila"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuvune munkondo, Tuvune mu mamba Vuna myoyo yesu, Nitubula;",
+        "Mukubula nguzu, Kotuko manisya; Tuyanda inguzu zituyumye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tata, tula bola, ta tu siyi, Twa bola tu vune, Tula lila"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tupe luse lwako Tube bana bako; Bamba kwenda kwesu Mu kubyabi",
+        "Twa ku ko mbelela, Limwi tukasike; Ku nkomwe imbotu, Ya ku julu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tata, tula bola, ta tu siyi, Twa bola tu vune, Tula lila"
+      ]
+    }
+  ]
+}

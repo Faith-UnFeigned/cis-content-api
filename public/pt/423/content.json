@@ -1,0 +1,38 @@
+{
+  "index": "423",
+  "number": 423,
+  "title": "Música Celeste",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Que música celete vem das vagas do mar;",
+        "Comove minha'lma qual santa canção;",
+        "São as vozes de anjos soando no ar,",
+        "A mim estão cantando celeste saudação."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Do Jordão nas lindas praias, me detenho a orar,",
+        "E com fervente prece estendo a mão;",
+        "Ó, envia os Teus anjos, amável Jesus!",
+        "E deixa-me cantar, sim, a santa canção."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Em forte borrasca que infunde pavor,",
+        "Não tenho temor se Jesus me guiar,",
+        "Pois a santa melodia envolveu-me de amor;",
+        "Junto ao coro dos anjos desejo cantar."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "303",
+  "number": 303,
+  "title": "Nysaye Oneno Ka Winyo Odwaro Gore Piny",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyasaye oneno ka winyo",
+        "odwaro gore piny;",
+        "Ka En ohero winyo cha,",
+        "ang`eyo kohera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oheroa, oheroa,",
+        "ang`eyo kohera;",
+        "Ka En ohero winyo cha,",
+        "ang`eyo kohera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thiepe duto manie e piny,",
+        "Nyasaye nochweyogi;",
+        "Ka Nyasaye ohero thiepe,",
+        "ang`eyo kohera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oheroa, oheroa,",
+        "ang`eyo kohera;",
+        "Ka En ohero winyo cha,",
+        "ang`eyo kohera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyasaye olosogi duto,",
+        "kendo oritogi;",
+        "To an bende oparo an,",
+        "ang`eyo kohera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oheroa, oheroa,",
+        "ang`eyo kohera;",
+        "Ka En ohero winyo cha,",
+        "ang`eyo kohera."
+      ]
+    }
+  ],
+  "revision": 2
+}

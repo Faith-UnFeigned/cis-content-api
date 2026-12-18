@@ -1,0 +1,68 @@
+{
+  "index": "057",
+  "number": 57,
+  "title": "Mi Dios me ama",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mi Dios me ama, él me ha salvado;",
+        "mi Dios me ama, él me ama a mí."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Y lo repito: Mi Dios me ama,? mi Dios me ama,",
+        "él me ama a mí."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cautivo estuve en el pecado;",
+        "cautivo estuve, sin Salvador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Y lo repito: Mi Dios me ama,? mi Dios me ama,",
+        "él me ama a mí."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Envió a Cristo para librarme;",
+        "envió a Cristo y me libró."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Y lo repito: Mi Dios me ama,? mi Dios me ama,",
+        "él me ama a mí."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Me ha invitado por su Palabra;",
+        "me ha invitado con tierno amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Y lo repito: Mi Dios me ama,? mi Dios me ama,",
+        "él me ama a mí."
+      ]
+    }
+  ],
+  "revision": 1
+}

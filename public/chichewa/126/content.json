@@ -1,0 +1,69 @@
+{
+  "index": "126",
+  "number": 126,
+  "title": "Ilipo Nyimbo Ndikonda",
+  "title_english": "Since I Have Been Redeemed",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ilipo nyimbo ndikonda Kuyimba ineyo,",
+        "Ya Yesu Mbuye wangayo, Ch’omboledwere ’ne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntaomboledwa ’ne, Ndzalemekezatu dzina la Ambuyeyo.",
+        "Ntaomboledwa ’ne, Ndidzalemekeza dzinalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakukwanitsa mtimanga Ndi Yesu Khristuyo;",
+        "Ndichita chifuniro ’ke, Ch’omboledwere ’ne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntaomboledwa ’ne, Ndzalemekezatu dzina la Ambuyeyo.",
+        "Ntaomboledwa ’ne, Ndidzalemekeza dzinalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ilipo mboni yangayo, Ch’omboledwere ’ne.",
+        "Yochotsa nkhawa, manthanso, Ch’omboledwere ’ne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntaomboledwa ’ne, Ndzalemekezatu dzina la Ambuyeyo.",
+        "Ntaomboledwa ’ne, Ndidzalemekeza dzinalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Alipo malo angawo, Wandikonzera ’Ye.",
+        "Kumene ndidzakhalako, Ntaomboledwa ’ne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntaomboledwa ’ne, Ndzalemekezatu dzina la Ambuyeyo.",
+        "Ntaomboledwa ’ne, Ndidzalemekeza dzinalo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,60 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "E Bucibusa E Busekesha",
+  "title_english": "What A Fellowship",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E busibusa, e busekesha",
+        "Lintu Yesu aletusunga;",
+        "Umutende pe aletupela,",
+        "Lintu tulemusumina fye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta-tu-ti-na Pantu Yesu e Katula;",
+        "Ta-tu-ti-na Lintu Yesu aletusunga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cawama nomba, ukukonka pe,",
+        "Lintu Yesu aletusunga,",
+        "Lubuto lwakwe munshila yesu,",
+        "Lintu tulemusumina fye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta-tu-ti-na Pantu Yesu e Katula;",
+        "Ta-tu-ti-na Lintu Yesu aletusunga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tatwakatine, mwenso takuli,",
+        "Lintu Yesu aletusunga;",
+        "Atupela pe mutende wakwe,",
+        "Lintu tulemusumina fye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta-tu-ti-na Pantu Yesu e Katula;",
+        "Ta-tu-ti-na Lintu Yesu aletusunga."
+      ]
+    }
+  ],
+  "revision": 1
+}

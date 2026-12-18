@@ -1,0 +1,69 @@
+{
+  "index": "211",
+  "number": 211,
+  "title": "Mfula Ye Palo",
+  "title_english": "Showers Of Blessing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kukabe mfula ye pa-lo, Bulayo bwa kutemwa;",
+        "Nshita isuma ike-sa, Kufuma kuli Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mfula ye palo Eyo tulekabila;",
+        "Mu luse lwenu twalomba, Imfula ya bupalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kukabe mfula ye pa-lo, Yakutubukulula;",
+        "Mu mpili na mu miko-nko, Monse mukabe mfula"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mfula ye palo Eyo tulekabila;",
+        "Mu luse lwenu twalomba, Imfula ya bupalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kukabe mfula ye pa-lo, Ikafuma ku mulu:",
+        "Ikapelwa yakutwa-fwa, Kusose shiwi Lyakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mfula ye palo Eyo tulekabila;",
+        "Mu luse lwenu twalomba, Imfula ya bupalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kukabe mfula ye pa-lo, Yalaisa fye bwangu:",
+        "Tulapile kuli Lesa, No kwita pali Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mfula ye palo Eyo tulekabila;",
+        "Mu luse lwenu twalomba, Imfula ya bupalo"
+      ]
+    }
+  ],
+  "revision": 1
+}

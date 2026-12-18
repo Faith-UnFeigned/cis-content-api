@@ -1,0 +1,48 @@
+{
+  "index": "249",
+  "number": 249,
+  "title": "Tal como soy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tal como soy de pecador,",
+        "sin otra fianza que tu amor,",
+        "a tu llamado vengo a ti,",
+        "Cordero de Dios, heme aquí."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tal como soy, buscando paz,",
+        "en mi desgracia y mal tenaz,",
+        "combate rudo siento en mí",
+        "Cordero de Dios, heme aquí."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tal como soy, con mi maldad,",
+        "miseria, pena y ceguedad,",
+        "pues hay remedio pleno en ti,",
+        "Cordero de Dios, heme aquí."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tal como soy, me aceptarás;",
+        "perdón y alivio me darás,",
+        "pues tu promesa ya creí,",
+        "Cordero de Dios, heme aquí."
+      ]
+    }
+  ],
+  "revision": 1
+}

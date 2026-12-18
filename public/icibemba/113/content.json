@@ -1,0 +1,69 @@
+{
+  "index": "113",
+  "number": 113,
+  "title": "Aleita",
+  "title_english": "Calling",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ne cikuku Yesu aleita 'we, Kwita iwe na ine;",
+        "A-Ii pa mwinshi alekulolela, Kulolela na ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Isa ... Isa ... We waluba we bwela-;",
+        "No kutemwa Yesu alepapata.: ati, \"We mubi isa.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ci-nshi wakokwele lya le papata Kuli iwe na ine;",
+        "Walashima shime lyo alekwita, Kwita iwe na ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Isa ... Isa ... We waluba we bwela-;",
+        "No kutemwa Yesu alepapata.: ati, \"We mubi isa.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I-nshita ifyo ileyo lubilo, Kuli iwe na ine;",
+        "Bu-shiku bwa mfwa nabupalamina, Pali iwe na ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Isa ... Isa ... We waluba we bwela-;",
+        "No kutemwa Yesu alepapata.: ati, \"We mubi isa.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "To-ntonkanya ubulayo alaya, Kuli iwe na ine;",
+        "Na-ngu twabipa kuti atwelela, 'lelo iwe na ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Isa ... Isa ... We waluba we bwela-;",
+        "No kutemwa Yesu alepapata.: ati, \"We mubi isa.\""
+      ]
+    }
+  ],
+  "revision": 1
+}

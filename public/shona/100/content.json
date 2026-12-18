@@ -1,0 +1,50 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Jesu Ndishamwari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ndishamwari wedu,",
+        "M’takuri wezvitadzo",
+        "Isu tinokomborerwa",
+        "Unonzwa minamato",
+        "O tashaya runyararo",
+        "Tinorwadzwa mumoyo",
+        "Kuti tisabvumira’zvo",
+        "Zvese kuna Jesu’yo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuti isu tinoyedzwa",
+        "Zvimwezve tatambudzwa",
+        "Tisarasa rudairo",
+        "Namata kuna Jesu",
+        "Ndiye shamwari wedi’ko",
+        "Kutakura dambudzo",
+        "Unonzwa kutadza kwedu",
+        "Bvumira kuna Jesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuti tashaya masimba",
+        "Taneta nemutoro",
+        "Muponesi Mubatsiri",
+        "Bvumira kuna Jesu",
+        "Vashamwari vakushora?",
+        "Namata kuna Jesu",
+        "Iye unokutambira",
+        "Kumbira kuna Jesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

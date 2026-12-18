@@ -1,0 +1,57 @@
+{
+  "index": "166",
+  "number": 166,
+  "title": "Thanthwe Long’ambika",
+  "title_english": "Rock Of Ages",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thanthwe long’ambikatu,",
+        "Ndibisale momwemu!",
+        "Madzi ndipo mwaziwo",
+        "Zotuluka m’nthitimo,",
+        "Zinditsuke m’mtima mbu!",
+        "Zindilimbikitsetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ntchito zanga zonsezo,",
+        "Sizikondweretsa ’Nu;",
+        "Ndikazigwiritsadi,",
+        "Ndikalira nsonizi,",
+        "Zonse sizikwanazi,",
+        "Koma Yesu yekhayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M’manja mwanga chabe bi,",
+        "Mtanda ndingogwiradi;",
+        "Maliseche mveke ’ne,",
+        "Ndili ndekha, msunge ’ne,",
+        "Ndithawire mtsinjewo,",
+        "Munditsuke m’mtimamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "M’moyo uno kunsiku,",
+        "Pena ndimwaliratu,",
+        "Mmene ndidzaukanso",
+        "Tionane masowo;",
+        "Thanthwe long’ambikatu,",
+        "Ndibisale momwemu."
+      ]
+    }
+  ],
+  "revision": 1
+}

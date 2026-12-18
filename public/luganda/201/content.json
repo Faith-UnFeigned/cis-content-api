@@ -1,0 +1,65 @@
+{
+  "title": "Yesu Alaba Ennyonyi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu alaba ennyonyi",
+        "nga zigwa ku ttaka,",
+        "Obang(a) azaagala bwatyo,",
+        "Nange anjagala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anjagala, Anjagala,",
+        "Mmanyi ng’anjagala;",
+        "Obang(a) ennyonyi,",
+        "Nange anjagala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ayambaza amalanga,",
+        "Erangi ennungi ennyo;",
+        "Nga bwayagal(a) ebimuli,",
+        "Nange anjagala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anjagala, Anjagala,",
+        "Mmanyi ng’anjagala;",
+        "Obang(a) ennyonyi,",
+        "Nange anjagala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ebitono n’ebinene,",
+        "byonna yabitonda;",
+        "Anajjukirang(a) ababe,",
+        "Anaabaagalanga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anjagala, Anjagala,",
+        "Mmanyi ng’anjagala;",
+        "Obang(a) ennyonyi,",
+        "Nange anjagala."
+      ]
+    }
+  ],
+  "revision": 1,
+  "number": 201,
+  "index": "201"
+}

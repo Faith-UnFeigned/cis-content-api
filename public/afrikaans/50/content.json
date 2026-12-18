@@ -1,0 +1,64 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Net Soos ‘n Vader",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Net soos 'n Vader,",
+        "Sy kind verstaan,",
+        "So is die Heiland",
+        "Oor sondaars begaan.",
+        "Hy wag geduldig,",
+        "Sal nooit beskuldig,",
+        "Al was ons sondaars,",
+        "Hy neem ons tog aan."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Net soos 'n Vader",
+        "Neem Hy ons aan",
+        "Vol medelye,",
+        "As ons tot Hom gaan;",
+        "En wyl ons fluister,",
+        "Weet ons Hy luister,",
+        "Wat al ons diepste",
+        "Begeertes verstaan."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Net soos 'n Vader,",
+        "Immer getrou,",
+        "Skenk Hy ons sterkte",
+        "Wanneer ons verflou,",
+        "Dek ons verlede,",
+        "Hoor ons gebede,",
+        "Ken ons in wese",
+        "En sien ons berou."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Net soos 'n Vader",
+        "Sal Hy ons lei",
+        "En deur Sy liefde",
+        "Van sonde bevry;",
+        "Hy rig ons skrede,",
+        "Skenk ons Sy vrede,",
+        "En sal ons Vader",
+        "In ewigheid bly."
+      ]
+    }
+  ],
+  "revision": 1
+}

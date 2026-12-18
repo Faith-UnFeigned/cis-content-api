@@ -1,0 +1,56 @@
+{
+  "index": "305",
+  "number": 305,
+  "title": "Zuwa Laluta",
+  "title_english": "The Sun Has Set",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zuwa laluta, zuwa laluta,",
+        "Fumu tigone makora."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mdima wafika, mdima wafika,",
+        "Mtisunge tose makora."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tizomerezge, tizomerezge,",
+        "Zakwananga zithu zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mtigowokere, mtigowokere,",
+        "Mauheni ghithu ghose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mutigoneke, mutigoneke,",
+        "Mutigoneke mu mtende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Tawana winu, tawana winu,",
+        "Dada withu mkutitemwa."
+      ]
+    }
+  ]
+}

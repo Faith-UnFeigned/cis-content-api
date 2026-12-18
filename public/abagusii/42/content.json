@@ -1,0 +1,92 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "'Gwancha Tikogokwaneka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bwanchani Yes'anyanchete,",
+        "Agankwer'omosalaba;",
+        "Erio nyaberwe ebibe,",
+        "Tibogokwaneka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwanchani mbogokwaneka",
+        "(Gokwaneka),",
+        "Bwanachani mbogokwaneka",
+        "(Gokwaneka);",
+        "Bwanchani Yes'anyanchete,",
+        "Tibogokwaneka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Boror' obong'anyorete,",
+        "Gatwekw'engata y'amagwa;",
+        "Erio mbe moyo botambe,",
+        "Tibogokwaneka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwanchani mbogokwaneka",
+        "(Gokwaneka),",
+        "Bwanachani mbogokwaneka",
+        "(Gokwaneka);",
+        "Bwanchani Yes'anyanchete,",
+        "Tibogokwaneka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Morembe mbwate as'Are,",
+        "Ansororera Nyasae;",
+        "Bobui as'amanying'aye,",
+        "Tibogokwaneka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwanchani mbogokwaneka",
+        "(Gokwaneka),",
+        "Bwanachani mbogokwaneka",
+        "(Gokwaneka);",
+        "Bwanchani Yes'anyanchete,",
+        "Tibogokwaneka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mogoko mbwate Kar'ang'e,",
+        "Ko ndaire tindi kwoboa;",
+        "Gosemeria mbwate as'are,",
+        "Tikogokwaneka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwanchani mbogokwaneka",
+        "(Gokwaneka),",
+        "Bwanachani mbogokwaneka",
+        "(Gokwaneka);",
+        "Bwanchani Yes'anyanchete,",
+        "Tibogokwaneka."
+      ]
+    }
+  ],
+  "revision": 2
+}

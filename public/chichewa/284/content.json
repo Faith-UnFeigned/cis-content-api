@@ -1,0 +1,60 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Popita Masikuwa",
+  "title_english": "While The Days Are Going By",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuli anthu obvutika, Popita masikuwa,",
+        "Kuli anthu akutopa, Popita masikuwa;",
+        "Ngati tiwakondwetsa, Poyenda ulendowu",
+        "Zabwino ticitetu, Popita masikuwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Masiku apita, Masiku apita,",
+        "Zabwino ticitetu! Popita masikuwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kulibe nthawi yotaya, Popita masikuwa;",
+        "Mukhale osangalala, Popita masikuwa;",
+        "Dziko liri m’cisoni, Misozi ndi maliro;",
+        "Thandiza obvutika, Popita masikuwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Masiku apita, Masiku apita,",
+        "Zabwino ticitetu! Popita masikuwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zotimanga tizisiya, Popita masikuwa;",
+        "Modzi ndi mmodzi atsala, Popita masikuwa",
+        "Zabwino tidzakhala, ponse ponse zimera;",
+        "Tidzakhala okondwa, Popita masikuwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Masiku apita, Masiku apita,",
+        "Zabwino ticitetu! Popita masikuwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

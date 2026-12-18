@@ -1,0 +1,65 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "'Bana Bagater'Agwo Kare",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Bana bagater'agwo kare,",
+        "'Kero Yes'arinet'etigere;",
+        "Hosana, Hosana,",
+        "Hosana Igoro mono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mater'omogoko,",
+        "'Bana bater'amater'omogoko,",
+        "Mater' omogoko,",
+        "Yes'anchet'amatera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nanchete aigwe ogotera,",
+        "Komotogi'Omorwoti O igoro;",
+        "Hosana, Hosana",
+        "Hosana igoro mono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mater'omogoko,",
+        "'Bana bater'amater'omogoko,",
+        "Mater' omogoko,",
+        "Yes'anchet'amatera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Natoter'ogoter'okuya,",
+        "Na baria Omogand'oborigwe;",
+        "Hosana, Hosana,",
+        "Hosana igoro mono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mater'omogoko,",
+        "'Bana bater'amater'omogoko,",
+        "Mater' omogoko,",
+        "Yes'anchet'amatera."
+      ]
+    }
+  ],
+  "revision": 2
+}

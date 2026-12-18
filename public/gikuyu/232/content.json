@@ -1,0 +1,68 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Uka Kwi Jesu Ndukaarege (NZK 99)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "ũka kwĩ Jesũ ndũkaarege, ũka ũmũthĩ ũmwĩtĩkie,",
+        "Tondũ arĩ haha Jesũ mwene, Agĩkwĩra, “ũka”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tũgakena mũno mũno ma, Twagirio gũcooka kwagana,",
+        "Tũtũũre nake Mũhonokia, Tene o na tene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "ũka kwĩ Jesũ ndũkaarege, Reke Ibuku rĩgũtaare,",
+        "Nĩrĩo rĩandĩke njĩra yake, Nake ekuuga “ũka”."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tũgakena mũno mũno ma, Twagirio gũcooka kwagana,",
+        "Tũtũũre nake Mũhonokia, Tene o na tene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "ũka kwĩ Jesũ ndũkaarege, igua mũgaambo ũcio wake,",
+        "Rĩu ũmwĩtĩkie ũgĩkene, Tondũ ekuuga “ũka”."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tũgakena mũno mũno ma, Twagirio gũcooka kwagana,",
+        "Tũtũũre nake Mũhonokia, Tene o na tene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "ũka kwĩ Jesũ ndũkaarege, Ngai nĩekwenda agũciare,",
+        "Na ũndũ wa Jesũ akuohere, Nake ekuuga “ũka”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tũgakena mũno mũno ma, Twagirio gũcooka kwagana,",
+        "Tũtũũre nake Mũhonokia, Tene o na tene."
+      ]
+    }
+  ],
+  "revision": 1
+}

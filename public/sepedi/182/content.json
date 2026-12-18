@@ -1,0 +1,85 @@
+{
+  "index": "182",
+  "number": 182,
+  "title": "Moso Wa Gauta",
+  "title_english": "Gleams Of The Golden Morning",
+  "hymnal_references": "CH 547",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Meso ya gauta e batametše",
+        "Jeso o tlo tla",
+        "Go tšeela bana ba Gagwe",
+        "Legaeng la bona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re bona 'sedi la moso 'a gauta",
+        "Le phunyeletša bosegong",
+        "Re bona 'sedi la moso 'a gauta",
+        "Le bula lebitla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Taelo ya efangedi e tloga",
+        "E eya ditšhabeng",
+        "Monyadi a ka se diege",
+        "Go letša phalafala"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re bona 'sedi la moso 'a gauta",
+        "Le phunyeletša bosegong",
+        "Re bona 'sedi la moso 'a gauta",
+        "Le bula lebitla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O tla le mangeloi",
+        "O theoga legodimong",
+        "Moahlodi o tlo iša ba Gagwe",
+        "Moo ba ka se sa hwago"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re bona 'sedi la moso 'a gauta",
+        "Le phunyeletša bosegong",
+        "Re bona 'sedi la moso 'a gauta",
+        "Le bula lebitla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge ba kgogana le baratiwa",
+        "Ba tlo kopana",
+        "Megokgo ya bao ba llago",
+        "E tlo phumolwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re bona 'sedi la moso 'a gauta",
+        "Le phunyeletša bosegong",
+        "Re bona 'sedi la moso 'a gauta",
+        "Le bula lebitla"
+      ]
+    }
+  ]
+}

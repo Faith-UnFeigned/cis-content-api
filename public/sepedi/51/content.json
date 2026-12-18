@@ -1,0 +1,69 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Re Kolobetše",
+  "title_english": "Baptize Us Anew",
+  "hymnal_references": "CH 525",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re kolobetše ka matla a Gago",
+        "Ka 'rato le moya re batamele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya go rapela Morena Jeso",
+        "Ka ‘rato le moya re kolobetše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga se re loke, re tšhilafetše",
+        "Re tlatšwe mo tšhileng ya sebe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya go rapela Morena Jeso",
+        "Ka ‘rato le moya re kolobetše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moya wa legodimo theoga",
+        "Re kgopela kgaugelo re batamele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya go rapela Morena Jeso",
+        "Ka ‘rato le moya re kolobetše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Theetša ntšu le tšwago Godimo",
+        "Le re: O moratuwa, O wa nkgahliša"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya go rapela Morena Jeso",
+        "Ka ‘rato le moya re kolobetše"
+      ]
+    }
+  ]
+}

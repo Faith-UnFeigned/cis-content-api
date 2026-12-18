@@ -1,0 +1,47 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Imins'Itandat'Ishize",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imins'itandat'ishize,",
+        "Indi Sabat'itangiye.",
+        "Nezezwa no kuruhuka,",
+        "Mur'uyu muns'uhiriwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nimuze mushim'Umwami,",
+        "Wabahaye kuruhuka.",
+        "Umugisha w'uyu munsi,",
+        "Urut'uw'iyindi yose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tunezerwe mu mitima,",
+        "Twishimir'ibyo mw'ijuru.",
+        "Mu buruhukiro bwacu,",
+        "Ku Mwami nyir'Isabato."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ituza riva mw'ijuru,",
+        "Ritwuzure twebwe twese,",
+        "Hos'itorero ry'Imana,",
+        "Rikir'imitima myinshi."
+      ]
+    }
+  ]
+}

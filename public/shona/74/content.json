@@ -1,0 +1,65 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Kuunza Misumbu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dyara mangwanani, mbeu’dzo dzemutsa",
+        "Dyara masikati, nemumanheru",
+        "Mira kupupura, nguva yekucheka",
+        "Tichafara nekuunza misumbu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unza misumbu, unza misumbu",
+        "Tichafara nekuunza misumbu",
+        "Unza misumbu, unza misumbu",
+        "Tichafara nekuunza misumbu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dyara mukujeka, dyara pane bvute",
+        "Usatye makore, m’basa raJesu",
+        "Basa richapera, minda ichachekwa",
+        "Tichafara nekuunza misumbu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unza misumbu, unza misumbu",
+        "Tichafara nekuunza misumbu",
+        "Unza misumbu, unza misumbu",
+        "Tichafara nekuunza misumbu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Enda nekuchema, dyara kuna Tenzi",
+        "Kana nekushaya kufadza kwedu",
+        "Kuti taripedza, achachingamidza",
+        "Tichafara nekuunza misumbu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unza misumbu, unza misumbu",
+        "Tichafara nekuunza misumbu",
+        "Unza misumbu, unza misumbu",
+        "Tichafara nekuunza misumbu"
+      ]
+    }
+  ],
+  "revision": 1
+}

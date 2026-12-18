@@ -1,0 +1,104 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "Ngaka E Kgolo",
+  "title_english": "The Great Physician",
+  "hymnal_references": "AH 118 CH 530",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngaka e kgolo e kgauswi",
+        "Jes o pelo tlhomogi",
+        "O bolela tsebe e kwe",
+        "Ekwa lentšu la Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O opelwa Godimong",
+        "O ratwa le ke batho",
+        "Monate go Opelwa",
+        "Jeso ya rategang"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dibe tšohle di tshwarelwe",
+        "Ekwa lentšu la Jeso",
+        "Godimo ke rotošetšwe",
+        "Ke wale mphapahlogo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O opelwa Godimong",
+        "O ratwa le ke batho",
+        "Monate go Opelwa",
+        "Jeso ya rategang"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Go išwe kgalalelo",
+        "Go ina la ga Jeso",
+        "Ke rata Mophološi",
+        "Leina la ga Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O opelwa Godimong",
+        "O ratwa le ke batho",
+        "Monate go Opelwa",
+        "Jeso ya rategang"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ga go ya tlošang letswalo",
+        "Kantle ga Mophološi",
+        "Moya o felela tshepong",
+        "Go ina la ga Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O opelwa Godimong",
+        "O ratwa le ke batho",
+        "Monate go Opelwa",
+        "Jeso ya rategang"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ge a tla le mphapahlogo",
+        "Serwalo sa bophelo",
+        "Re tlo dula lehlakoreng",
+        "Re bolele phološo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O opelwa Godimong",
+        "O ratwa le ke batho",
+        "Monate go Opelwa",
+        "Jeso ya rategang"
+      ]
+    }
+  ]
+}

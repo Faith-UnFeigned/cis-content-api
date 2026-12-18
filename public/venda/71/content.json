@@ -1,0 +1,59 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "lo nwalwa Naa Dzina langa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murena zwa shangoni, a si tshithu kha nne,",
+        "Ndi lilela u dzhena henengei tadulu,",
+        "Ndi vhe hone-vho buguni yau tadulu,",
+        "Mmbudze Yesu, dzina langa lo nwalwa naa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lone lo nwalwa naa? lone dzina langa",
+        "Li nga vha lo nwalwa naa, lone lo dzina langa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Murena ndi na zwivhi zwinzhisa vhukuma,",
+        "Fhedzi malofha a Ngwana o fanela nne,",
+        "Na ilo fulufhedziso lo nwaliwaho,",
+        "’Ndi do ni tanzwa zwivhi zwa nga sa Mahada’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lone lo nwalwa naa? lone dzina langa",
+        "Li nga vha lo nwalwa naa, lone lo dzina langa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mudi ri yaho khawo nndu ndi dza vhudi,",
+        "Hu dzula vhakhethwa vha re na nguvho tshena,",
+        "A hu nga dzheni zwothe zwithu zwire na tshikha,",
+        "Vharunwa vha a linda, langa lo nwalwa naa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lone lo nwalwa naa? lone dzina langa",
+        "Li nga vha lo nwalwa naa, lone lo dzina langa?"
+      ]
+    }
+  ],
+  "revision": 1
+}

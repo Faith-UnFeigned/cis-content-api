@@ -1,0 +1,37 @@
+{
+  "index": "175",
+  "number": 175,
+  "title": "Nyagasani, Turakwiragije",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyagasani, Turakwiragije, Turagukennye cyane;",
+        "Turagire mu bwatsi butoshye, Turakwiyeguriye;",
+        "Nyagasani, Nyagasani, Niwe waducunguye;",
+        "Nyagasani, Nyagasani, Niwe waducunguye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ubu tur'abawe rwose Mwami, Tureban'imbabazi;",
+        "Turinde, Tur'umukumbi wawe, Twe guteshuk'inzira;",
+        "Nyagasani, Nyagasani, Nyamuneka twumvire;",
+        "Nyagasani, Nyagasani, Nyamuneka twunvire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wasezeranye k'uzatwakira, N'ubwo tur'abangizi;",
+        "Udufitiy'imbabazi nyinshi, N'ubuntu buhebuje;",
+        "Nyagasani, Nyagasani, Turakugarukira;",
+        "Nyagasani, Nyagasani, Turakugarukira."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "index": "227",
+  "number": 227,
+  "title": "Sefapanong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’Moloki O ts’olotse mali, A shoa Morena ’ka;",
+        "A itela A ba nchoela seboko see kang ’na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fapanong, fapanong, moo ke boneng leseli le moroalo oapelo oa roloa,",
+        "Ka tumelo ka bona leseli, ’Me joale ke ntse ke le thabong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na ke ka liketso tsa ka, A sholeng sefateng;",
+        "Kutloelo-bohloko, rato ke tse fetisisang"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fapanong, fapanong, moo ke boneng leseli le moroalo oapelo oa roloa,",
+        "Ka tumelo ka bona leseli, ’Me joale ke ntse ke le thabong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Marotholi a masoabi a ke ka a lefa;",
+        "Ke ’na enoa Morena ’ka ke tla ke le joalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fapanong, fapanong, moo ke boneng leseli le moroalo oapelo oa roloa,",
+        "Ka tumelo ka bona leseli, ’Me joale ke ntse ke le thabong."
+      ]
+    }
+  ],
+  "revision": 1
+}

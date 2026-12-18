@@ -1,0 +1,69 @@
+{
+  "index": "245",
+  "number": 245,
+  "title": "Takuli Ishina Limbi",
+  "title_english": "No Other Name",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Takuli Ishina limbi ilyo ifwe twatemwa,",
+        "Lilasekesha bangeli na baKristu pano nse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ... Yesu ... Takuli Ishina limbi.",
+        "Yesu ... Yesu ... Takuli Ishina limbi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Takuli Ishina limbi lyakutusekelesha;",
+        "Takuli Ishina limbi, Kuti twasekelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ... Yesu ... Takuli Ishina limbi.",
+        "Yesu ... Yesu ... Takuli Ishina limbi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ninjishiba nkamumona, Lintu akamoneka;",
+        "No kumfwa, \"Wacita bwino,\" Nkaba no kusekela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ... Yesu ... Takuli Ishina limbi.",
+        "Yesu ... Yesu ... Takuli Ishina limbi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nga afwaya nalabomba, Mwi bala lyakwe muno;",
+        "Ndeti mumpalile fyonse, Mashiwi ne milimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ... Yesu ... Takuli Ishina limbi.",
+        "Yesu ... Yesu ... Takuli Ishina limbi."
+      ]
+    }
+  ],
+  "revision": 1
+}

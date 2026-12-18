@@ -1,0 +1,53 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Ku Khona Izwe Elihle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Li khon’ izwe elihl’ impela,  Se si bon’ ukukhanya kwalo;",
+        "uBaba wethu u khona le,  U yasakhela izindlu ke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khona le... Pambili... Sobuthen’ ezweni elihle...",
+        "Khona le... Pambili... Sobuthen’ ezweni elihle..."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si zohlabel’ ezwen’elihle, Ingoma yeNkosi yakhona;",
+        "Inhliziy’ asoze zakhala, Ezweni lelo lokuphumla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khona le... Pambili... Sobuthen’ ezweni elihle...",
+        "Khona le... Pambili... Sobuthen’ ezweni elihle..."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "KuBaba wethu ophezulu; Si zohlokomisa ngodumo;",
+        "Ngale ‘Sipho esing’ uJesu, Imhla yonk’ abe Sibusiso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khona le... Pambili... Sobuthen’ ezweni elihle...",
+        "Khona le... Pambili... Sobuthen’ ezweni elihle..."
+      ]
+    }
+  ],
+  "revision": 1
+}

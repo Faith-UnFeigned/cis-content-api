@@ -1,0 +1,65 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Katlholo E Beilwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Katlholo E Beilwe, Kwalo Di Butswe;",
+        "Re tla ema jang tsatsing jeo,",
+        "Mogang tsotlhe Modimo, Moatlhodi,",
+        "O lekanyang tshiamong?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla ema jang tsatsing jeo?",
+        "Re tla ema jang tsatsing jeo?",
+        "A re tla fitlhelwa re tlhaela?",
+        "Kana dibe di tlhatswitswe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tiro E Simolola Mo Go Baswi,",
+        "Go latela ba ba tshelang;",
+        "Katlholo ya ’Gwe e tla ema",
+        "Dikwalong tsa Modimo,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla ema jang tsatsing jeo?",
+        "Re tla ema jang tsatsing jeo?",
+        "A re tla fitlhelwa re tlhaela?",
+        "Kana dibe di tlhatswitswe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Tla Ema Jang Go Tlhotlhomisiwa,",
+        "’Be tsa rona di senolwa,",
+        "Go atlhotswe gotlhe kgotleng eo,",
+        "Go se boipiletso?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla ema jang tsatsing jeo?",
+        "Re tla ema jang tsatsing jeo?",
+        "A re tla fitlhelwa re tlhaela?",
+        "Kana dibe di tlhatswitswe?"
+      ]
+    }
+  ],
+  "revision": 1
+}

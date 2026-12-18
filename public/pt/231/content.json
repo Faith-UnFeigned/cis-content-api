@@ -1,0 +1,65 @@
+{
+  "index": "231",
+  "number": 231,
+  "title": "Tenho um Hino em Meu Coração",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenho um hino em meu coração,",
+        "Que Jesus modula assim:",
+        "\"Ouve, Eu contigo estou na dor,",
+        "Ou no riso até o fim.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Jesus eu louvo,",
+        "Pois feliz estou.",
+        "Sigo então cantando",
+        "Quando após Seus passos vou."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Arruinada a minha vida foi,",
+        "Dissipada em tristes ais,",
+        "Mas Jesus as cordas consertou,",
+        "Desferiu sons divinais."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Jesus eu louvo,",
+        "Pois feliz estou.",
+        "Sigo então cantando",
+        "Quando após Seus passos vou."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sou feliz, oh, graça sem igual!",
+        "Mui markdowne sempre estou,",
+        "Pois Jesus me deu paz perenal;",
+        "Eis porque louvores dou."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Jesus eu louvo,",
+        "Pois feliz estou.",
+        "Sigo então cantando",
+        "Quando após Seus passos vou."
+      ]
+    }
+  ],
+  "revision": 1
+}

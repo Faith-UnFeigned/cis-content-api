@@ -1,0 +1,38 @@
+{
+  "index": "450",
+  "number": 450,
+  "title": "Beautiful Zion",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Beautiful Zion, built above,",
+        "Beautiful city that I love,",
+        "Beautiful gates of pearly white,",
+        "Beautiful temple, God its light."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Beautiful trees forever there,",
+        "Beautiful fruit they always bear,",
+        "Beautiful rivers gliding by,",
+        "Beautiful fountains never dry."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Beautiful crowns on every brow,",
+        "Beautiful palms the conquerors show,",
+        "Beautiful robes the ransomed wear,",
+        "Beautiful all who enter there."
+      ]
+    }
+  ],
+  "revision": 1
+}

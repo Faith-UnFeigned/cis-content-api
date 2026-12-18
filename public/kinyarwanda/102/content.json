@@ -1,0 +1,59 @@
+{
+  "index": "102",
+  "number": 102,
+  "title": "Hanze Har'Umushyitsi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hanze har'umushyitsi, Kingura!",
+        "(Mukingurire, mukingurire!)",
+        "Yahoz'ategereje, Kingur'ubu!",
+        "(Mukingurire, mukingurire!)",
+        "Kingurir'Umukiza, Ataraguhitaho;",
+        "Yes'Umwana w'Imana; Kingur'ubu!",
+        "(Mukingurire, mukingurire!)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ugurur'umutima, Kingura!",
+        "(Mukingurire, mukingurire!)",
+        "N'uzuyaz'aragenda, Kingur'ubu!",
+        "(Mukingurire, mukingurire!)",
+        "Niwe nshuti-magara; Azajy'akurengera,",
+        "Kand'akurind'iteka: Kingur'ubu!",
+        "(Mukingurire, mukingurire!)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntiwumv'ukw'akwinginga? Kingura!",
+        "(Mukingurire, mukingurire!)",
+        "Muhitemw'ubu ngubu, Kingur'ubu!",
+        "(Mukingurire, mukingurire!)",
+        "Ahagaze ku rugi; Azaguhesh'ihirwe,",
+        "Maz'ujy'umuhimbaza; Kingur'ubu!",
+        "(Mukingurire, mukingurire!)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Akir'uwo mushyitsi, Kingura!",
+        "(Mukingurire, mukingurire!)",
+        "Azasangira nawe, Kingur'ubu!",
+        "(Mukingurire, mukingurire!)",
+        "Azakubabarira; Iby'isi nibishira,",
+        "Akujyane mw'ijuru;  Kingur'ubu!",
+        "(Mukingurire, mukingurire!)"
+      ]
+    }
+  ]
+}

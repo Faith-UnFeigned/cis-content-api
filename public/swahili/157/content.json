@@ -1,0 +1,68 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Mfalme yu Mlangoni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfalme yu mlangoni, ndiye aliyetufia,",
+        "Mara wote wampendao, atawakusanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yuaja, yuaja, mlangoni anasimama,",
+        "Anakuja, anakuja, kuja kwake karibu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dalili za kuja kwake, zinazidi kutimizwa,",
+        "Karibuni wateule, watamlaki Bwana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yuaja, yuaja, mlangoni anasimama,",
+        "Anakuja, anakuja, kuja kwake karibu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sitafute duniani, amani wala furaha,",
+        "Mpaka Bwana arudi, dhambi kuondoa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yuaja, yuaja, mlangoni anasimama,",
+        "Anakuja, anakuja, kuja kwake karibu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tutakaa na Mwokozi, makaoni ya milele,",
+        "Daima tutafurahi, kuwa watu wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yuaja, yuaja, mlangoni anasimama,",
+        "Anakuja, anakuja, kuja kwake karibu."
+      ]
+    }
+  ],
+  "revision": 1
+}

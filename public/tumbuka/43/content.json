@@ -1,0 +1,48 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Awo Wafwira Mwa Yesu",
+  "title_english": "Asleep In Jesusi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Awo wafwira mwa Yesu,",
+        "wam'kuwuka mu chimwemwe",
+        "Wapumule mu mutende,",
+        "kwamburaso mtimbanizgi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Awo wafwira mwa Yesu,",
+        "wambura wofi na nyifwa.",
+        "MbamwaWi wakugomezga",
+        "m nkhongono za mtaski wawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Awo wafwira mwa Yesu,",
+        "wamkukhala mu mutende,",
+        "Vitima vyose kulije",
+        "pakwiza ye wazam'wuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Awo wafwira mwa Yesu,",
+        "mbata wamkuyipulika,",
+        "Wamkuwuka mu malaro,",
+        "kuruta na Fumu yawo."
+      ]
+    }
+  ]
+}

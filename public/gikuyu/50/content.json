@@ -1,0 +1,68 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Jesu Niarihite Thiiri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ nĩarĩhĩte thiirĩ, Mũhonokia Mũnene!",
+        "Tũkũũrĩtwo nowe wiki, Mũhonokia Mũnene!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mũhonokia Mũnene na mwega nĩ Jesũ!",
+        "Mũhonokia mũnene nĩ Mũrũ wa Ngai!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩ ngũgaatha wega mũno, Mũhonokia Mũnene!",
+        "Tondũ wa thakame yaku, Mũhonokia Mũnene!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mũhonokia Mũnene na mwega nĩ Jesũ!",
+        "Mũhonokia mũnene nĩ Mũrũ wa Ngai!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩatheretie ngoro yakwa, Mũhonokia Mũnene!",
+        "Tondũ wa thakame yaku, Mũhonokia Mũnene!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mũhonokia Mũnene na mwega nĩ Jesũ!",
+        "Mũhonokia mũnene nĩ Mũrũ wa Ngai!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nĩngũthiĩ thiritũ nake, Mũhonokia Mũnene!",
+        "Na njĩtĩkie ndeto ciake, Mũhonokia Mũnene!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mũhonokia Mũnene na mwega nĩ Jesũ!",
+        "Mũhonokia mũnene nĩ Mũrũ wa Ngai!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Mwami Nda Zyoka",
+  "title_english": "I've Wandered Far Away",
+  "hymnal_references": "CS 17 AH 186 CH 560 SDAH 296",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda ka zimina kwa Leza, Lino nda zyoka;",
+        "Nda kali kwenda mu kubi Mwami nda Zyoka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda zyoka, nda zyoka,  Nsi ka ku sii",
+        "Mwami ko ndi tambula Mwami nda zyoka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nda ka sowa myaka minji Lino nda zyoka",
+        "Limwi nda Leka nda lila, Mwami nda zyoka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda zyoka, nda zyoka,  Nsi ka ku sii",
+        "Mwami ko ndi tambula Mwami nda zyoka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda katala kwingaila, Lino nda zyoka",
+        "Ndila kondwa mazwi ako Mwami nda zyoka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda zyoka, nda zyoka,  Nsi ka ku sii",
+        "Mwami ko ndi tambula Mwami nda zyoka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu nku kusyoma kwangu, Lino nda zyoka",
+        "Jesu omwa kandi fwida, Mwami nda zyoka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda zyoka, nda zyoka,  Nsi ka ku sii",
+        "Mwami ko ndi tambula Mwami nda zyoka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndabula bulowa bwa kwe Lino nda zyoka",
+        "Ko ndi sanzya, kondi tubya Mwami nda zyoka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda zyoka, nda zyoka,  Nsi ka ku sii",
+        "Mwami ko ndi tambula Mwami nda zyoka."
+      ]
+    }
+  ]
+}

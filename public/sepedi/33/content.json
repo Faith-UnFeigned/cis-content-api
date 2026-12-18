@@ -1,0 +1,85 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "O Nketapele",
+  "title_english": "He Leadeth Me",
+  "hymnal_references": "AH 292 CH 393",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O nketepele Morena",
+        "A mantšu a tšwang Godimo",
+        "Gohle ke yang tše ke dirang",
+        "Jeso ke moetapele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nketapele Morena",
+        "Ka seatla o a nhlatla",
+        "Ke latele tshepagalong",
+        "Jeso ke moetapele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le ge go etla leswiwi",
+        "Le ka bo botse Edene:",
+        "Metseng lewatleng leo le wang",
+        "Jeso ke moetapele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nketapele Morena",
+        "Ka seatla o a nhlatla",
+        "Ke latele tshepagalong",
+        "Jeso ke moetapele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Morena ntshware seatla",
+        "ke se ngongorege tseleng",
+        "Ke kgotsofatšwe ke wena",
+        "Goba Jes 'o nketapele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nketapele Morena",
+        "Ka seatla o a nhlatla",
+        "Ke latele tshepagalong",
+        "Jeso ke moetapele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge modir 'wak 'o fedile",
+        "Ka mogau ke fentše",
+        "Nka se tšhabe le lehu",
+        "le Jordan 'o nketapele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nketapele Morena",
+        "Ka seatla o a nhlatla",
+        "Ke latele tshepagalong",
+        "Jeso ke moetapele"
+      ]
+    }
+  ]
+}

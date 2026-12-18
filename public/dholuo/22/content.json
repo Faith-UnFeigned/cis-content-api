@@ -1,0 +1,84 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Kik Ibarna, Yaye Jakonya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kik ibarna, yaye Jakonya,",
+        "Winji yuak mara;",
+        "In Kiluongo jo mamagi,",
+        "Mond` iluonga be."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu,",
+        "Winji yuak mara;",
+        "In Kiluongo jo mamagi,",
+        "mond` iluonga be."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "An kaparo ng`wono mari",
+        "chunya yudo kuwe;",
+        "Ka agoni chonga piny ka,",
+        "Jawarna, Konya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu,",
+        "Winji yuak mara;",
+        "In Kiluongo jo mamagi,",
+        "mond` iluonga be."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "An ageno nyingi kende,",
+        "Adwaro neni;",
+        "Changi chunya moseketho,",
+        "Wara gi rembi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu,",
+        "Winji yuak mara;",
+        "In Kiluongo jo mamagi,",
+        "mond` iluonga be."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Miwaso ohewa kodi,",
+        "To agombi nga`ng;",
+        "Ere ng`a maromo kodi",
+        "E piny gi polo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu,",
+        "Winji yuak mara;",
+        "In Kiluongo jo mamagi,",
+        "mond` iluonga be."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,54 @@
+{
+  "index": "500",
+  "number": 500,
+  "title": "Deus Sabe, Deus Ouve, Deus Vê",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Você que se sente pequeno,",
+        "Dirija seus olhos a Deus;",
+        "Não deixe que sombras o envolvam,",
+        "Entregue sua vida a Deus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Deus sabe o que vai dentro d'alma,",
+        "Deus ouve a oração suplicante,",
+        "Deus vê sua angústia e o acalma,",
+        "Deus faz de você um gigante.",
+        "Deus sabe o que vai dentro d'alma,",
+        "Deus ouve a oração suplicante,",
+        "Deus vê sua angústia e o acalma;",
+        "Deus sabe, Deus ouve, Deus vê."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Se a vida levou os castelos,",
+        "Que em sonhos você construiu,",
+        "Não dê por vencidos seus planos,",
+        "Entregue seus planos a Deus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Deus sabe o que vai dentro d'alma,",
+        "Deus ouve a oração suplicante,",
+        "Deus vê sua angústia e o acalma,",
+        "Deus faz de você um gigante.",
+        "Deus sabe o que vai dentro d'alma,",
+        "Deus ouve a oração suplicante,",
+        "Deus vê sua angústia e o acalma;",
+        "Deus sabe, Deus ouve, Deus vê."
+      ]
+    }
+  ],
+  "revision": 1
+}

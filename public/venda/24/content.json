@@ -1,0 +1,83 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Ndi U toda Tshothe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi U toda tshothe, Yesu wanga,",
+        "A nthusaho haho, nga mulalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "nne nga zwifhinga zwothe, ndi toda Murena,",
+        "Ndi de ndi fhatutshedzwe, Ndi da kha’we"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi U toda tshothe, dzula na nne,",
+        "Milingo a i di ndi na Iwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "nne nga zwifhinga zwothe, ndi toda Murena,",
+        "Ndi de ndi fhatutshedzwe, Ndi da kha’we"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi U toda tshothe, matunguni,",
+        "Ida-ha U nthuse, ndi sa do fa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "nne nga zwifhinga zwothe, ndi toda Murena,",
+        "Ndi de ndi fhatutshedzwe, Ndi da kha’we"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi U toda tshothe, mpfunze ndila,",
+        "Phetha-ha zwe Wa mpfulufhedzisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "nne nga zwifhinga zwothe, ndi toda Murena,",
+        "Ndi de ndi fhatutshedzwe, Ndi da kha’we"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndi U toda tshothe, Mukhethwa-Mukhethwa,",
+        "Nyite Wau tshothe, U Mutshidzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "nne nga zwifhinga zwothe, ndi toda Murena,",
+        "Ndi de ndi fhatutshedzwe, Ndi da kha’we"
+      ]
+    }
+  ],
+  "revision": 1
+}

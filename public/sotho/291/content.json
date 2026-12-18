@@ -1,0 +1,27 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "Ho Loketse Konyana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ho loketse Konyana! Ho Loketse Konyana!",
+        "Ho Loketse Konyana! Eo E hlabiloeng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khanya, Hallelujah! Faphang! Halelujah!",
+        "Khanya, Hallelujah! Ho Konyana.",
+        "’Moloki, ’muso o tle! Ripitla ’muso’a sebe,",
+        "Tlisa lemo tse s’kete, Konyana.",
+        "Re utloe nako tsohle! Re rata ho U roka,",
+        "Ho fihlela Zione, bona Konyana!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,59 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Nxa Bebizwa Phezulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nxa icilongo li khala nesikhathi si dlula;",
+        "Kofika usuku olumi njalo",
+        "Abasindisiweyo ezweni ba zobuthana;",
+        "Bebizwa phezulu ngi zobakhona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nxa sebe bizwa phezulu ( 3 times )",
+        "Bebizwa phezulu ngi zobakhona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngesikhathi esihle lapho sebevuswa bonke",
+        "Ba zoba nesimo esisha bonke",
+        "Abakhethiweyo uma sebeqoqelwa khona;",
+        "Bebizwa phezulu ngi zobakhona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nxa sebe bizwa phezulu ( 3 times )",
+        "Bebizwa phezulu ngi zobakhona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ma si yisebenzele iNkosi lize li shone;",
+        "Ngothando lweNkosi ma sitshelane,",
+        "Si ngafa u zophela umsebenzi wethu lapha",
+        "Bebizwa phezulu ngi zobakhona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nxa sebe bizwa phezulu ( 3 times )",
+        "Bebizwa phezulu ngi zobakhona"
+      ]
+    }
+  ],
+  "revision": 1
+}

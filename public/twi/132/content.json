@@ -1,0 +1,62 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Omommra, 'Gyidifo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O mommra, 'gyidifo, mō a mo ho sɛpɛ mo;",
+        "O mommra, O mommra mommra Betlehem;",
+        "Mommra mmɛhwɛ No wɔawo abɔfo Hen'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O mommra ma yensom No,",
+        "O mommra ma yensom No,",
+        "O mommra ma yensom No,",
+        "Yesu Kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Abɔfokuw, monto, monto dwom nkamfo No,",
+        "O mommra, mo a mote s'ro hɔ nyinaa:",
+        "'Anuonyam wɔ soro ma Onyankopɔn'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O mommra ma yensom No,",
+        "O mommra ma yensom No,",
+        "O mommra ma yensom No,",
+        "Yesu Kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yiw, 'Wura, akwaaba, wɔawo Wo 'nɔpa yi,",
+        "Wura Yesu, Wo na anuonyam wɔ Wo,",
+        "Agya no Asɛm aba honam mu nnɛ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O mommra ma yensom No,",
+        "O mommra ma yensom No,",
+        "O mommra ma yensom No,",
+        "Yesu Kristo."
+      ]
+    }
+  ],
+  "revision": 1
+}

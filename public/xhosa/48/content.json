@@ -1,0 +1,53 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Kuya Kubakho Uvuyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekupheleni sakuvuya, Sesibuthana ekhaya,",
+        "Size nezithungu zethu, Emzini omtsha khona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwaku vuywa, kwaku vuywa, Akupheli ukuvuya;",
+        "Gcoba, usuku luyeza, Lokubabutha bonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ingoma zaKhona zimnandi; Sakubonga ngentliziyo,",
+        "Sidumis’ i-Nkosi yethu, Emzini omtsha khona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwaku vuywa, kwaku vuywa, Akupheli ukuvuya;",
+        "Gcoba, usuku luyeza, Lokubabutha bonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kulindele ukugcoba, Izindlu zininzi khona;",
+        "Zalungiswa ke ngu-Yesu, Emzini omtsha khona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwaku vuywa, kwaku vuywa, Akupheli ukuvuya;",
+        "Gcoba, usuku luyeza, Lokubabutha bonke."
+      ]
+    }
+  ],
+  "revision": 1
+}

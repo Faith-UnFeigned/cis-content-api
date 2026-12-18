@@ -1,0 +1,54 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Yaka Abbwe",
+  "title_english": "Building On The Rock",
+  "hymnal_references": "CS 32 AH 213 CH 579",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tu la yaka a bbwe lipona, Jesu ndi Bbwe lya kale;",
+        "Eli liyumu kwi&#213;ma ali ndilyo, No lu ungisya luwo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eli Bbwe eli Bbwe tu la yaka a Bbwe, Tu yaka a Bbwe",
+        "Eli Liyumu Klistu ndii Bbwe lyesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bamwi ba yaka a musenga, Alubono lwa mu nyika;",
+        "Bamwi ba yaka mumapenzi mu mpuwo ya mu nyika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eli Bbwe eli Bbwe tu la yaka a Bbwe, Tu yaka a Bbwe",
+        "Eli Liyumu Klistu ndii Bbwe lyesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu yake a bbwe li tamani Jesu, Ndii Bbwe litaanzi,",
+        "Kulangila kutamani, Kwa lufutuko lwesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eli Bbwe eli Bbwe tu la yaka a Bbwe, Tu yaka a Bbwe",
+        "Eli Liyumu Klistu ndii Bbwe lyesu."
+      ]
+    }
+  ]
+}

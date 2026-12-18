@@ -1,0 +1,53 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Munzi Wa Davida",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munzi wa ni wa Davida ne ku na ni mulaka,",
+        "Musali na beile mwana mwa si celo sa komu,",
+        "Musali yo ki Maria; Jesu kreste Mwan'a hae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A shetumukela 'fasi A li Mulimu tota,;",
+        "Ndu ya Hae ki sitebule, mumbeta  ki si celo,",
+        "Na' pila ni linjebwe, Mulena ya kenile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwa bupilo bwa bwanana, Na kuteka, Na utwa;",
+        "Na lata, Na utwa mahe, Na huliswa ka musa,",
+        "Bana ba likanyise, ni bona ba kuteke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ki mutala kwa banana, Na hula sina luna,",
+        "Na fokola, A sa tusi, na menya ni ku lila,",
+        "Wa lu shwela makeke, mi U taba ni luna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Lu ta mu bona ka meto, ka 'lato la puluso,",
+        "Mwana yo munde, ya musa, Sali Mulena luna,",
+        "U etelela bana, kwa sibaka kwa ile."
+      ]
+    }
+  ],
+  "revision": 1
+}

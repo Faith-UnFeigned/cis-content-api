@@ -1,0 +1,68 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "Pelo E Hlatsoehileng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntho eo ke e kopang tseleng ea ka e liretse;",
+        "Le meleko e chesang, ntlhatsoisise, ntlhatsoisise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntlhatsoe kantle le ka hare ka mollo;",
+        "Leha ho le joang ha ke hane, sebe sona se shoe ruri se"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha u mpha pono e khanyang, kea thaba moeeng oa ka;",
+        "’Me haholo pelo e ncha ho hotle-hotle ho ’na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntlhatsoe kantle le ka hare ka mollo;",
+        "Leha ho le joang ha ke hane, sebe sona se shoe ruri se"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E, ha pelo e hoekile ke tla ateloa ke pono",
+        "Bophelong ba hau ho bonoa ho hloekileng, ho hloekileng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntlhatsoe kantle le ka hare ka mollo;",
+        "Leha ho le joang ha ke hane, sebe sona se shoe ruri se"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke hana tsel’e liretse le khopolo e lits’ila;",
+        "Leha ke leka ke loana ha kea hloeka, ha kea hloeka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntlhatsoe kantle le ka hare ka mollo;",
+        "Leha ho le joang ha ke hane, sebe sona se shoe ruri se"
+      ]
+    }
+  ],
+  "revision": 1
+}

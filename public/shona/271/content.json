@@ -1,0 +1,43 @@
+{
+  "index": "271",
+  "number": 271,
+  "title": "Nyangwe Zvitema Zvatsvuka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyangwe zvitema zvatsvuka, Zvichachena sechando",
+        "Nyangwe zvitema zvatsvuka, Zvichachena sechando",
+        "Kana zvatsvuka sengura, Zvichacheneswa,",
+        "Nyangwe zvitema zvatsvuka",
+        "Nyangwe zvitema zvatsvuka, Zvichachena sechandoZvichachena sechando"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inzvi rinokudaidza: Dzokera kuna Mwari",
+        "Inzvi rinokudaidza: Dzokera kuna Mwari",
+        "Anemutsa mukuru, Ane rudo zve",
+        "Inzvi rinokudaidza",
+        "Inzvi rinokudaidza: Dzokera kuna Mwari",
+        "Dzokera kuna Mwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Achakukanganwira, Zvitema zvako zvose",
+        "Agozvi kanganwa zvese, Zvitema zvako zvese",
+        "Tarisai kwandiri, Mwari adaro",
+        "Achakukanganwira",
+        "AchakukanganwiraZvitema zvako zvese,",
+        "Achazozvikanganwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

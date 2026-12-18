@@ -1,0 +1,66 @@
+{
+  "index": "295",
+  "number": 295,
+  "title": "Mema Nkhondo",
+  "title_english": "Sound Of The Battle Cry",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mema nkhondoyo, wadza mdaniyo,",
+        "Kweza mbendera ya Mbuye.",
+        "Konza zidazo, yimba nyimboyo,",
+        "Khazikikatu pa Mulungu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haya! ’nzathu, itilinda nkhondo,",
+        "Limbatu, nkhondo nja Yesu",
+        "Musafoke, m’thyole linga lao,",
+        "Mbuye ndi kazembe wathuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M’lake mdaniyo, m’yimbe m’njiramo,",
+        "Mpaka nkhondoyo ileka",
+        "Zida bvalani, mantha tayani,",
+        "Pitikitsani adaniwo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haya! ’nzathu, itilinda nkhondo,",
+        "Limbatu, nkhondo nja Yesu",
+        "Musafoke, m’thyole linga lao,",
+        "Mbuye ndi kazembe wathuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mlungu, muvefe, m’patse mphamvuyo,",
+        "M’tithandizetu, tipempha",
+        "Nkhondo itatha, titagonjetsa,",
+        "Mutipatse krona wa moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haya! ’nzathu, itilinda nkhondo,",
+        "Limbatu, nkhondo nja Yesu",
+        "Musafoke, m’thyole linga lao,",
+        "Mbuye ndi kazembe wathuyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

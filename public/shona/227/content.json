@@ -1,0 +1,59 @@
+{
+  "index": "227",
+  "number": 227,
+  "title": "Pamuchinjiko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muponesi mambo wangu, wandifira ini;",
+        "Akafira munhu, akaita seni here?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pamuchinjikondakaona kupenya,",
+        "Apo m’toro wemwoyo wabviswa (wabviswa)",
+        "Ndipo ndakazowamba kuona,",
+        "Zvino ndinozofara kwazvo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pam’sana pangu, Akaturikwa pamuti here?",
+        "Tsitsi, ngoni nerudo, Zvinoshamisa kwazvo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pamuchinjikondakaona kupenya,",
+        "Apo m’toro wemwoyo wabviswa (wabviswa)",
+        "Ndipo ndakazowamba kuona,",
+        "Zvino ndinozofara kwazvo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Urombo hahukwanisi, K’ripa mhosva yangu;",
+        "Tenzi ndizvipira, Ndizvo-chete ndingaite!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pamuchinjikondakaona kupenya,",
+        "Apo m’toro wemwoyo wabviswa (wabviswa)",
+        "Ndipo ndakazowamba kuona,",
+        "Zvino ndinozofara kwazvo."
+      ]
+    }
+  ],
+  "revision": 1
+}

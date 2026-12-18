@@ -1,0 +1,70 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Njye Nsingiz'Urukundo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Njye nsingiz'urukundo,",
+        "Nirwo rumbwiriza,",
+        "Kugirir'abandi neza,",
+        "Bakamenya Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Data we ko nd'umwana wawe!",
+        "Data we Ngukurikize!",
+        "Njye nsingiz'urukundo,",
+        "Nirwo rumbwiriza,",
+        "Kugirir'abandi neza,",
+        "Bakamenya Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iyi s'ibamw'ishavu,",
+        "N'ibyaha n'urupfu;",
+        "Ntibimbuza kuyobora",
+        "bamw'ibwami bwawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Data we ko nd'umwana wawe!",
+        "Data we Ngukurikize!",
+        "Njye nsingiz'urukundo,",
+        "Nirwo rumbwiriza,",
+        "Kugirir'abandi neza,",
+        "Bakamenya Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maz'ibyo nibishira,",
+        "Tuzabe mw'ijuru,",
+        "Tuzajye tuguhimbaza,",
+        "Mwami w'urukundo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Data we ko nd'umwana wawe!",
+        "Data we Ngukurikize!",
+        "Njye nsingiz'urukundo,",
+        "Nirwo rumbwiriza,",
+        "Kugirir'abandi neza,",
+        "Bakamenya Yesu."
+      ]
+    }
+  ]
+}

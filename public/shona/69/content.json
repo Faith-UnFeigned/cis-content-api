@@ -1,0 +1,65 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Kugara Petyo Pemvura Yeupenyu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tinozogara patyo payo",
+        "Mvura yeupenyu",
+        "Jesu anozomira iyo",
+        "Kuchingamidza’su"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tinozogara patyo payo",
+        "Mvura yeupenyu’wo",
+        "Jesu ndiye mvura idi",
+        "Mvura yeupenyu’wo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Apo taneta nekufamba",
+        "Tafara kugara",
+        "Uko mvura inowerera",
+        "Tinoona simba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tinozogara patyo payo",
+        "Mvura yeupenyu’wo",
+        "Jesu ndiye mvura idi",
+        "Mvura yeupenyu’wo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndizvo uyanyi kuna Kristu",
+        "Mvura yeupenyu",
+        "Munozoona ruponeso",
+        "Rwagadzirirwa isu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tinozogara patyo payo",
+        "Mvura yeupenyu’wo",
+        "Jesu ndiye mvura idi",
+        "Mvura yeupenyu’wo"
+      ]
+    }
+  ],
+  "revision": 1
+}

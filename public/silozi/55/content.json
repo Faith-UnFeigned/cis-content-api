@@ -1,0 +1,38 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "I Ta Ba Lili",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I ta ba lili Jesu fo u ka tahela?",
+        "Lu katezi lipilu ka tiyeho ya Hao;",
+        "I ta ba lili nako, ye lateha hahulu?",
+        "Zazi li ta benya lili kwa batu ba Hao?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ki nako ye kuma kai ye lu ta ina mo?",
+        "Ha u liyeha ku ta batu ba nyefula,",
+        "Lu bona ba tanga ba Hao ba wela mwa sibi,",
+        "Ba sikai ku luna ba itukisize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U zuse batu ba Hao, U lumele pizo.",
+        "Basepehi ba ta li, 'Jesu U kaufi',",
+        "Lu tukise maboni , lu itame makanda;",
+        "Bote ba itukise, ku bona Mulena."
+      ]
+    }
+  ],
+  "revision": 1
+}

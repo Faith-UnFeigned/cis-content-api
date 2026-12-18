@@ -1,0 +1,38 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "'Mochenu Omochenu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Mochenu Omochenu or' Omonguru,",
+        "Ekero bogokia tokobake Aye;",
+        "'Mochenu 'Monyamabera bw'echinguru,",
+        "Nay'omogambi kare na kare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Mochenu malaika bagosasima,",
+        "Babek' egutw'as'enyancha y'ekerore;",
+        "'Megand' emeganda bakogosasima,",
+        "Naye oreo kare na kare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Mochenu nony'omosunt'ogontuba,",
+        "Nonya titokoror'obonene bwao;",
+        "Nay'or' omochenu kobua bonsi,",
+        "'S'obwanchani, 'nguru n'obochenu."
+      ]
+    }
+  ],
+  "revision": 2
+}

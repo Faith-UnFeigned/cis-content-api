@@ -1,0 +1,68 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Fahleho Li Tla Bonana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fahleho li tla bonana, le Kreste Mopholosi;",
+        "Ke tla thaba ha ke ’mona Jesu Mothusi oa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fahleho li tla bonana ka nqane ho sebaka,",
+        "Fahleho li tla bonana, le Jesu Mopholosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke tla ’mona ho ler’otho, O sa ntsea nts’iretse;",
+        "Tsatsi le letle le ea tla, ke tla ’mona ka lona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fahleho li tla bonana ka nqane ho sebaka,",
+        "Fahleho li tla bonana, le Jesu Mopholosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tla thabela ho ’mona, ho lla ho tla feela;",
+        "Hohle ho hong ho sa tsejoeng, ho tla bonesoa hohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fahleho li tla bonana ka nqane ho sebaka,",
+        "Fahleho li tla bonana, le Jesu Mopholosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Faheho li tla bonana, le Mopholosi oa ka,",
+        "Re tla bonana le Eena, Jesu ’Moloki oa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fahleho li tla bonana ka nqane ho sebaka,",
+        "Fahleho li tla bonana, le Jesu Mopholosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

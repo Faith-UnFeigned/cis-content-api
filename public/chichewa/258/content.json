@@ -1,0 +1,33 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Chikhulupiriro Cimodzi Ca Moyo",
+  "title_english": "One Living Faith",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lamulo la Mulunguli, Sicinthu copanda pace;",
+        "Ndi lokhalitsa myayadi, Simau cabe, ndi moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lamulo lanu loyera, Mutikhulukirefe,",
+        "Langwiro mwa ilo lokha, Akunja sangalione."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khululukirani anu, Kwa zolakwa zao zonse,",
+        "Mithithandize kusunga Malamulowo angwiro."
+      ]
+    }
+  ],
+  "revision": 1
+}

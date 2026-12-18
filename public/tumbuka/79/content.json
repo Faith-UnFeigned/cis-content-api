@@ -1,0 +1,65 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Masika Ghacha",
+  "title_english": "Far And Near The Fields",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Masika ghacha wukani,",
+        "vinthu vyose vyatowa,",
+        "Pafupi na kutariso,",
+        "m'charu chose chapasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fumu mjisankhire winu,",
+        "waLime mLimo uwu,",
+        "Muwatume wakavune nyengo",
+        "yichaLi waka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Watumeni ku mulenji,",
+        "na nyengo ya muhanya,",
+        "Nanga dazi linganjira",
+        "wachite mlimo winu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fumu mjisankhire winu,",
+        "waLime mLimo uwu,",
+        "Muwatume wakavune nyengo",
+        "yichaLi waka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "imwe mwazomera mlimo,",
+        "chitani na kusangwa,",
+        "Pakumara mlimo winu,",
+        "kwamukuwa chimwemwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fumu mjisankhire winu,",
+        "waLime mLimo uwu,",
+        "Muwatume wakavune nyengo",
+        "yichaLi waka."
+      ]
+    }
+  ]
+}

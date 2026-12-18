@@ -1,0 +1,48 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "'Sabato Enchenu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Sabato enchenu,",
+        "'Banto bagokeire,",
+        "Toganyete koigw' eng'ana,",
+        "Chinkoro chigoke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Tuk'erio Esabato,",
+        "Neri'a'aye Tata,",
+        "Naintwe otosesenie",
+        "Tokogosasima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Seseni' abachenu,",
+        "Kero togosaba,",
+        "Togoker' ogotimoka,",
+        "Torend' Esabato."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chisabato chikoera",
+        "inse aiga,",
+        "Esabat'etakoera",
+        "Ntotimoke Igoro."
+      ]
+    }
+  ],
+  "revision": 2
+}

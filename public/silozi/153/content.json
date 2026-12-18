@@ -1,0 +1,40 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Lizazi La Moya Wa Ka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lizazi la moya wa ka, mupulusi ya lateha;",
+        "Inge ku ka tokwa lilu, le li ni pata ku wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni kwa ku lobala kwa ka, ibe ni n'o ku hupula;",
+        "Kuli ni pumule hande , fa sifuba sa mun'aka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musihali kaufela, ina nina ni no pila;",
+        "Ina ni 'na ni busihu, ha u li siyo na saba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha ni zuha u ni tuse, ni si ka ya mwa lifasi;",
+        "Mane ka lilato la hao, ni y'o fita kwa halimu."
+      ]
+    }
+  ],
+  "revision": 1
+}

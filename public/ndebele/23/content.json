@@ -1,0 +1,67 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Ngi Gcwalise Manje",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi gcwalise oMkhululi, NgoMoya oiNgcwele",
+        "U nguMhlobo wethu, Mfeli Woza, woz’ u zakhele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moya oiNgcwele Mina ngi kunxanele",
+        "Manjena ngi gcwalise Wena Moya woMsindisi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U ngangigcwalisa Wena, Indlela u yayazi",
+        "Ngi yakuswela-ke mina, Ngothando ngi gcwalise"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moya oiNgcwele Mina ngi kunxanele",
+        "Manjena ngi gcwalise Wena Moya woMsindisi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mina ngi buthakathaka, Enyaweni ngoguqa",
+        "NguWena wedw’ onamandla, Ngi size ngi yashona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moya oiNgcwele Mina ngi kunxanele",
+        "Manjena ngi gcwalise Wena Moya woMsindisi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wena Moy’ u yaduduza, Inhliziy’ ediniweThina bantu si yafisa, U ze u sigcwalise"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moya oiNgcwele Mina ngi kunxanele",
+        "Manjena ngi gcwalise Wena Moya woMsindisi"
+      ]
+    }
+  ],
+  "revision": 1
+}

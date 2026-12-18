@@ -1,0 +1,48 @@
+{
+  "index": "321",
+  "number": 321,
+  "title": "Que je sois comme...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Que je sois comme un rayon d'or",
+        "Qui vient du ciel et luit.",
+        "Que, sans faiblir, je brille encor’",
+        "Dans la plus sombre nuit."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Que je sois semblable à la fleur",
+        "Éclose sous mes pas,",
+        "Semant la joie et le bonheur",
+        "Chaque jour ici-bas."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Que je sache apaiser toujours",
+        "Les peines, les douleurs,",
+        "Parlant à chacun de l'amour",
+        "De Jésus, le Sauveur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Que je sois toujours le soutien",
+        "Des faibles, des exclus.",
+        "Force, santé, j'offre mon bien,",
+        "À toi, Seigneur Jésus."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "138",
+  "number": 138,
+  "title": "A Manhã de Luz",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A manhã de luz já está raiando,",
+        "Logo o Rei virá;",
+        "E Seu povo, então, para o lar eterno",
+        "Ele levará."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A manhã gloriosa está raiando,",
+        "Breve surgirá a luz!",
+        "A manhã gloriosa está raiando,",
+        "Eis que vem Jesus!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inda se ouve o som do evangelho eterno,",
+        "Não vos demoreis!",
+        "Pois bem cedo vem, e com majestade,",
+        "Cristo, o Rei dos reis."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A manhã gloriosa está raiando,",
+        "Breve surgirá a luz!",
+        "A manhã gloriosa está raiando,",
+        "Eis que vem Jesus!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Volverão à vida os queridos mortos,",
+        "Em exultação!",
+        "Que alegria infinda nos encontrarmos",
+        "Na eternal mansão!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A manhã gloriosa está raiando,",
+        "Breve surgirá a luz!",
+        "A manhã gloriosa está raiando,",
+        "Eis que vem Jesus!"
+      ]
+    }
+  ],
+  "revision": 1
+}

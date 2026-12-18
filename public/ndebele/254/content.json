@@ -1,0 +1,38 @@
+{
+  "index": "254",
+  "number": 254,
+  "title": "Dumis’ uJehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dumis’ uJehova Khon’ emagumbini",
+        "Vuk’ ubonge! Nas’ emukhathini",
+        "Zez’ uthando lwAkhe;",
+        "Nesis’ esikhona Ngokwenziwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Beth’ impalampala, Kwandiswe ngeqolo",
+        "Ngangodumo! Makulethw’ imtshingo",
+        "Kuhutshw’ injabulo, Phakamis’ iphimbo",
+        "Ngak’ okwAkhe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lapho ubabaza Thint’ intambo lezi",
+        "Kube mnandi! Yen’ uyashisiya",
+        "Wonke angaphezi, Esh’ ub’khulu bAkhe",
+        "EMdumisa"
+      ]
+    }
+  ],
+  "revision": 1
+}

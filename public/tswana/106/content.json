@@ -1,0 +1,71 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Re Tla Aga Mo Go Jeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re Tla Aga Mo Go Jeso Mo",
+        "Lefikeng ja bosakhutleng;",
+        "Jalo mogang matsubutsubu",
+        "A tsogang re tla ema."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tla aga Fikeng, tla aga Fikeng;",
+        "Re tla aga mo Lefikeng tota, Kresete Lefika.",
+        "A.T.&amp;B.",
+        "Re tla aga mo Lefikeng tota,",
+        "Re tla aga mo Lefikeng, tota,",
+        "Re tla aga mo Lefikeng tota, Kresete Lefika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bangwe Ba Aga Mo Mosaweng",
+        "Wa dikhumo tsa lefatshe;",
+        "Bangwe makhubung a boleo,",
+        "A tlotlo le kgatlhego."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tla aga Fikeng, tla aga Fikeng;",
+        "Re tla aga mo Lefikeng tota, Kresete Lefika.",
+        "A.T.&amp;B.",
+        "Re tla aga mo Lefikeng tota,",
+        "Re tla aga mo Lefikeng, tota,",
+        "Re tla aga mo Lefikeng tota, Kresete Lefika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Lo Ko Lo Age Mo Fikeng,",
+        "Motheong o o tlhomameng;",
+        "Tsholofelo ya poloko ya",
+        "Rona ke e tlhomameng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tla aga Fikeng, tla aga Fikeng;",
+        "Re tla aga mo Lefikeng tota, Kresete Lefika.",
+        "A.T.&amp;B.",
+        "Re tla aga mo Lefikeng tota,",
+        "Re tla aga mo Lefikeng, tota,",
+        "Re tla aga mo Lefikeng tota, Kresete Lefika."
+      ]
+    }
+  ],
+  "revision": 1
+}

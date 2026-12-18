@@ -1,0 +1,38 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Namhlanje",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngokwe ntswelo zangomso, Nkos’ Andithini;",
+        "Ndigcine ndinga ngcoliswa Ngale mini;",
+        "Ndigcine ndinga phambuki Ngokuthetha;",
+        "Yitywine imilebe yam Ngale mini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndifuna ukusebenza Ndithandaza;",
+        "Ndinga ndinganobubele, Ngale mini;",
+        "Ndomeleze O Nkosi yam, Ndilulame,",
+        "Ndivuma ndibe lidini, Ngale mini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ukuba ngayo le-mini, Ndithi ndife,",
+        "Anga amadinga aKho Angaba nam;",
+        "Ngoko zonke ezangomso Azinanto;",
+        "O ndigcine, ndibambe, Nkos’, Ngale mini."
+      ]
+    }
+  ],
+  "revision": 1
+}

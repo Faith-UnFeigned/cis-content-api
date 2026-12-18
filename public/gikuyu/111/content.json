@@ -1,0 +1,46 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Aria Mendeete Ngai (NZK 70)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Arĩa mendete Ngai ũkani tũkene,",
+        "Tũine nyĩmbo cia gĩkeno, tũine nyĩmbo cia gĩkeno,",
+        "Nĩtũgathe Ngai, nĩtũgathe Ngai.",
+        "Tũrathiĩ Sayuni, nĩkwega mũno Sayuni,",
+        "Tũrathiĩ Igũrũ Sayuni, Nĩkuo Ngai atũũraga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩtũkũigua ngoro-inĩ nĩtũrathimĩtwo,",
+        "Tũgĩgakinya matu-inĩ, Tũgĩgakinya matu-inĩ,",
+        "Kũria kwega mũno kũria kwega mũno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Arĩa matetĩkĩtie matihota kũina,",
+        "Arĩa metĩkĩtie noo, Arĩa metĩkĩtie noo,",
+        "Mainaga gũkũ thĩ, mainaga gũkũ thĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hĩndĩ ĩrĩa tũkamuona thĩna nĩũgathira,",
+        "Tũkanyua maĩ ma muoyo, tũkanyua maĩ ma muoyo,",
+        "Na tũkene mũno na tũkene mũno."
+      ]
+    }
+  ],
+  "revision": 1
+}

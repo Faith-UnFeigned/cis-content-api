@@ -1,0 +1,65 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Mokwongo Ruodhwa Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mokwongo Ruodhwa Yesu,",
+        "noketonwa Sabato;",
+        "Kendo eka nowale,",
+        "mogwedhogo ni dhano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wanamor ngang`,",
+        "wanamor ngang`;",
+        "Wamor nikech ndalono,",
+        "en Sabato mar Ruodhwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tich mar ndalowa rumo,",
+        "Tinde chieng` maler mar Ruoth;",
+        "Ka wadiro kuom chikne,",
+        "Osingonwa gweth mare."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wanamor ngang`,",
+        "wanamor ngang`;",
+        "Wamor nikech ndalono,",
+        "en Sabato mar Ruodhwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Polo gi piny, nokadhi,",
+        "To Sabato ok norum;",
+        "Wanadir e piny manyien,",
+        "Nyaka chieng` ma nyaka chieng`."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wanamor ngang`,",
+        "wanamor ngang`;",
+        "Wamor nikech ndalono,",
+        "en Sabato mar Ruodhwa."
+      ]
+    }
+  ],
+  "revision": 2
+}

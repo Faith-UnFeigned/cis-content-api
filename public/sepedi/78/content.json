@@ -1,0 +1,78 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "Nyakang Ba Lahlegi",
+  "title_english": "Seeking The Lost",
+  "hymnal_references": "CS 532",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyakang ba lahlegi ka bonolo",
+        "Ba hlahlathang kgole dithabeng",
+        "Ba feng mantšu a phedišago",
+        "A re 'tlang gae lehono le'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E yang kgole, kua Dithabeng tšohle",
+        "(E yang kgole.. kwa.. dithabeng.. tšohle)",
+        "Le ba bušeng",
+        "(Le ba buseng.. Ba.. balahlegilego..)",
+        "Mohlapeng wa Morekolodi wa ka",
+        "(Mohlapeng wa Morekolodi wa ka..)",
+        "Jeso kwana.. ya badiradibe",
+        "(Jeso kwana.. ya.. badiradibe..)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyakang ba lahlegi ka bonolo",
+        "Ba pelo tše tletšeng bohloko",
+        "Ba gogeleng tseleng ya poloko",
+        "Ba šupeng tsela ya bophelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E yang kgole, kua Dithabeng tšohle",
+        "(E yang kgole.. kwa.. dithabeng.. tšohle)",
+        "Le ba bušeng",
+        "(Le ba buseng.. Ba.. balahlegilego..)",
+        "Mohlapeng wa Morekolodi wa ka",
+        "(Mohlapeng wa Morekolodi wa ka..)",
+        "Jeso kwana.. ya badiradibe",
+        "(Jeso kwana.. ya.. badiradibe..)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke ya gona ka Jeso ya mpitšang",
+        "Ke mo latela mehla yohle",
+        "Ke hlokomele ba ba gobetšeng",
+        "Ke ba tliše go Jeso tsela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E yang kgole, kua Dithabeng tšohle",
+        "(E yang kgole.. kwa.. dithabeng.. tšohle)",
+        "Le ba bušeng",
+        "(Le ba buseng.. Ba.. balahlegilego..)",
+        "Mohlapeng wa Morekolodi wa ka",
+        "(Mohlapeng wa Morekolodi wa ka..)",
+        "Jeso kwana.. ya badiradibe",
+        "(Jeso kwana.. ya.. badiradibe..)"
+      ]
+    }
+  ]
+}

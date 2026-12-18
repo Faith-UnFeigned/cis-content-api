@@ -1,0 +1,41 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Hape Ho Boea Tsatsi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hape ho tla boea tsatsi la phomolo, le halalelitsoe ke Jehova,",
+        "Ha a re laetse mosebetsi, ’me bohle Ba tle ba be le khotso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A re emisetseng letsatsi le ho, ithuta thato ea hae, re utloe,",
+        "’Me O tla utloa ha re hlahisa lithapelo, Le kopo tsa rona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Morena oa mafats’e, O mamele, Utloa, Ntsoe la bana ba ’u",
+        "mohaung,",
+        "Lits’episo ts hau li tiile, tlisa ts’epo bahalaleling."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntata’ ts’epo ea rona holimo, matla, taelo ea hau lia re hula,",
+        "Bophelong ke molisa le thuso, Khalalelo, boholo ke tsa hau."
+      ]
+    }
+  ],
+  "revision": 1
+}

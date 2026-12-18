@@ -1,0 +1,53 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Ku Na Ni Sibaka Sa Pumulo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku na ni pumulo yende, fa kaufi ni Ndate,",
+        "Ten' sibi ha si fenyi, fa kaufi ni Ndate."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Jesu Mupulusi, Ya zwa ku Mulimu,",
+        "Lu swale lu litezi, fa kaufi ni Ndate."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sibaka se sinde si ten', fa kaufi ni Ndate,",
+        "Mo lu kopana ni Jesu, fa kaufi ni Ndate."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Jesu Mupulusi, Ya zwa ku Mulimu,",
+        "Lu swale lu litezi, fa kaufi ni Ndate."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sibaka sa tukuluho, fa kaufi ni Ndate,",
+        "'Baka sa tabo ni kozo, fa kaufi ni Ndate."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Jesu Mupulusi, Ya zwa ku Mulimu,",
+        "Lu swale lu litezi, fa kaufi ni Ndate."
+      ]
+    }
+  ],
+  "revision": 1
+}

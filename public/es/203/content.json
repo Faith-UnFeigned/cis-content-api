@@ -1,0 +1,46 @@
+{
+  "index": "203",
+  "number": 203,
+  "title": "Santo Espíritu llena mi vida",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Santo Espíritu llena mi vida,",
+        "pues por Cristo yo quiero brillar.",
+        "Santo Espíritu llena mi vida,",
+        "úsame las almas a salvar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alabanzas, alabanzas,",
+        "alabanzas doy a Cristo el Rey.",
+        "Alabanzas, alabanzas,",
+        "alabanzas doy al Rey."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Quiero dar tu mensaje a otros",
+        "hasta que Cristo vuelva otra vez.",
+        "Quiero dar tu mensaje a otros,",
+        "úsame las almas a salvar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alabanzas, alabanzas,",
+        "alabanzas doy a Cristo el Rey.",
+        "Alabanzas, alabanzas,",
+        "alabanzas doy al Rey."
+      ]
+    }
+  ],
+  "revision": 1
+}

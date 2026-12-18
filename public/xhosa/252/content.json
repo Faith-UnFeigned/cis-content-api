@@ -1,0 +1,68 @@
+{
+  "index": "252",
+  "number": 252,
+  "title": "Themba U-Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yiza moni onesono I-Nkos’ inenceba,",
+        "Wophiwa uphumlo Ngokuthemba izwi laKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Themb’ uYesu, Themb’ uYesu, Mthembe ngoku,",
+        "Wosindiswa, Wosindiswa Khona namhlanje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "’Yesu waphalaz’ igazi Kwanentsikelelo;",
+        "Ngen’ uhlanjwe kulo msinga Uhlamba isono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Themb’ uYesu, Themb’ uYesu, Mthembe ngoku,",
+        "Wosindiswa, Wosindiswa Khona namhlanje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "NguYesu oyiNdlela Eya ekuphumleni;",
+        "Kholwa kuYe kamsinyane Usikeleleke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Themb’ uYesu, Themb’ uYesu, Mthembe ngoku,",
+        "Wosindiswa, Wosindiswa Khona namhlanje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yiza, hamba neli Bandla, Uye ezulwini;",
+        "Sohlala sivuya njalo Kube naphakade."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Themb’ uYesu, Themb’ uYesu, Mthembe ngoku,",
+        "Wosindiswa, Wosindiswa Khona namhlanje."
+      ]
+    }
+  ],
+  "revision": 1
+}

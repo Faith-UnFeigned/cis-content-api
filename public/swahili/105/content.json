@@ -1,0 +1,59 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Mchungaji mpenzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mchungaji mpenzi, hukuita uje,",
+        "Katika zizi lake, panapo salama,",
+        "Akina wanawake, waume vijana,",
+        "Yesu aliye kweli, huwaita kwake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Huita kwa moyo wa huruma, ‘uliyepotea uje kwangu,’",
+        "Hivi kukungoja anadumu, Bwana Yesu mchunga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akatoa maisha, kwa ajili yetu,",
+        "Ataka wapotevu, waje kwake sasa,",
+        "Tusijihatarishe, kwake tu salama,",
+        "Sikia wito wake, mchungaji wetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Huita kwa moyo wa huruma, ‘uliyepotea uje kwangu,’",
+        "Hivi kukungoja anadumu, Bwana Yesu mchunga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tusikawie tena, adui shetani,",
+        "Kama mbwa wa mwitu, atatuharibu,",
+        "Tunaitwa na Yesu, mkombozi wetu,",
+        "Tuingie zizini, panapo nafasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Huita kwa moyo wa huruma, ‘uliyepotea uje kwangu,’",
+        "Hivi kukungoja anadumu, Bwana Yesu mchunga."
+      ]
+    }
+  ],
+  "revision": 1
+}

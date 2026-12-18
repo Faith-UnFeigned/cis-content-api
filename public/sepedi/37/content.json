@@ -1,0 +1,59 @@
+{
+  "index": "037",
+  "number": 37,
+  "title": "Kgauswi Le Modimo",
+  "title_english": "Nearer My God, To Thee",
+  "hymnal_references": "AH 312 CH 382",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kgauswi le Modimo kgauswi nyana",
+        "Le ge sefapano se nthotoša",
+        "Yona koša ya ka e tlo ba 'erego",
+        "Kgauswi le Modimo kgauswinyana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bja ka moleleri šego bo nkwela",
+        "Mo leswikeng ke samele",
+        "Torong tša ka ke be kgauswi le",
+        "Modimo, Kgauswinyana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsela e bonale ya godimo",
+        "Gohle mo nthomago ke fiwe mogau",
+        "Mangeloi ona a nkgopela are",
+        "Ke ye godimo kgauswinyana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge kakany e phafoga tumišong",
+        "Ke tšwe manyaming ke le Bethele",
+        "Maswabing a ka ke tlo dula ke le",
+        "Kgauswi le Modimo kgauswinyana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Le ge ke rotoga ka lethabo",
+        "tšatši, ngwedi, tšohle ke fetile",
+        "Ke tlo hlwa kopelong kgauswi le Modimo",
+        "Kgauswi le Modimo kgauswinyana"
+      ]
+    }
+  ]
+}

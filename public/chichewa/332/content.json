@@ -1,0 +1,39 @@
+{
+  "index": "332",
+  "number": 332,
+  "title": "Pakukhala Pa Mgonero",
+  "title_english": "While In Sweet Communion",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pakukhala pa mgonero, Wa Ambuye wathuyo,",
+        "Tionetu mwazi wanu, Muja unakheramu",
+        "Nkana singaone Inu, Muli mfupi nafedi,",
+        "Mutsangalatse, Mbuye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mutiuze ife nthano Ya mabvuto anuwo,",
+        "Pakuyembekeza Inu, Tisendeza kwanuko",
+        "Mtikokere mfupi ndi ’Nu, Ndi ku mtanda wanuwo,",
+        "Mpaka tidzaone tokha, Monga munaona ’fe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakucoka pa mgonero, Wa Ambuye wathuyo,",
+        "Moyo wathu ufanane, Ndi wa Mbuye wathuyo,",
+        "Pakutsanza moyo wace, Tisanduka Iyeyo.",
+        "Timuchula wathu, Pakumvera mau ’ce."
+      ]
+    }
+  ],
+  "revision": 1
+}

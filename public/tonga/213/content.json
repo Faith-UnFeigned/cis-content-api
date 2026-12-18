@@ -1,0 +1,69 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Lwimbo Lwangu",
+  "title_english": "My Song",
+  "hymnal_references": "CS 235 AH 257 CH 613",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu Muvuni wangu, Ndiwe lwimbo lwangu;",
+        "Ngu Mufutuli wangu, No ndili pengele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Muvuni wangu, Ndila ku kwimbila;",
+        "Ndiwe mukwesu wangu, Jesu Nda kuyanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiwe kusyoma kwangu, Myaka yonse yonse?",
+        "Nendi sunkwa kupenga, Nda lila bunene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Muvuni wangu, Ndila ku kwimbila;",
+        "Ndiwe mukwesu wangu, Jesu Nda kuyanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda kusyoma Muvuni, Musololi wangu;",
+        "Nda kuyanda bunene, Kwinda nyika yonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Muvuni wangu, Ndila ku kwimbila;",
+        "Ndiwe mukwesu wangu, Jesu Nda kuyanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu ngu lwimbo lwangu, Nendi li mu nyika;",
+        "Jesu Ula kuba lwimbo, Lwangu a ku julu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Muvuni wangu, Ndila ku kwimbila;",
+        "Ndiwe mukwesu wangu, Jesu Nda kuyanda."
+      ]
+    }
+  ]
+}

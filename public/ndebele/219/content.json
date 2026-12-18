@@ -1,0 +1,35 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Ngi Hole O, Jehova!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngihole Wena Jehova Ngi ngumhambi,",
+        "Nkosi yam’ U namandla, angi nawo Ngiya wacela kuWe",
+        "O, Msindisi! NguWe oSihlangu sam’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lowo Mtombo wosindiso Owavulwa ngenxa yam’",
+        "Ma uvele umpompoze Uzigez’ izono zam’",
+        "O, Msindisi! NguWe oLusizo lwam’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngifikile eJordani Susa ukwesaba kwam’",
+        "U zungi phelekezele Yiba ungu Msizi wam,",
+        "O, Msindisi! NguWe oliThemba lam’"
+      ]
+    }
+  ],
+  "revision": 1
+}

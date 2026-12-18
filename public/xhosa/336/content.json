@@ -1,0 +1,44 @@
+{
+  "index": "336",
+  "number": 336,
+  "title": "Akwaba Sendivuma",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Akwaba sendivuma nangale ntliziyo yam,",
+        "Ukwahlukana nayo inkohlakalo yam le;",
+        "Ndisuke ndiye kuye OnguY’ uMsindisi wam!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akwaba ndinokuva Usizi emoyeni,",
+        "Olona lusingisa Kwa seluguqukweni,",
+        "Luhamba ngalondlela Iphela emgcobeni!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Akwaba ndinokolo Luquba umxhelo wam,",
+        "Ndibambelele kuye Ofele ityala lam;",
+        "Ndihlale ndithembela Kuye uMhlawuleli wam!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Akwaba ndinamandla Avela e-Nkosini,",
+        "Ndikwale okomhlaba, Ndibheke ezulwini!",
+        "Ndivuselele, Thixo, Ndiphume ebubini."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,50 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "Ndifanane NaJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngandifane naJesu",
+        "Ave Mponesi wangu",
+        "Ndizadzenyi nerudo",
+        "Ndipfawire senjiwa",
+        "Ngandifambe saJesu",
+        "Murwendo rweripasi",
+        "Ndiri murombo m’mweyo",
+        "Garai neni Mponesi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kana achinzwa shiri",
+        "Dzimwe dzichiputsika",
+        "Adzi itire mutsa",
+        "Ngeidi anondinzwa wo",
+        "Anonditungamirira",
+        "Nekundiregerera",
+        "Ngandi itwe mutswene",
+        "Garai neni M’ponesi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngandifane naJesu",
+        "Mukurarama kwangu",
+        "Ndizorore kunemwi",
+        "Panzwimbo inyerere",
+        "Ndibarwe patsva ini",
+        "Nerudo rwake Jesu",
+        "Ngandiwe nerutendo",
+        "Garai neni M’ponesi"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "Ngothando, Ngessa U Yabiza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "uJes’ onguMalusi, U yakubizela;",
+        "Phakath’ esibayeni, Ku khona indawo.",
+        "Woza ku senamhlanje,",
+        "Khona u semusha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngothand’ uJesu u yasibiza:",
+        "\"Mhambike, Mhambike, woza kimi.\"",
+        "U yangibekezelela Wena,",
+        "Jesu, Malusi wami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "uJes’ onguMalusi, Wakufela wena;",
+        "U yakubiza manje; \"Mhambi woza kimi\"",
+        "Ngaphandle ku yingozi, Woza, uyabizwa,",
+        "Ngena esibayeni, Sona seqiniso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngothand’ uJesu u yasibiza:",
+        "\"Mhambike, Mhambike, woza kimi.\"",
+        "U yangibekezelela Wena,",
+        "Jesu, Malusi wami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngena u ngalibali, Ku khon’ izimpisi;",
+        "Ezinokulimaza, Ezidukileyo.",
+        "uJes’ onguMalusi, U yakubizake",
+        "Ngena esibayeni, Sona seqiniso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngothand’ uJesu u yasibiza:",
+        "\"Mhambike, Mhambike, woza kimi.\"",
+        "U yangibekezelela Wena,",
+        "Jesu, Malusi wami."
+      ]
+    }
+  ],
+  "revision": 1
+}

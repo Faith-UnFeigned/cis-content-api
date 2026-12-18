@@ -1,0 +1,77 @@
+{
+  "index": "238",
+  "number": 238,
+  "title": "Akulowa M’zipata",
+  "title_english": "Sweeping Through The Gates",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Awa ndani pa tsidya la Nyanja, Omwe payola manda acetu,",
+        "Akondwera mwa Yesu? Asamba m’mwazi Wace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akulowa mzinda wa Yerusalemu,",
+        "Asamba m’mazi (wace) wa nkhosa;",
+        "Alowa m’zipata za Yerusalemu,",
+        "Asamba m’mwazi Wace."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Awa ndiwo anapeza Yesu, Pamene anali anyamata,",
+        "Nalandira cisomo, Asamba m’mwazi Wace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akulowa mzinda wa Yerusalemu,",
+        "Asamba m’mazi (wace) wa nkhosa;",
+        "Alowa m’zipata za Yerusalemu,",
+        "Asamba m’mwazi Wace."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Awa ndiwo mansautso yao, Anapeza kupuma mwa Yesu,",
+        "Mtendere mu mtimamo, Asamba m’mwazi Wace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akulowa mzinda wa Yerusalemu,",
+        "Asamba m’mazi (wace) wa nkhosa;",
+        "Alowa m’zipata za Yerusalemu,",
+        "Asamba m’mwazi Wace."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Iwo adapirira mabvuto, Anapyola pakati pa moto:",
+        "Yesu ati idzani, Asamba m’mwazi Wace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akulowa mzinda wa Yerusalemu,",
+        "Asamba m’mazi (wace) wa nkhosa;",
+        "Alowa m’zipata za Yerusalemu,",
+        "Asamba m’mwazi Wace."
+      ]
+    }
+  ],
+  "revision": 1
+}

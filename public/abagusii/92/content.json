@@ -1,0 +1,65 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "Nkorandi'ore Ring'ana Ri'obonda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkorandi' ore ring'ana ri'obonda",
+        "'Yominto ko ribaga rire?",
+        "Nkorandi' ore ring'ana ri'obonda",
+        "'Yominto k'omobaso ore?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rigesa bono ng'ang'e rire ('ng'e rire);",
+        "Meremo y'abagesi eere (kegima)",
+        "Rigesa riao naki rirabe;",
+        "'Monene kagosangereri' abanto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkorandi' ore ring'ana ri'obonda,",
+        "'Botuko botoererete?",
+        "Nkorandi' ore ring'ana ri'obonda,",
+        "Rigesa rigiya richenu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rigesa bono ng'ang'e rire ('ng'e rire);",
+        "Meremo y'abagesi eere (kegima)",
+        "Rigesa riao naki rirabe;",
+        "'Monene kagosangereri' abanto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkorandi' ore ring'ana ri'obonda,",
+        "'Ncher' eyi' abanto baraigwe?",
+        "Nosangererie rigesa rigiya,",
+        "Inchwo obwatane n'abande."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rigesa bono ng'ang'e rire ('ng'e rire);",
+        "Meremo y'abagesi eere (kegima)",
+        "Rigesa riao naki rirabe;",
+        "'Monene kagosangereri' abanto."
+      ]
+    }
+  ],
+  "revision": 2
+}

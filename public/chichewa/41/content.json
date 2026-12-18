@@ -1,0 +1,69 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "Mulungu Akhala Ndi Inu",
+  "title_english": "God Be With You!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulungu akhale ndi inu, Mpaka tidzaonananso;",
+        "Atsogoze, asunge ’nu; Mulungu akhale ndi inu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Asunga nonsenu, Tikomana ndi Yesu,",
+        "Asunga nonsenu, Mulungu akhale ndi inu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mulungu akhale ndi inu, Ndi mapiko akubisa,",
+        "Masiku onse kudyetsa; Mulungu akhale ndi inu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Asunga nonsenu, Tikomana ndi Yesu,",
+        "Asunga nonsenu, Mulungu akhale ndi inu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulungu akhale ndi inu, Ndi pamene muvutika,",
+        "Adzakuthangatani ’nu, Mulungu akhale ndi inu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Asunga nonsenu, Tikomana ndi Yesu,",
+        "Asunga nonsenu, Mulungu akhale ndi inu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mulungu akhale ndi inu, Ndi chikondi chake chonse,",
+        "Asunge mzoopsya zonse, Mulungu akhale ndi inu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Asunga nonsenu, Tikomana ndi Yesu,",
+        "Asunga nonsenu, Mulungu akhale ndi inu."
+      ]
+    }
+  ],
+  "revision": 1
+}

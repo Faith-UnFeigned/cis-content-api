@@ -1,0 +1,28 @@
+{
+  "index": "398",
+  "number": 398,
+  "title": "Seigneur Jésus, par ton Esprit",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Seigneur Jésus, par ton Esprit,",
+        "Viens nous apprendre à partager !",
+        "Tu es le pain, tu es la vie,",
+        "De toi j'ai faim, par toi je prie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Seigneur Jésus, par ton Esprit,",
+        "Viens nous apprendre à t'adorer !",
+        "Tu es le pain, tu es la vie,",
+        "De toi j'ai faim, par toi je prie."
+      ]
+    }
+  ],
+  "revision": 1
+}

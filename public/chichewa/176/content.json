@@ -1,0 +1,41 @@
+{
+  "index": "176",
+  "number": 176,
+  "title": "Chiyembekezo Chodala",
+  "title_english": "Blessed Hope",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chiyembekezotu Chodalitsikacho,",
+        "Choposa zinthu zonsezo Za dziko lathuli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ilipo nyalitu Yowala m’mdimamo,",
+        "Yomwetu isonyeza ’fe, Za manda onsewo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Alipo mauwo Osangalatsatu,",
+        "Achotsa makaikowo A nsisi zakezo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ee, mau akewo Atimasula ’fe;",
+        "Ndiwotu nyali yathuyo, Chiyembekezero."
+      ]
+    }
+  ],
+  "revision": 1
+}

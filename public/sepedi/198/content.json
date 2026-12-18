@@ -1,0 +1,71 @@
+{
+  "index": "198",
+  "number": 198,
+  "title": "Mogwera Wa Potego Ke Jeso.",
+  "title_english": "The Best Friend Is Jesus",
+  "hymnal_references": "CH 528 AH 114",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mogwer' a potego ke Jeso",
+        "Ge o tlelwa ke diteko",
+        "O tlo fodišaa pelo",
+        "O tlo go fa le Maatla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mogwera potego ke Jeso",
+        "Mogwer'a potego ke Jeso",
+        "Yena o tlo go thuša",
+        "A go kwe ge o bitša",
+        "Mogwer'a potego ke Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke humane mogwera Jeso",
+        "O mpha khutšo le khomotšo",
+        "Matlogong a Gagwe ga",
+        "ke tšhoge le bjona bobe",
+        "Mogwer'a potego ke Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mogwera potego ke Jeso",
+        "Mogwer'a potego ke Jeso",
+        "Yena o tlo go thuša",
+        "A go kwe ge o bitša",
+        "Mogwer'a potego ke Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mohlang re tlo kopana gae",
+        "Le badumedi ba le pele",
+        "Re tlo opela lebopong",
+        "Re tumiše ka mehla",
+        "Mogwer' a potego ke Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mogwera potego ke Jeso",
+        "Mogwer'a potego ke Jeso",
+        "Yena o tlo go thuša",
+        "A go kwe ge o bitša",
+        "Mogwer'a potego ke Jeso"
+      ]
+    }
+  ]
+}

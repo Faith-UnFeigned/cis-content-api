@@ -1,0 +1,53 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Lindela Ngase Manzini Okuphila",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siya kuphumla emanzini Awase mthonjeni;",
+        "U-Yesu wehla ezulweini, Wema emhlabeni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya kuphumla emanzini (thina), Sakulinda emanzini (thina);",
+        "Sakuphumla emanzini (wona), Amanzi okuphila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xa sidiniwe kuku-hamba, Kumnand’ ukuphumla,",
+        "Apho amanzi entyiloza, Apho sakuhlamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya kuphumla emanzini (thina), Sakulinda emanzini (thina);",
+        "Sakuphumla emanzini (wona), Amanzi okuphila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yizani ke ku-Yesu Kristu, Wonipha amandla;",
+        "Nguye amanzi okuphila, Sela unganxanwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya kuphumla emanzini (thina), Sakulinda emanzini (thina);",
+        "Sakuphumla emanzini (wona), Amanzi okuphila."
+      ]
+    }
+  ],
+  "revision": 1
+}

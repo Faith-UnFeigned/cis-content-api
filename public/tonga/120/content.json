@@ -1,0 +1,54 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Lino Kasimpe Ndakondwa",
+  "title_english": "I Do Believe",
+  "hymnal_references": "CS 186 AH 202 CH 670 SDAH 486",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Taata ndila kwita kwangu, A bambi nsi bezyi;",
+        "Kuti wazwa kuli ndime, Ndila kuya kuli?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lino kasimpe ndakondwa, Ndakafwidwa Jesu,",
+        "Watila bulowa bwakwe, Kundi angulula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndakondwa ku Mwana wako, Ndipe nguzu zyako;",
+        "Ndipa konse nkwendibula, Muciindi ceelede."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lino kasimpe ndakondwa, Ndakafwidwa Jesu,",
+        "Watila bulowa bwakwe, Kundi angulula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiwe mwini waku kondwa, Ndalanga kuliwe;",
+        "Anditambule cipego, Muya uta kafwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lino kasimpe ndakondwa, Ndakafwidwa Jesu,",
+        "Watila bulowa bwakwe, Kundi angulula."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "index": "161",
+  "number": 161,
+  "title": "Moren'a Ka Lenna",
+  "title_english": "My Lord And I",
+  "hymnal_references": "CH 532",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke ne mogwer'a bohlokwa",
+        "O nthat 'e le ruri",
+        "O nthata ka bonolo",
+        "Le ka botshepegi",
+        "Nka se kgaogane na ye",
+        "O ratwa le kgauswi",
+        "Mme re dule mmogo",
+        "Yena le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ge ke fela maatla ke",
+        "Tennwe wa kwešiša",
+        "O re ke 'thekge ka yena",
+        "Ke thabela thušo",
+        "O ntshepetša leseding",
+        "Phadimong ya tšatši",
+        "Mme re sepele mmogo",
+        "Yena le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke mmotša ka manyami",
+        "Le ka 'thabo la ka",
+        "Le ka tše nthabisago",
+        "Le tse nkgopišago",
+        "O mpotša ka tshwanelo",
+        "Gore ke leke bjang",
+        "Mme re hlamule mmogo",
+        "Yena le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O tseba ge ke rata",
+        "Go sokolla mongwe",
+        "O re ke sepele ke",
+        "Bolele ntšu la 'Gwe",
+        "Ka rato la go makatša",
+        "La ge are hwetše",
+        "Mme re šome mmogo",
+        "Yena lenna"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Tamkumana Pa Muronga",
+  "title_english": "Well Tarry By The Living Waters",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tayamkumana pa muronga, Wa maji gha moyo,",
+        "Yesu wakutilindilira, kuupa umoyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tamkupumula pa muronga (wura),",
+        "ampumuLa pa muronga (wura),",
+        "TampumuLa pa muronga (wura),",
+        "Wa maji gha umoyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Para tavuka pa ulendo, tayampumuzgika,",
+        "Pa mronga wakutowa wura, kwamkuwa chimwemwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tamkupumula pa muronga (wura),",
+        "ampumuLa pa muronga (wura),",
+        "TampumuLa pa muronga (wura),",
+        "Wa maji gha umoyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zani kwa Yesu imwe mose, zani mumwe maj,",
+        "Lani mumweko kwa wanangwa, pa muronga wura."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tamkupumula pa muronga (wura),",
+        "ampumuLa pa muronga (wura),",
+        "TampumuLa pa muronga (wura),",
+        "Wa maji gha umoyo."
+      ]
+    }
+  ]
+}

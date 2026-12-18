@@ -1,0 +1,65 @@
+{
+  "index": "337",
+  "number": 337,
+  "title": "Wɔagyem'",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wɔagye me nkwa! Anigyesɛm ni!",
+        "'Guammaa no mogya agye me;",
+        "N'ahummɔbɔ kɛse agye me,",
+        "Na mayɛ Ne ba afebɔɔ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wɔagyem', Wɔagyem'",
+        "'Guammaa no mogya agye me;",
+        "Wɔagyem', Wɔagyem'",
+        "Na mayɛ Ne ba afebɔɔ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wɔagye me na m'ani gye Yesum'!",
+        "M'anigye no, wontumi nka,",
+        "Na minim sɛ N'ahoyi hann no",
+        "Da so ne me wɔ hɔ daa daa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wɔagyem', Wɔagyem'",
+        "'Guammaa no mogya agye me;",
+        "Wɔagyem', Wɔagyem'",
+        "Na mayɛ Ne ba afebɔɔ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Minim sɛ 'henkyɛw bi retwɛn me",
+        "Wɔ s'ro fie a ɛhy'rɛn no mu;",
+        "Na ɛrenkyɛ me ne 'hotefo",
+        "Ne 'W'rade bɛtra afebɔɔ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wɔagyem', Wɔagyem'",
+        "'Guammaa no mogya agye me;",
+        "Wɔagyem', Wɔagyem'",
+        "Na mayɛ Ne ba afebɔɔ."
+      ]
+    }
+  ],
+  "revision": 1
+}

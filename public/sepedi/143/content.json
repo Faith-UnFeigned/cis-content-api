@@ -1,0 +1,45 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Re Phatlalate Morena",
+  "title_english": "Lord Dismiss Us",
+  "hymnal_references": "CH 33 AH 22",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re phatlalatše Morena",
+        "O re tlatše Khutšo",
+        "Re lokollwe ka mogau",
+        "Re le leratong la Gago",
+        "Re ete pele 'ganateng",
+        "O re mpšafatše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Go išwe tebogo, kgalalelo",
+        "Ka baka la ntšu la 'Go",
+        "Kenya tša poloko",
+        "Di dule pelong tša rena",
+        "Ka mehla re tshepele",
+        "Nneteng ya Gago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge re santše re phedile",
+        "Re ineele Morena",
+        "Re kitime re sa lape",
+        "Re na le tshepo",
+        "Re e bone kgalalelo",
+        "Yona ya legodimo"
+      ]
+    }
+  ]
+}

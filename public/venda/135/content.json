@@ -1,0 +1,68 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Ndi U Funa U Fhira Zwothe Khotsi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U fhirisa zwithu zwothe, ndi funa Murena;",
+        "Ngauri u na mulalo, u sa do fhelaho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A huna a divhadzaho, lufuno lu ngafha;",
+        "A huna a divhadzaho, uri lu a tanzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi di-sendedza kha Iwe, nga maduvha othe;",
+        "Zwo naka u divha Iwe, wa dzothe dzithendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A huna a divhadzaho, lufuno lu ngafha;",
+        "A huna a divhadzaho, uri lu a tanzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbilu yanga yo takala, nga maduvha othe;",
+        "Arali ndi si na Iwe, zwothe ndi lifhedzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A huna a divhadzaho, lufuno lu ngafha;",
+        "A huna a divhadzaho, uri lu a tanzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mutshidzi wanga wavhudi, a hu tshe na munwe;",
+        "Ndi tshimbila na Iwe, zwothe zwi a luga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A huna a divhadzaho, lufuno lu ngafha;",
+        "A huna a divhadzaho, uri lu a tanzwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

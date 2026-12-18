@@ -1,0 +1,83 @@
+{
+  "index": "201",
+  "number": 201,
+  "title": "O Ntšhitše",
+  "title_english": "He Brought Me Out",
+  "hymnal_references": "CS 192",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke be ke tšhogile hleng ga Jehofa",
+        "Tlase moleteng dibe di nkgogetse",
+        "Ka goa Jehofa ke le kua fase",
+        "A nthotošetša tšatšing ka bonolo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntšhitše mo lerageng le la",
+        "A mpea mo leswikeng go dula",
+        "O bea sefela mo moyeng",
+        "Ke'a tumiša Haleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O mpeile leswikeng pele ga Gagwe",
+        "Dinao tša ka gona di tiile",
+        "Nka se we ge ke sa le mokhwi",
+        "Ke eme ke tlo hwetša mphapahlogo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntšhitše mo lerageng le la",
+        "A mpea mo leswikeng go dula",
+        "O bea sefela mo moyeng",
+        "Ke'a tumiša Haleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A mpha sefela se seswa tumišong",
+        "Ke tle ke opele ka nako tšohle",
+        "Ke thabile ke le mo tokologong",
+        "Ke tlo mo reta Mophološi wa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntšhitše mo lerageng le la",
+        "A mpea mo leswikeng go dula",
+        "O bea sefela mo moyeng",
+        "Ke'a tumiša Haleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke tlo opela ka kgaugelwa 'Gwe",
+        "Ke mo tumiše bohle ba mo tsebe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntšhitše mo lerageng le la",
+        "A mpea mo leswikeng go dula",
+        "O bea sefela mo moyeng",
+        "Ke'a tumiša Haleluya!"
+      ]
+    }
+  ]
+}

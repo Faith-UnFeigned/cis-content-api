@@ -1,0 +1,69 @@
+{
+  "index": "223",
+  "number": 223,
+  "title": "Cilila Koonse",
+  "title_english": "Follow All The Way",
+  "hymnal_references": "CS 200",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndila mumvwa Mufutuli, Ula ndiita mucilile;",
+        "Mu moyo lilamba ijwi, Lila ita bola we mubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndila kubweza Ciingano, Ndicilile Mufutuli;",
+        "Nkwaya kundisololela, Kucilila munzila yonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuti nzila ila &#212;mamvwa, Amaulu akatede;",
+        "Moyo wangu ulakomana, Ndicilile munzila yonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndila kubweza Ciingano, Ndicilile Mufutuli;",
+        "Nkwaya kundisololela, Kucilila munzila yonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu cibanda konditola, Ndisanine kulya kwako;",
+        "Ndikuyande ziindi zyonse, Ndicilile munzila yonse;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndila kubweza Ciingano, Ndicilile Mufutuli;",
+        "Nkwaya kundisololela, Kucilila munzila yonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Konditola a luboko,  A luyando lutamani;",
+        "Undi kwel&#213;a luse lwako, Ndicilile munzila yonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndila kubweza Ciingano, Ndicilile Mufutuli;",
+        "Nkwaya kundisololela, Kucilila munzila yonse."
+      ]
+    }
+  ]
+}

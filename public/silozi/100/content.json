@@ -1,0 +1,71 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Ki Tabo Ku Sebeleza Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ki tabo ku sebeleza Jesu,",
+        "Ku y'o sebeza ka ku lata,",
+        "Za na lutomezi kamukana,",
+        "Lu ta li sebeza ka sepo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu y'o sebeza, luye ka tabo, luye ka tabo",
+        "T & B;",
+        "(Lu y'o sebeleza Jesu, luye ka tabo, Ee, luye ka tabo)",
+        "Lu y'o sebeza, mwa simu ya Mulena.",
+        "T & B;",
+        "(Lu y'o sebeza, mwa simu ya Mulena)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu bulele litaba ka tabo,",
+        "Za lilato la Hae kwa batu;",
+        "Jesu ya kanya inge Ndatahe,",
+        "U ta lu fa litohonolo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu y'o sebeza, luye ka tabo, luye ka tabo",
+        "T & B;",
+        "(Lu y'o sebeleza Jesu, luye ka tabo, Ee, luye ka tabo)",
+        "Lu y'o sebeza, mwa simu ya Mulena.",
+        "T & B;",
+        "(Lu y'o sebeza, mwa simu ya Mulena)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu latelele Mulena hande,",
+        "Lu zamaye mwa nzila ya Hae;",
+        "Ku isa batu ku Mupulusi,",
+        "Ku ba supeza ku Ngunyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu y'o sebeza, luye ka tabo, luye ka tabo",
+        "T & B;",
+        "(Lu y'o sebeleza Jesu, luye ka tabo, Ee, luye ka tabo)",
+        "Lu y'o sebeza, mwa simu ya Mulena.",
+        "T & B;",
+        "(Lu y'o sebeza, mwa simu ya Mulena)."
+      ]
+    }
+  ],
+  "revision": 1
+}

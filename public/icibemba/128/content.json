@@ -1,0 +1,77 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Inshita Ya Kupepa",
+  "title_english": "Blessed Hour Of Prayer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inshita ya kupepa ni ‘lyo twafininwa;",
+        "'Lyo tuya kuli Yesu cibusa wesu;",
+        "Nga twamucetekela, ena katulama,",
+        "Emuti ku-banaka, cisumo kuyo kwali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nshita yapalwa, nshita ya kupepa,",
+        "Emuti kubanaka, cisumo kuyo kwali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inshita ya kupepa ni ‘lyo Yesu ‘lipo,",
+        "Ena wa luse kuli 'Iwe bana bakwe;",
+        "Masakamano yonse tubike pa nkasa,",
+        "Emuti kubanaka, cisumo kuyo kwali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nshita yapalwa, nshita ya kupepa,",
+        "Emuti kubanaka, cisumo kuyo kwali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inshita ya kupepa ni ‘lyo tuletunkwa,",
+        "Tuye ku mupusushi uwatutemwa;",
+        "No mutima wa luse alefumya fyonse,",
+        "E muti kabanaka, cisumo kuyo kwali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nshita yapalwa, nshita ya kupepa,",
+        "Emuti kubanaka, cisumo kuyo kwali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pa nshita ya kupepa tumucetekela,",
+        "Ukuti fyo tufwaya aletupela;",
+        "Nga twamucetekela akatukakula,",
+        "E muti kubanaka, cisumo kuyo kwali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nshita yapalwa, nshita ya kupepa,",
+        "Emuti kubanaka, cisumo kuyo kwali."
+      ]
+    }
+  ],
+  "revision": 1
+}

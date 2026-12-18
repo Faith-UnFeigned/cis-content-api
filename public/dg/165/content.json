@@ -1,0 +1,84 @@
+{
+  "index": "165",
+  "number": 165,
+  "title": "Louange et gloire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Louange et gloire à ton nom,",
+        "Alléluia, alléluia !",
+        "Seigneur, Dieu de l'univers,",
+        "Alléluia, alléluia !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloire à Dieu, gloire à Dieu,",
+        "Au plus haut des cieux.",
+        "Gloire à Dieu, gloire à Dieu,",
+        "Au plus haut des cieux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Venez, chantons notre Dieu,",
+        "Alléluia, alléluia !",
+        "C'est lui qui nous a créés,",
+        "Alléluia, alléluia !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloire à Dieu, gloire à Dieu,",
+        "Au plus haut des cieux.",
+        "Gloire à Dieu, gloire à Dieu,",
+        "Au plus haut des cieux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pour nous, il fit des merveilles,",
+        "Alléluia, alléluia !",
+        "Éternel est son amour,",
+        "Alléluia, alléluia !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloire à Dieu, gloire à Dieu,",
+        "Au plus haut des cieux.",
+        "Gloire à Dieu, gloire à Dieu,",
+        "Au plus haut des cieux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Je veux chanter pour mon Dieu,",
+        "Alléluia, alléluia !",
+        "Tous les jours de ma vie,",
+        "Alléluia, alléluia !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloire à Dieu, gloire à Dieu,",
+        "Au plus haut des cieux.",
+        "Gloire à Dieu, gloire à Dieu,",
+        "Au plus haut des cieux."
+      ]
+    }
+  ],
+  "revision": 1
+}

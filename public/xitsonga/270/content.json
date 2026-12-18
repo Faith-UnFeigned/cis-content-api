@@ -1,0 +1,43 @@
+{
+  "index": "270",
+  "number": 270,
+  "title": "Mukutsuri Maritweni",
+  "title_english": "Our Blest Redeemer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mukutsuri Maritwen(I) Ya Yena Yo Lelana, U Hi Siyile Na Yena Muchaveler(I)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Tile Ku Hi Letel(A) Na Ku Tshama Na Hinam Loko A Nga Kumi Vutshamo (E)mbilwini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Xiritwana Xakwe (E)ripfalweni Ra Hina, Wa Tshinya No Khutaza Loko Swi Fanel(A)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U Hi Nyika Matimba No Hi Hlulel(A) Miringo, A Hi Nyika Na M(I)ehleketo Yo Tenga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ku Tsanan(I) Kanga Moya Wo Tenga Na Tintswalo, Mbilu Yanga (A) Yi Ve Vutshamo Bya Wena."
+      ]
+    }
+  ]
+}

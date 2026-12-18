@@ -1,0 +1,83 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Re Tsose Hape",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re ea u boka Molimo ka Mora,",
+        "Ka Jesu Ea shoeleng ’me A tsohile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya Khalalello Alleluya Amen,",
+        "Alleluya Khalalelo, Re tsose hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re ea U boka Molimo ka moea,",
+        "Leseli le re bonts’itse ’Moloki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya Khalalello Alleluya Amen,",
+        "Alleluya Khalalelo, Re tsose hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khalalello ho Konyana ’hlabiloeng,",
+        "Ee e jereng libe tsohle tsa rona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya Khalalello Alleluya Amen,",
+        "Alleluya Khalalelo, Re tsose hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Khalalelo ho Molim O mohau,",
+        "Eo A re rekileng, A ba re tsamaisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya Khalalello Alleluya Amen,",
+        "Alleluya Khalalelo, Re tsose hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Re tsose hape re tlatse lerato,",
+        "Re tsosoe le ka mollo oa leholimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya Khalalello Alleluya Amen,",
+        "Alleluya Khalalelo, Re tsose hape."
+      ]
+    }
+  ],
+  "revision": 1
+}

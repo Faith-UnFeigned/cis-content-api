@@ -1,0 +1,65 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Por Jesus Desprezo o Mundo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Por Jesus desprezo o mundo,",
+        "Pois o seu prazer é vão;",
+        "Mas de Cristo, o amor profundo",
+        "Nunca sofre alteração"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Que amplidão, que profundeza",
+        "Tem o amor de meu Jesus!",
+        "Este amor nos dá certeza",
+        "De habitar na eterna luz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Por Jesus desprezo o mundo,",
+        "Cristo é o amparo meu;",
+        "Mesmo quando em rude luta,",
+        "Tenho paz ao lado Seu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Que amplidão, que profundeza",
+        "Tem o amor de meu Jesus!",
+        "Este amor nos dá certeza",
+        "De habitar na eterna luz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Por Jesus desprezo o mundo,",
+        "Pois por mim morreu na cruz;",
+        "Muito em breve eu hei de vê-lo",
+        "Face a face, em Sua luz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Que amplidão, que profundeza",
+        "Tem o amor de meu Jesus!",
+        "Este amor nos dá certeza",
+        "De habitar na eterna luz."
+      ]
+    }
+  ],
+  "revision": 1
+}

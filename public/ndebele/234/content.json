@@ -1,0 +1,68 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "UJesu Ukukhanya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zi yacul’ ingelosi Jes’ ukukhanya kwezwe,",
+        "NgoMntwana ozelweyo Jes’ ukukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si nokukhanya kon’ okuhle, Woza laph’ umsa okhazimlayo;",
+        "Njalo sizungezwe ukukhanya, Jes’ ukukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thabani nonke zizwe Jes’ ukukhanya kwezwe",
+        "Hubani namabandla Jes’ ukukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si nokukhanya kon’ okuhle, Woza laph’ umsa okhazimlayo;",
+        "Njalo sizungezwe ukukhanya, Jes’ ukukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Makudunyiswe Yena Jes’ ukukhanya kwezwe,",
+        "INkosi yaphakade Jes’ ukukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si nokukhanya kon’ okuhle, Woza laph’ umsa okhazimlayo;",
+        "Njalo sizungezwe ukukhanya, Jes’ ukukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bayethe! k’uY’uMtwana Jes’ ukukhanya kwezwe;",
+        "Bayethe! Sokulunga Jes’ ukukhanya kwezwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si nokukhanya kon’ okuhle, Woza laph’ umsa okhazimlayo;",
+        "Njalo sizungezwe ukukhanya, Jes’ ukukhanya kwezwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,58 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "One Sweetly Solemn Thought",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "One sweetly solemn tho’t, Comes to me o’er and o’er!",
+        "I’m nearer to my home today, Than e’er I’ve been before."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nearer my home, Nearer my home,",
+        "Nearer my home today, today,",
+        "Than e’er been before"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nearer my Father’s home, Where many mansions be!",
+        "Nearer the throne where Jesus reigns,",
+        "Nearer the crystal sea"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nearer my home, Nearer my home,",
+        "Nearer my home today, today,",
+        "Than e’er been before"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nearer my going home, Laying my burdens down,",
+        "Leaving my cross of heavy grief,",
+        "Wearing my starry crown."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nearer my home, Nearer my home,",
+        "Nearer my home today, today,",
+        "Than e’er been before"
+      ]
+    }
+  ],
+  "revision": 1
+}

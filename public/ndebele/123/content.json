@@ -1,0 +1,59 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Ibizo Elingcwele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ibiz’ elithandekayo Ngoba li dlul’ amanye",
+        "Lanikezwa nguY’ uBaba eNdodaneni yAkhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lona li yiNgcwele, Li yiNgcwele, Ngcwele",
+        "Lavela kuBaba, leza lapha",
+        "Leza ngengelosi, Lona ebusuku",
+        "Ibizo leNkos’ uJesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Li letha okuhle kimi Yiloba ‘ngoma yami;",
+        "Ngi vuma ibizo lAkhe Ngize ngi libabaze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lona li yiNgcwele, Li yiNgcwele, Ngcwele",
+        "Lavela kuBaba, leza lapha",
+        "Leza ngengelosi, Lona ebusuku",
+        "Ibizo leNkos’ uJesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi hlokomisa indaba Yothando nokuhlengwa,",
+        "Lona ngizolidumisa Ibizo lika Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lona li yiNgcwele, Li yiNgcwele, Ngcwele",
+        "Lavela kuBaba, leza lapha",
+        "Leza ngengelosi, Lona ebusuku",
+        "Ibizo leNkos’ uJesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

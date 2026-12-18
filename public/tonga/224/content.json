@@ -1,0 +1,54 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Mimuni A Iyake",
+  "title_english": "Let The Lower Light Be Burning",
+  "hymnal_references": "CS 480 AH 356 CH 628",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Luse lwa Mwami ndupati kukabe kutamani,",
+        "Ulatutondezya nzila yakuya ku Kenani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mimuni yesu iyake Tutole ijwi lyakwe,",
+        "Kuli abafwa muzibi Kuti bakafutuke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zibi zyanyika zyavula zila tu tantamuna,",
+        "Pesi tula yandisisya Kusika ku Kenani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mimuni yesu iyake Tutole ijwi lyakwe,",
+        "Kuli abafwa muzibi Kuti bakafutuke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Atumunike bakwesu Tufutule babisyi,",
+        "Kutola mulumbe wakwe Kuli bafwa mucibi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mimuni yesu iyake Tutole ijwi lyakwe,",
+        "Kuli abafwa muzibi Kuti bakafutuke."
+      ]
+    }
+  ]
+}

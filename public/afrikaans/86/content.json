@@ -1,0 +1,41 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "My Verlosser Aan Die Kruis",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "My verlosser aan die kruis!",
+        "Hy verduur die spot van sondaars:",
+        "Seun van dawid,",
+        "Waar is dan U almag tans -",
+        "Waar U goddelike glans?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "My verlosser aan die kruis!",
+        "Ter vergewing van my sonde",
+        "Dra Hy wonde.",
+        "Van die vloek maak Hy my vry",
+        "En Sy sterwe reinig my."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "My verlosser aan die kruis!",
+        "Mag 'k U liefde nooit versmaai nie,",
+        "Nooit verraai nie!",
+        "En as mense my ooit spot,",
+        "Dra ek bly my kruis en lot."
+      ]
+    }
+  ],
+  "revision": 1
+}

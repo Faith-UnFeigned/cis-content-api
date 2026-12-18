@@ -1,0 +1,50 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Cristianos, alegraos hoy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cristianos, alegraos hoy",
+        "con alma, corazón y voz.",
+        "Ha nacido hoy Jesús,",
+        "presten todos atención.",
+        "Buey y asno acompañan",
+        "al bebé en el mesón.",
+        "Cristo ya nació,",
+        "Cristo ya nació."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cristianos, alegraos hoy",
+        "con alma, corazón y voz.",
+        "Escuchad la bendición,",
+        "fue por esto que él nació.",
+        "Las ventanas de los cielos",
+        "al nacer él las abrió.",
+        "Cristo ya nació,",
+        "Cristo ya nació."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cristianos, alegraos hoy",
+        "con alma, corazón y voz.",
+        "No más miedo a morir:",
+        "él nos vino a salvar.",
+        "Él nos llama a todos hoy,",
+        "la vida eterna quiere dar.",
+        "Cristo ya nació,",
+        "Cristo ya nació."
+      ]
+    }
+  ],
+  "revision": 1
+}

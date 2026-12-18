@@ -1,0 +1,65 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "E Kalwari Jawar Notho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E Kalwari - Jawar notho,",
+        "E kanyono, Jawar nogur;",
+        "E wi yadhno, Rembe nochwer,",
+        "Kendo nokawo chandruokna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Kalwari kanyo molil,",
+        "Kama Remb Yesu nochwerna;",
+        "E Kalwari manogwedhi,",
+        "Kanyo Jawarna nothona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E dier luanda - Polo dudo,",
+        "Chuny Jawarna, nochot kanyo;",
+        "Law ma noyiech, nosiemo yo,",
+        "Madhi e mor ma ok norum."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Kalwari kanyo molil,",
+        "Kama Remb Yesu nochwerna;",
+        "E Kalwari manogwedhi,",
+        "Kanyo Jawarna nothona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Yesu Ruoth - Nobed nade!",
+        "Nichiwo ngimani ni an;",
+        "Mar ting`o chuat, Msalaba,",
+        "E saa malich, E Kalwari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Kalwari kanyo molil,",
+        "Kama Remb Yesu nochwerna;",
+        "E Kalwari manogwedhi,",
+        "Kanyo Jawarna nothona."
+      ]
+    }
+  ],
+  "revision": 2
+}

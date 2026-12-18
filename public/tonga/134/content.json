@@ -1,0 +1,54 @@
+{
+  "index": "134",
+  "number": 134,
+  "title": "Luyando Lupati Lwa Jesu",
+  "title_english": "Wonderful Love Of Jesus",
+  "hymnal_references": "CS 245 AH 123 CH 650",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mucilawo icibotu, Moyo wangu ulalumba",
+        "Nguni ukonzya kulwiimba luyando luya Lwa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luyando &#212;lu Luyando &#212;lu, Luyando &#212;lu, Lwa Jesu,",
+        "Luyando &#212;lu, Luyando &#212;lu, Luyando &#212;lu Lwa Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kukomana alumuno kupengesya mumasunko,",
+        "Mukuciswa akutyompwa Luyando luya lwa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luyando &#212;lu Luyando &#212;lu, Luyando &#212;lu, Lwa Jesu,",
+        "Luyando &#212;lu, Luyando &#212;lu, Luyando &#212;lu Lwa Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lusyomo lwangu ndupati lulandibusya ne ndiwa,",
+        "Mubuumi mu lufu ndupati Luyando luya lwa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luyando &#212;lu Luyando &#212;lu, Luyando &#212;lu, Lwa Jesu,",
+        "Luyando &#212;lu, Luyando &#212;lu, Luyando &#212;lu Lwa Jesu."
+      ]
+    }
+  ]
+}

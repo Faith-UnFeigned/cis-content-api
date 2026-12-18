@@ -1,0 +1,38 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Mupulusi Lu Lumba Libizo La Hao",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mupulusi hape lwa opela,",
+        "Pina ya luna ya kauhano,",
+        "Lu tohonolofazwe ki Wena,",
+        "Lwa kubama ku litela Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu fe sepiso ha li ya kwa Hae,",
+        "Ha lu zuha ni ha lu lobala,",
+        "Sileleza milomo ya luna,",
+        "Ha lu se lu ka zwa mwa ndu ya Hao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U lu fe kozo mwa bupilo bo,",
+        "U lu omba-ombe mwa maswabi,",
+        "Ha U tali; ku se ku felile.",
+        "U lu bizeze mwa kozo ya Hao."
+      ]
+    }
+  ],
+  "revision": 1
+}

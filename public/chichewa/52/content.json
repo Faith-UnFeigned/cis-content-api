@@ -1,0 +1,39 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Kasupe Wa Madalitso",
+  "title_english": "Come, Thou Fount",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Idzani ndi madalitso, Mtima wanga uyimbe;",
+        "Nsisi zanu zisaleke, Kuti tiyamike ’Nu,",
+        "Phunzitseni kumvera ’Nu, Kuti ndikudziweni,",
+        "Pamene chiyembekezo Chidzaza mtima wanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinutu thandizo langa, Mwandifikitsa pano,",
+        "Ndipo mwa chifundo chanu Ndikafika kwathuko.",
+        "Anandifuna Yesuyo, Posochera mtalimo;",
+        "Anakhetsa mwazi wake Kundiombola ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M’ndipatse chisomo chanu, Pakuti ndichisowa!",
+        "Mundikokere kwa Inu Ndi chikondi chanucho.",
+        "Sindifuna kusochera, Kukusiyani Inu,",
+        "Tengani Mtima wangawu; Ukhale wanu konse"
+      ]
+    }
+  ],
+  "revision": 1
+}

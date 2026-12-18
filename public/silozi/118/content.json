@@ -1,0 +1,40 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Ku Na Ni Sepo Ye Litohonolo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sepo ye fuyozwi, ki ye tokwahala,",
+        "Ye fita buipi ni liluwo la lifasi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku na ni naleli ye lu etelela,",
+        "Ye kanyeza libita, ni ku tisa kozo ten',"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Linzwi le li lumba, ni ku zusa moya,",
+        "Li zwisa nonge li li, 'Mulimu U lilato,'"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Linzwi la kalvari, li li u swalezwi,",
+        "'seli la ni la sinulo, sepo ya Mulimu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "On a planté sa croix en terre",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "On a planté sa croix en terre,",
+        "On a sur lui roulé la pierre,",
+        "Mais le voici dans la lumière!",
+        "Alléluia! Il et vivant!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "C’est en lui seul que l’on espère",
+        "Car il entend notre prière,",
+        "Le monde est beau, la vie est claire!",
+        "Alléluia! Il et vivant!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chante son nom, toute la terre,",
+        "Criez de joie, toutes les pierres!",
+        "Car nous vivons dans la lumière.",
+        "Alléluia! Il et vivant!"
+      ]
+    }
+  ],
+  "revision": 1
+}

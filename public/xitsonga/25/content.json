@@ -1,0 +1,64 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Hinkwaswo Ndza Swo Nyiketa",
+  "title_english": "All To Jesus I Surrender",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hinkwaswo Ndza Swi Nyiketa, Ka Wena Hosi Yesu;",
+        "Hi Rirhandzu Leri Kulu, Ndzi Ta Ka Wena Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndza Swi Nyiketa, Hinkwaswo Hosi; Eka Wena Muponisi, Ndza Swi Nyiketa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hinkwaswo Ndza Swi Nyiketa, Ka Wena Hosi Yesu;",
+        "Ku Tiphina Ka Misava, Na Kona Kuta Hela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndza Swi Nyiketa, Hinkwaswo Hosi; Eka Wena Muponisi, Ndza Swi Nyiketa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hinkwaswo Ndza Swi Nyiketa, Ka Wena Hosi Yesu;",
+        "Na Moya Lo Wo Kwetsima, Tshama U Ndzi Letela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndza Swi Nyiketa, Hinkwaswo Hosi; Eka Wena Muponisi, Ndza Swi Nyiketa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hinkwaswo Ndza Swi Nyiketa, Ka Wena Hosi Yesu;",
+        "Ndzi Ta Kuma Na Kurhula, Ka Wena Mukutsuri."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndza Swi Nyiketa, Hinkwaswo Hosi; Eka Wena Muponisi, Ndza Swi Nyiketa."
+      ]
+    }
+  ]
+}

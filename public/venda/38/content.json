@@ -1,0 +1,53 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Khwathisani Kha Mudzimu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "1.Khwathisani kha ipfi la Yesu, na vhukati ha mifhirifhiri,",
+        "Ndi lone fhedzi lire na Maanda, a u fhenya milingo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kha ri nambatele, ntha ha Murena, ntha ha Kristo fhedzi,",
+        "Kha ri kondelele, musi ro kunda, ri do dzula na Murena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khwathisa u luga, nga zwivhuya, nga mbilu i sa ofhi na tshithu,",
+        "Ndi lone fhedzi li re na gundo, kha zwivhi zwothe fhano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kha ri nambatele, ntha ha Murena, ntha ha Kristo fhedzi,",
+        "Kha ri kondelele, musi ro kunda, ri do dzula na Murena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khwathisani khayo ngoho yothe, ndi pfanelo yashu rothe fhano,",
+        "Ipfi fhedzi li re na mulalo, u swikela vhufhelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kha ri nambatele, ntha ha Murena, ntha ha Kristo fhedzi,",
+        "Kha ri kondelele, musi ro kunda, ri do dzula na Murena"
+      ]
+    }
+  ],
+  "revision": 1
+}

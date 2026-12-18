@@ -1,0 +1,68 @@
+{
+  "index": "364",
+  "number": 364,
+  "title": "Utwa Mupulusi Uli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni utwa Mulena uli: 'ha u maata,",
+        "Litela, lapela, ni ku fe z'o tokwa.'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu' lifile, na, ni mulatu,",
+        "Sibi ne sili kuna, u si tapisize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mulena' ka cwale, ni bona maat'a hao,",
+        "A zwisa matuku, a tapisa pilu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu' lifile, na, ni mulatu,",
+        "Sibi ne sili kuna, u si tapisize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ne ni sa swanelwi ki sishemo sa Hae",
+        "Ni tapise kubo, mwa mali a Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu' lifile, na, ni mulatu,",
+        "Sibi ne sili kuna, u si tapisize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fa pil'a lubona, ni itikanezi,",
+        "Ni lule mushukwe, fa mautu  a Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu' lifile, na, ni mulatu,",
+        "Sibi ne sili kuna, u si tapisize."
+      ]
+    }
+  ],
+  "revision": 1
+}

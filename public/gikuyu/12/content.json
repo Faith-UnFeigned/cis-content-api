@@ -1,0 +1,60 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Migambo Yothe Nĩ iinire(NZK 11)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mĩgambo yothe ta nĩ ĩĩnĩre, Rĩĩtwa rĩa Jesũ Mwathani!",
+        "Mũthamakĩ na nĩngĩ no Ngai, Rĩĩtwa rĩake rĩrĩ ngumo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rĩĩtwa rĩĩ ngumo ,rĩĩtwa rĩĩ ngũmo",
+        "Rĩĩtwa rĩa Jesũ Mwathani,",
+        "Rĩĩtwa rĩĩ ngumo, rĩĩtwa rĩĩ ngumo,",
+        "Rĩĩtwa rĩa Jesũ rĩĩ ngumo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rĩniinaga gũoya wa ngoro-inĩ, Rĩĩwa rĩa Jesũ rĩĩ ngũmo,",
+        "O na mwĩhia noarĩtĩkagia, Rĩĩtwa rĩa Jesũ rĩĩ ngũmo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rĩĩtwa rĩĩ ngumo ,rĩĩtwa rĩĩ ngũmo",
+        "Rĩĩtwa rĩa Jesũ Mwathani,",
+        "Rĩĩtwa rĩĩ ngumo, rĩĩtwa rĩĩ ngumo,",
+        "Rĩĩtwa rĩa Jesũ rĩĩ ngumo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rĩniinaga guoya wa mehia, Rĩĩtwa rĩa Jesũ",
+        "rĩĩ ngumo,",
+        "Atheranagia ki na thakame, Rĩĩtwa rĩa Jesũ rĩĩ ngumo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rĩĩtwa rĩĩ ngumo ,rĩĩtwa rĩĩ ngũmo",
+        "Rĩĩtwa rĩa Jesũ Mwathani,",
+        "Rĩĩtwa rĩĩ ngumo, rĩĩtwa rĩĩ ngumo,",
+        "Rĩĩtwa rĩa Jesũ rĩĩ ngumo."
+      ]
+    }
+  ],
+  "revision": 1
+}

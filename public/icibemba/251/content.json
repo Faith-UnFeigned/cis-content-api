@@ -1,0 +1,73 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Nangu Ndile Ukulila Teti Kumpusushe",
+  "title_english": "Weeping Will Not Save Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nangu ndile sha-ni Tekuti cimpusushe,",
+        "Nangu kufumyo ‘mwenso,",
+        "Takwingafumya bubi, Teti kumpusu-she."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu e wamfwilile, Aculile pa muti,",
+        "E winga nkakula, E winga mpusu-sha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nangu mombe shani, No bololoke bwandi",
+        "No kuyumfwa ndi bwino,",
+        "Mweo teti ube upya, Teti fimpusu-she"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu e wamfwilile, Aculile pa muti,",
+        "E winga nkakula, E winga mpusu-sha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nangu kulole-la Tekuti kumpusushe,",
+        "Nangu naba no luse,",
+        "Nga nati, kandolele, Kulolela nimfwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu e wamfwilile, Aculile pa muti,",
+        "E winga nkakula, E winga mpusu-sha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muli Yesu mweka Emwakupusukila,",
+        "Pa mulimo acita,",
+        "Eko ndebutukila. Kuti napusuka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu e wamfwilile, Aculile pa muti,",
+        "E winga nkakula, E winga mpusu-sha."
+      ]
+    }
+  ],
+  "revision": 1
+}

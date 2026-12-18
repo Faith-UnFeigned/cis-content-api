@@ -1,0 +1,33 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Ndzi Lava Wena Yesu",
+  "title_english": "I Need Thee Precious Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Lava Wena Yesu Vuswetini Byanga,",
+        "A Ndzi Na Nchumu Xanga Ndzi Mutsendzeleki; EKu Kanakaneni, Ndzi Tiyise Ndlelen,",
+        "Hi Rirhandzu Ra Wena Ndzi Nyike Matimba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Emiringweni Yanga, Na Wona Maxangu, Tsetselela, Hlayisa, Hi Matimba Yaku;",
+        "Na Moya Wo Kwetsima, Ndzi Byele Ta Yesu, Boxa Xiviri Xanga, Ndzi Kombe Nyimpfana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Navela Ku Vona, Ku Vuya Ka Wena, U Hlove Bya Muteki, U Ri Xiluvelwen; Lava Kutsuriweke, Hi Ngati Ya Wena,",
+        "Hi Ta Tshama Hi Dzuna, We Yesu Nyimpfana."
+      ]
+    }
+  ]
+}

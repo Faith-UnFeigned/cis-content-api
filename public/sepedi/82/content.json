@@ -1,0 +1,39 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "Morena Mo Mesong",
+  "title_english": "Lord, In The Morning",
+  "hymnal_references": "AH 31 CH 39",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena mo mesong o tlo",
+        "Kwa kgopelo tša ka",
+        "Go Wena ke tlo lebiša",
+        "Dithapelo tša ka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O nkgoge ka moya wa Gago",
+        "Tseleng yekhwi ya 'Go",
+        "Mesepelo yohle ya ka",
+        "E lokišwe botse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bohle ba go rata Jeso",
+        "Ba tlo go kgodišwa",
+        "Modimo a ba phemele",
+        "Ka kgaugelo ya 'Gwe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "index": "185",
+  "number": 185,
+  "title": "Ukuba Khona!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sitsho futhi ngelo lizwe Libengezelayo lihle,",
+        "Siluvum’ uzuko lwalo, Kodwa, Hai, ukuba khona!",
+        "Nangendlela zegolide, Iindonga zihonjisiwe,",
+        "Ubumnandi butshatshele, Kodwa, Hai, ukuba khona!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Apho asikho isono, Sikhululw’ elusizini,",
+        "Sikhululw’ ezilingweni, Kodwa, Hayi, ukuba khona!",
+        "Kwanay’ inkonzo yothando, Nezambatho zabangcwele,",
+        "Nebandla lamazibulo, Kodwa, Hai, ukuba khona!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kophela konk’ ukukhala, Xa sivuselw’ ebomini;",
+        "Sobon’ ikhaya elitsha, Elilungiswe yiNkosi.",
+        "Apho kulo mzi ungcwele, Kukho nempepho emnandi,",
+        "Apho akukho lusizi, Akukho kufa khon’ apho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Naphakathi kwaba Yeha, Lungel’ izulu moya wam,",
+        "Kamsinya ndiyakwazi nam, Ndikwazi ukuba khona.",
+        "Siyaphila kulo mazwe, Sinobo buhle bezulu,",
+        "Nabangcwele, nengelosi, NoYesu woba khon’ apho."
+      ]
+    }
+  ],
+  "revision": 1
+}

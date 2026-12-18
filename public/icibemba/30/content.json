@@ -1,0 +1,73 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Kasuba Kawa Nomba",
+  "title_english": "Day Is Dying In The West",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kasuba kawa nomba, Twapelwa ukutusha,",
+        "Nomba toteni Lesa Ku mapalo twapelwa pa kasuba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lesa Wamushilo mukalamba;",
+        "Bonse kuno no mulu",
+        "Bamutotela nomba Lesa Wesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lesa Mfumu ya mweo, lfintu fyonse fyenu;",
+        "Mutupale 'fwe bonse, Lintu tulemupepa mube nefwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lesa Wamushilo mukalamba;",
+        "Bonse kuno no mulu",
+        "Bamutotela nomba Lesa Wesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tata mutusunge fwe lintu mfimfi yaisa;",
+        "Tulemutasha lelo Ne mitima yacine, Lesa wesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lesa Wamushilo mukalamba;",
+        "Bonse kuno no mulu",
+        "Bamutotela nomba Lesa Wesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lintu fyonse fikapwa, Milimo yonse yapwa,",
+        "Lesa wesu wa mulu Mutupele cifulo kuli imwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lesa Wamushilo mukalamba;",
+        "Bonse kuno no mulu",
+        "Bamutotela nomba Lesa Wesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

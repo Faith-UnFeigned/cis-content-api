@@ -1,0 +1,68 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Turaigua Witano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Turaigua witano turi haraihu, Huunjiai (muno) Uhoro;",
+        "Ngoro cia eehia nitucihonokie, Huunjiai (muno) Uhoro;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nituhuunjie uhoro wa ma, Ucangarae muno,",
+        "Nituhuunjie uhoro wa ma, Ucangarare muno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nitwititwo tukahuunjie Uhoro, Huunjiai (muno ) Uhoro,",
+        "Jesu niamiruo mutharaba-ini, Hiinjiai (muno) Uhoro,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nituhuunjie uhoro wa ma, Ucangarae muno,",
+        "Nituhuunjie uhoro wa ma, Ucangarare muno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nituhooe wega ucio wa Ngai, Urehwo (muno) kuri ithui,",
+        "Na Roho ucio wa Kristo tumuone,Huunjiai (Uhoro) huunjiai."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nituhuunjie uhoro wa ma, Ucangarae muno,",
+        "Nituhuunjie uhoro wa ma, Ucangarare muno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tutikanogio ni wira wa Ngai, Huunjiai (Uhoro) Mwega;",
+        "Nitukaaheo thuumbi iria ya muoyo, Huunjiai (Uhoro) Mwega."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nituhuunjie uhoro wa ma, Ucangarae muno,",
+        "Nituhuunjie uhoro wa ma, Ucangarare muno."
+      ]
+    }
+  ],
+  "revision": 1
+}

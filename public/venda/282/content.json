@@ -1,0 +1,53 @@
+{
+  "index": "282",
+  "number": 282,
+  "title": "Zwihwana Zwa Zwigidi Zwa Fumi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thetshelesani maipfi a imba ngei tadulu",
+        "Yesu ndi Ene Muvhusi, tadulu vha takala.",
+        "O dzula kha khulunoni ndi Muvhusahothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya, Aleluya, Aleluya, Amen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vhusa Murena wa vhothe, vhusa nga hu sa fheli.",
+        "Vhau vha nga si fhambane, vhala vho nwaliwaho",
+        "Dakalo lau li khavho, vho tshidzwa nga Iwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya, Aleluya, Aleluya, Amen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vhilula Murena wa tshothe, duvha lau li sendele.",
+        "Hu tshi tavhiwa mukosi, shango li tshi vho lovha.",
+        "Ri do imbelela ra ri, ’Thendo kha Murena.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya, Aleluya, Aleluya, Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

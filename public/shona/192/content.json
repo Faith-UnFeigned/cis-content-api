@@ -1,0 +1,68 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "Mbiri Kuzita Rake",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pam’chinjiko Akatifira, Akatichenura zvitema,",
+        "Ropa rake rikawerera, Mbiri kuna’ye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbiri kuna’ye, Mbiri kuna’ye,",
+        "Ropa rake rakati-samba Mbiri kuna’ye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ruponeso runoshamisa, Jesu ari kugara neni;",
+        "Pam’chinjiko akanditora, Mbiri kuna’ye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbiri kuna’ye, Mbiri kuna’ye,",
+        "Ropa rake rakati-samba Mbiri kuna’ye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsime rinobvisa zvitema, Ndinofara ndawa mariri;",
+        "Umo Jesu andichenura, Mbiri kuna’ye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbiri kuna’ye, Mbiri kuna’ye,",
+        "Ropa rake rakati-samba Mbiri kuna’ye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uya kutsime rakanaka, Zviunze kuna Muponesi;",
+        "Pindamo nhasi uperere Mbiri kuna’ye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbiri kuna’ye, Mbiri kuna’ye,",
+        "Ropa rake rakati-samba Mbiri kuna’ye"
+      ]
+    }
+  ],
+  "revision": 1
+}

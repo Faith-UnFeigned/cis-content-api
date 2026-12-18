@@ -1,0 +1,71 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Mpeni Cipingo",
+  "title_english": "Give Me The Bible",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpeni Cipingo, ntanda ya lubuto, Eca kukosesha ulebifya;",
+        "Takuli ibimbi lingacifisa, Pantu Yesu aishile tula.",
+        "Mpeni Cipingo, lubuto lwa mweo, Lubuto lwenu kuti lwa mbaka;",
+        "Kutemwa na malayo fikaba pe, Bu kasuke bushiku bu kapwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpeni Cipingo, lubuto lwa mweo, Lubuto lwenu kuti lwa mbaka;",
+        "Kutemwa na malayo fikaba pe, Bu kasuke bushiku bu kapwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mpeni Cipingo lyo ndi no bulanda. Lintu mpulumushi shafulila,",
+        "Mpeni mashiwi yasoswa na Yesu, Kuti nkabe no kucetekela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpeni Cipingo, lubuto lwa mweo, Lubuto lwenu kuti lwa mbaka;",
+        "Kutemwa na malayo fikaba pe, Bu kasuke bushiku bu kapwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mpeni Cipingo cibutisha nshila, Nkamone fibi fya muno calo;",
+        "Cikabutisha if yo fya fitisha, E cingapela fye umutende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpeni Cipingo, lubuto lwa mweo, Lubuto lwenu kuti lwa mbaka;",
+        "Kutemwa na malayo fikaba pe, Bu kasuke bushiku bu kapwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mpeni Cipingo lubuto lwa mweo, Ulwa kunkosesha mumfwa yandi;",
+        "Nangu ulubuto ulwa ku mulu, Nangu ululumbi lwakwa Lesa,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpeni Cipingo, lubuto lwa mweo, Lubuto lwenu kuti lwa mbaka;",
+        "Kutemwa na malayo fikaba pe, Bu kasuke bushiku bu kapwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

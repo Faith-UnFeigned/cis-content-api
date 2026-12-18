@@ -1,0 +1,50 @@
+{
+  "index": "229",
+  "number": 229,
+  "title": "Nani Ali Ku Mfumu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "N'ani uwasala Imfumu,",
+        "Bubi no busu-ma salapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sa-la, le-lo, Busuma no bubi salapo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Abengi nabasalo bubi,",
+        "Ta ili inshila isuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sa-la, le-lo, Busuma no bubi salapo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Isa ku lubali lwa Mfumu,",
+        "Pantu e kuli shuko lyobe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sa-la, le-lo, Busuma no bubi salapo."
+      ]
+    }
+  ],
+  "revision": 1
+}

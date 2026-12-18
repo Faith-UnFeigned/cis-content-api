@@ -1,0 +1,48 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Mungu Msaada Wetu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mungu Msaada wetu, tangu miaka yote,",
+        "Ndiwe tumaini letu, la zamani zote."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kivuli cha kiti chako, ndiyo ngome yetu,",
+        "Watosha mkono wako, ni ulinzi wetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwanza havijakuwako, nchi na milima,",
+        "Ndiwe Mungu, chini yako twakaa salama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na miaka elfu ni kama, siku moja kwako;",
+        "Utatulinda daima, tu raia wako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Bwana Msaada wetu tangu miaka yote,",
+        "Mlinzi wetu na ngome, daima, milele."
+      ]
+    }
+  ],
+  "revision": 1
+}

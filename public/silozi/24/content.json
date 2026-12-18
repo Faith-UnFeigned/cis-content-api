@@ -1,0 +1,53 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Bupilo Ka Ku Talima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Talima sifapano u pile, Jesu u li, 'Ni talime,'",
+        "Liluwo la 'fasi ki mbango, maluwo a 'nzi fa sifapano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bupilo ku talima hona fa sifapano;",
+        "Puluso ha i lekwi, talima sifapano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ni kala ku bona Mulena, a ni bonisa lumenyo;",
+        "Ha ni tahelwa ki miliko, sifapano ki ona maat'a ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bupilo ku talima hona fa sifapano;",
+        "Puluso ha i lekwi, talima sifapano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni ta talima kwa sifapano, ni nze ni sepa Mulimu;",
+        "Ha kuna ya komwa ki sila, ya sepa maata a lihalimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bupilo ku talima hona fa sifapano;",
+        "Puluso ha i lekwi, talima sifapano."
+      ]
+    }
+  ],
+  "revision": 1
+}

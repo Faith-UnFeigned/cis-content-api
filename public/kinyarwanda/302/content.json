@@ -1,0 +1,37 @@
+{
+  "index": "302",
+  "number": 302,
+  "title": "Umunsi W'Umuzuko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umunsi w'umuzuko, Umuns'utangaje,",
+        "Hazab'umunezero, Tuzabon'Imana,",
+        "Abera bazakangurwa, Bazamurwe mu bicu,",
+        "Baririmb'indirimbo, Nziza yo kunesha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuzezwa imitima, Tuzabona Yesu,",
+        "Tuzabana n'Imana mu mucy'utazima,",
+        "Tuzahora duhimbaza, Dushim'Imana yacu,",
+        "Yo yatuneshereje, Iduh'agakiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wa juru we ishime, Wa si we ririmba,",
+        "Abanambye ku Mana, Baranesherejwe,",
+        "Ibindi biremwa nabyo , Byishime binezerwe,",
+        "Umwami wacu Yesu, Nasingizw‘ iteka."
+      ]
+    }
+  ]
+}

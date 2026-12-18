@@ -1,0 +1,65 @@
+{
+  "index": "558",
+  "number": 558,
+  "title": "Meu Doce Lar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pela estrada um dia ouvi",
+        "Voz melodiosa e mui gentil:",
+        "\"No Céu Eu estou a te preparar",
+        "Um belo, belíssimo lar.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Doce lar, doce lar,",
+        "Onde eu irei morar;",
+        "Eu vejo ao longe a cidade de Luz,",
+        "Meu doce lar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lá hei de achar queridos meus",
+        "Dando louvores a Jesus;",
+        "Também vou louvá-lo nos altos Céus,",
+        "No belo, belíssimo lar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Doce lar, doce lar,",
+        "Onde eu irei morar;",
+        "Eu vejo ao longe a cidade de Luz,",
+        "Meu doce lar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ao lar eterno em breve irei,",
+        "Junto ao Senhor eu morarei.",
+        "Além, bela praia a convidar",
+        "Ao belo, belíssimo lar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Doce lar, doce lar,",
+        "Onde eu irei morar;",
+        "Eu vejo ao longe a cidade de Luz,",
+        "Meu doce lar!"
+      ]
+    }
+  ],
+  "revision": 1
+}

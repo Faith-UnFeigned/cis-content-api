@@ -1,0 +1,68 @@
+{
+  "index": "259",
+  "number": 259,
+  "title": "Kasi Tamkumana Kura?",
+  "title_english": "Shall We Meet?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kasi tamkumana kura uko suzgo kulije?",
+        "Uko ungweru ngwa ndanda kulijeso chitima"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tayamkukumana tayamkumana pasirya",
+        "Kasi tamkumana kura uko suzgo kuLije?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tamkumana padowoko chimphupulu chamara,",
+        "Tayamkuponya nyangulu pajambuko lituwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tayamkukumana tayamkumana pasirya",
+        "Kasi tamkumana kura uko suzgo kuLije?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tamkumana mumusumba uwo wukugadima,",
+        "Viwumba n'vya yasipisi musili ndi Chiuta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tayamkukumana tayamkumana pasirya",
+        "Kasi tamkumana kura uko suzgo kuLije?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tamkumana na Mponoski pakuwombola wake,",
+        "Tam'manya lusungu lwake tamkhala pa chizumbe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tayamkukumana tayamkumana pasirya",
+        "Kasi tamkumana kura uko suzgo kuLije?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "M’manja A Yesu Wanga",
+  "title_english": "Safe In The Arms Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M’manja a Yesu wanga ndiri kugonamo,",
+        "Mommo aphimba ine naco cikondico.",
+        "Mvera! Mudzera mmwamba mau a Yesu wanga,",
+        "\"Mwana ndisungira pano pa matima panga\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M’manja a Yesu wanga ndiri kugonamo,",
+        "Mommo aphimmba ine naco cikondico."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M’manja a Yesu wanga nkhawa zonsezi zi!",
+        "Momwe zoipa zanga sizindibvuta bi.",
+        "Mommo mulibe nsoni, mommo mokoma monse.",
+        "Sindiliramo msozi, nkondwa ndi Mtima wonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M’manja a Yesu wanga ndiri kugonamo,",
+        "Mommo aphimmba ine naco cikondico."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mtima umabisala m’manja mwa Yesumo,",
+        "Mbuye musunge ine, ndikhulupira ’Nu.",
+        "Mommo wa cete ine mpaka wocoka mdima,",
+        "Tsono ndiona komwe Yesu wokoma Mtima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M’manja a Yesu wanga ndiri kugonamo,",
+        "Mommo aphimmba ine naco cikondico."
+      ]
+    }
+  ],
+  "revision": 1
+}

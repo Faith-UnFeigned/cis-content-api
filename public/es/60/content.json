@@ -1,0 +1,70 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "¡Santo! ¡Santo! ¡Santo! Tu gloria llena",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Santo! ¡Santo! ¡Santo!",
+        "Tu gloria llena cielo y tierra.",
+        "¡Hosanna, hosanna, gloria a Dios!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Te bendecimos, te adoramos,",
+        "glorificamos tu nombre, oh Dios.",
+        "¡Oh, Rey del cielo, oye clemente",
+        "nuestra ferviente y humilde voz!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Santo! ¡Santo! ¡Santo!",
+        "Tu gloria llena cielo y tierra.",
+        "¡Hosanna, hosanna, gloria a Dios!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Perdona al hombre la falta impía;",
+        "Mira a tu Hijo, mi Redentor.",
+        "Ferviente entonces el alma mía",
+        "pueda alabarte con todo amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Santo! ¡Santo! ¡Santo!",
+        "Tu gloria llena cielo y tierra.",
+        "¡Hosanna, hosanna, gloria a Dios!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dignos seamos de bendecirte,",
+        "Limpias las almas de todo mal.",
+        "Cielos y tierra cantan tu nombre,",
+        "¡oh Dios, oh Padre, Rey celestial!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Santo! ¡Santo! ¡Santo!",
+        "Tu gloria llena cielo y tierra.",
+        "¡Hosanna, hosanna, gloria a Dios!"
+      ]
+    }
+  ],
+  "revision": 1
+}

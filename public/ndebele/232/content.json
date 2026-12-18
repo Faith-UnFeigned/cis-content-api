@@ -1,0 +1,56 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Ngeze Ngakushiya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A ngi ngeze ngakushiya;",
+        "A ngi yi kukudela,",
+        "Ngi zakukuhola wena ,",
+        "Ngohlala ngi kugcina,",
+        "U ngemqenike okubi ,",
+        "Ngi hloniph’ ungesabi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nxa u sekuhluphekeni ,",
+        "Hlal’ ekukhulekeni ,",
+        "Mina ngi zokududuza ,",
+        "Ngi zokukhanyisela,",
+        "Ezilingweni ngendlela,",
+        "Ngi zokukhanyisela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nxa kuwe ku kuhle konke",
+        "U hanqwe kukhanye nge!",
+        "U hlalake wenamile,",
+        "U nento zi lungile",
+        "Ngi zakuba nawe Mina",
+        "Ngi kwendulele wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lapha u senhluphekweni,",
+        "Khon’ ezinkathazweni,",
+        "Uma wen’ u qinisela ,",
+        "Ngi zokulondoloza,",
+        "Uthando lwami lu nawe,",
+        "Phezulu oqondiswe"
+      ]
+    }
+  ],
+  "revision": 1
+}

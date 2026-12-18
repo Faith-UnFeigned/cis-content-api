@@ -1,0 +1,59 @@
+{
+  "index": "029",
+  "number": 29,
+  "title": "Kala Ambebo",
+  "title_english": "Abide With Me",
+  "hymnal_references": "CS 655 AH 40 CH 50 SDAH 50",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kala &#212;mbebo mudima wasika",
+        "Kwasiya konse kala ambebo",
+        "Nsi jisi mugwasyi ndili ndiike",
+        "Jesu kondigwasya kala &#212;mbebo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bumi bwesu busyonto bwamana",
+        "Ku komana kwa nyika kwamana",
+        "Zintu zyonse zya ndisandu kila",
+        "Uta ndisiyi kala ambebo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uuta kali kasyonto ambebo",
+        "Nkale mbe wako mazuba onse",
+        "Nganguluke mbikilile lyonse",
+        "Kobola Mwami kala ambebo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nyanda busyu bwako zindi zyonse",
+        "Luse lwako lulakoma mubi",
+        "Hena nkwali ukwiinda inguzu?",
+        "Mulufu, mubumi kala &#212;mbebo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nsiyowi kuti koli ambebo",
+        "Misonzi a ku cisa nseyowi",
+        "Lufu, lubole, lwako lwa mana",
+        "Nja ku koma nauli ambebo."
+      ]
+    }
+  ]
+}

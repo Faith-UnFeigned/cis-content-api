@@ -1,0 +1,53 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Para Wayamkuweraso",
+  "title_english": "When He Cometh",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Para wayamkuweraso, Kwizakawonganya;",
+        "Vyuma vyake vyakuzirwa, Vyakutemweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vizamzota chomene nga ndi nyenyezi zo!",
+        "Vizam'garara m'mphumphu ya Fumu Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wizamkuwunganya vyuma vyake vya ufumu,",
+        "Vyakutowa, vyakuwara, vyakutemweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vizamzota chomene nga ndi nyenyezi zo!",
+        "Vizam'garara m'mphumphu ya Fumu Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twana tose tukumtemwa, Tukutemwa Yesu;",
+        "Ndivyo vyuma vyakuzirwa, vyakutemweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vizamzota chomene nga ndi nyenyezi zo!",
+        "Vizam'garara m'mphumphu ya Fumu Yesu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Lephoi Lengwe Le Dikala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lephoi Lengwe Le Dikala,",
+        "Tse di dirang boitumelo",
+        "Di na le sengwe kgakala,",
+        "Se se nkisang Galelia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galelia, Galelia, Kwa Jeso O ratileng teng;",
+        "Galelia, Galelia, Tla o nkopelele gape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwa Dithunyeng, Le Kwa Bontleng,",
+        "Kwa ’nonyane di opelang,",
+        "Dipako tse di bolelang,",
+        "Ka tse di Kwa Galelia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galelia, Galelia, Kwa Jeso O ratileng teng;",
+        "Galelia, Galelia, Tla o nkopelele gape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fa Re Bala Ka Ga Yo O",
+        "Tsamaileng mo lewatlang,",
+        "Ke eletsa bogolo go",
+        "Mo latela Galelia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galelia, Galelia, Kwa Jeso O ratileng teng;",
+        "Galelia, Galelia, Tla o nkopelele gape."
+      ]
+    }
+  ],
+  "revision": 1
+}

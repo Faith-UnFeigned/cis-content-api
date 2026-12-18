@@ -1,0 +1,40 @@
+{
+  "index": "277",
+  "number": 277,
+  "title": "Mumuni Ndisololele",
+  "title_english": "Lead Kindly Light",
+  "hymnal_references": "CS 631 AH 306 CH 403",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nditondezye kutuba ndazimina konditola",
+        "Kwasiya mbi ndicili mumusinzo ndisololele,",
+        "Kondi gwasya mulweendo ndita soweki,",
+        "Koba &#212;ndime gwasy mulweendo ndita soweki,",
+        "Koba &#212;ndime nendienda konse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndakali kuenda munzila zibi nkita kuzyi;",
+        "Ndakali kuyandisisya zya nyika ndisololele,",
+        "Ndaka cita zintu zibi, kuli ndiwe,",
+        "Kuliyanda kwakaindi ndasiya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na ndalelekwa mu nguzu zya Mwami; Ndilaunka,",
+        "Nakuba mapenzi andivulila, ndilakuunka",
+        "Limwi ndikaimbe a bangele,",
+        "Ncindali kuyandisisya lyoonse."
+      ]
+    }
+  ]
+}

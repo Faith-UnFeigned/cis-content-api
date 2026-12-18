@@ -1,0 +1,71 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "Ong'use Ang'e N'aye Tata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ong'use ang'e n'Aye Tata,",
+        "Nganeti'onyagate,",
+        "Ang'e ase amabok'ao,",
+        "Nyare gotimoka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ong'use n'obwanchani,",
+        "(Ong'us' ong'use n'obwanchani),",
+        "Ng'us' ang'e, Igor'as'ore",
+        "(Ong'us n'obwanchani,",
+        "Goch'as'ore Igoro,)",
+        "Ng'usa ange Gocha as'ore."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ong'use ang'e Omotoria,",
+        "Timba inche bweka,",
+        "Ombwate n'okoboko kwao,",
+        "Erio nintimoke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ong'use n'obwanchani,",
+        "(Ong'us' ong'use n'obwanchani),",
+        "Ng'us' ang'e, Igor'as'ore",
+        "(Ong'us n'obwanchani,",
+        "Goch'as'ore Igoro,)",
+        "Ng'usa ange Gocha as'ore."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ong'us' as' Omoik omuya.",
+        "Erio nkogwekane;",
+        "Onsibie, onchene, nindabe,",
+        "Goika mbe omuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ong'use n'obwanchani,",
+        "(Ong'us' ong'use n'obwanchani),",
+        "Ng'us' ang'e, Igor'as'ore",
+        "(Ong'us n'obwanchani,",
+        "Goch'as'ore Igoro,)",
+        "Ng'usa ange Gocha as'ore."
+      ]
+    }
+  ],
+  "revision": 2
+}

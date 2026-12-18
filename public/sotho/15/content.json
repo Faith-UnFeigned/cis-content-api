@@ -1,0 +1,68 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Jesu Oa Nthata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu oa nthata e ’na, ho rialo mangolo,",
+        "Ba ba’nyane ke ba Hae, ba fokola, O matla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Jes’oa nthata, E Jes’oa nthata,",
+        "E Jes’oa nthata, ke joetsoa lengolong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu oa nthata O nchoetse, khoro e butsoe holimo;",
+        "’Me O tla ntlhatsoa libe, ke lumelloe ho kena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Jes’oa nthata, E Jes’oa nthata,",
+        "E Jes’oa nthata, ke joetsoa lengolong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu oa nthata, haholo, le ha ke le masoabing;",
+        "O tsoa troneng holimo, ho mpona mo ke leng teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Jes’oa nthata, E Jes’oa nthata,",
+        "E Jes’oa nthata, ke joetsoa lengolong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "E Jesu O oa nthata, O tla tsamaea le ’na;",
+        "Le ’na ha ke Mo rata, O tla nkisa holimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Jes’oa nthata, E Jes’oa nthata,",
+        "E Jes’oa nthata, ke joetsoa lengolong."
+      ]
+    }
+  ],
+  "revision": 1
+}

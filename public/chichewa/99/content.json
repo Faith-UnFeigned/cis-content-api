@@ -1,0 +1,41 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Pokumbukira Mtandawo",
+  "title_english": "When I Survey The Wondrous Cross",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pokumbukira mtandawo Umene Mbuye nafapo,",
+        "Zokoma za pa dzikoli Sizinga kanthu konse bi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Onani mutu, manjanso, Mapazi ndi mu nthitimo.",
+        "E! panalibe winayo Wondivalira mingayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chinkana ndinachimwatu, Anakhulukira ’ne.",
+        "Ndisadzitame ndekhai, Nditame mtanda wakewo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chinkana ndipereketu, Ee! chuma chonse m’dzikomo,",
+        "Sizingakwane konsei, Ndingopereka mtimanga."
+      ]
+    }
+  ],
+  "revision": 1
+}

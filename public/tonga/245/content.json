@@ -1,0 +1,69 @@
+{
+  "index": "245",
+  "number": 245,
+  "title": "Kunyina Izina Limbi",
+  "title_english": "No Other Name",
+  "hymnal_references": "CS 302 AH 98 CH 517 SDAH 253",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kunyina izina limbi, lili mbuli lya Jesu",
+        "Likomanisya ba ngele, Lila tu komanisya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu , Jesu, Kunyina izina limbi,",
+        "Jesu, Jesu, Izina lisetekene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kunyina izina limbi, No upengele moyo,",
+        "Kunyina izina limbi, No ukomene moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu , Jesu, Kunyina izina limbi,",
+        "Jesu, Jesu, Izina lisetekene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndila syoma ku mu bona, Naya kubola ansi,",
+        "Ndila syoma kumvwa ijwi, Koku kundi sekesya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu , Jesu, Kunyina izina limbi,",
+        "Jesu, Jesu, Izina lisetekene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkubotu ku mu nyonena, Mu munda wakwe muno,",
+        "Nkubotu kuti a lele, Milimo yangu yonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu , Jesu, Kunyina izina limbi,",
+        "Jesu, Jesu, Izina lisetekene."
+      ]
+    }
+  ]
+}

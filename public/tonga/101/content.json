@@ -1,0 +1,77 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Jesu Ulakwiita",
+  "title_english": "Jesus Is Calling",
+  "hymnal_references": "CS 8 AH 168 CH 569",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ula kwiita koya kwakwe, Ulaita ulakwiita,",
+        "Uzwida nzi muluyando lwakwe, Utantamukila nzi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U &#201; laita U &#201; lakwiita",
+        "(Ulaita ucita sunu) (Ulaita ucita sunu)",
+        "Je; &#201;su&#213;la I &#201;ta ula kwiita koya kwakwe",
+        "(Jesu &#212;kombelezya Bola I we)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu&#213; labaita bakatede, Ulaita baye kwakwe,",
+        "Mumupe mikuli mulyokezye Ula muyanda nyonse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U &#201; laita U &#201; lakwiita",
+        "(Ulaita ucita sunu) (Ulaita ucita sunu)",
+        "Je; &#201;su&#213;la I &#201;ta ula kwiita koya kwakwe",
+        "(Jesu &#212;kombelezya Bola I we)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu ulatulindila kwakwe ulaita tuye kwakwe,",
+        "Tuunke kwakwe azibi zyesu, tuta muki kwa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U &#201; laita U &#201; lakwiita",
+        "(Ulaita ucita sunu) (Ulaita ucita sunu)",
+        "Je; &#201;su&#213;la I &#201;ta ula kwiita koya kwakwe",
+        "(Jesu &#212;kombelezya Bola I we)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu ulakombelezya bonse atumumvwe tu cilile",
+        "Bamukondwa baya kufutuka kufwambana tuunke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U &#201; laita U &#201; lakwiita",
+        "(Ulaita ucita sunu) (Ulaita ucita sunu)",
+        "Je; &#201;su&#213;la I &#201;ta ula kwiita koya kwakwe",
+        "(Jesu &#212;kombelezya Bola I we)"
+      ]
+    }
+  ]
+}

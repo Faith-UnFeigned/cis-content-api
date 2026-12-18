@@ -1,0 +1,68 @@
+{
+  "index": "241",
+  "number": 241,
+  "title": "Ke Kene Fats’eng La Nala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke kene fats’eng la nala; Ke ruile thuo ea lona,",
+        "Moo phatsimong linyakallong, Moo bosiu bo leng sio."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke talima moo ka mose, Moo ke ahetsoeng lehae,",
+        "’Me ke bona khalalelo, Haeng la ka bo-safeleng. (bis)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke tsamaea le ’Moloki, ’Me ke buisana le Eena,",
+        "’Me O nkhula ka letsoho, Hoba moo ke leholimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke talima moo ka mose, Moo ke ahetsoeng lehae,",
+        "’Me ke bona khalalelo, Haeng la ka bo-safeleng. (bis)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ho tla monko o monate, O tsoa fateng tse sa omeng,",
+        "Le paleseng tse sa poneng, Moo linokeng tsa bophelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke talima moo ka mose, Moo ke ahetsoeng lehae,",
+        "’Me ke bona khalalelo, Haeng la ka bo-safeleng. (bis)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Moea o ntlisetsa tumo, Ea pina tsa moo holimo,",
+        "Li binoa ke mangeloi, Lipina tsa polokeho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke talima moo ka mose, Moo ke ahetsoeng lehae,",
+        "’Me ke bona khalalelo, Haeng la ka bo-safeleng. (bis)"
+      ]
+    }
+  ],
+  "revision": 1
+}

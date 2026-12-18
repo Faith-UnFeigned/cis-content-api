@@ -1,0 +1,48 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Momma Yɛmfa 'Hosɛpɛ",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Momma yemfa 'hosɛpɛ",
+        "Nyė 'W'rade ayɛ n'Oye.",
+        "Na N'adɔe bɛtra hɔ daa",
+        "Esi pi, 'yɛ nokwar"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ne tumi kɛse mu no,",
+        "ɔde hann hyɛ wiase ma.",
+        "Na N'adɔe bɛtra hɔ daa",
+        "Esi pi, 'yɛ nokware"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "ɔyɛn 'teasefo nyinaa,",
+        "ɔma wɔn nea ehia wɔn.",
+        "Na N'adɔe bɛtra hɔ daa",
+        "Esi pi, 'yɛ nokware"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Enti yɛmfa 'hosɛpɛ",
+        "Nyė 'W'rade ayɛ n'Oye.",
+        "Na N'adɔe bɛtra hɔ daa",
+        "Esi pi, 'yɛ nokware"
+      ]
+    }
+  ],
+  "revision": 1
+}

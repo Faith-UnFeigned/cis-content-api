@@ -1,0 +1,59 @@
+{
+  "index": "295",
+  "number": 295,
+  "title": "Da’Dzira Hondo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Da’Dzira Hondo, mhandu yapetyo, Sim’dza mureza waTenzi",
+        "Pfeka chishangu, Simbayi mese, Simbirayi painzwi rake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vakani simudzayi mureza",
+        "Gadzirira, nyeweranayi",
+        "Enda mberi, Daidza Hosana!",
+        "Kristu m’tungamiri wehondo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Farayi mukumbane nemhandu, Idi rinokurirazve",
+        "Chishangu nemureza zvipenye, Tichakurira, hatitadzi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vakani simudzayi mureza",
+        "Gadzirira, nyeweranayi",
+        "Enda mberi, Daidza Hosana!",
+        "Kristu m’tungamiri wehondo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Mwari wevese chitinzwayi, Tibatsireyi netsitsi",
+        "Hondo yazopera, takurira, Tingazopfekawo zviremba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vakani simudzayi mureza",
+        "Gadzirira, nyeweranayi",
+        "Enda mberi, Daidza Hosana!",
+        "Kristu m’tungamiri wehondo"
+      ]
+    }
+  ],
+  "revision": 1
+}

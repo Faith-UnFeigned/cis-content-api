@@ -1,0 +1,48 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Nimemwona Rafiki",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nimemwona rafiki, wa thamani kubwa,",
+        "Ananipenda kwa ‘pole, kwa pendo amini,",
+        "Kuishi kutengwa naye, la, huku siwezi,",
+        "Tunakaa pamoja, Bwana nami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pengine ninachoka, mimi mdhaifu,",
+        "Ndipo ninamtegemea, alivyoalika,",
+        "Huniongoza njiani, pahali pa nuru,",
+        "Twatembea pamoja Bwana nami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Namweleza huzuni, mimi mdhaifu,",
+        "Vile vinavyosumbua, vinavyopendeza,",
+        "Huniagiza kutenda, yanayonipasa,",
+        "Twatembea pamoja, Bwana nami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ajua natamani, kuwavuta watu,",
+        "Hivyo ananipeleka, kutangaza Neno,",
+        "Nitangaze pendo lake, kwa nini akafa,",
+        "Twahubiri pamoja, Bwana nami."
+      ]
+    }
+  ],
+  "revision": 1
+}

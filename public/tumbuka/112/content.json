@@ -1,0 +1,62 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Lawiska Kwa Yesu",
+  "title_english": "Life In A Look",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lawiska kwa Yesu pa mphinjika,",
+        "Uti usange umoyo,",
+        "Vyuma vya m'charu n'vyakumala,",
+        "Vyambula kumala n'vya kwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "PakuLa iska Yesu pakuwona mphinjika,",
+        "Tkusanga umoyo pakuwona mphinjika",
+        "('mwe mphinjika)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Apo nkhati ndamla iska Yesu,",
+        "Fumu yikamwemwetera,",
+        "Para viyezgo vyan'zingizga, nhinika.",
+        "Nkhongono nkhusanga pa mphinjika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "PakuLa iska Yesu pakuwona mphinjika,",
+        "Tkusanga umoyo pakuwona mphinjika",
+        "('mwe mphinjika)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "N'lawiske mphinjika nyengo zose",
+        "Na kumugomezga Yesu,",
+        "Palije wangawa m'viyezgo,",
+        "Para wakugomezga mwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "PakuLa iska Yesu pakuwona mphinjika,",
+        "Tkusanga umoyo pakuwona mphinjika",
+        "('mwe mphinjika)."
+      ]
+    }
+  ]
+}

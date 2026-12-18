@@ -1,0 +1,37 @@
+{
+  "index": "214",
+  "number": 214,
+  "title": "Mbes'Ushaka Guhirwa?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbes'ushaka guhirwa? Tang'unezerewe.",
+        "Bizakwiz'ubutumwa, Tang'unezerewe.",
+        "Ntukikanyize rwose, Tanga unezerewe.",
+        "Fatanya n'Imana, Tyo tang'unezerewe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Reka wikwikanyiza, Tang'unezerewe.",
+        "Rekur'impano zawe, Tang'unezerewe.",
+        "Mbes'utunze bikeya? Tanga unezerewe.",
+        "Izaguh'imigisha, Tang'unezerewe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwiza hos'ubutumwa, Tang'unezerewe.",
+        "Maz'umucyo wihute, Tang'unezerewe.",
+        "Mbes'ushak'imigisha wahabga n'Uhoraho?",
+        "Nuko rero mwumvire, Tang'unezerewe."
+      ]
+    }
+  ]
+}

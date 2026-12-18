@@ -1,0 +1,64 @@
+{
+  "index": "239",
+  "number": 239,
+  "title": "Wakaneta Here?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wakaneta watambudzwa mumwoyo here",
+        "Uya kuneni uwane zororo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aneyi chinganditungamira kwaari?",
+        "Mavanga mumavoko nemakumbo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anopfeka chiremba cherukudzo here?",
+        "Hunde chiremba cheidi chemhinzwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndinowaneyi mukumutevera iye?",
+        "Nhamo nematambudziko mazhinji"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Anondipeyi mukusimbira kwaari?",
+        "Anopedza urombo nekuchema"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Iye anoramba kundigashira here?",
+        "Anokubvuma zvepasi zvapera"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Anokomborera here mukumutsvaka",
+        "Vese vatsvene vopindura Hunde"
+      ]
+    }
+  ],
+  "revision": 1
+}

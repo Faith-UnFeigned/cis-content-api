@@ -1,0 +1,40 @@
+{
+  "index": "066",
+  "number": 66,
+  "title": "Roho Yangu Amka Sasa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Roho yangu amka sasa, mara jitahidi,",
+        "Shindano ni lake Bwana, zawadi ni taji."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sauti ni yake Mungu inayokuita,",
+        "Ndiyo aliyekirimu, taji ya uzima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mashahidi ndio wengi, wanaokuona,",
+        "Ya nyuma usifikiri, bali mwendo kaza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bwana umetuanzisha, katika shindano,",
+        "Kwa vile tunaposhinda, ushindi ni wako."
+      ]
+    }
+  ],
+  "revision": 1
+}

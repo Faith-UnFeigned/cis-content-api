@@ -1,0 +1,48 @@
+{
+  "index": "029",
+  "number": 29,
+  "title": "Ungumane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ungumane ko bugiye kwira,",
+        "Haj'umwijima Mwam'ungumane.",
+        "Ubwo bagenzi banjye bansiga,",
+        "Nkaba jyenyine,",
+        "Mwam'ungumane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mur'iyi si byose birashira,",
+        "Nta munezer'uhaba na hato;",
+        "Nta kidapfa, nta kidahinduka;",
+        "Wow'udahinyuka, ungumane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwami niwe nshak'iteka ryose,",
+        "Nta moshya ntsinda tutari kumwe.",
+        "Nta wabasha kunyobora nkawe.",
+        "Mwam'iteka ryose, ungumane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "N'ungumana, nta mubisha ntinya;",
+        "Ishavu rizab'umunezero;",
+        "Imbori z'urupfu zizashira;",
+        "Ntabwo ntazanesha n'ungumana."
+      ]
+    }
+  ]
+}

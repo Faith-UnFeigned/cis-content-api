@@ -1,0 +1,48 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Vous qui sur la terre",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vous qui sur la terre habitez,",
+        "Chantez à haute voix, chantez!",
+        "Réjouissez-vous au Seigneur,",
+        "Par un saint hymne à son honneur!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "N'est-il pas le Dieu souverain",
+        "Qui nous a formés de sa main,",
+        "Nous, le peuple qu'il veut chérir,",
+        "Et le troupeau qu'il veut nourrir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Entrez dans son temple aujourd'hui;",
+        "Venez vous présenter à lui,",
+        "Célébrez son nom glorieux,",
+        "Et l'élevez jusques aux cieux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "C'est un Dieu rempli de bonté,",
+        "D'une éternelle vérité,",
+        "Toujours propice à nos souhaits,",
+        "Et sa grâce dure à jamais."
+      ]
+    }
+  ],
+  "revision": 1
+}

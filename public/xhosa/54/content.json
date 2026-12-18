@@ -1,0 +1,68 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "Intliziyo Ehlambulukileyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Into endiyinqwenela Kwezindlela zomgxobhozo,",
+        "Nezilingo zinditshisa, Kukuhlanjwa, kukuhlanjwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ndihlambe ngaphakathi, Nangomlilo ndiyavuma;",
+        "Nangantoni na andali, Isono masife mpela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xa ndibona ukukhanya Ndiya gcoba emoyeni;",
+        "Ndifun’ intliziyo entsha, Kumnandi kum, kumnandi kum."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ndihlambe ngaphakathi, Nangomlilo ndiyavuma;",
+        "Nangantoni na andali, Isono masife mpela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndithand’ ukudel’ okubi, Ndinomthwalo, sendifile;",
+        "Ubuhle bam buphina-ke? Ndingcolile, ndingcolile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ndihlambe ngaphakathi, Nangomlilo ndiyavuma;",
+        "Nangantoni na andali, Isono masife mpela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ukuba ke lentliziyo Ingaze ikulandele,",
+        "Ndenze ndibe ngophilayo, Ndibe ngcwele, ndibe ngcwele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ndihlambe ngaphakathi, Nangomlilo ndiyavuma;",
+        "Nangantoni na andali, Isono masife mpela."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,41 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "I Kule Xana Ekaya",
+  "title_english": "How Far From Home",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I Kule Xana Ekaya? Ndzi Vutisa Ye Murindzi, Aku: Vusiku Bya Hundza,",
+        "Ku Fika Vurhonga. Sweswi U Nga Ha Vileri, Kambe Hatlisa U Famba, U Ta Fika Ku Kwetsimen, Loku Nga Heriki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Vutisa Yona Nhenha, Nhlamulo Yakwe Hi Leyi,",
+        "Ndzi Ta Lwa Ndzi Tiyisela, Hi Fumo Ra Moya, Sweswi U Nga Ha Vileri, Yana Kona Hi Xivindzi, Hakelo U Ta Yi Kuma Loko U Hlurile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Languta Ntumbuluko, Wu Kombisa Hi Ntiyiso,",
+        "Nkarhi Wona Wu Herile, Kusuhi Ekaya.",
+        "Sweswi U Nga Ha Vileri, Swikombiso Se Swa Andza, Ntumbuluko Wu Rindzele, Yona Mhalamhala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ekaya Kusuhi Sweswi, Tlangela Wena Muendzi,",
+        "Sula Mihloti Mahlweni, Ya Wena U Tsaka. Sweswi U Nga Ha Vileri, Hi Ta Ya Hlangana Kona. Ku Herile Wo Maxangu, Kwale Etilweni."
+      ]
+    }
+  ]
+}

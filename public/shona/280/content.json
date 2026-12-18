@@ -1,0 +1,68 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Mambo Wedu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngoma dzakanakisa, Nemusi mutsvene",
+        "Tinotenda M’ponesi, Upenyu nenzira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenda, Tenda, Muponesi wedu",
+        "Tenda, Tenda, Tenda mambo wedu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Waidisa vapwere, Apo ari pasi",
+        "Kana ari kudenga, Achirukutida"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenda, Tenda, Muponesi wedu",
+        "Tenda, Tenda, Tenda mambo wedu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tinoda kumukudza, Nekunzwa nenyaya",
+        "Dzake achirimo, MuGarire rekare"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenda, Tenda, Muponesi wedu",
+        "Tenda, Tenda, Tenda mambo wedu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O Tenzi muponesi,  Tomupfugamira",
+        "Kuti muti batsire, Kuponera imwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenda, Tenda, Muponesi wedu",
+        "Tenda, Tenda, Tenda mambo wedu"
+      ]
+    }
+  ],
+  "revision": 1
+}

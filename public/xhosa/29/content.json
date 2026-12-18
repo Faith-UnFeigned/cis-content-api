@@ -1,0 +1,48 @@
+{
+  "index": "029",
+  "number": 29,
+  "title": "Hlala Nam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hlala nam kuyeza ukuhlwa; Sekuyahlwa uze uhlale nam;",
+        "Apho abanye sebesoyiswa, Wena ungoyiswayo, hlala nam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuyakhawuleza okukufa kwam, Ubuhle obomhlaba buphina?",
+        "Izinto zonke zitshabalala, Wen’ ongaguqukiyo hlala nam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiyakucela yiz’ uhlale nam;  Ungekho, zondoyis’ izilingo;",
+        "Ungezi, Nkosi, njengodlulayo, Kodwa, Nkosi yam nced’ uhlale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kufunek’ usolok’ uhleli nam, Umlingi uyoyiswa lufefe;",
+        "Ngubani ongaz’ abe njengawe? Ngamazolo onke solok’ unam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Andoyiki xa ndihleli nawe, Inyemvezi azinaburara;",
+        "Kufa nencwaba ningenzani kum? Ndinoloyiso xa uhleli nam."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Pina Ea Ka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ’Moloki oa ka, ke Uena pina’ka,",
+        "U Mopholosi oa ka litsietsing tsa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ’Moloki oa ka, Ke bina ka Uena,",
+        "Ha ke na le motsoalle, Ea ts’oanang le Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Uena ts’epo ea ka, Ka lilemo tsohle,",
+        "U nts’u le pina ea ka le har’a mafifi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ’Moloki oa ka, Ke bina ka Uena,",
+        "Ha ke na le motsoalle, Ea ts’oanang le Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu ke U ts’epile, Ke lumetse Uena;",
+        "U moratuoa oa ka fats’eng lena lohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ’Moloki oa ka, Ke bina ka Uena,",
+        "Ha ke na le motsoalle, Ea ts’oanang le Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke Uena thabo ea ka, fats’eng lena mona;",
+        "Ke Uena thabo ea ka leholimong la Hao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ’Moloki oa ka, Ke bina ka Uena,",
+        "Ha ke na le motsoalle, Ea ts’oanang le Uena."
+      ]
+    }
+  ],
+  "revision": 1
+}

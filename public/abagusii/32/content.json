@@ -1,0 +1,38 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Mbe N'Obosera Bwa Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbe n'obosera bwa Yeso ime yane,",
+        "'Mabera n'obochenu bwaye bwonsi;",
+        "Omoik' Omochenu Anchene kegima,",
+        "Goika Yes'arorekane ime yane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbe nobosera bwa Yeso ime yane,",
+        "'Buya bwaye bororekan' asende;",
+        "Tig'amang'an' ane Nebikorwa biane,",
+        "Bioroki' obosera bwaye Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Ker'orogendo rwane rwaerire,",
+        "Ntare na Yeso botamb' as'obuya;",
+        "Nkoimokigwa igoro 'S'enka y'omorembe,",
+        "Neb' omogok'one komenya Nere."
+      ]
+    }
+  ],
+  "revision": 2
+}

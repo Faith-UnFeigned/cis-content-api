@@ -1,0 +1,54 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Yesu Ndekonka Imwe",
+  "title_english": "Jesus I Will Follow Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu ndekonka Imwe, Pantu mwaita ine,",
+        "Temwa shonse naisa, kukonka ku ng'anda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndeko-nka Imwe, Ndeko-nka Imwe,",
+        "Ndeko-nka Imwe, Shonse muntangila"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Menso yandi yaluba, Nshila ku nkasa shandi,",
+        "Nalimo nalinaka, Lelo mwalikosa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndeko-nka Imwe, Ndeko-nka Imwe,",
+        "Ndeko-nka Imwe, Shonse muntangila"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kubipa no kunaka, Ifi balwani bandi,",
+        "Lelo ndeposa shonse pantu ndemukonka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndeko-nka Imwe, Ndeko-nka Imwe,",
+        "Ndeko-nka Imwe, Shonse muntangila"
+      ]
+    }
+  ],
+  "revision": 1
+}

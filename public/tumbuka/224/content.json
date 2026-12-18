@@ -1,0 +1,54 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Nyali Zinu Zigolere",
+  "title_english": "Let The Lower Lights Be Burning",
+  "hymnal_references": "CH 628",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lusungu lwa Fumu yithu kufumira kuchanya,",
+        "Kwa ise watisungiska nyali zakugolera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NyaLL zinu zigoLere ziLongorenge nthowa,",
+        "Kwa wakusuzgika m'nyanja kuti waponoskeke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwananga kwazura m'charu mayigha ghakalipa,",
+        "Wamsuzgo wakulindizga nyali zakurongozga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NyaLL zinu zigoLere ziLongorenge nthowa,",
+        "Kwa wakusuzgika m'nyanja kuti waponoskeke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gozga nyali yako m'bali yunji wakusuzgika,",
+        "Kuti wafike k'ungweru kufumamo mu chisI."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NyaLL zinu zigoLere ziLongorenge nthowa,",
+        "Kwa wakusuzgika m'nyanja kuti waponoskeke."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "index": "063",
+  "number": 63,
+  "title": "Ndi do tanzwiwa Hani?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi do tanzwiwa hani? Nga malofha awe fhedzi,",
+        "Ndi nga tshenisa hani? Ndi nga malofha a Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maanda ndi malofha, Ane a ntanzwa,",
+        "A huna tshinwe-vho, malofha a Yesu fhedzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi wane u tanzwiwa, malofhani a Murena,",
+        "Ndi kone u hangwelwa, nga malofha a Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maanda ndi malofha, Ane a ntanzwa,",
+        "A huna tshinwe-vho, malofha a Yesu fhedzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi nga tshidzwa nga mini? Malofha a Yesu fhedzi,",
+        "Ndi ndothe a thi koni, Mukoni ndi Ene fhedzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maanda ndi malofha, Ane a ntanzwa,",
+        "A huna tshinwe-vho, malofha a Yesu fhedzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi fulufhela mini? Malofha a Yesu fhedzi,",
+        "Ndi do wana zwivhuya malofhani a Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maanda ndi malofha, Ane a ntanzwa,",
+        "A huna tshinwe-vho, malofha a Yesu fhedzi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,80 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Yes' Omorisi' Omuya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yes' Omorisi' omuya,",
+        "Okorangeirie,",
+        "Gocha ase riicho,",
+        "Otimoke nyomba;",
+        "Nchwo bori nechinguru,",
+        "kore omosae,",
+        "Soa ase riicho,",
+        "Enchera endonge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkorangeria are,",
+        "nobwanchani;",
+        "Omotari inchwo ase Yeso,",
+        "Nateneine akoganyete,",
+        "Namororire Ere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yes' Omorisi' omuya,",
+        "Akerua as'ore,",
+        "Bono nkorangeri' are,",
+        "Omotari inchwo;",
+        "Karue as' emechando,",
+        "Yeso otebire,",
+        "Soa ase riicho,",
+        "Soa motimoke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkorangeria are,",
+        "nobwanchani;",
+        "Omotari inchwo ase Yeso,",
+        "Nateneine akoganyete,",
+        "Namororire Ere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Koganya noboriri,",
+        "Chisese nchireo,",
+        "Gochirigia ching'ondi,",
+        "Chinsiru chichirie,",
+        "Yeso Morisi' Omuya,",
+        "Otebire oche,",
+        "Soa riicho riaye,",
+        "Erio otimoke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkorangeria are,",
+        "nobwanchani;",
+        "Omotari inchwo ase Yeso,",
+        "Nateneine akoganyete,",
+        "Namororire Ere."
+      ]
+    }
+  ],
+  "revision": 2
+}

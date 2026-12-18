@@ -1,0 +1,48 @@
+{
+  "index": "102",
+  "number": 102,
+  "title": "Mwiswile Engile",
+  "title_english": "Let Him In",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mweni ali pa mwinshi E ... ngile",
+        "(mwiswile ngile, mwiswile ngile);",
+        "Eshilepofye kale E ... ngile",
+        "(mwiswile 'ngile, mwiswile 'ngile);",
+        "Mwiswile Iyo talaya, Mwiswile wa mushilo,",
+        "Yesu mwana wa Mfumu E ... ngile",
+        "(Mwiswile 'ngile, Mwiswile 'ngile)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Shi mwiswile mutima E ... ngile",
+        "(mwiswile 'ngile, mwiswile 'ngile);",
+        "Nga wakokola leya E ... ngile",
+        "(mwiswile 'ngile, Mwiswile 'ngile);",
+        "Mwiswile e Cibusa, Mwiswile wa mushilo;",
+        "No kufika ku mpela E ... ngile",
+        "(mwiswile 'ngile, mwiswile 'ngile)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umfwa alepapata E ... ngile",
+        "(Mwiswile 'ngile, Mwiswile 'ngile);",
+        "Nomba iwe mwiswile E ... ngile",
+        "(mwiswile 'ngile, mwiswile 'ngile).",
+        "Eminine pa mwinshi, Uleba wa kutemwa;",
+        "No kucindika Ena E ... ngile",
+        "(Mwiswile 'ngile, mwiswile 'ngile)."
+      ]
+    }
+  ],
+  "revision": 1
+}

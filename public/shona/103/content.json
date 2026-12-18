@@ -1,0 +1,53 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Makafanira Kubarwa Zwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mutongi akauya kuna Jesu, Kuzo bvunza nenzira yeupenyu;",
+        "Tenzi Akamupindura Akati, \"Barwa nyi zwe patswa,\" (patswa)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Barwa nyizwe patswa, (patswa) Barwa nyizwe patswa, (patswa)",
+        "Nge idi, idi ndinoti kunewe, \"Barwa nyizwe patswa\" (patswa)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vana vevanhu tereranyi izwi, Rataurwa nedi na Jesu Tenzi,",
+        "Usaite iri soko re nhando, \"Barwa-nyizwe patswa\" (patswa)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Barwa nyizwe patswa, (patswa) Barwa nyizwe patswa, (patswa)",
+        "Nge idi, idi ndinoti kunewe, \"Barwa nyizwe patswa\" (patswa)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imwi muchapinda munezororo, Munoimba rwiyo newa poneswa,",
+        "Muwane upenyu husinga gumi, \"Barwa-nyizwe patswa.\" (patswa)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Barwa nyizwe patswa, (patswa) Barwa nyizwe patswa, (patswa)",
+        "Nge idi, idi ndinoti kunewe, \"Barwa nyizwe patswa\" (patswa)"
+      ]
+    }
+  ],
+  "revision": 1
+}

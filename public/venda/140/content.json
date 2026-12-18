@@ -1,0 +1,38 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Ipfi la Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ipfi la Yesu li ri ’Ida-ha u awele.’",
+        "O netaho a awele kha Ene, Murena,",
+        "Ndi da kha Mutshidzi wanga, ndi a da ndo neta,",
+        "Ndi do wana vhuawelo khae nda takala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndo zwi pfa Yesu a tshi ri, ’Ndi do u nekedza,",
+        "Madi a re na vhutshilo, u kone u tshila.’",
+        "Nda da nda nwa madi ayo, nda vha a tshilaho,",
+        "dora langa lo dzimulwa, ndi tshila kha Ene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndo zwi pfa Yesu a tshi ri, Ndi tshedza shangoni,",
+        "Sedza kha nne li vho tsha, hu do penya kha iwe.’",
+        "Nda sedza kha Yesu, naledzi na duvha langa,",
+        "Ndi do tshimbila tshedzani, lwendo lwanga lwothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

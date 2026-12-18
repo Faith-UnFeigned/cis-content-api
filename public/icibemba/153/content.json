@@ -1,0 +1,39 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Lelo Lyeka",
+  "title_english": "Just For Today",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfu-mu fya mailo tefyo, Nshi-lelomba;",
+        "Nda-meni mfume ku bubi, Lelo line;",
+        "Ni-sosa mashiwi yabi, Ya-shelelwe,",
+        "Su-ngeni milomo yandi tela line."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni-ngabombe ncito yenu no kupepa;",
+        "Mu-mashiwi mube 'luse, Lelo line:",
+        "Nci-te ubufwayo bwenu, Ne cumfwilo;",
+        "No-kuipela nemwine, Lelo line."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nga umweo wandi lelo, Ine nafwa;",
+        "Le-keni bulayo bwenu, Bube bwandi;",
+        "Nshi-lelomba fya mailo, kano lelo;",
+        "Mfu-mu munjikatilile, Lelo line."
+      ]
+    }
+  ],
+  "revision": 1
+}

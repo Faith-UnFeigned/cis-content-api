@@ -1,0 +1,77 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Nako E Botse Ya Thapelo",
+  "title_english": "Blessed Hour Of Prayer",
+  "hymnal_references": "CH 324 AH 265",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke nako ya thapelo, A re 'ikokobetšeng",
+        "Re phuthegetše Jeso, M'phološi mogwera",
+        "Ge re tla ka tumelo, O 'a re šireletša",
+        "O khutšiša molapi, Go monate go ba ntshe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nako 'a thapelo, Nako e botse bjang",
+        "E khutšiša molapi, Go monate go ba ntshe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke nako ya thapelo, Ge Jeso 'atamela",
+        "Ka kutlwelo bohloko, Go bana ba Gagwe",
+        "Ge a re re lahlele, Merwalo go Yena",
+        "O khutšiša molapi, Go monate go ba ntshe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nako 'a thapelo, Nako e botse bjang",
+        "E khutšiša molapi, Go monate go ba ntshe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke nako ya thapelo, Ge go le ba lekwang",
+        "Ba tliša maswabi, A bona Moreneng",
+        "Ka kutlwelo bohloko, O a tloša ohle",
+        "O khutšiša molapi, Go monate go ba ntshe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nako 'a thapelo, Nako e botse bjang",
+        "E khutšiša molapi, Go monate go ba ntshe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke nako ya thapelo, Re ya mo dumela",
+        "Gore ka nnete re tlo, Humana mašoto",
+        "Re tho lokollwa gohle, Ge re mo tshepile",
+        "O khutšiša molapi, Go monate go ba ntshe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nako 'a thapelo, Nako e botse bjang",
+        "E khutšiša molapi, Go monate go ba ntshe"
+      ]
+    }
+  ]
+}

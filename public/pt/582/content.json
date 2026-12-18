@@ -1,0 +1,38 @@
+{
+  "index": "582",
+  "number": 582,
+  "title": "Vem, Senhor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "No Teu sagrado templo vem,",
+        "Senhor, oh, vem estar!",
+        "Aqui estamos todos nós",
+        "Pra Teu louvor cantar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Ti rendemos graças mil,",
+        "Porque és justo e bom;",
+        "Senhor, oh, vem, concede-nos",
+        "O Teu sublime dom!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh, vem! Não te demores, não!",
+        "Vem dar aos filhos Teus,",
+        "O Teu poder, e a Tua paz.",
+        "Oh, vem, Senhor, bom Deus!"
+      ]
+    }
+  ],
+  "revision": 1
+}

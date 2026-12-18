@@ -1,0 +1,80 @@
+{
+  "index": "252",
+  "number": 252,
+  "title": "Woza Moni Onezono",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Woza moni onezono",
+        "INkosi inesisa",
+        "Ngempela yokuphumuza",
+        "Nxa ushi’ izono"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Themb’ uJesu, themb’ uJesu,",
+        "UboMthemba nje!  Wosindiswa,",
+        "wosindiswa  Khona, namhlanje!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "UJesu wachith’ igazi",
+        "‘Waletha iz’busiso",
+        "Manje cwila kuzamcolo",
+        "Uhlanzwe yigazi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Themb’ uJesu, themb’ uJesu,",
+        "UboMthemba nje!  Wosindiswa,",
+        "wosindiswa  Khona, namhlanje!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "NguY’ uJesu oyindlela",
+        "Ey’ ekuphumleni",
+        "Uyokukhiph’ ebubini",
+        "Uma uMlandela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Themb’ uJesu, themb’ uJesu,",
+        "UboMthemba nje!  Wosindiswa,",
+        "wosindiswa  Khona, namhlanje!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Woza kwes’mhlop’ isixulu",
+        "Uy’ ebungcweleni",
+        "Uhlal’ ekujabuleni",
+        "Zonke izinsuku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Themb’ uJesu, themb’ uJesu,",
+        "UboMthemba nje!  Wosindiswa,",
+        "wosindiswa  Khona, namhlanje!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,58 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Hayi Byala Mbewu",
+  "title_english": "Sowing In The Morning",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha Yi Byala Mbewu, Mbewu Ya Tintswalo,",
+        "Ni Mixo, Nhlikanhi ni namadyambu, Hi Yimela Nkarhi, Nkarhi Wo Tshovela,",
+        "Hi Ta Ta Hi Ntsako Na To Tinyandza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Tshovela Hi Ta Tshovela",
+        "Hi Ta Tsaka Se Hi Rhwele Tinyandza Hi Ta Tshovela Hi Ta Tshovela,",
+        "Hi Ta Tsaka Se Hi Rhwele Tinyandza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Byala Mun’wini Ni le Mindzhutini, Hi Nga Chavi Dyambu Hambi Xirhami,",
+        "Ntirho Wu Ta Hela Wu Fika Makumu, Hi Ta Ta Hi Ntsako Na To Tinyandza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Tshovela Hi Ta Tshovela",
+        "Hi Ta Tsaka Se Hi Rhwele Tinyandza Hi Ta Tshovela Hi Ta Tshovela,",
+        "Hi Ta Tsaka Se Hi Rhwele Tinyandza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Byalela Hosi Ni Le Nhlomulweni, Na Loko Swi Vava Swi Tshova Moya,",
+        "Wa Hi Amukela A Sula Mihloti,",
+        "Hi Ta Ta Hi Ntsako Na To Tinyandza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Tshovela Hi Ta Tshovela",
+        "Hi Ta Tsaka Se Hi Rhwele Tinyandza Hi Ta Tshovela Hi Ta Tshovela,",
+        "Hi Ta Tsaka Se Hi Rhwele Tinyandza."
+      ]
+    }
+  ]
+}

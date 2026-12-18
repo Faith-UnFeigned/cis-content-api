@@ -1,0 +1,68 @@
+{
+  "index": "333",
+  "number": 333,
+  "title": "Kulaya Kwa Mubelesyi",
+  "title_english": "The Missionary Farewell",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kunyika &#201;. Ili kule, Nkobali &#201; bazyimini;",
+        "Baita &#201; bala ita Andiye &#201; Nkuko lino."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andiye &#201; nditakali pe, Ngu Mwami.. Odita,",
+        "Andiye &#201; a ndivuwe, Syaala nyika ya kwesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndamumvwa &#201; Mwami wamba, Mufwambe &#201; batebuli;",
+        "Ku munda &#201; uli kule, Bakwesu &#201; Mundi leke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andiye &#201; nditakali pe, Ngu Mwami.. Odita,",
+        "Andiye &#201; a ndivuwe, Syaala nyika ya kwesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwitala &#201; lyokuya, Ndabona &#201; basowegwa;",
+        "Mulyongo &#201; ujulilwe, Bazyimi &#201; ni bandita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andiye &#201; nditakali pe, Ngu Mwami.. Odita,",
+        "Andiye &#201; a ndivuwe, Syaala nyika ya kwesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tata ba &#201; ma mwana &#212;ngu, Musyale &#201; nyonse nene;",
+        "Kwitala &#201; &#212;lyo kuya, Ndi jisi &#201; Mulimo ko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andiye &#201; nditakali pe, Ngu Mwami.. Odita,",
+        "Andiye &#201; a ndivuwe, Syaala nyika ya kwesu."
+      ]
+    }
+  ]
+}

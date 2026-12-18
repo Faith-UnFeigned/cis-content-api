@@ -1,0 +1,41 @@
+{
+  "index": "207",
+  "number": 207,
+  "title": "Wandilekelela",
+  "title_english": "Seals My Pardon",
+  "hymnal_references": "Cs 158",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndaka mubona a Cingano, Watila bulowa",
+        "O waka ndi bona ndili afwaafwi, a Cingano;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cila ndikankamanisya kubona lufu lwakwe;",
+        "Ndime ndaka cita kuti afwe a Cingano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kulanga kwabili ati, &#210;Nda kulekelela&#211;",
+        "Bulowa obu ndakupa kuti ufutuke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bubi bwangu bwaka leta lufu kuli ndiwe,",
+        "O lu luse lupati, Lwakundilekelela."
+      ]
+    }
+  ]
+}

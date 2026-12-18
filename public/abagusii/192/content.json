@@ -1,0 +1,64 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "Rigi' Ob' Omochenu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rigi' ob' omochenu,",
+        "'Kwane na Nyasae,",
+        "'Be Nere na koria,",
+        "ring'ana'riaye;",
+        "Okor' obosani,",
+        "okony'aboro,",
+        "'Tari kweba kende,",
+        "origi' ebisio."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rigi' ob' omochenu,",
+        "'Nse nkoagag' ere,",
+        "Obe aye bweka,",
+        "Amo na Yeso;",
+        "Komoroche Yeso,",
+        "Nomogwekane,",
+        "'Banto mbamorore,",
+        "'Se chimbwa chiao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rigi' ob' omochenu,",
+        "'B' Omorai oo,",
+        "Tomotang'anera",
+        "kende na keba;",
+        "'Mogok', obororo,",
+        "Mobwatie Yeso,",
+        "Komoroche Yeso,",
+        "'Ncha ng'ana Yaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Rigi' ob'omochenu,",
+        "Otoerere,",
+        "Ebirengererio,",
+        "biragwe Nere;",
+        "Oragwe n'Omoika,",
+        "As'obwanchani,",
+        "Bwango nogwenere,",
+        "'Meremo Igoro."
+      ]
+    }
+  ],
+  "revision": 2
+}

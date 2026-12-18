@@ -1,0 +1,44 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "M’tsvene M’tsvene",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M’tsvene, M’tsvene, M’tsvene",
+        "Mwari Samasimba",
+        "Tinomuimbira pamangwani ese",
+        "M’tsvene, M’tsvene, M’tsvene",
+        "Mune nyasha huru",
+        "Umwe mitatu pamwe chetezwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M’tsvene, M’tsvene, M’tsvene",
+        "Vose vanodaro",
+        "Vakapfugamira Imwi Mwari wedu",
+        "M’tsvene, M’tsvene, M’tsvene",
+        "Vachimunamata",
+        "Makaperera simba nerudo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M’tsvene, M’tsvene, M’tsvene",
+        "Hamuvonwi Imwi",
+        "Mbiri yenyu huru haivonekwiba",
+        "M’tsvene, M’tsvene, M’tsvene",
+        "Ndimwi M’tsvene mega",
+        "Makarurama nekunakazve"
+      ]
+    }
+  ],
+  "revision": 1
+}

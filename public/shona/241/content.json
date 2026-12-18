@@ -1,0 +1,72 @@
+{
+  "index": "241",
+  "number": 241,
+  "title": "Nyika Ye Kenani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kune nyika yakanaka, Rufaro rwayo ngerwangu",
+        "Kune zuva rinopenya, Dima repasi rapera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika iyo yeKenani!, Ndinodisa kusvikayo",
+        "Ndichaona zvakanaka zvenyikayo iri yangu",
+        "Ine dzimba dzagadzirirwa ini iko kudenga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tenzi ozofamba neni, Kusangana kweukama!",
+        "Ndiye anotungamira, Munyika’yo yerufaro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika iyo yeKenani!, Ndinodisa kusvikayo",
+        "Ndichaona zvakanaka zvenyikayo iri yangu",
+        "Ine dzimba dzagadzirirwa ini iko kudenga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kunhuwira kwakanaka, Kunozobva kune miti",
+        "Nemaruva akanaka, Kune mvura yeupenyu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika iyo yeKenani!, Ndinodisa kusvikayo",
+        "Ndichaona zvakanaka zvenyikayo iri yangu",
+        "Ine dzimba dzagadzirirwa ini iko kudenga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Denga rese rozara, Nenzwiyo dzakanaka kwazvo",
+        "Ngirosi dzoimba pamwepo, Nechita chevatsvene"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika iyo yeKenani!, Ndinodisa kusvikayo",
+        "Ndichaona zvakanaka zvenyikayo iri yangu",
+        "Ine dzimba dzagadzirirwa ini iko kudenga"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,33 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Wa Kwetsima Wena Hosi",
+  "title_english": "Holy Holy Holy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wa Kwetsima Wena, Hosi Xikwembu,",
+        "Ni Mixo Hi Ku Yimbela Tinsimu, Wa Kwetsima Wena La Nga Na Tintswalo,",
+        "Wa Fuma Hi Masiku Hinkwawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wa Kwetsima, Tintsumi Ta Dzunisa, Ta Khinsama Ti Veka Tiharhi Hansi,",
+        "Madzana Ni Ma Dzana Ma Ku Khongela, Wena La Nga Kona Hi Masiku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wa Kwetsima Hambi Exinyamini, Hambi Mahlo Ya Vanhu Ya Nga Ku Voni,",
+        "Ku Hava Un’wanyana, Hi Wena Ntsena, Xikwembu Xa Matimba Hinkwawo."
+      ]
+    }
+  ]
+}

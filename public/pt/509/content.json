@@ -1,0 +1,65 @@
+{
+  "index": "509",
+  "number": 509,
+  "title": "A Escola Sabatina",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Em Teu nome começamos",
+        "Esta escola, ó Senhor!",
+        "Com fervor nós Te rogamos",
+        "Sejas o nosso Diretor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cada sábado nós vimos",
+        "À Tua escola, ó Jesus!",
+        "Vem, ó Mestre, instruir-nos",
+        "No caminho Teu de luz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Esta escola nos ensina",
+        "Em Tua santa lei viver,",
+        "E nos manda que sejamos",
+        "Sempre fiéis, até morrer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cada sábado nós vimos",
+        "À Tua escola, ó Jesus!",
+        "Vem, ó Mestre, instruir-nos",
+        "No caminho Teu de luz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vem, Senhor, vem ensinar-nos",
+        "Teus preceitos bem cumprir.",
+        "Eis, reunidos, esperamos",
+        "Tua presença aqui sentir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cada sábado nós vimos",
+        "À Tua escola, ó Jesus!",
+        "Vem, ó Mestre, instruir-nos",
+        "No caminho Teu de luz."
+      ]
+    }
+  ],
+  "revision": 1
+}

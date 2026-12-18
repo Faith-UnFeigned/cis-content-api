@@ -1,0 +1,69 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Ndiyimba Mu Mtima Mokondwa",
+  "title_english": "There Comes To My Heart",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiyimba mu Mtima mokondwa! Ndi nyimbo yokoma, yoyera;",
+        "Ndiyimba za Yesu Mbuyanga, Anditonthozane phe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cete! Cete! M’mtima mtenderemu phe;",
+        "Udzera kwa Yesu wokonda, Mtendere mu mtimamu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa mtanda Mbuyanga nafera, Adandicotsera zocimwa;",
+        "Anandigulira mtendere, Anditonthozane phe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cete! Cete! M’mtima mtenderemu phe;",
+        "Udzera kwa Yesu wokonda, Mtendere mu mtimamu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pomsankha Yesuyo Mbuyanga, Mtendere walowa mu Mtima;",
+        "Ndapeza dalitso loposa, Anditonthozane phe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cete! Cete! M’mtima mtenderemu phe;",
+        "Udzera kwa Yesu wokonda, Mtendere mu mtimamu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pokonda Yesuyo, mtendere, Ku nthawi zosatha mtendere;",
+        "Potsata Mbuyanga apatsa, Mtendere mu mtimamu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cete! Cete! M’mtima mtenderemu phe;",
+        "Udzera kwa Yesu wokonda, Mtendere mu mtimamu."
+      ]
+    }
+  ],
+  "revision": 1
+}

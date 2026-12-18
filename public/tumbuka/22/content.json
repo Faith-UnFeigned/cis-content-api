@@ -1,0 +1,76 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Naneso",
+  "title_english": "Lord, I Hear",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu ndapulika mkuchitira",
+        "wanji viweme,",
+        "Wanandi mkuwatumbika",
+        "naneso m'nditumbike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naneso, Naneso",
+        "M'nditumbikeso nane"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dada m'ngandizerezganga,",
+        "Nda muheni nga ndine,",
+        "Nkhwenerera nyifwa nadi,",
+        "Mndichitire lusungu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naneso, Naneso",
+        "M'nditumbikeso nane"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhafwasa m'maubendezi,",
+        "Imwe nkham pepulani",
+        "Ndatemweska vya mucharu,",
+        "Fumu m'ndigowokere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naneso, Naneso",
+        "M'nditumbikeso nane"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mzimu mreke kuzerezga,",
+        "M'ndijure maso ghane,",
+        "Mkupa mphavu wanthu wanji,",
+        "nane m'ndipe nkhongono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naneso, Naneso",
+        "M'nditumbikeso nane"
+      ]
+    }
+  ]
+}

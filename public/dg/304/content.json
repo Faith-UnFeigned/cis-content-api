@@ -1,0 +1,52 @@
+{
+  "index": "304",
+  "number": 304,
+  "title": "Jésus, je te suivrai...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jésus, je te suivrai partout,",
+        "Jésus, je te suivrai partout,",
+        "Soit dans la tristesse,",
+        "Soit dans l'allégresse,",
+        "Jésus, je te suivrai partout."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jésus, je te suivrai toujours,",
+        "Jésus, je te suivrai toujours,",
+        "Si l'épreuve abonde",
+        "Ta paix est profonde.",
+        "Jésus, je te suivrai toujours."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Je te suivrai dès aujourd'hui,",
+        "Je te suivrai dès aujourd'hui,",
+        "Mon âme affranchie",
+        "Vivra de ta vie.",
+        "Je te suivrai dès aujourd'hui."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Je te suivrai jusques au bout,",
+        "Je te suivrai jusques au bout,",
+        "Si pour moi tu plaides,",
+        "Seigneur, si tu m'aides,",
+        "Je te suivrai jusques au bout."
+      ]
+    }
+  ],
+  "revision": 1
+}

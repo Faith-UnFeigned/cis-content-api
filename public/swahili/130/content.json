@@ -1,0 +1,38 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Yesu Kwetu ni Rafiki",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu kwetu ni rafiki, wambiwa haja pia,",
+        "Tukiomba kwa Babaye, maombi asikia,",
+        "Lakini twajikosesha, twajitweka vibaya,",
+        "Kama tulimwomba Mungu, dua alisikia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Una dhiki na maonjo? unamashaka pia?",
+        "Haifai kufa moyo, dua atasikia,",
+        "Hakuna mwingine mwema, wa kutuhurumia,",
+        "Atujua tu dhaifu, maombi asikia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Je hunayo hata nguvu, huwezi kwendelea,",
+        "Ujapodharauliwa, njaporushwa pia,",
+        "Watu wakikudharau, wapendao dunia,",
+        "Hukwambata mikononi, dua atasikia."
+      ]
+    }
+  ],
+  "revision": 1
+}

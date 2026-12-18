@@ -1,0 +1,48 @@
+{
+  "index": "047",
+  "number": 47,
+  "title": "Por la mañana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Por la mañana, ¡oh Señor!,",
+        "elevo a ti mi voz;",
+        "a tu buen nombre doy loor",
+        "con gratitud, mi Dios."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "El sol brillante ya salió,",
+        "camino en su luz;",
+        "del Salvador es símbolo,",
+        "del magno Rey, Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Los cielos cuentan al que cree",
+        "la gloria del Señor;",
+        "la llama avivan de la fe",
+        "y alientan el amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "En la mañana eterna, pues,",
+        "contigo cuando esté,",
+        "yo del Cordero y de Moisés",
+        "el himno entonaré."
+      ]
+    }
+  ],
+  "revision": 1
+}

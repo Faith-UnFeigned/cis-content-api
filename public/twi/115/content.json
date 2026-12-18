@@ -1,0 +1,59 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "O Bra, O Bra Immanuel",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O bra, O bra Immanuel,",
+        "Na bɛpɔn Israel nneduafo",
+        "A wɔresu nnommumfam' ha,",
+        "Kosi sɛ Nyame Ba bepue."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Di dɛ, di dɛ, Immanuel",
+        "Bɛba wo nkyɛn, O Israel!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O bra, Wo ɔsoro nyansa,",
+        "Bɛtoto nneɛma nyinaa yie;",
+        "Bɛkerɛ yɛn nimdeɛ kwan no,",
+        "Na ma yɛmfa dɛw nnante so."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Di dɛ, di dɛ, Immanuel",
+        "Bɛba wo nkyɛn, O Israel!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O bra, aman anidaso,",
+        "Na bɛka nnipa nyinaa bom;",
+        "Ma nitan ne ɔko to ntwa.",
+        "Fa s'ro 'somdwoe hyɛ wiase ma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Di dɛ, di dɛ, Immanuel",
+        "Bɛba wo nkyɛn, O Israel!"
+      ]
+    }
+  ],
+  "revision": 1
+}

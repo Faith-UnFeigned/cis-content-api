@@ -1,0 +1,68 @@
+{
+  "index": "567",
+  "number": 567,
+  "title": "A Cidade de Luz",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "No livro de Deus eu já li de um lar,",
+        "A cidade onde noite não há.",
+        "O sol e o luar lá não hão de existir,",
+        "A glória de Deus é a luz;",
+        "A glória de Deus é a luz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh, cidade de luz onde noite não há!",
+        "Lá irei encontrar, eu bem sei,",
+        "Meus queridos de aqui e também meu Jesus,",
+        "Na cidade de glória e de luz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na praça central, bela árvore está,",
+        "Nela o fruto da vida se vê.",
+        "E as folhas darão para os filhos do Rei,",
+        "Saúde que não findará;",
+        "Saúde que não findará."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh, cidade de luz onde noite não há!",
+        "Lá irei encontrar, eu bem sei,",
+        "Meus queridos de aqui e também meu Jesus,",
+        "Na cidade de glória e de luz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh, doce porvir, de celeste fulgor,",
+        "Quando os salvos na glória hão de entrar!",
+        "Ao lado de Deus, neste lar tão feliz,",
+        "Irei para sempre morar;",
+        "Irei para sempre morar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh, cidade de luz onde noite não há!",
+        "Lá irei encontrar, eu bem sei,",
+        "Meus queridos de aqui e também meu Jesus,",
+        "Na cidade de glória e de luz."
+      ]
+    }
+  ],
+  "revision": 1
+}

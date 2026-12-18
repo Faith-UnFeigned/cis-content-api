@@ -1,0 +1,34 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Umukiza Niw'Unyobora",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umukiza niw'unyobor'iyo ndi mu bishuko,",
+        "N'iy'amakub'angose, Amber'ubuhungiro,",
+        "Niw'unkingir'ibishuko, Yesu nyiyoborere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uhosh'umuraba nk'umubyey'uhoz'umwana we,",
+        "Ndets'uranawutegek'ubwaw'ukakumvira,",
+        "Mwami wanjye Yesu nkunda, Ujy'Unyiyoborera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iyo negerey'inkengero ngashy'ubwoba,",
+        "Nkakwihishamo, Ndaruhuka, Nkumv'umpumuriz'uti:",
+        "Witinya ntacy'uteze kuba, Nzajya nkuyobora."
+      ]
+    }
+  ]
+}

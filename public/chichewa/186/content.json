@@ -1,0 +1,41 @@
+{
+  "index": "186",
+  "number": 186,
+  "title": "Tabwera M’nyumbayi",
+  "title_english": "Lord, We Have Met",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tabwera m’nyumbayi, Pa maso panupo;",
+        "Idzani, Mbuye, mkhaletu Pamodzi nafenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mitima yathuyo Isowa Inudi;",
+        "Tilakalaka Yesuyo Akhale m’moyomu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi Mzimu wanuyo Atithangatebe",
+        "Kumvera mau anuwo, Tikhale anudi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mutichotseretu Zoipa zathuzo;",
+        "Mukadzafika tsikulo, Mtitenge kwanuko."
+      ]
+    }
+  ],
+  "revision": 1
+}

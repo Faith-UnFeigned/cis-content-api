@@ -1,0 +1,59 @@
+{
+  "index": "477",
+  "number": 477,
+  "title": "Gloire à mon Dieu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gloire à mon Dieu, c'est lui qui me console;",
+        "Je sais qu'il m'aime et qu'il veut mon bonheur.",
+        "Que de beautés je trouve en sa Parole!",
+        "Mais la plus grande est l'amour du Sauveur."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Son grand amour, c'est le bonheur,",
+        "Oh ! je voudrais qu'il remplit tout mon cœur !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Quand je m'en vais sur les chemins du monde",
+        "Et que je fais ce que je ne veux pas,",
+        "Je me souviens que ton pardon abonde,",
+        "Et je reviens te suivre pas à pas."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Son grand amour, c'est le bonheur,",
+        "Oh ! je voudrais qu'il remplit tout mon cœur !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh! que vers Dieu monte mon chant suprême,",
+        "Pour le louer, le bénir chaque jour.",
+        "Que l'univers entier, le méchant même,",
+        "Chante aujourd'hui son merveilleux amour!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Son grand amour, c'est le bonheur,",
+        "Oh ! je voudrais qu'il remplit tout mon cœur !"
+      ]
+    }
+  ],
+  "revision": 1
+}

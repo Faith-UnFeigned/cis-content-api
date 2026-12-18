@@ -1,0 +1,53 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "K’eletsa Jang Tsatsi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "K’eletsa Jang Tsatsi Jele Barekolodwi Ba",
+        "Tlang b’apere bosweu, Sion, gaeng ja boitumelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nkisa teng nkisa teng Thabeng Sion",
+        "O nkisa motseng wa lorato Kwa go ntseng baitshepi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ntla Utlwa Dialeluja Tse Tswang Boidiiding,",
+        "Ke le moweng wa legodimo, Ntla opela nabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nkisa teng nkisa teng Thabeng Sion",
+        "O nkisa motseng wa lorato Kwa go ntseng baitshepi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuang! Moso O Gaufi, Moeng Wa O Eletsa",
+        "O phimola keledi tsotlhe, Phenyo lobopo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nkisa teng nkisa teng Thabeng Sion",
+        "O nkisa motseng wa lorato Kwa go ntseng baitshepi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Kona Xihambanweni",
+  "title_english": "Jesus, Keep Me Near The Cross",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kona Xihambanweni, Ku Khuluka Nambu;",
+        "Wa Mati Yo Hanyisa, Wu pfa Eka Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Exihambanweni, Mina Ndza Dzunisa;",
+        "Ku Kondza Moya Wanga, Wu Kuma Ku Wisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mina La Nga Na Nchavo, Ndzi Kombiwe Nsovo;",
+        "Nyeleti Ya Vurhonga, Yi Ndzi Voningele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Exihambanweni, Mina Ndza Dzunisa;",
+        "Ku Kondza Moya Wanga, Wu Kuma Ku Wisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyiko Ya Xinyimpfana, Ndzi Tsundzuxe Yona;",
+        "Letela Hi Masiku, U Ndzi Sirhelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Exihambanweni, Mina Ndza Dzunisa;",
+        "Ku Kondza Moya Wanga, Wu Kuma Ku Wisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndzi Ta Rindza Hi Ntshembo, Ndzi Langute Kona;",
+        "Ku Kondza Ndzi Fika, Ehase Ka Nambu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Exihambanweni, Mina Ndza Dzunisa;",
+        "Ku Kondza Moya Wanga, Wu Kuma Ku Wisa."
+      ]
+    }
+  ]
+}

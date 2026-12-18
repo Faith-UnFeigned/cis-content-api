@@ -1,0 +1,53 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Hindi Iria Wira Ugaathira (NZK 179)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hĩndĩ ĩrĩa wĩra ũgaathira, Nao agethi mainũkie,",
+        "O mũndũ magetha make, kũu Jerusalemu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gĩkeno nĩgĩkaingĩha, Gĩkeno gĩtagaathira,",
+        "Gĩkeno kĩa mũthenya ũcio, Agethi mainũka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mũthenya ũcio nĩtũkaina, Na tũgĩcookagia ngaatho,",
+        "He Kristo Mũnene witũ kũu Jerusalem."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gĩkeno nĩgĩkaingĩha, Gĩkeno gĩtagaathira,",
+        "Gĩkeno kĩa mũthenya ũcio, Agethi mainũka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ikeno nyingĩ nĩtũkoona, itũũro-inĩ cia matu-inĩ,",
+        "Jesũ nĩwe mũthoondeki, kũu Jerusalemu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gĩkeno nĩgĩkaingĩha, Gĩkeno gĩtagaathira,",
+        "Gĩkeno kĩa mũthenya ũcio, Agethi mainũka."
+      ]
+    }
+  ],
+  "revision": 1
+}

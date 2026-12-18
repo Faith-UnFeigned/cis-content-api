@@ -1,0 +1,65 @@
+{
+  "index": "228",
+  "number": 228,
+  "title": "Mu Rendeni! Mu Rendeni!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mu rendeni ndi Yesu Mutshidzi washu,",
+        "Imbani nga ha lufuno lwawe;",
+        "Mu losheni inwi vharunwa vhakhethwa,",
+        "Hulisani dzina lawe likhethwa;",
+        "Sa mulisa u linda vhana vhawe,",
+        "U vha kuvhatedza nga maduvha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu rendeni bulani vhuhulu hawe,",
+        "Mu rendeni nga nyimbo dzavhudi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu rendeni ndi Yesu Mutshidzi washu,",
+        "O thuphwa a fela zwivhi zwashu;",
+        "Ndi tombo lashu ri do tshidzwa nga Ene,",
+        "Mu rendeni ndi Yesu Muvhambwa;",
+        "Mu khodeni, o hwala zwivhi zwashu,",
+        "Lufuno lwawe ndi luhulusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu rendeni bulani vhuhulu hawe,",
+        "Mu rendeni nga nyimbo dzavhudi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu rendeni ndi Yesu Mutshidzi washu,",
+        "Vha tadulu imbani Hosana;",
+        "Yesu u do vhusa nga hu sa fheliho,",
+        "Hulisani a re khosi yashu;",
+        "U a vhuya nga gundo lifhasini,",
+        "U na Maanda na vhurena hothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu rendeni bulani vhuhulu hawe,",
+        "Mu rendeni nga nyimbo dzavhudi."
+      ]
+    }
+  ],
+  "revision": 1
+}

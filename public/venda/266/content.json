@@ -1,0 +1,62 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Yesu Ndi do U Tevhela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu ndi do tevhela",
+        "Ndi tshi pfa u tshi mmbidza",
+        "Ndi da ndo tou takala",
+        "U nnyise hayani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi do tevhela",
+        "Ndi do tevhela",
+        "Hune wa nnyisa ndi do u tevhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mato a xela ndila",
+        "nayo dzi xela ndila",
+        "Ndi nga vha ndo tou netesa",
+        "Mphe-vho Maanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi do tevhela",
+        "Ndi do tevhela",
+        "Hune wa nnyisa ndi do u tevhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi nga vha vhutunguni",
+        "Zwivhi zwo thivha ndila",
+        "Ndi do dzula ndo khwatha",
+        "Ndi tshi u tevhela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi do tevhela",
+        "Ndi do tevhela",
+        "Hune wa nnyisa ndi do u tevhela."
+      ]
+    }
+  ],
+  "revision": 1
+}

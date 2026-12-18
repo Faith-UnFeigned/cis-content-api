@@ -1,0 +1,38 @@
+{
+  "index": "333",
+  "number": 333,
+  "title": "Mobake Nyasae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mobake Nyasae, Mogambi ore Igoro;",
+        "Oyore' emiaka yonsi, Omwanchanii;",
+        "'Monene Yehova, Ense na Igoro;",
+        "Twaribak'erieta riao, Ribakwe bo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mobake Nyasae, 's'ogochika kwaye;",
+        "Ndw'as'ense ndigi'Omogoko, As'ar'ere;",
+        "Ntige bionsi ebiense, 'Bonene, chisemi;",
+        "Mokor' ere bweka koba, 'Nguba yane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Omoganda bwensi, Mobake Nyasae;",
+        "Tata, Omwana n'Omoika, 'Kero gionsi;",
+        "Motogie Nyasae, Mbwatisi'aba Igoro;",
+        "'Bonene bwensi n'obwao, N'ebako bo."
+      ]
+    }
+  ],
+  "revision": 2
+}

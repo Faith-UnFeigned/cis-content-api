@@ -1,0 +1,56 @@
+{
+  "index": "021",
+  "number": 21,
+  "title": "Baba Twakujia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Baba twakujia, uwe msaada,",
+        "Uwe kimbilio, twakusihi,",
+        "Dunia ni giza, tukitengwa nawe,",
+        "Tufariji hapa, Baba yetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baba twakujia, tu dhaifu, na usituache, tusikie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Salama tulinde, kati ya taabu,",
+        "Uwe raha yetu, mashakani.",
+        "Roho yasumbuka, Baba tujalie,",
+        "Twakuomba sana, tupe nguvu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baba twakujia, tu dhaifu, na usituache, tusikie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Neema utupe, tukubali kwako,",
+        "Moyo wetu linda, safarini,",
+        "Tuongoe mbele, tupate kushinda,",
+        "Na kufika ng’ambo, kule kwako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baba twakujia, tu dhaifu, na usituache, tusikie."
+      ]
+    }
+  ],
+  "revision": 1
+}

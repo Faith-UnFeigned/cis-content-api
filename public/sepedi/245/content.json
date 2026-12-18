@@ -1,0 +1,104 @@
+{
+  "index": "245",
+  "number": 245,
+  "title": "Ga Go Leina Le Lengwe",
+  "title_english": "There's No Other Name",
+  "hymnal_references": "CH 517",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ga go leina le lengwe",
+        "Le swanago le la Jeso",
+        "Ke thabo ya mangeloi",
+        "Le mokreste lefaseng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina botse, Leina botse",
+        "Ga go le swanang nalo",
+        "Leina botse, Leina botse",
+        "Ke leina la ga Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga go le le swanang nalo",
+        "Ge pelo e nyamile",
+        "Ga go le le swanang nalo",
+        "Ge pelo e thabile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina botse, Leina botse",
+        "Ga go le swanang nalo",
+        "Leina botse, Leina botse",
+        "Ke leina la ga Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke ne tshepo ya go mmona",
+        "Mohlang a tlo bonala",
+        "Ka tshepo a nkamogele",
+        "A nkhomotše le moyeng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina botse, Leina botse",
+        "Ga go le swanang nalo",
+        "Leina botse, Leina botse",
+        "Ke leina la ga Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge a rata na ke some",
+        "Ka mehla tshemong ya 'Gwe",
+        "Go lokile ge 'ele Jeso",
+        "A šegofatše tšohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina botse, Leina botse",
+        "Ga go le swanang nalo",
+        "Leina botse, Leina botse",
+        "Ke leina la ga Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ge a rata gore lehu",
+        "Le kgome mmele ke hwe",
+        "Go lokile ge'ele Jeso",
+        "Tshepo ya lehu la ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina botse, Leina botse",
+        "Ga go le swanang nalo",
+        "Leina botse, Leina botse",
+        "Ke leina la ga Jeso"
+      ]
+    }
+  ]
+}

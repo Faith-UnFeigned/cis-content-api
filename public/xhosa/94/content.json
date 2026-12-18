@@ -1,0 +1,64 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Isikolo Se-Sabatha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Isikolo se-Sabatha,",
+        "Siya thandeka kum;",
+        "Intliziyo iya vuya",
+        "Ngomhla we-Sabatha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabatha . . . emnandi . . .",
+        "Sabatha . . . emnandi . . .",
+        "Intliziyo iya vuya",
+        "Ngomhla we-Sabatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Apha ndaqala ndabona",
+        "Indlela yempilo;Apha ndacinga okuhle,",
+        "Ndazuza ikhaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabatha . . . emnandi . . .",
+        "Sabatha . . . emnandi . . .",
+        "Intliziyo iya vuya",
+        "Ngomhla we-Sabatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wayemi khona u-Yesu,",
+        "Wandibiza yena,",
+        "Ukuba ndimkhethe Yena",
+        "Ne-Sabatha yaKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabatha . . . emnandi . . .",
+        "Sabatha . . . emnandi . . .",
+        "Intliziyo iya vuya",
+        "Ngomhla we-Sabatha."
+      ]
+    }
+  ],
+  "revision": 1
+}

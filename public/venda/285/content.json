@@ -1,0 +1,53 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Hu Na Fhethu Ha U Awela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu na vhuawelo vhunzhi, tsini na Mudzimu;",
+        "Tshivhi a tshi nga do dina tsini na Mudzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mutshidzi washu, O bva ha Mudzimu;",
+        "Ri tike phanda hau, mbiluni ya Mudzimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Phumudzo i difhesaho, tsini na Mudzimu;",
+        "Hu re na Mutshidzi washu, tsini na Mudzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mutshidzi washu, O bva ha Mudzimu;",
+        "Ri tike phanda hau, mbiluni ya Mudzimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi fhethu ha mbofholowo, tshi ni na Mudzimu;",
+        "Dakaloni na mulalo tsini na Mudzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mutshidzi washu, O bva ha Mudzimu;",
+        "Ri tike phanda hau, mbiluni ya Mudzimu."
+      ]
+    }
+  ],
+  "revision": 1
+}

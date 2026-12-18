@@ -1,0 +1,50 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Rifumu Ra Misava",
+  "title_english": "Is My Name Written There",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rifumu Ra Misava Na Yona Minsuku, A Hi Ndzaka Yo Tiya Yo Tlula Vutomi,",
+        "Swa Antswa Ku Tsariwa; Bukwini Ya Hosi, Rikona Vito Ranga; Bukwin Ya Vutomi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ritsariwile Ke? Bukwin Leyo Basa? Bukwin Ya Vutomi, Ri Tsariwile Ke?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hosi Ndzi Na Swidyoho; Switele Bya Sava, Swinga Susiwa Ntsena Hi Ngati Ya Yesu,",
+        "Hikuva Yona Hosi Yi Hi Tshembisile, Hambi Mi Dyohe Ngopfu; Ndzi Ta Mi Basisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ritsariwile Ke? Bukwin Leyo Basa? Bukwin Ya Vutomi, Ri Tsariwile Ke?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuna Muti Wo Xonga, Ndhawin Yo Kwetsima, Ya Vo Va Kwetsimi, Va Ambele Swo Basa,",
+        "Kona A Ku Nga Ngheni, Nchumu Lowo Biha, Tintsumi Ti Rindzile, Xana U Ta Nghena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ritsariwile Ke? Bukwin Leyo Basa? Bukwin Ya Vutomi, Ri Tsariwile Ke?"
+      ]
+    }
+  ]
+}

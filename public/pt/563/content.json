@@ -1,0 +1,65 @@
+{
+  "index": "563",
+  "number": 563,
+  "title": "Querido Lar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Querido lar, ali no Céu,",
+        "Alem do mundo, além do véu!",
+        "Viver ali será prazer,",
+        "Oh, quanto almejo já o ver!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Querido lar, oh, doce lar!",
+        "Onde eu pra sempre irei morar.",
+        "Um pouco mais e eu partirei;",
+        "No eterno lar descansarei."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Querido lar, ditoso lar!",
+        "Ali ninguém vai mais chorar.",
+        "Tristeza e dor, ou tentação,",
+        "Naquele lar não entrarão."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Querido lar, oh, doce lar!",
+        "Onde eu pra sempre irei morar.",
+        "Um pouco mais e eu partirei;",
+        "No eterno lar descansarei."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Só vai entrar no lar de luz",
+        "Quem for remido por Jesus;",
+        "Eu sei que Cristo, meu Senhor,",
+        "Me espera ali, no lar de amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Querido lar, oh, doce lar!",
+        "Onde eu pra sempre irei morar.",
+        "Um pouco mais e eu partirei;",
+        "No eterno lar descansarei."
+      ]
+    }
+  ],
+  "revision": 1
+}

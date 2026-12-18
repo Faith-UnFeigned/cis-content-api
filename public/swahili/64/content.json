@@ -1,0 +1,68 @@
+{
+  "index": "064",
+  "number": 64,
+  "title": "Piga Panda ya Injili",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Piga panda ya injili, onyesha watu wote,",
+        "Ili anayesikia, atubu aokoke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Piga panda ya injili, uipige kwa nguvu,",
+        "Mungu amekuagiza, mateka wawe huru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uipige vilimani, kwa kila tambarare,",
+        "Pande zote miji yote, isikie injili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Piga panda ya injili, uipige kwa nguvu,",
+        "Mungu amekuagiza, mateka wawe huru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uipige mipakani, barabarani pia,",
+        "Iwatangazie wote, wanaitwa na Baba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Piga panda ya injili, uipige kwa nguvu,",
+        "Mungu amekuagiza, mateka wawe huru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uipige watu wengi, wataka wawe huru,",
+        "Waambie kwamba Yesu, asema “Njoni kwangu.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Piga panda ya injili, uipige kwa nguvu,",
+        "Mungu amekuagiza, mateka wawe huru."
+      ]
+    }
+  ],
+  "revision": 1
+}

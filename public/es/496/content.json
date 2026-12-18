@@ -1,0 +1,46 @@
+{
+  "index": "496",
+  "number": 496,
+  "title": "Sus manos somos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sus manos somos,",
+        "que ayudan en el mundo.",
+        "Somos sus pies,",
+        "que van donde él los guía."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Somos su amor,",
+        "lumbre en las tinieblas.",
+        "Somos su luz",
+        "en la oscuridad."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sus ojos somos,",
+        "que ven a los sufrientes.",
+        "Somos su voz,",
+        "que anuncia su regreso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Somos su amor,",
+        "lumbre en las tinieblas.",
+        "Somos su luz",
+        "en la oscuridad."
+      ]
+    }
+  ],
+  "revision": 1
+}

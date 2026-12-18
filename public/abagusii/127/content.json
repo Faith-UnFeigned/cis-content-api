@@ -1,0 +1,38 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "'Monen' Obuya Bwao",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Monen' obuya, Bwao bw'ogokumia,",
+        "Ogatong'ense, N'ebinto bionsi;",
+        "As'amatuko, Atano na rimo,",
+        "Ogatimok 'Esabat'enchenu;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chinyoni chionsi, Chiter' obuy' obo,",
+        "Ebitunwa n'amagoko boigo;",
+        "'Banto bonsi baitaberi' as'eriogi,",
+        "Ogatimok' Esabat' enchenu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ase tore n'omogok' omonene,",
+        "Esabat'ekoret' Ogosanga;",
+        "Abanto twacha, Amo gosasima;",
+        "Ogatimok 'Esabat' Enchenu."
+      ]
+    }
+  ],
+  "revision": 2
+}

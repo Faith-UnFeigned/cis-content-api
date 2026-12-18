@@ -1,0 +1,65 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Apo Fumu Yizampima",
+  "title_english": "Weighed And Wanting",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Apo Fumu yizampima,",
+        "vyakubisika vyose,",
+        "Kasi ise tizamkwera,",
+        "panji tizamtondeka?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fumu yakupima iwe,",
+        "wapere era,",
+        "Na marango m mazgu ghake,",
+        "wapere era."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tampulika mazgu ghake,",
+        "wachita makora 'we,",
+        "Panji wizam nena kuti,",
+        "fumapo wakwananga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fumu yakupima iwe,",
+        "wapere era,",
+        "Na marango m mazgu ghake,",
+        "wapere era."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tampulika mzimu wake,",
+        "nyengo yichali waka,",
+        "Panji tichedwenge mbwenu,",
+        "na mpaka tinangike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fumu yakupima iwe,",
+        "wapere era,",
+        "Na marango m mazgu ghake,",
+        "wapere era."
+      ]
+    }
+  ]
+}

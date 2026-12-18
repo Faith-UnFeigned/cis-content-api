@@ -1,0 +1,54 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Galile",
+  "title_english": "Galilee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kalelila ... Koni kakwe ... Icungulo ... Icapalwa ...",
+        "Cilelanga ... Bumushilo .... Ndefuluka ... Ku Galile ..."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Galile, Waliwama, uko Yesu Atemenwe,",
+        "O Galile. Waliwama, Imba ulwimbo kuli 'ne."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu mukonko ... wa maluba .. Emo fyuni ... Fimbe nyimbo ...",
+        "Ulucelo ... Fileimba ... Kulumbanya ... O Galile ..."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Galile, Waliwama, uko Yesu Atemenwe,",
+        "O Galile. Waliwama, Imba ulwimbo kuli 'ne."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lyombelenga ... shiwi lyakwe ... , Fyaendele ... Pa cimana ...",
+        "Ndefwaisha ... Ukwishiba ... Kumukonka ... Ku Galile ..."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Galile, Waliwama, uko Yesu Atemenwe,",
+        "O Galile. Waliwama, Imba ulwimbo kuli 'ne."
+      ]
+    }
+  ],
+  "revision": 1
+}

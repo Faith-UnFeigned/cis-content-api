@@ -1,0 +1,59 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "S’godin’ Esihle sas’Edeni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "S’god’ esihle sas’ Edeni",
+        "Umnandi emini",
+        "Enhliziyweni yokhathele",
+        "Ngamanz’ apholile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S’god’ esihle sas’Edeni, Khaya labamhlophe",
+        "Kaningi emagagasini, Ngiphupha ngok’phumula"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Enhliziyweni yokhalayo",
+        "Yimin’ ekhanyayo",
+        "Ineculo lengelosi",
+        "Liza nobukhosi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S’god’ esihle sas’Edeni, Khaya labamhlophe",
+        "Kaningi emagagasini, Ngiphupha ngok’phumula"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nal’ ikhaya loMsindisi",
+        "Nabo abegazi",
+        "Kuphakamela phezulu",
+        "Ingoma enzulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S’god’ esihle sas’Edeni, Khaya labamhlophe",
+        "Kaningi emagagasini, Ngiphupha ngok’phumula"
+      ]
+    }
+  ],
+  "revision": 1
+}

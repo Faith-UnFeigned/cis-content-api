@@ -1,0 +1,54 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "Ayenera Yesuyo",
+  "title_english": "Worthy Is The Lame",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ayenera Yesuyo, Ayenera Yesuyo,",
+        "Ayenera Yesuyo, Wophedwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yimba Aliluya! Tama aliluya!",
+        "’Lenu aliluya! Wophedwa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mpulumutsi idzani,  Wonongani ucimo,",
+        "Zaka cikwi zifike, Yesuyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yimba Aliluya! Tama aliluya!",
+        "’Lenu aliluya! Wophedwa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Timve conco m’mtimamu, Kumyamika, kumkonda,",
+        "Mpaka tilowe m’Mwamba Kum’wamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yimba Aliluya! Tama aliluya!",
+        "’Lenu aliluya! Wophedwa!"
+      ]
+    }
+  ],
+  "revision": 1
+}

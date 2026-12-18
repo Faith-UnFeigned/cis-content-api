@@ -1,0 +1,68 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Thetshelesa Mali I tshi Wa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ipfa mali tshi wa, thetshelesa-ha;",
+        "Ndi ya Yesu yothe, i ya kha Ene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwinzhi, ngwinzhi, ngwinzhi, ngwinzhi, ipfa i ya wa!",
+        "Ndi ya Yesu yothe, i ya kha Ene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngwinzhi, ngwinzhi, kheyo ndi mutendelo;",
+        "Tshifhiwa tsha Yesu, kha vhana vhawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwinzhi, ngwinzhi, ngwinzhi, ngwinzhi, ipfa i ya wa!",
+        "Ndi ya Yesu yothe, i ya kha Ene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Naho ri vhatuku, kha ri bvise-vho;",
+        "U nga vhahulwane, vha nekedzaho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwinzhi, ngwinzhi, ngwinzhi, ngwinzhi, ipfa i ya wa!",
+        "Ndi ya Yesu yothe, i ya kha Ene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Naho ri vhashai, ri a mu funa;",
+        "U do di takala, nga u mwemwela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwinzhi, ngwinzhi, ngwinzhi, ngwinzhi, ipfa i ya wa!",
+        "Ndi ya Yesu yothe, i ya kha Ene."
+      ]
+    }
+  ],
+  "revision": 1
+}

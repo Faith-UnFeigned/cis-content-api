@@ -1,0 +1,66 @@
+{
+  "index": "191",
+  "number": 191,
+  "title": "Ka Nnete Jeso Ke Wa Ka!",
+  "title_english": "Blessed Assurance",
+  "hymnal_references": "AH 250 CH 608",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso ke wa ka e le ruri",
+        "Tatso 'e monate ya Godimo",
+        "Bjale le nna ke mojalefa",
+        "Ke tšwetšwe ka moya le madi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshwantšhišong ya ka le kopelong",
+        "Ke reta M'phološi ka mehla",
+        "Tshwantšhišong ya ka le kopelong",
+        "Ke reta M'phološi ka mehla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Boineelo bjo phethagetšeng",
+        "Le lethabo ka phethagalo",
+        "Mangeloi a tšwa legodimong",
+        "Ka kgaugelo le lerato"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshwantšhišong ya ka le kopelong",
+        "Ke reta M'phološi ka mehla",
+        "Tshwantšhišong ya ka le kopelong",
+        "Ke reta M'phološi ka mehla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Boineelo boikhutšo",
+        "Ke go M'phološi ke thabile",
+        "Ke lebeletše legodimong",
+        "Ke tletše toko le lerato"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshwantšhišong ya ka le kopelong",
+        "Ke reta M'phološi ka mehla",
+        "Tshwantšhišong ya ka le kopelong",
+        "Ke reta M'phološi ka mehla"
+      ]
+    }
+  ]
+}

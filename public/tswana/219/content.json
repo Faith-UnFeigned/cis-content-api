@@ -1,0 +1,38 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "O Nkgoge Wena Jehofa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Nkgoge, Wena Jehofa. Ke Moeti Lefatsheng;",
+        "Ke bokoa, mme o thata; O ntshware ka seatla;",
+        "O nkgorise, Ka senkgwe sa ’godimo, O nkgorise",
+        "Ka senkgwe sa ’godimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Bule Janong Motswedi Wa Metsi A Fodisang;",
+        "A leru je le molelo, Le nkgoge mo loetong;",
+        "Mogolodi, O nne nonofo ya me. Mogolodi,",
+        "O nne nonofo ya me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fa Ke Fitlhile Jordane, O Tlose Poifo Go Nna;",
+        "Ntlodisa noka e golang Mpa’a moseja Kanana;",
+        "Wena ke tla Go opela pako: Wena ke tla",
+        "Go opelela pako."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Nyasaye Gwedh Skundwa Mar Sabato",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyasaye, gwedh Skundwa mar Sabato,",
+        "Bedi Jatendwa, kwachokore;",
+        "Tawa gi rieko gi herani,",
+        "Kwaluwo yori."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Skund Sabato konyowa;",
+        "Skund Sabato konyowa;",
+        "Mondo wasom Wach Nyasaye pile,",
+        "Ndalo duto te."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chwo, to gi mon, gi nyithindo be;",
+        "Chokore mond` giwinj Wachni;",
+        "Muchi Maler obed Japuonjwa",
+        "Kwasomo Wachni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Skund Sabato konyowa;",
+        "Skund Sabato konyowa;",
+        "Mondo wasom Wach Nyasaye pile,",
+        "Ndalo duto te."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Weche mwawinjo e Skundwa ka;",
+        "Mi mondo gimoki e chunywa;",
+        "Mondo wawuoth kuomgi e nyim ji;",
+        "Kwaluwo ndachi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Skund Sabato konyowa;",
+        "Skund Sabato konyowa;",
+        "Mondo wasom Wach Nyasaye pile,",
+        "Ndalo duto te."
+      ]
+    }
+  ],
+  "revision": 2
+}

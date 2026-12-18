@@ -1,0 +1,48 @@
+{
+  "index": "186",
+  "number": 186,
+  "title": "Nkosi Sihlangene",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi sihlangene",
+        "Kuyo indlu yaKho;",
+        "Yiza nawe, sesingene,",
+        "Ebusweni baKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Intliziyo yethu",
+        "Iyakugulela;",
+        "Nawo umphefumlo wethu",
+        "Uyakukhangela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ubuncoko baKho,",
+        "Bawo, masibuve;",
+        "Lakutyhilwa izwi laKho,",
+        "Nawe masikuve."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mawusilungise",
+        "Thina bantu baKho;",
+        "Wakufika, singenise",
+        "Ezulwini laKho."
+      ]
+    }
+  ],
+  "revision": 1
+}

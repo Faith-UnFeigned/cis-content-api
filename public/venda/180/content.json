@@ -1,0 +1,65 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "A Ri divhi Tshifhinga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A ri divhi tshifhinga tsha u vhuya hawe,",
+        "Dzitsumbedzo dzone dzi a talutshedza",
+        "U swika ha fulufhelo lavhudi,",
+        "A ri divhi duvha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da, kha ri dzule ro luga,",
+        "(U a da) U a da Haleluya, Haleluya,",
+        "U da nga makole, na lupenyo lwa khotsi,",
+        "A ri divhi duvha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hu na vhutali kha vha todaho vhutshilo,",
+        "Kheyi ngoho ngomu buguni khethwa-vho,",
+        "Vhuporofita vhu sumbe vhufhelo,",
+        "A ri divhi duvha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da, kha ri dzule ro luga,",
+        "(U a da) U a da Haleluya, Haleluya,",
+        "U da nga makole, na lupenyo lwa khotsi,",
+        "A ri divhi duvha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri do lindela nga dzimbone dzi dugaho,",
+        "Ri do shuma u swika Yesu a tshi da,",
+        "Ri do imba ro sedza dzitsumbedzo,",
+        "A ri divhi duvha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da, kha ri dzule ro luga,",
+        "(U a da) U a da Haleluya, Haleluya,",
+        "U da nga makole, na lupenyo lwa khotsi,",
+        "A ri divhi duvha."
+      ]
+    }
+  ],
+  "revision": 1
+}

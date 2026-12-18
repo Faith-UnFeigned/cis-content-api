@@ -1,0 +1,54 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Ndesumina",
+  "title_english": "I Do Believe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tata nomba naisa fye, Mwe Katula wandi;",
+        "Nga mulefuma kuli ‘ne Tata one nkaya kwi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndesumina shakalabe. Yesu amfwilile;",
+        "Asumishe umulopa, Kupususha ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muli Yesu ndesumina, Peleni amaka;",
+        "No Bufwayo bonse bwandi, Mupele kuli 'ne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndesumina shakalabe. Yesu amfwilile;",
+        "Asumishe umulopa, Kupususha ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nalolesha menso yandi, Kuli Imwe Mfumu;",
+        "Ukuti ndepokelela, Bupe bwa Mupashi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndesumina shakalabe. Yesu amfwilile;",
+        "Asumishe umulopa, Kupususha ine."
+      ]
+    }
+  ],
+  "revision": 1
+}

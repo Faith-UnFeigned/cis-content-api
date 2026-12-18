@@ -1,0 +1,83 @@
+{
+  "index": "063",
+  "number": 63,
+  "title": "Igazi Kuphela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’Zono zam zohlanjwa nja’? NguYesu ngegazi laKhe;",
+        "Ndakuba mhlophe njani? Kuphela ngegazi laKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ligugu igazi, Liyandihlambisa;",
+        "Alikho igazi, LelikaYesu kuphela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndibona ukuhlanjwa Egazini likaYesu;",
+        "Ukundithethelela, Kuphela ligazi laKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ligugu igazi, Liyandihlambisa;",
+        "Alikho igazi, LelikaYesu kuphela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndingathethelelwa na? ’Kristu nguMthetheli wethu;",
+        "Andiphethe lutho mna, Kuphela ligazi laKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ligugu igazi, Liyandihlambisa;",
+        "Alikho igazi, LelikaYesu kuphela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lilo el’ithemba lam. Eli gazi likaYesu;",
+        "Kukho ukulunga kwam, Kuphela ligazi laKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ligugu igazi, Liyandihlambisa;",
+        "Alikho igazi, LelikaYesu kuphela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Dumo kuYe uBawo Ngeli gazi likaYesu;",
+        "Ukubonga kwam konke, Kuphela ngegazi laKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ligugu igazi, Liyandihlambisa;",
+        "Alikho igazi, LelikaYesu kuphela."
+      ]
+    }
+  ],
+  "revision": 1
+}

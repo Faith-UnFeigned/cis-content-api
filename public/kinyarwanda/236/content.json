@@ -1,0 +1,58 @@
+{
+  "index": "236",
+  "number": 236,
+  "title": "Ndi Mu Murima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi mu murima jyenyine, Ikime gitonze ku byatsi,",
+        "Numv'ijwi rivuga riti: Umwana w'Iman'aratungutse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Turakomeza turagendana,",
+        "Maz'ambwira ko yantoye,",
+        "Mbeg'ibyishimo twari dufite,",
+        "Bitigeze bibaho!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aravuga maz'ijwi rye ryiza ryikirizwa n'inyoni,",
+        "Indirimbo nziza namwumvanye ntabw'izamva ku mutima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Turakomeza turagendana,",
+        "Maz'ambwira ko yantoye,",
+        "Mbeg'ibyishimo twari dufite,",
+        "Bitigeze bibaho!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tugumana mu murima, Kuk'ubwire bwari bukubye,",
+        "Maze anyoherez'ankangara, Arikw'ar'ukumpwitura."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Turakomeza turagendana,",
+        "Maz'ambwira ko yantoye,",
+        "Mbeg'ibyishimo twari dufite,",
+        "Bitigeze bibaho!"
+      ]
+    }
+  ]
+}

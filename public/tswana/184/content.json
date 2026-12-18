@@ -1,0 +1,35 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "Boipelo Morena Oe Tla",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Boipelo Morena O E Tla; Tsholang Kgosi’a Lona;",
+        "Pelo tsotlhe di mmakanyetse bonno, Popo di opele,",
+        "Popo di opele, Popo di opele, Popo, popo di opele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Boipelo Morena ’Busa; Batho Ba Opele;",
+        "Masimo, metse, majwe, mabala A bolela tumo,",
+        "A bolela tumo, A bolela tumo, A bo-a bolela tumo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Tloga A Busa Fatshing, Batho Batla Supa",
+        "Kgalalelo, tshiamo ya’Gwe, Kgakgamatso’a rato,",
+        "Kgakgamatso’a rato, Kgakgamatso ya lorato."
+      ]
+    }
+  ],
+  "revision": 1
+}

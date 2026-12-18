@@ -1,0 +1,65 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Nyika Yakanaka Kudenga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyika yakanaka kudenga",
+        "Toiona ngekudawira",
+        "Baba vedu vatimirira",
+        "Vanotigadzirira musha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ikwo’yo… Pamberi…",
+        "Tichazosangana ikwo’yo",
+        "Ikwo’yo… Pamberi…",
+        "Tichazosangana ikwo’yo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tichaimba kunyika iyo,",
+        "Nziyo dzevakakomborerwa",
+        "Moyo haizochemi’yo zve",
+        "Kunyika’yo yekuzorora"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ikwo’yo… Pamberi…",
+        "Tichazosangana ikwo’yo",
+        "Ikwo’yo… Pamberi…",
+        "Tichazosangana ikwo’yo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tichamupa kutenda kwazvo",
+        "Kuna Baba vedu kudenga",
+        "Ngechipo chikuru che rudo",
+        "Misi yese takomborerwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ikwo’yo… Pamberi…",
+        "Tichazosangana ikwo’yo",
+        "Ikwo’yo… Pamberi…",
+        "Tichazosangana ikwo’yo"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Msalaba wa Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Msalaba wa Yesu, nikae karibu,",
+        "Pale pana chemchemi, ya kuponya dhambi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pale msalaba, msalaba wake,",
+        "Huo ni sifa yangu, kwa maisha yote."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Karibu msalaba, nalitetemeka,",
+        "Pendo likaniona, likanirehemu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pale msalaba, msalaba wake,",
+        "Huo ni sifa yangu, kwa maisha yote."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Unikumbushe Yesu, nikuone pale,",
+        "Niupate upendo, na kuvutwa nao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pale msalaba, msalaba wake,",
+        "Huo ni sifa yangu, kwa maisha yote."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Karibu msalaba, kwa kutegemea,",
+        "Kukesha na kungoja, nitakaa pale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pale msalaba, msalaba wake,",
+        "Huo ni sifa yangu, kwa maisha yote."
+      ]
+    }
+  ],
+  "revision": 1
+}

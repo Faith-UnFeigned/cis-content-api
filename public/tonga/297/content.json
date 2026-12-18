@@ -1,0 +1,66 @@
+{
+  "index": "297",
+  "number": 297,
+  "title": "Kwakali Uzumina",
+  "title_english": "There Was One Who Was Willing",
+  "hymnal_references": "CS 6 AH 88 CH 123",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwakali uzumina, Kufwida ime;",
+        "Kuti ndi mubisyi ndipone,",
+        "Nzila ya Ciingano, wakaizumina;",
+        "Akundi lekelela zibi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zyakagagailwa, Zyakagagailwa;",
+        "Wakazumina kuzibweza,",
+        "Akucisa kunji, Jesu a Ciingano;",
+        "Wakanyamuna zibi zyangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngu luyando Siluse, Ula bikilila;",
+        "Nandi sanzya moyo ku bubi,",
+        "Kunyina kuzulwa, Ndizyi nda&#213;nguluka,",
+        "Nkambo zibi zyangu zyamana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zyakagagailwa, Zyakagagailwa;",
+        "Wakazumina kuzibweza,",
+        "Akucisa kunji, Jesu a Ciingano;",
+        "Wakanyamuna zibi zyangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiya kuba &#212;Muvuni, Nsika musiyi",
+        "Ndiya kwenda muku komana,",
+        "Alwiimbo, ndiimbe, Mumoyo ndilumbe;",
+        "Kuti zibi zyangu zya tolwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zyakagagailwa, Zyakagagailwa;",
+        "Wakazumina kuzibweza,",
+        "Akucisa kunji, Jesu a Ciingano;",
+        "Wakanyamuna zibi zyangu."
+      ]
+    }
+  ]
+}

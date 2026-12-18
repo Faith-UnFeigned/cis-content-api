@@ -1,0 +1,48 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Saint-Esprit, que ta clarté",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Saint-Esprit, que ta clarté",
+        "Vienne briller sur nos coeurs;",
+        "Et que ses rayons vainqueurs",
+        "Chassent toute obscurité."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Saint-Esprit, ô vérité,",
+        "Guide infaillible et divin,",
+        "Montre nous le droit chemin,",
+        "Courbe notre volonté."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Saint-Esprit, Consolateur,",
+        "Viens calmer tous nos effrois.",
+        "Apaise, à ta douce voix,",
+        "La révolte et la douleur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Saint-Esprit, ô toi qui sais",
+        "Combien chancellent nos pas.",
+        "Ne nous abandonne pas,",
+        "Et conduis-nous dans la paix."
+      ]
+    }
+  ],
+  "revision": 1
+}

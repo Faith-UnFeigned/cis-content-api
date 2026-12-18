@@ -1,0 +1,32 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Yesu Wa Ku Vita",
+  "title_english": "While Whispers To You",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Wa Ku Vita, We M’endlaswivi, Ha Ku Khongelela Wena Makwerhu,",
+        "Sweswi Hi Wo Nkarhi Wa Ku Makwerhu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xana U Na Ndzhwalo Wa Swona Swivi, Yesu Wa Ku Rhwalela Ndzhwalo Waku;",
+        "Ka Yesu U Nga Ka Unga Lahleki Yesu Kunene-nene Wa Ku Kutsula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu Wa Gongondza Mbilwini Yaku, N’wi Amukele A Ku Katekisa;",
+        "Yesu Wa Ku Vita We M’endlaswivi, Ha Ku Khongelela Wena Makwerhu."
+      ]
+    }
+  ]
+}

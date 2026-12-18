@@ -1,0 +1,53 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Ikhon’ Indawo Y’kuphumla",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ikhon’ indawo Yok’phumla KuY’ uNkulunkulu",
+        "Laph’ isono singehluphe KuY’ uNkulunkulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Jesu Mhlengi omhle!, Ovela kuBaba",
+        "Siphase silindile, KuY’ uNkulunkulu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ikhon’ indawo emnandi, KuY’ uNkulunkulu",
+        "La kukhon’ uMsindisi KuY’ uNkulunkulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Jesu Mhlengi omhle!, Ovela kuBaba",
+        "Siphase silindile, KuY’ uNkulunkulu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ikhon’ indawo yekhefu, KuY’ uNkulunkulu",
+        "Lapho konke kuthe cwaka, KuY’ uNkulunkulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Jesu Mhlengi omhle!, Ovela kuBaba",
+        "Siphase silindile, KuY’ uNkulunkulu"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Ke Leba Go Wena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Leba Go Wena, Kwana’ Khalefari,",
+        "Ao Mmoloki:",
+        "Nkutlwa mo thapelong, O ntlose melato,",
+        "Go tswa gompieno ke nne wa ’Go."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tshwaro Ya Gago A E Nnee Nonofo,",
+        "E ntlhoafatse;",
+        "Mme jaaka O ntshwetse, Ao, Lorato lwa me,",
+        "A lo se fetoge, A lo tshele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tseleng E Lefifi Le Mo Bohutsaneng,",
+        "Wena nkgoga;",
+        "O tlose lefifi, phimola ’keledi,",
+        "O se nteseletse Ka tswa g’Wena."
+      ]
+    }
+  ],
+  "revision": 1
+}

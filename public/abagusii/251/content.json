@@ -1,0 +1,65 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Ekero Toragambigwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekero toragambigwe,",
+        "'Bogima gos' ogokwa;",
+        "Natobe bun'edhahabu?",
+        "Gose bun'amabiria."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwarengirwe n'Omonene,",
+        "Kwarengirwe;",
+        "Kwarengirwe nering'ana,",
+        "Kwaremeirwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Toigw' amang'an' amaya;",
+        "\"Omosomba omuya,\"",
+        "Gose nayare amabe,",
+        "Kwaremeirwe omobe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwarengirwe n'Omonene,",
+        "Kwarengirwe;",
+        "Kwarengirwe nering'ana,",
+        "Kwaremeirwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntomoigwere Omoika,",
+        "Tonyore amabera;",
+        "Gose tebana ekina,",
+        "Kia Nyasae kenachwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwarengirwe n'Omonene,",
+        "Kwarengirwe;",
+        "Kwarengirwe nering'ana,",
+        "Kwaremeirwe."
+      ]
+    }
+  ],
+  "revision": 2
+}

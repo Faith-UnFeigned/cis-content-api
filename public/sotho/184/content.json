@@ -1,0 +1,35 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "Morena O Tla Lefats’eng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena O tla lefats’eng, Pelo li lokisoe,",
+        "Thabo e be ho balumeli, Le tlhaho e bine,",
+        "Le tlhaho e bine,    Le tlhaho e bine(bis)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena o tla re busa, Batho ba tla bina,",
+        "Ba phete thabo e monate, Thabo e monate,",
+        "Thabo e monate Thabo e monate(bis)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lichaba li tla ikolisa, Ka khanya ho loka,",
+        "Le meeka ea lerato la hae, Meeka ea lerato",
+        "Meeka ea lerato, Meeka ea lerato,(bis)"
+      ]
+    }
+  ],
+  "revision": 1
+}

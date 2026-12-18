@@ -1,0 +1,32 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Molao’ Batla Tumelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Molao ’Batla Tumelo E Le Nngwe E E Tshedileng;",
+        "E e reng Modimo Oa re : Ditiro tse di tshedileng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena Re Itshwarele Molao Wa’go’ Tlhapaditswe",
+        "One ka o itshekile Ga re o tlhaloganye fa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Itshwarela Thopo’a Tempela, Tlosa Boitshepololo,",
+        "Re thuse ka ntlha Morwao, Go tshegetsa mola’wa ’Go."
+      ]
+    }
+  ],
+  "revision": 1
+}

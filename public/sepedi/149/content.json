@@ -1,0 +1,81 @@
+{
+  "index": "149",
+  "number": 149,
+  "title": "Sepela Leseding",
+  "title_english": "Walk In The Light",
+  "hymnal_references": "CS 540",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sepela 'seding la Morena",
+        "Le tlo go kgantšhetša",
+        "Moya wa 'Gwe o tšwago 'godimong",
+        "o tloše leswiswi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Se...pela Leseding.…",
+        "(Le botse la Modimo)",
+        "Sepela 'seding la Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sepela 'seding la efangedi",
+        "Fokong la Modimo",
+        "Sedi le ntshepedišang bosweng",
+        "Batho ba Morena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Se...pela Leseding.…",
+        "(Le botse la Modimo)",
+        "Sepela 'seding la Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sepela 'seding le ge",
+        "Seswiswi le le tseleng",
+        "Le tlo tloša leswiswi",
+        "Morena a be a tle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Se...pela Leseding.…",
+        "(Le botse la Modimo)",
+        "Sepela 'seding la Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sepela 'seding o tlo tseba",
+        "Rato la Modimo",
+        "Bokgotse lefaseng legodimong",
+        "Bo tloba bjo botse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Se...pela Leseding.…",
+        "(Le botse la Modimo)",
+        "Sepela 'seding la Modimo"
+      ]
+    }
+  ]
+}

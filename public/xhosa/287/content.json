@@ -1,0 +1,37 @@
+{
+  "index": "287",
+  "number": 287,
+  "title": "Ngexesha Lokulingwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngexesha lokulingwa, Yesu yiza;",
+        "Hleze ndikuphike ’de ndimke kuWe.",
+        "Xa ndithandabuza, Ndibiza Wena;Ngothando lwaKho, Ungavumi ndiwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xa izwe linditsala ngeziyolo,",
+        "Xa lindiph’ ubutyebi, Mandingayi;",
+        "Ndikhumbul’ uYesu eGetsemane,",
+        "Mandibon’ uYesu emnqamlezweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Xa ngenceba yaKho ndibulaleka,",
+        "Naxa kubuhlungu aph’ emhlabeni,",
+        "Vuma ndisibone isandla saKho,",
+        "Onke amaxhala abengawaKho."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "239",
+  "number": 239,
+  "title": "Rituko Rinene Ngocha Rire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rituko rinene ngocha rire,",
+        "Yeso nachiche",
+        "Koira abana abageni,",
+        "Enka y'omwando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natorore ogokia kw'emambia,",
+        "Kogoseria Omosunte",
+        "Natorore ogokia, Kw'emambia,",
+        "kogwata chimbera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Mang'ana yenchili",
+        "narandigw' ebisaku bionsi,",
+        "Monene bw'enyangi",
+        "tateban' amarandi abuge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natorore ogokia kw'emambia,",
+        "Kogoseria Omosunte",
+        "Natorore ogokia, Kw'emambia,",
+        "kogwata chimbera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Ba igoro bonsi bamokobe",
+        "namar' agwoka,",
+        "Omogambi ache abair'abaye",
+        "ase batakwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natorore ogokia kw'emambia,",
+        "Kogoseria Omosunte",
+        "Natorore ogokia, Kw'emambia,",
+        "kogwata chimbera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bari' abasani twatiganete,",
+        "Natororane,",
+        "Baria barosir' emioyo",
+        "batinyigw' amariga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natorore ogokia kw'emambia,",
+        "Kogoseria Omosunte",
+        "Natorore ogokia, Kw'emambia,",
+        "kogwata chimbera."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,84 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "Modimo O Nne Le Lona Lotlhe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Modim’o Nne Le Lona Lotlhe;",
+        "O tshegetse, O kaele;",
+        "Mo sakeng O lo boloke;",
+        "Re tsamae re be re rakane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re be re rakane, re be re rakane,",
+        "Dinaong tsa ga Jeso.",
+        "Re be re rakane, re be re rakane,",
+        "Modim’o nne le lona lotlhe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Modim’o Nne Le Lona Lotlhe;",
+        "Phukeng ts’ One O lo fitlhe,",
+        "Ka mana O lo tlamele,",
+        "Re tsamae re be re rakane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re be re rakane, re be re rakane,",
+        "Dinaong tsa ga Jeso.",
+        "Re be re rakane, re be re rakane,",
+        "Modim’o nne le lona lotlhe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Modim’o Nne Le Lona Lotlhe,",
+        "Tlalelong O lo femele,",
+        "Mabogong O lo dibele;",
+        "Re tsamae re be re rakane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re be re rakane, re be re rakane,",
+        "Dinaong tsa ga Jeso.",
+        "Re be re rakane, re be re rakane,",
+        "Modim’o nne le lona lotlhe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Modim’o Nne Le Lona Lotlhe,",
+        "Loratong O lo tsholetse,",
+        "Mme O lo fapose loso;",
+        "Re tsamae re be re rakane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re be re rakane, re be re rakane,",
+        "Dinaong tsa ga Jeso.",
+        "Re be re rakane, re be re rakane,",
+        "Modim’o nne le lona lotlhe"
+      ]
+    }
+  ],
+  "revision": 1
+}

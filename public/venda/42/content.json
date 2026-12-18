@@ -1,0 +1,40 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Ri Tshi tangana Na Vhahashu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "1.Ri tshi tangana na vhahashu, hu vha na dakalo,",
+        "Zwi ro pfisa vhutungu, musi ri tshi vho fhambana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "tadulu a hu fhambanwi, a vha onesani,",
+        "Ndi kha shango la dakalo, a hu nga fhambanwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri do takala ri tshi vhona, vhahashu henefho,",
+        "Fhedzi ri vho lilela, ilo shango la dakalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Maipfi a no ’Salani.’ Ha tsha do ambiwa,",
+        "Hu do imbiwa nyimbo, dza vhakhethwa nga dakalo."
+      ]
+    }
+  ],
+  "revision": 1
+}

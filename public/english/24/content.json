@@ -1,0 +1,76 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "I Need Thee Every Hour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I need thee every hour, Most gracious Lord;",
+        "No tender voice like Thine can peace afford?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I need Thee, O I need Thee!",
+        "Every hour I need Thee;",
+        "O bless me now, my Saviour!",
+        "I come to Thee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I need Thee every hour; Stay Thou near by;",
+        "Temptations lose their pow`r, when Thou art nigh."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I need Thee, O I need Thee!",
+        "Every hour I need Thee;",
+        "O bless me now, my Saviour!",
+        "I come to Thee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I need Thee every hour, in joy or pain;",
+        "Come quickly and abide, Or life is vain."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I need Thee, O I need Thee!",
+        "Every hour I need Thee;",
+        "O bless me now, my Saviour!",
+        "I come to Thee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "I need Thee every hour, Most Holy One;",
+        "O make me Thine indeed, Thou blessed Son"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I need Thee, O I need Thee!",
+        "Every hour I need Thee;",
+        "O bless me now, my Saviour!",
+        "I come to Thee."
+      ]
+    }
+  ],
+  "revision": 1
+}

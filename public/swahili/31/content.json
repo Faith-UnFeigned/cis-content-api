@@ -1,0 +1,68 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Niimbe Pendo Lake",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Niimbe (niimbe) pendo lake, pendo la (pendo la) Yesu",
+        "Bwana, Sababu (Sababu) alitoka, kwa Baba akafa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Niimbe (niimbe) pendo lake, sifa kuu (sifa kuu) nitatoa,",
+        "Akafa (akafa) niwe hai, niimbe pendo lake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Machozi (machozi) alitoa, ijapo (ijapo) sijalia,",
+        "Maombi (maombi) yangu bado, aniombeapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Niimbe (niimbe) pendo lake, sifa kuu (sifa kuu) nitatoa,",
+        "Akafa (akafa) niwe hai, niimbe pendo lake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Upendo (upendo) mkubwa huo! Dunia (dunia) haijui,",
+        "Msamaha (samaha) kwa kosa, kubwa kama langu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Niimbe (niimbe) pendo lake, sifa kuu (sifa kuu) nitatoa,",
+        "Akafa (akafa) niwe hai, niimbe pendo lake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hapana (hapana) tendo jema, ambalo (ambalo) nilitenda,",
+        "nataka (nataka) toka leo, nimwonyeshe pendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Niimbe (niimbe) pendo lake, sifa kuu (sifa kuu) nitatoa,",
+        "Akafa (akafa) niwe hai, niimbe pendo lake."
+      ]
+    }
+  ],
+  "revision": 1
+}

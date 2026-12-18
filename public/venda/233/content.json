@@ -1,0 +1,59 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Mmbudze Zwa Kale-Kale",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mmbudze zwa kale-kale, Zwithu zwa tadulu,",
+        "Zwa vhurena ha Yesu, zwa lufuno lwawe;",
+        "Mmbudze zwo pfufhifhadza, zwi tshi nga zwa nwana,",
+        "Ndi muhota ndo neta, Ndo dala nga tshikha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmbudze zwa kale-kale, Mmbudze zwa kale-kale,",
+        "Mmbudze zwa kale-kale, Zwa lufuno lwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Toolola ngavhuya, Zwi vhe na tshirunzi;",
+        "Humbula nne ndi muvhi, yesu o dela nne;",
+        "Mmbudze tshifhinga tshothe, Arali u tshi do,",
+        "’Vha mukhuthadzi musi ndo no vha khomboni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmbudze zwa kale-kale, Mmbudze zwa kale-kale,",
+        "Mmbudze zwa kale-kale, Zwa lufuno lwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dovha u mmbudze zwothe, Musi hu na nyofho,",
+        "Vhugala ha shangoni vhu tshi vho nndina;",
+        "Ee, vhurena ha shango vhu tshi vho dodela,",
+        "Mmbudze zwa kale-kale: Yesu u a fhodza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmbudze zwa kale-kale, Mmbudze zwa kale-kale,",
+        "Mmbudze zwa kale-kale, Zwa lufuno lwa Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

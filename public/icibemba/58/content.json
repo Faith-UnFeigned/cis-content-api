@@ -1,0 +1,45 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "Chindikeni Mfumu Bonse",
+  "title_english": "All Hail The Power",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cindikeni Mfumu bonse, Bangeli bam'tota;",
+        "Leta 'citebo ca Mfumu, Lumbanyeni Yesu.",
+        "Leta 'citebo ca Mfumu, Lumbanyeni Yesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imwe basalwa ba Mfumu, Mwe bantu bacepa,",
+        "Lumbeni Katula wenu, Lumbanyeni Yesu.",
+        "Lumbeni Katula wenu, Lumbanyeni Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iseni bonse bam'calo, Toteni Katula;",
+        "Yesu ni Katula wesu, M'lumbanyeni nomba.",
+        "Yesu ni Katula wesu, M'lumbanyeni nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na ifwe pamo nga bakwe, Tukamutotela;",
+        "Tukembo lwimbo lusuma, Kulumbanya Yesu.",
+        "Tukembo lwimbo lusuma, Kulumbanya Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

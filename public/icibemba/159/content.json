@@ -1,0 +1,77 @@
+{
+  "index": "159",
+  "number": 159,
+  "title": "Mfumu ‘ne Ndamufwaisha",
+  "title_english": "How Much I Need Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfumu 'ne, Ndamufwaisha! Nangu ndi mubi mpofu;",
+        "Mundame, muntungulule, ukuti mbe na maka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We mfumu nshita sho-nse",
+        "Ndakufwa-isha lyo-nse",
+        "Undame, Mfumu yandi,",
+        "Unsunge nshita shonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mfwikeni mwingila wenu, uwandi walibipa;",
+        "Nangeni bunake bwandi, Ekuti nsange amaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We mfumu nshita sho-nse",
+        "Ndakufwa-isha lyo-nse",
+        "Undame, Mfumu yandi,",
+        "Unsunge nshita shonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi bwino nga mwe mwandama, Nekafye kuti nawa!",
+        "Twende nemwe munshileyi, Uli lubuto lwandi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We mfumu nshita sho-nse",
+        "Ndakufwa-isha lyo-nse",
+        "Undame, Mfumu yandi,",
+        "Unsunge nshita shonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ifili kuntanshi yandi; Buseko nangu bubi,",
+        "Nshakafume fye kuli we, Niwe fye wakungafwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We mfumu nshita sho-nse",
+        "Ndakufwa-isha lyo-nse",
+        "Undame, Mfumu yandi,",
+        "Unsunge nshita shonse."
+      ]
+    }
+  ],
+  "revision": 1
+}

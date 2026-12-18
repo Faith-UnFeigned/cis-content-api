@@ -1,0 +1,60 @@
+{
+  "index": "158",
+  "number": 158,
+  "title": "Kusombole Calo Nakupalama",
+  "title_english": "Hasten On Glad Day",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kusombole calo nakupalama,",
+        "Imfumu leita bakusombola,",
+        "Ingano nashipya kutal’apepi,",
+        "Shilongelwe nombe 'ilyo talaisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Sa we bu-shiku, Ubwaku-sekela,",
+        "Sendeni mipo, Ku-mu-shi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ulucelo lulya luli fya pepi,",
+        "Umo mo tatwakaponye filamba;",
+        "Nangu bubi bwali bifishe ngano,",
+        "Shikalonganikwa kufike mpela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Sa we bu-shiku, Ubwaku-sekela,",
+        "Sendeni mipo, Ku-mu-shi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cawa-mo kubomba ukwa kutemwa!",
+        "Pantu kwaba nga kukafukauka,",
+        "Kutwita nokutulango kubomba;",
+        "Ala kutemwa kubombe milimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Sa we bu-shiku, Ubwaku-sekela,",
+        "Sendeni mipo, Ku-mu-shi."
+      ]
+    }
+  ],
+  "revision": 1
+}

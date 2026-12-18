@@ -1,0 +1,68 @@
+{
+  "index": "248",
+  "number": 248,
+  "title": "Na Ipeya Kaufela Ku Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na ipeya kaufela, ni li felela Jesu;",
+        "Ni ta lata, ni ta sepa, Ni ta pila ni Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ipeya, ee, Na ipeya, ee;",
+        "Kaufela, mupulusi, na ipeya ee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na ipeya kaufela, Na inama ku wena;",
+        "Na fulalela lifasi, cwale ni amuhele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ipeya, ee, Na ipeya, ee;",
+        "Kaufela, mupulusi, na ipeya ee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na ipeya kaufela, Na lata kuba wa hao;",
+        "Moya a tahe, ni zibe, kuli Jesu ki wa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ipeya, ee, Na ipeya, ee;",
+        "Kaufela, mupulusi, na ipeya ee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na ipeya kaufela, mi ni utwa mulilo;",
+        "Ni nyakalalo ye tezi! Kanya, kanya ku Jesu!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ipeya, ee, Na ipeya, ee;",
+        "Kaufela, mupulusi, na ipeya ee."
+      ]
+    }
+  ],
+  "revision": 1
+}

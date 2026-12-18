@@ -1,0 +1,48 @@
+{
+  "index": "195",
+  "number": 195,
+  "title": "A Molelo O O Tshedileng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Molelo O ’Tshedileng,",
+        "O phatsimileng baitsheping;",
+        "Wa ba lebisa godimong,",
+        "Tidimalo patikegong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena O Kae Moa Ole,",
+        "O Go tshwaetseng Abera’me?",
+        "O o nonotshitseng pelo’",
+        "Ya Paulo bofutsaneng?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Tshwaro Ya ’Go Ga Ya Nna",
+        "Jaaka metlheng ya Elija?",
+        "Le jaaka metlheng ya Moshe,",
+        "Kgotsa jaaka Jobe tekong?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gopola Nako Ele Jeso,",
+        "Shafatsa tiro ya Gago;",
+        "Mme fa re leba go wena,",
+        "O thele Moya wa Gago."
+      ]
+    }
+  ],
+  "revision": 1
+}

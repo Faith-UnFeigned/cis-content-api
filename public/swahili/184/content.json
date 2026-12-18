@@ -1,0 +1,72 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "Vitu Vyote ni Sawa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vitu vyote ni sawa, panapo pendo,",
+        "Kila sauti tamu, panapo pendo.",
+        "Pana amani pale, na furaha nyumbani,",
+        "Siku zote salama, panapo pendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Panapo upendo, siku zote salama, panapo pendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Furaha i nyumbani, panapo pendo,",
+        "Hapana machukizo, panapo pendo,",
+        "Chakula ni kitamu, mashamba yasitawi,",
+        "Maisha ni kamili, panapo pendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Panapo upendo, siku zote salama, panapo pendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hata mbinguni juu, pana furaha,",
+        "Wakiona upendo, nyumbani mwetu.",
+        "Macho yanapendezwa, na viumbe vya Mungu,",
+        "Naye Mungu huona, panapo pendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Panapo upendo, siku zote salama, panapo pendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ee Yesu niwe wako, wako kabisa,",
+        "Ndipo patakuwako pendo nyumbani.",
+        "Nitakaa salama, sitaifanya dhambi,",
+        "Nitabarikiwa tu, panapo pendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Panapo upendo, siku zote salama, panapo pendo."
+      ]
+    }
+  ],
+  "revision": 1
+}

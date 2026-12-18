@@ -1,0 +1,53 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Li Busisiwe Igama LAkhe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ma si hube si babaze; Makabongwe uJehova",
+        "Udumo lweNkosi yami; Makabongwe uJehova."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li busisiwe, Li busisiwe Ibizo laYo iNkosi;",
+        "Li bisisiwe, Libusisiwe Ibizo laYo iNkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "uJesu u yathandeka; Makabongwe uJehova.",
+        "Imnandi kumon’ ingoma; Makabongwe uJehova."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li busisiwe, Li busisiwe Ibizo laYo iNkosi;",
+        "Li bisisiwe, Libusisiwe Ibizo laYo iNkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U nqamul’ amandl’ esono; Makabongwe uJehova,",
+        "Igazi lihlanz’ omubi; Makabongwe uJehova."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li busisiwe, Li busisiwe Ibizo laYo iNkosi;",
+        "Li bisisiwe, Libusisiwe Ibizo laYo iNkosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

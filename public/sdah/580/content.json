@@ -1,0 +1,47 @@
+{
+  "index": "580",
+  "number": 580,
+  "title": "This Little Light of Mine",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "This little light of mine,",
+        "I’m going to let it shine,",
+        "This little light of mine,",
+        "I’m going to let it shine,",
+        "This little light of mine,",
+        "I’m going to let it shine,",
+        "Let it shine, let it shine, let it shine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Everywhere I go,",
+        "I’m going to let it shine,",
+        "Everywhere I go,",
+        "I’m going to let it shine,",
+        "Everywhere I go,",
+        "I’m going to let it shine,",
+        "Let it shine, let it shine, let it shine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "All through the night,",
+        "I’m going to let it shine,",
+        "All through the night,",
+        "I’m going to let it shine,",
+        "All through the night,",
+        "I’m going to let it shine,",
+        "Let it shine, let it shine, let it shine."
+      ]
+    }
+  ],
+  "revision": 1
+}

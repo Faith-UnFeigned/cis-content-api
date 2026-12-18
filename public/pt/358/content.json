@@ -1,0 +1,44 @@
+{
+  "index": "358",
+  "number": 358,
+  "title": "Guia, Cristo, Minha Nau",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Guia, Cristo, minha nau",
+        "Sobre o revoltoso mar.",
+        "Tão enfurecido e mau,",
+        "Quer fazê-la naufragar.",
+        "Vem, Jesus, oh, vem guiar,",
+        "Minha nau vem pilotar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Como sabe serenar",
+        "Boa mãe o filho seu,",
+        "Vem, acalma assim o mar",
+        "Que se eleva até ao céu;",
+        "Vem, Jesus, oh, vem guiar,",
+        "Minha nau vem pilotar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Se, no porto, quando entrar,",
+        "Mais o mar se enfurecer,",
+        "Que me possa deleitar",
+        "Em ouvir Jesus dizer:",
+        "\"Entra, pobre viajor,",
+        "No descanso do Senhor.\""
+      ]
+    }
+  ],
+  "revision": 1
+}

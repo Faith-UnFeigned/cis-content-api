@@ -1,0 +1,68 @@
+{
+  "index": "039",
+  "number": 39,
+  "title": "Tsholofelo Ya Me E Mading",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsholofelo Ya Me E Mading Le Tshiamong Ya Jeso",
+        "Ga ke ikanye bonna, mme Ke ikaega go Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke eme Lefikeng je le Tlhomameng go Keresete;",
+        "Mmu o mongwe ke mosawa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fa Lefifi Le Mo Sira, Ke Ikhutsa Tshwarong Ya ’Gwe;",
+        "Mo sefefong se se tona, Ke tlhomame mo go Ene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke eme Lefikeng je le Tlhomameng go Keresete;",
+        "Mmu o mongwe ke mosawa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ikano, Kgolagano Le Madi A Gagwe Dia Nthusa;",
+        "Fa batho botlhe ba ntatlha, K’ Ene tsholofelo ya me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke eme Lefikeng je le Tlhomameng go Keresete;",
+        "Mmu o mongwe ke mosawa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fa A Tla Ka Loshalaba, Ao, Ke Fitlhelwe Go Ene;",
+        "Ke apesitswe tshiamo, Ke eme gaufi teroneng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke eme Lefikeng je le Tlhomameng go Keresete;",
+        "Mmu o mongwe ke mosawa"
+      ]
+    }
+  ],
+  "revision": 1
+}

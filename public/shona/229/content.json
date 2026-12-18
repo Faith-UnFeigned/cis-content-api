@@ -1,0 +1,53 @@
+{
+  "index": "229",
+  "number": 229,
+  "title": "Ndiani Osarudza Tenzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiyani Osarudza Tenzi Nzira mbiri chisarudza!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chi...sa...ru...dza,",
+        "(Musarudze nhasi, masarudze nhasi),",
+        "Pakati pe’di nechitema."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zvuru zvasarudza kumira, Kurutivi-rwo rwechitema."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chi...sa...ru...dza,",
+        "(Musarudze nhasi, masarudze nhasi),",
+        "Pakati pe’di nechitema."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uyayi, mirayi naTenzi, Ndiye chete ane-upenyu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chi...sa...ru...dza,",
+        "(Musarudze nhasi, masarudze nhasi),",
+        "Pakati pe’di nechitema."
+      ]
+    }
+  ],
+  "revision": 1
+}

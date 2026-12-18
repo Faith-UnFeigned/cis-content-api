@@ -1,0 +1,78 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Go, tell it on the mountain",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Go, tell it on the mountain,",
+        "Over the hills and everywhere:",
+        "Go, tell it on the mountain",
+        "That Jesus Christ is born!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "While shepherds kept their watching",
+        "O’er silent flocks by night,",
+        "Behold throughout the heavens",
+        "There shone a holy light."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Go, tell it on the mountain,",
+        "Over the hills and everywhere:",
+        "Go, tell it on the mountain",
+        "That Jesus Christ is born!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "The shepherds feared and trembled",
+        "When lo! Above the earth",
+        "Rang out the angel chorus",
+        "That hailed our Saviour’s birth."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Go, tell it on the mountain,",
+        "Over the hills and everywhere:",
+        "Go, tell it on the mountain",
+        "That Jesus Christ is born!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Down in a lowly manger",
+        "The humble Christ was born,",
+        "And brought us God’s salvation",
+        "That blessed Christmas morn."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Go, tell it on the mountain,",
+        "Over the hills and everywhere:",
+        "Go, tell it on the mountain",
+        "That Jesus Christ is born!"
+      ]
+    }
+  ],
+  "revision": 1
+}

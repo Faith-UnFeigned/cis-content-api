@@ -1,0 +1,57 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Yimbiranso Kwa Ine",
+  "title_english": "Sing Them Over Again",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yimbiranso kwa inetu, Mau a Moyowo;",
+        "Ndionenso za iwotu, Mau a moyowo.",
+        "Mau abwinowo, Andiphunzitsatu,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mau ake, ozizwitsa, Mau a moyowo,",
+        "Mau ake, abwinowo, Mau a moyowo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khristu apatsa onsewo, Mau a moyowo;",
+        "Wochimwa ’we akwitana, Mau a moyowo.",
+        "Angoperekatu kuti tinke mmwamba,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mau ake, ozizwitsa, Mau a moyowo,",
+        "Mau ake, abwinowo, Mau a moyowo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uitana uthengawo, Mau a moyowo;",
+        "Adzakhululukira ’we, Mau a moyowo.",
+        "Yesu Mpulumitsi Ayeretsa iwe,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mau ake, ozizwitsa, Mau a moyowo,",
+        "Mau ake, abwinowo, Mau a moyowo."
+      ]
+    }
+  ],
+  "revision": 1
+}

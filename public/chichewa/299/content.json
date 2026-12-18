@@ -1,0 +1,73 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Tikondwere Nthawi Zonse",
+  "title_english": "Always Cheerful",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tikondwere nthawi zonse; Tidandauliranji",
+        "Kwina \"Tate wathu Mlungu, Atisamalirafe?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikondwere nthawi zonse Ponse dzuwa liwala",
+        "Njira ya ntchitoyi ndi yokoma",
+        "Tikondwere konseko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dzanja  lace litsogoza, Ngati chimo lidzatu",
+        "Nsisi zace, Satisiya tokha bi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikondwere nthawi zonse Ponse dzuwa liwala",
+        "Njira ya ntchitoyi ndi yokoma",
+        "Tikondwere konseko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tikaleka ntchito yathu, Tidzacita macimo,",
+        "Ndipo mtambo wa cisoni, Udzaletsa cimwemwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikondwere nthawi zonse Ponse dzuwa liwala",
+        "Njira ya ntchitoyi ndi yokoma",
+        "Tikondwere konseko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Abwinowo akondwere, Ndi mtendere wosatha",
+        "Timveretu mau ace, Tikonde zokomazo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikondwere nthawi zonse Ponse dzuwa liwala",
+        "Njira ya ntchitoyi ndi yokoma",
+        "Tikondwere konseko."
+      ]
+    }
+  ],
+  "revision": 1
+}

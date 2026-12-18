@@ -1,0 +1,35 @@
+{
+  "index": "188",
+  "number": 188,
+  "title": "Wafa Ngenxa Yami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi ngomkhulu umoni, uJesu wangifela,",
+        "Waf’ ukuba ngi phile, Waf’ ukuba ngi ngafi.",
+        "Njengegatsh’ evinini, Se ngi ngoWakhe nami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lud’ uthando lweNkosi, Phezulu, lu phakeme;",
+        "Lu yadlula ulwandle, Lu yahlala anini;",
+        "Lwangizuza ngi sona, Ngangingamdingi Yena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nakhona ngi ng’umoni, Ukrestu yiko konke;",
+        "Ukwazi kahle konke, Ukuhlupheka kwami;",
+        "Ngi zophephela kuYe, Emhlabeni ozayo"
+      ]
+    }
+  ],
+  "revision": 1
+}

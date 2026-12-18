@@ -1,0 +1,65 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Nako Ea Kotulo.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eo a tsoang a ntse a lla,",
+        "A ntse a hasa peo ea hae.",
+        "A ntse a tletse lerato,",
+        "O ea hlohonolofatsoa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlokomela he uena molemi!",
+        "Mabele a matle;",
+        "Kotulo e haufi,",
+        "Bona masimo a masoeu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ho oa phoka ea holimo,",
+        "Letsatsi le chabetse,",
+        "Ho nea tse hlokehang;",
+        "Ho bats’epehi bohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlokomela he uena molemi!",
+        "Mabele a matle;",
+        "Kotulo e haufi,",
+        "Bona masimo a masoeu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jala peo u se khathale,",
+        "U se ke oa ba le ts’abo",
+        "Tiisetsa hona bothateng,",
+        "U tla kotula botle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlokomela he uena molemi!",
+        "Mabele a matle;",
+        "Kotulo e haufi,",
+        "Bona masimo a masoeu."
+      ]
+    }
+  ],
+  "revision": 1
+}

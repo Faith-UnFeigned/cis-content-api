@@ -1,0 +1,64 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "N’anga Yikulu Yi Kona",
+  "title_english": "The Great Physician Now Is Near",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "N’anga Yikulu Yikona, Wa Tsetselela Yesu;",
+        "Wa Hi Tshuxa Swidyohweni, Twana Rito Ra Yena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintsumi Ta N’wi Vonga, Na Vanhu Va Dzunisa; Hi Tinsimu To Khensa, Yesu Wo Rhandzeka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Yimbelela Nyimpfana, Khokholo Ra Vutomi;",
+        "Ndzi Rhandza Vito Ra Yesu, Dzunisani Vito Rakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintsumi Ta N’wi Vonga, Na Vanhu Va Dzunisa; Hi Tinsimu To Khensa, Yesu Wo Rhandzeka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rito Rakwe Ra Matimba, Ri Susa Wo Mapfalo;",
+        "Ri Tisa Ku Rhula Moyen, Ku Rhula Ka Xikwembu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintsumi Ta N’wi Vonga, Na Vanhu Va Dzunisa; Hi Tinsimu To Khensa, Yesu Wo Rhandzeka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Loko Yesu A Ta Vuya, U Ta Nyika Tiharhi;",
+        "A Nyika Tona Tinhenha, Vona Lava Hluleke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintsumi Ta N’wi Vonga, Na Vanhu Va Dzunisa; Hi Tinsimu To Khensa, Yesu Wo Rhandzeka."
+      ]
+    }
+  ]
+}

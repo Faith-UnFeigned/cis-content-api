@@ -1,0 +1,49 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "Gwadwani Pa Maso Pa Mfumu",
+  "title_english": "O Worship The King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gwadani pa maso a Mfumuyo,",
+        "Yimbani chikondi cha Mbuyeyo;",
+        "Iyeyo n’chikopa, mtetezi wathu,",
+        "Amene akhala kumwamba komwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yimbani za mphamvu ya Mlunguyo,",
+        "Ndi za nsisi zake kwa ifetu;",
+        "Amakhala m’mphezi ndi m’bingu momwe,",
+        "Ambuye avala zoyeratu mbu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chikondi chake ndi chakuyatu,",
+        "Chimaonekera mu dzuwalo;",
+        "M’mitsinje, m’mapiri, m’madambo momwe,",
+        "Mu mvula, mu mame, ndi m’zina zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndifetu opanda mphamvu konse,",
+        "Tithemba pa Inu, Mbuyathuyo;",
+        "Mwa nsisi za inu mtisunge ife;",
+        "Mtetezi ndi Mlengi ndi Bwenzi lathu."
+      ]
+    }
+  ],
+  "revision": 1
+}

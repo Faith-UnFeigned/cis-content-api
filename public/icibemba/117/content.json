@@ -1,0 +1,69 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "Ndeisa Mfumu",
+  "title_english": "I Am Coming Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "l-shi-wi ndeumfwa, Lyanji-ta kuli 'We;",
+        "U-ku-sambwa mu mulopa, Ulya wasumine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nde-isa Mfumu, Nji-se kuli 'We;",
+        "U-nsambe mu mulopa, Ulya wasumine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na-ngu-la ndi mubi, Yesu alintemwa;",
+        "A-lemfumye mpulumushi, A-le mpela maka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nde-isa Mfumu, Nji-se kuli 'We;",
+        "U-nsambe mu mulopa, Ulya wasumine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ye-su alenjita, No ku-temwa kwakwe;",
+        "Bu-su-mino alempela, Lu-se no mutende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nde-isa Mfumu, Nji-se kuli 'We;",
+        "U-nsambe mu mulopa, Ulya wasumine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lu-lu-mbi ku mfumu, Pa mu-lopa wakwe,",
+        "Na pa bupe bwa kwa Kristu, Bolo-loke bwesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nde-isa Mfumu, Nji-se kuli 'We;",
+        "U-nsambe mu mulopa, Ulya wasumine."
+      ]
+    }
+  ],
+  "revision": 1
+}

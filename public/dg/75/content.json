@@ -1,0 +1,48 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Jour glorieux, jour heureux",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jour glorieux, jour heureux, Alléluia!",
+        "Où Jésus s’élève aux cieux! Alléluia!",
+        "Aux mortels, un temps donné, Alléluia!",
+        "Il rejoint l’éternité. Alléluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Louange aux Roi éternel! Alléluia!",
+        "Ouvrez-vous portes du ciel! Alléluia!",
+        "Qu’il entre, glorieux Roi. Alléluia!",
+        "L’univers est sous sa loi. Alléluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dans un geste il nous bénit, Alléluia!",
+        "Lui qui nous a tant aimés. Alléluia!",
+        "Sur ces paumes qu’il unit, Alléluia!",
+        "Son amour est imprimé. Alléluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Élève nos cœurs, Seigneur, Alléluia!",
+        "Jusqu’à toi le grand vainqueur. Alléluia!",
+        "Ta face, ô Seigneur Jésus, Alléluia!",
+        "Éclaire tous tes élus. Alléluia!"
+      ]
+    }
+  ],
+  "revision": 1
+}

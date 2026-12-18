@@ -1,0 +1,65 @@
+{
+  "index": "376",
+  "number": 376,
+  "title": "Guia-me, Meu Salvador",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Guia-me, meu Salvador!",
+        "Sempre me conduz, Senhor!",
+        "Sim, seguro e forte estou,",
+        "Pois contigo andando vou."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Guia, guia,",
+        "Sempre guia, Salvador!",
+        "Com ternura, com amor,",
+        "Guia-me, meu Redentor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sob a Tua proteção,",
+        "Firme está meu coração",
+        "Oh, dirige-me, Senhor,",
+        "Neste mundo enganador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Guia, guia,",
+        "Sempre guia, Salvador!",
+        "Com ternura, com amor,",
+        "Guia-me, meu Redentor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tu me guiarás a mim,",
+        "Té chegar da vida o fim;",
+        "E ao voltares, ó Jesus,",
+        "Eu habitarei na luz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Guia, guia,",
+        "Sempre guia, Salvador!",
+        "Com ternura, com amor,",
+        "Guia-me, meu Redentor!"
+      ]
+    }
+  ],
+  "revision": 1
+}

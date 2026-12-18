@@ -1,0 +1,53 @@
+{
+  "index": "268",
+  "number": 268,
+  "title": "Ndu Yaka Ya Sabata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ee, sikolo sa Sabata! Na si lata sona;",
+        "Pilu yaka ya si bata, ki sikolo sa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde bwa Sabata! Mwa ndu ya Mulena!",
+        "Pilu ya ka ya si lata, ki sikolo sa ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ki hona mo' pilu ya ka, ne supezwa nzila;",
+        "Hona mo na bata bunde, na fumana munzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde bwa Sabata! Mwa ndu ya Mulena!",
+        "Pilu ya ka ya si lata, ki sikolo sa ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hona mo Jesu n'a yemi, U nze ami biza,",
+        "U nz'a li ni kete yena, mwa ndu ya Mulena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde bwa Sabata! Mwa ndu ya Mulena!",
+        "Pilu ya ka ya si lata, ki sikolo sa ka."
+      ]
+    }
+  ],
+  "revision": 1
+}

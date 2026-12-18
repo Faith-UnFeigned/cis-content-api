@@ -1,0 +1,66 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Boikgopotšo Bja Galelia",
+  "title_english": "Galilee",
+  "hymnal_references": "CS 247",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Maeba ao a llago, A huhutša",
+        "A thabišago phirimong",
+        "A dupa se sengwe kgole",
+        "Seo se nkišago Galelia"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galelia, Galelia",
+        "Moo Jeso a ratilego gona",
+        "Galelia, Galelia",
+        "Tla o nkgopolele gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kua matšobeng le botaleng",
+        "Moo dinonyana di opelago",
+        "Direto tšeo di bolelago",
+        "Ka tše di le go Galelia"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galelia, Galelia",
+        "Moo Jeso a ratilego gona",
+        "Galelia, Galelia",
+        "Tla o nkgopolele gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge ke bala taba tša Gagwe",
+        "Yeo a sepetšego mo lewatleng",
+        "Ke kganyoga ga kaakang",
+        "Go mo latela Galelia"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galelia, Galelia",
+        "Moo Jeso a ratilego gona",
+        "Galelia, Galelia",
+        "Tla o nkgopolele gape"
+      ]
+    }
+  ]
+}

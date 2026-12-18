@@ -1,0 +1,69 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Mutende Usuma",
+  "title_english": "Sweet Peace",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mu mutima muli lwimbo, Natemwa kulubwekesha;",
+        "Ndemba libili libili-, Mutende wa kutemwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-mu-te-nde. E bupe bwa ku mulu;",
+        "Mutende wakupapisha, E bupe bwakwa Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umutende pa lupanda, Imisha yandi yapelwe;",
+        "Takuli mufula umbi-, Kano fye umutende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-mu-te-nde. E bupe bwa ku mulu;",
+        "Mutende wakupapisha, E bupe bwakwa Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu Mfumu asamikwe, Muli 'ne mwali mutende;",
+        "Nasangilemo bupalo-. Mutende wa kutemwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-mu-te-nde. E bupe bwa ku mulu;",
+        "Mutende wakupapisha, E bupe bwakwa Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muli Yesu ndeikala, No kwenda mupepi nankwe;",
+        "Takuli cimo cacila-. Mutende wa kutemwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-mu-te-nde. E bupe bwa ku mulu;",
+        "Mutende wakupapisha, E bupe bwakwa Lesa."
+      ]
+    }
+  ],
+  "revision": 1
+}

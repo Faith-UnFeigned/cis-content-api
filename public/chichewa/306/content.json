@@ -1,0 +1,40 @@
+{
+  "index": "306",
+  "number": 306,
+  "title": "Yesu Adzaweruzatu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu adzaweruzatu Pomwe liwala dzuwapo",
+        "Wace ufumu ukhala Mpaka ku nthawi zonsezo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anthu m’mitundu yonseyo Adzayimbira dzinalo",
+        "Ndi ana onse ayimba, Hosana kwa Mulunguyo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwa Iye apempheratu Kulemekeza Mbuyeyo",
+        "Ndi dzina lace likwera Mongatu nsembe mmwambamo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi anthu onse pansipo Alemekeze Mfumuyo,",
+        "Ndipo angelo ayimba, Ayankhe onsewo, Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

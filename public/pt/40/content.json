@@ -1,0 +1,38 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Filhos do Pai Celeste",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Deus é nosso Pai celeste,",
+        "Somos sempre bem guardados;",
+        "Nem às aves e às estrelas;",
+        "Ele mostra tais cuidados."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Deus, com zelo, com ternura,",
+        "Seus filhinhos alimenta;",
+        "Do pecado Ele os livra",
+        "E em Seus braços os sustenta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na tristeza ou na bonança,",
+        "Nunca os filhos Deus olvida;",
+        "Seu desejo é guardá-los",
+        "Puros, santos para a vida."
+      ]
+    }
+  ],
+  "revision": 1
+}

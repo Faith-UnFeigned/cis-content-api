@@ -1,0 +1,39 @@
+{
+  "index": "186",
+  "number": 186,
+  "title": "Sono Tanjiramo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sono tanjiramo m'nyumba yinu Fumu,",
+        "Mwikhe themba, muwe nase, tiri winu Fumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mitima yithu 'mwe, yikumlirirani,",
+        "Na maghanoghano ghithu tikukhumba Imwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muzimu mutuwa watovwire tose,",
+        "Kupulika mazgu ghinu, Kuti tiwe winu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mutitozge Fumu, ku uheni withu,",
+        "Fakwizakizaso imwe mtitolere kwinu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Brûle, brûle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Brûle, brûle, flamme ardente,",
+        "Flamme ardente dans mon coeur!",
+        "Brûle et comble mon attente",
+        "De lumière et de chaleur."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Brûle encore, purifie,",
+        "Saint-Esprit qui vis en moi!",
+        "Vois, ma volonté se plie",
+        "À la tienne, par la foi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Brûle, brûle, flamme claire,",
+        "Flamme claire, feu divin!",
+        "Mon désir est de te plaire,",
+        "D’accomplir tout ton dessein."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Brûle encore, purifie,",
+        "Saint-Esprit qui vis en moi!",
+        "Vois, ma volonté se plie",
+        "À la tienne, par la foi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Brûle, brûle, flamme sainte,",
+        "Flamme sainte, feu d’en haut!",
+        "Ton amour pur, sans contrainte,",
+        "Me donne un amour nouveau."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Brûle encore, purifie,",
+        "Saint-Esprit qui vis en moi!",
+        "Vois, ma volonté se plie",
+        "À la tienne, par la foi!"
+      ]
+    }
+  ],
+  "revision": 1
+}

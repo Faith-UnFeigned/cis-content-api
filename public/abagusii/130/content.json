@@ -1,0 +1,58 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Ker'Emambia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ker'emambia nobwanchani,",
+        "Torenda rituko rionsi.",
+        "Gatwarendirw'obotuko,",
+        "Meber' ere nechinguru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kabogokia n'amabera,",
+        "Se tore gatogosaba;",
+        "Mechand'eete twaberwe,",
+        "Tosemeretie igoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Emeremo ye rituko,",
+        "Toisa koyerengereria;",
+        "Bond'oboyia, nib' enene,",
+        "Nyasaye nerue ekengwanso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bimoremo bisinini,",
+        "Mbitotange titosaba;",
+        "Na kwang'enchera endonge,",
+        "'Gotoiki' ase Nyasae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "S'obwanchani bwao Tata,",
+        "Tobwenere gotimoka;",
+        "Tokonye rero botambe,",
+        "Tobe buna togosaba."
+      ]
+    }
+  ],
+  "revision": 2
+}

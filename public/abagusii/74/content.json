@@ -1,0 +1,59 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Inchwo Abegeni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inchwo abegeni abamwabuire,",
+        "'Nchwo Bethelehemu 'nw'ababui,",
+        "Ror'Omogambi O'goro Oiboirwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inchwo tomosasime,",
+        "Inchwo tomosasime,",
+        "'Nchwo tomosasime Omonene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ter'amalaika, tera n'omogoko,",
+        "Ter'abanto bonsi bare igoro,",
+        "'Bonene bwonsi ase Nyasae igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inchwo tomosasime,",
+        "Inchwo tomosasime,",
+        "'Nchwo tomosasime Omonene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Togochengere kwaiboirw' emambi'engiya,",
+        "Yeso oegw' obonene bwonsi,",
+        "'Ng'ana ya Tat' oboirw' as' omobere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inchwo tomosasime,",
+        "Inchwo tomosasime,",
+        "'Nchwo tomosasime Omonene."
+      ]
+    }
+  ],
+  "revision": 2
+}

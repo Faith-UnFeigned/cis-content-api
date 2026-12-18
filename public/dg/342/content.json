@@ -1,0 +1,57 @@
+{
+  "index": "342",
+  "number": 342,
+  "title": "Sur la terre se lève",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sur la terre se lève",
+        "L'aube d'un saint sabbat,",
+        "Comme une douce trêve",
+        "Après un dur combat,",
+        "Comme un ruisseau limpide",
+        "Qui donne sa fraîcheur",
+        "À quelque terre aride",
+        "Et fait naître la fleur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nous voulons, ô bon Père,",
+        "Te donner notre cœur,",
+        "Marcher dans ta lumière",
+        "Toujours avec bonheur.",
+        "Reçois notre service",
+        "Accompli par la foi.",
+        "Vêtus de ta justice,",
+        "Nous ne vivrons qu'en toi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Délivre-nous des peines,",
+        "Du péché, de l'erreur,",
+        "Libère-nous des chaînes",
+        "Du puissant séducteur.",
+        "Ta présence adorable",
+        "Assure le pardon;",
+        "La paix sûre et durable",
+        "De ta grâce est le don."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Amen !"
+      ]
+    }
+  ],
+  "revision": 1
+}

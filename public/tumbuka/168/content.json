@@ -1,0 +1,48 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "Fumu Ndiyo Mliska",
+  "title_english": "The Lord Is My Shepherd",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu ndiyo mliska ntha nd'ngasauka,",
+        "Nkhurya m'maruhari ghak'teketera,",
+        "Wakundirongozga k'maji ghaweme,",
+        "Wakundipa mphavu na kundithaska."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M'chinkhwawu cha m'nkhorwe wa nyifwa nd'ngenda,",
+        "Imwe muli nane ndopenge chara,",
+        "Nthonga yinu na ndodo vikund'khozga,",
+        "Palije chiheni chingandiwira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pamaso pa m'rwani mwanozga kurya,",
+        "Nkhombo yazura na vitumbiko fwa!",
+        "Mutu wane mwaphakazga mafuta,",
+        "Kasi ndingafumbachiso kwa imwe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nadi uweme na lusungu lwinu,",
+        "Vindirondezgenge mpaka kuchanya,",
+        "Ndende m'nthowa wasekuru wakenda,",
+        "M charu ichi mpaka nkhanjire kura."
+      ]
+    }
+  ]
+}

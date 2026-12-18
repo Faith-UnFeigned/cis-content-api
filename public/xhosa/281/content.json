@@ -1,0 +1,59 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "Kwavela Inkwenkwezi Ebusuku",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwavel’ inkwenkwez’ ebusuku,",
+        "Yakhanya ngokukhany’ okuhle;",
+        "Imitha yaKhokel’ izazi,",
+        "Zafik’ apho k’zelw’ iNkosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Isakhanya le nkwenkwezi Kumathafa nakwinduli;",
+        "Isakhanya le nkwenkwezi Kumathafa nakwinduli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zazi ngelizwi lenyaniso,",
+        "Lalilixesha lenkwenkwezi;",
+        "Zalandela oko kukhanya;",
+        "Inkwenkwezi yoMsindisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Isakhanya le nkwenkwezi Kumathafa nakwinduli;",
+        "Isakhanya le nkwenkwezi Kumathafa nakwinduli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nathi solandel’ ukukhanya,",
+        "\" ’Kukhanya kwe\" Okwaxelwa;",
+        "Solandela sifik’ ekhaya,",
+        "’De siphumle ezulwini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Isakhanya le nkwenkwezi Kumathafa nakwinduli;",
+        "Isakhanya le nkwenkwezi Kumathafa nakwinduli."
+      ]
+    }
+  ],
+  "revision": 1
+}

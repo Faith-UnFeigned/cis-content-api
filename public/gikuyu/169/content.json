@@ -1,0 +1,38 @@
+{
+  "index": "169",
+  "number": 169,
+  "title": "Mabataro-ini Ma Ruuciu (NZK 131a)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mabataro-inĩ ma rũũciũ, Ndikũhooya;",
+        "No kĩngitĩre ndigeeke, Meehia ũmũthĩ;",
+        "Ndikaanarie ciugo njũrũ, Wee Mũkũũri,",
+        "Ndigeciirie ũndũ mũũru, ũmũthĩ ũyũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Reke ndute wĩra mwega, Ndakũhooya;",
+        "Ndeithia nduĩke mũndũ mwega, Hingo ciothe;",
+        "Njĩkage ũrĩa wendeete, Na ngaathĩka;",
+        "Ndute mwĩrĩ wakwa ũmũthĩ, Kĩgongoona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Korũo no ngue ũmũthĩ, O narua,",
+        "Ndĩhoke o ciĩranĩro, Ciaku Ngai.",
+        "Mabataro-inĩ ma rũũciũ, Ndikũhooya;",
+        "Kĩnyiite oro ũmũthĩ, ũndoongorie."
+      ]
+    }
+  ],
+  "revision": 1
+}

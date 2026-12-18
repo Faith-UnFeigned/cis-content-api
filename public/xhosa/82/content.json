@@ -1,0 +1,40 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "Kusasa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi ekuseni yiva Ukukucenga kwam;",
+        "KuWe ndiza kuthandaza, Ndokhangela kuWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Phambi koBawo ekhaya Siyathethelelwa,",
+        "U-Yesu uzisa kuYe Izicelo zethu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nditsale ngoMoya waKho, Endleleni yaKho;",
+        "Konke oku kuhamba kwam Kuqondise kuhle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Abathanda wena, Yesu, Baza kukholiswa;",
+        "U-Thixo ngofefe lwaKhe Abagqubuthele."
+      ]
+    }
+  ],
+  "revision": 1
+}

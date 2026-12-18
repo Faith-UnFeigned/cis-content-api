@@ -1,0 +1,63 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Murinzi We Menyesh'Igihe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murinzi we! Menyesh'igihe!",
+        "Mbes'iwacu n'imuhero?",
+        "At'ijoro ryijimye cyane,",
+        "Ariko buracya.",
+        "Ntukarire, Gumy'ugende,",
+        "Nturorere kwiringira,",
+        "Kugez'igih'uzasohora,",
+        "Mu muns'uhoraho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Murwanyi we! Tyo mbwira nawe!",
+        "Ansubiza yitonz'ati:",
+        "Intambar'igiye gushira.",
+        "Guma ku rugamba.",
+        "Wibabara, Ihangane,",
+        "Wirek'imirimo yawe,",
+        "Kuko tuzabon'ibihembo,",
+        "Tumaze gutsinda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndacyabaz'ibyaremwe byose,",
+        "Binsubiza bitya biti:",
+        "Iy'is'igiye guhanguka.",
+        "Haz'ind'idashira.",
+        "Ntukarir'ibimenyetso,",
+        "Byerekan'aho tugeze,",
+        "Kand'ibintu byose byaremwe,",
+        "Biriteg'impanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Imuhir'ubu ni bugufi,",
+        "Tunezerwe mu mitima.",
+        "Duhumure ko tuzakira,",
+        "Dushir'agahinda.",
+        "Ntukarire tuzabana,",
+        "Amakub'azab'ashize.",
+        "Ntabwo tuzabur'amahoro",
+        "mu rugo rwa Data."
+      ]
+    }
+  ]
+}

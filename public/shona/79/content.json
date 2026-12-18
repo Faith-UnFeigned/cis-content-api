@@ -1,0 +1,65 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Kudaidzwa Kwevacheki",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kure nepedyo’yo minda",
+        "Yazara nemisumbu",
+        "Yaibva yese mubani",
+        "Nezve pachipukutu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenzi we kupupura’ko,",
+        "Mutinzwe tochemera",
+        "Vatumire’vo vabati,",
+        "Ichiripo zvenguva"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vatumire mangwanani",
+        "Zve nepamasikati",
+        "Vatumire pamanheru",
+        "Kwese kwese vacheki"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenzi we kupupura’ko,",
+        "Mutinzwe tochemera",
+        "Vatumire’vo vabati,",
+        "Ichiripo zvenguva"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imwi Mwari atumira",
+        "Unganidza nesimba",
+        "Ndizvo basa’ro rapera",
+        "Muchafara kumusha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenzi we kupupura’ko,",
+        "Mutinzwe tochemera",
+        "Vatumire’vo vabati,",
+        "Ichiripo zvenguva"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "Koze Kube Nini?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi, se koba nini, U ngafikile na?",
+        "Inhliziy’ ikhathele, Ngokwephuza kwAkho;",
+        "Soba nin’ isikhathi, Esihle kakhulu,",
+        "Ukukhazimla kwAkho, Ku qhamke kwabAkho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku nini Nkosi yomsa, U phune ekhaya?",
+        "Sewulibele kade, Bambalw’ ebalindi,",
+        "Nkos’ izinceku zAkho, Zi cwil’ ebubini.",
+        "Yingcosan’ elungile, Ekujabulele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O vus’ abaleleyo, Tum’ izwi ba vuke.",
+        "Abangcwele maba thi, \\\"uJesu’ u sondele.\\\"",
+        "Mazivuth’ izibani, Zi boshw’ izinkalo.",
+        "Bonke ba lingisele, Injabul’ enkulu!"
+      ]
+    }
+  ],
+  "revision": 1
+}

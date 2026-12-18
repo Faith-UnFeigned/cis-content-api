@@ -1,0 +1,48 @@
+{
+  "index": "270",
+  "number": 270,
+  "title": "Mutshidzi Washu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mutshidzi washu a ri onesa nga vhulenda",
+        "Mutsireledzi, muimeleli washu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ú a takadza, a vha a ri tutuwedzaho",
+        "Mueni u do thikha mbiluni mbuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri pfa ipfi lawe lisekene la vhulenda",
+        "li lugisala mufhumudza zwa tadulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ri na Maanda othe, na gundo ri a li wana",
+        "Muhumbulo yothe mikhethwa ndi yawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Muya wavhudi na tshilidzi, ri nee zwone",
+        "Dzula mbiluni dzashu dzi nge yau-vho."
+      ]
+    }
+  ],
+  "revision": 1
+}

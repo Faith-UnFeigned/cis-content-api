@@ -1,0 +1,44 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Fumu Mlengi Wane",
+  "title_english": "My Maker And My King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu mlengi wane vyose vyane n'vinu,",
+        "M'nkhongono zinu Fumu nkhusanga vitumbiko,",
+        "Mnkhongono zinu Fumu nkhusanga vitumbiko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chilengiwa Chinu nkhukhala mwa imwe,",
+        "Uweme winu nchindi zane zikuperera,",
+        "Uweme winu nchindi zane zikuperera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndingamupanichi vyose n'vinu kale,",
+        "Chitemwa chinu Fumu ntchakwenera viwongo,",
+        "Chitemwa chinu Fumu ntchakwenera viwongo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwe uchizi winu undipe nkhongono,",
+        "Mazgu na makhumbiro ghane viwe vya imwe,",
+        "Mazgu na makhumbiro ghane viwe vya imwe."
+      ]
+    }
+  ]
+}

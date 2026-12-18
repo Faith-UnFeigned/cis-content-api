@@ -1,0 +1,84 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Wakwiza",
+  "title_english": "He's Coming",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mazgu ghaweme 'gho tapulika,",
+        "Apo tikuya kukaya;",
+        "Mponoski withu wati wizenge",
+        "'Mwe kwizakawa Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakwiza Luwiro 'mwe wakwiza;",
+        "Kwiza pa charu cha pasi;",
+        "Tizamruta nayo kwawo kuchanya;",
+        "Pakwiza Fumu Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Malaro gha watuwa mitima",
+        "Ghazamujulika nadi,",
+        "Na wose wakugona m'malaro",
+        "Wazamkuwa wa moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakwiza Luwiro 'mwe wakwiza;",
+        "Kwiza pa charu cha pasi;",
+        "Tizamruta nayo kwawo kuchanya;",
+        "Pakwiza Fumu Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuchanya ntha tayampatukana,",
+        "Wakuwombokwa wamkwimba;",
+        "Mitundu yose m'charu chapasi",
+        "Ya mrunmba Fumu yawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakwiza Luwiro 'mwe wakwiza;",
+        "Kwiza pa charu cha pasi;",
+        "Tizamruta nayo kwawo kuchanya;",
+        "Pakwiza Fumu Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tayamkwimba haleluya, Amen,",
+        "Pakukoreska mwa Yesu;",
+        "Lindizganinge na kuromba 'mwe,",
+        "Tizamkuwara mphumphu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakwiza Luwiro 'mwe wakwiza;",
+        "Kwiza pa charu cha pasi;",
+        "Tizamruta nayo kwawo kuchanya;",
+        "Pakwiza Fumu Yesu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Dzuwa Lili Kulowa",
+  "title_english": "Day Is Dying In The West",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzuwa lili kulowa, Mlungu atipumitse;",
+        "Linda ndi kupemphera mmene nyali zili kuwala m’mwamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Woyera Ambuye wa makamu!",
+        "Za m’mwamba ndi za dziko zitamanda Inu,",
+        "Mlungu Wamkulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ambuye wamoyo’Nu, Ife tasonkhanatu,",
+        "Kufuna nkhope Yanu; mutifungatire’fe m’khola Lanu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Woyera Ambuye wa makamu!",
+        "Za m’mwamba ndi za dziko zitamanda Inu,",
+        "Mlungu Wamkulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pamene mthunzi ugwa, Mumatifungatira;",
+        "Mwa chisomo chanutu, Mitima yathu ikwera kwa Inu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Woyera Ambuye wa makamu!",
+        "Za m’mwamba ndi za dziko zitamanda Inu,",
+        "Mlungu Wamkulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tikamwalira ife osaona za dziko,",
+        "Ambuye wachifundo, mutidzutsenso tsiku lotsiriza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Woyera Ambuye wa makamu!",
+        "Za m’mwamba ndi za dziko zitamanda Inu,",
+        "Mlungu Wamkulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

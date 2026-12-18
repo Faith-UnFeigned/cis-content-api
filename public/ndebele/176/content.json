@@ -1,0 +1,48 @@
+{
+  "index": "176",
+  "number": 176,
+  "title": "Ithemba Elibusisiwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kunethemb’ elihle;",
+        "Li yigugu lona.",
+        "Kalinaki namibhinqo,",
+        "Injabulo yezwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kukhon’ inkanyezi",
+        "Esus’ ubumnyama;",
+        "U thumele imisebe,",
+        "Yokwahlul’ ithuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nal’ izwi lothabo,",
+        "Li yophakamisa,",
+        "Li chith’ ukwesaba konke,",
+        "Li hlebez’ uthando."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Izwi leKhalvari",
+        "Li thi, \"U xolelwe!\"",
+        "Bese ku vel’ ukukhanya,",
+        "Nethemba lezulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

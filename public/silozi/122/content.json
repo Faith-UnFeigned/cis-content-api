@@ -1,0 +1,59 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Ku Sa Nzwi Manzwi A Ku Nyema",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku sa zwi manzwi a ku nyema, mwa mulomo wa hao,",
+        "A buluke mwa pilu kuli usi silafali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo ya Ndate (ki taelo ya Ndate).",
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo (ki taelo ya Hae)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lilato le li kenile, bulikani sakata,",
+        "Kuli li sike za sinywa ka manzwi a bunyemi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo ya Ndate (ki taelo ya Ndate).",
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo (ki taelo ya Hae)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Linzwinyana la bunyemi, li filikanya pilu;",
+        "Linzwi li li li n'wi feela, li sinya lika ze nde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo ya Ndate (ki taelo ya Ndate).",
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo (ki taelo ya Hae)."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,69 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Ndiwako Mwami",
+  "title_english": "I Am Thine O Lord",
+  "hymnal_references": "CS 282 AH 235 CH 594 SDAH 306",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiwako Mwami ndamvwa jwi lyako, Lyaluyando lupati",
+        "Ndilayanda kuba alusyomo, akukala andiwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndijatisye Mwami wa luse, A ciingano mpokafwa,",
+        "Ndijatisye Mwami wa luse, A ciingano mpokafwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kondituma mumilimo yako, Munguzu zyao Mwami",
+        "Ndilange kuli ndiwe ndijate, Muli ndiwe ndikale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndijatisye Mwami wa luse, A ciingano mpokafwa,",
+        "Ndijatisye Mwami wa luse, A ciingano mpokafwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kukomana kwangu muli ndiwe, Nkuti ndikakubone;",
+        "Konditambula ndilalombesya, Mufutuli mubotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndijatisye Mwami wa luse, A ciingano mpokafwa,",
+        "Ndijatisye Mwami wa luse, A ciingano mpokafwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kuli luyando luta zibiki, Limwi ndikalanduke",
+        "Kuli kukomana kutamani, Mumunzi mubotu &#212;mo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndijatisye Mwami wa luse, A ciingano mpokafwa,",
+        "Ndijatisye Mwami wa luse, A ciingano mpokafwa."
+      ]
+    }
+  ]
+}

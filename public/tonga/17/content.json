@@ -1,0 +1,57 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Luyando Lu Komanya",
+  "title_english": "Tis Love That Makes Us Happy",
+  "hymnal_references": "CS 567 SDAH 579 AH 454",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Luyando lu komanya Lubosya inzila",
+        "Lulatugwasha kuye &#212;ya kuyanda bakweesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luyando lu laitwa Leza Tuyande leza mu bo tu,",
+        "Luyando lu ko manya, Lubo sya inzila",
+        "Lula tugwasya ku yeeya Kuyanda ba kwesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Munyika ya mapenzi, Malwazi alufu",
+        "A luyando tula sola Ku vuna mukwesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luyando lu laitwa Leza Tuyande leza mu bo tu,",
+        "Luyando lu ko manya, Lubo sya inzila",
+        "Lula tugwasya ku yeeya Kuyanda ba kwesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bumi obu bwa mana, Twa kuya ku julu",
+        "Tu kaimbe kutamani Luyando lwa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luyando lu laitwa Leza Tuyande leza mu bo tu,",
+        "Luyando lu ko manya, Lubo sya inzila",
+        "Lula tugwasya ku yeeya Kuyanda ba kwesu"
+      ]
+    }
+  ]
+}

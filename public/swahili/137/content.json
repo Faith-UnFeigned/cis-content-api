@@ -1,0 +1,76 @@
+{
+  "index": "137",
+  "number": 137,
+  "title": "Saa Heri ya Sala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Saa heri ya sala, tunapojidhili,",
+        "Kama tukija kwake Yesu rafiki,",
+        "Tukiwa na imani, kwamba yu mlinzi,",
+        "Waliochoka sana, watapata raha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa ya sala, iliyo heri,",
+        "Waliochoka sana, watapata raha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Saa heri ya sala, ajapo Mwokozi,",
+        "Ili awasikie watoto wake,",
+        "Hutwambia tuweke, miguuni pake,",
+        "Mizigo yetu yote, tutapata raha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa ya sala, iliyo heri,",
+        "Waliochoka sana, watapata raha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Saa heri ya sala, wawezapo kuja,",
+        "Kwa Bwana Yesu wanaojaribiwa,",
+        "Moyo wake mpole, atawarehemu,",
+        "Waliochoka sana, watapata raha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa ya sala, iliyo heri,",
+        "Waliochoka sana, watapata raha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Saa heri ya sala, tutakapopewa",
+        "Mibaraka ya roho tukimwamini,",
+        "Kwa kuamini kweli, hatutaogopa,",
+        "Waliochoka sana, watapata raha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa ya sala, iliyo heri,",
+        "Waliochoka sana, watapata raha."
+      ]
+    }
+  ],
+  "revision": 1
+}

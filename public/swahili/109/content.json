@@ -1,0 +1,56 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Anisikiaye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Anisikiaye aliye yote, sana litangaze wajue wote,",
+        "Duniani kote neno wapate, atakaye na aje!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni “atakaye,” ni “atakaye,”",
+        "Pwani hata bara, na litangae,",
+        "Ni Baba mpenzi alinganaye, atakaye na aje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anijiliaye Yesu asema, asikawe aje hima mapema,",
+        "Ndimi njia kweli ndimi uzima, atakaye na aje."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni “atakaye,” ni “atakaye,”",
+        "Pwani hata bara, na litangae,",
+        "Ni Baba mpenzi alinganaye, atakaye na aje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Atakaye aje, ndiyo ahadi, atakaye hiyo haitarudi,",
+        "Atakaye lake ni la ahadi, atakaye na aje."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni “atakaye,” ni “atakaye,”",
+        "Pwani hata bara, na litangae,",
+        "Ni Baba mpenzi alinganaye, atakaye na aje."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,80 @@
+{
+  "index": "211",
+  "number": 211,
+  "title": "Madonhwe Ezvikomborero",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "\"Zvouya zvikomborero\",",
+        "Ndicho chitsidzo chake",
+        "Kuchazotumirwa mutsa",
+        "Kuna M’ponesi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvikomborero zvikomborero zvedu",
+        "(Zvikomborero zvedu)",
+        "Unotidonhera mutsa, Toda zvikomborero"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "\"Zvouya zvikomborero\",",
+        "Zvinotimutsira zve",
+        "Pamakomo nemikana,",
+        "Sekunaya kwemvura"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvikomborero zvikomborero zvedu",
+        "(Zvikomborero zvedu)",
+        "Unotidonhera mutsa, Toda zvikomborero"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zvouya zvikomborero",
+        "Titumirenyi Tenzi",
+        "Tipenyizve mweya mutsva",
+        "Kudzanyi inzwi renyu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvikomborero zvikomborero zvedu",
+        "(Zvikomborero zvedu)",
+        "Unotidonhera mutsa, Toda zvikomborero"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zvouya zvikomborero",
+        "Dayi zvauya nhasi",
+        "Kuna Mwari Tinobvuma",
+        "Jesu tisambe zvino!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvikomborero zvikomborero zvedu",
+        "(Zvikomborero zvedu)",
+        "Unotidonhera mutsa, Toda zvikomborero"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,66 @@
+{
+  "index": "191",
+  "number": 191,
+  "title": "Ndidziwitsitsa Yesu Ngwanga",
+  "title_english": "Blessed Assurance",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndidziwitsitsa Yesu ngwanga;",
+        "Tsiku ndi tsiku ndimakondwera.",
+        "Anandigula ndi mwazi ’ke,",
+        "Anandipatsa Mzimu wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mau omwewo, nyimbo yomwe,",
+        "Yesu ndimtama tsiku lonse.",
+        "Mau omwewo, nyimbo yomwe,",
+        "Yesu ndimtama tsiku lonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkamvera Yesu ndikondwatu,",
+        "Ndiyang’anitsa Ambuyangayo",
+        "Ndipo angelo atengera",
+        "Ine chisomo ndi chumanso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mau omwewo, nyimbo yomwe,",
+        "Yesu ndimtama tsiku lonse.",
+        "Mau omwewo, nyimbo yomwe,",
+        "Yesu ndimtama tsiku lonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndine kapolo wa Mbuyanga,",
+        "Andigwiritsa ntchito Zake.",
+        "Ndimyembekeza ’dzabweranso,",
+        "Adzanditenga kwawo mmwamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mau omwewo, nyimbo yomwe,",
+        "Yesu ndimtama tsiku lonse.",
+        "Mau omwewo, nyimbo yomwe,",
+        "Yesu ndimtama tsiku lonse."
+      ]
+    }
+  ],
+  "revision": 1
+}

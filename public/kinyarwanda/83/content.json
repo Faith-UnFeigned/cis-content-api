@@ -1,0 +1,64 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Mwese Musingiz'Umwami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwese musingiz'Umwami muti:",
+        "Izina ryawe ryubahwe.",
+        "Mwami niw'ugir'ishimwe ryose,",
+        "Izina ryawe ryubahwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwubah'izina, Mwubah'izina!",
+        "Mwubah'izina ry'Umwami!",
+        "Mwubah'izina, Mwubah'izina!",
+        "Mwubah'izina ry'Umwami!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu zina ritumar'ubwoba,",
+        "Mwubah'izina ry'Umwami!",
+        "Ni nk'inanga ku bafit'ibyaha,",
+        "Mwubah'izina ry'Umwami!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwubah'izina, Mwubah'izina!",
+        "Mwubah'izina ry'Umwami!",
+        "Mwubah'izina, Mwubah'izina!",
+        "Mwubah'izina ry'Umwami!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Adukiz'imbaraga y'ibyaha,",
+        "Mwubah'izina ry'Umwami!",
+        "Amaraso y'adukiza rwose.",
+        "Mwubah'izina ry'Umwami!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwubah'izina, Mwubah'izina!",
+        "Mwubah'izina ry'Umwami!",
+        "Mwubah'izina, Mwubah'izina!",
+        "Mwubah'izina ry'Umwami!"
+      ]
+    }
+  ]
+}

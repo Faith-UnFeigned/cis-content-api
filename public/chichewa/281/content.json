@@ -1,0 +1,55 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "Nyenyezi Yabwino",
+  "title_english": "A Beautiful Star",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyenyezi yabwino yowala ndi ulemerero wa m’mwamba",
+        "Kuwala kwace kotsogoza anzeru napeza mwana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yowalayo, yowalayo, Nyenyezi yabwino m’phiri,",
+        "Yowalayo, yowalayo, Cipulumutso ca Mlungu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mau anawadziwitsadi nthawi yafika ya nyenyezi,",
+        "Anaitsata yowalayo  Ndi \"Kristu nthanda ya m’mawa\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yowalayo, yowalayo, Nyenyezi yabwino m’phiri,",
+        "Yowalayo, yowalayo, Cipulumutso ca Mlungu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nafe titsate monga iwo, Muni wa dziko wonenedwa’",
+        "Titsate monga iwo, Muni wa dziko wonenedwa;",
+        "Titsate mpaka tikafike, Ku Mpumula wa kumwamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yowalayo, yowalayo, Nyenyezi yabwino m’phiri,",
+        "Yowalayo, yowalayo, Cipulumutso ca Mlungu."
+      ]
+    }
+  ],
+  "revision": 1
+}

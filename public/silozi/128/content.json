@@ -1,0 +1,40 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Ku Zamaya Ni Mulimu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku zamaya ni Mulimu, kozo ya Mulimu,",
+        "'seli le li kanya mwa nzila, ye yak u Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuta moya ya kenile, lin'usa le li nde,",
+        "Mi ni toile libi ze ne li ku bulaisize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ne ni ikolile nako ye nde ye munati,",
+        "Kono i felile ha isa bonwa fa fasi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Milimu yeo ni lata, ni ha ikaba ifi,",
+        "Ni tuse kuli ni i siye ni ku lapele."
+      ]
+    }
+  ],
+  "revision": 1
+}

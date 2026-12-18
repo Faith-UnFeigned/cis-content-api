@@ -1,0 +1,84 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Musandipfuure Tenzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musandipfuure Tenzi,",
+        "Inzwai ndochema ,",
+        "Apo madaidza vamwe,",
+        "Musandipfuure"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muponesi,",
+        "Inzwai ndochema,",
+        "Apo Madaidza vamwe,",
+        "Musandipfuure"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndipenyi’wo wenyu mutsa,",
+        "Ndinokumbira,",
+        "Ndirikumupfugamira,",
+        "Nekudaira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muponesi,",
+        "Inzwai ndochema,",
+        "Apo Madaidza vamwe,",
+        "Musandipfuure"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinomusimbira Jesu,",
+        "Ndinokutsvaka,",
+        "Rapanyi’wo moyo wangu,",
+        "Kundiponesa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muponesi,",
+        "Inzwai ndochema,",
+        "Apo Madaidza vamwe,",
+        "Musandipfuure"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muritsime rangu Tenzi,",
+        "Zve neupenyu,",
+        "Hakuchina Mubatsiri,",
+        "Asi’mwi Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muponesi,",
+        "Inzwai ndochema,",
+        "Apo Madaidza vamwe,",
+        "Musandipfuure"
+      ]
+    }
+  ],
+  "revision": 1
+}

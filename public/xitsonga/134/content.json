@@ -1,0 +1,50 @@
+{
+  "index": "134",
+  "number": 134,
+  "title": "Tindleleni To Tsakisa",
+  "title_english": "In Joyful High And Holy Ways",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tindleleni To Tsakisa, Moya Wanga Wu Ta Khensa;",
+        "I Mani Loyi A Yimbelelaka, Rirhandzu Ra Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rirhandzu Ro Hlamarisa, Ro Rirhandzu Ra Yesu; Rirhandzu Ro Hlamarisa, Ro Rirhandzu Ra Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ra Tsakisa Nanhlikani, I Ku Rhula Navusiku;",
+        "Ra Tshungula Hambi Wona Mavabyi, Rirhandzu Ra Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rirhandzu Ro Hlamarisa, Ro Rirhandzu Ra Yesu; Rirhandzu Ro Hlamarisa, Ro Rirhandzu Ra Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I Tshemba Ra Ndzivalelo, Ra Ndzi Pfuxa Loko Ndzi Wa;",
+        "Evuton’wini Na Kona Ku Feni, Rirhandzu Ra Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rirhandzu Ro Hlamarisa, Ro Rirhandzu Ra Yesu; Rirhandzu Ro Hlamarisa, Ro Rirhandzu Ra Yesu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Emišang Phalafala",
+  "title_english": "Lift Up The Trumpet",
+  "hymnal_references": "CH 541",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Letšang phalafala ka legoa",
+        "Jeso o e tla gape",
+        "Bohle ka thabo ba ikopelele",
+        "Jeso o e tla gape"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O e tla gape",
+        "O e tla gape",
+        "Jeso o e tla gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Goelelang dikoting",
+        "Le mebotong Jeso o e tla gape",
+        "Go tla ka kganya kwan 'e hlabilweng",
+        "Jeso o e tla gape"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O e tla gape",
+        "O e tla gape",
+        "Jeso o e tla gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dirang lešata lena mawatle",
+        "Jeso o e tla gape",
+        "Goelelang le šabašabeng",
+        "Jeso o e tla gape"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O e tla gape",
+        "O e tla gape",
+        "Jeso o e tla gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Di a re botšadi tiragalo",
+        "Jeso o etla gape",
+        "Le moya wo o tutlang ka kudu",
+        "Jeso o e tla gape"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O e tla gape",
+        "O e tla gape",
+        "Jeso o e tla gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ditshaba tšohle digalefile",
+        "Jeso o e tla gape",
+        "Tsebo, Bohlale digotše kudu",
+        "Jeso o e tla gape"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O e tla gape",
+        "O e tla gape",
+        "Jeso o e tla gape"
+      ]
+    }
+  ]
+}

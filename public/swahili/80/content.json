@@ -1,0 +1,40 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Tupe Moto wa Uhai",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tupe moto wa uhai, uliowaka zamani,",
+        "Uliowaongoza juu, wazee watakatifu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wapi roho iliyokaa, moyoni mwa Ibrahimu?",
+        "Kadhalika ndugu Paulo, aliwezeshwa na moto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwani neema haina, nguvu siku hizi sawa,",
+        "Kama wakati wa Musa, Ayubu na wa Eliya?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zamani za kale Bwana, kumbuka na kwa rehema,",
+        "Zihuishe roho zetu, kwa Roho Mtakatifu."
+      ]
+    }
+  ],
+  "revision": 1
+}

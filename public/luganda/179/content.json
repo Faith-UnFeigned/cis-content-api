@@ -1,0 +1,65 @@
+{
+  "title": "Nga Tumaze Omulimu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nga tumaz(e) omulimu gwaffe,",
+        "ebibala biritwalwa",
+        "Mu ssanyu okubituusa",
+        "Mu kibuga ekiggya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "(E)ssanyu eringi bulijjo",
+        "nga tujaguliza w’ali;",
+        "Olunaku lujja mangu",
+        "Tuku’nganire w’ali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gye tuliyimbira n’essanyu",
+        "Nga tumwebaza nnyo nnyini,",
+        "Nga tumusuuta Mukama,",
+        "Mu kibuga ekiggya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "(E)ssanyu eringi bulijjo",
+        "nga tujaguliza w’ali;",
+        "Olunaku lujja mangu",
+        "Tuku’nganire w’ali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tuliba n’essanyu lingi Nnyo",
+        "Mu nju ezakolwa zaabu",
+        "Mukama z’atukolera",
+        "Mu kibuga ekiggya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "(E)ssanyu eringi bulijjo",
+        "nga tujaguliza w’ali;",
+        "Olunaku lujja mangu",
+        "Tuku’nganire w’ali."
+      ]
+    }
+  ],
+  "revision": 1,
+  "number": 179,
+  "index": "179"
+}

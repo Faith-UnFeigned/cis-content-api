@@ -1,0 +1,38 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Lentsoe La Jesu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "K’utloa ntsoe la Jesu le re \\\"Tlo phomole ho ’na;",
+        "Robala ha u khathetse Moo sefubeng sa ka.\\\"",
+        "Ke tla le ho ’Moloki, Ke khathetse haholo,",
+        "Ka fumana phomolo teng, Eena A nthabisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke utloile Jesu A re, \\\"Ke u nea feela",
+        "Uena ea nyoretsoeng mesi: ’Me o phele,\\\"",
+        "Ka tla ho Jesu Ka noa metsi a phelisang;",
+        "Ka nyorolloa, ka nchafala, Joale ke phelile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke utloile Jesu A re,  ke seli la fats’e;",
+        "Sheba ho ’na O chabeloe, Tsatsi la phatsimo.",
+        "Ka talima Jesu, Eena le letsatsi la ka;",
+        "Ke tla tsamaea seling lee ke qete leeto."
+      ]
+    }
+  ],
+  "revision": 1
+}

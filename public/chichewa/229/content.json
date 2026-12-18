@@ -1,0 +1,59 @@
+{
+  "index": "229",
+  "number": 229,
+  "title": "Wa Yesuyo Ndani?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wa Yesuyo ndani? Ngoona;",
+        "Mbali ndi ziwiri; Usankhe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sankha, sankha (Wa Yesuyo ndani? Wa Yesuyo ndani?)",
+        "Yabwino, yoipa? Usankhe",
+        "Sankha, sankha,",
+        "Yabwino, yoipa? Usankhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ambiri asankha Yoipa;",
+        "Yosalimba ndi ya mabodza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sankha, sankha (Wa Yesuyo ndani? Wa Yesuyo ndani?)",
+        "Yabwino, yoipa? Usankhe",
+        "Sankha, sankha,",
+        "Yabwino, yoipa? Usankhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gwirizana naye Ambuye,",
+        "Ndiyo mbali yokha yolimba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sankha, sankha (Wa Yesuyo ndani? Wa Yesuyo ndani?)",
+        "Yabwino, yoipa? Usankhe",
+        "Sankha, sankha,",
+        "Yabwino, yoipa? Usankhe."
+      ]
+    }
+  ],
+  "revision": 1
+}

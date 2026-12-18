@@ -1,0 +1,80 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Gcinelwe uJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, ngi gcinelw’ uJesu!,",
+        "Ng’phase ngamandl’ Akhe",
+        "Akukho bubi bezwe",
+        "Nxa ng’landel’ uJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ‘ngi gcinelw’ uJesu!, Nkosi ngi yaguqa",
+        "A ng’fisi, lutho! lutho! lutho!",
+        "Wen, u yiko Konke"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O, ngi gcinelw’ uJesu!,",
+        "Ng’enze akushoyo",
+        "YeNkosi inhliziyo",
+        "I thabe kakhulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ‘ngi gcinelw’ uJesu!, Nkosi ngi yaguqa",
+        "A ng’fisi, lutho! lutho! lutho!",
+        "Wen, u yiko Konke"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O, ngi gcinelw’ uJesu!,",
+        "Ngomoya ng’thobeke",
+        "Ngehlukane nelizwe",
+        "Ngi mnene ngobuntu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ‘ngi gcinelw’ uJesu!, Nkosi ngi yaguqa",
+        "A ng’fisi, lutho! lutho! lutho!",
+        "Wen, u yiko Konke"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O, ngi gcinelw’ uJesu!,",
+        "Ngi ngowAkh’ impela",
+        "Ngi be ngowAkhe njalo",
+        "Yen’ uJesu wethu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ‘ngi gcinelw’ uJesu!, Nkosi ngi yaguqa",
+        "A ng’fisi, lutho! lutho! lutho!",
+        "Wen, u yiko Konke"
+      ]
+    }
+  ],
+  "revision": 1
+}

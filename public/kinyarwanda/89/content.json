@@ -1,0 +1,49 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Gihe Cyiza Cyo Gusenga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gihe cyiza cyo gusenga,",
+        "Kintarura mu mpagarara;",
+        "Ngo nigir'aho Dat'ari,",
+        "Muganyir'ibyo nkennye byose.",
+        "Mu bihe by'umubabaro,",
+        "Nabony'ibimpumuriza.",
+        "Ntsind'ubukana bw'Umwanzi ,",
+        "Mu bihe byiza byo gusenga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gihe cyiza cyo gusenga,",
+        "Jy'unsohorez'amasengesho,",
+        "K'Uwiteka ntahemuka ,",
+        "Aratwiteze ngw aduhire,",
+        "Ndamwihereje rwos'ubu,",
+        "Y 'uk'ubwe yampamagaye,",
+        "Niringiy'imbabazi ze,",
+        "Nogez'ibihe byo gusenga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gihe cyiza cyo gusaba,",
+        "Urajy'uhor'umpumuriza,",
+        "Ugez'aho nger'iwacu,",
+        "Nzataha nzamuwe mu bicu,",
+        "Mpembw'ibihembo by'abera,",
+        "Nibyo bizaramb'iteka.",
+        "Ubwo nibwo nzasezera",
+        "ku bihe byiza byo gusenga."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "index": "249",
+  "number": 249,
+  "title": "Tindigeti Obonda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tindigeti Obonda",
+        "gose obonene,",
+        "Tatiga mb' omochenu",
+        "ing'ike igoro;",
+        "'Getabu ki'obogima",
+        "kerikire buya,",
+        "Erieta riane rende,",
+        "Naki ndirikire'?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Rieta riane gose,",
+        "ndirikir'aroro?",
+        "'S'egetabu Igoro,",
+        "naki ndirikire?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Bibe biane nebinge",
+        "buna omokenye,",
+        "'K'amanying' Omotoria",
+        "nar' ang'isanire,",
+        "Kwabekire eira",
+        "\"mbib' ebibariri,",
+        "Nabirabe kegima,",
+        "kegima naende\"."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Rieta riane gose,",
+        "ndirikir'aroro?",
+        "'S'egetabu Igoro,",
+        "naki ndirikire?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ror'omochie omuya,",
+        "chinyomba chinene,",
+        "'Bamenyi babegete",
+        "chianga chindabu;",
+        "As'obobe botache",
+        "gosaria amaya,",
+        "Erieta riane rende,",
+        "Naki ndirikire?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Rieta riane gose,",
+        "ndirikir'aroro?",
+        "'S'egetabu Igoro,",
+        "naki ndirikire?"
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,104 @@
+{
+  "index": "238",
+  "number": 238,
+  "title": "Na Ke Bomang?",
+  "title_english": "Who, Who Are These?",
+  "hymnal_references": "CS 890",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na ke bomang mošol'a maphotho",
+        "Ba feta mellwane'a mabitla",
+        "Ba re, Jeso boloka?",
+        "Ba hlapile mo mading"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba sena menyakong ya Jerusalema",
+        "Ba hlapile mo mading a kwana",
+        "Ba tsena menyakong ya Jerusalema",
+        "Ba hlapile mo mading"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na ke bona bao bosweng bja bona",
+        "Ba hlalefile ba kgetha Jeso",
+        "Ba šupa kgaugelo",
+        "Ba hlapile mo mading"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba sena menyakong ya Jerusalema",
+        "Ba hlapile mo mading a kwana",
+        "Ba tsena menyakong ya Jerusalema",
+        "Ba hlapile mo mading"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ba ke bao e riling mahlomoleng",
+        "Ba hwetša khutšo go Jeso Kreste",
+        "Ba tletše kgalalelo",
+        "Ba hlapile mo mading"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba sena menyakong ya Jerusalema",
+        "Ba hlapile mo mading a kwana",
+        "Ba tsena menyakong ya Jerusalema",
+        "Ba hlapile mo mading"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na ke bona bao ka gare ga ntwa",
+        "Ba ema gona moo go fišago",
+        "Khutšo yeo e hlwekileng",
+        "Ba hlapile mo mading"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba sena menyakong ya Jerusalema",
+        "Ba hlapile mo mading a kwana",
+        "Ba tsena menyakong ya Jerusalema",
+        "Ba hlapile mo mading"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ba bolokilwe ka bosafeleng",
+        "Sebeng, lehung le mahlomoleng",
+        "Jeso o re tlang keno",
+        "Le hlapišwe ka madi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba sena menyakong ya Jerusalema",
+        "Ba hlapile mo mading a kwana",
+        "Ba tsena menyakong ya Jerusalema",
+        "Ba hlapile mo mading"
+      ]
+    }
+  ]
+}

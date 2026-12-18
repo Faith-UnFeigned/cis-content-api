@@ -1,0 +1,50 @@
+{
+  "index": "360",
+  "number": 360,
+  "title": "Ah! qu'il est beau de voir",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ah! qu'il est beau de voir des frères",
+        "D'un même amour unis entre eux !",
+        "Esprit de Dieu, tu les éclaires,",
+        "Tu les embrases de tes feux.",
+        "Leurs chants pieux et leurs prières",
+        "Comme un encens montent aux cieux.",
+        "Leurs chants pieux et leurs prières",
+        "Comme un encens montent aux cieux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ô Rédempteur, en ta présence,",
+        "Dans ta sainte communion,",
+        "Ils savourent la jouissance",
+        "D'une céleste affection.",
+        "Aussi leurs cœurs en assurance",
+        "T'offrent leur adoration.",
+        "Aussi leurs cœurs en assurance",
+        "T'offrent leur adoration."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Répands sur nous, Dieu charitable !",
+        "Ton Esprit de grâce et de paix.",
+        "Accueillis à la même table",
+        "Et goûtant les mêmes bienfaits,",
+        "Qu'un amour saint et véritable",
+        "Nous unisse en toi pour jamais.",
+        "Qu'un amour saint et véritable",
+        "Nous unisse en toi pour jamais."
+      ]
+    }
+  ],
+  "revision": 1
+}

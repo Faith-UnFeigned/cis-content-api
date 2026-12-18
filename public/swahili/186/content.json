@@ -1,0 +1,53 @@
+{
+  "index": "186",
+  "number": 186,
+  "title": "Tuonanapo na Rafiki",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tuonanapo na rafiki sote twafurahi,",
+        "Ila tumepaswa mwishowe kuagana tena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hatutaagana tena nyumbani mbinguni,",
+        "Kwenye nchi tamu juu, hatutaagana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twatumaini kwa furaha tutaonana juu,",
+        "Na rafiki tulioaga tuishapo shinda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hatutaagana tena nyumbani mbinguni,",
+        "Kwenye nchi tamu juu, hatutaagana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kule hatutatamka kamwe neno la kuaga,",
+        "Tutaimba daima tena nyimbo za furaha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hatutaagana tena nyumbani mbinguni,",
+        "Kwenye nchi tamu juu, hatutaagana."
+      ]
+    }
+  ],
+  "revision": 1
+}

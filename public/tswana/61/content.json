@@ -1,0 +1,80 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Bogolo Ka Jeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bogolo Ka Jeso K’itse,",
+        "Bogolo ke bontshe tshwaro;",
+        "Ke bone poloko ya Gwe,",
+        "Lorato lwa O ntshwetseng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo ka Jeso, Bogolo ka Jeso,",
+        "Ke bone poloko ya ’Gwe;",
+        "Lorato lwa Yo O ntshwetseng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bogolo Jeso K’ithute,",
+        "Ke itse go rata ga ’Gwe;",
+        "Ke rutwe ke mo’a Modimo,",
+        "O mpontshe dilo tsa Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo ka Jeso, Bogolo ka Jeso,",
+        "Ke bone poloko ya ’Gwe;",
+        "Lorato lwa Yo O ntshwetseng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bogolo Fokong Ja Jeso,",
+        "Ke bue le Morena wa me,",
+        "Ke utlwe lentswe ja Gagwe,",
+        "Le nna’a polelo tsa nnete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo ka Jeso, Bogolo ka Jeso,",
+        "Ke bone poloko ya ’Gwe;",
+        "Lorato lwa Yo O ntshwetseng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ka Setulo Sa Bogosi,",
+        "Khumo kgalalelong ya ’gwe;",
+        "Bogolo ka ’gosi jwa ’Gwe,",
+        "Le ka go tla ga Morena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo ka Jeso, Bogolo ka Jeso,",
+        "Ke bone poloko ya ’Gwe;",
+        "Lorato lwa Yo O ntshwetseng."
+      ]
+    }
+  ],
+  "revision": 1
+}

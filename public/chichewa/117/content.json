@@ -1,0 +1,69 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "Ndinamva Mauwo",
+  "title_english": "I Am Coming, Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinamva mauwo, Andiitana ’ne;",
+        "Ndisambe m’mwazi wanuwo, Wodzera mtandamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndili kudzatu; Ndidza kwanuko!",
+        "Munditsuke mtimamo, Ndi mwazi wanuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndilibe mphamvuzo, Mundilimbitsa ’ne;",
+        "Mundiyeretsa konseko, Ndiyerayera mbu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndili kudzatu; Ndidza kwanuko!",
+        "Munditsuke mtimamo, Ndi mwazi wanuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Atero ndaniyo? Ndi Yesu wabwino,",
+        "Apatsa mvanu mtendere; Ndi mphamvu mtimamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndili kudzatu; Ndidza kwanuko!",
+        "Munditsuke mtimamo, Ndi mwazi wanuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nditama mwaziwo! Nditama nsisizo,",
+        "Nditama Yesu Mbuyeyo, Chiyero chathucho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndili kudzatu; Ndidza kwanuko!",
+        "Munditsuke mtimamo, Ndi mwazi wanuwo."
+      ]
+    }
+  ],
+  "revision": 1
+}

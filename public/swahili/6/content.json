@@ -1,0 +1,32 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Kumekucha kwa Uzuri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kumekucha kwa uzuri, nafumbua macho,",
+        "Baba amenihifadhi, ni wake mtoto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bwana niwe leo kutwa, ulinzini mwako,",
+        "Nisamehe dhambi, niwe mikononi mwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Roho wako anikae, moyoni daima,",
+        "Anitakase nione, uso wako mwema."
+      ]
+    }
+  ],
+  "revision": 1
+}

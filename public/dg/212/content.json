@@ -1,0 +1,36 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Seigneur, sois au milieu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Seigneur, sois au milieu de nous,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Seigneur, sois au milieu de nous,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Seigneur, sois au milieu de nous,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Seigneur, sois au milieu de nous."
+      ]
+    }
+  ],
+  "revision": 1
+}

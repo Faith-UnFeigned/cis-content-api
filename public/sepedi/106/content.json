@@ -1,0 +1,66 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Re Tlo Aga Leswikeng",
+  "title_english": "Build On The Rock",
+  "hymnal_references": "AH 213 CH 579",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re tlo a ga go Jeso",
+        "Leswikeng le le sa felego",
+        "Bjale mohlang difefo",
+        "di tšutla, Re tlo ema bang"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re aga leswikeng",
+        "'Swika la nnete",
+        "Re tho aga leswikeng ruri",
+        "E lego Kreste Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba bngwe ba aga lešabašabeng",
+        "La mahumo a lefase",
+        "Ba bangwe maphothong a sebe",
+        "A letlotlo la mabose"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re aga leswikeng",
+        "'Swika la nnete",
+        "Re tho aga leswikeng ruri",
+        "E lego Kreste Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A le keng le ageng leswikeng",
+        "Motheong o tiilego",
+        "Tshepo ya polokego ya rena",
+        "Ke eo e tiilego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re aga leswikeng",
+        "'Swika la nnete",
+        "Re tho aga leswikeng ruri",
+        "E lego Kreste Jeso"
+      ]
+    }
+  ]
+}

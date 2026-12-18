@@ -1,0 +1,65 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Kwa Neku La Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ki man' ya kwa neku la Jesu?",
+        "Ki 'nzila ze peli, u 'nzi kai?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S & A Keta cwale, u kete buhata nji niti?",
+        "Keta cwale, ki kwa neku lifi ko yemi?",
+        "T & B Ki mani ya yemi kwa neku la Jesu?",
+        "U keta buhata nji niti?",
+        "Ki mani ya yemi kwa neku la Jesu?",
+        "Ki kwa neku lifi ko yemi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bun'ata bu 'nzi kwa nzohoto,",
+        "Kono ha si neku la niti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S & A Keta cwale, u kete buhata nji niti?",
+        "Keta cwale, ki kwa neku lifi ko yemi?",
+        "T & B Ki mani ya yemi kwa neku la Jesu?",
+        "U keta buhata nji niti?",
+        "Ki mani ya yemi kwa neku la Jesu?",
+        "Ki kwa neku lifi ko yemi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A mu te kwa neku la Jesu;",
+        "Ki lona neku la bupilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S & A Keta cwale, u kete buhata nji niti?",
+        "Keta cwale, ki kwa neku lifi ko yemi?",
+        "T & B Ki mani ya yemi kwa neku la Jesu?",
+        "U keta buhata nji niti?",
+        "Ki mani ya yemi kwa neku la Jesu?",
+        "Ki kwa neku lifi ko yemi?"
+      ]
+    }
+  ],
+  "revision": 1
+}

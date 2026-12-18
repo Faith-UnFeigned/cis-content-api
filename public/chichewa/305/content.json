@@ -1,0 +1,57 @@
+{
+  "index": "305",
+  "number": 305,
+  "title": "Dzuwa Lapita",
+  "title_english": "The Sun Has Set",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzuwa lapita, Dzuwa lapita,",
+        "Mlungu mutigonetswe phe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mdima wafika, mdima wafika,",
+        "Mutisunge tonse bwino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tibvomereze, tibvomereze,",
+        "Zakucimwa zathu zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mkhululukire, mkhululukire,",
+        "Zoipazi zathu zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Lero tigone lero tigone",
+        "Tigonemo mu mtendere"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ndife ananu, Ndife ananu,",
+        "\"Tate Mlungu wotikonda."
+      ]
+    }
+  ],
+  "revision": 1
+}

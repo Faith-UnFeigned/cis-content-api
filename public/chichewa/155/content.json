@@ -1,0 +1,66 @@
+{
+  "index": "155",
+  "number": 155,
+  "title": "Kapenatu Si Ku Phiriko",
+  "title_english": "I Will Go Where You Want Me To Go",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kapenatu si ku phiriko, Kapena ku nyanjako,",
+        "Kapena ku nkhondo komwetu, Mufuna ndipite ’ne;",
+        "Komatu akandituma ’ne Ku dziko la ’lendowo,",
+        "Ndilola mwa mphamvu ya Mbuyeyo, Ndzapita mufunako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzapita kumene mufunako,",
+        "M’phiri, m’dambo, ndi m’nyanjamo;",
+        "Ndzanena zimene mufunazo,",
+        "Ndzatsata Mpulumutsiyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Alipo mau Ambuyeyo, Afuna ndinenedi;",
+        "Kapena kuli wochimwayo Wosowa thandizoli;",
+        "Ambuye, mkanditsogoza’ne, Ingavute njirayo,",
+        "Ndzauza uthenga wabwinowo, Ndzanena mufunazo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzapita kumene mufunako,",
+        "M’phiri, m’dambo, ndi m’nyanjamo;",
+        "Ndzanena zimene mufunazo,",
+        "Ndzatsata Mpulumutsiyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Alipo malo a inenso Ku munda wa Mbuyeyo,",
+        "Ndzagwira ntchito yotutayo Ya Yesu wopachikwa.",
+        "Pokhulupilira mwanumo, Podziwa mndikonda ’ne,",
+        "Ndzachita kufunatu kwanuko, Ndzakhala mufunazo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzapita kumene mufunako,",
+        "M’phiri, m’dambo, ndi m’nyanjamo;",
+        "Ndzanena zimene mufunazo,",
+        "Ndzatsata Mpulumutsiyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

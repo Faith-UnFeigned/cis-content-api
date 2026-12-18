@@ -1,0 +1,32 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Bona Mulisana Wa Isilaele Ya Bunolo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulis'a Isilaele u yemi a biza,",
+        "Mi u biza lingunyana, kuli a li lwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu ba lisele ba tahe, mu sib a hanisi,",
+        "Kakuli Mulena U tezi ku ba pulusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulena lu ba tisize, ka buitumelo,",
+        "Ka tabo luna lu ba Hao, ni bana ba luna."
+      ]
+    }
+  ],
+  "revision": 1
+}

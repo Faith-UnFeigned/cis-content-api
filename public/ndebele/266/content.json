@@ -1,0 +1,65 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Ngokulandela Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngokulandela Jesu",
+        "Ngizwa usangibiza",
+        "Ngokwethemba ngiyeza",
+        "Ngiy’ ekhaya ‘khulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngokulandela",
+        "Ngokulandela",
+        "Ngokulandela",
+        "Noba ungisaphi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Amehlo angaduka",
+        "Nenyawo zishelele",
+        "Ngingahle ngikhathale",
+        "Wena unamandla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngokulandela",
+        "Ngokulandela",
+        "Ngokulandela",
+        "Noba ungisaphi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usizi luyisitha",
+        "Izono zivimbile",
+        "Is’bindi siqinile",
+        "Ngilandela Wena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngokulandela",
+        "Ngokulandela",
+        "Ngokulandela",
+        "Noba ungisaphi"
+      ]
+    }
+  ],
+  "revision": 1
+}

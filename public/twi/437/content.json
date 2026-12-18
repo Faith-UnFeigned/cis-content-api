@@ -1,0 +1,65 @@
+{
+  "index": "437",
+  "number": 437,
+  "title": "Me S'ro Fie Hy'rɛn Na Ͻyɛ Fɛ",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Me s'ro fie hy'rɛn na ɛyɛ fɛ,",
+        "Yaw ne owu ntumi nkɔ hɔ;",
+        "N'abantenten hy'rɛn sen owia,",
+        "Saa s'ro fie no bɛyɛ me de."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Merekɔ fie, Merekɔ fie,",
+        "Merekɔ fie, Merenwu bio;",
+        "Merenwu bio, Merenwu bio,",
+        "Mereko fie, Merenwu bio."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M'Agya fič a wɔasi no s'ro,",
+        "Wɔ ewim aky'riky'ri nohoa;",
+        "Mede me ho fi sase so a,",
+        "Saa s'ro fie no bɛyɛ me de."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Merekɔ fie, Merekɔ fie,",
+        "Merekɔ fie, Merenwu bio;",
+        "Merenwu bio, Merenwu bio,",
+        "Mereko fie, Merenwu bio."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ma binom nhwehwɛ fie fam ha,",
+        "Nea egya hyew, na nsu sɛe no;",
+        "Mede no som bo sen 'yinom,",
+        "S'ro fie a ɛbɛn 'hengua no."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Merekɔ fie, Merekɔ fie,",
+        "Merekɔ fie, Merenwu bio;",
+        "Merenwu bio, Merenwu bio,",
+        "Mereko fie, Merenwu bio."
+      ]
+    }
+  ],
+  "revision": 1
+}

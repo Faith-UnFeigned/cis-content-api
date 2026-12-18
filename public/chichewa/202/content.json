@@ -1,0 +1,36 @@
+{
+  "index": "202",
+  "number": 202,
+  "title": "Yesu Tsogolereni",
+  "title_english": "Pilot Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu tsogolereni, Pa ulendo woopsya;",
+        "Zobvuta zosatheka; ziri m’tsogolo mwanga,",
+        "Inu zonse mudziwa, Yesu tsogolereni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Monga mai acita Naye mwana polira",
+        "Muletse zobvutazo; Nditonthozedwe ine,",
+        "Ndinu Mfumu ya luntha; Yesu tsogolereni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakutha pa dzikoli, Zoopsa zidzakula;",
+        "Pokhapokha pa Inu, Ndidzapeza Mpumulo,",
+        "Ndidzamva mau aja ’Msaope nditsogoza.’"
+      ]
+    }
+  ],
+  "revision": 1
+}

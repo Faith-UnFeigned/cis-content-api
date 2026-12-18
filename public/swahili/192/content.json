@@ -1,0 +1,44 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "Mwamba Wenye Imara",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwamba wenye imara, kwako nitajificha,",
+        "Maji hayo na damu, yaliyotoka humu,",
+        "Hunisafi na dhambi, hunifanya mshindi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwa kazi zote pia, sitimizi sheria.",
+        "Nijapofanya bidii, nikilia na kudhii,",
+        "Hayaishi makosa, ndiwe wa kuokoa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sina cha mkononi, naja msalabani,",
+        "Nili tupu nivike, ni mnyonge nishike,",
+        "Nili mchafu naja, nioshe nisijafa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nikungojapo chini, na kwenda kaburini,",
+        "Nipaapo mbinguni, na kukwona enzini,",
+        "Roho yangu na iwe, rahani mwako wewe."
+      ]
+    }
+  ],
+  "revision": 1
+}

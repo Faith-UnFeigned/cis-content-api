@@ -1,0 +1,84 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "D’un coeur joyeux",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "D’un coeur joyeux, chantez!",
+        "Un fils nous est donné :",
+        "Il est l’Admirable,",
+        "Né dans la pauvreté,",
+        "Trésor incomparable,",
+        "Salut immérité!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloire au Dieu très-haut!",
+        "Gloire au Dieu très-haut!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bergers soyez heureux,",
+        "Devant le fils de Dieu!",
+        "Il vient sur la terre :",
+        "Il veut nous délivrer.",
+        "Devant ce grand mystère,",
+        "Venez pour adorer!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloire au Dieu très-haut!",
+        "Gloire au Dieu très-haut!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ô mages d’Orient,",
+        "Guidés divinement",
+        "Sous l’étoile ardente,",
+        "Voyez l’enfant qui dort!",
+        "Il comble votre attente :",
+        "Offrez-lui vos trésors!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloire au Dieu très-haut!",
+        "Gloire au Dieu très-haut!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lumière et vérité.",
+        "Vivante charité,",
+        "Clair soleil du monde,",
+        "Jésus, soit exalté!",
+        "Par toi la grâce abonde",
+        "Sur notre humanité."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloire au Dieu très-haut!",
+        "Gloire au Dieu très-haut!"
+      ]
+    }
+  ],
+  "revision": 1
+}

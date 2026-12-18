@@ -1,0 +1,69 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Yesu Lubuto Lwa Calo",
+  "title_english": "Jesus The Light Of The World",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bangeli baleimba, Yesu, Lubuto lwesu,",
+        "Lulumbi kuli Yesu, E lubuto lwa calo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twakulaenda, mulubuto. seni uko luse lulebeka:",
+        "Lubeka kasuba nobushiku, Yesu lubuto lwesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Angeni mwemitundu, Yesu lubuto lwesu,",
+        "Imbeni naba ngeli, E lubuto lwa calo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twakulaenda, mulubuto. seni uko luse lulebeka:",
+        "Lubeka kasuba nobushiku, Yesu lubuto lwesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kristu tumucindike, Elubuto lwa calo,",
+        "Ni-Mfumwi yape-nape, E lubuto lwacalo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twakulaenda, mulubuto. seni uko luse lulebeka:",
+        "Lubeka kasuba nobushiku, Yesu lubuto lwesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A-cindikwe Mwanangwa, E lubuto Iwa calo,",
+        "E-bulu-ngami bwesu, E lubuto Iwa calo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twakulaenda, mulubuto. seni uko luse lulebeka:",
+        "Lubeka kasuba nobushiku, Yesu lubuto lwesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

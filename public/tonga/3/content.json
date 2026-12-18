@@ -1,0 +1,69 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Busyu A Busyu",
+  "title_english": "Face To Face",
+  "hymnal_references": "CS 861 AH 319 CH 545 SDAH 206",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Busyu abusyu a Klistu Kukabe buti hena?",
+        "Ndakumubona Kujulu, Uyo wakandifwinda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Busyu abusyu aboobo Nituya ku bonana,",
+        "Mubulemu bwakwe boonse ndilyona nka mubone!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lino ndabona kasyonto Cisizi sizi sizi",
+        "Pesi buzuba bwa colwe Jesu Klistu wa mfwida"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Busyu abusyu aboobo Nituya ku bonana,",
+        "Mubulemu bwakwe boonse ndilyona nka mubone!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ci ya kundikomanisya Mapenzi a kumana",
+        "Nzila zyoonse zya kubota Musinze wa kumana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Busyu abusyu aboobo Nituya ku bonana,",
+        "Mubulemu bwakwe boonse ndilyona nka mubone!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Busyu a busyu tu swane Ndika mubone Jesu",
+        "Waka tunununa iswe Aluyando lupati"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Busyu abusyu aboobo Nituya ku bonana,",
+        "Mubulemu bwakwe boonse ndilyona nka mubone!"
+      ]
+    }
+  ]
+}

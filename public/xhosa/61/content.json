@@ -1,0 +1,68 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Qokela Ngo-Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngakumbi, ngo-Yesu iNkos’, Ndize ndifundis’ abanye.",
+        "Ndibon’ usindiso lwaKhe, Nothando londifeleyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngakumbi ngo-Yesu, KwaKhona ngo-Yesu;",
+        "Ngakumbi ngosindiso kum, Ngothando londifeleyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xela kwaKhona ngo-Yesu, Xela nangengqondo yaKhe;",
+        "Moya ka-Thixo ndiphe-ke, Ukwazi ngay’ u-Kristu wam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngakumbi ngo-Yesu, KwaKhona ngo-Yesu;",
+        "Ngakumbi ngosindiso kum, Ngothando londifeleyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Funda kwaKhona ngo-Yesu, Sondela ngokuthandaza;",
+        "Mamela ilizwi laKhe, Yazisa abanye ngaYe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngakumbi ngo-Yesu, KwaKhona ngo-Yesu;",
+        "Ngakumbi ngosindiso kum, Ngothando londifeleyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngakumbi ngo-Yes’ i-Nkosi, Ngesihlalo sobukhosi;",
+        "Lungqine udaba olo, Ngokubuya kwabangcwele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngakumbi ngo-Yesu, KwaKhona ngo-Yesu;",
+        "Ngakumbi ngosindiso kum, Ngothando londifeleyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

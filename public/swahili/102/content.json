@@ -1,0 +1,48 @@
+{
+  "index": "102",
+  "number": 102,
+  "title": "Mlangoni Pa Moyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mlangoni pa moyo, mgeni! (amesimama)",
+        "Amesimama pale, mgeni! (amesimama)",
+        "Umkaribishe sasa, umkaribishe mwana,",
+        "Wa Baba wa upendo, mgeni!(umkaribishe)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moyo wako kwa Bwana, fungua. (fungulieni)",
+        "Asikuache mbali, fungua. (fungulieni)",
+        "Umkubali Rafiki, roho atafariji,",
+        "Naye atakutunza, fungua. (fungulieni)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usikie sauti, ya Bwana. (uisikie)",
+        "Uyachague mambo, ya Bwana. (mambo ya Bwana)",
+        "Ufungue mlango, usimwambie bado:",
+        "Jina lake tumai, yu Bwana. (jina la Bwana)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na ufungue moyo, kwa Bwana (fungulieni)",
+        "Utapewa msaada, wa Bwana (msaada wetu)",
+        "Uzuri utavikwa dhambi ataondoa,",
+        "Ukifungua moyo. kwa Bwana (fungulieni)"
+      ]
+    }
+  ],
+  "revision": 1
+}

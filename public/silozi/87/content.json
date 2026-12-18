@@ -1,0 +1,38 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Ka Hora Ya Muliko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hora ya muliko, Jesu ni tuse,",
+        "Ni si ku latuli, na zwa ku Wena,",
+        "Ha u bona ni wa, U to ni zusa,",
+        "Mi ki tato ya Hao, ni sike na wa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni si hapiwi ki ze hanisizwe,",
+        "Ni si ka komiwa kale ki bubi,",
+        "Ni hupulise za kwa Gesemane,",
+        "Kapa Gologota ni sifapano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni ha ni ka fiwa manyando, lifu,",
+        "Kapa bufuzana, mwa nzila ya ka,",
+        "Ni tuse ku bona lizoho la Hao,",
+        "U shimbe milwalo yaka kamita."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Ninyonete Murata Wa Goro (NZK 61)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩnyonete mũraata, Na nĩ wa goro ma,",
+        "Na nĩanyendeete ma, Wendo mũingĩ, ĩtĩkia ũguo:",
+        "Gũtigithũkanio nake, Aca, ũguo ndingĩenda,",
+        "Nĩtũikaraga nake: Jesũ na niĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na rĩmwe nĩnyonaga Niĩ itarĩ hinya,",
+        "Na niĩ ngakĩmwĩhokaga, Ngĩenda ũteithio wake:",
+        "Nĩandoongoragia njĩra-inĩ handũ he na ũtheri,",
+        "Nĩtũceeraga nake, Jesũ na niĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na rĩmwe nĩnogaga, na gĩkeno gĩakwa,",
+        "Ngamwĩra mathĩĩna makwa, O na ikeno ciakwa,",
+        "Nake anjĩraga njĩkage, O maũndũ mega,",
+        "Na nĩtwaragia nake. Jesũ na niĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na nĩoĩ nĩnyeendaga, kũguucĩrĩria andũ,",
+        "Kwoguo we nĩandwaraga, Tũkahuunjie ũhoro,",
+        "Ngahuunjie wendani wake, Nĩaatũkuĩrĩire;",
+        "Na tũhuunjagia nake: Jesũ na niĩ."
+      ]
+    }
+  ],
+  "revision": 1
+}

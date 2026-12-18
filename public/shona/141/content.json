@@ -1,0 +1,65 @@
+{
+  "index": "141",
+  "number": 141,
+  "title": "Ndiri Wenyu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinoda kuwawenyu",
+        "Tenzi ndidzidzisenyizve",
+        "Ndoita rudo rwenyu",
+        "Tenzi Ndibatsirenyi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiriwe…nyu Tenzi,",
+        "Ngeidi ndiri wenyu",
+        "Ndinotsi…dza Tenzi,",
+        "Tenzi ndiri wenyu’di"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chinyi rufaro neupfumi",
+        "Imwi musipozve",
+        "Ndinosiya zvese zvepasi",
+        "Ndiwane zvenyu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiriwe…nyu Tenzi,",
+        "Ngeidi ndiri wenyu",
+        "Ndinotsi…dza Tenzi,",
+        "Tenzi ndiri wenyu’di"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndosiya rufaro rwenyika",
+        "Uyanyi kuneni",
+        "Ndinozoperera kunemwi",
+        "Mundinyaradze"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiriwe…nyu Tenzi,",
+        "Ngeidi ndiri wenyu",
+        "Ndinotsi…dza Tenzi,",
+        "Tenzi ndiri wenyu’di"
+      ]
+    }
+  ],
+  "revision": 1
+}

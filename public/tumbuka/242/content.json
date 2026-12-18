@@ -1,0 +1,40 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Chinthemwa Ntchiweme",
+  "title_english": "Blest Be The Te",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chinthemwa ntchiweme chikutigumanya;",
+        "Mwene-na-wene na wanthu nga ntchitemwa Chake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwa Dada kuchanya tikupa marombo Wofi,",
+        "chakurata nchimo nakwenjerwa kwithu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu masuzgo ghithu na maunonono;",
+        "Tikughanaghanirana kulira pamoza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Para talekana tikukwenyerera;",
+        "Kweni tikumane m'mtima tizamwonanaso."
+      ]
+    }
+  ]
+}

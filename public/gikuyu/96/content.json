@@ -1,0 +1,32 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Arahuka Wee Ngoro (NZK 67)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Arahũka wee ngoro, thũ ngiri na ngiri,",
+        "Nĩirageria gũkũgũithia, ũguucio meehia-inĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Arahũka ũhooe, nĩguo ndũkahootwo;",
+        "Rũa mbaara hĩndĩ ciothe, hooya Ngai ũteithio."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndũrĩ ũrahootana, wĩohe mathaita;",
+        "Ndũgatige kũmĩrũa nginya ũheeo thũũmbĩ."
+      ]
+    }
+  ],
+  "revision": 1
+}

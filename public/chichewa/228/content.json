@@ -1,0 +1,66 @@
+{
+  "index": "228",
+  "number": 228,
+  "title": "Muyamikeni Yesu",
+  "title_english": "Praise Him! Praise Him",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyamikeni! Yesu wodala Mombolo!",
+        "Yimba cikondi cozizwitsadi!",
+        "Mkondwereni mkuru wa angelo m’Mwamba,",
+        "Dzina lace lilimekezedwe!",
+        "Monga mbusa asunga ana,",
+        "M’mikono mwace awanyamula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Myamikeni! Ali wamkuru koposa;",
+        "Myamikeni m’nyimbo zokondwera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Myamikeni! Yesu wodala Mombolo!",
+        "Zathu zocimwa nathira mwazi;",
+        "Ndiye Thanthwe lathu la cipulumutso,",
+        "Myamikeni Yesu wopacikikwa;",
+        "Mbukitseni! Yesu wotithangata,",
+        "Cikondi cosamariza ncace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Myamikeni! Ali wamkuru koposa;",
+        "Myamikeni m’nyimbo zokondwera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Myamikeni! Yesu wodala mombolo!",
+        "Khomo m’mwamba mumveka hosanna!",
+        "Yesu Mbuye alera nthawi zosatha;",
+        "Mbveke krona Wansembe ndi mfumu!",
+        "Kristu adza wogonjetsa dzikoli,",
+        "Mphavu ndi ulemu ndi za Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Myamikeni! Ali wamkuru koposa;",
+        "Myamikeni m’nyimbo zokondwera."
+      ]
+    }
+  ],
+  "revision": 1
+}

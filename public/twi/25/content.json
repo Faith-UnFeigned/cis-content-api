@@ -1,0 +1,38 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Munyi Aw'rade Ayɛ",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munyi Aw'rade ayɛ, Haleluya!",
+        "'Hotefō a mowɔ fam ha, Haleluya!",
+        "S'ro 'hengua ho abɔfo, Haleluya!",
+        "Wɔn a wonim Ne dɔ no, Haleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "S'ro ne asase nka mmom', Haleluya!",
+        "Wɔnka N'anwanwade nky'rɛ, Haleluya!",
+        "Mm're nyinaa ne mmaa nyinaa, Haleluya!",
+        "Munyi No ayɛ daa daa, Haleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munyi N'ayɛ mpɛ Ne dom, Haleluya!",
+        "Monkamfo Ne dom nhyehyɛe, Haleluya!",
+        "Nea Wayɛ ama nnipa, Haleluya!",
+        "Nea ɔnam Ne Ba so ma, Haleluya!"
+      ]
+    }
+  ],
+  "revision": 1
+}

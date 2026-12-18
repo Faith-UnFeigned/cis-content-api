@@ -1,0 +1,38 @@
+{
+  "index": "277",
+  "number": 277,
+  "title": "Kukhanya Yandulela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kukhanya yandulela emnyameni Hola mina",
+        "Ngikude nekhaya ebubini Hola mina",
+        "Gcina izinyawo ngingabheki;",
+        "Khashana kwenel’ unyawo lwami"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zange nempela-nje ngithandazele Ukukholwa,",
+        "Ngithand’ indlela ngizikhethele Ngibe ngedwa,",
+        "Ngesaba, ngiyathanda okuhle,",
+        "Kohlwa into zobami ubusha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loku ngibusisiwe ngamandl’ Akho Mangiholwe",
+        "Ngedlul’ engcingweni ebamba nko Sekusile,",
+        "Kusasa ingelosi zethabe,",
+        "Ngengakuthanda sekusilele"
+      ]
+    }
+  ],
+  "revision": 1
+}

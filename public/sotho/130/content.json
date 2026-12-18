@@ -1,0 +1,59 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Nkhulele Haufi.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke oa Hao Morena ke utloa lentsoe, Le mpolella ka rato;",
+        "Ke lakatsa ho ba matla, A k’u nkhulele haufi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhule-le teng haufi, Morena moo U shoetseng,",
+        "Haufi-ufi Morena nkhule ke Uena ea ntlamileng.",
+        "Ho Uena ke ’nehela bocha, Ka matla a maholo;",
+        "Moea oa ka o lebe ho Uena, O fihle ho Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ho monate joang, ka hora eo ha ke le bophahamong;",
+        "Ha ke khumama ke le thapelong, Ke bua le motsoalle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhule-le teng haufi, Morena moo U shoetseng,",
+        "Haufi-ufi Morena nkhule ke Uena ea ntlamileng.",
+        "Ho Uena ke ’nehela bocha, Ka matla a maholo;",
+        "Moea oa ka o lebe ho Uena, O fihle ho Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le teng lerato le sa bonoeng, Ke la lehae ka mose;",
+        "Ho teng thabo e ke sa e tsebeng, Ke e-so fihle teng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhule-le teng haufi, Morena moo U shoetseng,",
+        "Haufi-ufi Morena nkhule ke Uena ea ntlamileng.",
+        "Ho Uena ke ’nehela bocha, Ka matla a maholo;",
+        "Moea oa ka o lebe ho Uena, O fihle ho Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

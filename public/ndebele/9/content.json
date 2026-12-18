@@ -1,0 +1,78 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "UJes’ U Yeza Futhi!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khalisan’ icilongo kakhulu;  uJes’ u yeza futhi;",
+        "Bonke ba bhekisise phezulu uJes’ u yeza futhi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yeza futhi! Yeza futhi! uJes’ u yeza futhi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Memezani naseziqongweni, uJes’ u yeza futhi;",
+        "Li za nobukhosi iZinyane, uJes’ u yeza futhi;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yeza futhi! Yeza futhi! uJes’ u yeza futhi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hlokomanini lwandle namaza, uJes’ u yeza futhi;",
+        "Qubukani kanjalo zinhlanzi, uJes’ u yeza futhi;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yeza futhi! Yeza futhi! uJes’ u yeza futhi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zi yasitshela iziboniso, uJes’ u yeza futhi;",
+        "Nawo umoya u yavunguza, uJes’ u yeza futhi;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yeza futhi! Yeza futhi! uJes’ u yeza futhi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Izizwe zonke zi thukuthele, uJes’ u yeza futhi;",
+        "Nalo ulwazi futhi lwandile, uJes’ u yeza futhi;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yeza futhi! Yeza futhi! uJes’ u yeza futhi!"
+      ]
+    }
+  ],
+  "revision": 1
+}

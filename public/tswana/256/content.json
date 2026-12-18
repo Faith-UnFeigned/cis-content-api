@@ -1,0 +1,40 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Modimo Thuso Ya Rona",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Modimo Thuso Ya Rona, Tsholofelo Metlheng;",
+        "Tshireletso mo sefefong, Gae ja bosakhutleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moruting Wa Trone Ya ’Go, Baitshepi Ba Gone;",
+        "Tsogo ja ’Go le lekanye, Phemo e tlhomane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dithaba Di ’Se Di Tsalwe, Fatshe Le Sa Botswa,",
+        "Go tswa bosasimologeng, O nts’O le Modimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bontsi Jwa ’Ngwaga Go Wena ’Kete Ma’banyane;",
+        "Bo khutshwane jaaka moso, Pele ga letsatsi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,71 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "The Holiest Name.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dearest name in earth or heaven,",
+        "Sweetest name my heart hath known;",
+        "By the Father it was given,",
+        "To his well beloved Son."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Tis the holiest name,………. ‘Tis the holiest name",
+        "(Blessed name!)         (blessed name!)",
+        "From the Father’s lips to the earth it came.",
+        "Brought by angels of light,………",
+        "In the stillness of night,",
+        "Was the dear, dear name of Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "To my heart it brings a blessing,",
+        "And my lips take up the strain;",
+        "And his wond’rous name confessing,",
+        "Tell its sweetness over again."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Tis the holiest name,………. ‘Tis the holiest name",
+        "(Blessed name!)         (blessed name!)",
+        "From the Father’s lips to the earth it came.",
+        "Brought by angels of light,………",
+        "In the stillness of night,",
+        "Was the dear, dear name of Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh, my soul would swell the chorus,",
+        "Singing his redeeming love;",
+        "And ascribe eternal praises,",
+        "To the name all names above."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Tis the holiest name,………. ‘Tis the holiest name",
+        "(Blessed name!)         (blessed name!)",
+        "From the Father’s lips to the earth it came.",
+        "Brought by angels of light,………",
+        "In the stillness of night,",
+        "Was the dear, dear name of Jesus."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "183",
+  "number": 183,
+  "title": "Bambelela Ngize Ngi Buye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sihl’ is’thembiso, kwabakholwayo,",
+        "Masinya ngi yeza ngithath’ abAmi,",
+        "Bamba ngi yeza, yinkul’ ingozi;",
+        "U ngalali njengabanye, lindela!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bamba ngi yeza, sihl’ isithembiso,",
+        "Umbus’ u buyile, Wowunikwa,",
+        "Woz’ u jabule, hlal’ embusweni,",
+        "Im’qhel’ i lindile, bamba ngi yeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Solindela zi vuth’ izibani;",
+        "Kwabany’ u fika njengesel’ eb’suku,",
+        "U sesondele, a saz’ usuku",
+        "Njengokuhluma, ku khomba ihlobo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bamba ngi yeza, sihl’ isithembiso,",
+        "Umbus’ u buyile, Wowunikwa,",
+        "Woz’ u jabule, hlal’ embusweni,",
+        "Im’qhel’ i lindile, bamba ngi yeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ithemba lethu la khel’ ezwini,",
+        "Ukuqhamuka okuhle kweNkosi,",
+        "Kwedlula zonke izithembiso:",
+        "Bamba ngi yeza, qina ngize ng’fike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bamba ngi yeza, sihl’ isithembiso,",
+        "Umbus’ u buyile, Wowunikwa,",
+        "Woz’ u jabule, hlal’ embusweni,",
+        "Im’qhel’ i lindile, bamba ngi yeza."
+      ]
+    }
+  ],
+  "revision": 1
+}

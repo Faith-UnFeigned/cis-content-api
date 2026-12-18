@@ -1,0 +1,98 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "The First Noel",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "The first noel the angel did say",
+        "Was to certain poor shepherds in fields as they lay;",
+        "In fields where they lay keeping their sheep,",
+        "On a cold winter’s night that was so deep."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "They looked up and saw a star",
+        "Shining in the east, beyond them far,",
+        "And to the earth it gave great light,",
+        "And so it continued both day and night."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "And by the light of that same star,",
+        "Three wise men came from country far;",
+        "To seek for a king was their intent,",
+        "And to follow the star wherever it went."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "This star drew nigh to the northwest,",
+        "O’er Bethlehem it took its rest,",
+        "And there it did both stop and stay,",
+        "Right over the place where Jesus lay."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Then entered in those wise men three,",
+        "Full reverently upon the knee,",
+        "And offered there, in His presence,",
+        "Their gold, and myrrh, and frankincense."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ]
+    }
+  ],
+  "revision": 1
+}

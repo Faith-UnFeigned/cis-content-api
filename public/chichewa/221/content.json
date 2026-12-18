@@ -1,0 +1,66 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Zokumbutsa Galileya",
+  "title_english": "Momories Of Galilee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "1.Ndamva nkhunda..Ndi nthambinso,",
+        "Zimamveka ..Pa madzulo .,",
+        "Zindiuza  Umulungu,",
+        "Zinkumbutsa  Galileya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galileya Wokoma’we",
+        "Komwe Yesu ’nakhalitsa,",
+        "Galileya Wakuyawe,",
+        "Idza udzandiyimbire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwa madambo .Muli ndere",
+        "Mbalamenso  Ziyimbira",
+        "M’mawamawa Ziyamika",
+        "Mokwanira M’galileya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galileya Wokoma’we",
+        "Komwe Yesu ’nakhalitsa,",
+        "Galileya Wakuyawe,",
+        "Idza udzandiyimbire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkawerenga .Zozizwazo",
+        "Za woyenda  Pa nyanjapo .",
+        "Ndifunadi . Kopambana,",
+        "Kumtsata ’Ye..M’Galileya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galileya Wokoma’we",
+        "Komwe Yesu ’nakhalitsa,",
+        "Galileya Wakuyawe,",
+        "Idza udzandiyimbire."
+      ]
+    }
+  ],
+  "revision": 1
+}

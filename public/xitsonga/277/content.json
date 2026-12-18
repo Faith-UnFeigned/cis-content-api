@@ -1,0 +1,33 @@
+{
+  "index": "277",
+  "number": 277,
+  "title": "Ku Vonaka Lokunene",
+  "title_english": "Lead, Kindly Light",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Vonakala Lokunene U Ndzi Fambisa, Vusiku I Xinyami Xikulu Ndzi Fambise,",
+        "Ndzi Letela Hi Swintsongo Ntsongo,’ Swa Le Kule A Ndzi Swi Rileli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Ndzi Nga Si Tshama Ndzi Va Tano, Ndzi Fambise,",
+        "A Ndzi Tihlawuleli Yo Ndlela, Ndzi Fambise, A Ndzi Tirhandza Ndzi Nga Tshukisiwi, Ndzi Tikurisa, Ndzi Rivalele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Tintswalo Ndzi Katekise U Ndzi Fambisa, Emabubutseni Na Mimoya Ndzi Fambise,",
+        "Ku Fika Eku Vonakalen,",
+        "Ka Wo N’wayitelo Wa Namixo."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "index": "185",
+  "number": 185,
+  "title": "Ukuba Kulya",
+  "title_english": "We Speak Of The Realms To Be There",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tulanda ifya mpanga i-lya, icalo cawamisha",
+        "Icalo cilya icisuma nishani kuba kulya!",
+        "Ne misebo iya ngolide fibumbe fya bekesha,",
+        "Wene mwandi wakupapi-sha nishani kuba kulya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kulya ububi bwena takwa-ba, matunko no bulanda,",
+        "Nangu mesho yonse takwa-ba nishani kuba kulya!",
+        "Nemilimo yakutemwa, ne mingile yabashila,",
+        "Icilonganino canta-nshi nishani kuba kulya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulafwo mutima wa-ndi pantu ndefwaya mulu,",
+        "Nomba line nakulau-mfwa ifyo ine nkaya kulya!",
+        "Tu-kalaenda mumaba-la mubu cindami ifwe!",
+        "Tukaba pamo na Bangeli na Yes'u akaba kulya."
+      ]
+    }
+  ],
+  "revision": 1
+}

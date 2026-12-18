@@ -1,0 +1,53 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Naphina No-Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naphina ndinokuya ndino-Yesu, Angandisa naphina kweli lizwe;",
+        "Ngaphandle kwakhe akukho luvuyo, Naphina ndino-Yesu andoyiki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naphina, naphina, andoyiki nto;",
+        "Naphina ndino-Yesu ndinokuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naphina ndino-Yesu andindedwa, Zingemk’ izihlobo yena usenam;",
+        "Nakuba ekhokela ko-zintlango, Naphina ndino-Yesu yindumiso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naphina, naphina, andoyiki nto;",
+        "Naphina ndino-Yesu ndinokuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Naphina ndino-Yesu ndingalala, nakuba ukufa kuya sondela,",
+        "Ndiyazi ndovuka ngonaphakade, Naphina ndino-Yesu likhaya lam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naphina, naphina, andoyiki nto;",
+        "Naphina ndino-Yesu ndinokuya."
+      ]
+    }
+  ],
+  "revision": 1
+}

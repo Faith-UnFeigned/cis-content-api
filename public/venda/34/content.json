@@ -1,0 +1,64 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Mulalo U Tshi Nga Mulambo.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulalo u nga mulambo muhulu, naho matungu e manzhi,",
+        "Iwe wo mpfunza wa ri: ’Zwo naka, Zwo naka na kha muya wanga’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zwo naka...Kha muya...wanga, zwo naka muya wanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Musi Sathane a tshi da u nndinga, ha nga zwi koni u nngwana,",
+        "Ngauri Yesu O nthusa A fhaladza, na malofha Awe nga nne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zwo naka...Kha muya...wanga, zwo naka muya wanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Arali ndi tshi humbula zwauri, zwothe zwivhi zwe nda ita;",
+        "O zwi ombela-vho tshifhambanoni, muya u livhuwa Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zwo naka...Kha muya...wanga, zwo naka muya wanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "duvha la vhufhelo nga li tavhanye, Makole a do petiwa;",
+        "A tshi da hu do lila phalaphala, zwo naka na kha muya wanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zwo naka...Kha muya...wanga, zwo naka muya wanga"
+      ]
+    }
+  ],
+  "revision": 1
+}

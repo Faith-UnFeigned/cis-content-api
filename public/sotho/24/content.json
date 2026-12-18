@@ -1,0 +1,83 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Ke Ea U Hloka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kea u hloka Jesu, Uena Mopholosi,",
+        "Lentsoe la hao Jesu, ke le khothatsang,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Uena kea U hloka, ka linako tsohle",
+        "Mphe lehlohonolo, ke tla ho Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kea U Hloka Jesu lula haufi le ’na",
+        "Teko ke ea li ’hlola ha u le haufi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Uena kea U hloka, ka linako tsohle",
+        "Mphe lehlohonolo, ke tla ho Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kea U hloka Jesu, thabong le bohlokong;",
+        "Phakisa hle U tle, ’phelo ha se letho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Uena kea U hloka, ka linako tsohle",
+        "Mphe lehlohonolo, ke tla ho Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kea U hloka Jesu, nthute thato ea hao,",
+        "U phethe ka ho ’na, lits’episo tsa hao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Uena kea U hloka, ka linako tsohle",
+        "Mphe lehlohonolo, ke tla ho Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kea U hloka Jesu, moea ’halalelang,",
+        "Nketse oa hao ruri, mora oa Molimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E Uena kea U hloka, ka linako tsohle",
+        "Mphe lehlohonolo, ke tla ho Uena."
+      ]
+    }
+  ],
+  "revision": 1
+}

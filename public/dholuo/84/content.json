@@ -1,0 +1,48 @@
+{
+  "index": "084",
+  "number": 84,
+  "title": "Kaparo Yath Mar Kalwari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kaparo yath mar Kalwari,",
+        "Ka ma Ruodhwa Yesu notho,",
+        "Akwano mwandu ka nono,",
+        "Anego sunga mar chunya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ruoth, kik iyie mond` apakra",
+        "Mak kuom tho Kristo Nyasacha;",
+        "Gik ma nono maywayoa",
+        "Achiwogi kuom remb Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuom wiye, luetene, tiende,",
+        "Rembe nochwer koherowa;",
+        "Noyie malit nikech jopiny,",
+        "Notho mond` omiwa ngima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Da piny duto obed mara,",
+        "Dobed mich ma ok dak nyal rom;",
+        "Hera maduong` kama noyud chunya,",
+        "Ringra, ngima duto."
+      ]
+    }
+  ],
+  "revision": 2
+}

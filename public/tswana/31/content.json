@@ -1,0 +1,40 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Tsatsi Ja Mo’a Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsatsi Ja Mo’a Me Mmoloki; Ga Go ’Sigo Fa O Le Teng",
+        "Go se nne ’ru ja lefatshe, Go Go fitlha matlhong a me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fa Ke Tlelwa Ke Boroko, Matlho A Me A Otsela",
+        "Mogopolo wa me, fubeng Sa Mmoloki o ikhutse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nna Le Nna Le Maitsiboeng, Ka Nosi Ga Nke Ke Tshela;",
+        "Sala le nna go bosigo, Gonne ga ke batle go ’swa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntshegofatse Fa Ke Tsoga, Ke Tsamaya Mo Lefatshing;",
+        "Loratong lwa Gago ke bo Ke tsene kwa legodimong."
+      ]
+    }
+  ],
+  "revision": 1
+}

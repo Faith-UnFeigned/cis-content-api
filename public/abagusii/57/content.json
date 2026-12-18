@@ -1,0 +1,84 @@
+{
+  "index": "057",
+  "number": 57,
+  "title": "Ichw' Omoik' Omochenu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inchw' Omoik' Omochenu",
+        "Onsibi' omoyo one,",
+        "Onsibie enkoro yane,",
+        "Inchuo ng'ichorie bono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng'ichorie, Ng'ichorie,",
+        "Yeso nchwo ong'ichorie",
+        "N'okoboko kwao ogochenu,",
+        "ng'ichorie bono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nong'ichori' Omoik' omuya",
+        "Nonya tinkogotebia",
+        "Ko ninkoganetie mono",
+        "Inchuo ng'ichorie bono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng'ichorie, Ng'ichorie,",
+        "Yeso nchwo ong'ichorie",
+        "N'okoboko kwao ogochenu,",
+        "ng'ichorie bono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Naichoirwe n'oboreu",
+        "Nekanyire as'ore",
+        "Omoika Omochenu",
+        "Ombekere chinguru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng'ichorie, Ng'ichorie,",
+        "Yeso nchwo ong'ichorie",
+        "N'okoboko kwao ogochenu,",
+        "ng'ichorie bono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nchene, ndemie, nsesenie",
+        "nkony' osibie 'nkoro yane",
+        "N'ay' okoremia, gotoria",
+        "Bono nkong'ichori' ore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng'ichorie, Ng'ichorie,",
+        "Yeso nchwo ong'ichorie",
+        "N'okoboko kwao ogochenu,",
+        "ng'ichorie bono."
+      ]
+    }
+  ],
+  "revision": 2
+}

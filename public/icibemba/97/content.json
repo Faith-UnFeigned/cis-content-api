@@ -1,0 +1,39 @@
+{
+  "index": "097",
+  "number": 97,
+  "title": "Twaumfwile Ilandwe",
+  "title_english": "We Have Heard",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twaumfwile ilandwe, Yesu ni Katula;",
+        "Eya! Atupususha, Yesu ni Katula;",
+        "Tume nkombe konse fye, Mu mpili mu malungu;",
+        "Bebeni bonse uko, Yesu ni Katula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imbeni imwe fita, Yesu ni Katula;",
+        "Bebeni babi bonse, Yesu ni Katula;",
+        "Baleimba panono, Lintu bali no mwenso;",
+        "Pantu abafwilile, Yesu ni Katula"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na maka sosa nomba, Yesu ni Katula;",
+        "Mumfwa no mweo wakwe, Yesu ni Katula;",
+        "Mwe bantu sekeleni, Kumo ne calo conse;",
+        "Ulwimbo ulwa bwansho, Yesu ni Katula."
+      ]
+    }
+  ],
+  "revision": 1
+}

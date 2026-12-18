@@ -1,0 +1,40 @@
+{
+  "index": "091",
+  "number": 91,
+  "title": "Mosebetsi oa Matsatsi A Tseletseng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ho felile ho sebetsa Re se re qala Sabbatha;",
+        "Moea o tle o tlo thaba Ke tsatsi le halalelang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tlong re leboheng Morena, Ka phomolo e monate;",
+        "Mahlohololo re a filoe, Kajeno le mehla eohle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eka khopolo ea rona, E ka leboha Morena;",
+        "Re tla fumana bo Kreste Moea o halalelang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ho thaba ho leng ka pelong, Ke ts’epo le ho phomola;",
+        "Ho neiloeng balumeli, Ho fihlela bosafeleng."
+      ]
+    }
+  ],
+  "revision": 1
+}

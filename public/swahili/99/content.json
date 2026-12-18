@@ -1,0 +1,53 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Twende kwa Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twende kwa Yesu mimi nawe, njia atuonya tuijue,",
+        "Imo chuoni na mwenyewe, hapa asema njoo,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na furaha tutaiona, mioyo ikitakata sana,",
+        "Kwako Mwokozi kuonana, na milele kukaa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "“Wana na waje,” atwambia, furahini kwa kusikia,",
+        "Ndiye Mwokozi wetu hasa, na tumtii njoni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na furaha tutaiona, mioyo ikitakata sana,",
+        "Kwako Mwokozi kuonana, na milele kukaa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wangojeani? Leo yupo, sikiza sana asemapo,",
+        "Huruma zake zitwitapo, ewe kijana njoo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na furaha tutaiona, mioyo ikitakata sana,",
+        "Kwako Mwokozi kuonana, na milele kukaa."
+      ]
+    }
+  ],
+  "revision": 1
+}

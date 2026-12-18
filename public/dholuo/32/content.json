@@ -1,0 +1,44 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Koro Ka Wachokore",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Koro ka wachokore,",
+        "Ni mondo wahing Yesu,",
+        "Wanapar Yesu Kristo,",
+        "Wanayiee gi chunywa;",
+        "Koro wahingo Yesu,",
+        "Ma notho e Kalwari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka wachamo mkate ni,",
+        "Kawamadho kikombe ni,",
+        "Wanahing ringre Jawar",
+        "Ma nogur e yath ni wan;",
+        "Wanahing remb Ruoth Yesu",
+        "ma nochwer e Kalwari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyasachwa, ornwa Muchi,",
+        "mondo donji e chunywa;",
+        "Koro wahingo Wuodi,",
+        "kaka En notho niji,",
+        "Kaka rembe nochwernwa,",
+        "Ka notho e Kalwari."
+      ]
+    }
+  ],
+  "revision": 2
+}

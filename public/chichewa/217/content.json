@@ -1,0 +1,49 @@
+{
+  "index": "217",
+  "number": 217,
+  "title": "Cinthu Cina Kwa Yesu",
+  "title_english": "Something For Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbuye! Cikondico ’natifera,",
+        "Cosandiyenera, ndidza kwanu;",
+        "Ndidziperekatu mphatso zanga zonse,",
+        "Sindidzamanatu cirri conse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wondipembedzera ndinu nokha",
+        "Ndiyembekezera pa Inutu;",
+        "Senzeni mtandawo ndiuze cikondi",
+        "Kuti ndingacite cinthu cina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zonse ndiri nazo nzolandira",
+        "Monga masikuwa’ kupita,",
+        "Ntchito yacikondi yayambidwa kale,",
+        "Otaika ena tikabweze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zonse ndiri nazo mwandipatsa,",
+        "Ndipatsa kwa Inu Ambuyanga",
+        "Nditafika m’mwamba moyo wanga ngwanu,",
+        "Cinthu cina nchanu nthawi zonse"
+      ]
+    }
+  ],
+  "revision": 1
+}

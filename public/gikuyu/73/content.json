@@ -1,0 +1,59 @@
+{
+  "index": "073",
+  "number": 73,
+  "title": "Ninyendeete Kuhuunjia (NZK 53)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩnyendeete kũhuunjia, ũhoro wa Jesũ,",
+        "Wa Jesũ We Mũnene, na wendo mũingĩ ma;",
+        "Nĩnyendeete kũhuunjia, na indo ciakwa ciothe;",
+        "Niĩ mwene nĩnjamĩte ngamenya nĩ wa ma"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩnyendeete kũhuunjia, ũhoro wake Jesũ,",
+        "Wa Mwathani wa ũnene, na wendani wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩnyendeete kũhuunjia, magegania make,",
+        "Natũngĩmeciirĩria, makĩrĩte thahabu.",
+        "Nĩnyendeete kũhuunjia, uhoro ucio mwega.",
+        "Na niĩ nĩnyendaga ma, gũkwĩra ũhoro ũcio."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩnyendeete kũhuunjia, ũhoro wake Jesũ,",
+        "Wa Mwathani wa ũnene, na wendani wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwenda kĩhuunjia ũhoro, nĩkũngenagia ma,",
+        "Cama waguo nĩ mwega, o na ndũngĩthira,",
+        "Nyendeete kũhuunjĩria, arĩa me nduma-inĩ;",
+        "Matirĩ na mũhuunjia, wa ũhoro ũrĩa mwega."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩnyendeete kũhuunjia, ũhoro wake Jesũ,",
+        "Wa Mwathani wa ũnene, na wendani wake."
+      ]
+    }
+  ],
+  "revision": 1
+}

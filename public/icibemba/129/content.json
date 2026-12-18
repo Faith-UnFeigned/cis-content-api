@@ -1,0 +1,60 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Yesu Iseni Mutupale",
+  "title_english": "Jesus Come And Bless Us",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu mwalilaya, Ko mwalongana,",
+        "Babili, batatu, mwishina lyandi,",
+        "Ndi pakati kenu, ici ca cine;",
+        "Twafukama Mfumu isa tupale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Seni mutupale twamulolela",
+        "Yesu mutupale twamulo-lela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu mwali nefwe nshita yapita,",
+        "Tulemufwaisha kufike mpela;",
+        "'Sa Mfumu! Wapalwa wise tupale,",
+        "Tumfwe tubuleni, 'lyo tulebomba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Seni mutupale twamulolela",
+        "Yesu mutupale twamulo-lela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Lyo tulemwimbila, Yesu twafweni;",
+        "Kupapa-ta kwesu, Tumfweni Mfumu;",
+        "Twasumina imwe, Bucetekelo;",
+        "Mubengeshimishe munshila yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Seni mutupale twamulolela",
+        "Yesu mutupale twamulo-lela."
+      ]
+    }
+  ],
+  "revision": 1
+}

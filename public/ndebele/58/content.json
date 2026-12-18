@@ -1,0 +1,44 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "Bayethe, Nkosi Ya Makosi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bayethe! Ku Jes’ iNkosi, Zi thob’ ingelosi;",
+        "Maka thweswe umqhele, Kuthiwe, Bayethe!",
+        "Maka thweswe umqhele, Kuthiwe, Bayethe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nina enikethiweyo, Nsal’ eyingcosana",
+        "Hloniphani Owafayo, Kuthiwe, Bayethe!",
+        "Hloniphani Owafayo, Kuthiwe, Bayethe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Makuthi bonk’ abezizwe, Abakulelizwe",
+        "Ba mukhothamele Yena, Kuthiwe Bayethe!",
+        "Ba mukhothamele Yena, Kuthiwe Bayethe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nalabaya abangcwele, Nabo si nga guqa",
+        "Si mdumis’ uSimakade, Kuthiwe Bayethe!",
+        "Si mdumis’ uSimakade, Kuthiwe Bayethe!"
+      ]
+    }
+  ],
+  "revision": 1
+}

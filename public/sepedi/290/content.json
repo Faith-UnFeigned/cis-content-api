@@ -1,0 +1,66 @@
+{
+  "index": "290",
+  "number": 290,
+  "title": "Go Somela Jeso",
+  "title_english": "Oiling For Jesus",
+  "hymnal_references": "CH 574",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thabang re šomela Morena",
+        "Re kgahlwa ke mošomo wa Gawe",
+        "Tšohle tšeo a re laelago tšona",
+        "Di tlo phethišwa ka botlalo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Jeso re tlo ya",
+        "Pele ka lethabo",
+        "Re tšweleletše",
+        "Mošomong wa Gago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka thabo re tlo ruta",
+        "Lerato la 'Gwe ditšhabeng",
+        "Jeso kgalalelo ya Tate",
+        "O tlo re nešetša ditšhegofatšo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Jeso re tlo ya",
+        "Pele ka lethabo",
+        "Re tšweleletše",
+        "Mošomong wa Gago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka boikokobetšo re latela Morena",
+        "Teleng ka botlalo",
+        "Batimedi re ba iša nneteng",
+        "Go yona kwana ya Morena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Jeso re tlo ya",
+        "Pele ka lethabo",
+        "Re tšweleletše",
+        "Mošomong wa Gago"
+      ]
+    }
+  ]
+}

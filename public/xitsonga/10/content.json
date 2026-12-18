@@ -1,0 +1,64 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Hi Ta Hlangana Hambyeni",
+  "title_english": "Shall We Gather At The River",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Ta Hlangana Nambyeni, Laha Ku Kwetsimaka;",
+        "Matini Layo Saseka, Ya Pfaka Ka Xikwembu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Hlangana Nambyeni, Wona Nambu Lowu Wo Saseka; Hi Ta Ya Hlangana Kona, Xiluvelweni Xa Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eribuweni Ra Nambu, Hi Ta Xewetana Kona; Hi Dzunisa Hosi Yesu,",
+        "Siku Hinkwaro Ra Ntsako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Hlangana Nambyeni, Wona Nambu Lowu Wo Saseka; Hi Ta Ya Hlangana Kona, Xiluvelweni Xa Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Nga Si Fika Nambyeni, Hi Ta Cukumeta Ndzhwalo;",
+        "Hi Tintswalo Ha Ntshuxiwa, Hi Nyikiwa Tiharhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Hlangana Nambyeni, Wona Nambu Lowu Wo Saseka; Hi Ta Ya Hlangana Kona, Xiluvelweni Xa Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Enambyeni Wo Kwetsima, Rona Rendzo Ri Ta Hela;",
+        "Timbilu Tita Tlangela, Hi Tinsimu To Rhula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Hlangana Nambyeni, Wona Nambu Lowu Wo Saseka; Hi Ta Ya Hlangana Kona, Xiluvelweni Xa Hosi."
+      ]
+    }
+  ]
+}

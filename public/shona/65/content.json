@@ -1,0 +1,84 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Kunonaka Kuda Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kunonaka kuda Jesu",
+        "Kumudaira kwazvo",
+        "Kuzorora pachitsidzo",
+        "Ngekuti wakadaro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, ndasimbira,",
+        "Ndakabatsirwa naYe",
+        "Jesu, Jesu anondipa,",
+        "Mwoyo kusimbirazve"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O! kunaka kuda Jesu",
+        "Ndachena neropa’ro",
+        "Ndapona ngekudaira",
+        "Kuna Muponesi’vo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, ndasimbira,",
+        "Ndakabatsirwa naYe",
+        "Jesu, Jesu anondipa,",
+        "Mwoyo kusimbirazve"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hunde, zvakanaka kwazvo",
+        "Kusimbira kwaJesu",
+        "Kugashira kuna Iye",
+        "Rufaro neupenyu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, ndasimbira,",
+        "Ndakabatsirwa naYe",
+        "Jesu, Jesu anondipa,",
+        "Mwoyo kusimbirazve"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndinofara ndakadzidza",
+        "Kusimbira kunemwi",
+        "Ndinoziva ndichagara",
+        "Pamwe nemwi narini"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, ndasimbira,",
+        "Ndakabatsirwa naYe",
+        "Jesu, Jesu anondipa,",
+        "Mwoyo kusimbirazve"
+      ]
+    }
+  ],
+  "revision": 1
+}

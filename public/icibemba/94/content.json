@@ -1,0 +1,66 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Skulu Yesu Ye Sabata",
+  "title_english": "Sweet Sabbath School",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Skulu yesu ye Sabata,",
+        "Yatemwikwa nefwe;",
+        "M'tima wandi uitemwa;",
+        "Skulu ye Saba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Skulu ye ... Sabata,",
+        "Skulu ye ... Sabata;",
+        "M'tima wandi uitemwa",
+        "Skulu ye Sabata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muno mwine natendeka,",
+        "Kutemwa mafunde;",
+        "No kufwaisha cawama.",
+        "Nasango mutende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Skulu ye ... Sabata,",
+        "Skulu ye ... Sabata;",
+        "M'tima wandi uitemwa",
+        "Skulu ye Sabata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pano Yesu eminine,",
+        "Alenjita ine;",
+        "Kuti nsale Yesu eka,",
+        "No kwikala nankwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Skulu ye ... Sabata,",
+        "Skulu ye ... Sabata;",
+        "M'tima wandi uitemwa",
+        "Skulu ye Sabata."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Jésus, tu parles à notre cœur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jésus, tu parles à notre cœur.",
+        "Malgré tous les bruits d'ici-bas,",
+        "Nous voulons t'écouter, Seigneur,",
+        "Sans jamais trahir d'un iota."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Parole de vie et d'amour,",
+        "Ta vérité m'affranchira.",
+        "En toi je trouve le secours,",
+        "Chaque jour tu me conduiras."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "En ta lumière nous restons.",
+        "Ta loi, ta paix sont dans nos cœurs.",
+        "Vivons donc ce que nous croyons :",
+        "Ta parole est notre bonheur."
+      ]
+    }
+  ],
+  "revision": 1
+}

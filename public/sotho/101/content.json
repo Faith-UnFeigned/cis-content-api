@@ -1,0 +1,68 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Jesu Oa Bitsa.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu O u bitsa ka bonolo, Hona joale, Hona joale;",
+        "U furallelang lerato la Hae,U nts’u ikela hole?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O...nts’a...bitsa, O...nts’a bitsa.",
+        "Jesu O bitsa ka mohau joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu O bitsa ba mokhathaleng, Hona joale;",
+        "Mo nehe thoto  ea libe tsohle, U ke ke ua soabisoa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O...nts’a...bitsa, O...nts’a bitsa.",
+        "Jesu O bitsa ka mohau joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        ".Jesu O ’emetse, tlo ho Eena, O ’emetse, O ’emetse;",
+        "Tlisa libe tsa hao maotong a Hae, Tlo se ke ua lieha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O...nts’a...bitsa, O...nts’a bitsa.",
+        "Jesu O bitsa ka mohau joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu O u pheheletse utloa, Utloa joale, utloa joale;",
+        "Ba mamelang pitso ba tla thaba, Ema U ee ho Eena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O...nts’a...bitsa, O...nts’a bitsa.",
+        "Jesu O bitsa ka mohau joale."
+      ]
+    }
+  ],
+  "revision": 1
+}

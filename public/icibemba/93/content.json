@@ -1,0 +1,39 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "Kasuba Kakutusha",
+  "title_english": "O Day Of Rest And Gladness",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kasuba kakutusha. Kasuba kabuta;",
+        "Kafumye nsoni shonse, Kalubuto lweka;",
+        "Bamulu bamu calo, Balefukamina;",
+        "No kwimba wafya, wafya, Wene wa pe na pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wene Cibumba cesu, Cashinguluka 'fwe;",
+        "Ibala lyakutemwa, Menshi ya Padiso;",
+        "Wene Kafukauka, ku bantu banaka;",
+        "Ifwe tuli pa mulu, Tumona 'patali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kasuba ka lubuto, Nikakwangamo fye,",
+        "Kakutemwa 'fwe Mfumu, Fya muJu ne calo;",
+        "Tupokele cikuku, Mubushiku ubu,",
+        "Kwashala fye kutusha, Mu mulu ne Mfumu."
+      ]
+    }
+  ],
+  "revision": 1
+}

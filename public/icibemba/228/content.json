@@ -1,0 +1,60 @@
+{
+  "index": "228",
+  "number": 228,
+  "title": "Mulumbanyeni",
+  "title_english": "Praise Him Praise Him",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lumbanyeni Yesu uwatulubula;",
+        "Mwimbe bonse ukutemwa kwakwe;",
+        "Cindikeni umungeli mukalamba,",
+        "E wamaka natumucindike"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulumbeni! Lumbuleni ubukulu;",
+        "Mulumbeni! Mu lwimbo no kwanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lumbanyeni Yesu watulubula,",
+        "Fibi fyesu efyo aculile;",
+        "Wene libwe lyesu ilyabupususho,",
+        "Mulumbeni Yesu watanikwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulumbeni! Lumbuleni ubukulu;",
+        "Mulumbeni! Mu lwimbo no kwanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lumbanyeni Yesu uwatulubwile;",
+        "Mwimbileni bonse bakumulu;",
+        "Yesu Mfumu aleteko muyayaya,",
+        "Asamikwe shimapepo Mfumu;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulumbeni! Lumbuleni ubukulu;",
+        "Mulumbeni! Mu lwimbo no kwanga."
+      ]
+    }
+  ],
+  "revision": 1
+}

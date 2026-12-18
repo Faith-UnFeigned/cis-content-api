@@ -1,0 +1,56 @@
+{
+  "index": "240",
+  "number": 240,
+  "title": "Emnyango",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bhek’ uMsindisi emnyango; Selok’ enqonqotha njalo.",
+        "Kade asilinda Yena, Mvulel’ inhliziyo wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uthi zithengele kuYe, Ube nokulunga kwAkhe.",
+        "Agcotshw’ amehlo abone; Usus’ ukungcola kuwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Izwi lob’fakazi lizwe; Uthi mawuzikhethele.",
+        "Uno kona, usivivi; Khuthazela uphenduke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "UJesu usezoqeda Ukusincengela thina,",
+        "Masinyane onensila, Uzohlala enensila"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "UJesu umi ngaphandle; Unceng’ inhliziyo kahle.",
+        "Uthi muvulel’ angene, Unga mbambezeli Yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Yebo, ngenisa umhambi, Phambi kwAkhe wophumula",
+        "Ujabule ni ndawonye; Wodla nawe, nawe naYe"
+      ]
+    }
+  ],
+  "revision": 1
+}

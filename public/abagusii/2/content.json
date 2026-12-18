@@ -1,0 +1,83 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Tobake Nyasae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tobake Nyasae, As'Omwan' Omwanchwa,",
+        "Ase Yes'okwete bon'ore Igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya tokobake, Haleluy'abe bo;",
+        "Haleluya tokobake, toboki emioyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tobake Nyasae, As'omoik Omuya;",
+        "Otworokirie Yeso Omotoria."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya tokobake, Haleluy'abe bo;",
+        "Haleluya tokobake, toboki emioyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Gotogigw'ase, 'Manw'eria yakwete;",
+        "Kabogorl' ebibe na gotosibia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya tokobake, Haleluy'abe bo;",
+        "Haleluya tokobake, toboki emioyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Atogigw'ere Nyasae bw'obuya;",
+        "Oy'otogorire na gotoraa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya tokobake, Haleluy'abe bo;",
+        "Haleluya tokobake, toboki emioyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Toboki'emioyo, toichori' Obwanchani;",
+        "Morero lgoro okune chinkoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya tokobake, Haleluy'abe bo;",
+        "Haleluya tokobake, toboki emioyo."
+      ]
+    }
+  ],
+  "revision": 2
+}

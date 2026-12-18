@@ -1,0 +1,65 @@
+{
+  "index": "510",
+  "number": 510,
+  "title": "Chantons tous",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chantons tous un chant qui nous réjouira le cœur :",
+        "Très bientôt, nous monterons aux cieux.",
+        "Car la nuit s'achève en une aube de bonheur;",
+        "Très bientôt, nous monterons aux cieux."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dans très peu de temps, dans très peu de temps,",
+        "Nous vaincrons les flots, les vents.",
+        "Nous serons unis à ceux que la mort a pris;",
+        "Très bientôt, nous monterons aux cieux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Travaillons, amis, tant que le jour dure encor’.",
+        "Très bientôt, nous monterons aux cieux.",
+        "Dieu, dans son amour, nous soutient et nous rend forts.",
+        "Très bientôt, nous monterons aux cieux."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dans très peu de temps, dans très peu de temps,",
+        "Nous vaincrons les flots, les vents.",
+        "Nous serons unis à ceux que la mort a pris;",
+        "Très bientôt, nous monterons aux cieux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jésus nous invite à goûter le vrai repos.",
+        "Très bientôt, nous monterons aux cieux.",
+        "La douleur, les pleurs seront oubliés là-haut !",
+        "Très bientôt, nous monterons aux cieux."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dans très peu de temps, dans très peu de temps,",
+        "Nous vaincrons les flots, les vents.",
+        "Nous serons unis à ceux que la mort a pris;",
+        "Très bientôt, nous monterons aux cieux."
+      ]
+    }
+  ],
+  "revision": 1
+}

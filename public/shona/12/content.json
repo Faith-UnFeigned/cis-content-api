@@ -1,0 +1,58 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Iripo Tsime",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iripo tsime izere, Neropa raJesu;",
+        "Vanyangadzi vasamba’mo, vanochena naro.",
+        "Vanochena naro, vanochena naro.",
+        "Vanyangadzi vasamba’mo, vanochena naro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbavha yokufa yafara, kuona tsime’yo;",
+        "Kana ini munyangadzi, ndinochena nayo.",
+        "Ndinochena nayo, ndinochena nayo.",
+        "Kana ini munyangadzi, ndinochena nayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyenye yaMwari, ropa iro, harishaye simba;",
+        "Dakara vanhu vaJesu, vese vaponeswa.",
+        "Vese vaponeswa, vese vaponeswa.",
+        "Dakara vanhu vaJesu, vese vaponeswa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tenzi ndinodawirazve, kana ndakatadza;",
+        "Vandigadzirira chipo, chawanwa ngeropa.",
+        "Chawanwa ngeropa, chawanwa ngeropa.",
+        "Vandigadzirira chipo, chawanwa ngeropa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nekudenga ndichaimba, ngesimba nerudo;",
+        "Kuti ngeropa raJesu, ndaponeswa naro.",
+        "Ndaponeswa naro, ndaponeswa naro.",
+        "Kuti ngeropa raJesu, ndaponeswa naro."
+      ]
+    }
+  ],
+  "revision": 1
+}

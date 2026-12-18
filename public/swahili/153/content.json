@@ -1,0 +1,56 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Fikira Moja tu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fikira moja tu, hurejea tena,",
+        "Nimekaribia mbingu, zaidi ya jana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Karibu na, kwetu mbingu,",
+        "Karibu na kwetu sasa,",
+        "Nikwone karibu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Karibu na kwetu, na kwenye makao,",
+        "Kiti cha enzi cha Mungu, pahali pa mto."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Karibu na, kwetu mbingu,",
+        "Karibu na kwetu sasa,",
+        "Nikwone karibu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kamilisha Yesu, kuamini kwangu,",
+        "Nikifika mwisho wangu, nikwone karibu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Karibu na, kwetu mbingu,",
+        "Karibu na kwetu sasa,",
+        "Nikwone karibu."
+      ]
+    }
+  ],
+  "revision": 1
+}

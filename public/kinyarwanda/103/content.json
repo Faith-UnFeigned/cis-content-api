@@ -1,0 +1,64 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Ubyarw'Ubwa Kabiri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Harih'uwasanze Yesu n'ijoro,",
+        "Amubaz'iby'inzira y'agakiza.",
+        "Yes'amusubiz'amweruriy'ati:",
+        "N'ukuri nkubwire:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ubyarw'ubwa kabiri (rwose);",
+        "Ubyarw'ubwa kabiri (rwose);",
+        "N'ukuri, n'ukuri, ndakubwir'ubu",
+        "Kw'aribw'uzarama (rwose)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Namwe nimwite kur'iryo jambo rye,",
+        "Kuko Yesu yarivuz'aryeruye;",
+        "Nibyo bizabagirir'umumaro,",
+        "Dor'aravug'ati:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ubyarw'ubwa kabiri (rwose);",
+        "Ubyarw'ubwa kabiri (rwose);",
+        "N'ukuri, n'ukuri, ndakubwir'ubu",
+        "Kw'aribw'uzarama (rwose)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abashak'uburuhukiro bose,",
+        "No kuririmbana n'abacunguwe,",
+        "No guhabw'ubugingo buhoraho,",
+        "Mwite kur'ibi ngo:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ubyarw'ubwa kabiri (rwose);",
+        "Ubyarw'ubwa kabiri (rwose);",
+        "N'ukuri, n'ukuri, ndakubwir'ubu",
+        "Kw'aribw'uzarama (rwose)."
+      ]
+    }
+  ]
+}

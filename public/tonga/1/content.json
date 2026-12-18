@@ -1,0 +1,69 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Mulindi Lizya Impeta",
+  "title_english": "Watchman Blow The Gospel Trumpet",
+  "hymnal_references": "CS 683 CH 619 AH 350 SDAH 368",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulindi lizya impeta, Bayowe bantu boonse;",
+        "Uteleela mazwi aya, Uyakufutusyigwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulindi lizya impeta, Koilizya koonse;",
+        "Lizya 'mpeta yamulumbe, Kuti ba angulululwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koilizya mumalundu, amumabanda oonse;",
+        "Lwizyi kambauka mazwi, Lwiimbo lwakufutuka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulindi lizya impeta, Koilizya koonse;",
+        "Lizya 'mpeta yamulumbe, Kuti ba angulululwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Koilizya mumazila, Akusimpila nyika;",
+        "Ipobwe lilibambidwe, Taata ulatulinda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulindi lizya impeta, Koilizya koonse;",
+        "Lizya 'mpeta yamulumbe, Kuti ba angulululwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kolizizya balemenwe, Abakatede boonse,",
+        "Lizya kutamba kwa Jesu, \"Koboola kuli ndime.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulindi lizya impeta, Koilizya koonse;",
+        "Lizya 'mpeta yamulumbe, Kuti ba angulululwe."
+      ]
+    }
+  ]
+}

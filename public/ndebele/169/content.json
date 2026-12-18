@@ -1,0 +1,48 @@
+{
+  "index": "169",
+  "number": 169,
+  "title": "Ndlalifa yoMbuso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndlalifa yombuso u ngabolala",
+        "U lalelan’ eduze nekhaya?",
+        "Vuka phaphama, hloma izikhali",
+        "Khalipha i’skhathi si yadlula"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Izizwe zomhlaba zi yahlokoma",
+        "Zi yathuthumela ngokwesaba",
+        "Lalela! amasond’ a ya gedleza",
+        "Ndlalifake, u ngabolibala"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U ngalandeli izinto zomhlaba",
+        "Injabulo yazo I yadlula",
+        "Dela inkanuko nemfuyo lapha",
+        "Ndlalif’ u bofulahela konke"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Phakamis’ ikhanda, qondis’ iliso",
+        "Qaphel’ umbuso ka Jes’ ozayo",
+        "Bhek’ u seduze nank’ u sufikile",
+        "Ndlalifa thokoz’ u hlabelele"
+      ]
+    }
+  ],
+  "revision": 1
+}

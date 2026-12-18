@@ -1,0 +1,60 @@
+{
+  "index": "305",
+  "number": 305,
+  "title": "duvha linwe",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "A vha vhudza a ri",
+        "Muya wanga u ri sumbedza, hone u ya vhafuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yudasi a mbo ita tshimbevha",
+        "A mu rengisela vhatsinda"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A vha vhudza a ri",
+        "Muya wanga u ri sumbedza, hone u ya vhafuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ari musi ndi tshi do swika ni do",
+        "mmbona ndi do mu fara."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A vha vhudza a ri",
+        "Muya wanga u ri sumbedza, hone u ya vhafuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ene Yesu o vha a tshi khou zwi divha",
+        "U ri Yudasi ndi tshifheti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A vha vhudza a ri",
+        "Muya wanga u ri sumbedza, hone u ya vhafuni."
+      ]
+    }
+  ],
+  "revision": 1
+}

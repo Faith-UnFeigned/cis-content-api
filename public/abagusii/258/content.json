@@ -1,0 +1,84 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Natororane Na Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Natororane na Yeso,",
+        "Obosio as' obosio;",
+        "Nomochengo rituk' erio",
+        "Kondaror' Omotoria."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natororan' as'amaiso,",
+        "aria seito Igoro;",
+        "Nase obonene bwaye,",
+        "Nimorore botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinkonyara komomanya,",
+        "Buna are Ere bori;",
+        "Korend' ekero arache,",
+        "Nimorore bun'are."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natororan' as'amaiso,",
+        "aria seito Igoro;",
+        "Nase obonene bwaye,",
+        "Nimorore botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Biserigwe korw' as'are,",
+        "'Mariga n' omoichano;",
+        "Egesiru nakeirane,",
+        "'Bobisi bomanyeke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natororan' as'amaiso,",
+        "aria seito Igoro;",
+        "Nase obonene bwaye,",
+        "Nimorore botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bosio as'obosi' ekeene!",
+        "Omogoko nobeo;",
+        "Nimbe n'omogoko bori,",
+        "Kondaror' Omotoria."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natororan' as'amaiso,",
+        "aria seito Igoro;",
+        "Nase obonene bwaye,",
+        "Nimorore botambe."
+      ]
+    }
+  ],
+  "revision": 2
+}

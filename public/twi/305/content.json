@@ -1,0 +1,80 @@
+{
+  "index": "305",
+  "number": 305,
+  "title": "Ma Me Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Anɔpa sɛ minyan a,",
+        "Anɔpa sɛ minyan a,",
+        "Anɔpa sɛ minyan a,",
+        "Ma me Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ma me Yesu, ma me Yesu",
+        "Wo de fa wiase ny'naa,",
+        "Ma me Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "ɔdasum metea mu sɛ,",
+        "ɔdasum metea mu sɛ,",
+        "ɔdasum metea mu sɛ,",
+        "Ma me Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ma me Yesu, ma me Yesu",
+        "Wo de fa wiase ny'naa,",
+        "Ma me Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sɛ ade rebɛkye a,",
+        "Sɛ ade rebɛkye a,",
+        "Sɛ ade rebɛkye a,",
+        "Ma me Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ma me Yesu, ma me Yesu",
+        "Wo de fa wiase ny'naa,",
+        "Ma me Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Sɛ merebewu mpo a,",
+        "Sɛ merebewu mpo a,",
+        "Sɛ merebewu mpo a,",
+        "Ma me Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ma me Yesu, ma me Yesu",
+        "Wo de fa wiase ny'naa,",
+        "Ma me Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

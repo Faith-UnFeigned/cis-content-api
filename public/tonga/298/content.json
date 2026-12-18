@@ -1,0 +1,49 @@
+{
+  "index": "298",
+  "number": 298,
+  "title": "Taaku Ca Ngu Zyoonse Nsizyako",
+  "title_english": "None Of Self And All Of Thee",
+  "hymnal_references": "CS 218 AH 205",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kulisumpula mucibi kwakali muli ndime",
+        "Ndakali kwiingula Jesu, &#210;Nzizyangu taku cako,",
+        "Nzizyangu taku cako, Nzizyangu taku cako,",
+        "Ndakali kwiingula Jesu, &#210;Nzizyangu taku cako.&#211;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kaambo kangu Mufutuli acisamu waka yaswa,",
+        "Moyo wangu wazumina, &#210;Kuli kwangu akwako,&#211;",
+        "Kuli kwangu a kwako, Kuli kwangu a kwako,",
+        "Moyo wangu wazumina, &#210;Kuli kwangu a kwako.&#211;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Luse lwakwe lusilika, Lugwasya bantu boonse,",
+        "Lwandipa kuti nzumine, &#210;Kunji tola nkukwako,&#211;",
+        "Kunji tola nku kwako, Kunji tola nku kwako,",
+        "Kwandipa kuti nzumine, &#210;Kunji tola nku kwako.&#211;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Luyando lwako luteeli, Luinda zintu zyoonse,",
+        "Ndazumina lino Mwami, &#210;Koonse tola nku kwako,&#211;",
+        "Koonse tola nku kwako, Koonse tola nku kwako,",
+        "Ndazumina lino Mwami, &#210;Koonse tola nku kwako.&#211;"
+      ]
+    }
+  ]
+}

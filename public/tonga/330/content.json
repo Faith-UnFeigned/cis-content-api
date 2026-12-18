@@ -1,0 +1,53 @@
+{
+  "index": "330",
+  "number": 330,
+  "title": "Kondiyeeya",
+  "title_english": "Remember Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hena Muvuni wakafwa, Wakafwida ndime;",
+        "Wakazumina kufwila mvunyu mbuli ndime."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndigwasye kuzumina, Akukumvwa lyonse,",
+        "Wakala acuuno cako, Kondiyeya Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hena kubi nkwendicita, Ncaakagagailwa?",
+        "Luzyalo lupati pati, Luyando lutaambwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndigwasye kuzumina, Akukumvwa lyonse,",
+        "Wakala acuuno cako, Kondiyeya Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Izuba lyakalivumba, Lyaleka kubala;",
+        "Naakagagailwa Mwami, Kaambo kakubisya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndigwasye kuzumina, Akukumvwa lyonse,",
+        "Wakala acuuno cako, Kondiyeya Mwami."
+      ]
+    }
+  ]
+}

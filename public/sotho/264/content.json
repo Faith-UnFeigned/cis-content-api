@@ -1,0 +1,83 @@
+{
+  "index": "264",
+  "number": 264,
+  "title": "Tsatsi Le Halalelang",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsatsi le halalelang, La Jehova ’Morena;",
+        "Ke lona la bosupa, Le khethiloe ke Eena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le amohele, Le amohele,",
+        "Rea u thabela, phomolo ea Morena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mosebetsi oa qetoa, Ho e so qale lona,",
+        "A le hlohonolofatsa, Ke ka hoo re phomolang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le amohele, Le amohele,",
+        "Rea u thabela, phomolo ea Morena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Batho ba le fetotse, Ba khetha la Sontaha;",
+        "Talima mangolo ha, a bolelle joalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le amohele, Le amohele,",
+        "Rea u thabela, phomolo ea Morena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ba bangata ba sa re, Sontaha e lokile,",
+        "Empa buka’ Morena eona ea ba hanyetsa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le amohele, Le amohele,",
+        "Rea u thabela, phomolo ea Morena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "’Na ka talimisisa, Ka e bona Sabatha;",
+        "Ka phakisa ho kena, tseleng ena ea ’nete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le amohele, Le amohele,",
+        "Rea u thabela, phomolo ea Morena."
+      ]
+    }
+  ],
+  "revision": 1
+}

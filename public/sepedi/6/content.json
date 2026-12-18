@@ -1,0 +1,104 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Hlokomelang Bakgethwa",
+  "title_english": "Watch, Ye Saints",
+  "hymnal_references": "AH 415 CH 549",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hlokomelang bakgethwa",
+        "Thoromo ya legodimo",
+        "Mabone a tuke",
+        "Itukišetšeng Morena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O etla! Jeso o etla",
+        "bona! O tla kgalalelong",
+        "O tla go buša ka phenyo",
+        "O etla Jeso o etla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bonang tshepiso ya 'Gwe",
+        "Dibe di tshwaretšwe",
+        "Diaparo le mphapahlogo",
+        "le bolele thekololo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O etla! Jeso o etla",
+        "bona! O tla kgalalelong",
+        "O tla go buša ka phenyo",
+        "O etla Jeso o etla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mebušo e ya fediswa",
+        "Ekwang dikoloi di duma",
+        "Bolelang ka tshegofato",
+        "Phalafal'a bosupa e a lla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O etla! Jeso o etla",
+        "bona! O tla kgalalelong",
+        "O tla go buša ka phenyo",
+        "O etla Jeso o etla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ditshaba di a thulana",
+        "Go tla bogosi bja Kreste",
+        "Lefase le mo bodulong",
+        "Goelatsang Jeso o etla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O etla! Jeso o etla",
+        "bona! O tla kgalalelong",
+        "O tla go buša ka phenyo",
+        "O etla Jeso o etla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Badiradibe tlang le'a bitšwa",
+        "Jeso a le kopela",
+        "Akgofang go seso gothwe",
+        "Mogau, nako di fedile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O etla! Jeso o etla",
+        "bona! O tla kgalalelong",
+        "O tla go buša ka phenyo",
+        "O etla Jeso o etla"
+      ]
+    }
+  ]
+}

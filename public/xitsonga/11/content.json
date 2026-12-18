@@ -1,0 +1,78 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ndzi Ta Ku Landzela Hosi",
+  "title_english": "I Will Follow Thee My Saviour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Ta Ku Landzela Hosi, Tindleleni Ta Wena;",
+        "Laha U Yaka Ndzi Ta Ya, Ina Nta Ku Landzela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Ku Landzela Hosi, Wena La Ndzi Feleke, Hambi Van’wana Va Ala, Ina Nta Ku Landzela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hambi Mitwa Ni Swigatlu, Hinkwaswo Swo Vavisa;",
+        "Switele Ndleleni Yanga, Mina Nta Ku Landzela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Ku Landzela Hosi, Wena La Ndzi Feleke, Hambi Van’wana Va Ala, Ina Nta Ku Landzela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maxangu Na Wo Nhlomulo, Miringo Yo Chavisa;",
+        "Na Wena U Huma Kona, Ina Nta Ku Landzela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Ku Landzela Hosi, Wena La Ndzi Feleke, Hambi Van’wana Va Ala, Ina Nta Ku Landzela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hambi Na Wona Makhombo, Loko Ya Ndzi Tshuketa;",
+        "Na Wena U Pfa Ka Wona, Mina Nta Ku Landzela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Ku Landzela Hosi, Wena La Ndzi Feleke, Hambi Van’wana Va Ala, Ina Nta Ku Landzela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Hambi La Ku Chavisaka, Wena Wa Ndzi Fambisa;",
+        "Wena U Ndzi Hlulerile, Ina Nta Ku landzela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Ku Landzela Hosi, Wena La Ndzi Feleke, Hambi Van’wana Va Ala, Ina Nta Ku Landzela."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "index": "173",
+  "number": 173,
+  "title": "Olo Kholo!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Olo kholo olushushu, Lungoyik’ intshaba,",
+        "Lungothuswa nazintsizi, Lubheka phambili,",
+        "Lubheka phambili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Alubuki ukusola Phantsi koqeqesho,",
+        "Koko nase lusizini Lwayama ngo-Thixo,",
+        "Lwayama ngo-Thixo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ukhol’ olukhazimlayo, Naxa kuvuthuza,",
+        "Aloyikiswa zingozi, Nasithokothoko,",
+        "Nasithokothoko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Luthwala zonk’ inkxwaleko, Kunye nezigxeko;",
+        "Lungeze lutshoniswe nto, Alunge khohliswe.",
+        "Alunge khohliswe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nkosi ndiphe olo kholo Lona ndothi ngalo",
+        "Ndibe naKho ukungcamla Okwanaphakade;",
+        "Okwanaphakade."
+      ]
+    }
+  ],
+  "revision": 1
+}

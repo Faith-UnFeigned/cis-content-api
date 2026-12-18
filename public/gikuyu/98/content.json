@@ -1,0 +1,53 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Ruagirira Ngai (NZK 68)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rũagĩrĩra Ngai gũũkũ thĩ ona thĩĩna ũngĩingĩha mũno",
+        "Rũaro-inĩ nĩho  ũrĩĩthiaga mehia mangĩritũha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩtũrũũgame wega igũrũ rĩa rwaro,Rwaro nĩ Kristo wiki",
+        "Nĩho he thayũ tũngĩrũũgame gĩtĩ-inĩ gĩake kĩa ũnene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rũagĩrĩra o ũhoro wa ma wĩna ngoro theru na wĩtĩkio",
+        "Rũaro-inĩ nĩho ũngĩhotera wonje waku mũnene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩtũrũũgame wega igũrũ rĩa rwaro,Rwaro nĩ Kristo wiki",
+        "Nĩho he thayũ tũngĩrũũgame gĩtĩ-inĩ gĩake kĩa ũnene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rũagĩrĩra ũhoro wa ma,ona waikara nĩũkahootana",
+        "Rũaro-inĩ niho ũgaakenera mbara ĩno yathira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩtũrũũgame wega igũrũ rĩa rwaro,Rwaro nĩ Kristo wiki",
+        "Nĩho he thayũ tũngĩrũũgame gĩtĩ-inĩ gĩake kĩa ũnene."
+      ]
+    }
+  ],
+  "revision": 1
+}

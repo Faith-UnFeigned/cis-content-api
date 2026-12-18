@@ -1,0 +1,84 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "As' Ens' Eyio Engiya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "As' ens' eyio engiya,",
+        "Nor' omochi' omuya;",
+        "Orabeo botambe,",
+        "N'omosunte toiyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Totinyigw' amariga,",
+        "Obororo bosire",
+        "Mbari kobara engaki,",
+        "'Mosunte toiyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bisieri bie chilulu,",
+        "As' omochi' omuya;",
+        "Chinchera chi'edhahabu,",
+        "N'omosunte toiyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Totinyigw' amariga,",
+        "Obororo bosire",
+        "Mbari kobara engaki,",
+        "'Mosunte toiyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bisieri bitasiekwe,",
+        "Gochi 'omochi' omuya;",
+        "Mach' obogim' asoka,",
+        "N'omosunte toiyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Totinyigw' amariga,",
+        "Obororo bosire",
+        "Mbari kobara engaki,",
+        "'Mosunte toiyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tibaganeti isase,",
+        "As'omochi' omuya;",
+        "Ng'ondi ner' omobaso,",
+        "N'omosunte toiyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Totinyigw' amariga,",
+        "Obororo bosire",
+        "Mbari kobara engaki,",
+        "'Mosunte toiyo."
+      ]
+    }
+  ],
+  "revision": 2
+}

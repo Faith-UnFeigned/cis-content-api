@@ -1,0 +1,65 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "In E Ngimana Mochwere",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "In e ngimana mochwere",
+        "moloyo duto me piny;",
+        "E wuodha duto me piny ka,",
+        "Jawar yie awuoth kodi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodi Ruoth, kodi Ruoth,",
+        "Kodi Ruoth, kodi Ruoth;",
+        "E wuodha duto me piny ka,",
+        "Jawar yie awuoth kodi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ok alem ne mor mar pinyni,",
+        "ok alem mond` ayud dwong`;",
+        "Na ti gi mor kat e chandruok,",
+        "Yie mondo awuoth kodi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodi Ruoth, kodi Ruoth,",
+        "Kodi Ruoth, kodi Ruoth;",
+        "Na ti gi mor kat e chandruok,",
+        "Yie mondo awuoth kodi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Telna e pinyni mar mudho",
+        "ting`a mondo alo piny;",
+        "Eka mondo adonj kodi",
+        "e ngima ma ok norum."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodi Ruoth, kodi Ruoth,",
+        "Kodi Ruoth, kodi Ruoth;",
+        "Eka mondo adonj kodi",
+        "E ngima ma ok norum."
+      ]
+    }
+  ],
+  "revision": 2
+}

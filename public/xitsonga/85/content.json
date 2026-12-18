@@ -1,0 +1,37 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Xikwembu Xi Endle Tintshava",
+  "title_english": "I Sing The Mighty Power",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xikwembu Xi Endle Tintshava To Hlamarisa,",
+        "Xi Andlala Ni Malwandle Xi AkaNi Mpfhuka,",
+        "Ndzi Yimba Vutlhari Lebyi Endleke Ro Dyambu,",
+        "Xi Endle Na Wo N’weti Na To Tinyeleti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hosi Yina Byo Vunene Byo Nyiks Swakudya,",
+        "Yi Tumbuluxe Hinkwaswo Swi Ri Leswinene,",
+        "Hi Swona Swihlamariso Matlhelo Hinkwawo,",
+        "Laha Ndzi Fambaka Kona Na Le Henhlahenhla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Swiluva Ni Swimilani Swi Dzunisa Wena,",
+        "Mapapa Hambi Swidzedze Swi Fuma Hi Wena,",
+        "Hi Nga Ya Kwihi Ni Kwihi Hinkwaku U Kona."
+      ]
+    }
+  ]
+}

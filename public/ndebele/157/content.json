@@ -1,0 +1,59 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Isikathi Sokuvuna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lowo ohamba ekhaya",
+        "Efaza inhlwanyelo",
+        "Angalali, enothando",
+        "U yothola umusa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qaphelake wena mlimi!, Amabel’ a semahle",
+        "Ku sondela ukuvama, Amasim’ a vuthiwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A yehliswa amazolo",
+        "Li khanyiswe nelanga",
+        "Izithelo si zophiwa",
+        "Ngamandla aphezulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qaphelake wena mlimi!, Amabel’ a semahle",
+        "Ku sondela ukuvama, Amasim’ a vuthiwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wen’ u ngethuki wesabe",
+        "Hlwanyela u ngadinwa",
+        "Nanxa ku nzima qinisa",
+        "U zobutha ngesihle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qaphelake wena mlimi!, Amabel’ a semahle",
+        "Ku sondela ukuvama, Amasim’ a vuthiwe"
+      ]
+    }
+  ],
+  "revision": 1
+}

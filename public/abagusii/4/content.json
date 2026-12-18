@@ -1,0 +1,56 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Togi' Okobua Kwa Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Togi'okobua kwa Yeso",
+        "Malaika sasima,",
+        "Ret'egutwa y'obogambi,",
+        "mobekere Yeso;",
+        "Ret'egutwa y'obogambi,",
+        "mobekere Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Nw'abachore b'Omonene,",
+        "mwaborigwe nere,",
+        "Moiogi'Oyobatotitie",
+        "As'Obuya bwaye;",
+        "Motogi'Oyobatoririe'",
+        "As'Obuya bwaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na inwe abanto bonsi",
+        "mor' ase ense eye,",
+        "'Howse hwonsi nobwaye,",
+        "mobeker'egutwa;",
+        "'Bonene hwonsi nobwaye,",
+        "mobeker'egutwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Amo n'omoganda'gigoro,",
+        "Natomosasime,",
+        "Ntosange am'ogotera,",
+        "Komoa 'bonene;",
+        "Ntosange am'ogotera,",
+        "Komoa 'bonene."
+      ]
+    }
+  ],
+  "revision": 2
+}

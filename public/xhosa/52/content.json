@@ -1,0 +1,38 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Mthombo Wentsikelelo Zonke",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yiza Mthombo wosindiso, Ndikudumisa wena;",
+        "Lo misinga eyenceba Ifanel’ ukubongwa;",
+        "Ndifundis’ ukuhlonela Imfesane yaKho kum;",
+        "Izele intliziyo yam Luthando nemvuyiso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiza kuzifunela mna Ilitye lokuphila;",
+        "Ndithemba isisa saKho Ukufika ekhaya;",
+        "U-Yesu wandingenisa Emhlambini ka-Thixo,",
+        "Wandisindis’ engozini Ngalo igazi laKhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinetyala elikhulu Ngolo fefe lwaKho kum,",
+        "Vumel’ ukulunga kwaKho Ndibuyiselwe kuWe;",
+        "Kuba ndinezono Nkosi, ndiyaziphosa kuWe;",
+        "Yiyo le intliziyo yam, Beka uphawu lwaKho."
+      ]
+    }
+  ],
+  "revision": 1
+}

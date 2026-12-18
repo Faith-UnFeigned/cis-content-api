@@ -1,0 +1,67 @@
+{
+  "index": "456",
+  "number": 456,
+  "title": "Yes’Arankunda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iy'inzir'icuz'umwijima,",
+        "Yes'aranyeger'akambwira;",
+        "Ati: “Komera mwana wanjye,",
+        "Ndagukunda.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Arankunda bihebuje pe!",
+        "Urukundo rutadohoka.",
+        "Ampaz'umunezero mwinshi,",
+        "Arankunda!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu minsi mib'arandengera,",
+        "Akandwanaho mu makuba.",
+        "Andokora mu byago byose,",
+        "Arankunda!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ibyo mw'isi birarangira,",
+        "Bikayonga bigashiraho.",
+        "Arik'urukundo rwa Yesu,",
+        "Ruhoraho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yaryamishijwe mu muvure,",
+        "Yabambwe no ku musaraba.",
+        "Ni jye yagiriraga rwose,",
+        "Arankunda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Kand'azagaruka mu bicu,",
+        "Aje kunjyana iwe mw'ijuru.",
+        "Tuzasingiz'urukundo rwe,",
+        "Mu ndirimbo."
+      ]
+    }
+  ]
+}

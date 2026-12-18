@@ -1,0 +1,41 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Ncibotu",
+  "title_english": "How Sweet",
+  "hymnal_references": "CS 432 AH 382 CH 458",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sunu mbu zuba bubotu, Ku mazuba onse,",
+        "Kusiya zyonse zya nyika, A kuyeya Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkubotu kumu paila kuti atu tubye,",
+        "Kuti tumusyome Mwami, Tata wakujulu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkubotu kumvwa majwi alumuno Kuzwa kwakwe,",
+        "Kugusya misozi yonse. Akuya kujulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Swebo tatuzyi kugusya zibi muli ndiswe,",
+        "Walo ubona mu moyo ula tuma luse."
+      ]
+    }
+  ]
+}

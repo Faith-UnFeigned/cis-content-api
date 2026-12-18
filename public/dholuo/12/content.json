@@ -1,0 +1,65 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Ji Duto Mondo Wer Wendni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ji duto mondo wer wendni,",
+        "Denduru nying Yesu Ruodhwa!",
+        "Nyisuru duong` Nyasaye Ruodhwa,",
+        "Denduru nying Yesu Ruodhwa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Denduru nyinge, denduru nyinge,",
+        "Nying Ruodhwa obedi gi pak.",
+        "Denduru nyinge, denduru nyinge,",
+        "Denduru nyinge Yesu Ruodhwa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Otieko luorowa duto;",
+        "Denduru nying Yesu Ruodhwa!",
+        "Oketho teko mar Satan,",
+        "Denduru nying Yesu Ruodhwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Denduru nyinge, denduru nyinge,",
+        "Nying Ruodhwa obedi gi pak.",
+        "Denduru nyinge, denduru nyinge,",
+        "Denduru nyinge Yesu Ruodhwa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oruako Jo malokrene;",
+        "Denduru nying Yesu Ruodhwa!",
+        "Rembe oluoko jo moyie;",
+        "Denduru nying Yesu Ruodhwa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Denduru nyinge, denduru nyinge,",
+        "Nying Ruodhwa obedi gi pak.",
+        "Denduru nyinge, denduru nyinge,",
+        "Denduru nyinge Yesu Ruodhwa!"
+      ]
+    }
+  ],
+  "revision": 2
+}

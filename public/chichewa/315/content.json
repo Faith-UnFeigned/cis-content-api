@@ -1,0 +1,54 @@
+{
+  "index": "315",
+  "number": 315,
+  "title": "Mmene Ine Ndiri Mwana",
+  "title_english": "I Will Early Seek The Saviour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mmene ine ndiri mwana Ndzaphunzira zacezo;",
+        "Ndidzamtsata Yesu yekha, M’njira ya mabvutoyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inde, Yesu andikonda, Ine ndikudziwadi",
+        "Kuti Yesu andikonda, Nandiferakelelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzanka komwe andiuza Sinnacepe konse bi,",
+        "Pakuyenda m’njira yace, Pena mcifuniro ’ce."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inde, Yesu andikonda, Ine ndikudziwadi",
+        "Kuti Yesu andikonda, Nandiferakelelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iye Mpopulumukira Kwa zoipa zathuzo,",
+        "Iye anditsogolera, Ndikalowe mmambamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inde, Yesu andikonda, Ine ndikudziwadi",
+        "Kuti Yesu andikonda, Nandiferakelelo."
+      ]
+    }
+  ],
+  "revision": 1
+}

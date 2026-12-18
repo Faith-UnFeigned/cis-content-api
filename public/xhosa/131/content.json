@@ -1,0 +1,38 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "Njengo-Yesu Ngakumbi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndingaba njengo-Yesu; O Msindisi, hlala nam,",
+        "Ngoxolo nangothando, Ndenze ndikuthobele;",
+        "Ndithi xa ndihambayo, Khona aph’ elizweni;",
+        "Ndibe hlwempu ngomoya--O, Msindisi hlala nam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ihlungul’ eliva-nje, kanjalo uyambona,",
+        "Nonqhatyana x’ awayo, ’Nene wosabela kum,",
+        "Yena wondifundisa, Andixolele konke;",
+        "Ndinga ndingaba nyulu--O, Msindisi hlala nam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndingaba njengo-Yesu, Xa ndithandazayo nam;",
+        "Ndiphumle ndingakuYe, Kumlamb’ ozolileyo;",
+        "Ndizelwe nguYe ’kutsha, Ndivum’ intando yaKhe;",
+        "Ndingatyeba ngokholo--O, Msindisi hlala nam"
+      ]
+    }
+  ],
+  "revision": 1
+}

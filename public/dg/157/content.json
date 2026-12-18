@@ -1,0 +1,48 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Chante alléluia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chante alléluia au Seigneur",
+        "(Chante alléluia au Seigneur)",
+        "Chante alléluia au Seigneur",
+        "(Chante alléluia)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chante alléluia, chante alléluia",
+        "(Alléluia)",
+        "Chante alléluia au Seigneur",
+        "(Chante alléluia au Seigneur)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chante alléluia au Seigneur",
+        "(Chante alléluia au Seigneur)",
+        "Chante alléluia au Seigneur",
+        "(Chante alléluia)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chante alléluia, chante alléluia",
+        "(Alléluia)",
+        "Chante alléluia au Seigneur",
+        "(Chante alléluia au Seigneur)"
+      ]
+    }
+  ],
+  "revision": 1
+}

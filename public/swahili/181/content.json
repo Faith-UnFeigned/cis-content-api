@@ -1,0 +1,53 @@
+{
+  "index": "181",
+  "number": 181,
+  "title": "Mahali pa Maji",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mahali pa maji mazuri, maji ya uzima,",
+        "Anapotungojea Yesu, tutakaribishwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mahali pa maji mazuri, penye maji ya uzima,",
+        "Tutakaa na Mwokozi, chemchemi ya uzima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tunapochoka safarini, tamu kupumzika.",
+        "Panapo maji ya uzima, yatufurahisha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mahali pa maji mazuri, penye maji ya uzima,",
+        "Tutakaa na Mwokozi, chemchemi ya uzima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Una kiu? uje kwa Yesu, utaburudishwa,",
+        "Yesu yu maji ya uzima, unywe uokoke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mahali pa maji mazuri, penye maji ya uzima,",
+        "Tutakaa na Mwokozi, chemchemi ya uzima."
+      ]
+    }
+  ],
+  "revision": 1
+}

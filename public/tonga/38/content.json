@@ -1,0 +1,57 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "A Tu Ime Aõbwe",
+  "title_english": "Firmly Stand For God",
+  "hymnal_references": "CS 509",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A muyume munzila ya Mwami Na kuba mapenzyi a tupenzya,",
+        "I &#212;bwe li la pa nguzu a bumi Mubi na swena a fwa fwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twi mikile a Bbwe, A nguzu, tu ime",
+        "ABbwe eli ngu Klistu Na twa zu mamana",
+        "Tu ya ku yuma Munkamu ya bana Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A muyume mu kasimpe aka a ku ta yowa, a ku syomeka;",
+        "IBbwe li like li la pa nguzu Munyika ya  ma penzyi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twi mikile a Bbwe, A nguzu, tu ime",
+        "ABbwe eli ngu Klistu Na twa zu mamana",
+        "Tu ya ku yuma Munkamu ya bana Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A mu yume muzwi lyakwe Leza Na li mukisya, lili kasimpe",
+        "IBbwe lyalo lipa ku umuuna Maka tazyo naa maana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twi mikile a Bbwe, A nguzu, tu ime",
+        "ABbwe eli ngu Klistu Na twa zu mamana",
+        "Tu ya ku yuma Munkamu ya bana Leza."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "index": "413",
+  "number": 413,
+  "title": "Si la carga es pesada",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si la carga es pesada,",
+        "mirad a Dios;",
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Levantad la vista al cielo,",
+        "mirad a Dios;",
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "El deber os llama, hermanos,",
+        "mirad a Dios;",
+        "pues dejad placeres vanos,",
+        "mirad a Dios."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Levantad la vista al cielo,",
+        "mirad a Dios;",
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cuando el mal parece fuerte,",
+        "mirad a Dios;",
+        "si os espanta aún la muerte,",
+        "mirad a Dios."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Levantad la vista al cielo,",
+        "mirad a Dios;",
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ]
+    }
+  ],
+  "revision": 1
+}

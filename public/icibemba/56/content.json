@@ -1,0 +1,68 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Naendawike Ukutali",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naendawike kutali, Nomba ndebwela;",
+        "Mpulumushi shafulile, Nomba ndebwela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndebwela ndebwela, Nanako kwenda;",
+        "Mumpokelele mwe Mfumu, Nomba ndebwela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nanaka ne mpulumushi, Nomba Ndebwela;",
+        "Kutemwa kobe ndefwaya, Nomba ndebwela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndebwela ndebwela, Nanako kwenda;",
+        "Mumpokelele mwe Mfumu, Nomba ndebwela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bucetekelo bweka fye, Nomba ndebwela;",
+        "Yesu amfwilile ine, Nomba ndebwela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndebwela ndebwela, Nanako kwenda;",
+        "Mumpokelele mwe Mfumu, Nomba ndebwela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndenakila m'lopa wakwe, Nomba Ndebwela;",
+        "Munsambe ndebuta tutu, Nomba ndebwela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndebwela ndebwela, Nanako kwenda;",
+        "Mumpokelele mwe Mfumu, Nomba ndebwela."
+      ]
+    }
+  ],
+  "revision": 1
+}

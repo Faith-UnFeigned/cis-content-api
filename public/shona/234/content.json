@@ -1,0 +1,68 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Jesu Mwenje Wepasi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngirosi dzinoimba, Jesu mwenje wepasi",
+        "Mbiri kunaye mambo, Jesu mwenje wepasi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Famba mumwenje, Uya kumadonhwe ane tsitsi",
+        "Uti penyere nguva nenguva, Jesu mwenje wepasi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndudzi dzese farayi, Jesu mwenje wepasi",
+        "Farayi newedenga, Jesu mwenje wepasi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Famba mumwenje, Uya kumadonhwe ane tsitsi",
+        "Uti penyere nguva nenguva, Jesu mwenje wepasi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wedenga womukudza, Jesu mwenje wepasi",
+        "Kristu Tenzi narini, Jesu mwenje wepasi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Famba mumwenje, Uya kumadonhwe ane tsitsi",
+        "Uti penyere nguva nenguva, Jesu mwenje wepasi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muchinda werukudzo, Jesu mwenje wepasi",
+        "Zuva rekururama, Jesu mwenje wepasi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Famba mumwenje, Uya kumadonhwe ane tsitsi",
+        "Uti penyere nguva nenguva, Jesu mwenje wepasi"
+      ]
+    }
+  ],
+  "revision": 1
+}

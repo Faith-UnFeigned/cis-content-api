@@ -1,0 +1,49 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Go Šegofale Kopano",
+  "title_english": "Blest Be The Tie",
+  "hymnal_references": "CH 432 AH 481",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go šegofale",
+        "Kopano leratong",
+        "Bogwera mokhwi",
+        "Bo swane le bja legodimong:"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka pele ga terone",
+        "Re lla ka thapelo",
+        "Maikemišetšo a rena",
+        "Ke a tee go fihla khutšong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mathwenyego ohle",
+        "Le yona merwalo",
+        "Le go llelana ga rena",
+        "Le kwelano bohloko"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge re kgaogana",
+        "re kwa bohloko",
+        "Eupša re tshepa gore",
+        "Re tlo kopana gape"
+      ]
+    }
+  ]
+}

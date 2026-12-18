@@ -1,0 +1,56 @@
+{
+  "index": "181",
+  "number": 181,
+  "title": "Nyinirai Oro Riingi (NZK 139)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyinĩrai oro rĩĩngĩ, Ciugo cia Ngai cia muoyo;",
+        "Wega wake ndĩwonage, ciugo icio cia muoyo,",
+        "Ciugo ici njega, Ii na ũhoro wa ma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ciugo njega ii na muoyo, ciugo njega cia Ngai,",
+        "Ciugo njega ii na muoyo, ciugo njega cia Ngai."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kristo nĩatũheete ithuothe, Ciugo cia Ngai cia muoyo;",
+        "ũrĩa wĩ na meehia nĩaigue, ciugo icio cia muoyo;",
+        "Iheanagwo tũhũ, nĩguo itũhonokie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ciugo njega ii na muoyo, ciugo njega cia Ngai,",
+        "Ciugo njega ii na muoyo, ciugo njega cia Ngai."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ciugo njega cia Injili, Ciugo cia Ngai cia muoyo;",
+        "Nĩirehagĩre andũ thaayũ, Ciugo icio cia muoyo,",
+        "Nĩ icio itũtheragia, Na ũthingu wa Kristo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ciugo njega ii na muoyo, ciugo njega cia Ngai,",
+        "Ciugo njega ii na muoyo, ciugo njega cia Ngai."
+      ]
+    }
+  ],
+  "revision": 1
+}

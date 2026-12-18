@@ -1,0 +1,69 @@
+{
+  "index": "189",
+  "number": 189,
+  "title": "Mimina Upya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mimina upya, nguvu toka juu,",
+        "Tupe pendo lako, ewe Mwokozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twakusihi sana, Yesu Mwokozi,",
+        "Tubatize upya, kwa Roho leo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwako twalia, wenye maovu,",
+        "Osha moyo wetu, ututakase."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twakusihi sana, Yesu Mwokozi,",
+        "Tubatize upya, kwa Roho leo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kipaji cha juu, kitume kwetu,",
+        "Tubariki sasa, utufariji."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twakusihi sana, Yesu Mwokozi,",
+        "Tubatize upya, kwa Roho leo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Isikilize, kwa moyo wazi,",
+        "Sauti ya Roho, ubarikiwe.",
+        "Meza ya Bwana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twakusihi sana, Yesu Mwokozi,",
+        "Tubatize upya, kwa Roho leo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Maso Na Maso Na Khristu",
+  "title_english": "Face To Face",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Maso na maso na Khristu;",
+        "ndamkwima uli ine?",
+        "Pakuwonana na Yesu,",
+        "Uyo wakandifwira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamkuwonana na Yesu,",
+        "kuseri kwa mitambo;",
+        "Ndamkuwona mtaski wane,",
+        "mu uchindami wake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sono nkhumwoneska chara,",
+        "mkazimuzimu pera Zuwa",
+        "lira ndakumwona,",
+        "mu uchindami wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamkuwonana na Yesu,",
+        "kuseri kwa mitambo;",
+        "Ndamkuwona mtaski wane,",
+        "mu uchindami wake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakumara suzgo lose,",
+        "nthenda na nyifwa wuwo;",
+        "Pakunozgeka kwa charu;",
+        "ndamkuhenera nadi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamkuwonana na Yesu,",
+        "kuseri kwa mitambo;",
+        "Ndamkuwona mtaski wane,",
+        "mu uchindami wake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pa zuwa la vitumbiko,",
+        "ndamkumuwona Yesu;",
+        "Muponoski wane uyo,",
+        "wakanditemwa ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamkuwonana na Yesu,",
+        "kuseri kwa mitambo;",
+        "Ndamkuwona mtaski wane,",
+        "mu uchindami wake"
+      ]
+    }
+  ]
+}

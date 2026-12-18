@@ -1,0 +1,65 @@
+{
+  "index": "316",
+  "number": 316,
+  "title": "Hay un mundo feliz más allá",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hay un mundo feliz más allá,",
+        "donde ángeles cantan en luz",
+        "tributando eterno loor",
+        "al invicto, glorioso Jesús."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En el mundo feliz",
+        "reinaremos con nuestro Señor,",
+        "en el mundo feliz",
+        "reinaremos con nuestro Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cantaremos con gozo a Jesús,",
+        "al Cordero que nos rescató,",
+        "que con sangre vertida en la cruz",
+        "los pecados del mundo quitó."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En el mundo feliz",
+        "reinaremos con nuestro Señor,",
+        "en el mundo feliz",
+        "reinaremos con nuestro Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Para siempre en el mundo feliz",
+        "con los santos daremos honor",
+        "al invicto, glorioso Jesús,",
+        "a Jesús, nuestro Rey y Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En el mundo feliz",
+        "reinaremos con nuestro Señor,",
+        "en el mundo feliz",
+        "reinaremos con nuestro Señor."
+      ]
+    }
+  ],
+  "revision": 1
+}

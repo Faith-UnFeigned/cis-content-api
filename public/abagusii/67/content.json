@@ -1,0 +1,84 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Nyasa' Abarende Botambe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyasa' abarende botambe;",
+        "Abateneni' abarae",
+        "Buna abanchani baye;",
+        "Nyasa' abarende botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Erio (erio) tororane,",
+        "Tororan' omoerio (moerio)",
+        "Erio (erio) tororane,",
+        "Nyasa' abarende botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyasa' abarende botambe,",
+        "Ababise n'echimbaba",
+        "Endagera ebaisane;",
+        "Nyasa' abarende botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Erio (erio) tororane,",
+        "Tororan' omoerio (moerio)",
+        "Erio (erio) tororane,",
+        "Nyasa' abarende botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyasa' abarende botambe,",
+        "Ase emechando yonsi",
+        "Abaagate kegima,",
+        "Nyasa' abarende botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Erio (erio) tororane,",
+        "Tororan' omoerio (moerio)",
+        "Erio (erio) tororane,",
+        "Nyasa' abarende botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nyasa' abarende botambe,",
+        "Mobe n'obwanchani mwensi",
+        "'Siri' obwoba bw'amakweri,",
+        "Nyasa' abarende botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Erio (erio) tororane,",
+        "Tororan' omoerio (moerio)",
+        "Erio (erio) tororane,",
+        "Nyasa' abarende botambe."
+      ]
+    }
+  ],
+  "revision": 2
+}

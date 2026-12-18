@@ -1,0 +1,50 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Mbwezi Muweme Ndi Yesu",
+  "title_english": "What A Friendwe Have In Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bwezi muweme ndi Yesu,",
+        "wakuyegha viheni,",
+        "Tingaphara M'bwezi",
+        "muweme suzgo ndi zose,",
+        "Kwa Chiuta mkuromba, Ise tikujitorera,",
+        "vya kuwinya tawene,",
+        "Pakureka kuya navyo",
+        "Kwa Chiuta m'kuromba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kasi tiri kuyezgeka,",
+        "panji tikusuzgika?",
+        "Ntha tingagongowangapo,",
+        "tiyenge ku mwenecho",
+        "Ka tim'wonenkhu munyake,",
+        "mbwezi wakweghamako",
+        "Yesu wakutimanyiska,",
+        "timphalir mwenecho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kasi tiri na vizito,",
+        "vyatinyekezga ise?",
+        "Tiri na movwiri withu,",
+        "m'phalirani m'kuromba",
+        "Kasi tiri na wabali,",
+        "awo wakutipata?",
+        "Yesu watisungilire,",
+        "na kutisanguruska."
+      ]
+    }
+  ]
+}

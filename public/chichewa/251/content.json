@@ -1,0 +1,73 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Kulira Sikanthu",
+  "title_english": "Weeping Will Not Save Us",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kulira sikanthu  Ngakhale nkhope igwe,",
+        "Singaletse matsoka, Singatsuke machismo ",
+        "Kulira sikanthu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu nafa pa mtanda, Yesu nandiferatu,",
+        "Yesu andilindira Kundi pulumutsa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nchitonso sikanthu  Ngakhale ikometse",
+        "Maganizo oyera, Sangandikonzetsenso ",
+        "Nchitonso sikanthu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu nafa pa mtanda, Yesu nandiferatu,",
+        "Yesu andilindira Kundi pulumutsa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kudikira sikanthu  Ndigona wotayika",
+        "Ndimva kuitanantu; Kudika ndifa cabe ",
+        "Kudika sikanthu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu nafa pa mtanda, Yesu nandiferatu,",
+        "Yesu andilindira Kundi pulumutsa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu Mpulumutsi Amene nandifera,",
+        "Ndikhulupira Inu, Mundipulumutsenso ",
+        "Mundipulumutsa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu nafa pa mtanda, Yesu nandiferatu,",
+        "Yesu andilindira Kundi pulumutsa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,99 @@
+{
+  "index": "264",
+  "number": 264,
+  "title": "Tšatši Le Lekgethwa La Jehofa",
+  "title_english": "Holy Day, Jehova's Rest",
+  "hymnal_references": "CH 654",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Letšatši le le kgethwa",
+        "La Jehofa Morena",
+        "Ke lona la bošupa",
+        "Le kgethilwe ke Yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le 'amogele, Le amogele",
+        "Re a go thabela",
+        "Go ikhutša go Jehofa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mošomo o feditšwe",
+        "Sabata sešo e thome",
+        "Mme a le šegofatša",
+        "Ke ka moo re ikhutšago"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le 'amogele, Le amogele",
+        "Re a go thabela",
+        "Go ikhutša go Jehofa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Batho ba le fetotše",
+        "Ba kgetha la pele",
+        "Hlokomela ka mo Beibeleng",
+        "Ga e bolele bjalo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le 'amogele, Le amogele",
+        "Re a go thabela",
+        "Go ikhutša go Jehofa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ba bantši bona ba re",
+        "Sontaga e lokile",
+        "Eupša puku 'a Morena",
+        "Yona e a ba phegiša"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le 'amogele, Le amogele",
+        "Re a go thabela",
+        "Go ikhutša go Jehofa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ka bala mme ka bona",
+        "Molao wa Sabata",
+        "Ka pele ka ikokobetša",
+        "Tseleng ye ya nnete"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le 'amogele, Le amogele",
+        "Re a go thabela",
+        "Go ikhutša go Jehofa"
+      ]
+    }
+  ]
+}

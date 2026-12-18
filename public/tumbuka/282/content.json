@@ -1,0 +1,39 @@
+{
+  "index": "282",
+  "number": 282,
+  "title": "Mwe Viding'indi Na Mazgu",
+  "title_english": "Ten Thousand Harps",
+  "hymnal_references": "CS 342",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwe viding'indi na mazgu vikutamika Fumu,",
+        "Yesu m'chanya ngwakukondwa wakulamula vyose,",
+        "Wakhala pa chizumbe Mponoski wakUwusa,",
+        "Aleluya, Aleluya, Aleluyal Amen"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mphumphu yinu tamuvwala Fumu ya uchindami,",
+        "Chitemwa chinu ntchandanda kwa wanthu wiru wose,",
+        "Wanthu winu mkukondwa wazakumuwonani,",
+        "Aleluya! Aleluya! Aleluya! Amen"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fumu izani luwiro tikumkhumbani nadi,",
+        "Pakwizakiza dazi'lo mchanya, charu vyam' mala,",
+        "Tamkulizga mingoli na kupa ntchindi Fumu,",
+        "Aleluya! Aleluya! Aleluya! Amen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "index": "240",
+  "number": 240,
+  "title": "Eira Yarurw' As' Abegenete",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eira yaruru' as'abagenete,",
+        "\"Ngocha nde bwango",
+        "mbair' abar'abane;",
+        "Morende mono goika nachire,",
+        "Timorara buna abande renda\"."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Morende mono goika nachire,",
+        "Nimbae ense\" N'eira yaye;",
+        "\"Soa 'mogoko, namotimoke,",
+        "Monyore chigutwa,",
+        "mobwate mono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Torende mono as'ogosaba,",
+        "Nacher'abande buna omoibi;",
+        "Twamanyire nigo are ang'e,",
+        "Ko titomanyeti rituko renda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Morende mono goika nachire,",
+        "Nimbae ense\" N'eira yaye;",
+        "\"Soa 'mogoko, namotimoke,",
+        "Monyore chigutwa,",
+        "mobwate mono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ee! ntore na ogosemeria,",
+        "Ng'a Yeso Omonene oito nache;",
+        "Chiira chiaye nechi'ekeene,",
+        "\"Mbwango ndach' aseigo",
+        "mobwate mono\"."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Morende mono goika nachire,",
+        "Nimbae ense\" N'eira yaye;",
+        "\"Soa 'mogoko, namotimoke,",
+        "Monyore chigutwa,",
+        "mobwate mono."
+      ]
+    }
+  ],
+  "revision": 2
+}

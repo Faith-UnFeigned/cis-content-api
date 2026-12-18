@@ -1,0 +1,72 @@
+{
+  "index": "039",
+  "number": 39,
+  "title": "’Dwala Eliqinileyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "uJesu li Dwala lami, NguYe uSindiso lwami",
+        "Ngi ngeze ngathemb’ okwami, Ngophaswa yiDwala lami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uJesu Krestu liDwala",
+        "Konk’ okunye ku zodlula",
+        "Konk’ okunye ku zodlula"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nobumnyama bu phambi kwam’, Ma ngi ngozeli, Themba lam’",
+        "Nez’phepho endleleni yam’ Ma ngi ngalahl’ inkolo yam’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uJesu Krestu liDwala",
+        "Konk’ okunye ku zodlula",
+        "Konk’ okunye ku zodlula"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Isifungo si qinile, Kulabo abamthembile",
+        "Nanxa mina ngi dangele, uJesu ngi samthembile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uJesu Krestu liDwala",
+        "Konk’ okunye ku zodlula",
+        "Konk’ okunye ku zodlula"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nxa ku khala’ itilongo, KuYena ngi khuphukele",
+        "Ngi gqokiswe ngobungcwele, Es’ godlweni ngi yovela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uJesu Krestu liDwala",
+        "Konk’ okunye ku zodlula",
+        "Konk’ okunye ku zodlula"
+      ]
+    }
+  ],
+  "revision": 1
+}

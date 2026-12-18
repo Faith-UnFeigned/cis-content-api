@@ -1,0 +1,69 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "Lesa 'Be Nemwe",
+  "title_english": "God Be With You!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lesa'be nemwe tukumane; Amutungulula bwino,",
+        "Amufimba no luse lwakwe; Lesa 'be nemwe tukumane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu twakumana, bonse fye kuli Yesu;",
+        "Lintu twakumana, Lesa 'be nemwe tukumane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lesa 'be nemwe tukumane, Amufimba na mapindo,",
+        "Amwikushisha na mana; Lesa 'be nemwe tukumane"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu twakumana, bonse fye kuli Yesu;",
+        "Lintu twakumana, Lesa 'be nemwe tukumane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lesa 'be nemwe tukumane, Lintu muli mumacusho,",
+        "Alemukumba nshiku pe, Lesa 'be nemwe tukumane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu twakumana, bonse fye kuli Yesu;",
+        "Lintu twakumana, Lesa 'be nemwe tukumane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lesa 'be nemwe tukumane, Amwisusha no kutemwa,",
+        "A-lesha imfwa kuli mwe, Lesa 'be nemwe tukumane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu twakumana, bonse fye kuli Yesu;",
+        "Lintu twakumana, Lesa 'be nemwe tukumane."
+      ]
+    }
+  ],
+  "revision": 1
+}

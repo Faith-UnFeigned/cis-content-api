@@ -1,0 +1,65 @@
+{
+  "index": "231",
+  "number": 231,
+  "title": "Ande Onsi Gantangaine",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ande onsi gantang'aine,",
+        "Nindagende mwegenete;",
+        "Nkoinyora bun'ankwerete,",
+        "Akabambw'aria Kalwari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeso nandae botambe,",
+        "Yeso nandae and'onsi;",
+        "Omosani bw'Ogokumia,",
+        "Agankwer 'ase Kalwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nagokire komoigwera,",
+        "Nagokire gantangaine",
+        "'Gwancha kway'ogwansu ase nde,",
+        "Gochenire na Kalwari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeso nandae botambe,",
+        "Yeso nandae and'onsi;",
+        "Omosani bw'Ogokumia,",
+        "Agankwer 'ase Kalwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nindagende tinkoiroka,",
+        "Ngoke Kristo kare ang'e;",
+        "Nsemeretie komorora,",
+        "Yes'Omosani onkwerete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeso nandae botambe,",
+        "Yeso nandae and'onsi;",
+        "Omosani bw'Ogokumia,",
+        "Agankwer 'ase Kalwari"
+      ]
+    }
+  ],
+  "revision": 2
+}

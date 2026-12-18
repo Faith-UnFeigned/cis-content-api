@@ -1,0 +1,53 @@
+{
+  "index": "254",
+  "number": 254,
+  "title": "Na Sika Shwa Mbango",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulen'a ka na tabilwe; lizazi la unsufala;",
+        "Mi sepo ne i felile, konji Jesu ha A zuha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ku zibise litaba! A ku huweleze;",
+        "Ee, Mulena U zuhile, na si ka shwa mbango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U tisa puluso ya Hae, lusepe lilato la Hae,",
+        "A lu leka ka ku nyanda; kono Ha si ka shwa mbango."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ku zibise litaba! A ku huweleze;",
+        "Ee, Mulena U zuhile, na si ka shwa mbango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mawe manzwi a makaza! Jesu Wa pila, Wa busa;",
+        "U lu supelize nzila, kanti Ha si ka shwa mbango."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ku zibise litaba! A ku huweleze;",
+        "Ee, Mulena U zuhile, na si ka shwa mbango."
+      ]
+    }
+  ],
+  "revision": 1
+}

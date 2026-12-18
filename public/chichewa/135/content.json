@@ -1,0 +1,85 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Ndikonda Inu, Mbuyanga",
+  "title_english": "I Love Thee Better, Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikonda Inu, Mbuyanga,",
+        "Koposa zonsezo;",
+        "Chifukwa mwandipatsatu",
+        "Mtendere wanuwo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sanazinene zonsezo (zonsezo),",
+        "Za nsisi zakezo;",
+        "Sanazinene zonsezo (zonsezo)",
+        "Watsuka inenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mukhala mfupi ndineyo,",
+        "Koposa onsewo;",
+        "Ndikonda kuganiza ’Nu",
+        "Koposa zinazo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sanazinene zonsezo (zonsezo),",
+        "Za nsisi zakezo;",
+        "Sanazinene zonsezo (zonsezo)",
+        "Watsuka inenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwandikondwetsa, Mbuyanga,",
+        "Ndisangalaladi;",
+        "Popanda nsisi zanuzo",
+        "Sindingakondwei."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sanazinene zonsezo (zonsezo),",
+        "Za nsisi zakezo;",
+        "Sanazinene zonsezo (zonsezo)",
+        "Watsuka inenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ambuye wanga, Yesuyo,",
+        "Mkayenda nanedi,",
+        "Masiku onse pansipo",
+        "Ndidzakondweradi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sanazinene zonsezo (zonsezo),",
+        "Za nsisi zakezo;",
+        "Sanazinene zonsezo (zonsezo)",
+        "Watsuka inenso."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Walinganiswa, Walula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "uMahluli wosihlola, Lok’ okusifanele",
+        "Sofana yini negoli Kumbe si ngamanyela?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Solinganiswa yiNkosi, U lula wena;",
+        "Solinganiswa noMthetho, Noma u nzima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sozwa amazw’ amahle na?  Nceku ekholekile!",
+        "Noma koba ukulahlwa  Mona wena u lula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Solinganiswa yiNkosi, U lula wena;",
+        "Solinganiswa noMthetho, Noma u nzima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Si ngezw’ uMoy’ encenga na?  Si senethuba lomsa",
+        "Kumbe sephuze ku valwe  Si lotshwe, Ni lahliwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Solinganiswa yiNkosi, U lula wena;",
+        "Solinganiswa noMthetho, Noma u nzima."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,82 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "Kgalalelo Leineng La Gagwe.",
+  "title_english": "Glory To His Name",
+  "hymnal_references": "CS 300",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sefapanong M'phološi",
+        "O nkhwetše ke goelela",
+        "Hlapišo sebeng",
+        "Madi a tlotša pelo ya ka",
+        "Tumišang yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgalalelo leineng la Gagwe",
+        "Madi a tlotša pelo ya ka",
+        "Tumišang 'ina"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Poloko ya ka e 'a makatša",
+        "Jeso o mphološitše sebeng",
+        "Sefapanong ke moo a nkukilego",
+        "Tumišang yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgalalelo leineng la Gagwe",
+        "Madi a tlotša pelo ya ka",
+        "Tumišang 'ina"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Motswedi o phološago sebeng",
+        "Ke Thabile ge ke tsene",
+        "Jeso wa nkthekga wa nthuša",
+        "Tumišang yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgalalelo leineng la Gagwe",
+        "Madi a tlotša pelo ya ka",
+        "Tumišang 'ina"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Etla motswedi o bose",
+        "Itahlele dinaong tša Mophološi",
+        "Gona bjale o hlatswiwe sebeng",
+        "Tumišang yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgalalelo leineng la Gagwe",
+        "Madi a tlotša pelo ya ka",
+        "Tumišang 'ina"
+      ]
+    }
+  ]
+}

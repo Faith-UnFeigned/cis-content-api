@@ -1,0 +1,48 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Riitwa Ria Jesu Ni Riega (NZK 24)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rĩĩtwa rĩa Jesũ nĩ rĩega, Rĩrĩa tũkũrĩigua,",
+        "Rĩhonagia ngoro ciitũ, Na rĩgatũigana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngoro ĩrĩa ĩtihangĩtio, Nĩĩhonagio nĩrĩo,",
+        "Rĩhũũnagia ngoro hũũtu, Rĩkamĩhooreria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rĩĩtwa rĩu nĩ gĩtina, Nĩ ngo, na rĩũrĩro,",
+        "Nĩ mũthiithũ na ũtoonga, Na indo ciakwa ciothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesũ nĩwe Mũrutani, Mũraata, Mũriithi,",
+        "Kĩambĩrĩria, kĩrĩĩkĩro, Na indo ciakwa ciothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndingĩhota gũgũkumia, ũrĩa kwagĩrĩire,",
+        "No ũgooci ũyũ wakwa, Jesũ wĩtĩkĩre."
+      ]
+    }
+  ],
+  "revision": 1
+}

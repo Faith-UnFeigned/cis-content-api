@@ -1,0 +1,65 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Tokwan' Amang'an' Amabe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tokwan' amang'an' amabe",
+        "Korw' oromeme rwao;",
+        "'Nkoro eyarengererie",
+        "Atararwa omonwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Anchana inwe\", Er'otebire;",
+        "\"Bana igw'amachiko a Tata\"",
+        "\"Anchana inwe\", Er'otebire;",
+        "Abana igw' amachiko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Bwanchani obochenu mono,",
+        "Amo n' obosani bo;",
+        "'Boriri bw' egek' egeke",
+        "'Go borasarie bionsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Anchana inwe\", Er'otebire;",
+        "\"Bana igw'amachiko a Tata\"",
+        "\"Anchana inwe\", Er'otebire;",
+        "Abana igw' amachiko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Mang'an' amabe namango",
+        "Na ebirengererio;",
+        "'Kegosaria obosani",
+        "Ring'an' erimo ribe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Anchana inwe\", Er'otebire;",
+        "\"Bana igw'amachiko a Tata\"",
+        "\"Anchana inwe\", Er'otebire;",
+        "Abana igw' amachiko."
+      ]
+    }
+  ],
+  "revision": 2
+}

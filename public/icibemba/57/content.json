@@ -1,0 +1,66 @@
+{
+  "index": "057",
+  "number": 57,
+  "title": "Bonse Baleumfwa Amashiwi",
+  "title_english": "Whosoever Heareth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bonse baleumfwa amashiwi,",
+        "Tumeni ilandwe mu calo conse,",
+        "Soseni ilandwe kuli bonse,",
+        "\"Iseni bonse mwandi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Iseni bonse mwe balubile,\"",
+        "Yesu alefwaya bonse ukwisa;",
+        "Tata watemwika atwita nomba,",
+        "\"Iseni bonse mwandi.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imwe muleisa mwikokola,",
+        "Lesa amupela inshita nomba;",
+        "Yesu Mupusushi ali nshila,",
+        "\"Iseni bonse nomba.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Iseni bonse mwe balubile,\"",
+        "Yesu alefwaya bonse ukwisa;",
+        "Tata watemwika atwita nomba,",
+        "\"Iseni bonse mwandi.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amashiwi aya e yacine,",
+        "Lesa asosele kuli ‘mwe bonse;",
+        "\"Ndefwayo kupelo mweo pe na pe,",
+        "Iseni bonse nomba.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Iseni bonse mwe balubile,\"",
+        "Yesu alefwaya bonse ukwisa;",
+        "Tata watemwika atwita nomba,",
+        "\"Iseni bonse mwandi.\""
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,50 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Nchw' Ensoko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nchw' Ensoko ya Ker'egesio,",
+        "Ninter'obuya bwao,",
+        "Maber'amang'ataere,",
+        "Agere tokobake.",
+        "Nyegerie kogosasima,",
+        "Nyorok'obuya bwao,",
+        "'Gosemeria Kw'Obonene,",
+        "Nkor'eichorw'obwanchani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nateneniri 'Ebenesa*,",
+        "kwandendire goik'aa,",
+        "Nasemeirie as'obuya",
+        "bwao ning'ike inka,",
+        "Yes'akandigi'omosiru,",
+        "Konareng'are nere,",
+        "Gonkonya korw'emechando,",
+        "Gaiter'amanying'aye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Botambe nd'omonyasira",
+        "'s'obuya bwa Nyasae,",
+        "'Buya buna chingatare",
+        "bombwaterani' as'ore.",
+        "Mbetereirie ntayaye",
+        "ntige Nyasae nyanchete,",
+        "Ir'enkoro yane tata",
+        "yegach'agwo igoro."
+      ]
+    }
+  ],
+  "revision": 2
+}

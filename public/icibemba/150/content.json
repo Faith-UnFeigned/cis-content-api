@@ -1,0 +1,85 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Abasepa Bali Kwi?",
+  "title_english": "Where Are The Reapers?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yangu bakusepa nga bali kwi,",
+        "Abengalobolola mu fibi,",
+        "Ukulobolola ukwa cine,",
+        "Kukana 'tusha basuke bapwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abakusepa nga bali kwi,",
+        "Bakwisa bomba bulobololo?",
+        "Abakutwafwa ukusepa,",
+        "Kufumya bantu mu fyabipa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kabiyeni mu tushila tonse,",
+        "Kafwayeni ngano mu fisoso;",
+        "Fwayeni na mu misebo monse,",
+        "No kwisabengisha mu bufumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abakusepa nga bali kwi,",
+        "Bakwisa bomba bulobololo?",
+        "Abakutwafwa ukusepa,",
+        "Kufumya bantu mu fyabipa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mabala nayapya konse konse,",
+        "Yalelindililo kusombolwa:",
+        "Yakulisha, babomfi bacepa;",
+        "Yal'onaika nga twakokola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abakusepa nga bali kwi,",
+        "Bakwisa bomba bulobololo?",
+        "Abakutwafwa ukusepa,",
+        "Kufumya bantu mu fyabipa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Eco ishileni ne fikwakwa,",
+        "Mwe bana mukolonganye ngano,",
+        "Bombeni isuke Mfumu ise,",
+        "Ikapwishe bulimi ne nseko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abakusepa nga bali kwi,",
+        "Bakwisa bomba bulobololo?",
+        "Abakutwafwa ukusepa,",
+        "Kufumya bantu mu fyabipa."
+      ]
+    }
+  ],
+  "revision": 1
+}

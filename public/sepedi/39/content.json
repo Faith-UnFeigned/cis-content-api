@@ -1,0 +1,81 @@
+{
+  "index": "039",
+  "number": 39,
+  "title": "Tshepo Ya Ka E Tiilego.",
+  "title_english": "My Hope Is Built",
+  "hymnal_references": "CH 581",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshepo ya ka e tiile",
+        "Tokong le mading a Jeso",
+        "Nka se ke ka itshepa mme",
+        "Ke ithekga go Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go Jeso swika ke eme",
+        "Lešabašaba le fele",
+        "Lešabašaba le fele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ge leswiswi le mo šira",
+        "Ke dula mogaung wa gwe",
+        "Le difefo tseleng ya ka",
+        "Tumelo yak 'e go Yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go Jeso swika ke eme",
+        "Lešabašaba le fele",
+        "Lešabašaba le fele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Go ikana le kgwerano",
+        "Mading a gwe dia nthekga",
+        "Ge go tšohle go se selo",
+        "Go Jeso ke sa tshepile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go Jeso swika ke eme",
+        "Lešabašaba le fele",
+        "Lešabašaba le fele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge go letšwa phalafala",
+        "Go yena ke rotošetšwe",
+        "Ke apešitšwe ka toko",
+        "Ke eme kgauswi teroneng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go Jeso swika ke eme",
+        "Lešabašaba le fele",
+        "Lešabašaba le fele"
+      ]
+    }
+  ]
+}

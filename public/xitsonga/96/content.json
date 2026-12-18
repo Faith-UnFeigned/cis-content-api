@@ -1,0 +1,32 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Amukelani Siku Ro Wisa Misaveni",
+  "title_english": "Welcome, Welcome, Day Of Rest",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amukelani Siku, Ro Wisa Misaveni;",
+        "Tana Exifuveni, Rivoningo Ra Tilo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siku Leri Ra Ntsako A Wu Twakali Nkarhi;",
+        "Ri Horisa Switlhavi, Ku Fika Emakumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Siku Ro Hlawuleka, Siku Ro Dzuna Hosi;",
+        "Siku Ro Tlharihisa, Siku Ra Minkateko."
+      ]
+    }
+  ]
+}

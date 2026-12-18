@@ -1,0 +1,60 @@
+{
+  "index": "316",
+  "number": 316,
+  "title": "Abang'ina Bakareta Abana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ker'abang'ina baretera",
+        "Yes'abana,",
+        "'Borokigwa'as'obotindi",
+        "bakabaseria;",
+        "Yes'akarora bagotam-",
+        "'agateba n'obwororo,",
+        "\"Aban'abake nabach'ase nde.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "\"Nimbaire mbabogori'",
+        "as'egekuba kiane,",
+        "Mb'Omorisia bwe",
+        "ching'ondi tagochiseria;",
+        "Kobarang'e chinkoro chiabo",
+        "mbameny'as'Obonene,",
+        "\"Aban'abake nabach'ase nde.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Motori'Omuya",
+        "Okoarigani'abana,",
+        "Mbar' abange",
+        "batamanyeti rieta riaye;",
+        "'Motori' Omuya toigwe",
+        "gotogosaba otebe,",
+        "\"Aban'abake nabach'ase nde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bwango tig'abanto",
+        "b'ebisaku nechinse,",
+        "Bach'ase Yeso",
+        "batugute chisanamu;",
+        "Nabarab'erio bakomanye",
+        "Nyasae bw'obwanchani.",
+        "Beger'Omotoria bach'as'ore."
+      ]
+    }
+  ],
+  "revision": 2
+}

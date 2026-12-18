@@ -1,0 +1,59 @@
+{
+  "index": "308",
+  "number": 308,
+  "title": "Kunikele Onako",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kunikele e-Nkosini ngamandla aKho onke;",
+        "Wona kanye awobutsha Edabini lenyani.",
+        "U-Yesu wenz’ umzekelo, Wayengoyikiswa nto;",
+        "Mkhonze-ke uzithobile, Mnike okona kuhle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kunikele e-Nkosini Ngamandla aKho onke,",
+        "Wambathiswe ngosindiso Edabini lenyani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kunikele e-Nkosini Kona okuphambili;",
+        "Uqale ngenkonzo yaKhe, Nikela konke ngoku.",
+        "Yipha ukuze uphiwe; Wena unikw’ u-Yesu;",
+        "Mkhonze unokubulela, Mnike okona kuhle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kunikele e-Nkosini Ngamandla aKho onke,",
+        "Wambathiswe ngosindiso Edabini lenyani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kunikele e-Nkosini Ngenxa yothando lwaYo;",
+        "Yakufela ikuthenga, yancam’ uzuko lwaYo;",
+        "Yakwenz’ oko ingasoli, Ikuhlangul’ esonwen’;",
+        "Bonga ngentliziyo yonke, Nika okona kuhle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kunikele e-Nkosini Ngamandla aKho onke,",
+        "Wambathiswe ngosindiso Edabini lenyani."
+      ]
+    }
+  ],
+  "revision": 1
+}

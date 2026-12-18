@@ -1,0 +1,76 @@
+{
+  "index": "259",
+  "number": 259,
+  "title": "Siyakuhlangana Yini",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siyakuhlangana yini?",
+        "Lapho kungathi cwaka?",
+        "Lapho kukhanya nanini",
+        "Kakh’ onokuhlupheka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sohlangana yini? Phesheya kwawo umfula?",
+        "Sowu wel’umfula yini? Sibe la kuthi cwaka?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sobonan’ ezibukweni?",
+        "Sekuphelil’ uhambo?",
+        "Sikhany’ ekuphumuleni?",
+        "Kul’izulu nesango?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sohlangana yini? Phesheya kwawo umfula?",
+        "Sowu wel’umfula yini? Sibe la kuthi cwaka?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sohlangan’ emzini lena?",
+        "Laku khon’ im’bhoshongo",
+        "Nezindonga ziyakhanya?",
+        "Sazakhelwa ngob’ nono"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sohlangana yini? Phesheya kwawo umfula?",
+        "Sowu wel’umfula yini? Sibe la kuthi cwaka?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sohlangana noMsindisi",
+        "Ezolanda abAkhe",
+        "Nomusa wAkhe siwazi",
+        "Size sibuse naYe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya kuhlangana; Siya kuwu wela umfula",
+        "Siya kuwu wela umfula. Sibe la kuthi cwaka?"
+      ]
+    }
+  ],
+  "revision": 1
+}

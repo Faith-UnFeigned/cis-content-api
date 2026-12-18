@@ -1,0 +1,53 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Ku Avanyisa Se Ku Sungurile",
+  "title_english": "The Judgment Has Set",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Avanyisa Se Ku Sungurile, Matsalwa Ma Langutiwa,",
+        "Ka Leswo Biha Ni Swo Saseka, Ku Ta Avanyisiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Ku Yini Na Siku Rero, Hi Ta Ku Yini Siku Rero,",
+        "Hi Ta Kumeka E Swidyohweni, Kumbe Hi Khomeriwile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku Sungule Hi Lava Etleleke, Na Hina Hi Ta Landzela,",
+        "Xikwembu Xi Le Ku Avanyiseni, No Ahlula Milandzu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Ku Yini Na Siku Rero, Hi Ta Ku Yini Siku Rero,",
+        "Hi Ta Kumeka E Swidyohweni, Kumbe Hi Khomeriwile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi To Yini Loko Ku Paluxiwa, Swona Swidyoho Swa Hina,",
+        "Eka Yona Khoto Ya Makumu, Tintswalo Ti Pfariwini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Ku Yini Na Siku Rero, Hi Ta Ku Yini Siku Rero,",
+        "Hi Ta Kumeka E Swidyohweni, Kumbe Hi Khomeriwile."
+      ]
+    }
+  ]
+}

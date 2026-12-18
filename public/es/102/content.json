@@ -1,0 +1,65 @@
+{
+  "index": "102",
+  "number": 102,
+  "title": "Cordero de Dios",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hijo de Dios, eterno Rey;",
+        "desde su trono descendió",
+        "para pisar un suelo vil",
+        "y cual Cordero perecer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, Salvador! ¡Mi Salvador!",
+        "Cordero santo de mi Dios.",
+        "Quien me lavó de mi maldad",
+        "es el Cordero, mi Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En una cruz, clavado fue",
+        "por una turba infame y cruel.",
+        "Sacrificaron sin piedad",
+        "a mi Jesús, Cordero fiel."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, Salvador! ¡Mi Salvador!",
+        "Cordero santo de mi Dios.",
+        "Quien me lavó de mi maldad",
+        "es el Cordero, mi Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yo, mi Jesús, soy pecador;",
+        "pero tu gracia me salvó.",
+        "De hoy en más te seguiré;",
+        "soy tu cordero, mi Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, Salvador! ¡Mi Salvador!",
+        "Cordero santo de mi Dios.",
+        "Quien me lavó de mi maldad",
+        "es el Cordero, mi Señor."
+      ]
+    }
+  ],
+  "revision": 1
+}

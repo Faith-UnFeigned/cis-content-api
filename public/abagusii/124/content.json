@@ -1,0 +1,84 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "Kegima Twaikire Omokubio Naende",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kegima twaikire",
+        "Omokubio naende,",
+        "Tiga torigi' ebisio",
+        "Toganyet' alga mwaye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E rituko rinene,",
+        "'Gotimoka okuya",
+        "E rituko rinene,",
+        "'Gotimoka okuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gatokorigi' obuya,",
+        "'S'Erieta ri'Omotoria",
+        "Tworoki' obosio bwao,",
+        "Torusi' ebibe bionsi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Maboko atimoke,",
+        "Totimoke as'ore",
+        "'Maboko atimoke,",
+        "Totimoke as'ore."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tobak' Erieta Riao,",
+        "Nay' obe ang'e naintwe",
+        "Bonene toborore,",
+        "Gatore nyomba mwao"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omonene tomenie,",
+        "'Ndagera y'obogima",
+        "Omonene tomenie,",
+        "Eya kare na kare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ng'an' ekune ababe,",
+        "Eremie abachenu",
+        "Obuchi' obuya bwao,",
+        "Ogweni' abachandeku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chisabato chibe bo,",
+        "Goika togambe n'Aye",
+        "Chisabato chibe bo,",
+        "Goika togambe n'Aye."
+      ]
+    }
+  ],
+  "revision": 2
+}

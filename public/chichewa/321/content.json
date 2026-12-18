@@ -1,0 +1,69 @@
+{
+  "index": "321",
+  "number": 321,
+  "title": "Mvamva Mau A Mulungu",
+  "title_english": "Come Believing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwamva mau a Mulungu, Mukabvomeranjiko?",
+        "Kodi musanduka Mtima, Ndikumvera Yesuyo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bvomerani, bvomerani, Bvomerani msangatu (etu)",
+        "Musacedweranso ai, Landirani Yesuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Munacita nthantha kale, Musacedweransobi;",
+        "Yesu ali kulindira, Inu sadzakanai."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bvomerani, bvomerani, Bvomerani msangatu (etu)",
+        "Musacedweranso ai, Landirani Yesuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musaope kaamba zinthu Zakuipa zanuzo;",
+        "Mukakhulupira Yesu, Akacotsa zonsezo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bvomerani, bvomerani, Bvomerani msangatu (etu)",
+        "Musacedweranso ai, Landirani Yesuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pelekeni Mtima wanu, Kwa Mulungu wathuyo,",
+        "Mkhulupire kuti Yesu, Watifera kalelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bvomerani, bvomerani, Bvomerani msangatu (etu)",
+        "Musacedweranso ai, Landirani Yesuyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,36 @@
+{
+  "index": "322",
+  "number": 322,
+  "title": "Mau Ngonyozekatu",
+  "title_english": "Words Are Things Of Little Cost",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mau ngonyozekatu, Anenedwa msanganso;",
+        "Timaiwaladi, Komabe pa mlanuwo",
+        "Adzatinenezafe, Poweruza Mlunguyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ife timalankhula, Mosaganiziratu,",
+        "Mau akunyadawo, Ndi obisa chimolo,",
+        "Mau akukwiyanso, Ndi onena enawao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbuye tipatsenife, Mphamvu yodikirayo,",
+        "Mtisogoze, Mbuye’Nu, Tisacimwe m’mauwo,",
+        "Mmwamba tidzaimbetu, Nyimbo zoyamika’Nu"
+      ]
+    }
+  ],
+  "revision": 1
+}

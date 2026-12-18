@@ -1,0 +1,68 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Kopelo Tsa Boipelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kopelo Tsa Boipelo, Tsatsing Je Je Lentle,",
+        "Re tla baka Mmoloki, Botshelo le tsela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re opela Dipako tsa Kgosi, (ya rona),",
+        "Re opela kgalalelo’a Kgosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Ratile Banyana, Fa’ Na’le Lefatsheng,",
+        "Le a le legodimong Wa re Rata r’a itse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re opela Dipako tsa Kgosi, (ya rona),",
+        "Re opela kgalalelo’a Kgosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Rata Pako Tsa ’Gwe, G’utlwa Dipolelo,",
+        "Tsa A le Galelia Wa bogologolo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re opela Dipako tsa Kgosi, (ya rona),",
+        "Re opela kgalalelo’a Kgosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mmoloki Yo O Sego, Re Khubama Fano,",
+        "Re lopa O re thuse Go tshelela Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re opela Dipako tsa Kgosi, (ya rona),",
+        "Re opela kgalalelo’a Kgosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

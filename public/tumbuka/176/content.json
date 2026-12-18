@@ -1,0 +1,41 @@
+{
+  "index": "176",
+  "number": 176,
+  "title": "Chigomezgo Chithu Ntchakuzirwa",
+  "title_english": "Blessed Hope",
+  "hymnal_references": "CH 379",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chigomezgo chíthu ntchakuziwa nadi,",
+        "Kuruska vya kutemweka vya mucharu vyose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyenyezi yituwa yikuwala m'chisi,",
+        "Kupa malazi gha mtende pa malalo ghose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Paliso na mazgu ghakutikhwimiska,",
+        "Kuchimbizga nkhayiko, wofi, kupa chitemwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mazgu pa mphinjika ghatigowokera,",
+        "Nakutiwalira m'nthowa, ntchip'likano chithu."
+      ]
+    }
+  ]
+}

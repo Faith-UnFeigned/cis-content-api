@@ -1,0 +1,41 @@
+{
+  "index": "137",
+  "number": 137,
+  "title": "Libi Ha Li Fubezi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Libi ha li fubezi, li ta ba sina litwa,",
+        "Libi ha li fubezi, li ta ba sina litwa,",
+        "Ni ha li ba (Ni ha li ba) 'nge lizuku, li ta ba twaa,",
+        "Ha li ba sina mali, ha liba sina mali,",
+        "Li ta ba sina litwa, li ta ba sina litwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Utwa linzwi la kupa kutela ku Mulimu,",
+        "Utwa linzwi la kupa kutela ku Mulimu,",
+        "Ki ya musa (Ki ya musa) O mutuna, U lilato.",
+        "Utwa linzwi la kupa, Utwa linzwi la kupa,",
+        "kutela ku Mulimu, kutela ku Mulimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U ta swalelwa libi mi u ta li libala,",
+        "U ta swalelwa libi mi u ta li libala,",
+        "Jesu Uli (Jesu Uli) tahen' kun a mina batu,",
+        "U ta swalelwa libi, U ta swalelwa libi,",
+        "Mi u ta li libala, Mi u ta li libala"
+      ]
+    }
+  ],
+  "revision": 1
+}

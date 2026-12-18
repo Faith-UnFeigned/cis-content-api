@@ -1,0 +1,80 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Na U Hlapile Maling",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na u tsoa ho Jesu ho ea hlapisoa,",
+        "U hlapile maling ’Konyana;",
+        "Na u ts’epile Eena kajeno na?",
+        "U hlapile maling ’Konyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U hlapile maling,... malilng a hlapisang le moea?",
+        "Na aparo tsa hao li ntle li ea benya? U hlapile maling a",
+        "Konyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na u tsamaea le Eena ’Moloki?",
+        "U hlapile maling’Konyana?",
+        "Na u phomola ho ea thakhisitsoeng?",
+        "U hlapile maling ’Konyana?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U hlapile maling,... malilng a hlapisang le moea?",
+        "Na aparo tsa hao li ntle li ea benya? U hlapile maling a",
+        "Konyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha monyali a ’tla u tla ba motle?",
+        "U hlapile maling ’Konyana?",
+        "U itukeisetsa ho aha ’seling?",
+        "Le ho hlapa maling ’Konyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U hlapile maling,... malilng a hlapisang le moea?",
+        "Na aparo tsa hao li ntle li ea benya? U hlapile maling a",
+        "Konyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lahla aparo tse tletseng lits’ila,",
+        "’Me u hlape maling a ’Konyana",
+        "Ho teng mohloli o hlatsoang le moea,",
+        "Tlo u hlape maling a ’Konyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U hlapile maling,... malilng a hlapisang le moea?",
+        "Na aparo tsa hao li ntle li ea benya? U hlapile maling a",
+        "Konyana."
+      ]
+    }
+  ],
+  "revision": 1
+}

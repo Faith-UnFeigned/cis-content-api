@@ -1,0 +1,53 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Ba Busisiwe Abenzayo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yizwa amazwi oMsindisi, A ngamazwi okuphila.",
+        "Zwana u khumbule u Jesu wathi:  \"Ba busisiwe abenzayo!\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba busisiwe abenz’ imyalo, Busisiwe, busisiwe!",
+        "Ba busisiwe abenz’ imyalo, Busisiwe, busisiwe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku yize konk’ ukuzwa kwethu:  Im’yalo nezithembiso.",
+        "Uma si ngakugcini konke loku, \"Ba busisiwe abenzayo!\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba busisiwe abenz’ imyalo, Busisiwe, busisiwe!",
+        "Ba busisiwe abenz’ imyalo, Busisiwe, busisiwe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ba zongena eMzini bona, Ba thukululw’ ekoneni;",
+        "Ba hlanjululwe, ba nodumo bona, Ba dle iz’ thelo zokuphila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba busisiwe abenz’ imyalo, Busisiwe, busisiwe!",
+        "Ba busisiwe abenz’ imyalo, Busisiwe, busisiwe!"
+      ]
+    }
+  ],
+  "revision": 1
+}

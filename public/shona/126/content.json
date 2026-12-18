@@ -1,0 +1,72 @@
+{
+  "index": "126",
+  "number": 126,
+  "title": "Sezwo Ndaponeswa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndine ngoma yandinoda sezwo ndaponeswa;",
+        "Yamununuri naMambo Sezwo ndaponeswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sezwo-ndaponeswa, Sezwo ndaponeswa",
+        "Ndokudza Muponesi, Sezwo ndaponeswa,",
+        "Ndokudza zita raM’ponesi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndina Kristu Oyerisa sezwo ndaponeswa.",
+        "Rudo rwake ndurudisa sezwo ndaponeswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sezwo-ndaponeswa, Sezwo ndaponeswa",
+        "Ndokudza Muponesi, Sezwo ndaponeswa,",
+        "Ndokudza zita raM’ponesi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndine mbowo yakanaka sezwo ndaponeswa.",
+        "Anodzinga kutya kwese Sezwo ndaponeswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sezwo-ndaponeswa, Sezwo ndaponeswa",
+        "Ndokudza Muponesi, Sezwo ndaponeswa,",
+        "Ndokudza zita raM’ponesi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Andi gadzirira musha sezwo ndaponeswa,",
+        "Kwandicha gara narini sezwo ndaponeswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sezwo-ndaponeswa, Sezwo ndaponeswa",
+        "Ndokudza Muponesi, Sezwo ndaponeswa,",
+        "Ndokudza zita raM’ponesi"
+      ]
+    }
+  ],
+  "revision": 1
+}

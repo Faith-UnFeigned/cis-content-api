@@ -1,0 +1,36 @@
+{
+  "index": "181",
+  "number": 181,
+  "title": "Que la gloire du Seigneur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Que la gloire du Seigneur subsiste à jamais,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Qu'il se réjouisse de ses œuvres !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Je chanterai le Seigneur tant que j'existerai,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Je célébrerai son nom tant que je vivrai."
+      ]
+    }
+  ],
+  "revision": 1
+}

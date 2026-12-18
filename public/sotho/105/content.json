@@ -1,0 +1,65 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "O Na Le Ho Lokolla.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        ".U hoeletse ka matla eona tokoloho eo,",
+        "Ho lokolla bona ba nang le hlompho;",
+        "Mollong ho lahleloe bona ba sitiloeng,",
+        "Jesu O tla lokolla ba tlang ho Eena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tseba ho u lokolla,",
+        "O na le pholoso,",
+        "Uena he ngoana oeso,",
+        "U mo lumele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na a ka lokolla—U bolela ’nete?",
+        "Na a teng le matla ao a ka nthusang?",
+        "Mpolelle ka Kreste Ea thakhisitsoeng,",
+        "Na a ka ntokolla le ho Satane?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tseba ho u lokolla,",
+        "O na le pholoso,",
+        "Uena he ngoana oeso,",
+        "U mo lumele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na a ka lokolla! U tiee u be matla,",
+        "U se ke ua ts’aba its’ooarelle ka Jesu;",
+        "U se ke ua ts’aba its’oarlle ka Jesu,",
+        "Leleka pelaelo ema ho Eena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tseba ho u lokolla,",
+        "O na le pholoso,",
+        "Uena he ngoana oeso,",
+        "U mo lumele"
+      ]
+    }
+  ],
+  "revision": 1
+}

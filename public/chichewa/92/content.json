@@ -1,0 +1,59 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "Msaiwale Tsiku La Mbuye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Msaiwale tsiku la Mbuye wathuyo.",
+        "Ndi tsiku lopambana masiku enawo;",
+        "Ndi tsiku lakupuma ndi  la chimwemwecho,",
+        "Kuwala kwake kuli kochoka mmwambamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikondwera kudza kwa Sabata lakelo.",
+        "Tikondwera kudza kwa Sabata lakelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sunga tsiku lake lopatulikalo,",
+        "Pembedza mwini njira yakunka mmwambamo;",
+        "Tikamtsatira Iye pa dziko linotu,",
+        "Adzatipatsa madzi a moyo wakewo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikondwera kudza kwa Sabata lakelo.",
+        "Tikondwera kudza kwa Sabata lakelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Timyimbira Yesu pa tsiku lonseli,",
+        "Ambuye ali Bwenzi la ana onsewo.",
+        "Wokoma mtima ndinu, Mukhale nafetu,",
+        "Munalonjeza kuti mudzadza m’mtimamu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikondwera kudza kwa Sabata lakelo.",
+        "Tikondwera kudza kwa Sabata lakelo."
+      ]
+    }
+  ],
+  "revision": 1
+}

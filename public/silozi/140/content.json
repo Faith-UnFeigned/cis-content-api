@@ -1,0 +1,38 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Lifasi La Ndate",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ki 'fasi la Ndate, ni utwa ka zebe,",
+        "Libupiwa za opela, ni utwa munati,",
+        "Ki 'fasi la Ndate na ipumulela,",
+        "Ha ni bona libupiwa, ni bona maat-a Hae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ki 'fasi la Ndate, nyunywani za lumba,",
+        "Liseli ni lipalisa li lumba Mubupi,",
+        "Ki 'fasi la Ndate, U kanya ku ze nde,",
+        "Na mu utwa mwa bucwani, U bulela ni na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ki 'fasi la Ndate, 'sike na libala,",
+        "Bumaswe ni ha bu li ten', Mulimu wa busa,",
+        "Ki 'fasi la Ndate, ni ka swabiswa kin'?",
+        "Mahalimu A mu lumbe, lifasi li tabe."
+      ]
+    }
+  ],
+  "revision": 1
+}

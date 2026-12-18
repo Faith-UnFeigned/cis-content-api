@@ -1,0 +1,78 @@
+{
+  "index": "230",
+  "number": 230,
+  "title": "Ke Nna Tsela",
+  "title_english": "I Am The Way",
+  "hymnal_references": "CS 10",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bjalo ka nku e timetšego",
+        "Bohle ba lahlegile",
+        "Bophelong, khutšong, lešakeng",
+        "Ke tlo bona bjang tsela?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke nna tsel'a nnete",
+        "Le bophelo",
+        "Ga go yo a tlago go",
+        "Tate ge e se ka Nna",
+        "Ke nna tsela",
+        "Bophelo le nnete",
+        "Ga go yo a tlago go",
+        "Tate ge e se ka Nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke lahletšwa ke pelaelo",
+        "Nna nka ya go Modimo",
+        "Bontši bore mono le mola",
+        "Ke tsebe bjang nnete"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke nna tsel'a nnete",
+        "Le bophelo",
+        "Ga go yo a tlago go",
+        "Tate ge e se ka Nna",
+        "Ke nna tsela",
+        "Bophelo le nnete",
+        "Ga go yo a tlago go",
+        "Tate ge e se ka Nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Go Kreste, tela, bophelo",
+        "Ka nnete ke etla",
+        "O tlo negogela go Tate",
+        "Legaeng la bosafelego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke nna tsel'a nnete",
+        "Le bophelo",
+        "Ga go yo a tlago go",
+        "Tate ge e se ka Nna",
+        "Ke nna tsela",
+        "Bophelo le nnete",
+        "Ga go yo a tlago go",
+        "Tate ge e se ka Nna"
+      ]
+    }
+  ]
+}

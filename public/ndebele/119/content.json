@@ -1,0 +1,68 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Iza Elihlanzayo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi bona iza libomvu Umthomb’ oshonayo",
+        "Won’ u ngamandla kaJesu Yena owophayo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uMfula ngi yowubona, Low’ ongihlanzisisayo",
+        "Se ngi cwilil’ egazini, Bong’ iNkosi ehlanzayo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi thol’ ukuphil’ okusha Khona egazini",
+        "Izono zonke zi yafa Lapho eMfuleni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uMfula ngi yowubona, Low’ ongihlanzisisayo",
+        "Se ngi cwilil’ egazini, Bong’ iNkosi ehlanzayo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi vuka ng’enziwa musha Ngobhaqa lweZulu",
+        "Ngi nenhliziy’ emhlophe qhwa! EnaYe uKrestu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uMfula ngi yowubona, Low’ ongihlanzisisayo",
+        "Se ngi cwilil’ egazini, Bong’ iNkosi ehlanzayo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Isimanga esikhulu Lelo ‘gazi lodwa",
+        "Lika Jesu, Jesu Krestu Lasicithekela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uMfula ngi yowubona, Low’ ongihlanzisisayo",
+        "Se ngi cwilil’ egazini, Bong’ iNkosi ehlanzayo"
+      ]
+    }
+  ],
+  "revision": 1
+}

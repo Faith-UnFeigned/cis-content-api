@@ -1,0 +1,48 @@
+{
+  "index": "091",
+  "number": 91,
+  "title": "Mlimo Wa Sabata Wamara",
+  "title_english": "Another Six Days' Work",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tamalizga mlimo withu,",
+        "Layamba sabata liphya,",
+        "Moyo wane'we pumula,",
+        "Chiuta wakutumbike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moyo wane uchindike,",
+        "Imwe mkutipa wanangwa,",
+        "Tikupokera thumbiko,",
+        "Kuruska mazuwa ghose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Marumbo ghithu ghakwere,",
+        "Ghakhale ngati ndi sembe,",
+        "Kuti imwe Fumu yithu,",
+        "Mtumbike umoyo withu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kupumula kuli ngati,",
+        "Bambiro la vya kuchanya,",
+        "Uko mpingo wampumula,",
+        "Pakumara suzgo lose."
+      ]
+    }
+  ]
+}

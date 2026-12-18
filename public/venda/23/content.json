@@ -1,0 +1,68 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Nndadze Zwino Muya Mukhethwa.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndadze zwino Mutshidzi, nga Muya Wau Mukhethwa,",
+        "Khonani yashu Mufeli, Ida dzhena U dzule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Muya, Mukhethwa, ro u lindela rine",
+        "’da kha rine U ri dadze, ’da U dzule kha rine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi’we U zwi divhaho, U konaho U ndolisa,",
+        "A u shayaho ndi nne, Ida U dzule kha rine"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Muya, Mukhethwa, ro u lindela rine",
+        "’da kha rine U ri dadze, ’da U dzule kha rine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A shayaho nungo ndi nne, ndi khotha phanda Hau,",
+        "Ndi Iwe a re na Maanda, ndadze nga Muya Wau."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Muya, Mukhethwa, ro u lindela rine",
+        "’da kha rine U ri dadze, ’da U dzule kha rine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fhembeledza mbilu yanga, Yo neta nga mihwalo,",
+        "Mufhembeledzi Mutshidzi, Ida-ha U ndolise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Muya, Mukhethwa, ro u lindela rine",
+        "’da kha rine U ri dadze, ’da U dzule kha rine."
+      ]
+    }
+  ],
+  "revision": 1
+}

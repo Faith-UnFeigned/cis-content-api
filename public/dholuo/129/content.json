@@ -1,0 +1,38 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "In Odira Mar Nyasaye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "In odira mar Nyasaye,",
+        "In e ndalowa mar mor;",
+        "Chunye duto mor kodi,",
+        "Kaka mor gi ler mar chieng`."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mor mokuwe momiyowa",
+        "ohoyo chunywa adier;",
+        "Okuweyo chuny e chandruok,",
+        "Nyaka wanatiek wuodhwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "En e ndalowa maler,",
+        "mwawinje Wach Nyasachwa,",
+        "Kwapake kendo lame,",
+        "mwayude ng`wono mare."
+      ]
+    }
+  ],
+  "revision": 2
+}

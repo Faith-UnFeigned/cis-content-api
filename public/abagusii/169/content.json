@@ -1,0 +1,84 @@
+{
+  "index": "169",
+  "number": 169,
+  "title": "Nosiboke Korwa As' Ebibe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nosiboke korwa as'ebibe?",
+        "'Manyinga nare ne chinguru",
+        "Nobibue ebib' ore nabio?",
+        "Amanyinga ye chinguru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ne chinguru chia ogokumia;",
+        "'Manyinga y'eng'ondi",
+        "Ne chinguru chia ogokumia;",
+        "As' amanyinga y'eng'ondi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nosiboke korwa ogochaya?",
+        "'Manyinga nare ne chinguru",
+        "'Nchw' osibigwe aria Kalwari;",
+        "Amanyinga' Aye chinguru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ne chinguru chia ogokumia;",
+        "'Manyinga y'eng'ondi",
+        "Ne chinguru chia ogokumia;",
+        "As' amanyinga y'eng'ondi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "N'ocheneke na koraba mono?",
+        "'Manyinga nare ne chinguru",
+        "Ebimoa bi'ebibe bisire,",
+        "Amanying' Aye chinguru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ne chinguru chia ogokumia;",
+        "'Manyinga y'eng'ondi",
+        "Ne chinguru chia ogokumia;",
+        "As' amanyinga y'eng'ondi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "N'omokorer' Omogambi Yeso?",
+        "'Manyinga nare ne chinguru",
+        "Kera rituk' aye n'omotogie?",
+        "Amanying' Aye chinguru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ne chinguru chia ogokumia;",
+        "'Manyinga y'eng'ondi",
+        "Ne chinguru chia ogokumia;",
+        "As' amanyinga y'eng'ondi."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,35 @@
+{
+  "index": "195",
+  "number": 195,
+  "title": "Rocha Eterna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rocha eterna, meu Jesus, Tu morreste lá na cruz!",
+        "Vem de Ti um sangue tal que me vem lavar do mal!",
+        "Traz as bênçãos do perdão: paz, conforto e salvação."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nem trabalho, nem penar pode alguém aqui salvar,",
+        "Mas só Tu, meu bom Jesus, podes dar-me a vida e luz.",
+        "Peço-Te perdão, Senhor, pois confio em teu amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eis que vem a morte atrás desta vida tão fugaz!",
+        "Quando ao lar do Céu subir, e Teu rosto em glória vir,",
+        "Rocha eterna, que prazer eu terei de em Ti viver!"
+      ]
+    }
+  ],
+  "revision": 1
+}

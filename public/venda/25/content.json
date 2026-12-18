@@ -1,0 +1,68 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Ndi nekedza Zwothe Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi nekedza zwothe Yesu, ndi zwi nekedza Iwe,",
+        "Ndi tshi fulufhela Iwe, ndi do shuma na Iwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi a nekedza, ndi a nekedza,",
+        "Zwothe ndi do zwi sia ha Iwe Murena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi nekedza zwothe Yesu, phanda hau ndo khotha,",
+        "Zwa shangoni ndo zwi lata, ntanganedze Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi a nekedza, ndi a nekedza,",
+        "Zwothe ndi do zwi sia ha Iwe Murena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi isa zwothe ha Yesu, nnyite-vho Mukhethwa nne,,",
+        "Mphe-vho Muya Mukhethwa, u vhe wanga vhukuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi a nekedza, ndi a nekedza,",
+        "Zwothe ndi do zwi sia ha Iwe Murena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi nekedza zwothe Yesu, ndi pfa mulalo Wau,",
+        "Ndi takalela u tshidzwa, ndi do renda Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi a nekedza, ndi a nekedza,",
+        "Zwothe ndi do zwi sia ha Iwe Murena."
+      ]
+    }
+  ],
+  "revision": 1
+}

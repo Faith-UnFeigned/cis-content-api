@@ -1,0 +1,53 @@
+{
+  "index": "191",
+  "number": 191,
+  "title": "Isithembiso Esiqinileyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngeqinis’ uJesu ngowami, Yeka ubumnandi baphezulu",
+        "Manje ngi y’indlalifa nami; Egezw’ egazini leWundlu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yathokoza ngalengoma; Ngi yadumisa uMsindisi,",
+        "Kim’ u ligugu yonk’ imihla Ngi dumis’ owam’ uMsindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku phelele ukuthokoza, Ngi yabona okuthabisayo,",
+        "Ingelosi zi ngi lethela, Ukunyenyezake kothando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yathokoza ngalengoma; Ngi yadumisa uMsindisi,",
+        "Kim’ u ligugu yonk’ imihla Ngi dumis’ owam’ uMsindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Konke kimi ukuphumula, Ngi kuMsindisi ngi yathokoza:",
+        "Ngi mi ngi bheke phezulu le! Ngi gcwele okwAkh’ ukulunga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yathokoza ngalengoma; Ngi yadumisa uMsindisi,",
+        "Kim’ u ligugu yonk’ imihla Ngi dumis’ owam’ uMsindisi."
+      ]
+    }
+  ],
+  "revision": 1
+}

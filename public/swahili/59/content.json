@@ -1,0 +1,38 @@
+{
+  "index": "059",
+  "number": 59,
+  "title": "Fanyeni Kazi Zenu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fanyeni kazi zenu, usiku si mbali,",
+        "Kesheni saa zenu, vumilieni,",
+        "Kwa Yesu tumikeni, na hiyo Injili,",
+        "Sana wahubirini, watu wa mbali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fanyeni kazi zenu, giza lasogea,",
+        "Na wengi wenzi wenu, wamo gizani,",
+        "Msipoteze moja, dakika ni hizi,",
+        "Bwana atarejea, mwisho wa kazi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fanyeni kazi zenu, hivi jua lachwa:",
+        "Wote walio kwenu apenda Mungu",
+        "Na sisi tumjuaye na tuwafundishe",
+        "Ili Yesu ajaye tumfurahishe."
+      ]
+    }
+  ],
+  "revision": 1
+}

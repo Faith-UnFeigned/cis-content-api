@@ -1,0 +1,49 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "Ko Yanda Ku Loma",
+  "title_english": "Take Time To Be Holy",
+  "hymnal_references": "CS 485 AH 276 CH 603 SDAH 500",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ko yanda ku loma, amba o Mwami;",
+        "Kala aye lyonse ko lya ijwi;",
+        "Ko yanda ba Jesu, gwasya batete,",
+        "U ta lubi cintu, yanda kulelwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ko yanda ku loma, &#212;nyika ya binda;",
+        "Ko paila lyonse a Jesu pele,",
+        "Wa langa Jesu u la ba mbwabele,",
+        "Ba la ku mu bona kuli &#212;we bantu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ko yanda ku loma, ka gwasye Jesu;",
+        "U ta citi cintu wa ta mu buzya,",
+        "Mu kuseka o kupenga, Cilila,",
+        "U langa Jesu, syoma ijwi lyakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ko yanda ku loma, ko umunisya;",
+        "Koyeya o milimo, e kwelele;",
+        "Ne nga twae enzyiwa luyando lwakwe,",
+        "No ya ku bambilwa ku mu nyonena"
+      ]
+    }
+  ]
+}

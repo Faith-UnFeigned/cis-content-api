@@ -1,0 +1,39 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Lehono Fela",
+  "title_english": "O Just For Today",
+  "hymnal_references": "AH 270 CH 604",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena ga ke rapelele ka moso",
+        "Nthibe molabeng wa sebe lehono",
+        "A ke se bolele ke sa nagana",
+        "Bea selebeledi pounameng tša ka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nka šoma ka pelotshekegi ke rapela",
+        "Ke tlo ikokobetša lehono",
+        "Phakiša go mpha maatla ke go hlomphe",
+        "Ke dumele go ineela gonabjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mme le ge bophelo bjaka bo ka feta",
+        "Ditshepišo tša 'Go di nthekge",
+        "Mme tša ka moso a ke di rapelele",
+        "Nthekge, nkgoge, Morena, lehono"
+      ]
+    }
+  ]
+}

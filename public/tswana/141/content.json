@@ -1,0 +1,53 @@
+{
+  "index": "141",
+  "number": 141,
+  "title": "Ke Ka Nna Wa Gago",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Ka Nna Wa Gago Mmoloki; O Nthute, O Nthute;",
+        "Nka dira thato’a ’Go Morena, O thuse janong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Gago (Jeso), Wa Gago (Jeso) E ke ikano ya me.",
+        "Wa Gago (Jeso), Wa Gago (Jeso) Morena gone janong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Tsa Lefatshe Tsotlhe Ke Eng O Se Teng, O Se Teng?",
+        "Ke tla di tlogelela Wena, O khumo ya me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Gago (Jeso), Wa Gago (Jeso) E ke ikano ya me.",
+        "Wa Gago (Jeso), Wa Gago (Jeso) Morena gone janong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fa Ke Fulara Tsa Lefatshe, Tla Gaufi, Tla Gaufi;",
+        "Go Wena ke fitlhela tsotlhe, Kgomotso ya me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Gago (Jeso), Wa Gago (Jeso) E ke ikano ya me.",
+        "Wa Gago (Jeso), Wa Gago (Jeso) Morena gone janong."
+      ]
+    }
+  ],
+  "revision": 1
+}

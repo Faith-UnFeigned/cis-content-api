@@ -1,0 +1,79 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Mutuze",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mutuze, Mutuze, Mwe guhwihwisa,",
+        "Mwite kw'ijambo ryose mwumvir'aha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwitonde (mwitonde),",
+        "Mwitonde (mwitonde),",
+        "Har'Uhoraho,",
+        "Muze (muze) hafi ye,",
+        "Mumwubashye cyane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mutuze, Mutuze, Aha n'ahera,",
+        "Turahumvir'ubutumwa bukiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwitonde (mwitonde),",
+        "Mwitonde (mwitonde),",
+        "Har'Uhoraho,",
+        "Muze (muze) hafi ye,",
+        "Mumwubashye cyane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mutuze, Mutuze, Mwiyoroheje,",
+        "Dusangir'ibyiza byo mur'Edeni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwitonde (mwitonde),",
+        "Mwitonde (mwitonde),",
+        "Har'Uhoraho,",
+        "Muze (muze) hafi ye,",
+        "Mumwubashye cyane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mutuze, Mutuze, Tubabarirwe,",
+        "Mutuze, Turi kumwe n'Uhoraho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwitonde (mwitonde),",
+        "Mwitonde (mwitonde),",
+        "Har'Uhoraho,",
+        "Muze (muze) hafi ye,",
+        "Mumwubashye cyane."
+      ]
+    }
+  ]
+}

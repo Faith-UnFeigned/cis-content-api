@@ -1,0 +1,48 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Nitumuhooe Jesu Munene.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩtũmũhooe Jesũ Mũnene,",
+        "Ngumo ya hinya wake nĩĩhuunjio;",
+        "Nĩwe ngo nairahĩro nginya tene,",
+        "Nĩ yo ngumo yake tene na tene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ta rorai thĩ ĩno tũtũire,",
+        "ũrĩa yũmbĩtwo na magegania;",
+        "Rĩu nĩigĩtwo gĩikaro kĩayo,",
+        "O nginya ihiinda rĩayo rĩthire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tondũ worĩa ũtũgitagĩra,",
+        "Twacookia ngaatho tondũ wĩ mwega,",
+        "Nĩ ũheaga irio cĩũmbe ciothe biũ,",
+        "Ciũmbe ciothe nĩ irĩ ciikaro ciacio."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ithuĩ andũ tũtirĩ hinya,",
+        "Wee, Mwathani no tũkwĩhoke,",
+        "ũtugi waku, Ngai ndũrĩ wanyiiha,",
+        "Wĩ Mũkũũri witũ mũrata wa ma."
+      ]
+    }
+  ],
+  "revision": 1
+}

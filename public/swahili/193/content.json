@@ -1,0 +1,53 @@
+{
+  "index": "193",
+  "number": 193,
+  "title": "Sauti ya Mchungaji",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sauti ya Mchungaji, ninasikia jangwani,",
+        "Kondoo waliopotea, anawaita warudi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leteni, leteni, leteni toka dhambini,",
+        "Leteni, leteni, waleteni kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nani atakayekwenda, amsaidie Mchungaji,",
+        "Awarudishe zizini, wasife bure gizani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leteni, leteni, leteni toka dhambini,",
+        "Leteni, leteni, waleteni kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usikose kusikia, sauti ya Mchungaji,",
+        "Kondoo waliopotea nenda na kuwatafuta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leteni, leteni, leteni toka dhambini,",
+        "Leteni, leteni, waleteni kwa Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

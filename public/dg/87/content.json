@@ -1,0 +1,46 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Dans sa gloire, notre Maître",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dans sa gloire, notre Maître",
+        "Bientôt va paraître.",
+        "Oui, bientôt nous allons être",
+        "Avec lui dans les cieux."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Du Sauveur qui nous donne",
+        "La paix et nous pardonne,",
+        "Nous serons la couronne,",
+        "Les joyaux précieux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vous qui recevez sa grâce",
+        "Et suivez sa trace,",
+        "Il vous prépare une place",
+        "Près de lui dans les cieux."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Du Sauveur qui nous donne",
+        "La paix et nous pardonne,",
+        "Nous serons la couronne,",
+        "Les joyaux précieux."
+      ]
+    }
+  ],
+  "revision": 1
+}

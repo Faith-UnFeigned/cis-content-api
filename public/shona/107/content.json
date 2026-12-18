@@ -1,0 +1,59 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Ndiudze Nyaya YaJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiudze nyaya yaJesu, Uyi nyore mumwoyo;",
+        "Udza nyaya inokosha, Yakanakisa kwazvo.",
+        "Kuti ngirosi dzaka i-mbira Tenzi  abarwa,",
+        "Mbiri kudenga kum’soro Runyararo mupasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiudze nyaya yaJesu Nyora mumwoyo wangu;",
+        "Iyi nyaya inokosha Yakanakisa kwazwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kutsanya kwake mugwenya Ndiudze misi yake,",
+        "Achititambu dzikira Akakunda chitema,",
+        "Ndiudze nebasa rake Nekutambudzwa kwake;",
+        "Akashorwa nekurwadzwa Akarambwa nevese."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiudze nyaya yaJesu Nyora mumwoyo wangu;",
+        "Iyi nyaya inokosha Yakanakisa kwazwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nekurowera kwavo, Nekurwadziwa kwake;",
+        "Neguva vakamuwiga Nezvekumuka kwake;",
+        "Nyaya yerudo rwaJesu Iwe pachena kwazvo;",
+        "Ndiudze ini ndicheme Rudo rwakanditenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiudze nyaya yaJesu Nyora mumwoyo wangu;",
+        "Iyi nyaya inokosha Yakanakisa kwazwo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,50 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Unidos en espíritu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Unidos en espíritu",
+        "al coro celestial,",
+        "cantemos con los ángeles",
+        "un cántico triunfal.",
+        "Y si vertimos lágrimas",
+        "al frente de la cruz,",
+        "rebose hoy el júbilo,",
+        "pues vive el buen Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lo que en el triste Gólgota",
+        "derrota pareció,",
+        "desde el sellado túmulo",
+        "en triunfo se cambió.",
+        "Vencido el enemigo está,",
+        "menguado su poder;",
+        "y el mortal su súbdito",
+        "ya no habrá de ser."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesús, de gloria Príncipe,",
+        "autor de nuestra paz,",
+        "ven, muéstranos benévolo",
+        "tu esplendorosa faz.",
+        "Y acepta el dulce cántico",
+        "de nuestra gratitud,",
+        "por tu valiosa dádiva",
+        "de la eternal salud."
+      ]
+    }
+  ],
+  "revision": 1
+}

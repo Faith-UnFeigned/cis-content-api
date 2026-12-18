@@ -1,0 +1,48 @@
+{
+  "index": "176",
+  "number": 176,
+  "title": "Tariro Yakakomborerwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rukariro rwedi",
+        "Rwaka komborerwa",
+        "Rwusina newara irwo",
+        "Rufaro rwenyika"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iriko nyeredzi",
+        "Inodzinga dima",
+        "Yatumira kufukidza",
+        "Inokunda guva"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inzwi rerufaro",
+        "Rinosimudzira",
+        "Rorasa zvese nekutya",
+        "Roti mwari rudo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Inzwi reKalvari",
+        "Roti Wanunurwa",
+        "Nyeredzi’yo yekupenya",
+        "Tariro yedenga"
+      ]
+    }
+  ],
+  "revision": 1
+}

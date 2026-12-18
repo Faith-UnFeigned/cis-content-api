@@ -1,0 +1,83 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "E Jeso O Wa Nthata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ee Jeso a nthata",
+        "Go bolela mangwalo",
+        "Bananyana ke bagwe",
+        "ba bofefo o maatla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso oa nthata",
+        "Ee oa nthata",
+        "Jeso oa nthata",
+        "ke kwa ka mangwalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ee Jeso oa nthata",
+        "Mme o ile a nkhwela",
+        "O hlatšwa dibe tšohle",
+        "Bana bagwe ba tsene"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso oa nthata",
+        "Ee oa nthata",
+        "Jeso oa nthata",
+        "ke kwa ka mangwalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ee Jeso oa nthata",
+        "Maswabing le bohlokong",
+        "O tšwa kua legodimong",
+        "Go mpona ke robetse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso oa nthata",
+        "Ee oa nthata",
+        "Jeso oa nthata",
+        "ke kwa ka mangwalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ee Jeso wa nthata",
+        "O hiwa gohle le nna",
+        "Gomme ge ke mo rata",
+        "O tlo nkisa 'Godimong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso oa nthata",
+        "Ee oa nthata",
+        "Jeso oa nthata",
+        "ke kwa ka mangwalo"
+      ]
+    }
+  ]
+}

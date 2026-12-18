@@ -1,0 +1,68 @@
+{
+  "index": "166",
+  "number": 166,
+  "title": "Lu Kolobeze Sinca",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lu kolobeze ka maata a Hao",
+        "Ka sishemo, lu matafaze, Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka likute lwa ku lapela, Jesu!",
+        "Ka musa ni moya, lu kolobeze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A lu swaneli, luna ni muila;",
+        "Lu tapise lu te lu zwe mwa sibi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka likute lwa ku lapela, Jesu!",
+        "Ka musa ni moya, lu kolobeze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wena liiba, a ku tuluke!",
+        "Lu kupa mbuyoti, u sutelele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka likute lwa ku lapela, Jesu!",
+        "Ka musa ni moya, lu kolobeze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U utwe linzwi la lihalimu!",
+        "Wena U ya latwa mi ni tabile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka likute lwa ku lapela, Jesu!",
+        "Ka musa ni moya, lu kolobeze."
+      ]
+    }
+  ],
+  "revision": 1
+}

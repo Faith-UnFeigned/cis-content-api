@@ -1,0 +1,83 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "Murapi Mukuru",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murapi m’kuru uripo we mutsa, ndiye Jesu.",
+        "Anofarisa warombo, Inzwai izvi raJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita Rake ritendzwe, Zita rake rikudzwe",
+        "Zita Rake riimbwe; Jesu hunde Jesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "\"Zwitadzo zwa sunungurwa\" Inzwai izwi raJesu.",
+        "Fambanyi naYe kudenga, Tigere’ko naJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita Rake ritendzwe, Zita rake rikudzwe",
+        "Zita Rake riimbwe; Jesu hunde Jesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbiri kuNyenye yaMwari, Ndinodawira Jesu,",
+        "Ndinodisa zita iri raMuponesi Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita Rake ritendzwe, Zita rake rikudzwe",
+        "Zita Rake riimbwe; Jesu hunde Jesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zwimwe ndatadza ndinoda Kunzwa zita ra Jesu,",
+        "Mwoyo wangu wanyaradzwa Ngezita’ro ra Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita Rake ritendzwe, Zita rake rikudzwe",
+        "Zita Rake riimbwe; Jesu hunde Jesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Apo iye achauya nembiri ne upenyu,",
+        "Tichafara kutaura ruponeso rwaJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita Rake ritendzwe, Zita rake rikudzwe",
+        "Zita Rake riimbwe; Jesu hunde Jesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

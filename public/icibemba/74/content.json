@@ -1,0 +1,66 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Tanda Ku Lucelo",
+  "title_english": "Sowing In The Morning",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tanda kulucelo, Mbuto shabusuma,",
+        "Tuletanda nomba, Mbuto sha Mfumu;",
+        "Tulolela nshita, Yakusepa mbuto,",
+        "Tukabwela bonse No kusekela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukasekela, tukasekela,",
+        "Lintu tukabwela tukasekela;",
+        "Tukasekela, tukasekela,",
+        "Lintu tukabwela tukasekela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tanda pa kasuba, Nelyo mumiloke,",
+        "E milimo yesu tukacita pe,",
+        "Lintu imilimo Yakusepa yapwa,",
+        "Tukabwela bonse Nokusekela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukasekela, tukasekela,",
+        "Lintu tukabwela tukasekela;",
+        "Tukasekela, tukasekela,",
+        "Lintu tukabwela tukasekela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uyo alelila Lintu aletanda,",
+        "Mbuto sha kwa Yesu muno mu calo;",
+        "Lintu imilimo, Pano calo yapwa,",
+        "Tukabwela bonse nokusekela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukasekela, tukasekela,",
+        "Lintu tukabwela tukasekela;",
+        "Tukasekela, tukasekela,",
+        "Lintu tukabwela tukasekela"
+      ]
+    }
+  ],
+  "revision": 1
+}

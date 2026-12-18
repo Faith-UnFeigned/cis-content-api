@@ -1,0 +1,48 @@
+{
+  "index": "062",
+  "number": 62,
+  "title": "Jesu Ki Mulisa Wa Ka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mupulusi ki mulisa' wa ka,",
+        "Ni pila mo kunde ni iketile,",
+        "U ni isa kwa mezi a kuzize,",
+        "Ha ni yambaela wa ni mamela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni ha ni li mwa muluti wa lifu,",
+        "U mulisi wa ka mi ha ni sabi,",
+        "Mulamu wa Hao wa ni sileleza,",
+        "Ha ni bi mwa kozi ha U 'nzi ni na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U ni fa ku ca pila lila za ka,",
+        "Sinwiso sa ka si tezi mbuyoti,",
+        "U toza toho ya ka ka mafuta,",
+        "Se ni sa kupa hape ki si ka man'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mulimu wa ka bunde ni sishemo,",
+        "Li ni londote mane ni to fita,",
+        "Ni to ina mwa ndu ya Mulen'a ka,",
+        "Mwa mubuso wa kozo ni lilato."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "047",
+  "number": 47,
+  "title": "Udonga Lwas’ eJordani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi yakuma eJordani, Nangaphesheya le!",
+        "Ngi pons’ iso lami kulo, Izwe laseKhenan"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zophumula ezweni elihle ..., Se ku yisikhashanyana nje ...,",
+        "Si hube ingoma ka Mosi neWundlu; Sibe noJesu phakade."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Emagcekeni amahle, A khanya kuphela",
+        "uJesu ilanga lethu U xosh’ ubusuku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zophumula ezweni elihle ..., Se ku yisikhashanyana nje ...,",
+        "Si hube ingoma ka Mosi neWundlu; Sibe noJesu phakade."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngofika nini phezulu, Ngize ngi busiswe!",
+        "Ng’ombona nini uBaba, Ngi phuml’ eMbusweni!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zophumula ezweni elihle ..., Se ku yisikhashanyana nje ...,",
+        "Si hube ingoma ka Mosi neWundlu; Sibe noJesu phakade."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "I thabile inhliziyo, Ngoba ngi yahamba;",
+        "Noma ngi hanqiwe mina, Ngesibindi ngoya!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zophumula ezweni elihle ..., Se ku yisikhashanyana nje ...,",
+        "Si hube ingoma ka Mosi neWundlu; Sibe noJesu phakade."
+      ]
+    }
+  ],
+  "revision": 1
+}

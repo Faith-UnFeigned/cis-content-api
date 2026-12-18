@@ -1,0 +1,68 @@
+{
+  "index": "126",
+  "number": 126,
+  "title": "Ke Pholositsoe.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ho teng pina ee ke ’ratang, ha ke pholositsoe;",
+        "Ea ’Moloki Morena ’ka ha ke pholositsoe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ke pholositsoe, ha ke pholositsoe ke khanye bitsong la Hae’",
+        "Ha ke pholositsoe ke tle ke halaletsoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kreste O teng Ea nkholisang ha ke pholositsoe,",
+        "Ke tla etsa thato ea Hae Ha ke pholositsoe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ke pholositsoe, ha ke pholositsoe ke khanye bitsong la Hae’",
+        "Ha ke pholositsoe ke tle ke halaletsoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke na le paki ee tiileng, ha ke pholositsoe,",
+        "Ea lelekang pelaeo, ha ke pholositse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ke pholositsoe, ha ke pholositsoe ke khanye bitsong la Hae’",
+        "Ha ke pholositsoe ke tle ke halaletsoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke lokiselitsoe lehae ha ke pholositsoe,",
+        "Ke tla lula ka ho sa ’eng-kae ha ke pholositsoe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha ke pholositsoe, ha ke pholositsoe ke khanye bitsong la Hae’",
+        "Ha ke pholositsoe ke tle ke halaletsoe."
+      ]
+    }
+  ],
+  "revision": 1
+}

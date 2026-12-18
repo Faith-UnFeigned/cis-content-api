@@ -1,0 +1,66 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Ndiganiza Za Dziko Lokometsa",
+  "title_english": "Will There Be Any Stars?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiganiza za dziko lokometsalo,",
+        "Komwe ndzafikako tsikulo;",
+        "Podzaima pa mbali pa Mp’lumutsiyo,",
+        "Ndidzavala nyenyezizoko?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzavala nyenyezizo ko, Mbuyanga,",
+        "Mmene dzuwa lidzalowadi (lowadi)?",
+        "Mmene ndzauka mmalo a mpumulowo,",
+        "Ndidzavala nyenyezizo ko (tsikulo)?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M’mphamvu yakeyo ndigwiretu ntchitoyo,",
+        "Kuti ndikopetu anthuwo;",
+        "Kuti ndzapate nyenyezi pa tsikulo,",
+        "Mmene Mbuye ’dzayamike ’fe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzavala nyenyezizo ko, Mbuyanga,",
+        "Mmene dzuwa lidzalowadi (lowadi)?",
+        "Mmene ndzauka mmalo a mpumulowo,",
+        "Ndidzavala nyenyezizo ko (tsikulo)?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndidzakondwera poona Mbuyangayo,",
+        "Ndikupereka mituloyo;",
+        "Ndidzakondwera m’mzinda wa golidiwo,",
+        "Ndikadzavala nyenyezizo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzavala nyenyezizo ko, Mbuyanga,",
+        "Mmene dzuwa lidzalowadi (lowadi)?",
+        "Mmene ndzauka mmalo a mpumulowo,",
+        "Ndidzavala nyenyezizo ko (tsikulo)?"
+      ]
+    }
+  ],
+  "revision": 1
+}

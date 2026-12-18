@@ -1,0 +1,48 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "E Seng Nna, Kreste",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E Seng Nna, Kreste A Ratwe A Tlotlwe;",
+        "A gole a bonwe A itsiwe;",
+        "E seng nna, ke Kreste, tebong le tirong,",
+        "Kreste kakanyong, le lefokung."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E Seng Nna, Ke Kreste Yo O Gomotsang,",
+        "Ke le bofutsaneng le selelong.",
+        "Kreste go tsholetsa morwalo o o",
+        "Bokete, go didimatsa poifo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kreste Fela E Seng Boithamako,",
+        "Kreste fela e seng ditshameko;",
+        "Kreste fela e seng go ikgodisa,",
+        "Kreste fela go se fitlhelwe nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "E Seng Nna Ke Kreste O Nayang Tsotlhe,",
+        "Kreste nonofo le tshelo jwa me;",
+        "Kreste fela mmeleng, botshelong, moyeng,",
+        "Kreste fela le ka bosakhutleng."
+      ]
+    }
+  ],
+  "revision": 1
+}

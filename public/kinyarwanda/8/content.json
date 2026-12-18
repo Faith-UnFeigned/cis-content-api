@@ -1,0 +1,64 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Abarokots'Ibyago Byo Hasi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Abarokots'ibyago yo hasi bazakoranywa,",
+        "Ab'azatumir'azajyana nabo.",
+        "Umwami n'agaruk'ikondera rye rizavuga,",
+        "Amatek'azab'agiye gucibwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Azaba yabararitse,",
+        "Ubw'azabahamagara (hamagara).",
+        "Azaba yabararitse,",
+        "Abazatumir'azajyana nabo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uwo muns'abapfuye muri Kristo bazazurwa,",
+        "Bazava mu bituro nka we rwose.",
+        "Abo yitoreye bazimana nawe mw ijuru,",
+        "Ubw'azagenda, azajyana nabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Azaba yabararitse,",
+        "Ubw'azabahamagara (hamagara).",
+        "Azaba yabararitse,",
+        "Abazatumir'azajyana nabo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Niho tuzajya dukorer'Umwami tudahwema;",
+        "Tuzajya dusingiz'urukundo rwe.",
+        "Maz'ubwo tuzarangiz'imirimo yacu mw'isi,",
+        "Tuzateranywa tujyanwe mw'ijuru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Azaba yabararitse,",
+        "Ubw'azabahamagara (hamagara).",
+        "Azaba yabararitse,",
+        "Abazatumir'azajyana nabo."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "index": "159",
+  "number": 159,
+  "title": "Lu Bine Mwa Nzila",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lu bana ba Mulena, wa kwa lihalimu,",
+        "Lu bana ba Mulena, lu bina mwa nzila.",
+        "Jesu ki mueteleli, u hanisa ku saba;",
+        "Sutelela ku Yena, lu bina mwa nzila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu ya kwa hae ku luna, ko kunde, ko kunde,",
+        "Lu ya kwa hae ku luna, lu bina mwa nzila.",
+        "Kwa munzi O sa bonwi, mo ku sina lififi;",
+        "Ee Jesu ki liseli, lu bina mwa nzila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu ya lu tezi tabo,halimu, halimu,",
+        "Lu ya lu tezi tabo, lu bina mwa nzila.",
+        "Lu opela mwa lieto, ka lipilu ze tiile;",
+        "Mane lubone munzi, lu bina mwa nzila."
+      ]
+    }
+  ],
+  "revision": 1
+}

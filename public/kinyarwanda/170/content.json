@@ -1,0 +1,43 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Mwami Mana Yanjye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami Mana yanjye, Ni wow'umbeshaho;",
+        "Ubuntu bwawe n'isoko nkesh'ibyiza byose.",
+        "Ubuntu bwawe n'isoko nkesh'amahirwe yose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni wowe wandemye, Nta wakundutira;",
+        "Ineza yawe ni nyinshi, Ntacyo nayinganya;",
+        "Ineza yawe ni nyinshi ntacyo nayigeraho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwami, Natur'iki, Ko byos'ar'ibyawe?",
+        "Kerets'umutim'ushima, Wo kuguhimbaza;",
+        "Kerets'umutim'ushima, Wo kukuramya, Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Umpe gushikama, Kubw'ubuntu bwawe;",
+        "Nkweguriy'ibyanjye byose, Mbay'uwawe rwose;",
+        "Nkweguriy'ibyanjye byose, Mb'uwaw'akaramata."
+      ]
+    }
+  ]
+}

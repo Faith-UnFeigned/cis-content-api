@@ -1,0 +1,48 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Yesu Furaha ya Moyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu furaha ya moyo, hazina ya pendo na nuru.",
+        "Yote yatupendezayo, yasilinganishwe nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kweli yako ya daima, wawajibu wakwitao,",
+        "Ni siku zote u mwema, kwao wakutafutao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U Mkate wa Uzima, kupokea ni baraka,",
+        "Twanywa kwako u kisima, roho zikiburudika,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwokozi twakutamani, kwako roho hutulia,",
+        "Twakushika kwa imani, nawe watubarikia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yesu, ndiwe kwetu mwanga, tufurahishe daima,",
+        "Giza la dhambi fukuza, uwe mwanga wa Uzima."
+      ]
+    }
+  ],
+  "revision": 1
+}

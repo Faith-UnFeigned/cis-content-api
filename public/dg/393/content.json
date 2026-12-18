@@ -1,0 +1,48 @@
+{
+  "index": "393",
+  "number": 393,
+  "title": "Tel que je suis",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tel que je suis, sans rien à moi,",
+        "Sinon ton sang versé pour moi",
+        "Et ta voix qui m'appelle à toi,",
+        "Agneau de Dieu, je viens, je viens !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tel que je suis, bien vacillant,",
+        "En proie au doute à chaque instant,",
+        "Lutte au dehors, crainte au dedans,",
+        "Agneau de Dieu, je viens, je viens !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tel que je suis, ton coeur est prêt,",
+        "À prendre le mien, tel qu'il est",
+        "Pour tout changer, Sauveur parfait !",
+        "Agneau de Dieu, je viens, je viens !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tel que je suis, ton grand amour",
+        "A tout pardonné sans retour",
+        "Je veux être à toi dès ce jour;",
+        "Agneau de Dieu, je viens, je viens !"
+      ]
+    }
+  ],
+  "revision": 1
+}

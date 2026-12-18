@@ -1,0 +1,50 @@
+{
+  "index": "039",
+  "number": 39,
+  "title": "Sur la paille fraîche",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sur la paille fraîche",
+        "Dort l’enfant si beau;",
+        "Une pauvre crèche",
+        "Lui sert de berceau.",
+        "De l’azur céleste,",
+        "L’étoile a souri",
+        "À l’enfant qui reste",
+        "Si tard endormi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Du trône de gloire",
+        "Dans la sombre nuit,",
+        "Pour notre victoire,",
+        "Il est descendu.",
+        "Cher Jésus, je t’aime,",
+        "Oh! Viens dans mon cœur,",
+        "Et veille toi-même",
+        "Sur moi, doux Sauveur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Près, plus près encore",
+        "De moi, pour toujours,",
+        "Jésus, je t’implore,",
+        "J’attends ton secours.",
+        "Écoute ma prière,",
+        "Tu me l’as promis,",
+        "Et viens pour nous prendre",
+        "Dans ton paradis."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Konse Fye Mabala Yapya",
+  "title_english": "Far And Near The Fields",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Konse fye mabala yapya. Yapemba ukusepwa;",
+        "Konse fye ngano nashipya, Shibengeshima bwino"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe Lesa tuma babomfi mutumfwe Lesa nomba;",
+        "Mubatuma ukusepa Pantu 'nshita yacepa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mubatuma ulucelo, Kubomba mwibala;",
+        "Bebeni kubafwaisha, konse fye muno calo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe Lesa tuma babomfi mutumfwe Lesa nomba;",
+        "Mubatuma ukusepa Pantu 'nshita yacepa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na iwe Lesa natuma, Sepa mwi bala lyakwe;",
+        "Nge lintu milimo yapwa, Mukasekela cine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe Lesa tuma babomfi mutumfwe Lesa nomba;",
+        "Mubatuma ukusepa Pantu 'nshita yacepa."
+      ]
+    }
+  ],
+  "revision": 1
+}

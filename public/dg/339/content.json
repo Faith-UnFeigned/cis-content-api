@@ -1,0 +1,84 @@
+{
+  "index": "339",
+  "number": 339,
+  "title": "Le saint sabbat...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Le saint sabbat va commencer",
+        "Mon âme pour te reposer,",
+        "Alléluia, alléluia !",
+        "Profite de ce jour béni;",
+        "Notre labeur est accompli"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alléluia, alléluia !",
+        "Alléluia, alléluia !",
+        "Alléluia !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rendons grâce à Dieu dont l'amour",
+        "A voulu réserver ce jour",
+        "Alléluia, alléluia !",
+        "Pour en faire un repos pour tous.",
+        "Bénissons-le à deux genoux."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alléluia, alléluia !",
+        "Alléluia, alléluia !",
+        "Alléluia !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Que, de nos cœurs reconnaissants,",
+        "Les notes claires de nos chants",
+        "Alléluia, alléluia !",
+        "S’élèvent libres vers les cieux",
+        "En ce saint jour si précieux."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alléluia, alléluia !",
+        "Alléluia, alléluia !",
+        "Alléluia !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Le sabbat est pour tes enfants,",
+        "Il annonce à tous les croyants",
+        "Alléluia, alléluia !",
+        "Que bientôt finiront nos maux",
+        "Et nous goûterons le repos."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alléluia, alléluia !",
+        "Alléluia, alléluia !",
+        "Alléluia !"
+      ]
+    }
+  ],
+  "revision": 1
+}

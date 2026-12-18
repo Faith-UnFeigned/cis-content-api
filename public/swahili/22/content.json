@@ -1,0 +1,68 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Usinipite",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Usinipite Mwokozi, unisikie,",
+        "Unapozuru wengine, usinipite."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana, Bwana, unisikie,",
+        "Unapozuru wengine, usinipite."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kiti chako cha rehema, nakitazama,",
+        "Magoti napiga pale, nisamehewe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana, Bwana, unisikie,",
+        "Unapozuru wengine, usinipite."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sina ya kutegemea, ila wewe tu,",
+        "Uso wako uwe kwangu, nakuabudu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana, Bwana, unisikie,",
+        "Unapozuru wengine, usinipite."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wewe tu u Mfariji, sina mbinguni,",
+        "Wala duniani pote, Bwana mwingine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana, Bwana, unisikie,",
+        "Unapozuru wengine, usinipite."
+      ]
+    }
+  ],
+  "revision": 1
+}

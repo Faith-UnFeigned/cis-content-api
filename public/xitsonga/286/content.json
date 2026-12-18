@@ -1,0 +1,56 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "Ndzi Navela Siku Rero",
+  "title_english": "Bear Me On",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Navela Siku Rero, Ra Lava Poneke;",
+        "Va Mbele Nguvu Yo Basa, Ekaya Ra Vona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzamukele,",
+        "U Ndzi Yisa Siyon;",
+        "Kona Ekaya Ra Lavo Kwetsima, Kaya Ra Rirhandzu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Ta Twa Tialeluya, Ntshungu Wu Yimbaka;",
+        "Ndzi Ta Tsaka Siku Rero, Na Vakutsuriwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzamukele,",
+        "U Ndzi Yisa Siyon;",
+        "Kona Ekaya Ra Lavo Kwetsima, Kaya Ra Rirhandzu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsakelani Siku Rero, Ro Naveta Vahundzi,",
+        "Swivavi Swa Herisiwa, Hi Kuma Ku Rhula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzamukele,",
+        "U Ndzi Yisa Siyon;",
+        "Kona Ekaya Ra Lavo Kwetsima, Kaya Ra Rirhandzu."
+      ]
+    }
+  ]
+}

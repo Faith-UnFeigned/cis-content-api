@@ -1,0 +1,66 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Go Tla Lethabo Bofelong",
+  "title_english": "O There'll Be Joy",
+  "hymnal_references": "CS 863",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go tla lethabo bofelong",
+        "Ge re phuthegela gae",
+        "Re tliša 'ngata tša rena",
+        "Kwa Jerusalem 'e mpšha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le... tha ... bo, kwa pele",
+        "Le....tha .... bo, Lesafeleng",
+        "Go se fele ga thabo",
+        "ge Mophološi a tla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koša tša ntshe dimonate",
+        "Re tumiša re sa khutše",
+        "Re reta Kgoš'a magoši",
+        "Kwa Jerusalem 'e mpšha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le... tha ... bo, kwa pele",
+        "Le....tha .... bo, Lesafeleng",
+        "Go se fele ga thabo",
+        "ge Mophološi a tla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re letilwe ke lethabo",
+        "Nywako ke e mentšhi gona",
+        "E lokišitšwe ke Jeso",
+        "kwa Jerusalem 'e mpšha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le... tha ... bo, kwa pele",
+        "Le....tha .... bo, Lesafeleng",
+        "Go se fele ga thabo",
+        "ge Mophološi a tla"
+      ]
+    }
+  ]
+}

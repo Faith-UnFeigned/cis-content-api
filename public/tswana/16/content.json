@@ -1,0 +1,53 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Ke Tlhapile Diatla",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Tlhapile Diatla, Sentle Mosong Ono",
+        "Mme ka di naya Jeso, Mo go Mo direleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A dinaonyana Di tlhokomele;",
+        "Sengwe le sengwe ke Direle Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Boleletse Tsebe Tsa Me Go Reetsa,",
+        "Tirong ya pelonomi, Ya diatlanyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A dinaonyana Di tlhokomele;",
+        "Sengwe le sengwe ke Direle Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Matlho A Mo Tebelong, Tirong Le Tshamekong,",
+        "Go a dibela bosuleng, Ka ntata ya Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A dinaonyana Di tlhokomele;",
+        "Sengwe le sengwe ke Direle Jeso."
+      ]
+    }
+  ],
+  "revision": 1
+}

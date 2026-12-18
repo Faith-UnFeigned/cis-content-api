@@ -1,0 +1,48 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "O, Yehova Mncedi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, Yehova, Mncedi wethu, Uhleli ukhona,",
+        "Nqaba yokusikhusela, Ulikhaya lethu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Phambi kwetrone yeNkosi, Sonqaba khon’ apho;",
+        "Wohla’ ukho unguThixo, Kus’ ephakadeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zingekadalwa iintaba, Nomhlaba ungekho;",
+        "Wahlal’ ukho unguThixo, Kus’ ephakadeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Iminyaka ngeminyaka, Iyadlula njalo,",
+        "Phambi kwaKho, bawo wethu, Inje ngemin’ enye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Bawo, Mncedi wethu sonke, Nkosi yaphakade,",
+        "Sikhokele ebomini, Ulikhaya lethu."
+      ]
+    }
+  ],
+  "revision": 1
+}

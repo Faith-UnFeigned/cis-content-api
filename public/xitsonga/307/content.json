@@ -1,0 +1,76 @@
+{
+  "index": "307",
+  "number": 307,
+  "title": "Hi Ku Twanana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Ku Twanana, Hi Ku Twanana, Hi Ku Twanana Hi Tirhela Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ku Twanana, Hi Ku Twanana, Hi Ku Twanana Hi Tirhela Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na Tinyoxi, Hi Ku Twanana,",
+        "Ta Swi Kota Ku Endla Vulombe Bya Tona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ku Twanana, Hi Ku Twanana, Hi Ku Twanana Hi Tirhela Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na Vusokoti, Hi Ku Twanana,",
+        "Bya Swi Kota Ku Endla Tiyindlo Ta Byona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ku Twanana, Hi Ku Twanana, Hi Ku Twanana Hi Tirhela Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na Vapostola, Hi Ku Twanana,",
+        "Va Kotile Ku Fambisa Ntirho Wa Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ku Twanana, Hi Ku Twanana, Hi Ku Twanana Hi Tirhela Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Na Hinkweru, Hi Ku Twanana,",
+        "Ha Swi Kota Ku Fambisa Ntirho Wa Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ku Twanana, Hi Ku Twanana, Hi Ku Twanana Hi Tirhela Hosi."
+      ]
+    }
+  ]
+}

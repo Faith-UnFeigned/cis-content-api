@@ -1,0 +1,68 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Bwana Ninakuhitaji",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bwana ninakuhitaji, Ni mpofu, maskini,",
+        "Unishike mkononi, kwako napata nguvu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kila saa, kila saa, Bwana ninakuhitaji,",
+        "Kila saa, kila saa, unilinde kila saa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Univike na mavazi, ya usikivu wako,",
+        "Nguo zangu zote chafu, nazitamani zako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kila saa, kila saa, Bwana ninakuhitaji,",
+        "Kila saa, kila saa, unilinde kila saa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wewe ukiniongoza, nitakwenda salama,",
+        "Nenda nami siku zote, u nuru na uzima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kila saa, kila saa, Bwana ninakuhitaji,",
+        "Kila saa, kila saa, unilinde kila saa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na ikiwa huko mbele, sehemu yangu ngumu,",
+        "Au ikiwa furaha, unilinde kila saa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kila saa, kila saa, Bwana ninakuhitaji,",
+        "Kila saa, kila saa, unilinde kila saa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Zuwa La Kupumula",
+  "title_english": "Welcome, Welcome, Day Of Rest",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zuwa lakupumula,",
+        "lapika ku tawanthu,",
+        "lize mu mtima wane",
+        "ndi nyali ya kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zuwa lakukondweska,",
+        "likuruta luwiro,",
+        "Likutisanguruska,",
+        "mpaka ku umaliro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndilo zuwa lituwa,",
+        "ndi zuwa la visopo,",
+        "Zuwa lakupokera",
+        "vitumbiko vya Fumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zuwa la kupumula,",
+        "liriso na nkhongono,",
+        "Ungweru winu Fumu,",
+        "wize mu mtima wane."
+      ]
+    }
+  ]
+}

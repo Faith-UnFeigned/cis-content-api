@@ -1,0 +1,68 @@
+{
+  "index": "182",
+  "number": 182,
+  "title": "Mchana Hauishi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mchana hauishi, mjini mzuri,",
+        "Mji hautapita, na hapana giza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Machozi yatafutwa, kifo hakuna kule,",
+        "Hawahesabu siku, na hapana giza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Milango ni ya lulu, mjini mzuri,",
+        "Dhahabu njia zake, na hapana giza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Machozi yatafutwa, kifo hakuna kule,",
+        "Hawahesabu siku, na hapana giza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Milango haifungwi, mjini mzuri,",
+        "Mto ni wa uzima, na hapana giza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Machozi yatafutwa, kifo hakuna kule,",
+        "Hawahesabu siku, na hapana giza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hawahitaji jua, mjini mzuri,",
+        "Mwana Kondoo nuru, na hapana giza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Machozi yatafutwa, kifo hakuna kule,",
+        "Hawahesabu siku, na hapana giza."
+      ]
+    }
+  ],
+  "revision": 1
+}

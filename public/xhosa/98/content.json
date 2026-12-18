@@ -1,0 +1,68 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "U-Msindisi Unam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiyamfuna u-Msindisi, Ngekhe ndihambe ndedwa;",
+        "Mandihambe endleleni, Endibambe ngesandla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphefumlo ungoyiki, Uya kukukhokela;",
+        "Ndohamba noba uyaphi, Kufuphi ndomlandela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiyamfuna u-Msindisi, Ndedwa ndakulahleka;",
+        "Nguye yena u-Mvuyisi, kade ndisoyiseka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphefumlo ungoyiki, Uya kukukhokela;",
+        "Ndohamba noba uyaphi, Kufuphi ndomlandela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiyamfuna u-Msindisi Kuko ukuhamba kwam;",
+        "Abaninzi banosizi, Yiba ungu-Mncedi wam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphefumlo ungoyiki, Uya kukukhokela;",
+        "Ndohamba noba uyaphi, Kufuphi ndomlandela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndiyamfuna u-Msindisi, Uyayazi indlela;",
+        "Ndakumlandel’ u-Msindisi, Weza ukusifela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphefumlo ungoyiki, Uya kukukhokela;",
+        "Ndohamba noba uyaphi, Kufuphi ndomlandela."
+      ]
+    }
+  ],
+  "revision": 1
+}

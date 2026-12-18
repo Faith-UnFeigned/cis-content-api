@@ -1,0 +1,69 @@
+{
+  "index": "177",
+  "number": 177,
+  "title": "Mu Mpanga Ya Kumulu",
+  "title_english": "No Night There",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mu mpanga ya kumulu, Mwalibo \"Musumba,\"",
+        "Ukekalilila pe, \"Bushiku takwaba.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akafute filamba, Mu \"musumba ulya;\"",
+        "Tabaka lepende myaka, \"Bushiku takwaba.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fipata fyabekesha, Mu \"musumba ulya;\"",
+        "Misebo ya Sahabu, \"Bushiku takwaba.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akafute filamba, Mu \"musumba ulya;\"",
+        "Tabaka lepende myaka, \"Bushiku takwaba.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fipata tafisalwa, Ku \"musumba ulya,\"",
+        "Mumana upita pe, \"Bushiku takwaba.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akafute filamba, Mu \"musumba ulya;\"",
+        "Tabaka lepende myaka, \"Bushiku takwaba.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tabafwaya kasuba, Mu \"musumba ulya,\"",
+        "Pantu Yeswe lubuto, \"Bushiku takwaba,\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akafute filamba, Mu \"musumba ulya;\"",
+        "Tabaka lepende myaka, \"Bushiku takwaba.\""
+      ]
+    }
+  ],
+  "revision": 1
+}

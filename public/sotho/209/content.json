@@ -1,0 +1,40 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "Ho tsamaea Le Molimo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ho tsamaea le Molimo, Khotsong ea Holimo;",
+        "’Seli le phatsima tseleng e isang ho Konyana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khutla moea ’halalelang, Molaetsa O motle",
+        "Ke hloile libe tseo tse u lelekileng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha metsotso e thabetsoeng, E ntse e utloahala",
+        "Se setseng se ke ke sa ba le hona ho tlatsoa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Melimo eo e ratuoang, leha e ka ba efeng,",
+        "U nthuse ke e lahle, Ke khumamele Uena."
+      ]
+    }
+  ],
+  "revision": 1
+}

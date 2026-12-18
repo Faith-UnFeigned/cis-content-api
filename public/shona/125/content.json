@@ -1,0 +1,59 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Kujeka Mumwoyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kune kupenya mugomo, nekupenya munyanza,",
+        "Nemaranzi anogara Munzwimbo dzakanaka,",
+        "Mukati memwoyo wangu mazadzwa nekujeka,",
+        "Apo pana Muponesi pano jekesa kwese."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! kupenya kwakanaka kupenyera mu mwoyo,",
+        "Jesu ano bvisa nhamo anopenya mumwoyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndosiya kusuwa kwangu Senguwadzo dzekare;",
+        "Ndifukidze nekutenda mundipenyikutenda.",
+        "Kumusha wembiri uyo makandigadzirira;",
+        "Mwoyo wangu unotenda ne mweya unobvuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! kupenya kwakanaka kupenyera mu mwoyo,",
+        "Jesu ano bvisa nhamo anopenya mumwoyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muponesi manditenga ndawawenyu narini;",
+        "Ngayipfute mwenje yese ipfutire iye Tenzi.",
+        "Kumusha wembiri uyo makandigadzirira;",
+        "Mwoyo wangu uno tenda nemweya unobvuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! kupenya kwakanaka kupenyera mu mwoyo,",
+        "Jesu ano bvisa nhamo anopenya mumwoyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

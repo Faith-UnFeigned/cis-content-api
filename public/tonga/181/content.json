@@ -1,0 +1,60 @@
+{
+  "index": "181",
+  "number": 181,
+  "title": "Kulindila A Kulangila",
+  "title_english": "Waiting And Watching",
+  "hymnal_references": "CS 885 AH 398 CH 542",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tatu cizyi cindi na boola, Masikati na masiku;",
+        "Nakuba neli bbila zuba, Antela kuyanda kuca,",
+        "Ula twambila tuli bambe, Tutaleki ku mwekesya;",
+        "Naya ku boola atu jane, tonse tula mulindila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda &#201;Langila&#201;Linda &#201;..Langila",
+        "Linda &#201;Langila, Tulangil&#213; akulinda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndayeya luse lwakwe lunji, Bulumbu bwa lufutuko;",
+        "Wakasiya munzi ku julu, Aku fwida basowekede,",
+        "Ndasyoma ca mu komanisya, mba fwida kuba futula,",
+        "Amukomane ula boola, Mukumulangila walo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda &#201;Langila&#201;Linda &#201;..Langila",
+        "Linda &#201;Langila, Tulangil&#213; akulinda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Jesu Mufutuli wangu, Ulizyi ndila yandisya,",
+        "Lusyomo kuti nkaku bone, Nka mvwe jwi lyako lindita,",
+        "Kuti bamwi waba beteka nguni inga waku yuba;",
+        "Ndila ku kwanzya a luyando, Nkambo ndila kulangila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda &#201;Langila&#201;Linda &#201;..Langila",
+        "Linda &#201;Langila, Tulangil&#213; akulinda."
+      ]
+    }
+  ]
+}

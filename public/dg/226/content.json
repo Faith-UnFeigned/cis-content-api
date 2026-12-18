@@ -1,0 +1,32 @@
+{
+  "index": "226",
+  "number": 226,
+  "title": "Père, je t'adore",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Père, je t'adore, je te donne ma vie.",
+        "Je t'aime tant."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jésus, je t'adore, je te donne ma vie.",
+        "Je t'aime tant."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Saint-Esprit, je t'adore, je te donne ma vie.",
+        "Je t'aime tant."
+      ]
+    }
+  ],
+  "revision": 1
+}

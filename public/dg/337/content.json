@@ -1,0 +1,50 @@
+{
+  "index": "337",
+  "number": 337,
+  "title": "La semaine a fui",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "La semaine a fui, Seigneur,",
+        "Du repos le jour a lui.",
+        "Nous venons, remplis d'ardeur,",
+        "Chercher ta face aujourd'hui.",
+        "Ô festin doux et joyeux,",
+        "Avant-goût déjà des cieux !",
+        "Ô festin doux et joyeux,",
+        "Avant-goût déjà des cieux !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rédempteur toujours clément,",
+        "En qui seul est le bonheur,",
+        "Reçois-nous en pardonnant,",
+        "Viens et lave notre cœur.",
+        "Nous voulons, dans ton amour,",
+        "Te louer en ce saint jour.",
+        "Nous voulons, dans ton amour,",
+        "Te louer en ce saint jour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ta présence dans ces lieux",
+        "À nos cœurs se fait sentir,",
+        "Et ta gloire, ô Dieu des cieux,",
+        "À nos yeux vient resplendir.",
+        "Reste avec nous chaque jour,",
+        "Conduis-nous dans ton amour.",
+        "Reste avec nous chaque jour,",
+        "Conduis-nous dans ton amour."
+      ]
+    }
+  ],
+  "revision": 1
+}

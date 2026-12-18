@@ -1,0 +1,68 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Kha Ndi Ende Na Mutshidzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "1.Kha ndi ende na Mutshidzi, Ndi ndothe a thi koni",
+        "Ndi Mu pfe e tsini na nne, A tshi n-kuvhatedza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muya wanga si ofhe, Litsha a range phanda;",
+        "Naho a tshi nnyisa hothe, ndi do di mu tevhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kha ndi ende na Mutshidzi, Lutendo lu tshi dzima,",
+        "U do amba a phumudzo, A sa konwi nga munwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muya wanga si ofhe, Litsha a range phanda;",
+        "Naho a tshi nnyisa hothe, ndi do di mu tevhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kha ndi ende na Mutshidzi, kha u tshimbila hanga;",
+        "Kha madumbu na kha duvha, na vhukati ha mipfa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muya wanga si ofhe, Litsha a range phanda;",
+        "Naho a tshi nnyisa hothe, ndi do di mu tevhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kha ndi ende na Mutshidzi, A linde ndila yanga;",
+        "Ndi vhuye ndi swike Yordan, Na fhala seli hawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muya wanga si ofhe, Litsha a range phanda;",
+        "Naho a tshi nnyisa hothe, ndi do di mu tevhela."
+      ]
+    }
+  ],
+  "revision": 1
+}

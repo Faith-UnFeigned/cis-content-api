@@ -1,0 +1,84 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Hera Ma Yesu Hera Go",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hera ma Yesu hera go,",
+        "ma nomiyo otho e yath,",
+        "Mondo owena richona,",
+        "oloyo lep wacho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Herane loyo lep wacho;",
+        "Herane loyo lep wacho,",
+        "Hera ma Yesu herago,",
+        "oloyo lep wacho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuyo maduong` manoyudo,",
+        "g`osimb kudho ma nosidhne,",
+        "Mond` ayud ngima nyaka chieng`,",
+        "Oloyo lep wacho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Herane loyo lep wacho;",
+        "Herane loyo lep wacho,",
+        "Hera ma Yesu herago,",
+        "oloyo lep wacho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuwe maduong` ma ango kuome,",
+        "en masayona nyim Nyasaye,",
+        "rembe maler mano chuerna,",
+        "oloyo lep wacho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Herane loyo lep wacho;",
+        "Herane loyo lep wacho,",
+        "Hera ma Yesu herago,",
+        "oloyo lep wacho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mor mayudo ka En buta,",
+        "kanindo anto ok naluor,",
+        "Genona kuome duong` chutho,",
+        "oloyo lep wacho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Herane loyo lep wacho;",
+        "Herane loyo lep wacho,",
+        "Hera ma Yesu herago,",
+        "oloyo lep wacho."
+      ]
+    }
+  ],
+  "revision": 2
+}

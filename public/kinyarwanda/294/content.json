@@ -1,0 +1,58 @@
+{
+  "index": "294",
+  "number": 294,
+  "title": "Gitare Kirekire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gitare kirekire njya mpungiraho,",
+        "Ni wow'umutima wanjye wifuza,",
+        "Nd'umunyantege nke nshaka kukwisunga,",
+        "Wowe Gitare cyanjye, Nkwihishemo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkwihishemo, Nkwihishemo,",
+        "Wowe Gitare cyanjye, Nkwihishemo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngiz'imibabaro kumanywa y'ihangu,",
+        "Nizingiweho n'ibigeragezo,",
+        "Ndengewe n'imiraba yiyungikanya,",
+        "Wowe Gitare cyanjye, Nkwihishemo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkwihishemo, Nkwihishemo,",
+        "Wowe Gitare cyanjye, Nkwihishemo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umwanz'anyibasiye ndi ku rugamba,",
+        "Ni wowe mpungiraho nkaruhuka,",
+        "Iyo nibasiwe n'ibigeragezo,",
+        "Niwe nihishamo, Gitare cyanjye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkwihishemo, Nkwihishemo,",
+        "Wowe Gitare cyanjye, Nkwihishemo."
+      ]
+    }
+  ]
+}

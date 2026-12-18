@@ -1,0 +1,53 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "Katulo Se I Kalile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Katulo se i tatekile kale, lu ta 'na cwani ku yona;",
+        "Ka muta manzwi ni likezo, Jesu a li atula?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta 'na cwani ku yona? Lu ta 'na cwani ku yona?",
+        "Lu ta fumanwa mukungulu? Nji lu tapisizwe libi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Musebezi u kalelwa kwa bafu, ki hona ku ba ba pila;",
+        "Mwa libuka zeo za kupuzo, katulo ki ya mita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta 'na cwani ku yona? Lu ta 'na cwani ku yona?",
+        "Lu ta fumanwa mukungulu? Nji lu tapisizwe libi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu ta ina cwani mwa patisiso, ha ku patululwa libi;",
+        "Katulo ya mwa kuta yeo, ki ya mafelelezo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta 'na cwani ku yona? Lu ta 'na cwani ku yona?",
+        "Lu ta fumanwa mukungulu? Nji lu tapisizwe libi?"
+      ]
+    }
+  ],
+  "revision": 1
+}

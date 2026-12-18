@@ -1,0 +1,32 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "Wo Ima Sa Thavha Khethwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wo ima sa thavha khethwa, Wo khwatha sa thavha,",
+        "Muthu a fulufhela RaMaanda u do kunda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mitsheto na dzithavha a zwi koni u thusa,",
+        "Sa hoyo ane zwanda zwawe zwa thusa vhothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ita zwivhya, Mudzimu, kha vha no u khoda,",
+        "Vha no nambatela ngoho, Vha pfa mulayo wau."
+      ]
+    }
+  ],
+  "revision": 1
+}

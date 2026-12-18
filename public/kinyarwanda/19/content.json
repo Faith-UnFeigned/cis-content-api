@@ -1,0 +1,37 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Ba Mas'Udacumura",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ba mas'udacumura!",
+        "Ibyaha bigota,",
+        "Bihora bikwegera cyane,",
+        "Ng'utajya mw'ijuru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba maso rwana senga!",
+        "Nturek'urugamba!",
+        "Ururasany'iminsi yose,",
+        "Utabaz'Imana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Komeza nturanesha!",
+        "Wirekur'intwaro!",
+        "Dor'intambara ntirashira,",
+        "Udahaw'ikamba."
+      ]
+    }
+  ]
+}

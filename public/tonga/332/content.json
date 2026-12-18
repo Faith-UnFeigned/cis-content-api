@@ -1,0 +1,53 @@
+{
+  "index": "332",
+  "number": 332,
+  "title": "Bweza Musa",
+  "title_english": "Lift Brother Lift",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ciingano cakulemena, Musa bweza,",
+        "Uta utuli mukuli, Musa bweza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bweza ciingano cijate, Musa bweza,",
+        "O bweza ula ligwasya, Musa bweza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kulisungula nkubotu, Musa bweza,",
+        "Kobwezesya utaleki, Musa bweza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bweza ciingano cijate, Musa bweza,",
+        "O bweza ula ligwasya, Musa bweza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "No wabona kubi kunji, Musa bweza;",
+        "Ko bwezesya uta leki Musa bweza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bweza ciingano cijate, Musa bweza,",
+        "O bweza ula ligwasya, Musa bweza."
+      ]
+    }
+  ]
+}

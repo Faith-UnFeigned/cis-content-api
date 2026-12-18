@@ -1,0 +1,39 @@
+{
+  "index": "187",
+  "number": 187,
+  "title": "Ulwimbo Lwesu Ulwakulekana",
+  "title_english": "Our Parting Hymn",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mu-pusushi wesu, tuleimba,",
+        "Ulwimbo ulu lwakulekana;",
+        "I’ule fwaisha kupalwa nemwe,",
+        "Shiwi lya mutende tupeleni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tupenyu mutende lyo tuleya,",
+        "Lyo twashibuka 'lyo twasendama;",
+        "Milomo yesu isoso bubi,",
+        "IIyo tuli mu ng'anda yenwi yi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tusungeni lyo tuli pa calo,",
+        "Muma cusho na mumesho yonse;",
+        "Ilya macusho yonse yakapwa!",
+        "Mfumu twiteni twise tutushe."
+      ]
+    }
+  ],
+  "revision": 1
+}

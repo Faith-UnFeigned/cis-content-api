@@ -1,0 +1,50 @@
+{
+  "index": "476",
+  "number": 476,
+  "title": "Prends ma main...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Prends ma main dans la tienne,",
+        "Et qu'en tout lieu",
+        "Ta droite me soutienne,",
+        "Seigneur, mon Dieu.",
+        "Comment donc sans ton aide",
+        "Me diriger",
+        "Si je ne te possède",
+        "Dans le danger ?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dans les jours d'allégresse",
+        "Ou de douleur,",
+        "Seigneur, dans ta tendresse,",
+        "Garde mon cœur.",
+        "Ta divine clémence,",
+        "Jour après jour,",
+        "Me donne l'assurance",
+        "De ton amour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Si quelque noir nuage",
+        "Voile à mon cœur",
+        "Ton adorable image,",
+        "Ô mon Sauveur,",
+        "Ma prière fervente",
+        "Monte vers toi",
+        "Et ta voix consolante",
+        "Me dit : « C'est moi ! »"
+      ]
+    }
+  ],
+  "revision": 1
+}

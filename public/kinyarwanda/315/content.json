@@ -1,0 +1,64 @@
+{
+  "index": "315",
+  "number": 315,
+  "title": "Harih'Umunt'Umwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Harih'umunt'umwe wapfuye ku bwanjye,",
+        "aKandi ntibyari bikwiriye,",
+        "Yemeye kujyanw'ajya ku musaraba,",
+        "Kubwo kumbabarir'ibyaha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Byarabambwe byose, Byarabambwe byose,",
+        "Yemw'uko yabyikorey'ubwe!",
+        "Yemwe ngo arababara cyan'ajyayo!",
+        "Ajyanyweyo n'ibyaha byanjye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "N'umugwaneza kand'arankunda cyane,",
+        "Yez'umutima wanjy'ibyaha,",
+        "Sincirw'urubanza, Mfit'umudendezo,",
+        "Kuko yambabariy'ibyaha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Byarabambwe byose, Byarabambwe byose,",
+        "Yemw'uko yabyikorey'ubwe!",
+        "Yemwe ngo arababara cyan'ajyayo!",
+        "Ajyanyweyo n'ibyaha byanjye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nzabana n'Umukiza akaramata,",
+        "Nzajya ngendana naw'iteka,",
+        "Ndirimbish'umunwa n'umutima wanjye,",
+        "Kuko nababariw'ibyaha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Byarabambwe byose, Byarabambwe byose,",
+        "Yemw'uko yabyikorey'ubwe!",
+        "Yemwe ngo arababara cyan'ajyayo!",
+        "Ajyanyweyo n'ibyaha byanjye."
+      ]
+    }
+  ]
+}

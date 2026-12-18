@@ -1,0 +1,65 @@
+{
+  "index": "569",
+  "number": 569,
+  "title": "Oh, Vale do Éden, Formoso!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oh, vale do Éden, formoso,",
+        "Pátria de amor e luz!",
+        "Trazes aos tristes o gozo,",
+        "Fala-nos de Jesus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh, vale do Éden, formoso,",
+        "Pátria que não tem par!",
+        "Oh! Como eu me sinto saudoso",
+        "De ti, meu eterno lar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bem cedo nossos anseios",
+        "Hão de se realizar;",
+        "Não mais teremos receios,",
+        "Nem aflições, pesar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh, vale do Éden, formoso,",
+        "Pátria que não tem par!",
+        "Oh! Como eu me sinto saudoso",
+        "De ti, meu eterno lar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lá junto ao trono divino,",
+        "Os salvos cantarão",
+        "Doces acordes de um hino",
+        "Que fala de perdão."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh, vale do Éden, formoso,",
+        "Pátria que não tem par!",
+        "Oh! Como eu me sinto saudoso",
+        "De ti, meu eterno lar!"
+      ]
+    }
+  ],
+  "revision": 1
+}

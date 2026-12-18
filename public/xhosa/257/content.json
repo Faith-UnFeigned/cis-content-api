@@ -1,0 +1,32 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "Ukuqina Okweliwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Liwa eliqinileyo, Limi njengentaba,",
+        "Woma njalo umphefumlo Othemba iNkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akukho ntaba nandonga Zinqabe njengaWe;",
+        "Ezo ngalo zinothando Zigcina ingcwele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bawo benzel’ ukulunga Abakuthandayo,",
+        "Ababambe inyaniso, Bagcina umthetho."
+      ]
+    }
+  ],
+  "revision": 1
+}

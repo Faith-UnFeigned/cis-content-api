@@ -1,0 +1,68 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "U vhonana Zwifhatuwo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mato a do di Mu vhona, Yesu a tshi do vhuya",
+        "U do di da nda Mu vhona, Yesu o ri felaho"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mato a do di Mu vhona, Yesu a tshi do vhuya",
+        "Mato a do di Mu vhona, ndi Ene Yesu ngoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Afha huna tsho tsiraho, tsho tsiraho nga ngoho;",
+        "li a da duvha lavhudi, ri do mu vhona Yesu;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mato a do di Mu vhona, Yesu a tshi do vhuya",
+        "Mato a do di Mu vhona, ndi Ene Yesu ngoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi takala u mu vhona, zwililo zwi tshi fhela;",
+        "Zwothe zwi sa divhiwiho, zwi do diswa tshedzani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mato a do di Mu vhona, Yesu a tshi do vhuya",
+        "Mato a do di Mu vhona, ndi Ene Yesu ngoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mato a do di Mu vhona, Ene Mutshidzi wanga",
+        "Ndi do vhonana na Yesu, Yesu Mutshidzi wanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mato a do di Mu vhona, Yesu a tshi do vhuya",
+        "Mato a do di Mu vhona, ndi Ene Yesu ngoho."
+      ]
+    }
+  ],
+  "revision": 1
+}

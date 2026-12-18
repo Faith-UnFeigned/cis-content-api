@@ -1,0 +1,68 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Dzinyimbo Dzi difhaho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzinyimbo dzi difhaho, nga duvha lavhudi,",
+        "Ri a tenda Muvhumbi, vhutshilo na ndila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda, renda nyimbo dza Murena,",
+        "Renda, renda na vhukhethwa hawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O funa na vhana-vho, a tshee fhano fhasi",
+        "Naho e ngei tadulu, u kha di ri funa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda, renda nyimbo dza Murena,",
+        "Renda, renda na vhukhethwa hawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri nanga thungo yawe, na mafhungo awe",
+        "E ngei Galilea, o shuma zwihulusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda, renda nyimbo dza Murena,",
+        "Renda, renda na vhukhethwa hawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mutshidzi washu rothe, ro gwadama fhano,",
+        "Ri humbela u thuswa, u ri tsireledze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda, renda nyimbo dza Murena,",
+        "Renda, renda na vhukhethwa hawe."
+      ]
+    }
+  ],
+  "revision": 1
+}

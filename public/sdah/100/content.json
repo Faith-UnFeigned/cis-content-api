@@ -1,0 +1,74 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Great Is Thy Faithfulness",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Great is Thy faithfulness, O God my Father,",
+        "There is no shadow of turning with Thee;",
+        "Thou changest not, Thy compassions, they fail not;",
+        "As Thou has been Thou forever will be."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Great is Thy faithfulness!",
+        "Great is Thy faithfulness!",
+        "Morning by morning new mercies I see;",
+        "All I have needed Thy hand hath provided,",
+        "Great is Thy faithfulness!",
+        "Lord unto me!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Summer and winter, and springtime and harvest,",
+        "Sun, moon, and stars in their courses above,",
+        "Join with all nature in manifold witness",
+        "To Thy great faithfulness, mercy, and love."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Great is Thy faithfulness!",
+        "Great is Thy faithfulness!",
+        "Morning by morning new mercies I see;",
+        "All I have needed Thy hand hath provided,",
+        "Great is Thy faithfulness!",
+        "Lord unto me!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pardon for sin and a peace that endureth,",
+        "Thy own dear presence to cheer and to guide;",
+        "Strength for today and bright hope for tomorrow,",
+        "Blessings all mine, with ten thousand beside."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Great is Thy faithfulness!",
+        "Great is Thy faithfulness!",
+        "Morning by morning new mercies I see;",
+        "All I have needed Thy hand hath provided,",
+        "Great is Thy faithfulness!",
+        "Lord unto me!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,58 @@
+{
+  "index": "029",
+  "number": 29,
+  "title": "Garai Neni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Garai neni usiku hwasvika,",
+        "Tenzi garai neni kune dima,",
+        "Vanditiza vamwe vabatsiri,",
+        "Mubatsiri wedu, garai neni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Upenyu hwachimbidza kuguma,",
+        "Kufara kwepasi kunopera,",
+        "Zvasakara kwazvo zviro zvese,",
+        "Usingasakari, garai neni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinomuda Imwi nguva dzese,",
+        "Mutsa unokurira muyedzi",
+        "Mudonzvo wangu, Mutungamiri,",
+        "Mudima, pachena garai neni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Imwi muripo, handityi mhandu,",
+        "Handine kuremerwa mushungu",
+        "Kufa, guva, kukunda kuripi?",
+        "Ndinokurira Ugere neni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Misa muchinjiko ndotandadza,",
+        "Penya, undinongedze kudenga,",
+        "Kwayedza kwazvo, yabva mimvuri,",
+        "Mupenyu, mukufa, garai neni"
+      ]
+    }
+  ],
+  "revision": 1
+}

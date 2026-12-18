@@ -1,0 +1,49 @@
+{
+  "index": "207",
+  "number": 207,
+  "title": "Tiiša Tshwarelo Ya Ka",
+  "title_english": "Seal My Pardon",
+  "hymnal_references": "CH 25",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ka bona yo'a leketlago",
+        "A dutla le madi",
+        "A nteba pelong bohloko",
+        "Ke eme fapanong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nka se ke ka lebala",
+        "Tebelelo ya 'Gwe",
+        "E be eke wa ntshekiša",
+        "Ka lehu la Gagwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tebo ya bobedi ya re",
+        "O swaretšwe dibe!",
+        "Ke hwile gore o phele",
+        "Madi a lefile"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge ke utulla le lehu",
+        "Ke baka la sebe",
+        "Khupamarama mašotong",
+        "Ke swarelo ya ka"
+      ]
+    }
+  ]
+}

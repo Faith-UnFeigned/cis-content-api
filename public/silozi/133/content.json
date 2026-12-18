@@ -1,0 +1,53 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Kwa Hule Ni Fa Kaufi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Masimu a se a tezi , mabele a buzwize;",
+        "Kwa hule a benya-benya, mwa mukulo, libala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu luma bakutuli! Lu utwe lwa lapela;",
+        "U ba lume ku kutula, nako i si ka fela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba lume  kakusasana, ba lume musihali;",
+        "Luma ni manzibuana, bayo kutula simu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu luma bakutuli! Lu utwe lwa lapela;",
+        "U ba lume ku kutula, nako i si ka fela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wena ya lumwa ki Jesu, kubukanya mabele;",
+        "Ha u yo fita ku yena u ta yo nyakalala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu luma bakutuli! Lu utwe lwa lapela;",
+        "U ba lume ku kutula, nako i si ka fela."
+      ]
+    }
+  ],
+  "revision": 1
+}

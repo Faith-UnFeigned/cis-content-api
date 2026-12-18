@@ -1,0 +1,53 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Mhalamhala Ya Xikwembu",
+  "title_english": "When The Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mhalamhala Ya Xikwembu Loko Yi Ta Chayiwa, Loko Nkarhi Wu Ta Va Wu Herile,",
+        "Vahlawuriwa Va Ta Hlangana Emapapeni, Loko Va Vitaniwa Nta Va Kona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Loko Va Ta Vitaniwa, Loko Va Ta Vitaniwa, Loko Va Ta Vitaniwa,",
+        "Va Vitaniwa Henhla Nta Va Kona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Siku Rero Va Ta Pfuxiwa Emasirheni, Va Pfuxiwa Hi Mimiri Leyintshwa,",
+        "Vahlamuriwa Va Ta Ya Hlangana Etilweni, Loko Va Vitaniwa Nta Va Kona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Loko Va Ta Vitaniwa, Loko Va Ta Vitaniwa, Loko Va Ta Vitaniwa,",
+        "Va Vitaniwa Henhla Nta Va Kona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Hi Yi Tirheleni Ku Fika Eku Heleni, Hi Tivisa Ta Rirhandzu Ra Hosi,",
+        "Hi Endla Tano Ku Fika Na Kona Eku Feni, Loko Va Vitaniwa Nta Va Kona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Loko Va Ta Vitaniwa, Loko Va Ta Vitaniwa, Loko Va Ta Vitaniwa,",
+        "Va Vitaniwa Henhla Nta Va Kona."
+      ]
+    }
+  ]
+}

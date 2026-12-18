@@ -1,0 +1,55 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Hi Ta Aka Henhla Ka Ribye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Ta Aka Henhla Ka Ribye, Ra Yesu Leri Hanyaka;",
+        "Ha Tiya Ka Swo Chavisa, Hambi Bubutsu Ri Fika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Aka Ribyeni",
+        "Hi Aka Kona Henhla Ka Ribye; {Hi Aka Ribyeni;",
+        "Hi Aka Kona Henhla Ka Ribye; Hi Aka Ribyen Leri Tiyeke, Ku Nga Yesu Kreste."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Van’wana Va Aka Saveni, Va Rhandza Swa Yo Misava;",
+        "Van’wani Va Titsakisa, Va Duma Evudyohweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Aka Ribyeni",
+        "Hi Aka Kona Henhla Ka Ribye; {Hi Aka Ribyeni;",
+        "Hi Aka Kona Henhla Ka Ribye; Hi Aka Ribyen Leri Tiyeke, Ku Nga Yesu Kreste."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ina Aka Henhla Ka Wona, Masungulo Layo Tiya;",
+        "Tshemba Leri Nga Heriki, Ku Kutsuriwa Ka Hina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Aka Ribyeni",
+        "Hi Aka Kona Henhla Ka Ribye; {Hi Aka Ribyeni;",
+        "Hi Aka Kona Henhla Ka Ribye; Hi Aka Ribyen Leri Tiyeke, Ku Nga Yesu Kreste."
+      ]
+    }
+  ]
+}

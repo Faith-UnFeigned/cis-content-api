@@ -1,0 +1,53 @@
+{
+  "index": "179",
+  "number": 179,
+  "title": "Wavunaji Watafurahi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wavunaji watafurahi, pale watakaporudi,",
+        "Wakiyaleta mavuno, hata Yerusalemu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Furaha wataipata, furaha hata milele,",
+        "Furaha wataipata, wakati wa mavuno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na siku ile tutaimba, kumshukuru na kumsifu,",
+        "Bwana Yesu jumbe wetu, kule Yerusalemu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Furaha wataipata, furaha hata milele,",
+        "Furaha wataipata, wakati wa mavuno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wavunaji watafurahi, makaoni mwa milele,",
+        "Yaliyowekwa tayari, kule Yerusalemu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Furaha wataipata, furaha hata milele,",
+        "Furaha wataipata, wakati wa mavuno."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,32 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "Tan bueno es Dios",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tan bueno es Dios, tan bueno es Dios,",
+        "tan bueno es Dios, bueno para mí."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cristo es real, Cristo es real,",
+        "Cristo es real, es real en mí."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pronto él vendrá, pronto él vendrá,",
+        "pronto él vendrá, él vendrá por mí."
+      ]
+    }
+  ],
+  "revision": 1
+}

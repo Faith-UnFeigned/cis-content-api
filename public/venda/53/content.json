@@ -1,0 +1,38 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Muya Mukhethwa Murangaphanda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muya u re mukhethwa, ndi kale wo lindela,",
+        "Nga tshanda tshi todaho, rine vhadali fhano,",
+        "O netaho a rende, nga ipfi li re lawe,",
+        "line la ri, ’Mudali ndi do u isa haya’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iwe thama ya ngoho, haya ho no vha tsini,",
+        "U si ri sie fhano, vhukuma ri a ofha,",
+        "Hu tshi bvuma tadulu, nga Iwe ri do khuda,",
+        "Hevhedza kha nne u ri, ’Ndi do u isa haya’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khotsi yashu khulwane, ri sumbedze tadulu,",
+        "U rabela hashu-vho, hone madzina ashu,",
+        "A hone na tadulu, ipfi li a fhindula,",
+        "’Mudali Ida-ha, ndi do u isa hayani’."
+      ]
+    }
+  ],
+  "revision": 1
+}

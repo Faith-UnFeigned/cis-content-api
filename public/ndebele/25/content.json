@@ -1,0 +1,72 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Ngi Kunekela Konke",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi nikela konk’ uJesu, Ngi nikela ngesihle",
+        "Ngi zothemba njalo kuYe, Ngi phile naYe lapha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yanikela... Ngi yanikela...",
+        "(Ngi yanikela)    (Ngi yanikela)",
+        "Konke kuYe uMsindisi, Ngi yakushiya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi nikela konk’ uJesu,  Ngi guq’ ezinyaweni",
+        "Ngi del’ inzuzo yomhlaba, Ng’thatha Jesu ngi thathe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yanikela... Ngi yanikela...",
+        "(Ngi yanikela)    (Ngi yanikela)",
+        "Konke kuYe uMsindisi, Ngi yakushiya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi nikela konk’ uJesu, Ng’enze ngcwele, Msindisi",
+        "Ngi phe owAkho uMoya, U be ngowam’impela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yanikela... Ngi yanikela...",
+        "(Ngi yanikela)    (Ngi yanikela)",
+        "Konke kuYe uMsindisi, Ngi yakushiya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngi nikela konk’ uJesu, Ngi zwa umlil’ oNgcwele",
+        "Ngenjabulo yensindiso,  Makube kuY’ udumo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yanikela... Ngi yanikela...",
+        "(Ngi yanikela)    (Ngi yanikela)",
+        "Konke kuYe uMsindisi, Ngi yakushiya"
+      ]
+    }
+  ],
+  "revision": 1
+}

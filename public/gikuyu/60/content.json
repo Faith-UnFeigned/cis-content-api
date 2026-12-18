@@ -1,0 +1,38 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Riua Nirithuire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Riũa nĩ rĩthũire Na nĩgũtuku;",
+        "Gũkagĩa na nduma; Njata nĩ nyumu;",
+        "Mbũri o na ng’ombe, Rĩu nĩ hingĩre;",
+        "Andũ mainũke, Rĩu no makome."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Arĩa anogu, Jesũ ũmahe toro;",
+        "Na niĩ tũma ngome, Na kĩraathimo;",
+        "Twaana tũkĩroota, Tũroote nawe,",
+        "Na andũ marĩ njĩra, ũmatoongorie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na arĩa aruaru, Manyamarũre;",
+        "Mũndũ ũkwagana, ũmũgirie wee;",
+        "Tũma Araika manjikaragie,",
+        "Mandigicagĩrie ũtukũ wothe,"
+      ]
+    }
+  ],
+  "revision": 1
+}

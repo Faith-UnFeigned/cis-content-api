@@ -1,0 +1,77 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "Ko Ndi Tola",
+  "title_english": "Bear Me On",
+  "hymnal_references": "CS 946",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda yanda ku bona cindi,",
+        "No tu ya ku unka ku Zioni,",
+        "Twa salala ku munzi mubotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ko ndi tola, Ndi tole ku Zioni,",
+        "Ndi tole ku munzi wa luyando,",
+        "Munzi wa ba Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi la ku telela kwimba,",
+        "Kwe nkamu impati, Ndi la kwimba,",
+        "Abo, Lwimbo lwa ku nununwa, ko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ko ndi tola, Ndi tole ku Zioni,",
+        "Ndi tole ku munzi wa luyando,",
+        "Munzi wa ba Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi la ku ba bona ba Isreali,",
+        "Mu munzi a Jesu Mwami,",
+        "Mulengi a cuno ca bwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ko ndi tola, Ndi tole ku Zioni,",
+        "Ndi tole ku munzi wa luyando,",
+        "Munzi wa ba Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nda yanda ku Jerusalema,",
+        "Munzi wa Mwami, nda yanda,",
+        "Kulya micelo I futusya bantu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ko ndi tola, Ndi tole ku Zioni,",
+        "Ndi tole ku munzi wa luyando,",
+        "Munzi wa ba Jesu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "index": "182",
+  "number": 182,
+  "title": "Zuva Rinopenya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuyedza kunosvika",
+        "Jesu anouya",
+        "Kuti azotora vana vake",
+        "Vaende kumusha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Toona musi unopenya, unovheneka usiku",
+        "Aya maranzi anopenya ano wonekwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rinozaraurwa vhangeri",
+        "Mupasi iri rese",
+        "Haanonoki mukwambo",
+        "Pakurira tsuri"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Toona musi unopenya, unovheneka usiku",
+        "Aya maranzi anopenya ano wonekwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dzinomuperekedza kwazvo",
+        "Idzo’ngirosi",
+        "Apo anozotora vake",
+        "Kopera urombo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Toona musi unopenya, unovheneka usiku",
+        "Aya maranzi anopenya ano wonekwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vakafa vedu vekare",
+        "Tichazovavona",
+        "Masodzi ekuchemerana",
+        "Achazo pukutwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Toona musi unopenya, unovheneka usiku",
+        "Aya maranzi anopenya ano wonekwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

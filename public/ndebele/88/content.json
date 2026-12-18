@@ -1,0 +1,84 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "U Nga Ngi Dluli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U nga ni dluli Msindisi",
+        "Yizw’ amazwi am’;",
+        "Laph’ abanye u babiza,",
+        "Ma u ngi zwe nam’!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi! Nkosi!,",
+        "Yizw’ amazwi am’",
+        "Laph’ abanye u babiza",
+        "Ma u ngi zwe nam’!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Phambili kwes’hlalo somsa,",
+        "Se ngi khona nam’;",
+        "Ngi guqile ngi yakhala,",
+        "Yizwa Nkosi yam’!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi! Nkosi!,",
+        "Yizw’ amazwi am’",
+        "Laph’ abanye u babiza",
+        "Ma u ngi zwe nam’!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngokwethemba kwami kuWe,",
+        "Woz’ u hlale nam’;",
+        "Yelaph’ umoy’ ophukile,",
+        "Ngi sindiswe nam’!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi! Nkosi!,",
+        "Yizw’ amazwi am’",
+        "Laph’ abanye u babiza",
+        "Ma u ngi zwe nam’!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U nguMthombo wami Wena,",
+        "Wokuphila kwam’;",
+        "Ezulwini nasezweni,",
+        "Yiko konke kwam’!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi! Nkosi!,",
+        "Yizw’ amazwi am’",
+        "Laph’ abanye u babiza",
+        "Ma u ngi zwe nam’!"
+      ]
+    }
+  ],
+  "revision": 1
+}

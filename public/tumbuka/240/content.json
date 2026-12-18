@@ -1,0 +1,57 @@
+{
+  "index": "240",
+  "number": 240,
+  "title": "Wona Mponoski Pa Mryango",
+  "title_english": "At The Door",
+  "hymnal_references": "CH 227",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wona Mponoski pa mryango kukhung'uska mwakufwasa",
+        "Walindizga, wachalipo ungachitanga msinjiro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakukuwuzga ugule golide m'weme kwa lyo,",
+        "Uphake m'maso uwone nakuwuskako uheni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pulika mazgu gha nthumi usankhe kaumaliro,",
+        "Ndiwe wak'lupuka waka ipo khoma uwereko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wamalizga mlimo wake ntha waweyererengeso,",
+        "Mheni wawe ntheura swi murunji wawe mrunji swi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Sisi lazumbwa na jumi wachali pa mryango wako,",
+        "Wuka, jula pa muryango umunjizge m'bwezi wako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Inya, mnjizge mlendo wako Mwa lyo upumulenge,",
+        "Nakurya nayo mumtende iwe na lyo pamoza."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "index": "245",
+  "number": 245,
+  "title": "Alikho Elinye Ibizo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sine bizo likaJesu  Elithandeka kithi;",
+        "Phezulu bathemba lona  Nathi sithemba lona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bizw’ elihle, Alikho ibizw’ elinje.",
+        "Bizw’ elihle, Alikho ibizw’ elinje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Alikho ibizw’ elihle Elithob’ inhliziyo;",
+        "Ngaphandle kwelika Jesu Nom’ enamil’ umuntu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bizw’ elihle, Alikho ibizw’ elinje.",
+        "Bizw’ elihle, Alikho ibizw’ elinje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngiyathemba ngizombona, Nxa ezothath’ abAkhe.",
+        "Ngiyathemba ngizombona Ngithabe emoyeni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bizw’ elihle, Alikho ibizw’ elinje.",
+        "Bizw’ elihle, Alikho ibizw’ elinje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nxa evuma Ngisebenze Ensimini yeNkosi;",
+        "Kuhle kuphela uJesu Abusise okwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bizw’ elihle, Alikho ibizw’ elinje.",
+        "Bizw’ elihle, Alikho ibizw’ elinje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nxa evuma nima ngife, Kuhle ngifele kuYe;",
+        "Kuhle kuphela uJesu Abe lithemba lami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bizw’ elihle, Alikho ibizw’ elinje.",
+        "Bizw’ elihle, Alikho ibizw’ elinje."
+      ]
+    }
+  ],
+  "revision": 1
+}

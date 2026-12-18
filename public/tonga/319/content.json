@@ -1,0 +1,44 @@
+{
+  "index": "319",
+  "number": 319,
+  "title": "Munzi Wa Golinde",
+  "title_english": "The Golden Home",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuli munzi mubotu, Ula tulindila;",
+        "Bulemu bwawo tabwaambiki,",
+        "Kuya masamu taayumi akuyuma,",
+        "Ku munzi uyo wa golide"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zuba talibbili, masamu tayumi,",
+        "Kuya basyomekede ku munzi kuya,",
+        "Ku munzi uyo wa golide."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bantu boonse ibalanga ku Ciingano;",
+        "Ku mwana a Mbelele waka fwa,",
+        "Baya kuba ma Bbwe akwe amwekesya;",
+        "Ku munzi uyo wa golide."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zuba talibbili, masamu tayumi,",
+        "Kuya basyomekede ku munzi kuya,",
+        "Ku munzi uyo wa golide."
+      ]
+    }
+  ]
+}

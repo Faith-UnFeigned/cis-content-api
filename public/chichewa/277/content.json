@@ -1,0 +1,39 @@
+{
+  "index": "277",
+  "number": 277,
+  "title": "Tsogolere Muuni",
+  "title_english": "Lead Kindly Light",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsogolere muuni mu mdima, Tsogolere;",
+        "Kwada ndiri kutari ndi kwathu; Tsogolere",
+        "Sindipempha kuona za m’tari,",
+        "Phazi langa limodzi likwana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sindinali wotere wokhoza kupemphera;",
+        "Ndisankha njira’nga; Tsogolere;",
+        "Ndinakonda zinthu zacibwana, Tsogolere;",
+        "Ndinanyada, musazikumbuke"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mphamvu yanu yandidalitsadi; Intsogoza",
+        "Mu malo monse moipa mpaka mdima watha;",
+        "M’mawa ’ngelo andisekerera;",
+        "Amenewo ndawakonda kale."
+      ]
+    }
+  ],
+  "revision": 1
+}

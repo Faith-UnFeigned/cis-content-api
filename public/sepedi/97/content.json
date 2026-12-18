@@ -1,0 +1,65 @@
+{
+  "index": "097",
+  "number": 97,
+  "title": "Re Kwele",
+  "title_english": "We Have Heard",
+  "hymnal_references": "CH 637",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re kwele tše di botse",
+        "Jeso Mophološi",
+        "Tsebišang batho bohle",
+        "Jeso o'a phološa",
+        "Goeletšang tlase meeding",
+        "Le godimo dithabeng",
+        "Morena o laetše",
+        "Jeso wa phološa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tumišang mo tumišeng",
+        "Jeso Mophološi",
+        "Tsebišang balahlegi",
+        "Jeso ke 'Mphološi",
+        "Opelang kua lešokeng",
+        "Go kwale le maphothong",
+        "Lefase le be thabong",
+        "Jeso ke 'Mphološi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Goelelang ka moKgoši",
+        "Jeso ke 'Mphološi",
+        "Ka lehu le bophelo",
+        "Jeso ke 'Mphološi",
+        "Opelang ka bonolo",
+        "Ge pelo e swabile",
+        "Lebitla le fentšwe",
+        "Ke Jeso 'Mphološi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hlabosa lentšu moyeng",
+        "Jeso ke 'Mphološi",
+        "Lethabo 'tšhabeng tšohle",
+        "Jeso ke 'Mphološi",
+        "Goelela ka phološo",
+        "Dithabeng le magageng",
+        "Ke košaya bafenyi",
+        "Jeso Mophološi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Ndzi Twa Rito Ra Murisi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Twa Rito Ra Murisi, Leri Humaka Mananga, Ri Vitanaka Tinyimpfu,",
+        "Leti Sukeke Ntlhambini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vuyisani Tinyimpfu, Ti Humesen Vudyohwen",
+        "Vuyisan Ti Nyimpfu, Ti Vuyisen Ka Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I Man La Nga Ta Ya Pfuna, Ku Kuma leto Lahleka,",
+        "Ku Ti Vuyisa Ntlhambini, Ti Ta Ku Hlayisekeni?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vuyisani Tinyimpfu, Ti Humesen Vudyohwen",
+        "Vuyisan Ti Nyimpfu, Ti Vuyisen Ka Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twana Ta Rila Mananga, Etitshaven To Leha,",
+        "Yingisa Rito Ra Hosi, Fambani Mi Ya Ti Teka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vuyisani Tinyimpfu, Ti Humesen Vudyohwen",
+        "Vuyisan Ti Nyimpfu, Ti Vuyisen Ka Yesu."
+      ]
+    }
+  ]
+}

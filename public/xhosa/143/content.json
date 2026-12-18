@@ -1,0 +1,35 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Nkosi, Sindulule",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sindulule kaloku Nkos’, Sizalise ngovuyo;",
+        "Usinik’ uthando lwaKho, Singabathengwa baKho.",
+        "Sihlaziye, sihlaziye, sihamba kule ntlango!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sikubulela, sikhunga, Ngentsholo ye-vangeli;",
+        "Iziqhamo zosindiso, Maziqaqambe kuthi;",
+        "Sithembeke, sithembeke, Sikuyo lenyaniso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Logama sise selizwen’, Silaule Nkosi yethu;",
+        "Someleze ngelo themba, Sihambe singadinwa",
+        "Side silubon’ uzuko Sinawe ezulwini."
+      ]
+    }
+  ],
+  "revision": 1
+}

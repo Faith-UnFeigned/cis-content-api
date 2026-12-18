@@ -1,0 +1,84 @@
+{
+  "index": "201",
+  "number": 201,
+  "title": "O Nnula Thopheni Ya Zwivhi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshilidzi tsha Yehova tsho mmangadza,",
+        "Musi ndi tshi khou nuvhela zwivhini.",
+        "Nda vhidzelela ndi ngomu thopheni,",
+        "Nga tshilidzi a mmbea ho omaho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nnula thopheni ya zwivhi,",
+        "O mmbea tomboni lo khwathaho",
+        "A mpfudza luimbo luswa;",
+        "Nda mu khoda Haleluja!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A nnyimisa tomboni tsini hawe,",
+        "Ndi tshee ndo ima khalo na namusi.",
+        "Ndi nga si tsha dovha nda wela fhasi,",
+        "Nga tshilidzi ndi do wana-vho khare."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nnula thopheni ya zwivhi,",
+        "O mmbea tomboni lo khwathaho",
+        "A mpfudza luimbo luswa;",
+        "Nda mu khoda Haleluja!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O mpha luimbo luswa lwa u khoda,",
+        "Vhusiku na masiari ndi imbe,",
+        "Mbilu yanga yo dadzwa nga dakalo,",
+        "Ngauri Mutshidzi ndi do mu vhona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nnula thopheni ya zwivhi,",
+        "O mmbea tomboni lo khwathaho",
+        "A mpfudza luimbo luswa;",
+        "Nda mu khoda Haleluja!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi khoda nga Maanda zwe a nnyitela,",
+        "Uri na vhanwe vha de vha mu vhone.",
+        "Uri vha re tsini na vha re kule,",
+        "Vha gude u fulufhela Mudzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nnula thopheni ya zwivhi,",
+        "O mmbea tomboni lo khwathaho",
+        "A mpfudza luimbo luswa;",
+        "Nda mu khoda Haleluja!"
+      ]
+    }
+  ],
+  "revision": 1
+}

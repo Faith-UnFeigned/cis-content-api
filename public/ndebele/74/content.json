@@ -1,0 +1,62 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Si Thwele Izinyanda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si hlwanyela inhlanyelo yokulunga,",
+        "Ekuseni nemini nantambama;",
+        "‘Se si mele isikhathi sokuvuma",
+        "Si zothokoza si thwel’ izinyanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Phinda",
+        "Si thwel’ inyanda, si thwel’ inyanda,",
+        "Si zothokoza, si thwel’ izinyanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si hlwanyela elangeni nemthunzini,",
+        "A s’esabi inkungu yobusika;",
+        "Si zowuqeda phambili umsebenzi,",
+        "Si zothokoza si thwel’ izinyanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Phinda",
+        "Si thwel’ inyanda, si thwel’ inyanda,",
+        "Si zothokoza, si thwel’ izinyanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Si hlwanyelela iNkosi ngenyembezi,",
+        "Si nosizi izikhath’ eziningi;",
+        "Sekuphelile ukukhala soMbona,",
+        "Si zothokhoza si thwel’ izinyanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Phinda",
+        "Si thwel’ inyanda, si thwel’ inyanda,",
+        "Si zothokoza, si thwel’ izinyanda."
+      ]
+    }
+  ],
+  "revision": 1
+}

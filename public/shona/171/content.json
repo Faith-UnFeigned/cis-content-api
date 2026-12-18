@@ -1,0 +1,53 @@
+{
+  "index": "171",
+  "number": 171,
+  "title": "Inguvai Dzeusiku",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murindi wemuZioni,",
+        "Zvinoyavanguvai?",
+        "Hweva yoobuda here?",
+        "Kwava kuyedza here?",
+        "Tariro yako yava nokujeka?",
+        "Tariro yako yava nokujeka?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Miganhu yese yenyika,",
+        "Taipfuura here?",
+        "Tosvika here m’zororo?",
+        "Toona nyika here?",
+        "Toona here umambo hwa petyo?",
+        "Toona here umambo hwa petyo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kopenya zuva rabuda, Ngatida’dzire kwazvo;",
+        "Toona hweva yabuda, Ichipenyesa kwazvo",
+        "Vadairi ruponeso rwa’petyo",
+        "Farayi ruponeso rwa’petyo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chiratidzo chaonesa,",
+        "Idi nyika ya’petyo",
+        "Pamberi ngati kasike,",
+        "Zororo rave petyo",
+        "Manzwi enyu ngaadaidze rufaro"
+      ]
+    }
+  ],
+  "revision": 1
+}

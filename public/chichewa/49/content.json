@@ -1,0 +1,54 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Ganizo Lokoma",
+  "title_english": "One Sweetly Solemn Thought",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ganizo lokoma, Limadza m’mtimamu;",
+        "Ndili pafupi ndi kwathu, Koposa kalelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pafupitu, Ndi kwathuko;",
+        "Ndili pafupi ndi kwathu, Koposa kalelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kufupi ndi Tate, Komwe kuli malo;",
+        "Ku mpando wa Yesu Mbuye Ku nyanja yoyera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pafupitu, Ndi kwathuko;",
+        "Ndili pafupi ndi kwathu, Koposa kalelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndili kupitatu, Nditula katundu;",
+        "Ndisiya mtanda wangawo, Kuvala korona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pafupitu, Ndi kwathuko;",
+        "Ndili pafupi ndi kwathu, Koposa kalelo."
+      ]
+    }
+  ],
+  "revision": 1
+}

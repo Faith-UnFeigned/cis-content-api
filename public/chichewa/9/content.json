@@ -1,0 +1,89 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Omba Lipenga",
+  "title_english": "Lift Up The Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Omba lipenga, limveke ponse;",
+        "Yesu adzabweranso!",
+        "Kondweranitu, yimbani nyimbo;",
+        "Yesu adzabweranso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abweranso, abweranso, Yesu adzabweranso!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lalikirani m’phiri ndi m’dambo;",
+        "Yesu adzabweranso!",
+        "Adzadza m’ulemerero wake;",
+        "Yesu adzabweranso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abweranso, abweranso, Yesu adzabweranso!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lalikirani m’zinyanja monse;",
+        "Yesu adzabweranso!",
+        "Lalikirani ponseponsepo;",
+        "Yesu adzabweranso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abweranso, abweranso, Yesu adzabweranso!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zivomezi zimanena kuti;",
+        "Yesu adzabweranso!",
+        "Namondwe ndi mafunde zinena;",
+        "Yesu adzabweranso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abweranso, abweranso, Yesu adzabweranso!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mitundu yakwiya tidziwatu;",
+        "Yesu adzabweranso!",
+        "Zizindikiro zakwanitsidwa;",
+        "Yesu adzabweranso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abweranso, abweranso, Yesu adzabweranso!"
+      ]
+    }
+  ],
+  "revision": 1
+}

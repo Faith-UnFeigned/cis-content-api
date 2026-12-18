@@ -1,0 +1,83 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Ha Yo Ndambo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo.",
+        "Ha yo ya kona ku lu folisa, nya ha yo, nya ha yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu U ziba mikatazo, U etelela kamita,",
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha yo ya pahami inge Jesu, nya ha yo, nya ha yo",
+        "Ha yo ya ishuwa inge Jesu, nya ha yo, nya ha yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu U ziba mikatazo, U etelela kamita,",
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha iyo nako ya siyo Jesu, ha i yo, ha i yo.",
+        "Ha kun a lififi ha lini, ha li yo, ha li yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu U ziba mikatazo, U etelela kamita,",
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na una hanile mutu Jesu? Batili, batili,",
+        "Kapa ku hana muezalibi? Batili, batili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu U ziba mikatazo, U etelela kamita,",
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ki ifi mpo ye swana ni Jesu? Ha i yo, ha i yo.",
+        "Kana u ta lu shenja halimu? Batili, batili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu U ziba mikatazo, U etelela kamita,",
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
+      ]
+    }
+  ],
+  "revision": 1
+}

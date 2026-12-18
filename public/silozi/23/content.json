@@ -1,0 +1,53 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Bulelela Macaba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bulelela mishobo, macaba, ni ba kwa hule,",
+        "Lififi la lifasi la fela, Jesu wa ta cwale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumba Mulen'a kanya Ngunyana ye tabilwe,",
+        "Bulela taba ye nde U ka to busa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Macaba a lwana a halifa, lisupo za ta;",
+        "Lisupo kwa halimu za bonwa, ze talusa nako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumba Mulen'a kanya Ngunyana ye tabilwe,",
+        "Bulela taba ye nde U ka to busa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bana ba Mulimu mu inuke, mu huweleze,",
+        "Mbuyoti ki ya ba ba yemezi ku bona liseli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumba Mulen'a kanya Ngunyana ye tabilwe,",
+        "Bulela taba ye nde U ka to busa."
+      ]
+    }
+  ],
+  "revision": 1
+}

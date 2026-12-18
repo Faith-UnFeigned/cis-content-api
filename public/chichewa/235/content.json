@@ -1,0 +1,49 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Ladzanso Tsiku Lakupumula",
+  "title_english": "Again The Day Returns",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ladzanso tsiku lakupula,",
+        "Lodalitsidwa ndi Mlunguyo;",
+        "Iye napuma ntchito zacezo,",
+        "Ndipo afuna tipumulenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tiyeni tonse pa Sabatali,",
+        "Timveretu Kufuna kwaceko;",
+        "Tsono poyimba ndi kupemphera,",
+        "Iye adzakondwera nafetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbuye, Muchere khutu lanulo;",
+        "Mumve pemphero la t iana ’fe;",
+        "Kumbukirani lonjezanolo,",
+        "Mupulumutse otaikawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Inu, Atate wakumwambako,",
+        "Ndinu wakuticinjiriza ’fe.",
+        "Ndinu wakutitsogoleranso,",
+        "Tikuongani nthawi zonsezo."
+      ]
+    }
+  ],
+  "revision": 1
+}

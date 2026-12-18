@@ -1,0 +1,77 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Mwe Mpuka Ya Kristu",
+  "title_english": "Onward Christian Soldiers",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwe mpuka ya Kristu mwende ku fita,",
+        "Lupanda lwa Yesu lwamulondola",
+        "Kristu Mfumu yesu aletangila,",
+        "Bulwi na satana alemwanshisha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe mpuka ya Kristu mwende ku fita",
+        "Lupanda lwa Yesu lwamulondola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Napabwishibisho bwa bwansho bwesu,",
+        "Fita fya kwa ciwa filebutuka;",
+        "Ciwa aletina lintu twaimba,",
+        "Bamunyina besu mwimbe na maka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe mpuka ya Kristu mwende ku fita",
+        "Lupanda lwa Yesu lwamulondola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nge bumba lya maka abakwa Lesa,",
+        "Nshila tuleenda iya mushilo;",
+        "Ifwe twende pamo tatwalekane",
+        "Pamo mulu Yesu Intungulushi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe mpuka ya Kristu mwende ku fita",
+        "Lupanda lwa Yesu lwamulondola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Aleni mwe bonse iseni nomba,",
+        "Konke Mfumu Yesu, Lesa Kabumba,",
+        "Imbeni mwe bonse lwimbo lwanseko",
+        "Lulumbi mu cinshi ku Mfumu Kristu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe mpuka ya Kristu mwende ku fita",
+        "Lupanda lwa Yesu lwamulondola."
+      ]
+    }
+  ],
+  "revision": 1
+}

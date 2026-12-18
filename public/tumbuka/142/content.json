@@ -1,0 +1,48 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Kutowa Dazi Lituwa",
+  "title_english": "How Sweet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kutowa dazi lituwa",
+        "ndakuruska ghose,",
+        "Tireke vya charu vyose",
+        "tikhumbe kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwe kutowa kumusopa",
+        "tigowokereke,",
+        "Na chigomezgo tinene,",
+        "\"Dada mwa kuchanya\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kunozga kup'lika mazgu",
+        "uyo gham'fikira,",
+        "Ghavwire awo wazgoka",
+        "pakuya kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Usange tekha kwananga",
+        "tatondeka K'reka,",
+        "Ndi Fumu yithu",
+        "Yesu pera wangatisuka."
+      ]
+    }
+  ]
+}

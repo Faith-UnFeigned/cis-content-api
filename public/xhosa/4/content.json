@@ -1,0 +1,68 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Uyeza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zimnand’ indab’ endlebeni yesihambi, Xa sizula kude nekhaya,",
+        "Kukufuphi ukubuya koMsindisi, nombuso uya buya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyeza, uyeza kamsinyane, Uyeza emhlaben’ apha;",
+        "Izihambi zofumana ikhaya, Yakufika iNkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aba kade belele emangcwabeni Baza kuvuka ekufeni;",
+        "Kwa nabo base lwandle olunamandla, Baseza kufuman’ impilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyeza, uyeza kamsinyane, Uyeza emhlaben’ apha;",
+        "Izihambi zofumana ikhaya, Yakufika iNkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sakuhlangana elizweni elitsha Ngengoma yabakhululweyo;",
+        "Abavela kude kumazwe aseNtla Sikhonze iNkosi yezulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyeza, uyeza kamsinyane, Uyeza emhlaben’ apha;",
+        "Izihambi zofumana ikhaya, Yakufika iNkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Haleluya amen!  Haleluya amen! Kamsinyane siya kufika;",
+        "Themba uphakamise intloko yaKho, Iyez’ iNkosi nesitsaba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyeza, uyeza kamsinyane, Uyeza emhlaben’ apha;",
+        "Izihambi zofumana ikhaya, Yakufika iNkosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

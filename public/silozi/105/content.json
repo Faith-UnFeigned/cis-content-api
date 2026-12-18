@@ -1,0 +1,35 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Kreste Kwa Macaba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lu binela kreste, lu tisa macaba,",
+        "Ka lilato, banyandi, balili, ba ba omelezi,",
+        "Ba ba kula sibi, ba foliswa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu binela kreste, lu tisa macaba,",
+        "Ka tapelo ba ba latehile ba bizwa ka musa,",
+        "Ba puluswe kwa sibi sa bona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu binela kreste, lu tisa macaba,",
+        "Ka lipina ba ba kolobezwa, ba bizwe mwa bubi,",
+        "Ba ba filwe sepo, ki ba Kreste."
+      ]
+    }
+  ],
+  "revision": 1
+}

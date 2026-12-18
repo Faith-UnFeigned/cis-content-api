@@ -1,0 +1,82 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Nkhumutemwani Mwe Fum",
+  "title_english": "I Love Thee Better, Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhumutemwani 'mwe Fumu",
+        "Kwakuruska vyose,",
+        "Chifukwa mwandipa ine",
+        "Mutende 'wo ngwinu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "WandavumbuLe 'mwe vyose (mwe vyose)",
+        "Vya uchizi wake",
+        "WandavumbuLe 'mwe vyose ('mwe vyose).",
+        "Wanditozga ine ('mwe ine)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mukhale pafupi nane Kwakuruska wose, Nkhum'ghanaghanani imwe,",
+        "Kwakuruska vyose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "WandavumbuLe 'mwe vyose (mwe vyose)",
+        "Vya uchizi wake",
+        "WandavumbuLe 'mwe vyose ('mwe vyose).",
+        "Wanditozga ine ('mwe ine)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwandikondweska 'mwe Fumu,",
+        "Nkhusekera nadi,",
+        "Kwambura uchizi winu,",
+        "Ntha nditi ndikondwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "WandavumbuLe 'mwe vyose (mwe vyose)",
+        "Vya uchizi wake",
+        "WandavumbuLe 'mwe vyose ('mwe vyose).",
+        "Wanditozga ine ('mwe ine)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A Fumu mponoski wane,",
+        "Para mkwenda nane,",
+        "Mazuwa ghose pacharu,",
+        "Ndisangwenge nadi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "WandavumbuLe 'mwe vyose (mwe vyose)",
+        "Vya uchizi wake",
+        "WandavumbuLe 'mwe vyose ('mwe vyose).",
+        "Wanditozga ine ('mwe ine)."
+      ]
+    }
+  ]
+}

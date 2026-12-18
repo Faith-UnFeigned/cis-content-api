@@ -1,0 +1,84 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Ndipe Bhaibheri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndipe Bhaibheri, nyenyedzi yapihwa,",
+        "Vafambi vese kutungamira,",
+        "Zvampupuri’zvo zvisingazodzimi,",
+        "Kujeka’ko kunotipenyera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipe Bhaibheri, masoko matsvene,",
+        "Ndinoteera kujeka kwaro,",
+        "Zvikohomedzo, zvitsidzo mutemo,",
+        "Nerudo, zvese zvakumbana’mo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndipe Bhaibheri, apo ndatambudzwa,",
+        "Ngezvitema neurombo hwazvo,",
+        "Ndipe mazwi’yo Jesu ataura,",
+        "Kunditondedza aripo pedyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipe Bhaibheri, masoko matsvene,",
+        "Ndinoteera kujeka kwaro,",
+        "Zvikohomedzo, zvitsidzo, mutemo,",
+        "Nerudo, zvese zvakumbana’mo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndipe Bhaibheri, ndinofamba naro,",
+        "Rinditsiure nge zvakaipa,",
+        "Mwenje weruponeso mune dima,",
+        "Kundipangidza nzira yekudenga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipe Bhaibheri, masoko matsvene,",
+        "Ndinoteera kujeka kwaro,",
+        "Zvikohomedzo, zvitsidzo, mutemo,",
+        "Nerudo, zvese zvakumbana’mo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndipe Bhaibheri, mwenje weupenyu,",
+        "Usingagumi, newakanaka,",
+        "Rindiratidze rujeko rwaJesu,",
+        "Rindionese mbiri kudenga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipe Bhaibheri, masoko matsvene,",
+        "Ndinoteera kujeka kwaro,",
+        "Zvikohomedzo, zvitsidzo, mutemo,",
+        "Nerudo, zvese zvakumbana’mo"
+      ]
+    }
+  ],
+  "revision": 1
+}

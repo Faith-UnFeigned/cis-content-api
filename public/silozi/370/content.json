@@ -1,0 +1,53 @@
+{
+  "index": "370",
+  "number": 370,
+  "title": "Ya Utwa Kaufela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Ya utwa kaufela,' a huwe! Luma litaba zende mwa lifasi;",
+        "Hasanya manzwi ko kuna ni batu; 'ya lata ku ta, ate'!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ya lata ku ta, ya lata ku ta, 'zibisa mwa libala ni lilundu;",
+        "Ndate ya musa u biza sisinyi; 'ya lata ku ta a te'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ya taha a sike a liyeha, munyako u kwaluluzwi, u kene;",
+        "Jesu ki yena Nzila ya bupilo; 'ya lata ku ta, a te'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ya lata ku ta, ya lata ku ta, 'zibisa mwa libala ni lilundu;",
+        "Ndate ya musa u biza sisinyi; 'ya lata ku ta a te'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'ya lata ku ta, 'sepiso yona, 'ya lata ku ta, 'ki ye zwela pili:",
+        "'ya lata ku ta', bupilo sakata; 'ya lata ku ta, a te'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ya lata ku ta, ya lata ku ta, 'zibisa mwa libala ni lilundu;",
+        "Ndate ya musa u biza sisinyi; 'ya lata ku ta a te'."
+      ]
+    }
+  ],
+  "revision": 1
+}

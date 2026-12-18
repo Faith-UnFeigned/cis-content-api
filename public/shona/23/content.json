@@ -1,0 +1,84 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Ndizadze Zvino",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uyanyi Mudzimu Mutsvene,",
+        "Zadzanyi moyo wangu,",
+        "Uyanyi’wo zvino pano,",
+        "Zadzanyi moyo wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyanyi, zadzanyi,",
+        "Jesu nemutsa wenyu,",
+        "Uyanyi’wo zvino pano,",
+        "Zadzanyi moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Munokwanisa kuzadza,",
+        "Moyo wese’wo wangu",
+        "Asi ndinokuda Imwi,",
+        "Kuzadza moyo wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyanyi, zadzanyi,",
+        "Jesu nemutsa wenyu,",
+        "Uyanyi’wo zvino pano,",
+        "Zadzanyi moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndaneta handine simba,",
+        "Ndinopfugama kwenyu",
+        "Mudzimu usingaperi,",
+        "Zadzanyi moyo wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyanyi, zadzanyi,",
+        "Jesu nemutsa wenyu,",
+        "Uyanyi’wo zvino pano,",
+        "Zadzanyi moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uyanyi mundichenure,",
+        "Nyaradza moyo wangu",
+        "Zvino murikuita’wo,",
+        "Kuzadza moyo wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyanyi, zadzanyi,",
+        "Jesu nemutsa wenyu,",
+        "Uyanyi’wo zvino pano,",
+        "Zadzanyi moyo wangu."
+      ]
+    }
+  ],
+  "revision": 1
+}

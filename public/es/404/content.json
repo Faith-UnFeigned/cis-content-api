@@ -1,0 +1,90 @@
+{
+  "index": "404",
+  "number": 404,
+  "title": "A cualquiera parte",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A cualquiera parte sin temor iré",
+        "si Jesús dirige mi inseguro pie.",
+        "Sin su compañía todo es pavor,",
+        "mas si él me guía no tendré temor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Con Jesús por doquier,",
+        "sin temor iré;",
+        "si Jesús me guía,",
+        "nada temeré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Con Jesús por guía adondequiera",
+        "voy.",
+        "Caminando en pos de él seguro",
+        "estoy.",
+        "Y aunque padre y madre puédenme",
+        "faltar,",
+        "Jesucristo nunca me abandonará."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Con Jesús por doquier,",
+        "sin temor iré;",
+        "si Jesús me guía,",
+        "nada temeré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dondequiera pueda estar, en tierra y",
+        "mar,",
+        "quiero ser su fiel testigo sin cesar.",
+        "Y si por desierto mi camino va,",
+        "un seguro albergue mi Jesús será."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Con Jesús por doquier,",
+        "sin temor iré;",
+        "si Jesús me guía,",
+        "nada temeré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dondequiera afrontaré la noche",
+        "atroz,",
+        "porque siempre oigo su benigna",
+        "voz;",
+        "Él de día y noche a mi lado está;",
+        "y en plena gloria me despertará."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Con Jesús por doquier,",
+        "sin temor iré;",
+        "si Jesús me guía,",
+        "nada temeré."
+      ]
+    }
+  ],
+  "revision": 1
+}

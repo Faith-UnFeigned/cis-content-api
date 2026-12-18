@@ -1,0 +1,65 @@
+{
+  "index": "456",
+  "number": 456,
+  "title": "God sien die kleinste voeltjie val",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "God sien die kleinste voëltjie val,",
+        "die kleinste ding sien Hy,",
+        "As Hy die mossies lief kan kry",
+        "dan min Hy ook vir my."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hy het my lief! Hy het my lief!",
+        "Ek weet Hy het my lief!",
+        "As Hy die kleinste ding bemin,",
+        "bemin Hy ook vir my."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hy kleur die lelie van die veld",
+        "en laat dit lekker geur;",
+        "as Hy die blomme lief kan kry,",
+        "min Hy my baie meer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hy het my lief! Hy het my lief!",
+        "Ek weet Hy het my lief!",
+        "As Hy die kleinste ding bemin,",
+        "bemin Hy ook vir my."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "God het elk blom en voël gemaak-",
+        "die dinge groot en klein.",
+        "Hy sal Sy kinders nie vergeet,",
+        "Sy liefde is te rein."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hy het my lief! Hy het my lief!",
+        "Ek weet Hy het my lief!",
+        "As Hy die kleinste ding bemin,",
+        "bemin Hy ook vir my."
+      ]
+    }
+  ],
+  "revision": 1
+}

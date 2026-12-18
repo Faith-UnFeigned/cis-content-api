@@ -1,0 +1,74 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Abide With Me, ’Tis Eventide",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Abide with me, ’tis eventide!",
+        "The day is past and gone;",
+        "The shadows of the evening fall;",
+        "The night is coming on!",
+        "Within my heart a welcome guest,",
+        "Within my home abide;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "O Saviour, stay this night with me;",
+        "Behold, ’tis eventide!",
+        "O Saviour, stay this night with me;",
+        "Behold, ’tis eventide."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Abide with me, ’tis eventide!",
+        "Thy walk today with me",
+        "Has made my heart within me burn,",
+        "As I communed with Thee.",
+        "Thy earnest words have filled my soul",
+        "And kept me near Thy side;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "O Saviour, stay this night with me;",
+        "Behold, ’tis eventide!",
+        "O Saviour, stay this night with me;",
+        "Behold, ’tis eventide."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abide with me, ’tis eventide!",
+        "And lone will be the night,",
+        "If I cannot commune with Thee,",
+        "Nor find in Thee my light.",
+        "The darkness of the world, I fear,",
+        "Would in my home abide;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "O Saviour, stay this night with me;",
+        "Behold, ’tis eventide!",
+        "O Saviour, stay this night with me;",
+        "Behold, ’tis eventide."
+      ]
+    }
+  ],
+  "revision": 1
+}

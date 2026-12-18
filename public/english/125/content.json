@@ -1,0 +1,77 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Sunlight In The Heart",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "There is sunlight on the hilltop,",
+        "There is sunlight on the sea,",
+        "And the golden beams are sleeping,",
+        "On the soft and verdant lea;",
+        "But a richer light is filling,",
+        "All the chambers of my heart.",
+        "For thou dwellest there my Saviour,",
+        "And ‘tis sunlight where thou art."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O the sunlight! Beautiful sunlight!",
+        "O the sunlight in the heart!",
+        "Jesus’ smile can banish sadness;",
+        "It is sunlight in the heart."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "In the dust I leave my sadness,",
+        "As the garb of other days,",
+        "For thou robest me with gladness,",
+        "And thou fillest me with praise;",
+        "And to that bright home of glory,",
+        "Which thy love hath won for me,",
+        "In my heart and mind ascending,",
+        "My glad spirit follows thee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O the sunlight! Beautiful sunlight!",
+        "O the sunlight in the heart!",
+        "Jesus’ smile can banish sadness;",
+        "It is sunlight in the heart."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loving Saviour, thou hast bought me,",
+        "And my life, my all, is thine,",
+        "Let the lamp thy love hath lighted,",
+        "To thy praise and glory shine;",
+        "And to that bright home of glory,",
+        "Which thy love hath won for me;",
+        "In my heart and might ascending,",
+        "My glad spirit follows thee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O the sunlight! Beautiful sunlight!",
+        "O the sunlight in the heart!",
+        "Jesus’ smile can banish sadness;",
+        "It is sunlight in the heart."
+      ]
+    }
+  ],
+  "revision": 1
+}

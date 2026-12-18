@@ -1,0 +1,68 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Ndi do Imba Lufuno Lwa Yesu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi do ima nga lufuno, lwa Yesu we a mpfuna,",
+        "O siya litadulu, a fa tshifhambanoni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi imba nga lufuno, mbilu yanga renda,",
+        "O ntshidza nga lufuno, Ndi imba nga lufuno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi sa’thu na u lila, Yesu a mbo nndilela",
+        "Ndi sa’thu na u rabela, Ene a nthabelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi imba nga lufuno, mbilu yanga renda,",
+        "O ntshidza nga lufuno, Ndi imba nga lufuno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lufuno ulwo a luho fhano na litadulu",
+        "Lwo ntanzwa zwivhi zwothe, zwa nga sa Mahada."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi imba nga lufuno, mbilu yanga renda,",
+        "O ntshidza nga lufuno, Ndi imba nga lufuno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Naho ndi songo luga, Ene o di mpfuna,",
+        "A rudza mbilu yanga, Nthuse ndi u fune."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi imba nga lufuno, mbilu yanga renda,",
+        "O ntshidza nga lufuno, Ndi imba nga lufuno."
+      ]
+    }
+  ],
+  "revision": 1
+}

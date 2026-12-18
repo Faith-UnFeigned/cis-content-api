@@ -1,0 +1,56 @@
+{
+  "index": "241",
+  "number": 241,
+  "title": "Ton jour, Seigneur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ton jour, Seigneur,",
+        "Parle à mon coeur,",
+        "De paix et de lumière.",
+        "Bénis ce jour",
+        "Où ton amour",
+        "M'appelle à la prière."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dieu tout-puissant,",
+        "Dieu bienfaisant,",
+        "J'ai besoin de ta grâce.",
+        "Éclaire-moi,",
+        "Soutiens ma foi.",
+        "Je viens chercher ta face."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ta vérité,",
+        "Ta charité",
+        "Brillent dans ta Parole.",
+        "Seule elle instruit,",
+        "Guide et conduit",
+        "Notre âme et la console."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "J'entends ta voix,",
+        "Tes saintes lois",
+        "Ne sont pas difficiles.",
+        "Viens les graver,",
+        "Les conserver",
+        "Dans des âmes dociles."
+      ]
+    }
+  ],
+  "revision": 1
+}

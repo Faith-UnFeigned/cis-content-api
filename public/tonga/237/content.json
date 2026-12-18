@@ -1,0 +1,49 @@
+{
+  "index": "237",
+  "number": 237,
+  "title": "Imina Jesu",
+  "title_english": "Stand Up For Jesus",
+  "hymnal_references": "CS 628 AH 368 CH 354 SDAH 618",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ima imina Jesu basimamba bakwe,",
+        "Munyamune ndembela nomuzunda mubi,",
+        "Nomukoma kunkondo musololi ngu Jesu,",
+        "Limwi mubi amane Jesu Mwami wini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ima imina Jesu mpeta ilaita,",
+        "Kamuya mukalwane mubulemu bwakwe,",
+        "Nobantu mumukombe muzwe kubabyabi",
+        "Muyume mumasunko canguzu mukome."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ima imina Jesu inguzu nzizyakwe,",
+        "Masunko mulakoma mutabi nolike,",
+        "Amusame kasimpe akupailisya,",
+        "Mumulimo masunko mukabe bayumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ima imina Jesu nkondo ilamana,",
+        "Nokuba nkondo sunu junza tuyakwiimba",
+        "Kuli oyo ukoma musyini wabuumi,",
+        "Uyakukala Mwami akulela lyoonse."
+      ]
+    }
+  ]
+}

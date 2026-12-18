@@ -1,0 +1,48 @@
+{
+  "index": "021",
+  "number": 21,
+  "title": "Ukaani Tukumie Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "ũkaani tũkumie Jesũ,",
+        "Nĩwe waatũhonokirie,",
+        "Nĩtwĩheane kũrĩ we,",
+        "Na indo ciothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rĩĩtwa rĩa Jesũ nĩrĩega,",
+        "Na norĩo rĩtũkenagia,",
+        "Tondũ nĩagatũhootithia,",
+        "Kũrũa mbaara."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwathani tũmenyerere.",
+        "ũtũteithie kũiguana,",
+        "Nĩguo tũgaatũra nawe,",
+        "Kũu igũrũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kwoguo twathiĩ kũu igũrũ",
+        "Tũkahanana na Jesũ,",
+        "Natũkagaĩrũo muoyo,",
+        "ũtagaathira."
+      ]
+    }
+  ],
+  "revision": 1
+}

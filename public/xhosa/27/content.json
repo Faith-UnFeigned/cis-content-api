@@ -1,0 +1,83 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Sivuselele Kwakhona",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sibong’ uThixo, Ngo-Nyana waKhe,",
+        "Ngo-Yesu owasifelayo thina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya! Haleluya! Haleluya Amen!",
+        "Haleluya! Haleluya! Sivuselele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sibong’ uThixo, Ngo-Moya waKhe,",
+        "Owasibonisa ilifa laKho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya! Haleluya! Haleluya Amen!",
+        "Haleluya! Haleluya! Sivuselele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uzuko lonke, Kuyo i-Mvana,",
+        "Eya-thwala izono entabeni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya! Haleluya! Haleluya Amen!",
+        "Haleluya! Haleluya! Sivuselele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uzuko lonke, Nodumo lonke,",
+        "Kulowo owasihlawulelayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya! Haleluya! Haleluya Amen!",
+        "Haleluya! Haleluya! Sivuselele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Sivuselele, Ngothando lwaKho,",
+        "Imiphefumlo mayihlaziyeke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya! Haleluya! Haleluya Amen!",
+        "Haleluya! Haleluya! Sivuselele."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,73 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Mwe Bantu Ba Mfumu",
+  "title_english": "Come, We That Love The Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwe bantu ba Mfumu nomba tusekela;",
+        "Twimbe ulwimbo lusuma, Twimbe ulwimbo lusuma,",
+        "No kwisa ku Mfumu, No kwisa ku Mfumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuleya ku Zion, Yawama Zion yawama;",
+        "Tuleya nomba kwi sano, Mu musumba wakwa Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bakana ukwimba, Tabeshiba Lesa;",
+        "Lelo bana bakwa Lesa, Lelo bana bakwa Lesa;",
+        "Basekela pe fye, Basekela pe fye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuleya ku Zion, Yawama Zion yawama;",
+        "Tuleya nomba kwi sano, Mu musumba wakwa Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuno bantu bakwe bapelwa mapalo;",
+        "Nangu tatulafikako, Nangu tatulafikako,",
+        "Kwenda mu misebo, Kwenda mu misebo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuleya ku Zion, Yawama Zion yawama;",
+        "Tuleya nomba kwi sano, Mu musumba wakwa Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tukemba pe na pe, Tatuli ne nsoni;",
+        "Twapalama ku Kenani, Twapalama ku Kenani,",
+        "Icalo ca Mfumu, Icalo ca Mfumu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuleya ku Zion, Yawama Zion yawama;",
+        "Tuleya nomba kwi sano, Mu musumba wakwa Lesa."
+      ]
+    }
+  ],
+  "revision": 1
+}

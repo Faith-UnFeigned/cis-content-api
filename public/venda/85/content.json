@@ -1,0 +1,38 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Tenda Maanda A Mudzimu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenda Maanda a Mudzimu, O sika dzithavha,",
+        "Na lwanzhe lwe a lu ita, na lutombo lwothe.",
+        "Ndi khoda uvhu vhutali, ho itaho duvha,",
+        "Na wone nwedzi vhusiku, na dzone dzinaledzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imbelela nga dakalo, O ri fha zwiliwa,",
+        "O sika nga ipfi law, zwothe zwa shangoni,",
+        "Ri vhona zwi mangadzaho, mashangoni othe,",
+        "Henefhano fhano fhasi, na ngei tadulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zwothe zwithu zwi re hone, zwi tshila nga Ene,",
+        "Makole na muya zwothe, zwi khoda Musiku,",
+        "Zwisikwa zwi tshila ngae, zwi fushwa ngae Ene,",
+        "Ri nga shavhela ngafhi naa? Murena u hone."
+      ]
+    }
+  ],
+  "revision": 1
+}

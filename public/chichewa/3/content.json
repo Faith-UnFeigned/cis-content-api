@@ -1,0 +1,69 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Maso Ndi Maso",
+  "title_english": "Face To Face",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Maso ndi maso ndi Khristu, Kodi ndidzachitanji?",
+        "Mmene ndidzaona Yesu, Yemwe anandifera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "N’dzamona maso ndi maso, Kuseri kwa mitambo;",
+        "Posachedwa ndidzamona, Mulemerero wace!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsopano ndimona Iye, Mwa chizimezimetu,",
+        "Tsiku lija ndidzaona, Ulemerero wache."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "N’dzamona maso ndi maso, Kuseri kwa mitambo;",
+        "Posachedwa ndidzamona, Mulemerero wace!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pamene zowawa zonse, Nthenda ndi imfa zitha,",
+        "Dziko likadzakonzedwa, Ndidzakondwa koposa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "N’dzamona maso ndi maso, Kuseri kwa mitambo;",
+        "Posachedwa ndidzamona, Mulemerero wace!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lodala tsikulo m’mene! Ndidzamuona Yesu,",
+        "Mpulumutsi wanga yemwe, Anandikonda ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "N’dzamona maso ndi maso, Kuseri kwa mitambo;",
+        "Posachedwa ndidzamona, Mulemerero wace!"
+      ]
+    }
+  ],
+  "revision": 1
+}

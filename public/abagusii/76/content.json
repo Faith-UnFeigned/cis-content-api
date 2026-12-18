@@ -1,0 +1,65 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Kobusura Mambia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kobusura mambia,'mbusuro chingiya,",
+        "Kobusura mobaso, mogoroba",
+        "Toganye rigesa n'ogosangereria,",
+        "Natochenge tokoreta rigesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Reta rigesa, Reta rigesa;",
+        "Natochenge tokoreta rigesa",
+        "Reta rigesa, Reta rigesa;",
+        "Natochenge tokoreta rigesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twabusur' ensakia nonya n'ekiriri,",
+        "Titobugwa n'obokendu n'omwaga",
+        "Mbwango eraere emeremo yonsi,",
+        "Natochenge tokoreta rigesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Reta rigesa, Reta rigesa;",
+        "Natochenge tokoreta rigesa",
+        "Reta rigesa, Reta rigesa;",
+        "Natochenge tokoreta rigesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Busurera Yeso Ase amariga,",
+        "Nase emechando n'omoichano",
+        "Ero gekoera natoire bwoye,",
+        "Natochenge tokoreta rigesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Reta rigesa, Reta rigesa;",
+        "Natochenge tokoreta rigesa",
+        "Reta rigesa, Reta rigesa;",
+        "Natochenge tokoreta rigesa."
+      ]
+    }
+  ],
+  "revision": 2
+}

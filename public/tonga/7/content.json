@@ -1,0 +1,60 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Ba La Ku Salala",
+  "title_english": "When He Cometh",
+  "hymnal_references": "CS 852 AH 449 CH 418 SDAH 218",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naya ku bola alimwi, Kulonda lubono,",
+        "Lubono lubotu botu; Bonse bana&#213;kwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba la ku ba mbuli",
+        "Inyenyezi mu musyini",
+        "Bala ku salalisya",
+        "Musyini wakwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U la ku londa mabwe, A mwekesya kabotu,",
+        "Mabwe onse a salala, Bonse bana&#213;kwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba la ku ba mbuli",
+        "Inyenyezi mu musyini",
+        "Bala ku salalisya",
+        "Musyini wakwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twana, twana, O tu yanda, Mufutuli wato,",
+        "Otu, ntu tubwe tu mweka, Tonse twana&#213;kwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba la ku ba mbuli",
+        "Inyenyezi mu musyini",
+        "Bala ku salalisya",
+        "Musyini wakwe"
+      ]
+    }
+  ]
+}

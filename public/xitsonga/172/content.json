@@ -1,0 +1,32 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "U Ta Rini Yesu?",
+  "title_english": "How Long?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U Ta Rini Yesu, Hi Languterile, Timbilu Ta Karhala Hikuva Wa Hlwela; Wu Ta Fika Rini Ke, Mixo Lowo Xonga;",
+        "Masana Yo Kwetsima Ma Kwihi Ma Kwihi Xana Ke!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Fika Rini Hosi U Hi Siye Hexe,",
+        "U Hlwela Ngopfu Hosi, Vunyingi Bya Tsana; Va Hanya Manyaleni Malandza Ya Wena, Lava Ku Rindzeleke I Nhlayo Yintsongo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pfukani N’wina Vanhu Hosi Yi Fikile, Vakwetsimi, Tiyani Yesu U Ta Fika;",
+        "Lumekani Timboni, Mi Tsimba Minkhamu, Timbilu Ti Lulama A Kondza A Fika."
+      ]
+    }
+  ]
+}

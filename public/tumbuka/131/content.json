@@ -1,0 +1,38 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "Ndikozgane Na Yesu",
+  "title_english": "More Like Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikozgane na Yesu Fumu yiwe mwa ine,",
+        "Yindizuzge na mtende nakundipa kufwasa,",
+        "Ndikozgane na Yesu nda myeni m'charu ichi,",
+        "Ndamkavu mu uzimu Yesu mkhale mwa ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakupwerera mpheta na wachaholi wuwo,",
+        "Wakusunga tuyuni nadi wandipulike,",
+        "Wan'sambizgenge nkhalo nakundigowokera,",
+        "Ndiwe wakufikapo Yesu mkhale mwa ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndimukozge mkuromba ndimkozge dazi lose,",
+        "Ndipumule mwa iyo ku maji ghakudama,",
+        "Ndababiwa mwa iyo m'chitemwa ndiwe wake,",
+        "Ndiwe na chigomezgo Yesu mkhale mwa ine."
+      ]
+    }
+  ]
+}

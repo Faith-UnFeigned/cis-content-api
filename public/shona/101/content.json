@@ -1,0 +1,76 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Jesu Arikudaidza Iwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu arikudaidza iwe udzokere kumushazve,",
+        "Ngenyi Unoda kufamba kure kubva kurudo Rwake?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa...daidza, Wa...daidza,",
+        "(Arikudaidza nasi Arikudaidza nasi)",
+        "Jesu Arikudaidza iwe namusi",
+        "(Jesu Arikudaidza iwe’daidza iwe namusi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu arikumirira iwe, wakaneta Uzorore,",
+        "Wunza mitoro yese kwaAri, Unozokomborerwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa...daidza, Wa...daidza,",
+        "(Arikudaidza nasi Arikudaidza nasi)",
+        "Jesu Arikudaidza iwe namusi",
+        "(Jesu Arikudaidza iwe’daidza iwe namusi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu arikumirira iwe, Uya zvino Uya zvino,",
+        "Uunnze zvese zvitema zvako, Uya usanonoke"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa...daidza, Wa...daidza,",
+        "(Arikudaidza nasi Arikudaidza nasi)",
+        "Jesu Arikudaidza iwe namusi",
+        "(Jesu Arikudaidza iwe’daidza iwe namusi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu arikukuteta iwe, Inzwa zvino mazvi Ake,",
+        "Avo vaanonzwa vachafarira, Uyai zvino mwese."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa...daidza, Wa...daidza,",
+        "(Arikudaidza nasi Arikudaidza nasi)",
+        "Jesu Arikudaidza iwe namusi",
+        "(Jesu Arikudaidza iwe’daidza iwe namusi"
+      ]
+    }
+  ],
+  "revision": 1
+}

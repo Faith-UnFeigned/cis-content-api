@@ -1,0 +1,81 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "Pamphinjika Mtaski Wakafwa",
+  "title_english": "Glory To His Name",
+  "hymnal_references": "CS 300",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pa mphinjika mtaski wakafwa,",
+        "Apo nkhalira nakwananga,",
+        "Ndopa zake zikandisuka,",
+        "Mtamike Zina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtamike zina, mtamike zina;",
+        "Ndopa zake zikandisuka,",
+        "Mtamike zina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndaponoskeka ku uheni,",
+        "Yesu wakukhala mwa ine,",
+        "Nkhamusangira pa mphinjika,",
+        "Mtamike zina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtamike zina, mtamike zina;",
+        "Ndopa zake zikandisuka,",
+        "Mtamike zina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiyo chisimi chakuthaska,",
+        "Ndakondwa kuti ndasambamo;",
+        "Yesu mtaski wakundisunga,",
+        "Mtamike zina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtamike zina, mtamike zina;",
+        "Ndopa zake zikandisuka,",
+        "Mtamike zina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwize ku chisimi chiweme",
+        "Muwe mumalundi gha Fumu;",
+        "Mjibizge m 'maji mutozgeke",
+        "Mtamike zina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtamike zina, mtamike zina;",
+        "Ndopa zake zikandisuka,",
+        "Mtamike zina."
+      ]
+    }
+  ]
+}

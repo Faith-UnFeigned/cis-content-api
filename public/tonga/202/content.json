@@ -1,0 +1,36 @@
+{
+  "index": "202",
+  "number": 202,
+  "title": "Jesu Ndi Sololele",
+  "title_english": "Jesus Saviour Pilot Me",
+  "hymnal_references": "Cs 652 ch 398 ah 297 sdah 551",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ndi sololele, Mu masunko a nyika;",
+        "Mapenzi naa vula, Ndiyube muli ndiwe;",
+        "Ndijane munzi kwako, Jesu Ndi sololela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbuli mwana ulila, Kondipa kuumuna;",
+        "Maiwe a mulwizi, A la kutelelesya,",
+        "O Muleli wa lwizi, Jesu ndisololele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nenda sika ku nkomwe, Maiwe naa ndenzya;",
+        "Kondipa ku lyokezya, Ndicili muli ndiwe;",
+        "A ndi kumvwe noita, &#210;Ndila kusololela.&#211;"
+      ]
+    }
+  ]
+}

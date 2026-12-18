@@ -1,0 +1,48 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Wakwayi, Ruoth, Kuom Tekoni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wakwayi, Ruoth, kuom tekoni",
+        "Ma jogi chon nobedogo;",
+        "Ma nojiwo chunygi chutho,",
+        "Nokonyogi dhil e chandruok."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ere muya ma nomiyo",
+        "Ibrahim chir kuom chung` matek;",
+        "Ma notego chuny Paulo be,",
+        "Kopong`e gi teko maler."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Miwa tekoni, kaka chon",
+        "Elija noyudo teko;",
+        "Nonenore kuom Musa be,",
+        "Nojiwo Ayub e temruok."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Par ndalogo machon, Ruodhwa,",
+        "Chiw teko kendo jiw tichni;",
+        "Kendo ka chunywa paroi",
+        "Mond` iol Rohoni kuomwa."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,60 @@
+{
+  "index": "227",
+  "number": 227,
+  "title": "Palupanda",
+  "title_english": "At The Cross",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mupu-sushi andu-bwile no mulopa wakwe;",
+        "Acu-lile pali ine kuti nsange mweo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Palya pa lupanda namwene-lubuto;",
+        "Cisendo ca mutima casendwa .....",
+        "Mu busu-mi-no napelwa menso,",
+        "No-mba nakulasekela pe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bu-she bwali bu-bi bwandi eco aculile?",
+        "Awe kwali ukutemwa Uko nshinga landa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Palya pa lupanda namwene-lubuto;",
+        "Cisendo ca mutima casendwa .....",
+        "Mu busu-mi-no napelwa menso,",
+        "No-mba nakulasekela pe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na-ngu ndile teti mpwishe imisha nakwata;",
+        "Ta-kuli co ninga-cita Kano kuipela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Palya pa lupanda namwene-lubuto;",
+        "Cisendo ca mutima casendwa .....",
+        "Mu busu-mi-no napelwa menso,",
+        "No-mba nakulasekela pe"
+      ]
+    }
+  ],
+  "revision": 1
+}

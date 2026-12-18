@@ -1,0 +1,49 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "Ndusheho Gusa Nawe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndusheho gusa nawe,",
+        "Yesu Mukiza wanjye;",
+        "Nyuzuz'ubugwaneza,",
+        "Mp'urukundo ruhebuje.",
+        "Ndusheho kumera nkawe,",
+        "Aho ngenda hose, Mwami;",
+        "Ndiyoroheje rwose,",
+        "Mwami njye ngukurikiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nib'irind'icyanira,",
+        "Ikamenya n'igishwi;",
+        "Sinshidikanya rwose,",
+        "Nanjy'ihor'inyitayeho.",
+        "Izanyigisha kwitonda,",
+        "Imbabarir'amafuti;",
+        "Ndiyoroheje rwose,",
+        "Mwami njye ngukurikiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndusheho gusa nawe,",
+        "Ndusheh'uko bukeye;",
+        "Nyigiza hafi yawe,",
+        "Ahw'amahor'adashira.",
+        "Uhor'umpindura mushya,",
+        "Kubw'urukund'ungirira;",
+        "Ndiyoroheje rwose,",
+        "Mwami njye ngukurikiza."
+      ]
+    }
+  ]
+}

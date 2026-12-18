@@ -1,0 +1,68 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Ho Hotle Ho Ts’epa Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ho hotle ho ts’epa Jesu, Ho utloa lentsoe la Hae;",
+        "Le ho boloka ts’episo, Ho rialo Morena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, ke ea mo ts’epa, Ke Mo lekile hohle;",
+        "Jesu, Jesu, ea molemo, ruri ke ts’epa Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ho monate ho mo ts’epa, Ho ts’epa mali a Hae;",
+        "Ka tumelo ho ntlhoekisa, maling a Hae a matle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, ke ea mo ts’epa, Ke Mo lekile hohle;",
+        "Jesu, Jesu, ea molemo, ruri ke ts’epa Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E ho hotle ho mo ts’epa, Ho tela libe tsohle;",
+        "Ho Jesu ho ikukela, Bophelo thabo khotso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, ke ea mo ts’epa, Ke Mo lekile hohle;",
+        "Jesu, Jesu, ea molemo, ruri ke ts’epa Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke thabetse ho mo ts’epa, Ho tela libe tsohe,",
+        "’Me kea tseba O na le ’na, O tla ba le ’na hohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, ke ea mo ts’epa, Ke Mo lekile hohle;",
+        "Jesu, Jesu, ea molemo, ruri ke ts’epa Uena."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,44 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Re Qhalanye Morena.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re qhalanye Morena,",
+        "U re tlatse ka khotso;",
+        "Re ruoe lerato la Hao,",
+        "Re lokolloe ka mohau;",
+        "Re nchafatsoe, re nchafatsoe,",
+        "Re tsamaea lefeeleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ho isoe teboho, khanya,",
+        "Evangeli ea thabo;",
+        "Litholoana tsa poloko,",
+        "Li ate ka lipelong,",
+        "Oa ts’epeha, Oa ts’epeha",
+        "Re fumanoe moo ’neteng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha re sa ntse re phelile;",
+        "Re ineele Morena,",
+        "Re titimeng re sa tenoe;",
+        "Re na le eona ts’epo,",
+        "Re e bone khalalelo;",
+        "Eona ea leholimo"
+      ]
+    }
+  ],
+  "revision": 1
+}

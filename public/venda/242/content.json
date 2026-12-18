@@ -1,0 +1,40 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Mbofho Yo Fhatutshedzwaho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lufuno lwa Kristo lu vhofhaho mbilu,",
+        "Vhuthihi ha vhana vhawe, vhu ngaho ha Ene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kha khulunoni yau ri da nga thabelo,",
+        "Nyofho na zwililo zwashu, zwothe zwi do fhela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mathupho, zwililo na mihwalo yashu,",
+        "Zwi ri lemelaho zwothe, ri a lilisana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ri tshi vho fhambana, ri a vhaisala,",
+        "Fulufhelo lashu rothe ndi la u vhonana."
+      ]
+    }
+  ],
+  "revision": 1
+}

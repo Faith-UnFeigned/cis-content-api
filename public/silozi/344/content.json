@@ -1,0 +1,43 @@
+{
+  "index": "344",
+  "number": 344,
+  "title": "Tumelo Ya Bo Ndat'a Luna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sepo ya bo Ndat'a luna,",
+        "Ye pila ni mwa butata;",
+        "Pilu za luna za taba,",
+        "Ha nze li utwa linzwi leo,",
+        "Tumelo ye ye kenile,",
+        "Lwa isepa kuya lifu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba tamezwi mwa tolongo,",
+        "Lipilu li sa bilaeli;",
+        "Bana ba bona ba taba,",
+        "Ni bona ha ba ku shwela,",
+        "Tumelo ye ye kenile,",
+        "Lwa isepa kuya lifu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka tumelo lu ka lata,",
+        "Muzwale ni sila cwalo,",
+        "Bupilo ni manzw'a mande,",
+        "Tumelo ye ye kenile,",
+        "Lwa isepa kuya lifu."
+      ]
+    }
+  ],
+  "revision": 1
+}

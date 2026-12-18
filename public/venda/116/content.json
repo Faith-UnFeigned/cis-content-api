@@ -1,0 +1,48 @@
+{
+  "index": "116",
+  "number": 116,
+  "title": "A Huna Tshi Re Tsha Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U ofha ha vhatendi, a hu na Yesu kha vho.",
+        "Vho fashwa nga zwikwekwe, a hu na Yesu kha vho,",
+        "Vhona u munangoni, U khou omba-omba;",
+        "Thetshelesa u vule a wane-vho vhudzulo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tshifhinga tshi a fhela, Murena ha shumelwi;",
+        "Nga Maanda e na fhiwa, ni mu shumela lini?",
+        "Tshivhi a ni tshi koni, a ni wani vhaxeli,",
+        "Mutodi wa zwa shango, ha nga shumeli Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mutodi wa lupfumo, ha funi zwa Murena;",
+        "U dzima zwithu zwothe, ha nei na Murena,",
+        "Lupfumo na zwa shangoni ndi zwone zwe na funa;",
+        "Ni funa zwi re zwanu, a ni shumeli Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi mutokola fhedzi, mitshelo naa i ngafhi?",
+        "Hu vhonala matari, a huna na mitshelo,",
+        "A i wanali mbeu, a no ngo shuma tshithu,",
+        "A ni nga do takala, ni tshi ya ha Murena."
+      ]
+    }
+  ],
+  "revision": 1
+}

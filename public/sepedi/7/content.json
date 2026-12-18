@@ -1,0 +1,66 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Ge A Fihla",
+  "title_english": "When He Cometh",
+  "hymnal_references": "AH 449 CH 418",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ge Bets 'a fihlile Yena",
+        "Go phutha ba Gagwe",
+        "Ba bohlokwa e le ruri",
+        "Go ba baratwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjalo ka dinaledi",
+        "Phadimo mphapahlogong",
+        "Ka botse ba phadime",
+        "Ba botsefale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O llo go re phutha bohle",
+        "Re le ba bohlokwa",
+        "Re tlo kganya ka bosweu",
+        "Re le baratwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjalo ka dinaledi",
+        "Phadimo mphapahlogong",
+        "Ka botse ba phadime",
+        "Ba botsefale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bananyana ba bannyane",
+        "Ba rata M'phološi",
+        "Ba bohlokwa e le ruri",
+        "Go Jeso M'phološi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjalo ka dinaledi",
+        "Phadimo mphapahlogong",
+        "Ka botse ba phadime",
+        "Ba botsefale"
+      ]
+    }
+  ]
+}

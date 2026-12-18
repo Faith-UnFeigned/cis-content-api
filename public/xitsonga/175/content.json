@@ -1,0 +1,36 @@
+{
+  "index": "175",
+  "number": 175,
+  "title": "Hi Letele Muponisi",
+  "title_english": "Our Saviour Like A Shepherd Lead Us",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Letele Muponisi, Murisi Lonene,",
+        "Hi Hlayise U Hi Yisa Madyelweni Yo Xonga, U Nkateko Eka Hina, Yesu, U Hi Xavile,",
+        "Hi Ngati Xihambanweni, Yesu, U Hi Xavile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Va Wena Nakulorhi, Hi Letele Ndleleni, Hi Vhikele Swidyohweni, Hi Nga Lahleki",
+        "Ndlela;",
+        "U Nkateko Wena Yesu, Yingisa Swikhongelo,",
+        "Loko Hi Rila Yesu, Yingisa Swikhongelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U Tshembhise K’amukela, Hambi Hi Ri Vadyohi;",
+        "Hi Nsovo U Ta Hi Ntshuxa, U Hi Endla Vo Tenga;",
+        "U Nkateko Hosi Yesu, Hi Ta Tshama Ka Wena."
+      ]
+    }
+  ]
+}

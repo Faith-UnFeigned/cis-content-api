@@ -1,0 +1,65 @@
+{
+  "index": "263",
+  "number": 263,
+  "title": "Eker' Emerem' Ekoera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eker' emerem' ekoera,",
+        "Abagesi nabairane;",
+        "Bakoretana rigesa,",
+        "Goika Yerusalemu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Mogoko nabayorore,",
+        "'Mogok'otari koera;",
+        "'Mogok' ekiagera bono,",
+        "'Meremo yaerire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rituko riria natotere,",
+        "Komosaba, Komotogia;",
+        "'Monene Yes' Omotoria,",
+        "Aria Yerusalemu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Mogoko nabayorore,",
+        "'Mogok'otari koera;",
+        "'Mogok' ekiagera bono,",
+        "'Meremo yaerire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Natobe n'omogok' aroro,",
+        "As'obomenyo bwa Tata;",
+        "Obwo bwabekirwe ang'e,",
+        "Aria Yerusalemu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Mogoko nabayorore,",
+        "'Mogok'otari koera;",
+        "'Mogok' ekiagera bono,",
+        "'Meremo yaerire."
+      ]
+    }
+  ],
+  "revision": 2
+}

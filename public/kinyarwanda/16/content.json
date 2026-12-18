@@ -1,0 +1,58 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Mbonez'Intoke Zanjye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbonez'intoke zanjye, Zibonere rwose;",
+        "Ko nazihaye Yesu, Ngo zimukorere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitondesh'intambwe,",
+        "Aho njya hose.",
+        "Ne kuyobok'undi,",
+        "Keretse Yesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nteg'amatwi ngo numve, Nez'umunsi wose.",
+        "Nkor'ibikwiye numva, Ntagir'icyo mpuga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitondesh'intambwe,",
+        "Aho njya hose.",
+        "Ne kuyobok'undi,",
+        "Keretse Yesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mpang'amabokw'amaso, Ngo ndeb'iby'akora;",
+        "Nyabuze kwenderanya, Akorere Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitondesh'intambwe,",
+        "Aho njya hose.",
+        "Ne kuyobok'undi,",
+        "Keretse Yesu"
+      ]
+    }
+  ]
+}

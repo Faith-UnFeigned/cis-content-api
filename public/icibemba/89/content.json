@@ -1,0 +1,39 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Yawama E Yawama Pe",
+  "title_english": "Sweet Hour Of Prayer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yawama e yawama pe, Inshita kupepa Lesa;",
+        "Na ku cipuna ca Tata, Ukwabo bufwayo bwandi;",
+        "Mu nshita sha ubulanda, Mutima wandi wafwile",
+        "Napusuka ku fiteyo, Pantu 'nshita yakupepa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yawama e yawama pe, Inshita kupepa Lesa;",
+        "Naishiba cine lelo, Katula akapalama;",
+        "Anjebele kumufwaya, Kusumina mu cikuku;",
+        "Nkapela malanda yonse, No kusekela kupepa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yawama e yawama pe, Inshita kupepa Lesa;",
+        "Lintu napwishe milimo, Yesu takalabe ine;",
+        "Akampelo mweo wa pe, Na ku mulu icifulo;",
+        "Nge nshita lintu yafika, Nkamone mpumi yakwe pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

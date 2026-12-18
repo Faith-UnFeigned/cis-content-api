@@ -1,0 +1,53 @@
+{
+  "index": "462",
+  "number": 462,
+  "title": "Jóias Preciosas",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eis que Cristo vem à Terra em busca das jóias,",
+        "Suas jóias mui preciosas de muito valor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Como estrelas na aurora brilhando em glória,",
+        "Na coroa de Cristo pra sempre estarão."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vem buscá-las, vai levá-las ao reino celeste,",
+        "Suas jóias resplendentes de muito valor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Como estrelas na aurora brilhando em glória,",
+        "Na coroa de Cristo pra sempre estarão."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Os meninos e as meninas que seguem a Cristo,",
+        "São-lhe jóias, ricas jóias, de muito valor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Como estrelas na aurora brilhando em glória,",
+        "Na coroa de Cristo pra sempre estarão."
+      ]
+    }
+  ],
+  "revision": 1
+}

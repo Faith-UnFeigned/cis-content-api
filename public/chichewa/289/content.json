@@ -1,0 +1,69 @@
+{
+  "index": "289",
+  "number": 289,
+  "title": "Mundilandiretu",
+  "title_english": "Take Me As I Am",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwa Inu YEsu ndilira; Wopanda Inu ndidzafa;",
+        "Mundipulumutse Mbuye Mundilandiretu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mundilandire, mundilandire",
+        "Mundipulumutse Mbuye, mundilandiretu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndine wocimwa kwambiri, Koma munafera ine;",
+        "Mutha konse kundikonza, Mundilandiretu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mundilandire, mundilandire",
+        "Mundipulumutse Mbuye, mundilandiretu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sinditha kudzikonzatu, Ndingodzipereka ndekha;",
+        "Ndipulumutseni nokha, Mundilandiretu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mundilandire, mundilandire",
+        "Mundipulumutse Mbuye, mundilandiretu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndigwadira nsisi zanu, Ndioneni Ambuyanga;",
+        "Yayambidwa ntchito yanu Mundilandiretu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mundilandire, mundilandire",
+        "Mundipulumutse Mbuye, mundilandiretu."
+      ]
+    }
+  ],
+  "revision": 1
+}

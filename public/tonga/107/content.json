@@ -1,0 +1,60 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Ndizibe Majwi A Jesu",
+  "title_english": "Tell Me The Story Of Jesus",
+  "hymnal_references": "CS 40 AH 82 CH 534 SDAH 152",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndaambile majwi a Jesu, lemba mu moyo wangu,",
+        "Ndaambile majwi mabotu, majwi a lufutuko,",
+        "Bangele bakaimbisya, ikuzyalwa kwa Mwami,",
+        "Bulemu ku Mwami Leza, luumuno munyika"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndaambile majwi a Jesu, lemba mu moyo wangu",
+        "Ndaambile majwi mabotu, majwi a lufutuko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mulukula wakazunda, masunko a katazya",
+        "Kaambo kandiswe wasunkwa watupa lufutuko,",
+        "Ndaambile milimo yakwe ndaambile kuusa kwakwe,",
+        "Wasampaulwa &#212;kupenga, katajisi a munzi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndaambile majwi a Jesu, lemba mu moyo wangu",
+        "Ndaambile majwi mabotu, majwi a lufutuko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndaambile cingoano cakwe, mulunya akucisa,",
+        "Mucuumbwe bakamubika, walo wakoma lufu",
+        "Luyando lwa Mufutuli, lulakankamanisya",
+        "Langa luse lwa Muvuni, wakafwida ndimubi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndaambile majwi a Jesu, lemba mu moyo wangu",
+        "Ndaambile majwi mabotu, majwi a lufutuko."
+      ]
+    }
+  ]
+}

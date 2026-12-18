@@ -1,0 +1,41 @@
+{
+  "index": "287",
+  "number": 287,
+  "title": "Nakong Ya Teko",
+  "title_english": "In The Hour Of Trail",
+  "hymnal_references": "CH 327",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mo nakong ya teko, Tate ntiiše",
+        "Boiteko bio bobe bo se nkgeloše",
+        "Ge o mpona ke thekesela",
+        "Ntshware ka seatla",
+        "Ratong la Gago, O se ntese ka wa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka menatenate nka gogwa ke lefase",
+        "Bobe bo tla go ntwantšha",
+        "Bo nkgopotša mahloko a Getsemane",
+        "Pono ya Golgota e sefapanong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge o ka ntlišetša maswabi, dillo",
+        "Bohloko bo ka ntlela tseleng ya ka",
+        "Nthuše ke se hlaelelwe",
+        "Ke 'atla sa 'Go",
+        "O nthuše ka merwalo ya ka ka mehla"
+      ]
+    }
+  ]
+}

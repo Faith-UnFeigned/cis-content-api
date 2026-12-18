@@ -1,0 +1,39 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "Shikulu Mukesa Lilali?",
+  "title_english": "How Long?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Shikulu, caba shani, mukesa tilali?",
+        "Imitima yanaka pantu tamwishile;",
+        "Bushe bulya bushiku bukaba lilali?",
+        "Ubukabengeshimisha pa bantu bobe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni lilali shikulu 'kashe ng'anda yobe?",
+        "Pantu wakokola, banana basumina;",
+        "Abengi bantu bobe, nabawa mufibi,",
+        "Banono balelindo kwisa kusengela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Shibukeni mutulo, shimikeni landwe,",
+        "Soseni mutile'ti, Mfumu yalaisa,",
+        "Natwashe nyali shesu, tube ba cincila,",
+        "Nokufwaisha ukumone cinso cenu."
+      ]
+    }
+  ],
+  "revision": 1
+}

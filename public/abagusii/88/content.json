@@ -1,0 +1,84 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "'Ngegu Y'enyancha Ngu'mbu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngegu y'enyancha ng'umbu,",
+        "'Kobara buya mono",
+        "Riogi rikondangeria,",
+        "Ng'ayerere ng'ikeo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ning'ende tintebana,",
+        "Monene ondangeirie",
+        "Ningende inyigwere,",
+        "Minto tigara buya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Monene otebire,",
+        "\"Bagesi ayerera!\"",
+        "Mogondo ng'ar' okare,",
+        "'Baminto tiga ng'ende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ning'ende tintebana,",
+        "Monene ondangeirie",
+        "Ningende inyigwere,",
+        "Minto tigara buya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eng'umbu y' emerindo,",
+        "'Koboko nkoimokirie",
+        "Ebisieri mbigoire,",
+        "'Basiru bandageirie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ning'ende tintebana,",
+        "Monene ondangeirie",
+        "Ningende inyigwere,",
+        "Minto tigara buya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tata, Baba, n'abana,",
+        "Mwensi tigara buya",
+        "Aria ng'umbu y'enyancha,",
+        "'Meremo nenganyete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ning'ende tintebana,",
+        "Monene ondangeirie",
+        "Ningende inyigwere,",
+        "Minto tigara buya."
+      ]
+    }
+  ],
+  "revision": 2
+}

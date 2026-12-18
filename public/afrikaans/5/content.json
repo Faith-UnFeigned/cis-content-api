@@ -1,0 +1,48 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Juig, Al Wat Leef",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Juig al wat leef, juig voor die Heer;",
+        "Dien Hom met blydskap, gee Hom eer",
+        "Verheug U voor Sy aangesig",
+        "En loof Sy naam in lofgedig."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Die Heer is goed en niemand meer",
+        "Hy het ons uit die stof formeer",
+        "Ons is die skape wat Hy lei",
+        "Om veilig in Sy sorg te wei."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gaan deur Sy poorte in met lof",
+        "En dien Hom in Sy tempelhof.",
+        "Verhoog en prys Sy grote naam",
+        "Soos dit die volk van God betaam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Want goedertiere is die Heer,",
+        "Sy liefde eindig nimmermeer;",
+        "Sy trou en waarheid bly van krag",
+        "Tot in die laaste nageslag."
+      ]
+    }
+  ],
+  "revision": 1
+}

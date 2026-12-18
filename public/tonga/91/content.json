@@ -1,0 +1,51 @@
+{
+  "index": "091",
+  "number": 91,
+  "title": "Linda Kupaila",
+  "title_english": "Watch For The Time Is Short",
+  "hymnal_references": "CS 555",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kolindila lino, ciindi cilafwafwi, mutawi mucibi, linda upaile;",
+        "Ndateteeta ime, sinkondoma mubi; Kamulinda nyonse, ulabola Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lindilila, lindilila, Busiku asikati Lindilila, a kupaila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mutabi balenga, mu myoyo miyumu, Muya kulyokezya kujulu kolinda;",
+        "Kolinda, paila, Mufutuli wenu, Waka tu pengela, nkaambo twakabija."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lindilila, lindilila, Busiku asikati Lindilila, a kupaila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usyoma Jesu Saatani tamuyandi, Kosama zilwanyo, limwi Jes&#213; aboole",
+        "Mutamuki buzuba, bubotu obu, Kamulinda nyonse, a kupailisya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lindilila, lindilila, Busiku asikati Lindilila, a kupaila."
+      ]
+    }
+  ]
+}

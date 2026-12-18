@@ -1,0 +1,91 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Har'Isoko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Har'isokw'ivamw'amaraso,",
+        "Yo mu mitsi y'Imanuweri.",
+        "Niy'atungany'abanyabyaha,",
+        "Bagashirahw'inenge,",
+        "Bagatsembwahw'ibicumuro,",
+        "Byose bikabacikaho.",
+        "Niy'atungany'abanyabyaha,",
+        "Bagashirahw'inenge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Igisambo ku musaraba,",
+        "Kiyarabutswe cyarihannye;",
+        "Nanjye mbwiriza nkwizigire,",
+        "Noye kujya ncumura;",
+        "Ibyaha mbicikeho rwose,",
+        "Noye kujya nkugomera;",
+        "Nanjye mbwiriza nkwizigire,",
+        "Noye kujya ncumura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amaraso yaw'atunganye,",
+        "Ahoran'imbaraga nyinshi;",
+        "Niyo wacunguj'itorero,",
+        "Aritsembamw'ibyaha;",
+        "Ryaganjij'imbaraga yabyo.",
+        "Ryarabirokotse rwose.",
+        "Niyo wacunguj'itorero,",
+        "Yaritsembyemw'ibyaha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mperey'igihe meny'isoko,",
+        "Iva mu bikomere byawe.",
+        "Nogez'urwo rukundo rwawe,",
+        "Nzahora ngusingiza;",
+        "Nzahora ngusingiz'iteka,",
+        "Nzajya ngusingiz'iteka.",
+        "Nogez'urwo rukundo rwawe,",
+        "Nzahora ngusingiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mwami mpora ngucumuraho,",
+        "Mpa kwizer'imbabazi zawe!",
+        "N'amaraso yaw'atunganye,",
+        "Mpa kuramishwa nawe!",
+        "Mpa kuramishwa nawe Yesu!",
+        "Mpa no kuramishwa nawe!",
+        "N'amaraso yaw'atunganye,",
+        "Mpa kuramishwa nawe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Har'indirimbo zera ntazi,",
+        "Nzaziririmbira mw'ijuru.",
+        "Naho nagobw'ururim'ubu,",
+        "Uzarugobotora;",
+        "Uzarugobotora Yesu,",
+        "Ni wow'uzankiza rwose.",
+        "Naho nagobw'ururim'ubu,",
+        "Uzarugobotora."
+      ]
+    }
+  ]
+}

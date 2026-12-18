@@ -1,0 +1,38 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Si Dieu est pour nous",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si Dieu est pour nous, pourquoi craindre?",
+        "Qui donc pourrait nous ébranler?",
+        "Pourquoi crier, pourquoi nous plaindre?",
+        "Par son Fils, il a tout donné."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dieu est celui qui justifie,",
+        "Qui donc pourrait nous accuser?",
+        "Pour nous, Jésus donna sa vie,",
+        "Pour nous, il est ressuscité."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Il est à la droite du Père,",
+        "Il intercède, il est vivant!",
+        "Malgré la mort, malgré la guerre,",
+        "En lui nous sommes triomphants."
+      ]
+    }
+  ],
+  "revision": 1
+}

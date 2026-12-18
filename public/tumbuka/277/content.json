@@ -1,0 +1,40 @@
+{
+  "index": "277",
+  "number": 277,
+  "title": "Kuvwala Ndirongozge",
+  "title_english": "Lead Kindly Light",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuwala, ndirongozge mu chisi, ndirongozge,",
+        "Kuli mdima kukaya nkhutali,",
+        "ndirongozge Nkhupempha kuwona kutali cha,",
+        "Lundi limoza ndakundikwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhawa nthena chara",
+        "kum'pemphani murongozge,",
+        "Nkhatemwanga kwenda m'nthowa",
+        "yane m'ndirongozge,",
+        "Nkhatemwa vinthu viheni pera,",
+        "Nkhajikuzga m'ngavikumbukanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhongono zinu zanditumbika mkurongoZga,",
+        "Mmalo ghose ghaheni m'usiku mwarongozga,",
+        "Mlenji wangelo wakusekera,",
+        "Awo nane nkhawatemwa kale."
+      ]
+    }
+  ]
+}

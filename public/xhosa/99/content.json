@@ -1,0 +1,40 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Umnqamlezo Omangalisayo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndakuqwalasel’ i-krusi, Ekwaxhonyw’ eyam i-Nkosi;",
+        "Ndoncama yonk’ inzuzo yam, Ndilidelel nekratshi lam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bonan’ intloko nezandla, Kunye nawo amanxeba,",
+        "Akrazulwa ngenxa yethu; Yeka! Uthand’ olungaka!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda ndiyawalahlekile; Ndazuz’ ukuthethelelwa;",
+        "Yala, ndingaziqhayisi Kodwa kube ngomnqamlezo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zonk’ indyebo endinazo Zingumnikelo omncinci;",
+        "Ngenxa yothand’ olungaka Ndinikela impilo yam."
+      ]
+    }
+  ],
+  "revision": 1
+}

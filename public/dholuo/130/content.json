@@ -1,0 +1,40 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Wachokore Gi Mor Tinde",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wachokore gi mor tinde, kidira mar Nyasaye;",
+        "Gi mor bende wawer nyimi kwapako nyingi ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ot kama jogi lamoi Onego bed maler",
+        "Chuny ji mosayi odi ni Ilosogi maber."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muya Maler, Jakony mang`won, Dak ie kanisa ni;",
+        "Teche liel saa duto Te Komenyo e piny."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nyasaye man malo, miwa mor Nyaka chunywa oyieng`,",
+        "A waneni Wang` gi wang`, Kwamor ma nyaka chieng`."
+      ]
+    }
+  ],
+  "revision": 2
+}

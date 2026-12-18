@@ -1,0 +1,76 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Jeso Oa Go Bitsa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso Oa Go Bitsa Ka Bonolo, Kwa Legayeng Gompieno,",
+        "O tlogelang seding ja lorato O ntse O ya kgakala?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O wa bitsa,...gompieno;...Jeso Oa bitsa ka bonolo",
+        "gompieno.",
+        "T. &amp; B. Bitsa, bitsa gompieno; Bitsa, bitsa gompieno;",
+        "Jeso Oa bitsa ka bonolo, ka bonolo gompieno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jeso O Bitsa Ba Ba Lapileng, Go Ikhutsa Gompieno,",
+        "Mo leretse morwalo wa gago, Mme o tla segofala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O wa bitsa,...gompieno;...Jeso Oa bitsa ka bonolo",
+        "gompieno.",
+        "T. &amp; B. Bitsa, bitsa gompieno; Bitsa, bitsa gompieno;",
+        "Jeso Oa bitsa ka bonolo, ka bonolo gompieno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jeso O Letile Tla Go Ene, O Letile, Gompieno;",
+        "Tla le be tsa gago O obame, tla mme O se diege."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O wa bitsa,...gompieno;...Jeso Oa bitsa ka bonolo",
+        "gompieno.",
+        "T. &amp; B. Bitsa, bitsa gompieno; Bitsa, bitsa gompieno;",
+        "Jeso Oa bitsa ka bonolo, ka bonolo gompieno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jeso Oa Rapela O Utlwe, Ntswe Ja Gagwe, Gompieno;",
+        "Ba ba Mo dumelang ba tla ipela, Nanoga O tsamae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O wa bitsa,...gompieno;...Jeso Oa bitsa ka bonolo",
+        "gompieno.",
+        "T. &amp; B. Bitsa, bitsa gompieno; Bitsa, bitsa gompieno;",
+        "Jeso Oa bitsa ka bonolo, ka bonolo gompieno."
+      ]
+    }
+  ],
+  "revision": 1
+}

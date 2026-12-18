@@ -1,0 +1,38 @@
+{
+  "index": "164",
+  "number": 164,
+  "title": "Pa Malundi Ghake Yesu",
+  "title_english": "At The Feet Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pa malundi ghake Yesu wakunditokotoska,",
+        "Malo ghakundikondweska ndiwepo nyengo zose,",
+        "Pa malundi ghake Yesu nkhulawiska kunyuma,",
+        "Chitemwa chake nchikulu chazgora mtima wane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa malundi ghake Yesu ndipo pali thumbiko,",
+        "Nkhutayapo zakwananga nakusangapo mtende,",
+        "Pa malundi ghake Yesu nkhulira na kuromba,",
+        "Nkhupokerapo uchizi na chisangurusko swil!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mponoski munditumbike nkhulindizga kwa imw",
+        "Mndiwone mkutemwa kwinu ndiwone chisko chinu,",
+        "Mndipe Fumu mtima winu mndipange kuwa mtuwa,",
+        "Ndirongore imwe Yesu ndimwe urunji wane."
+      ]
+    }
+  ]
+}

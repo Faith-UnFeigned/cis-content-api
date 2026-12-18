@@ -1,0 +1,69 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Icipata Na Cisulwa",
+  "title_english": "The Gate Open For Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Icipata nacisulwa, Mukati mulebeka;",
+        "Kubeka kwa pa lupanda, Kutemwa kwamoneka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yangu luse lukalamba, Cipata canjiswililwe;",
+        "Ukwi-swilwa ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naciswililwa fye bonse bafwayo kupusuka,",
+        "Bapina na bakankala, Mishobo ne mitundu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yangu luse lukalamba, Cipata canjiswililwe;",
+        "Ukwi-swilwa ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kabiyeni fye ku ntanshi, Cipata na cisulwa;",
+        "Pokeleleni 'lupanda, Mukapelwe citebo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yangu luse lukalamba, Cipata canjiswililwe;",
+        "Ukwi-swilwa ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kwishilya i-lya mumana, Tukatula ‘lupanda:",
+        "No kupelwa icitebo, No ku mutemwa kulya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yangu luse lukalamba, Cipata canjiswililwe;",
+        "Ukwi-swilwa ine."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,62 @@
+{
+  "index": "091",
+  "number": 91,
+  "title": "Lindani Ni Khuleke",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lindani iNkosi, Iyabiza namhla;",
+        "Lindani iNkosi, Lindani ngamandla.",
+        "Qinani maKrestu; Isitha si nonya",
+        "Lindani uMyeni, Nanxa elibala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlindenini ni khuleke;",
+        "Mlindenini ebusuku nasemini;",
+        "Lindani nonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xosha ubuthongo, susa ukusola.",
+        "Ngowakho umvuzo, Phezulu wophumla;",
+        "Linda u khuleke, uJesu walinda",
+        "Waze wajuluka, Igazi laconsa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlindenini ni khuleke;",
+        "Mlindenini ebusuku nasemini;",
+        "Lindani nonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thembani kuJesu, Qaphelan’ isitha;",
+        "Thathan’ izihlangu, Ni lind’ iNkos’ iza;",
+        "Uma sekusile Ni ngabolibala;",
+        "Ngales’ khath’ esihle, Linda mKrestu linda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlindenini ni khuleke;",
+        "Mlindenini ebusuku nasemini;",
+        "Lindani nonke."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "603",
+  "number": 603,
+  "title": "Yo temprano busco a Cristo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yo temprano busco a Cristo,",
+        "cada día aprendo de él;",
+        "por la senda angosta sigo",
+        "sus pisadas, firme y fiel."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cristo me ama; Cristo me ama;",
+        "Cristo me ama, esto sé:",
+        "él murió para salvarme;",
+        "yo, ferviente, le amaré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dondequiera que él me mande,",
+        "yo con gozo presto voy;",
+        "sé su voluntad divina",
+        "aunque niño tierno soy."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cristo me ama; Cristo me ama;",
+        "Cristo me ama, esto sé:",
+        "él murió para salvarme;",
+        "yo, ferviente, le amaré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A la puerta Cristo aguarda:",
+        "él me quiere libertar;",
+        "yo, confiando en su promesa,",
+        "hoy invítole a entrar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cristo me ama; Cristo me ama;",
+        "Cristo me ama, esto sé:",
+        "él murió para salvarme;",
+        "yo, ferviente, le amaré."
+      ]
+    }
+  ],
+  "revision": 1
+}

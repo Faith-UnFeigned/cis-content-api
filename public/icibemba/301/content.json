@@ -1,0 +1,49 @@
+{
+  "index": "301",
+  "number": 301,
+  "title": "Munyina Sumina",
+  "title_english": "O Brother Be Faithful",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munyina sumina Yeswa laisa, Untu twalolela nga nshi,",
+        "Twalaba mumusumbo wa lulumbi, Nokwimbo Iwimbo lwa Bwansho,",
+        "Munyina cinshi twingakaninoku-sumina uwatutemwa,",
+        "Uwatulango kutemwo kwa cine, Uwa tulubwile ifwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwalibo musumbo wacindamisha, Uwabasuma bapalwa,",
+        "Ulebalolela kubasengela, nokusanga ubutusho,",
+        "Kanshi we munyina fye cetekela, tacabule nshite ntali,",
+        "Ukwikala mu mfifi nokucula, bwalaca fye nomba line."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sumina munyina nomba laisa, Kabumba Mfumwi ya maka,",
+        "Kwisa neminshipendwa yabangeli, mu maka yakwa ya bwansho,",
+        "Munyina walaumfwe shiwi lyakwe, ilyo akasoka kati;",
+        "\"Wacita bwino we musha musuma, ba mubuseko bwa Mfumu.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Munyina teti umfwikishe lelo, Kano fye mu muyayaya,",
+        "Ilyo kamone cinso cakwa Yesu, elyo kafwikwe citebo,",
+        "Munyina sumino bulayo bwakwe, bulelolela bacine,",
+        "Bakapyana pamo nabalubulwa, no kwikala na Yesu pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

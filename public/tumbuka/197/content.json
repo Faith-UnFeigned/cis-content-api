@@ -1,0 +1,85 @@
+{
+  "index": "197",
+  "number": 197,
+  "title": "Chisi Ntha Chamwakob",
+  "title_english": "Therell Be No Dark Valley",
+  "hymnal_references": "CS 854",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chisi ntha chamwako pakwiza 'ye,",
+        "Chisi ntha chamwako pakwiza ye,",
+        "Chisi ntha chamwako pakwiza 'ye,",
+        "Kwizakatora wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwizakatora wake (inya)",
+        "kwizakatora wake (inya)",
+        "Chisi ntha cham wako",
+        "pakwiza ye kwizakatora wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chitima kwamwavye pakwiza 'ye,",
+        "Chitima kwamwavye pakwiza ye,",
+        "Kwamwa mlenj'utuwa pakwiza 'ye,",
+        "Kwizakatora wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwizakatora wake (inya)",
+        "kwizakatora wake (inya)",
+        "Chisi ntha cham wako",
+        "pakwiza ye kwizakatora wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Masozi kwamwavye pakwiza ye,",
+        "Masozi kwamwavye pakwiza 'ye,",
+        "Wamwunganya wose pakwiza 'ye,",
+        "Kwizakatora wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwizakatora wake (inya)",
+        "kwizakatora wake (inya)",
+        "Chisi ntha cham wako",
+        "pakwiza ye kwizakatora wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tamukwimba sumu pakwiza 'ye,",
+        "Tamukwimba sumu pakwiza 'ye",
+        "Tamkumwemwetera pakwiza 'ye,",
+        "Kwizakatora wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwizakatora wake (inya)",
+        "kwizakatora wake (inya)",
+        "Chisi ntha cham wako",
+        "pakwiza ye kwizakatora wake."
+      ]
+    }
+  ]
+}

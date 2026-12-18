@@ -1,0 +1,53 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "Ngi Khumbula iKhalvari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Laph’ esho khona ngokuya Ngi fund’ ukumthemba njalo;",
+        "Ngi  khumbula ku ngenxa yam’ Ukuze af’ eKhalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uJesu nguMholi wami, Wo ngi hola yonk’ indlela;",
+        "Ng’ uMholi wami impela Ngi khumbula eKhalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi thand’ umthetho ka Jesu Ngi holwa yisandla sAkhe;",
+        "I mnand’ intando yAkhe kim’ I cwebiswe yi Khalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uJesu nguMholi wami, Wo ngi hola yonk’ indlela;",
+        "Ng’ uMholi wami impela Ngi khumbula eKhalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi ya phambili nges’bindi uKrest’ u seduze kwami;",
+        "Ngi themb’ uJesu ngombona, Isihlobo seKhalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "uJesu nguMholi wami, Wo ngi hola yonk’ indlela;",
+        "Ng’ uMholi wami impela Ngi khumbula eKhalvari."
+      ]
+    }
+  ],
+  "revision": 1
+}

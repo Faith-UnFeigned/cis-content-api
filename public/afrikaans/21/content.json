@@ -1,0 +1,50 @@
+{
+  "index": "021",
+  "number": 21,
+  "title": "Die Heiland Heers In Sion",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Die Heiland heers in sion;",
+        "Laat al die volke juig",
+        "En saam voor Sy genadetroon",
+        "Met dankb're harte buig!",
+        "Die Heiland heers in sion;",
+        "Daar word Sy naam geprys",
+        "Aan Hom sal prinse hulde bring",
+        "En konings eer bewys."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Die Heiland heers in sion;",
+        "En wie meet Sy bestaan?",
+        "Die aarde hou Hy in Sy hand,",
+        "Gebied die oseaan;",
+        "Aan Hom kom toe die ere,",
+        "Die sterkte en gesag;",
+        "Verheug jul, verste eilande,",
+        "En roem Sy reddingskrag."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ons koning heers in sion;",
+        "Die uur is Hom gewy!",
+        "Betree Sy tempelhof met sang;",
+        "Hom Sy die heerskappy!",
+        "Ja, loof Sy naam in sion",
+        "En oor die groot heelal;",
+        "Laat al die skepsels van Sy hand",
+        "Aanbiddend voor Hom val."
+      ]
+    }
+  ],
+  "revision": 1
+}

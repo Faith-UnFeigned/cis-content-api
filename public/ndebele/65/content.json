@@ -1,0 +1,68 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Ku Mnandi Ukwethemba uJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku mnand’ ukwethemb’ uJesu, Nokukholw’ izwi lAkhe;",
+        "Nokubamb’ isithembiso \"I sho njalo iNkosi.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yen’ uJesu ngi yamthemba, Se ngi mhlolile mina;",
+        "Jesu! Jesu! Gugu lami, Ngomsa ngi themba Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wo! Ku mnandi ukuthemba Ukwethemba igazi;",
+        "Ukulazi lelothemba Ku sisa k’uMsindisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yen’ uJesu ngi yamthemba, Se ngi mhlolile mina;",
+        "Jesu! Jesu! Gugu lami, Ngomsa ngi themba Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ye, ku mnandi ukumthemba Ukushiya izono;",
+        "Ukwethemba owalenga Ku senzela uxolo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yen’ uJesu ngi yamthemba, Se ngi mhlolile mina;",
+        "Jesu! Jesu! Gugu lami, Ngomsa ngi themba Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngi funde ukukwethemba, Jesu, Msindisi wami;",
+        "Ngi y’azi u nami Wena, Kuze kube nanini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yen’ uJesu ngi yamthemba, Se ngi mhlolile mina;",
+        "Jesu! Jesu! Gugu lami, Ngomsa ngi themba Wena."
+      ]
+    }
+  ],
+  "revision": 1
+}

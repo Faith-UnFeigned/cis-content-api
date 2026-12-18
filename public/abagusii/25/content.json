@@ -1,0 +1,65 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Naye Obogima Bwane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naye obogima bwane,",
+        "bobuet' obwenseye,",
+        "Orogendo rwane nseye,",
+        "'Motoria ntare naye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbe naye, mbe naye,",
+        "mbe naye, mbe naye",
+        "Orogendo rwan' enseye,",
+        "'Motoria ntare naye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tari mogoko ngosaba,",
+        "tindigeti obonene,",
+        "'Meremo as'emechando,",
+        "bwanche intare naye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbe naye, mbe naye,",
+        "mbe naye, mbe naye",
+        "Meremo as'emechando,",
+        "bwanche intare naye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntang'ane ime yomosunte,",
+        "'Nyimokie erio mbue,",
+        "Omonene nsoe naye",
+        "'bogima botaere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbe naye, mbe naye,",
+        "mbe naye mbe naye,",
+        "Omonene nsoe naye",
+        "'bogima botaere."
+      ]
+    }
+  ],
+  "revision": 2
+}

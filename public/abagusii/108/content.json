@@ -1,0 +1,64 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "Abarendi Ba Zayoni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Abarendi ba Zayoni,",
+        "Teba ay' obotuko",
+        "Eng'enang'eni yachire?",
+        "Nabokiamoke gose?",
+        "Mwarorire,",
+        "amasase agocha?",
+        "Mwarorire,",
+        "amasase agocha?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ebimanyererio bi'ense,",
+        "twabietire gose?",
+        "'Ngoika tor' ekiambokero,",
+        "nonya nengegu gose?",
+        "Amaene,",
+        "twarorir' obogambi?",
+        "Amaene,",
+        "twarorir' obogambi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oborabu bwachichire,",
+        "Toake egeturi;",
+        "Twarorir' eng'enang'eni,",
+        "Igor' endabu mono!",
+        "Chenga mwensi,",
+        "'Gotoreka gwachire",
+        "Chenga mwensi,",
+        "'Gotoreka gwachire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Twanyorire omorai;",
+        "Ense ng'ang' eberete;",
+        "Natogende bosio bwango,",
+        "Tosoe as'agiya,",
+        "Tera mono,",
+        "na kogoka kegima",
+        "Tera mono,",
+        "na kogoka kegima."
+      ]
+    }
+  ],
+  "revision": 2
+}

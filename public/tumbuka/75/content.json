@@ -1,0 +1,65 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Pulikizgani Muliska",
+  "title_english": "Hark Tis The Shepherd's Voice",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pulikizgani muliska,",
+        "wakuchema ku mapopa,",
+        "Kuchema mberere zake,",
+        "izo ziri kutayika,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mzinjizge. mzinjizge,",
+        "zifumeko kukwananga,",
+        "Mzinjizge, mzinjizge,",
+        "mziwezgere kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinjani 'mwe tiwalute,",
+        "kukapenja zakuzgewa,",
+        "Ndinjani wamkuzipenja",
+        "kuti zinjire m'lukutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mzinjizge. mzinjizge,",
+        "zifumeko kukwananga,",
+        "Mzinjizge, mzinjizge,",
+        "mziwezgere kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pulikani zikulira,",
+        "kumapiri ghakutali,",
+        "Yesu mliska walusungu,",
+        "wati zose zize kwake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mzinjizge. mzinjizge,",
+        "zifumeko kukwananga,",
+        "Mzinjizge, mzinjizge,",
+        "mziwezgere kwa Yesu."
+      ]
+    }
+  ]
+}

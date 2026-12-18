@@ -1,0 +1,76 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Kuneni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndanzwa ngezvikomborero,",
+        "Murikuvapa Tenzi,",
+        "Vamwe varikugashira,",
+        "Madonhwe mundipenyi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuneni, Kuneni,",
+        "Madonhwe mundipenyi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Musandipfuura Baba,",
+        "Kana ndashata ini,",
+        "Tenzi, musazondisiya,",
+        "Mutsa wenyu ndipenyi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuneni, Kuneni,",
+        "Madonhwe mundipenyi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndanga ndiri muchitema,",
+        "Ndine urombo ini",
+        "Moyo wabatwangepasi,",
+        "Mundisunungurenyi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuneni, Kuneni,",
+        "Madonhwe mundipenyi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mudzimu musapfuure,",
+        "Mapofu murapenyi,",
+        "Ita umboyo waJesu,",
+        "Runyararo ndipenyi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuneni, Kuneni,",
+        "Madonhwe mundipenyi"
+      ]
+    }
+  ],
+  "revision": 1
+}

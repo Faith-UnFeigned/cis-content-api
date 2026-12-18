@@ -1,0 +1,65 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Rudo Runotifadza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rudo runotifadza,",
+        "Runonatsa nzira,",
+        "Runoita titeerere,",
+        "Nekuva nemutsa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwari rudo, tirivana vake,",
+        "Mwari rudo, tifanane na’Ye.",
+        "Rudo runotifadza, runonatsa nzira,",
+        "Runoita titeerere, nekuva nemutsa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pasi rine urombo,",
+        "Kurwara nekufa;",
+        "Ngerudo tinobatsira,",
+        "Vamwe kudawira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwari rudo, tirivana vake,",
+        "Mwari rudo, tifanane na’Ye.",
+        "Rudo runotifadza, runonatsa nzira,",
+        "Runoita titeerere, nekuva nemutsa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Apo basa rapera,",
+        "Tatorwa kum’soro,",
+        "Ngoma yedu tichaimba,",
+        "NdiJesu ngerudo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwari rudo, tirivana vake,",
+        "Mwari rudo, tifanane na’Ye.",
+        "Rudo runotifadza, runonatsa nzira,",
+        "Runoita titeerere, nekuva nemutsa."
+      ]
+    }
+  ],
+  "revision": 1
+}

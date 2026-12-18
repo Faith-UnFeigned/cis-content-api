@@ -1,0 +1,56 @@
+{
+  "index": "227",
+  "number": 227,
+  "title": "Ngati Yakwe Yi Halakile",
+  "title_english": "At The Cross",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngati Yakwe Yi Halakile, U Ndzi Ferile,",
+        "Ku Hava Xilo Xo X’endla, Mina Wa Vudyoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xihambanweni, Ndzi Kume Rivoningo,",
+        "Ndzwalo Wa Mina Wa Nyamalala, Ndzi Pfumela,",
+        "Ndzi Pfuriwa Mahlo, Ndzi Tsakile Hi Masiku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Konye Xihambanweni, Hi Manyala  Yanga,",
+        "Nsovo, Malwandla, Rirhandzu, Swi Ndzi Fumbarhile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xihambanweni, Ndzi Kume Rivoningo,",
+        "Ndzwalo Wa Mina Wa Nyamalala, Ndzi Pfumela,",
+        "Ndzi Pfuriwa Mahlo, Ndzi Tsakile Hi Masiku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rirhandzu Ri Nge Hakeriwi, Hi Gome Ranga,",
+        "Ku Hava Xilo Xo X’endla, I Ku Tinyiketa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xihambanweni, Ndzi Kume Rivoningo,",
+        "Ndzwalo Wa Mina Wa Nyamalala, Ndzi Pfumela,",
+        "Ndzi Pfuriwa Mahlo, Ndzi Tsakile Hi Masiku."
+      ]
+    }
+  ]
+}

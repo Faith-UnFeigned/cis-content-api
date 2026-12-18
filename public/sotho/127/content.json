@@ -1,0 +1,65 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "O’a Nthata.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Molimo O bona thaha e’oa,",
+        "Oa e hlokomela;",
+        "Ha A rata linonyana,",
+        "Kea tseba Oa nthata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O khabisa le likhahla,",
+        "O li nea monko;",
+        "’Me ha A rata litlama,",
+        "Kea tseba Oa nthata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O khabisa le likhahla,",
+        "O li nea monko;",
+        "’Me ha A rata litlama,",
+        "Kea tseba Oa nthata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O khabisa le likhahla,",
+        "O li nea monko;",
+        "’Me ha A rata litlama,",
+        "Kea tseba Oa nthata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Molimo O li bopile,",
+        "Tsohle le tse kholo;",
+        "Ha A na ho li lebala,",
+        "Kea tseba O’a nthata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O khabisa le likhahla,",
+        "O li nea monko;",
+        "’Me ha A rata litlama,",
+        "Kea tseba Oa nthata."
+      ]
+    }
+  ],
+  "revision": 1
+}

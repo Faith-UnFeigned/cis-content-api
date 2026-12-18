@@ -1,0 +1,35 @@
+{
+  "index": "202",
+  "number": 202,
+  "title": "Yesu Nkosi Ndiqhube",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Nkosi ndiqhube Phakathi kwezilingo;",
+        "Amaza ayagquma, Amawa anengozi;",
+        "Ndiqondise indlela, Yesu Nkosi ndiqhube."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Njengosana kunina Ungathulis’ ulwandle.",
+        "Amaz’ ayathobela Xa usithi, \"Thulani!\"",
+        "Wena Nkosi yolwandle, Yesu Nkosi ndiqhube."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Xa ndingase lunxwemen’, Amaza egebhuza;",
+        "Esitha ukuphumla, Ndayama kuWe Nkosi.",
+        "Mandive usithi kum, \"Qina, ndohamba nawe!\""
+      ]
+    }
+  ],
+  "revision": 1
+}

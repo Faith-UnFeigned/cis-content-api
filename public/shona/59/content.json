@@ -1,0 +1,64 @@
+{
+  "index": "059",
+  "number": 59,
+  "title": "Jesu Mudikani Wemwoyo Wangu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu wangu mudiwa,",
+        "Ndinouya kunemwi",
+        "Mananda andibata,",
+        "Chiripo champupuri",
+        "Ndiwige Mponesi,",
+        "Dakara kwanyarara",
+        "Munonditungamira,",
+        "Kumusha wekudenga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndimwi Chidziwiriro,",
+        "Hakuchinazve chimwe",
+        "Musandisiya ndega,",
+        "Tenzi mundibatsire",
+        "Ndosimbira kunemwi,",
+        "Rubatsirozve rwangu",
+        "Mundifukidze ini,",
+        "Ngemapapiro enyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndimwi Kristu ndinoda,",
+        "Zvese’zvo munondipa",
+        "Simudza vaputsika,",
+        "Rapanyi vanorwara",
+        "Zita renyu royera,",
+        "Ini ndega ndashata",
+        "Ndazara ngezvitema,",
+        "Mwazara’di nemutsa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kune mutsa kunemwi,",
+        "Wekuchenesa ini",
+        "Rega uzondirapa,",
+        "Mwoyo wangu mukati",
+        "Zvetsime reupenyu,",
+        "Pinda mumwoyo wangu",
+        "Rirambe 'chiwerera,",
+        "Kuzondipa upenyu"
+      ]
+    }
+  ],
+  "revision": 1
+}

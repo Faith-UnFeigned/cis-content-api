@@ -1,0 +1,38 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Itise Mo’a Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Itise Mo’a Me:",
+        "Ka baba ba bantsi;",
+        "Masomo-somo a boleo,",
+        "A ya go folosa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tlhabana Rapela:",
+        "O se ineele ntweng;",
+        "Tlhabana ka metlha yotlhe",
+        "Mme o lope thuso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ga O ’Se O Fenye,",
+        "Mme o se apole;",
+        "Tiro ya ’go e tla fela",
+        "O bonye serwalo."
+      ]
+    }
+  ],
+  "revision": 1
+}

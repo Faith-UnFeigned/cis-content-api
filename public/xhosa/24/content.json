@@ -1,0 +1,83 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Ufuneka Kum Onke Amaxesha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiyakufuna kum, Wena Nkosi,",
+        "Alikho ilizwi ’LinjengelaKho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyakufuna, Nkosi, Amaxesha onke;",
+        "Ndibabale, Msindisi, Ndiza kuWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiyakufuna kum, Nceda hlala nam,",
+        "Andisokuhluthwa Xa ndinaWe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyakufuna, Nkosi, Amaxesha onke;",
+        "Ndibabale, Msindisi, Ndiza kuWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiyakufuna kum, Yiza ndisize;",
+        "Yiza kamsinyane Undicede"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyakufuna, Nkosi, Amaxesha onke;",
+        "Ndibabale, Msindisi, Ndiza kuWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndiyakufuna kum, Yiz’ ufundise;",
+        "Ngamadinga aKho, ndibabale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyakufuna, Nkosi, Amaxesha onke;",
+        "Ndibabale, Msindisi, Ndiza kuWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndiyakufuna kum, Uyingcwele;",
+        "Mandibe ngowaKho, Ndisindise"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyakufuna, Nkosi, Amaxesha onke;",
+        "Ndibabale, Msindisi, Ndiza kuWe."
+      ]
+    }
+  ],
+  "revision": 1
+}

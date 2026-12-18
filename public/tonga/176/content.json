@@ -1,0 +1,41 @@
+{
+  "index": "176",
+  "number": 176,
+  "title": "Lusyomo Lubotu",
+  "title_english": "Blessed Hope",
+  "hymnal_references": "CS 743 AH 308 CH 379",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkocili cisyomyo, Cibotu bunene;",
+        "Ciya Kuindisya konse, Okuli munyika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkwili inyenyezi, Isalazya konse,",
+        "Kuumuna mu zibonisyo izya mu cuumbwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tuli lizi ijwi, Ili vuna moyo,",
+        "Lila gusya kutakondwa, Litwaambila luse,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jwi lya Kalivali lilaamba musyome,",
+        "Inyenyezi &#212;zubulula lusyomo lwa Julu."
+      ]
+    }
+  ]
+}

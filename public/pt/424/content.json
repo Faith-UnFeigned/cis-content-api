@@ -1,0 +1,46 @@
+{
+  "index": "424",
+  "number": 424,
+  "title": "Como a Brisa Suave",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Como a brisa suave dos prados em flor,",
+        "É Tua voz, ó meu Mestre, pra mim,",
+        "Quando às vezes, no auge da angústia e dor,",
+        "Minha mão quase deixa Tua mão."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Como a brisa suave Tua voz é, Senhor,",
+        "Como a brisa de um claro arrebol;",
+        "Dos momentos de sombras liberto já estou,",
+        "Pois ouvi Tua voz me falar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Como a brisa suave Tua voz é, Senhor,",
+        "Quando a noite me encontra tão só;",
+        "De minha'lma o fardo deixou de existir,",
+        "Quando as nuvens fizeste fugir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Como a brisa suave Tua voz é, Senhor,",
+        "Como a brisa de um claro arrebol;",
+        "Dos momentos de sombras liberto já estou,",
+        "Pois ouvi Tua voz me falar."
+      ]
+    }
+  ],
+  "revision": 1
+}

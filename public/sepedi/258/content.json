@@ -1,0 +1,39 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Tumelo E Phelago",
+  "title_english": "One Living Faith",
+  "hymnal_references": "CS 790",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Molao o nyaka tumelo",
+        "E tee e phedilego",
+        "Eo e rego Modimo ore:",
+        "Ditiro tše phedilego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena, O re swarele",
+        "Molao wa 'Go o robilwe",
+        "Wona o a halalela mme",
+        "Ga re o kwešiše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Swarela tlolo ya rena",
+        "Tloša bobe bja rena",
+        "Thuša ka baka la Morwa",
+        "Re boloke molao gape"
+      ]
+    }
+  ]
+}

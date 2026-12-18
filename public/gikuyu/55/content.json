@@ -1,0 +1,38 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Ninguinira Ngai Hoti (NZK 38)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuo. Nĩngũinĩra Ngai hoti ya maũndũ mothe,",
+        "Ombire irĩma na iria o na matu mothe,",
+        "ũũgĩ wake watũmire riũa rĩthamake,",
+        "Mweri wathage ũtukũ na njata ikamũigua"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wega wa Mwathani witũ ũtũheaga irio,",
+        "Arĩkia kũũmba indo ciothe oigire-nĩ njega,",
+        "Kũria guothe ndaikia maitho no ũrirũ waku,",
+        "Tĩĩri ũyũ o na matu nĩ cia kũgegania."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mĩtĩ yothe na mahũa ii na riiri waku,",
+        "Matu mathiũrũrũkaga o rĩrĩa ũngĩenda,",
+        "Ciũmbe ciothe ii na muoyo uumĩte harĩ we,",
+        "Kũrĩa guothe tũngĩũrĩra no ũgakorũo"
+      ]
+    }
+  ],
+  "revision": 1
+}

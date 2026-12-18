@@ -1,0 +1,65 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Dalawa Man Malo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Waluwo yorno mar msalaba,",
+        "kwadhiyo e polo;",
+        "Ok nwaluor maricho mogundho,",
+        "ka Wuonwa ritowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dala wa man malo e polo,",
+        "(Dalawa dalawa dala man malo e polo);",
+        "Waluwo yorno mar msalaba",
+        "nyaka piny mar hera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Waluwo yorno mar msalaba;",
+        "Yesu osetelo;",
+        "Wanawuothi e ndach jatendwa,",
+        "nyaka dhowath mar kuwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dala wa man malo e polo,",
+        "(Dalawa dalawa dala man malo e polo);",
+        "Waluwo yorno mar msalaba",
+        "nyaka piny mar hera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Waluwo yorno mar msalaba,",
+        "kata yo rach nade;",
+        "Luet Jawarwa notelnwa maber",
+        "nyaka wachop ire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dala wa man malo e polo,",
+        "(Dalawa dalawa dala man malo e polo);",
+        "Waluwo yorno mar msalaba",
+        "nyaka piny mar hera."
+      ]
+    }
+  ],
+  "revision": 2
+}

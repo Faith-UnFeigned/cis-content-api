@@ -1,0 +1,60 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Mu Maboko A Jesu",
+  "title_english": "Safe The Arms Of Jesus",
+  "hymnal_references": "CS 222 CH 615",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikale muli Jesu, Mu maboko akwe;",
+        "A mu luyando lwakwe, Nda jana kuumuna,",
+        "Komvwa mbangele abo, Baimba kuli &#212;me;",
+        "A mu bulemu bwakwe, Kwitala a lwizi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikale muli Jesu, Mu maboko akwe;",
+        "Amu luyando lwakwe, Ndajana kumuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi kale muli Jesu, Andi sololele,",
+        "Ndi siye masukusyo, Ndibe usalala,",
+        "Nketa jisi kuusa, Nketa jisi ku yowa;",
+        "A masunko masyoonto, A kulila konse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikale muli Jesu, Mu maboko akwe;",
+        "Amu luyando lwakwe, Ndajana kumuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu nce ciyubilo, Wakafwida ime;",
+        "Ibbwe liyumu lyesu, Ndiya kumu syoma,",
+        "Ndila kumu lindila, Ndila ku syomeka,",
+        "Limwi ndika mu bone, Ku nkomwe ya Golide."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikale muli Jesu, Mu maboko akwe;",
+        "Amu luyando lwakwe, Ndajana kumuna."
+      ]
+    }
+  ]
+}

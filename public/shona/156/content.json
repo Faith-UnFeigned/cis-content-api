@@ -1,0 +1,65 @@
+{
+  "index": "156",
+  "number": 156,
+  "title": "Manzwi Ekushatirwa Asabvumirwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Manzwi akashata",
+        "Asabva mundimi dzangu",
+        "Kuti mwoyo wangu ini",
+        "Usamushatise imwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nagatidanane, adaro Tenzi",
+        "Vana itayi mutemo waTenzi",
+        "Ngatdanane, adaro Tenzi",
+        "Vana itayi m’temo wake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rudorwo rwakaperera,",
+        "Ukama hunoyera",
+        "Rungakasika kuparadzwa",
+        "Nechiro chiduku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nagatidanane, adaro Tenzi",
+        "Vana itayi mutemo waTenzi",
+        "Ngatdanane, adaro Tenzi",
+        "Vana itayi m’temo wake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Manzwi ekushatirwa",
+        "Haanaki kutaura",
+        "Manzwi akaipa",
+        "Anoputsa upenyu hwese"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nagatidanane, adaro Tenzi",
+        "Vana itayi mutemo waTenzi",
+        "Ngatdanane, adaro Tenzi",
+        "Vana itayi m’temo wake"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,39 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Osalala Osalala Osalala",
+  "title_english": "Holy, Holy, Holy",
+  "hymnal_references": "CS 327 AH 30 CH 73 SDAH 73",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Osalala Mwami we osi nguzu,",
+        "Naabwaca lyonse tula kuimbila;",
+        "O salala Mwami webo Siluse,",
+        "Leza wa zyonse otakamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Osalala Mwami Bangele bonse;",
+        "Baya kuku paila ku cuno cako,",
+        "Zyulu, zyulu, zyulu, Bakuvuntamina,",
+        "Oka liko Oya kuba lyonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Osalala Mwami Na kusiya mbi;",
+        "Imu bulemu bwako tatu muboni,",
+        "Ndiwe usalala, Taaku mbuli ndiwe;",
+        "Usetekene mukusalala."
+      ]
+    }
+  ]
+}

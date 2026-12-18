@@ -1,0 +1,68 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Ilandwe Lyawama",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ilandwe lyawama twaumfwa nomba, Lintu tuleluba mu mpanga;",
+        "Yesu Kristu akesa kuno bwangu Ukututwala ku bufumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa, a-ke-sa bwangu nomba, Akabwela ukuteka,",
+        "Na'basambi bakwe baya ku mulu Lintu akabwela kuteka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nshishi shakale i 'sha- 'ba-su-ma, shikafumya abantu bakwe,",
+        "Na'bo bonse basendama tulo twamfwa Bakaba pa calo kabili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa, a-ke-sa bwangu nomba, Akabwela ukuteka,",
+        "Na'basambi bakwe baya ku mulu Lintu akabwela kuteka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tatwakalekane lintu twafika uko, Tukatote Mfumu Yesu;",
+        "Kutali na mupepi baka-longana ukuya pamo kuli Yesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa, a-ke-sa bwangu nomba, Akabwela ukuteka,",
+        "Na'basambi bakwe baya ku mulu Lintu akabwela kuteka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Haleluya amen! Haleluya amen! Basuma bapalamikwa;",
+        "Teyanisheni pepeni mwe bantu bakwe, Mukafwala ifitebo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa, a-ke-sa bwangu nomba, Akabwela ukuteka,",
+        "Na'basambi bakwe baya ku mulu Lintu akabwela kuteka."
+      ]
+    }
+  ],
+  "revision": 1
+}

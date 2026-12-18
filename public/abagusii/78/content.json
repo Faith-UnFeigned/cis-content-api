@@ -1,0 +1,32 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "Korer'Omonen' Emerem'Emiya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Korer'Omonen' emerem'emiya n'ogwancha,",
+        "Kabe n'oboremu kora motari koiroka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nonya Saitani nabek'emeribo y'obobe,",
+        "Oy'otorangeirie n'omwegenwa natorende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eira yaye as'abasomba baye ner'eye'",
+        "\"'Meremo yao as'Omonene teri bola\""
+      ]
+    }
+  ],
+  "revision": 2
+}

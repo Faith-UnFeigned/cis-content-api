@@ -1,0 +1,32 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "My Soul Be On Thy Guard",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "My soul, be on thy guard! Ten thousand foes arise;",
+        "The hosts of sin are pressing hard, To draw thee from the skies."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O, watch and fight and pray! The battle ne`er give o`er;",
+        "Renew it boldly ev`ry day, And help divine implore."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ne`er think the victory won, Nor lay thine armor down;",
+        "Thy arduous task will not be done Till thou obtain the crown"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,75 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Tsatsi Le Ea Likela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsatsi le ea likela, Mantsiboea a fihla;",
+        "Tlong rapelang Morena, Ha naleli li hlaha",
+        "Leholimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oa halalela, Morena ka;",
+        "Lefats’e leholimo, Li ea u rorisa ka;",
+        "Mehla eohle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena oa bophelo, Le oa lefats’e lohle.",
+        "Re phuthe bana ba hao, Leratong le leholo; Eba haufi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oa halalela, Morena ka;",
+        "Lefats’e leholimo, Li ea u rorisa ka;",
+        "Mehla eohle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Letsatsi le liketse; Joale re u emetse;",
+        "Hore U re fe khotso, Ea Hao ee sa sirelang;",
+        "U re thuse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oa halalela, Morena ka;",
+        "Lefats’e leholimo, Li ea u rorisa ka;",
+        "Mehla eohle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha bosiu bo feta, Ho feta mahlomola;",
+        "Leholimong U re fe, Hore re tle re bone;",
+        "Uena Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oa halalela, Morena ka;",
+        "Lefats’e leholimo, Li ea u rorisa ka;",
+        "Mehla eohle."
+      ]
+    }
+  ],
+  "revision": 1
+}

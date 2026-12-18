@@ -1,0 +1,72 @@
+{
+  "index": "126",
+  "number": 126,
+  "title": "Okoko Ndikhululweyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinengoma yokuvuma Yokukhululwa kwam;",
+        "Ngum-Sindisi, Kumkani wam, Endikhulule-nje."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndingo khululweyo, Ndingokhululweyo,",
+        "Dumo Kwigama laKhe;",
+        "Ndingo khululweyo, Ndomdumisa um-Sindisi wam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Undihluthis’ u-Kristu wam, Ngokundikhulula;",
+        "’Ntando yakhe libhaso lam, Endikhulula-nje."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndingo khululweyo, Ndingokhululweyo,",
+        "Dumo Kwigama laKhe;",
+        "Ndingo khululweyo, Ndomdumisa um-Sindisi wam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ubungqina bucacile, Bokukhululwa kwam;",
+        "Buchith’ amathandabuzo, Nokoyika konke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndingo khululweyo, Ndingokhululweyo,",
+        "Dumo Kwigama laKhe;",
+        "Ndingo khululweyo, Ndomdumisa um-Sindisi wam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Undibekel’ ikhaya lam, Endikhulula-nje;",
+        "Ndohlala ngonaphakade, Endikhulula-nje."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndingo khululweyo, Ndingokhululweyo,",
+        "Dumo Kwigama laKhe;",
+        "Ndingo khululweyo, Ndomdumisa um-Sindisi wam."
+      ]
+    }
+  ],
+  "revision": 1
+}

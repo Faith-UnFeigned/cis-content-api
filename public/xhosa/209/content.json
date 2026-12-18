@@ -1,0 +1,40 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "O! Ukuba Nawe Nkosi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, ukuhamba nawe Nkos’ Uku Y’ ezulwini,",
+        "Ukukhanya endleleni, Kundisa kwiMvana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Buya Moya oyiNgcwele, Zisa ukuphumla;",
+        "Mandithiye zonk’ izono Ezasahlulayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndonwaba ndinawe, Nkosi, Isekh’ inkumbulo,",
+        "Ndisele ndedwa Ilizwe alinakonwaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Isithixo sangaphantsi, Endisithandayo,",
+        "Masihambe kuze wena, Ndikunqule wedwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

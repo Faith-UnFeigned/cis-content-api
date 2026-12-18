@@ -1,0 +1,65 @@
+{
+  "index": "190",
+  "number": 190,
+  "title": "Mu Mu Lumbe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lumbeni Jesu Mupulusi wa luna,",
+        "Tumisen' lilato la Jesu;",
+        "A mu mu showelele mina mang'eloi,",
+        "Tumisa libizo la Mulena,",
+        "Jesu u ka lisa bana ba Hae,",
+        "A ba lwale li zazi kaufela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumben', lumben', talusa bunde bwa Hae;",
+        "Lumben', lumben', ka pina ya tabo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lumbeni Jesu Mupulusi wa luna,",
+        "A tukufazwa mi a lu shwela,",
+        "Ki licwe, sepo, puluso ye sa feli,",
+        "Showelelen' ya na takisizwe,",
+        "Tumisen' Jesu ya na lu shwezi,",
+        "A lu lata ku fita tikanyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumben', lumben', talusa bunde bwa Hae;",
+        "Lumben', lumben', ka pina ya tabo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lumbeni Jesu Mupulusi wa luna;",
+        "Halimu ku opelwe hosanna;",
+        "Jesu Mupulusi wa busa kamita;",
+        "Mu mu lwese Muprista, Mulena,",
+        "Jesu U taha mwa lifasi a tuzi,",
+        "Bulena ni maata ki za Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumben', lumben', talusa bunde bwa Hae;",
+        "Lumben', lumben', ka pina ya tabo."
+      ]
+    }
+  ],
+  "revision": 1
+}

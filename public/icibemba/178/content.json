@@ -1,0 +1,77 @@
+{
+  "index": "178",
+  "number": 178,
+  "title": "Aleisa",
+  "title_english": "Christ Returneth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Limbi lucelo, lyakasuba katula.",
+        "Lye mfimfi yaya, nakasuba katula,",
+        "Kuti aisa mululumbi ulwakwe.",
+        "Kwisa senda abantu bakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nililali Mfumu ilyo tukembo lwimbolu?",
+        "Aleisa Aleluya, Aleluya Ameni, Aleluya Ameni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Limbi cungulo, Limbi ilyo bwaila,",
+        "Engesa lyonse, ilyo tatwibukile,",
+        "Nokumona ulubuto lwa lulumbi,",
+        "Lwakwisa senda-a bakwe,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nililali Mfumu ilyo tukembo lwimbolu?",
+        "Aleisa Aleluya, Aleluya Ameni, Aleluya Ameni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abakumulu bakatila Hosana,",
+        "Abashila bakwe, Nabangeli pamo;",
+        "Elyo tukamona ululumbi lwakwe,",
+        "Lukabengeshima konse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nililali Mfumu ilyo tukembo lwimbolu?",
+        "Aleisa Aleluya, Aleluya Ameni, Aleluya Ameni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tukala cankwa pantu takwakabe mfwa,",
+        "Kulila noku lwala takwakabe ko;",
+        "Tukasumbulwa ne Mfumu Yesu ilyo aisa,",
+        "Kwisa senda bantu bakwe,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nililali Mfumu ilyo tukembo lwimbolu?",
+        "Aleisa Aleluya, Aleluya Ameni, Aleluya Ameni."
+      ]
+    }
+  ],
+  "revision": 1
+}

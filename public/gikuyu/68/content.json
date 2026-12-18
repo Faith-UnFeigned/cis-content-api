@@ -1,0 +1,53 @@
+{
+  "index": "068",
+  "number": 68,
+  "title": "Jesu Mukuuri wakwa kuna (NZK 51)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ Mũkũũri wakwa kũna, Gĩkeno thaayũ nĩaheaga;",
+        "Theragio nĩ thakame yake, Ningĩ ũhonokio nĩngayaga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ũhoro mwega rũĩmbo rũakwa, Ngoocage Jesũ hĩndĩ ciothe,",
+        "ũhoro mwega rũĩmbo rũakwa, Ngoocage Jesũ hĩndĩ ciothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngenagio nĩ kwĩheanaga, Ngoonaga Jesũ na wĩtĩkio,",
+        "Andeehagĩra araika, Maamenyerere ũhonokio."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ũhoro mwega rũĩmbo rũakwa, Ngoocage Jesũ hĩndĩ ciothe,",
+        "ũhoro mwega rũĩmbo rũakwa, Ngoocage Jesũ hĩndĩ ciothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndaathimagũo nĩũndũ wa Jesũ, Anjoire o ũrĩa ndatariĩ;",
+        "Ndamweterera ngirĩrĩirie, Nĩngũiganwo nĩ wega wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ũhoro mwega rũĩmbo rũakwa, Ngoocage Jesũ hĩndĩ ciothe,",
+        "ũhoro mwega rũĩmbo rũakwa, Ngoocage Jesũ hĩndĩ ciothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

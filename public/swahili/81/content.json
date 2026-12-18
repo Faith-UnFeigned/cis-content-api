@@ -1,0 +1,40 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Siku Sita Zimepita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siku sita zimepita, Sabato tena karudi,",
+        "Shangilie roho yangu, itukuze kwa busara."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Msifuni awapaye, pumziko tamu wachovu,",
+        "Kwake roho yatulizwa, kupita siku nyingine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moyo wetu ufurahi, na kutoa shukurani,",
+        "Ujalizwe raha ile, yasiyopitika kamwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Raha hiyo ya rohoni, ni amana ya pumziko,",
+        "Ambalo limewekwa juu, kikomo cha masumbuko."
+      ]
+    }
+  ],
+  "revision": 1
+}

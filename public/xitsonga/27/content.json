@@ -1,0 +1,78 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Ha Ku Dzunisa Hosi",
+  "title_english": "Revive Us Again",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha Ku Dzunisa, Hosi Ya Ri Rhandzu;",
+        "Ha Khensa Hi Yesu Loya Hi feleke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya Wa Kwetsima, Aleluya Amen! Aleluya, Wa Kwetsima. Hi Pfuxelele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha Ku Dzunisa, Moya Wo Kwetsima,",
+        "Wena La Hi Nyikeke Ku Vonakala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya Wa Kwetsima, Aleluya Amen! Aleluya, Wa Kwetsima. Hi Pfuxelele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Dzunisiwe, Nyimpfana Ya Mhamba;",
+        "Hi Hlantswiwe Eka Swidyoho Hinkwaswo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya Wa Kwetsima, Aleluya Amen! Aleluya, Wa Kwetsima. Hi Pfuxelele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A Dzunisiwe, Na Ku Twarisiwa;",
+        "Yena Ntsena La Hi Rhandzeke, Hinkwerhu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya Wa Kwetsima, Aleluya Amen! Aleluya, Wa Kwetsima. Hi Pfuxelele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Hi Pfuxelele, Rirhandzwini Raku;",
+        "U Hi Tiyisa Hi Masiku, Hinkwawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya Wa Kwetsima, Aleluya Amen! Aleluya, Wa Kwetsima. Hi Pfuxelele."
+      ]
+    }
+  ]
+}

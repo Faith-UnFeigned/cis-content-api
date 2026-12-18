@@ -1,0 +1,65 @@
+{
+  "index": "292",
+  "number": 292,
+  "title": "Two Little Hands.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I’ve two little hands to work for Jesus",
+        "One little tongue his praise to tell,",
+        "Two little ears to hear his counsel,",
+        "One little voice a song to swell."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lord, we come, Lord, we come,",
+        "In our childhood’s early morning,",
+        "Lord, we come, Lord, we come,",
+        "Come to learn of thee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I’ve two little feet to tread the pathway,",
+        "Up to the heavenly courts above;",
+        "Two little eyes to read the Bible,",
+        "Telling of Jesus’ wondrous love."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lord, we come, Lord, we come,",
+        "In our childhood’s early morning,",
+        "Lord, we come, Lord, we come,",
+        "Come to learn of thee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I’ve one little heart to give to Jesus,",
+        "One little soul for him to save;",
+        "One little life for His dear service,",
+        "One little self that he must have."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lord, we come, Lord, we come,",
+        "In our childhood’s early morning,",
+        "Lord, we come, Lord, we come,",
+        "Come to learn of thee."
+      ]
+    }
+  ],
+  "revision": 1
+}

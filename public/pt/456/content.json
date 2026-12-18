@@ -1,0 +1,50 @@
+{
+  "index": "456",
+  "number": 456,
+  "title": "Sabes Quantas Estrelinhas?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sabes quantas estrelinhas",
+        "Lá no céu brilhando estão?",
+        "Sabes quantas nuvenzinhas",
+        "Pelo vasto mundo vão?",
+        "Deus a todas tem contado,",
+        "Uma só não há faltado;",
+        "Nem de tantas, uma só;",
+        "Nem de tantas, uma só."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sabes quantos passarinhos",
+        "Voam, livres, pelo ar?",
+        "Quantos peixes que não cansam,",
+        "Divertindo-se no mar?",
+        "Deus a todos deu a vida,",
+        "Cada um tem sua lida,",
+        "Alegria e prazer;",
+        "Alegria e prazer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sabes quantas criancinhas,",
+        "Ao raiar do arrebol,",
+        "Se levantam markdowninhas,",
+        "Despertando com o Sol?",
+        "Deus a todas 'stá olhando,",
+        "E do Céu abençoando;",
+        "Vê e ama a ti também;",
+        "Vê e ama a ti também."
+      ]
+    }
+  ],
+  "revision": 1
+}

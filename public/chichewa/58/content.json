@@ -1,0 +1,45 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "Mumbveke Mbuyeyo",
+  "title_english": "All Hail The Power",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tamani mphamvu ya Yesu angelo agwade;",
+        "Tulutsanitu korona mumveke Mbuyeyo",
+        "Tulutsanitu korona mumveko Mbuyeyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inu osankhidwa ake, Owomboledwa’nu,",
+        "Tamani Mpulumutsiyo, mumveke Mbuyeyo;",
+        "Tamani Mpulumutsiyo mumveko Mbuyeyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anthu onse ndi mitundu, Pa dziko linotu,",
+        "Am’lemekeze Mfumuyo, mumveke Mbuyeyo;",
+        "Am’lemekeze Mfumuyo, mumveke Mbuyeyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tifuna kuti komweko, Tikamgwadire’Ye",
+        "Tidzayimba kosaleka mumveke Mbuyeyo",
+        "Tidzayimba kosaleka mumveke Mbuyeyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

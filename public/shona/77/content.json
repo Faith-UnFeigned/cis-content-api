@@ -1,0 +1,84 @@
+{
+  "index": "077",
+  "number": 77,
+  "title": "Ndinoda Kutaura Soko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinoda kutaura, soko rekudenga",
+        "RaJesu, mbiri yake, raJesu watida",
+        "Ndinoda kutaura, soko ngereidi",
+        "Rinondigutsa moyo, ndiro rega basi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinoda kutaura,",
+        "Soko rekuponesa",
+        "Soko’ri rinokosha,",
+        "Rerudo rwaJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinoda kutaura, soko roshamisa",
+        "Rinopinda kufunga, kwedu kwekurota",
+        "Ndinoda kutaura, rakandibatsira",
+        "Saka ndauya hangu, kukutaurira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinoda kutaura,",
+        "Soko rekuponesa",
+        "Soko’ri rinokosha,",
+        "Rerudo rwaJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinoda kutaura, soko rinofadza",
+        "Nekuritaurazve, rinonakisisa",
+        "Ndinoda kutaura, ngekuti vamwe zve",
+        "Havasati varinzwa, iro soko rake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinoda kutaura,",
+        "Soko rekuponesa",
+        "Soko’ri rinokosha,",
+        "Rerudo rwaJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndinoda kutaura, soko kune avo",
+        "Vakarinzwa kare’ko, vachiri kudisa",
+        "Apo tirikudenga, ndichaimba rwiyo",
+        "Rwe soko’ro rimwero, randakadisa’wo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinoda kutaura,",
+        "Soko rekuponesa",
+        "Soko’ri rinokosha,",
+        "Rerudo rwaJesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

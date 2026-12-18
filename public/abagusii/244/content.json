@@ -1,0 +1,88 @@
+{
+  "index": "244",
+  "number": 244,
+  "title": "Toiroka Ababisa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Toiroka ababisa,",
+        "Nyasae nakorende;",
+        "Ins'ase chimbaba chiaye,",
+        "Nyasae nakorende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyasae nakorende,",
+        "'Kero gionsi nchera chionsi,",
+        "Igo nakorende,",
+        "Nyasae nakorende",
+        "(nakorende)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kero ki' amatuk'amabe,",
+        "Nyasae nakorende;",
+        "Nony' as' obororo bwonsi,",
+        "Nyasae nakorende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyasae nakorende,",
+        "'Kero gionsi nchera chionsi,",
+        "Igo nakorende,",
+        "Nyasae nakorende",
+        "(nakorende)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nako' okogania kwao,",
+        "Nyasae nakorende;",
+        "Takwang' ogosaba kwao,",
+        "Nyasae nakorende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyasae nakorende,",
+        "'Kero gionsi nchera chionsi,",
+        "Igo nakorende,",
+        "Nyasae nakorende",
+        "(nakorende)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "As' amatemw' ande onsi,",
+        "Nyasae nakorende;",
+        "'Morosu eegek' asare,",
+        "Nyasae nakorende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyasae nakorende,",
+        "'Kero gionsi nchera chionsi,",
+        "Igo nakorende,",
+        "Nyasae nakorende",
+        "(nakorende)"
+      ]
+    }
+  ],
+  "revision": 2
+}

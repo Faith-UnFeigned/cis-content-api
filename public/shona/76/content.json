@@ -1,0 +1,84 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Kuponesa Varikufa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ponesa vese’wo varege kufa",
+        "Muvabvise muzvavo zvitema",
+        "Chemera vatadzi, nekuvaudza",
+        "Kuti Jesu anovaponesa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ponesa vese’wo,",
+        "Varikufa’yo",
+        "Jesu ane mutsa,",
+        "Kuponesa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kana vamuramba, Arikumira",
+        "Amirira vese kugashira",
+        "Muvatete ivo, teta ne mutsa",
+        "Asunungure vanodawira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ponesa vese’wo,",
+        "Varikufa’yo",
+        "Jesu ane mutsa,",
+        "Kuponesa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mukati memoyo yevanhu vese",
+        "Zviri zvifungo’zvo zvakaigwa",
+        "Itanyi ngerudo, dirira tsitsi",
+        "Zvichamera kuva zvakanaka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ponesa vese’wo,",
+        "Varikufa’yo",
+        "Jesu ane mutsa,",
+        "Kuponesa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ponesa vese’vo vanhu vaJesu",
+        "Tenzi anopa simba rebasa",
+        "Kuvadzokesera kunzira duku",
+        "Kuti muponesi wavafira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ponesa vese’wo,",
+        "Varikufa’yo",
+        "Jesu ane mutsa,",
+        "Kuponesa"
+      ]
+    }
+  ],
+  "revision": 1
+}

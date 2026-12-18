@@ -1,0 +1,85 @@
+{
+  "index": "190",
+  "number": 190,
+  "title": "Ishina Lisuma",
+  "title_english": "Precious Name",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bule shina lyakwa Yesu,",
+        "we mwana wa bulanda,",
+        "Li ka kupelo buseko,",
+        "nakonse kuntu kaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ishina -- lisuma --",
+        "lya cetekelwa muno;",
+        "Ishina -- lisuma --",
+        "lishina lya katula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bule shina lyakwe lyonse,",
+        "Libe cishangu cobe;",
+        "Lintu waba no kweshiwa,",
+        "Lilumbule upepe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ishina -- lisuma --",
+        "lya cetekelwa muno;",
+        "Ishina -- lisuma --",
+        "lishina lya katula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu eshina lisuma!",
+        "Liletupo buseko!",
+        "Lintwa katupokelela,",
+        "Nyimbo tukamwimbila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ishina -- lisuma --",
+        "lya cetekelwa muno;",
+        "Ishina -- lisuma --",
+        "lishina lya katula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tota peshina lya Yesu,",
+        "Muwe pa nkasa shakwe;",
+        "Tuka mupele citebo,",
+        "Ngolwendo lwesu lwapwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ishina -- lisuma --",
+        "lya cetekelwa muno;",
+        "Ishina -- lisuma --",
+        "lishina lya katula."
+      ]
+    }
+  ],
+  "revision": 1
+}

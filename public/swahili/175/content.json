@@ -1,0 +1,68 @@
+{
+  "index": "175",
+  "number": 175,
+  "title": "Nitaonana na Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nitaonana na Yesu, uso kwa uso kweli,",
+        "Siku ile shangwe tele, nikimwona Mwokozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tutaonana kwa macho, huko kwetu mbinguni,",
+        "Na kwa utukufu wake, nitamwona milele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sasa siwezi kujua, jinsi alivyo hasa,",
+        "Bali atakapokuja, nitamwona halisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tutaonana kwa macho, huko kwetu mbinguni,",
+        "Na kwa utukufu wake, nitamwona milele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbele yake yafukuzwa, machozi na huzuni,",
+        "Kipotovu kitanyoshwa, fumbo litafumbuka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tutaonana kwa macho, huko kwetu mbinguni,",
+        "Na kwa utukufu wake, nitamwona milele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uso kwa uso hakika, palepale furaha,",
+        "Nitafurahi kabisa, nikimwona Mwokozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tutaonana kwa macho, huko kwetu mbinguni,",
+        "Na kwa utukufu wake, nitamwona milele."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,80 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Zuva Ririkudoka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zuva riri kudoka,",
+        "Pasi rinozorora,",
+        "Namata nekutenda,",
+        "Usiku hunouya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yera, Yera, Yera, Tenzi Mwari,",
+        "Denga rese nepasi, Zvese zvazara ndimwi,",
+        "Tenzi Mwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tenzi weupenyu’wo,",
+        "We zvese pasi pano,",
+        "Mutiunganidze’su,",
+        "Mumaoko’wo enyu, Muri pedyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yera, Yera, Yera, Tenzi Mwari,",
+        "Denga rese nepasi, Zvese zvazara ndimwi,",
+        "Tenzi Mwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Apo dima rasviba,",
+        "Werudo tichengete,",
+        "Moyo yedu ikwire,",
+        "Pamberi penyenyedzi, Apo muri"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yera, Yera, Yera, Tenzi Mwari,",
+        "Denga rese nepasi, Zvese zvazara ndimwi,",
+        "Tenzi Mwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kuti apo nguva’yo,",
+        "Inopera pasi’ko,",
+        "Tenzi matibvumira,",
+        "Tichapinda kumusha, wekudenga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yera, Yera, Yera, Tenzi Mwari,",
+        "Denga rese nepasi, Zvese zvazara ndimwi,",
+        "Tenzi Mwari"
+      ]
+    }
+  ],
+  "revision": 1
+}

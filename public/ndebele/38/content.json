@@ -1,0 +1,65 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Yima Edwaleni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Qinisela kuBaba ezweni, Naphakathi kwesiphithiphithi,",
+        "iDwala kuphel’ elinamandla, Ekulweni nesitha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ma sim’ eDwaleni,",
+        "Si qin’ eDwaleni",
+        "Phezulu ku ka Krestu;",
+        "Uma si nganqoba,",
+        "Si yophephela,",
+        "Esixukwini phezulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Qinisela ngokulungileyo, Ingesab’ okubi inhliziyo,",
+        "uKrestu kuphela oyosiza, Izoni zonke lapha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ma sim’ eDwaleni,",
+        "Si qin’ eDwaleni",
+        "Phezulu ku ka Krestu;",
+        "Uma si nganqoba,",
+        "Si yophephela,",
+        "Esixukwini phezulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Qinisel’ eqinisweni lonke, Noma li nzima lodlula konke",
+        "YiDwala kiphela elosiza, Kuyo yonk’ imisinga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ma sim’ eDwaleni,",
+        "Si qin’ eDwaleni",
+        "Phezulu ku ka Krestu;",
+        "Uma si nganqoba,",
+        "Si yophephela,",
+        "Esixukwini phezulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "283",
+  "number": 283,
+  "title": "Le Seigneur est pour toujours",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Le Seigneur est, pour toujours,",
+        "Mon rocher et mon bonheur,",
+        "Et sera Dieu à jamais",
+        "Par son grand amour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Son sang a été versé",
+        "Sur mon cœur, si sale et noir,",
+        "Et il m'a rendu si pur :",
+        "Oh ! quelle joie !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Saint-Esprit, viens sur nous tous,",
+        "Pour nous préparer au ciel",
+        "Où nous verrons la Lumière.",
+        "Seigneur, viens bientôt !"
+      ]
+    }
+  ],
+  "revision": 1
+}

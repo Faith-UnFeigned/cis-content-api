@@ -1,0 +1,35 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Reke Njerage Nawe Ngai(NZK 14)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Reke Njerage nawe Ngai, o ta Enoko wa tene,",
+        "ũnyite na guoko gwaku, ningĩ tũteretage nawe,",
+        "O Na ndaga kuona njĩra, Jesũ ndĩrĩceraga nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndihota gwĩtwara nyiki, tondũ wa kĩhuhũkanio,",
+        "O na marima nĩ maingĩ, Thũ nacio nĩ nyingĩ mũno,",
+        "Horeria kĩhuhũkanio, Jesũ ndĩrĩceraga nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndanyita guoko kũu gwaku, nĩngũtiga ikeno cia thĩĩ",
+        "Thiĩ na mbere rũgendo-inĩ, bendera nĩ mũtharaba,",
+        "O kinya nginye sayuni, Jesũ ndĩrĩceraga nawe."
+      ]
+    }
+  ],
+  "revision": 1
+}

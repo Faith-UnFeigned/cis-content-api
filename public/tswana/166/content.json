@@ -1,0 +1,44 @@
+{
+  "index": "166",
+  "number": 166,
+  "title": "Fika Ja Bosakhutleng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fika Ja Bosakhutleng; Ke Iphitlhe Go Wena;",
+        "A metsi le madi a Tswang tlhakoring ja Gago,",
+        "A a mphodise dibe, Mpoloka mo melatung."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga Se Tiro Ya Diatla, E Ka Kgonang Molao;",
+        "Lefa ke sa ikhutse, Keledi di thologa,",
+        "Ga go tetlanyo sebing; Boloka Wena fela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ga Go Se Ke Se Tshotseng, Ke Tla Fela Mokgorong;",
+        "Ke kopa go apes’wa, Ke kopa tshegofatso;",
+        "Ke fofela motsweding, Ntlhatswe Morena kea swa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fa Ke Sa Le Botshelong, Ke Bodulala Losung,",
+        "Fa ke ya bosaitsiweng, Ke go bona katlholong",
+        "Fika ja bosakhutleng, Ke iphitlhe go Wena,"
+      ]
+    }
+  ],
+  "revision": 1
+}

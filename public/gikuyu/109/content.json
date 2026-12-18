@@ -1,0 +1,35 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Ngwenda Witikio Murumu (NZK 79)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngwenda wĩtĩkio mũrũmu ũtangĩhooteka,",
+        "Wa gũtooria ĩngĩkiara Ndoragie thũ ciothe,",
+        "Wa gũtooria ndakĩara"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngwenda wĩtĩkio mũrũmu Na ti wa mateta,",
+        "Ndona thĩna ndona ruo Ndĩĩhokage Ngai,",
+        "Ndona thĩna na ruo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "ũũru woka ndikamake, ũthiũ ũgakenga",
+        "Njage guoya njage nganja, ũgwati ũngĩũka,",
+        "Njage guoya na nganja."
+      ]
+    }
+  ],
+  "revision": 1
+}

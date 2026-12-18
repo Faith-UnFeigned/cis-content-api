@@ -1,0 +1,52 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Vois par avance",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vois, par avance le grand jour,",
+        "Qui nous rassemblera,",
+        "Quand, dans la gloire et dans l’amour,",
+        "Tout homme adorera,",
+        "Tout homme adorera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vois, ces milliers d’adorateurs,",
+        "Fidèles ici bas;",
+        "De la Parole du Seigneur",
+        "Chacun d’eux témoigna,",
+        "Chacun d’eux témoigna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Écoute leurs hymnes éternel,",
+        "Ce bruit de grandes eaux;",
+        "Leur voix joyeuse emplit le ciel :",
+        "« Louange au Dieu très-haut",
+        "Louange au Dieu très-haut! »"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sa grâce attire tous les cœurs,",
+        "À l’éternel salut;",
+        "Nous chanterons à son honneur",
+        "Le grand nom de Jésus",
+        "Le grand nom de Jésus."
+      ]
+    }
+  ],
+  "revision": 1
+}

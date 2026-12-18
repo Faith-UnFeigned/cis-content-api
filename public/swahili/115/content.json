@@ -1,0 +1,68 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "Naendea Msalaba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naendea msalaba, ni mnyonge mpofu,",
+        "Yapitayo naacha, nipe msalaba tu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakutumaini tu, ewe Mwana wa Mungu;",
+        "Nainamia kwako, niponye sasa Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nakulilia sana, nalemewa na dhambi,",
+        "Pole Yesu asema, “Nitazifuta zote.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakutumaini tu, ewe Mwana wa Mungu;",
+        "Nainamia kwako, niponye sasa Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Natoa vyote kwako, nafasi nazo nguvu,",
+        "Roho yangu na mwili, viwe vyako milele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakutumaini tu, ewe Mwana wa Mungu;",
+        "Nainamia kwako, niponye sasa Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kwa damu yake sasa, amenivuta sana,",
+        "Upendo hubidisha, nimtafute Mwokozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakutumaini tu, ewe Mwana wa Mungu;",
+        "Nainamia kwako, niponye sasa Bwana."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,69 @@
+{
+  "index": "318",
+  "number": 318,
+  "title": "Tsiku La Sabata",
+  "title_english": "Holy Sabbath Day",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsiku la Sabatalo, Mlungu nalipatula;",
+        "Atalenga zonsezo, Mbuye napumulanso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsiku la Sabatalo, Mlungu nalidalitsa;",
+        "Kukumbutsa ife za mphamvu ya kulengayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Musafune za dziko, Ndi zokondweretsa",
+        "Kuli zopambanadi M’dziko la kumwambako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsiku la Sabatalo, Mlungu nalidalitsa;",
+        "Kukumbutsa ife za mphamvu ya kulengayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakuyamba tsikulo, Loweruka madzulo",
+        "Tisonkhane tonsefe, Kuyimbira Mbuyeyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsiku la Sabatalo, Mlungu nalidalitsa;",
+        "Kukumbutsa ife za mphamvu ya kulengayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tipemphere nsisizo, Ndi gonjetso lacelo,",
+        "Kuti athangate, ’fe Kulisunga tsikulo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsiku la Sabatalo, Mlungu nalidalitsa;",
+        "Kukumbutsa ife za mphamvu ya kulengayo."
+      ]
+    }
+  ],
+  "revision": 1
+}

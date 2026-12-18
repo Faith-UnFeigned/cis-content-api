@@ -1,0 +1,83 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Umpe Bibiliya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umpe Bibiliya kukw'ari y'inezeza,",
+        "Uyinyoboresh'iteka Mwami.",
+        "Nta kibasha kuzimy'umucyo wayo,",
+        "Ko Yesu yaje kuyitwumvisha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umpe Bibiliya kukw'ariy'inezeza,",
+        "Nyoborwe nayo mu nzira ntoya.",
+        "Amategeko yawe niyo meza,",
+        "Agaragaz'inzira y'ukuri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umpe Bibiliya mu kababaro kanjye,",
+        "Igihe mpigwa n'ibyaha byanjye.",
+        "Umpe n'amagambo Yesu yavuze,",
+        "Kukw'ariyo mez'ampumuriza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umpe Bibiliya kukw'ariy'inezeza,",
+        "Nyoborwe nayo mu nzira ntoya.",
+        "Amategeko yawe niyo meza,",
+        "Agaragaz'inzira y'ukuri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umpe Bibiliya ngw'imurikir'iteka;",
+        "Kand'indind'imitego yo hasi;",
+        "Niyo rumuri rwaka mu mwijima,",
+        "Runyerek'inzira y'amahoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umpe Bibiliya kukw'ariy'inezeza,",
+        "Nyoborwe nayo mu nzira ntoya.",
+        "Amategeko yawe niyo meza,",
+        "Agaragaz'inzira y'ukuri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Umpe Bibiliya ngw'imbwir'iby'ubugingo,",
+        "Kand'udukomerez'uwo mucyo.",
+        "Ngo tumeny'inzir'igana mw'ijuru,",
+        "Unyerek'ubwiza bwawe Data."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umpe Bibiliya kukw'ariy'inezeza,",
+        "Nyoborwe nayo mu nzira ntoya.",
+        "Amategeko yawe niyo meza,",
+        "Agaragaz'inzira y'ukuri."
+      ]
+    }
+  ]
+}

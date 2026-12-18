@@ -1,0 +1,49 @@
+{
+  "index": "276",
+  "number": 276,
+  "title": "M’khola Mwa Ng’ombe",
+  "title_english": "Jesus, My Saviour, To Bethelehem Came",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M’kola mwa ng’ombe mu Betlemumo, anabadwa ambuyangawo",
+        "Etu, ndidziwa, natsikirako, Kufuna inetu",
+        "Afuna inetu, afuna inetu.",
+        "Etu, ndizizwa, natsikirako, Afuna inetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Popacikidwa pa Kalvarepo, Yesu anandiombolerako,",
+        "Inde, ndidziwa, nakondaneko, Nafera inetu.",
+        "Nafera inetu, Nafera inetu.",
+        "Inde ndizizwa nakondaneko, Nafera inetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbusa wokoma ndi Mbuyangayo, Nandiitana posocerapo,",
+        "Konse koipa nalondaneko, Kubweza inetu",
+        "Abweza inetu, abweza inetu",
+        "Konse koipa nalondaneko, Abwenza inetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uko kumwamba, Mbuyangayo, Nandikonzera mokhaliramo,",
+        "Tsiku linalo adzabweranso, Kutenga inetu",
+        "Atenga inetu, atenga inetu.",
+        "Tsiku linalo adzabweranso, Kutenga inetu."
+      ]
+    }
+  ],
+  "revision": 1
+}

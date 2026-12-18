@@ -1,0 +1,53 @@
+{
+  "index": "163",
+  "number": 163,
+  "title": "Lu Ka Y'o Pumula Kwa Mezi A Bupilo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lu ta y'o pumula kwa mezi, siliba sa tota;",
+        "Jesu u lu litezi kwa ten', ku lu amuhela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta y'o pumula kwa mezi, ki kwa mezi a bupilo;",
+        "Lu ta y'o ina kwa mezi, kwa siliba sa tota."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha lu katezi ku zamaya, bunde ku pumula;",
+        "Ko ku buba mezi a mande, kwa liliba ze nde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta y'o pumula kwa mezi, ki kwa mezi a bupilo;",
+        "Lu ta y'o ina kwa mezi, kwa siliba sa tota."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ta ku Jesu, mezi a pila, u ta ku fa maata;",
+        "U tahe u t'o nwa puluso, mi ha u sa nyolwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta y'o pumula kwa mezi, ki kwa mezi a bupilo;",
+        "Lu ta y'o ina kwa mezi, kwa siliba sa tota."
+      ]
+    }
+  ],
+  "revision": 1
+}

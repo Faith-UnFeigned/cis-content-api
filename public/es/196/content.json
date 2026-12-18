@@ -1,0 +1,38 @@
+{
+  "index": "196",
+  "number": 196,
+  "title": "Santo Espíritu de Dios",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Santo Espíritu de Dios",
+        "brilla en mi corazón;",
+        "vuelve en día la oscuridad",
+        "de mi noche de aflicción."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Poderoso Espíritu,",
+        "limpia este corazón,",
+        "porque sobre mi alma el mal",
+        "ejerció cruel opresión."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh, divino Espíritu,",
+        "mora en mi corazón.",
+        "Quita todo ídolo,",
+        "reina en plena posesión."
+      ]
+    }
+  ],
+  "revision": 1
+}

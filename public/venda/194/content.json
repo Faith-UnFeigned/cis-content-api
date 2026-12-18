@@ -1,0 +1,72 @@
+{
+  "index": "194",
+  "number": 194,
+  "title": "Lufuno Hayani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hothe ho nakiswa nga pfano hayani,",
+        "Mibvumo yothe ndi ya pfano hayani,",
+        "Mulalo na u dzika zwo dala hothe-hothe,",
+        "Mudifho hayani a u fheli nandi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lufuno hayani; Mudifho wa hayani u nga si fhele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ho takalwa tshothe, nga pfano hayani,",
+        "A hu na tsinyuwo, hayani nga pfano,",
+        "Ndila yo tamiwa, hothe-hothe ho nakiswa,",
+        "Zwothe zwa takadza nga pfano hayani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lufuno hayani; Mudifho wa hayani u nga si fhele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tadulu vho takala, nga yone pfano,",
+        "Shango lo dala vhudi, pfano hayani,",
+        "Zwisikwa zwi tou khana, litadulu la renda,",
+        "Murena o takala, pfano hayani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lufuno hayani; Mudifho wa hayani u nga si fhele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu nnyite wau nga pfano hayani,",
+        "Ndi di-nekedza tshothe, pfano hayani,",
+        "Ndi do tinya khombo, vhuvhi a vhu tsha do nndina;",
+        "Ndo fhatutshedzwa nga lufuno hayani"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lufuno hayani; Mudifho wa hayani u nga si fhele."
+      ]
+    }
+  ],
+  "revision": 1
+}

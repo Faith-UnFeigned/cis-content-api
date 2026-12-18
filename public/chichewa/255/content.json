@@ -1,0 +1,40 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Ndikusowani Yesu",
+  "title_english": "I Need Thee Precious Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikusowani Yesu, Ndiri waumphawi;",
+        "Mlendo wopanda malo, Za dziko ndilibe.",
+        "A Yesu Mudnikonde, Mundicingamire,",
+        "Ndikunditsogolera, Mphamvu yanga ndinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndisowa Mtima wanu, Kudziwa nkhawazo,",
+        "Ndi mayesero anga, Ndi zacisonizo.",
+        "Nsowa Mzimu Woyera, Womandiphunzitsa,",
+        "Kundiuzane Yesu, Ndi Mwana wa nkhosa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndikusowani Yesu, Ndionane nanu,",
+        "Mu uta-wa-lezamo, Pa cimpando canu.",
+        "Ndi ogulidwa m’mazi, Ndikakondwerere",
+        "Nyimbo zosadukiza, Ndikumpenyetsetsa.",
+        "Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

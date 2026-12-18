@@ -1,0 +1,56 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Mapya Ni Mapenzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mapya ni mapenzi hayo,, asubuhi tuonayo,",
+        "Saa za giza hulindwa, kwa uzima kuamka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kila siku mapya pia, rehema wema na afya,",
+        "Wokovu na msamaha, mawazo mema furaha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tukijitahidi leo, na mwendo utupasao,",
+        "Mungu atatueleza, yatakayompendeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mambo yetu ya dunia, Bwana atayang’aria,",
+        "Matata atageuza, yawe kwetu ya baraka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yaliyo madogo haya, Bwana tukimfanyia,",
+        "Yatosha tutafaidi, huvuta kwake zaidi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ewe Bwana siku zote, tusaidie kwa yote,",
+        "Mwendo wetu wote vivyo, uwe kama tuombavyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

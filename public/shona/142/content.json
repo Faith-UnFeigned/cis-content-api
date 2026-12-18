@@ -1,0 +1,37 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Kunakayi!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zuva rakanakisa Rakapinda ese",
+        "Totorasa pfungwa dzenyika",
+        "Tofunga naMwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mazwi erudo akanaka",
+        "Kubva kuna Iye",
+        "Ku’nza masodzi enhamo",
+        "Ot’svitsa kudenga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuti tidzinge zvitema",
+        "Tayedza tatadza",
+        "Iye anoona mwoyo",
+        "Anotibatsira"
+      ]
+    }
+  ],
+  "revision": 1
+}

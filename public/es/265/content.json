@@ -1,0 +1,65 @@
+{
+  "index": "265",
+  "number": 265,
+  "title": "La senda ancha dejaré",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "La senda ancha dejaré,",
+        "yo quiero por la angosta andar,",
+        "y muchos no sabrán por qué,",
+        "mas voy a mi celeste hogar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "No puede el mundo ser mi hogar,",
+        "no puede el mundo ser mi hogar;",
+        "en gloria tengo mi mansión,",
+        "no puede el mundo ser mi hogar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Algunos quieren verme ir",
+        "por el sendero del pecar;",
+        "oír no puedo su llamar,",
+        "pues voy a mi celeste hogar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "No puede el mundo ser mi hogar,",
+        "no puede el mundo ser mi hogar;",
+        "en gloria tengo mi mansión,",
+        "no puede el mundo ser mi hogar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "¿Por qué no quieres tú buscar,",
+        "siguiendo en pos del Salvador,",
+        "la hermosa tierra más allá?",
+        "¡Oh! ven conmigo, pecador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "No puede el mundo ser mi hogar,",
+        "no puede el mundo ser mi hogar;",
+        "en gloria tengo mi mansión,",
+        "no puede el mundo ser mi hogar."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,41 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Fumu Mundirongozge",
+  "title_english": "Lead Me, Saviour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu mundirongozge m'ndirongozge munthowa,",
+        "Mwa Imwe ndina mtende ndiwe m'chitemwa chinu.",
+        "M'ndirongozge kuti ndingapuluka (Fumu),",
+        "Muwukhaliro wane (wane)",
+        "mundirongozge Fumu ('mwe Fumu)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imwe ndi mphanji yane m'masuzgo gha umoyo,",
+        "Para muli pafupi ntha tindopenge kanthu.",
+        "M'ndirongozge kuti ndingapuluka (Fumu)",
+        "Muwukhaliro wane (wane)",
+        "mundirongozge Fumu ('mwe Fumu)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mundirongozge mpaka suzgo lose limale,",
+        "Nkhafikeko kuchanya mwampuputa masozi.",
+        "M'ndirongozge kuti ndingapuluka (Fumu),",
+        "Muwukhaliro wane (wane)",
+        "mundirongozge Fumu (mwe Fumu)."
+      ]
+    }
+  ]
+}

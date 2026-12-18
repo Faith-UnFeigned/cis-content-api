@@ -1,0 +1,38 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Ke Talima Uena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke talimme Uena, Konyana ’Golgotha;",
+        "’Moloki, Utloa kea rapela,",
+        "U ntlose melatong; Ho tloha kajeno,",
+        "Ke be oa Hao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eka mohau oa hao, O ka ’matlafatsa;",
+        "Ke U rate, Joalokaha ’nchoetse,",
+        "A lerato la ka, Le se ke la fetoha,",
+        "Le phele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tseleng ea lefifi, Le bofumanehing;",
+        "U ntsamaise, U tlose lefifi;",
+        "Hlakola meokho, U se nteselle,",
+        "Ka u tlohela."
+      ]
+    }
+  ],
+  "revision": 1
+}

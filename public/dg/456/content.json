@@ -1,0 +1,50 @@
+{
+  "index": "456",
+  "number": 456,
+  "title": "Jésus, mon espérance",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jésus, mon espérance,",
+        "Jésus, mon seul trésor,",
+        "Je mets ma confiance",
+        "En toi jusqu'à la mort.",
+        "De toi me vient la vie,",
+        "De toi descend la paix,",
+        "En toi, joie infinie,",
+        "Je vis et pour jamais."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rends-moi toujours fidèle,",
+        "Aimant tes saintes lois,",
+        "Jésus, divin modèle,",
+        "Inspire et conduis-moi.",
+        "Jamais tu ne commandes",
+        "Ce qui serait trop lourd.",
+        "Toujours, quand tu demandes,",
+        "Ta main donne en retour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Je veux, dans ta lumière,",
+        "Marcher le cœur joyeux,",
+        "Montant de la poussière",
+        "Vers toi, dans les hauts cieux.",
+        "C'est là qu'est ma patrie,",
+        "Pays de mes souhaits.",
+        "C'est là ma bourgeoisie,",
+        "Jésus, dans ton palais."
+      ]
+    }
+  ],
+  "revision": 1
+}

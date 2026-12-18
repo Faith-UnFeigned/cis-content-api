@@ -1,0 +1,32 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Vuka Khuthala Moya Wam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Izwi lika Nkulunkulu, Elikubizayo",
+        "Li nomvuzo wakoMkhulu, Ku y’okhutheleyo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Efwini lawofakazi, Konke kus’ obala",
+        "Khohlwa indlele eyize, U qonde phezulu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "uMsindisi, nguMqalisi, Walo loluhambo",
+        "Sobheka ezinyaweni, Owethu umvuzo"
+      ]
+    }
+  ],
+  "revision": 1
+}

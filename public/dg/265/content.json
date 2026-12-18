@@ -1,0 +1,38 @@
+{
+  "index": "265",
+  "number": 265,
+  "title": "Du ciel, l'échelle de Jacob",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Du ciel, l'échelle de Jacob",
+        "Nous ouvre la voie du salut.",
+        "Du ciel, Dieu tend son bras puissant,",
+        "Montrant le chemin."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "« En vérité je vous le dis,",
+        "Vous verrez le ciel grand ouvert,",
+        "Les anges descendre et monter",
+        "Sur le Fils de Dieu. »"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jésus, tu es chemin de vie,",
+        "Jésus, tu nous ouvres les cieux.",
+        "Jésus, tu es notre salut.",
+        "Ô Jésus, je viens !"
+      ]
+    }
+  ],
+  "revision": 1
+}

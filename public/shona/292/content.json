@@ -1,0 +1,65 @@
+{
+  "index": "292",
+  "number": 292,
+  "title": "Mawoko Maviri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndichazo musevenzera Jesu",
+        "Ndomutenda nemuromo",
+        "Nzeve dzangu dzichazomunzwa",
+        "Ndomuimbira neinzwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenzi tinouya,",
+        "Tinouya tiri vana",
+        "Tenzi tinouya,",
+        "Tidzidze nemi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndichazofamba munzira yake",
+        "Inoenda kudenga’yo",
+        "Maziso kufunda Bhaibheri",
+        "Nerudo rwake Kristu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenzi tinouya,",
+        "Tinouya tiri vana",
+        "Tenzi tinouya,",
+        "Tidzidze nemi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndine mwoyo wekumupa Jesu",
+        "Mweya umwe aponese",
+        "Upenyu humwe murusando",
+        "Zvese zvangu ngezvakewo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenzi tinouya,",
+        "Tinouya tiri vana",
+        "Tenzi tinouya,",
+        "Tidzidze nemi"
+      ]
+    }
+  ],
+  "revision": 1
+}

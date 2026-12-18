@@ -1,0 +1,65 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Un bel enfant s’est endormi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Un bel enfant s’est endormi",
+        "Dans les bras de Marie,",
+        "Des anges puissants près de lui,",
+        "De simples bergers veillent."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "C’est bien lui, le Christ, le Roi",
+        "Chanté par tous les anges saints.",
+        "En lui, placez votre foi,",
+        "À vos douleurs, il met fin."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pourquoi ce manque de confort,",
+        "Autour de lui ces bêtes?",
+        "Croyez que, malgré ce décor,",
+        "C’est un grand jour de fête."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "C’est bien lui, le Christ, le Roi",
+        "Chanté par tous les anges saints.",
+        "En lui, placez votre foi,",
+        "À vos douleurs, il met fin."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Portez-lui myrrhe, encens et or,",
+        "Car ces biens lui reviennent.",
+        "Ce Roi partage notre sort,",
+        "Il enlève nos peines."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "C’est bien lui, le Christ, le Roi",
+        "Chanté par tous les anges saints.",
+        "En lui, placez votre foi,",
+        "À vos douleurs, il met fin."
+      ]
+    }
+  ],
+  "revision": 1
+}

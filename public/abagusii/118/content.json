@@ -1,0 +1,48 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Emeremo Yaerire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Emeremo yaerire,",
+        "Esabato yachakire;",
+        "Esasoki' enkoro yane,",
+        "Rirende n'amasikani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Motogie obaeire,",
+        "Abarosu 'gotimoka",
+        "'Mioyo yabo etimoka;",
+        "kobua amatuk' ande."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Omoiranerie mbuya,",
+        "Buna rimisu rigiya",
+        "Tonyore omotimoko,",
+        "onde tari orayomanye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Mogoko bw' enkoro ime,",
+        "Nokogach' ogotimoka;",
+        "Ogacheire ekanisa,",
+        "Omoerio bw'emechando."
+      ]
+    }
+  ],
+  "revision": 2
+}

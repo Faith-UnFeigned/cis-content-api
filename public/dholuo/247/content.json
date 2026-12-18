@@ -1,0 +1,65 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Keyo Mar Pinyni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Keyo mar pinyni to koro chiegini;",
+        "Ruoth dwaro jokeyo ni mondo gibi,",
+        "Kendo gika chambe e puothe duto,",
+        "Mond` okan e deche ka Ruodhwa biro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndalono.... chiegni, Kauru...... chambe",
+        "(Un jokeyo ret uru, ret uru, Kauru cham mar Ruodhwa, mar Ruodhwa;)",
+        "Ndalono.....chiegni, Ruoth biro",
+        "(Un jokeyo returu, returu, Ruoth chiegni biro.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndalono mochwere, ma pi wang` onge,",
+        "Okayo machiegni, ochiegni koro;",
+        "To yamo mar richo dwaro keyo cham,",
+        "Returu ukawe, pod kinde nitie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndalono.... chiegni, Kauru...... chambe",
+        "(Un jokeyo ret uru, ret uru, Kauru cham mar Ruodhwa, mar Ruodhwa;)",
+        "Ndalono.....chiegni, Ruoth biro",
+        "(Un jokeyo returu, returu, Ruoth chiegni biro.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwatiyo gi hera to en tich mamit;",
+        "Konyruok anwa malo, konyruok mosiko;",
+        "Ruodh hera moluongwa, wadhi wamak tich;",
+        "Cham ritowa koro to keyono duong`."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndalono.... chiegni, Kauru...... chambe",
+        "(Un jokeyo ret uru, ret uru, Kauru cham mar Ruodhwa, mar Ruodhwa;)",
+        "Ndalono.....chiegni, Ruoth biro",
+        "(Un jokeyo returu, returu, Ruoth chiegni biro.)"
+      ]
+    }
+  ],
+  "revision": 2
+}

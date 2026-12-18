@@ -1,0 +1,48 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Kabe Nainche",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kabe nainche mbwango bokoira,",
+        "Mosunte oichoire kabe nainche;",
+        "Abande basinyirwe kondemia,",
+        "Mokonyi bw'aboro, Kabe nainche."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bogima bwane bwaeta bwango,",
+        "'Mogoko bw'ense nig'ogoeta,",
+        "Ebinto bionsi biaonchokire,",
+        "'Yotagoonchoka, menya nainche."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ninkoganetie ekero gionsi,",
+        "Buya bwao mbobu' omobisa;",
+        "Ng'o bun' ay' oranyare kondaa,",
+        "S' obuya n'obobe, menya nainche."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Amo naye tindi n'okoiroka,",
+        "Marwair' obororo bionsi mbosa",
+        "Nonya nogokwa tikori kende,",
+        "Nabuire onye kore nainche."
+      ]
+    }
+  ],
+  "revision": 2
+}

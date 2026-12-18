@@ -1,0 +1,53 @@
+{
+  "index": "116",
+  "number": 116,
+  "title": "Bwana Ninataka Hili",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bwana ninataka hili, kwa kuwa nimechafuka,",
+        "Kwa moto au kwa maji, unisafishe kabisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unisafishe Mwokozi, ndani na nje kwa moto,",
+        "Utakavyo ili dhambi, ife kwangu ife kwangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kupewa hekima yote, itakuwa tunu kubwa,",
+        "Lakini moyo safi ni, bora kwangu bora kwangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unisafishe Mwokozi, ndani na nje kwa moto,",
+        "Utakavyo ili dhambi, ife kwangu ife kwangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mpaka moyo ni safi, siwezi kuyafahamu,",
+        "Mambo mazuri ya mbingu, mambo mazuri ya mbingu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unisafishe Mwokozi, ndani na nje kwa moto,",
+        "Utakavyo ili dhambi, ife kwangu ife kwangu."
+      ]
+    }
+  ],
+  "revision": 1
+}

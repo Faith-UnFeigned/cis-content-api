@@ -1,0 +1,77 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Ndikonda Kuuzabe",
+  "title_english": "I Love To Tell The Story",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikonda kuuzabe, nthano ya Yesu, ndi",
+        "Zosaoneka zomwe, za m’mwamba zakezi;",
+        "Ndikonda kuuzabe, za cikondi chake,",
+        "Kubukitsa mbiriyo ya Mwana wa Mlungu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikonda kuuzabe, za Yesu mwini wanga,",
+        "Za chifundo chakecho, Ndiyimbe kumwamba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndikonda kuuzabe, nthano yozizwitsa",
+        "Chifukwa ipambana, zonse zina ndamva;",
+        "Ndikonda kuuzabe, zomwe achitira",
+        "Kwa ine ndi kwa onse, a m’mvera ndi mtima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikonda kuuzabe, za Yesu mwini wanga,",
+        "Za chifundo chakecho, Ndiyimbe kumwamba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndikonda kuuzabe, nthano yokomayo",
+        "Nthawi zonse ndiyimva, ndisekereranso.",
+        "Ndifuna kuuzabe kumvetsa amene",
+        "Sanamve za Mulungu, Wopulumutsayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikonda kuuzabe, za Yesu mwini wanga,",
+        "Za chifundo chakecho, Ndiyimbe kumwamba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndikonda kuuzabe, Mpulumutsi wanga",
+        "Natsika kumwambako natifera dala",
+        "Nakweranso kwawoko nadzadzanso Iye,",
+        "Kusonkhanitsa ake, Naye kukhalabe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikonda kuuzabe, za Yesu mwini wanga,",
+        "Za chifundo chakecho, Ndiyimbe kumwamba."
+      ]
+    }
+  ],
+  "revision": 1
+}

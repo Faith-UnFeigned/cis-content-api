@@ -1,0 +1,65 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Apo Jesu Anouya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Apo Jesu anouya,",
+        "Kugashira vake;",
+        "Vanhu vake vakanaka,",
+        "Vanodikanwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Senyenyedzi kudenga,",
+        "Vese vachapenya;",
+        "Vachagara naJesu,",
+        "Wake, kumusha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vachaunganidza vana,",
+        "Veumambo hwake:",
+        "Vatereri vakanaka,",
+        "Vanodikanwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Senyenyedzi kudenga,",
+        "Vese vachapenya;",
+        "Vachagara naJesu,",
+        "Wake, kumusha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vana vese vanodisa,",
+        "Muponesi wavo",
+        "Varivake vanokosha,",
+        "Vanodikanwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Senyenyedzi kudenga,",
+        "Vese vachapenya;",
+        "Vachagara naJesu,",
+        "Wake, kumusha."
+      ]
+    }
+  ],
+  "revision": 1
+}

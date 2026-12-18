@@ -1,0 +1,65 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Rita Rinoyera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zita rakanakisisa, rinopfuura ese,",
+        "Rakapiwa naye Baba, Kumu Rubgwana Wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iro rinoyera; Zita rinoyera",
+        "(Royera!)(Royera!)",
+        "Rabva kuna Baba, Ra’ya pasi",
+        "Rauya ne ngirosi; Ra’ya pausiku",
+        "(Royera) (Royera)",
+        "Zita ra Tenzi Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rounza chikomborero, Ndoimba ndichifara,",
+        "Zita Rake ndoribvuma, Ndichazoriparidza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iro rinoyera; Zita rinoyera",
+        "(Royera!)(Royera!)",
+        "Rabva kuna Baba, Ra’ya pasi",
+        "Rauya ne ngirosi; Ra’ya pausiku",
+        "(Royera) (Royera)",
+        "Zita ra Tenzi Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyaya yerusununguro nerudo ndichaimba",
+        "Ndichazo rikudza zita rinopfuura ese."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iro rinoyera; Zita rinoyera",
+        "(Royera!)(Royera!)",
+        "Rabva kuna Baba, Ra’ya pasi",
+        "Rauya ne ngirosi; Ra’ya pausiku",
+        "(Royera) (Royera)",
+        "Zita ra Tenzi Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

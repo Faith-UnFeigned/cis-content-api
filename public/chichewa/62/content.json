@@ -1,0 +1,49 @@
+{
+  "index": "062",
+  "number": 62,
+  "title": "Ambuyanga Yesu, Ndikonda Inu",
+  "title_english": "My Jesus, I Love Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ambuyanga Yesu, Ndikonda Inu,",
+        "Ndisiya zoipa chifukwa chanu;",
+        "Ambuye wabwino ndi Mplumutsiyo;",
+        "Ndikonda tsopano koposa kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndikonda chifukwa munakonda ’ne;",
+        "Mnafera pa mtengo kuombola ’ne;",
+        "Mukhululukira zoipa zonse;",
+        "Ndikonda tsopano koposa kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndidzakukondani kosalekai,",
+        "Ndidzakutamani masiku onse.",
+        "Mpakatu ndidzafa ndidzanenabe,",
+        "Ndikonda tsopano koposa kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku malo owalo kumwamba komwe",
+        "Ndidzakuongani, Ambuye Yesu;",
+        "Ntavala korona ndizayimbabe,",
+        "Ndikonda tsopano koposa kale."
+      ]
+    }
+  ],
+  "revision": 1
+}

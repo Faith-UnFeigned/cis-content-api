@@ -1,0 +1,75 @@
+{
+  "index": "194",
+  "number": 194,
+  "title": "Lerato Ka Gae",
+  "title_english": "Love At Home",
+  "hymnal_references": "CS 580",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go botse 'felong",
+        "'ohle, Ka rato gae",
+        "Go modumo wa thabo",
+        "Ka rato gae",
+        "Khutšo e a oketšega",
+        "Lethabo le ntšhifale",
+        "Nako e feta botse",
+        "Ge rato le 'ntshe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le... rato ka gae",
+        "Nako e feta botse",
+        "'Rato le lentshe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lethabo le ntshe lapeng",
+        "Ge rato le 'ntshe",
+        "Ga go hlokege selo",
+        "Rato le lentshe",
+        "Matšoba ge a thunya",
+        "Lefase tšhemo 'e botse",
+        "Bophelo bo'a thabiša",
+        "'Rato le lentshe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le... rato ka gae",
+        "Nako e feta botse",
+        "'Rato le lentshe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "‘Godimo le a thaba",
+        "Rato le lentshe",
+        "‘Fase le tletše rato",
+        "Moo go leng thabo",
+        "Nokana di opela",
+        "Godimo le phadima",
+        "Go e a myemyelago",
+        "Rato le lentshe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le... rato ka gae",
+        "Nako e feta botse",
+        "'Rato le lentshe"
+      ]
+    }
+  ]
+}

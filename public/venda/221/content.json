@@ -1,0 +1,59 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Tshiivha Tsha Lila Ndi Humbula Galilea",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshiivha tshi (tshiivha tshi) tshi vho lila (tshi vho lila),",
+        "Ndi mbo di pfa (ndi mbo di pfa) ndo takala (ndo takala);",
+        "Nda humbula (nda humbula) Murena vho (Murena vho),",
+        "Nda humbula (nda humbula) na Galili (na Galili)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galilea Mudifhoni! He Yesu A hu funesa;",
+        "Galili li titimaho: Ida ndi pfe nyimbo dzau"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Afho hu na (afho hu na) madi manzhi (madi manzhi),",
+        "Na zwinoni (na zwinoni) zwo livhuha (zwo livhuha);",
+        "Zwsi tshi renda (zwi tshi renda) na nga duvha (na nga duvha),",
+        "Na nga thendo (na ngathendo) dza Galili (dza Galili)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galilea Mudifhoni! He Yesu A hu funesa;",
+        "Galili li titimaho: Ida ndi pfe nyimbo dzau"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi tshi vhala (ndi tshi vhala) hafhu fhala (hafhu fhala)",
+        "Nga O-tshimbi (nga O-tshimbi) laho lwanzhe (laho lwanzhe)",
+        "Ndi mbo di zwi (ndi mbo di zwi) funa tshothe (funa tshothe),",
+        "U Mu tevhe-(U Mu tevhe-) le Galili (le Galili)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galilea Mudifhoni! He Yesu A hu funesa;",
+        "Galili li titimaho: Ida ndi pfe nyimbo dzau"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "Unifundishe Baba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Unifundishe Baba, ile njia ya sala,",
+        "Uniendeshe sana, niwe kama Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Niwe kama Yesu, niwe kama Yesu,",
+        "Uniongoze baba, niwe kama Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unipe pendo baba, watu kuwaokoa,",
+        "Nyumbani na mjini, niwe kama Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Niwe kama Yesu, niwe kama Yesu,",
+        "Uniongoze baba, niwe kama Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na unifahamishe, wakati ndio mfupi,",
+        "Unibidishe Bwana, niwe kama Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Niwe kama Yesu, niwe kama Yesu,",
+        "Uniongoze baba, niwe kama Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

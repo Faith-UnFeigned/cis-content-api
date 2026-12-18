@@ -1,0 +1,66 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Wakufetsa Ndi Kulira",
+  "title_english": "Harvest Time",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wakufesa ndi kulira,",
+        "Mbeu za chikondicho,",
+        "Wosatopa, wosagona,",
+        "Yesu amdalitsa ’ye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ona! mmera wakukondwa,",
+        "Dzinthu dzonse dzachanso",
+        "Ona! m’minda mwayeratu,",
+        "Layandika khunkhalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mvula idzatsirirapo,",
+        "Dzuwa ’dzawaliranso,",
+        "Ndi zipatso zidzabala,",
+        "M’mphamvu ya Mulunguyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ona! mmera wakukondwa,",
+        "Dzinthu dzonse dzachanso",
+        "Ona! m’minda mwayeratu,",
+        "Layandika khunkhalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fesa mbeu, usatope,",
+        "Usaope konsetu,",
+        "Nkana utapeza vuto,",
+        "Udzatuta mokondwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ona! mmera wakukondwa,",
+        "Dzinthu dzonse dzachanso",
+        "Ona! m’minda mwayeratu,",
+        "Layandika khunkhalo."
+      ]
+    }
+  ],
+  "revision": 1
+}

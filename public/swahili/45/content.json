@@ -1,0 +1,59 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Mlimani Pana Mwanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mlimani pana mwanga, mwanga wa jua zuri,",
+        "Shambani na baharini, jua tukufu liko,",
+        "Mwanga ulio mkubwa, umo moyoni mwangu,",
+        "Kwa kuwa Yesu alipo, hapa pana mwangaza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwangaza ulio mzuri, mwanga umo moyoni,",
+        "Akiwapo Bwana Yesu, pana mwanga moyoni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kama mavazi kikuu, ninavua huzuni,",
+        "Nguo nzuri za furaha, umenipa za kuvaa,",
+        "Nakuandama rohoni, hata nyumba ya juu,",
+        "Iliyopambwa vizuri, katika pendo lako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwangaza ulio mzuri, mwanga umo moyoni,",
+        "Akiwapo Bwana Yesu, pana mwanga moyoni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ulinikomboa Yesu, maisha yangu mali,",
+        "Vyote ni vyako Mwokozi, daima nikusifu,",
+        "Nakuandama rohoni, hata nyumba ya juu,",
+        "Iliyopambwa vizuri, katika pendo lako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwangaza ulio mzuri, mwanga umo moyoni,",
+        "Akiwapo Bwana Yesu, pana mwanga moyoni."
+      ]
+    }
+  ],
+  "revision": 1
+}

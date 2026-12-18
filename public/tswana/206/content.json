@@ -1,0 +1,38 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "Ke Go Swetse Wena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Go Swetse Wena, Ka Tsholola Madi,",
+        "Gore O bolokwe, O rudis’we losong,",
+        "Ka go ineela botshelo, Wena O mphile eng?",
+        "Ka go ineela botshelo, Wena O mphile eng?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tlung Ya Rara Seding, Kgalalelo Ya Me,",
+        "Di saletse fifi, Batho ba timetseng;",
+        "Ke di tlogeletse wena, O ntlogeletse eng?",
+        "Ke di tlogeletse wena, O ntlogeletse eng?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka Bogela Wena, Go Gaisa Puo,",
+        "Mo kutlong botlhoko, Go go ntsha mo phupung,",
+        "Ke go belegetse tsotlhe, O mpelegetse eng?",
+        "Ke go belegetse tsotlhe, O mpelegetse eng?"
+      ]
+    }
+  ],
+  "revision": 1
+}

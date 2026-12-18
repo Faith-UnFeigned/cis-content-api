@@ -1,0 +1,77 @@
+{
+  "index": "026",
+  "number": 26,
+  "title": "Redites-moi l'histoire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Redites-moi l'histoire",
+        "De l'amour de Jésus;",
+        "Parlez-moi de la gloire",
+        "Qu'il promet aux élus.",
+        "J'ai besoin qu'on m'instruise,",
+        "Car je suis ignorant,",
+        "Qu'à Christ on me conduise",
+        "Comme un petit enfant."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Redites-moi l'histoire,",
+        "Redites-moi l'histoire,",
+        "Redites-moi l'histoire",
+        "de l'amour de Jésus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Redites-moi l'histoire",
+        "De la crèche à la croix;",
+        "Éveillez ma mémoire,",
+        "Oublieuse parfois.",
+        "Cette histoire si belle,",
+        "Dites-la simplement,",
+        "Elle est toujours nouvelle,",
+        "Répétez-la souvent."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Redites-moi l'histoire,",
+        "Redites-moi l'histoire,",
+        "Redites-moi l'histoire",
+        "de l'amour de Jésus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Redites-moi l'histoire",
+        "De mon divin Sauveur;",
+        "C'est lui, dont la victoire",
+        "Affranchit le pécheur.",
+        "Ce glorieux message,",
+        "Oh! redites-le moi,",
+        "Lorsque je perds courage,",
+        "Lorsque faiblit ma foi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Redites-moi l'histoire,",
+        "Redites-moi l'histoire,",
+        "Redites-moi l'histoire",
+        "de l'amour de Jésus."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "183",
+  "number": 183,
+  "title": "Furaha na Raha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Furaha na raha tutapata, furaha na raha tutapata,",
+        "Furaha na raha tutapata, Yesu anaporudi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu anaporudi (rudi), Yesu anaporudi (rudi),",
+        "Furaha na raha tutapata, Yesu anaporudi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tutaimba nyimbo za shangwe kuu,",
+        "Tutaimba nyimbo za shangwe kuu,",
+        "Tutaimba nyimbo za shangwe kuu ,Yesu anaporudi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu anaporudi (rudi), Yesu anaporudi (rudi),",
+        "Furaha na raha tutapata, Yesu anaporudi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hapana machozi arudipo, hapana machozi arudipo,",
+        "Hapana machozi arudipo, kwa wateule wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu anaporudi (rudi), Yesu anaporudi (rudi),",
+        "Furaha na raha tutapata, Yesu anaporudi."
+      ]
+    }
+  ],
+  "revision": 1
+}

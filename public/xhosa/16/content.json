@@ -1,0 +1,53 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Lumkani Zinyawana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndizihlambil’ izindla, Hi nje! Zaba mhlophe",
+        "Ndizibolek’ uYesu, Ukumsebenzela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zinyawo lumkani, Hambani kuhle.",
+        "Nyamekan’ nindise Khona ku-Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zindlebe phulaphula Ngayo yonk’ imihla;",
+        "Siqondeni isisa Kuzo zonk’ izenzo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zinyawo lumkani, Hambani kuhle.",
+        "Nyamekan’ nindise Khona ku-Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Makalind’ amehlo am Wonke umsebenzi;",
+        "Kungabikho okubi, Ngenxa ka-Yesu wam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zinyawo lumkani, Hambani kuhle.",
+        "Nyamekan’ nindise Khona ku-Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

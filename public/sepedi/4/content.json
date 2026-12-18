@@ -1,0 +1,85 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "O Etla Ka Pele",
+  "title_english": "He Is Coming",
+  "hymnal_references": "AH 407 CH 669",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Monate mafoko tsebeng tša molelere",
+        "Ge a sepela kgolekgole",
+        "Setšego le kgauswi a boe Mophološi",
+        "Ka pele mmušo o tle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O etla, O etla ka pejana",
+        "O etla 'faseng lekhwi gape",
+        "Balelere bona ba",
+        "Ikhumanele 'gae la M'phološi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bohle ba kilego ba bolokiwa",
+        "Ba tsoge gape pheletsong",
+        "E le ba lewatleng leo le tebileng",
+        "Bophelo ba tlo bofiwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O etla, O etla ka pejana",
+        "O etla 'faseng lekhwi gape",
+        "Balelere bona ba",
+        "Ikhumanele 'gae la M'phološi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lefaseng le leswa re tlo kopana",
+        "Re opele koš' 'a bogoši",
+        "Go tšwa Lebowa, Borwa ba tlo kopana",
+        "Ba tumiše Kgoš 'a magoši"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O etla, O etla ka pejana",
+        "O etla 'faseng lekhwi gape",
+        "Balelere bona ba",
+        "Ikhumanele 'gae la M'phološi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Haleluya Amen ! Haleluya gape:",
+        "Ka tshepagalo re tlo bantshe",
+        "Letang, ka tshepo, go fihlela nako",
+        "Mphapahlogo re tlo o rwala"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O etla, O etla ka pejana",
+        "O etla 'faseng lekhwi gape",
+        "Balelere bona ba",
+        "Ikhumanele 'gae la M'phološi"
+      ]
+    }
+  ]
+}

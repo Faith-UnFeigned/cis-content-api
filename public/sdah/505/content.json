@@ -1,0 +1,68 @@
+{
+  "index": "505",
+  "number": 505,
+  "title": "I Need the Prayers",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I need the prayers of those I love,",
+        "While trav’ling o’er life’s rugged way,",
+        "That I may true and faithful be,",
+        "and live for Jesus every day."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "I want my friends to pray for me,",
+        "To bear my tempted soul above,",
+        "And intercede with God for me;",
+        "I need the prayers of those I love."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I need the prayers of those I love,",
+        "To help me in each trying hour,",
+        "To bear my tempted soul to Him,",
+        "That He may keep me by His pow’r."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "I want my friends to pray for me,",
+        "To bear my tempted soul above,",
+        "And intercede with God for me;",
+        "I need the prayers of those I love."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I want my friends to pray for me,",
+        "To hold me up on wings of faith,",
+        "That I may walk the narrow way,",
+        "Kept by our Father’s glorious grace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "I want my friends to pray for me,",
+        "To bear my tempted soul above,",
+        "And intercede with God for me;",
+        "I need the prayers of those I love."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "259",
+  "number": 259,
+  "title": "Re Tla Kopana Ka Mose",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re tla kopana ka mose, Moo ho seng lifefo na?",
+        "Khalalelong e sa feleng. Moo ho seng mahlomola?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na re tla kopana. Re tla kopana ka mose?",
+        "Na re tla kopana teng, Moo ho senang lifefo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re tla kopana libohong, Re fetile lifefong.",
+        "Re tiise boits’oareletso, Libohong la holimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na re tla kopana. Re tla kopana ka mose?",
+        "Na re tla kopana teng, Moo ho senang lifefo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re tla kopana motseng, meahong e phatsimang.",
+        "Marakong a jasepere, A ahetsoeng le rona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na re tla kopana. Re tla kopana ka mose?",
+        "Na re tla kopana teng, Moo ho senang lifefo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Re kopane le ’Moloki, Ha a tla nka ba Hae,",
+        "Na re tla tseba mohau? Re lule troneng ea Hae?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na re tla kopana. Re tla kopana ka mose?",
+        "Na re tla kopana teng, Moo ho senang lifefo?"
+      ]
+    }
+  ],
+  "revision": 1
+}

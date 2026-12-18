@@ -1,0 +1,53 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Musindi O Munde Wa Edeni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwa Edeni yo munde-nde, ki pumulo yende;",
+        "Lipilu ze tomihile, li ikutwa hande."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa Edeni yo munde-nde, munzi wa ba sepehi,",
+        "Han'ata ha ni lyangana, ni lola pumulo ye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fa pilu ya mulili yo, ku benya lizazi;",
+        "Mi mang'eloi a opela, a nza li kwahule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa Edeni yo munde-nde, munzi wa ba sepehi,",
+        "Han'ata ha ni lyangana, ni lola pumulo ye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwa munzi wa Mupulusi, ni ba ba kenile;",
+        "Ku binwa lipina ze nca, mwa naha ya kanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa Edeni yo munde-nde, munzi wa ba sepehi,",
+        "Han'ata ha ni lyangana, ni lola pumulo ye."
+      ]
+    }
+  ],
+  "revision": 1
+}

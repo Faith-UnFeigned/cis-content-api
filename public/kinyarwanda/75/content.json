@@ -1,0 +1,64 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Ni Ijwi Ry'Umwungeri Numva",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "N'ijwi ry'Umwungeri numva,",
+        "Ritabariza mw ishyamba;",
+        "Kw intama ze zazimiye;",
+        "Mu bushyo niho zavuye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimuze, nimuze,",
+        "Tuzikurikire mw ishyamba!",
+        "Nimuze, nimuze,",
+        "Tuzigarurire Yesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dutabar'uwo Mwungeri,",
+        "Dushakan'izo nzimizi!",
+        "Tuzigarure mu bushyo,",
+        "Niho zikirir'imbeho!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimuze, nimuze,",
+        "Tuzikurikire mw ishyamba!",
+        "Nimuze, nimuze,",
+        "Tuzigarurire Yesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ziratakira mw'ishyamba,",
+        "Zigeze habi mu manga.",
+        "Umwam'arababwir'ati:",
+        "Munshakir'intama zanjye!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimuze, nimuze,",
+        "Tuzikurikire mw ishyamba!",
+        "Nimuze, nimuze,",
+        "Tuzigarurire Yesu!"
+      ]
+    }
+  ]
+}

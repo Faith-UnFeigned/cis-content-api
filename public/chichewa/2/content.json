@@ -1,0 +1,69 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Indetu Pakhomo",
+  "title_english": "The Coming King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfumu yathu ili kudza, Yomwe inafera ife;",
+        "Koma olungama okha, Adzapita nawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Indetu pakhomo Ali pafupitu pakhomo,",
+        "Ali kudza (inde) ali kudza (Mbuye) Inde ali pakhomo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zizindikiro zakezo, Zili kukwanitsidwatu,",
+        "Posachedwa tidzamona, Akudza m’mitambo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Indetu pakhomo Ali pafupitu pakhomo,",
+        "Ali kudza (inde) ali kudza (Mbuye) Inde ali pakhomo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musayang’ane pa dziko, Kupeza mtendere wathu,",
+        "Mpaka Yesu adzabwera Kudzachotsa imfa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Indetu pakhomo Ali pafupitu pakhomo,",
+        "Ali kudza (inde) ali kudza (Mbuye) Inde ali pakhomo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pompo m’dziko latsopano Tidzakhalamo kosatha,",
+        "Imfa sidzakhala uko, Ku nthawi zosatha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Indetu pakhomo Ali pafupitu pakhomo,",
+        "Ali kudza (inde) ali kudza (Mbuye) Inde ali pakhomo."
+      ]
+    }
+  ],
+  "revision": 1
+}

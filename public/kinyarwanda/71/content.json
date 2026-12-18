@@ -1,0 +1,75 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Sinita Ku Butunzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sinita ku butunzi,",
+        "Feza na zahabu.",
+        "Ndashak'ibyo mw'ijuru;",
+        "Nzajyane n'abera.",
+        "Yesu Mukiza mbwira:",
+        "Igitabo cyawe,",
+        "Cyera cy'ubwami bwawe,",
+        "Mbese nanditswemo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbese nanditswemo,",
+        "Ku mpapuro zera?",
+        "Mu gitabo cy'ubwami,",
+        "Mbese nanditswemo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ibyaha byanjye Mwami,",
+        "Birut'umusenyi.",
+        "Ngwino Mwam'ubinkirish'amaraso yawe!",
+        "Wadusezeraniye,",
+        "Yukw ibyaha byacu,",
+        "Nibisa n'umuhemba,",
+        "Ng'uzabyeza rwose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbese nanditswemo,",
+        "Ku mpapuro zera?",
+        "Mu gitabo cy'ubwami,",
+        "Mbese nanditswemo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu mudugudu mwiza,",
+        "N'amazu yera de,",
+        "N'abera bawurimo,",
+        "Barimban'ibyera,",
+        "Nta bibi biwegera,",
+        "Byakwanduz'ibyiza,",
+        "Niho hab'amahoro,",
+        "Mbese nanditswemo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbese nanditswemo,",
+        "Ku mpapuro zera?",
+        "Mu gitabo cy'ubwami,",
+        "Mbese nanditswemo?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Haufi Le Sefapano.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Haufi le sefapano selibeng se setle,",
+        "Metsi a ho phekola a hlahang ho Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pela sefapano ke ntse ke rorisa,",
+        "Ke teng moo moea oa ka o tla ’no phomole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Haufi le sefapano mosa o ’no nthole,",
+        "Ke moo ke bonesetsoang lerato la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pela sefapano ke ntse ke rorisa,",
+        "Ke teng moo moea oa ka o tla ’no phomole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Haufi le ho Konyana ke batla ho lula,",
+        "Nthuse matsatsi ’ohle ke ’ne ke latele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pela sefapano ke ntse ke rorisa,",
+        "Ke teng moo moea oa ka o tla ’no phomole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke tla lebella haufi ke ts’epe kamehla,",
+        "Ke tle’ be ke eo fihla ka mose ho noka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pela sefapano ke ntse ke rorisa,",
+        "Ke teng moo moea oa ka o tla ’no phomole"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "155",
+  "number": 155,
+  "title": "Vive em Mim",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vive, Santo Espírito,",
+        "Neste meu pobre ser!",
+        "Faz no meu coração a luz",
+        "Do Céu resplandecer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vive em mim, vive em mim,",
+        "Santo e bom Consolador.",
+        "Limpa do mal meu coração,",
+        "Reine nele só o amor"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fala, Santo Espírito,",
+        "Fala-me com poder;",
+        "Pois para a redenção real",
+        "Eu quero renascer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vive em mim, vive em mim,",
+        "Santo e bom Consolador.",
+        "Limpa do mal meu coração,",
+        "Reine nele só o amor"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Santo, Santo Espírito,",
+        "Enche-me de fervor,",
+        "Para que eu ponha o meu viver",
+        "Nas mãos do Salvador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vive em mim, vive em mim,",
+        "Santo e bom Consolador.",
+        "Limpa do mal meu coração,",
+        "Reine nele só o amor"
+      ]
+    }
+  ],
+  "revision": 1
+}

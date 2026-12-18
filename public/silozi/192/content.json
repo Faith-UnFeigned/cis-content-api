@@ -1,0 +1,59 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "Mu Pepiwe Sinca",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nduna a ta ku Jesu busihu",
+        "Ku to buza za nzila ya puluso",
+        "Mulena A alaba niti A li;",
+        "U pepiwe sinca (sinca)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U pepiwe sinca (sinca), U pepiwe sinca,",
+        "Kaniti-niti na ku bulelela, U pepiwe sinca (sinca)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bana ba batu mamelen' linzwi,",
+        "Le li bulezwi ki Jesu Mulena,",
+        "Mu si ke mwa linga kuli ki mbango",
+        "'Mu pepiwe sinca (sinca)''."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U pepiwe sinca (sinca), U pepiwe sinca,",
+        "Kaniti-niti na ku bulelela, U pepiwe sinca (sinca)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mina ba ba kena mwa pumulo,",
+        "mu bine pina ni ba lukuluhi,",
+        "mu be ni bupilo bo bu sa feli,",
+        "'ha mu pepiwe sinca (sinca)'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U pepiwe sinca (sinca), U pepiwe sinca,",
+        "Kaniti-niti na ku bulelela, U pepiwe sinca (sinca)."
+      ]
+    }
+  ],
+  "revision": 1
+}

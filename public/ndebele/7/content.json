@@ -1,0 +1,53 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Nxa Efika",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nxa esefikile Yena Ukubuth’ imfuyo",
+        "Iligugu lakhe yona Ukuyifuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njengazo inkanyezi kukanya umqhele",
+        "Ngobuhle bayokhanya bakhazimule"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U yakusibutha sonke Si ngamagug’ Akhe",
+        "Si yokhanya si bemhlophe, Si thandeke le!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njengazo inkanyezi kukanya umqhele",
+        "Ngobuhle bayokhanya bakhazimule"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abantwana abancane, Ba thanda uMhlengi",
+        "Ba ligugu kuJehova; Owab’ uMenzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njengazo inkanyezi kukanya umqhele",
+        "Ngobuhle bayokhanya bakhazimule"
+      ]
+    }
+  ],
+  "revision": 1
+}

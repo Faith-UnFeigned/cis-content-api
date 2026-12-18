@@ -1,0 +1,50 @@
+{
+  "index": "267",
+  "number": 267,
+  "title": "Ndate, Lu Ta Ku Wena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndate, lwa ta luli, ba tuso ya luna, ube sisabelo, lwa lapela;",
+        "Fasi ki le linsu, ha ku sina Wena, U be musilisi, Ndat'a luna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndate, lwa ta luli, si lu siyi, lu ta lu fokola, u lu utwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pulusa kwa lila, ni mwa mafenyeho, U lu katuluse, mwa manyando;",
+        "Luna lwa ngangama, U lu fe bundume, lu ku kupa tuso, ni maat'a Hao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndate, lwa ta luli, si lu siyi, lu ta lu fokola, u lu utwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu fe musa wa Hao, lu be bana ba Hao, mahutu a luna, a lukiswe;",
+        "U lu zamaise, ku fitela lu shwa, lu yo 'na ni Wena, fa likamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndate, lwa ta luli, si lu siyi, lu ta lu fokola, u lu utwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

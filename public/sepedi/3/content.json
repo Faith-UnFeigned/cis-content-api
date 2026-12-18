@@ -1,0 +1,85 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Fahlogo Di Tlo Lebana",
+  "title_english": "Face To Face",
+  "hymnal_references": "AH 319 CH 545",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fahlego di tlo lebana",
+        "Le Kreste Mophološi",
+        "Ke tlo thaba ge ke bona",
+        "Jeso ke Mophološi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fahlego di tlo lebana",
+        "Ka mošola go maru",
+        "Fahlego di tlo lebana",
+        "Le Jeso kua pheletšong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka leswiswana ke'a mmona",
+        "Go na le se ntšhirago",
+        "Ka tšatši le lekganyago",
+        "Ke mmone kgalalelong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fahlego di tlo lebana",
+        "Ka mošola go maru",
+        "Fahlego di tlo lebana",
+        "Le Jeso kua pheletšong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tlo thabela go mmona",
+        "ka nako e sa tsejweng",
+        "Tšohle di kgantshwa ntshe",
+        "go fele matshwenyego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fahlego di tlo lebana",
+        "Ka mošola go maru",
+        "Fahlego di tlo lebana",
+        "Le Jeso kua pheletšong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fahlego di tlo lebana",
+        "Le Mophološi wa ka",
+        "Ke tlo lebana le Yena",
+        "Jeso M'phološi wa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fahlego di tlo lebana",
+        "Ka mošola go maru",
+        "Fahlego di tlo lebana",
+        "Le Jeso kua pheletšong"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Combien était pénible",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Combien était pénible",
+        "Le chemin qui montait",
+        "Vers ce moment terrible",
+        "Où ses amis le lâcheraient!",
+        "Pour eux, il avançait,",
+        "Pour eux, il avançait."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Combien étaient indignes",
+        "Tous ceux qui le jugeaient!",
+        "Les coups et les épines,",
+        "Les moqueries, les quolibets,",
+        "Pour eux, il acceptait,",
+        "Pour eux, il acceptait."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Combien était atroce",
+        "Le temps qui s’écoulait!",
+        "Il eut encore la force",
+        "De prier : « Veuille pardonner ».",
+        "Pour nous, il s’est donné,",
+        "Pour tous, il s’est donné."
+      ]
+    }
+  ],
+  "revision": 1
+}

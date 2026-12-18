@@ -1,0 +1,79 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Ntabwo Ndatekereza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntabwo ndatekereza,",
+        "Kw'iwac'ari bugufi.",
+        "Uko bukeye negereza,",
+        "Gusohora mw ijuru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hafi y'iwacu, Hafi yaho;",
+        "Ubu ngeze hafi y'iwacu,",
+        "Ngiye gusohorayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku rurembo rwa Data,",
+        "Hariy'amazu menshi;",
+        "Yateguriy'abera bose,",
+        "Ngo babane na Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hafi y'iwacu, Hafi yaho;",
+        "Ubu ngeze hafi y'iwacu,",
+        "Ngiye gusohorayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ninjya kuger'iwacu,",
+        "Nzururuts'umutwaro;",
+        "Nzoroherwa n'umubabaro,",
+        "Nambar'ikamba ryiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hafi y'iwacu, Hafi yaho;",
+        "Ubu ngeze hafi y'iwacu,",
+        "Ngiye gusohorayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ningera ku nkengero,",
+        "Nzaba ngeze bugufi;",
+        "Nzaba negerey'i muhira,",
+        "Ngiye kuger'iwacu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hafi y'iwacu, Hafi yaho;",
+        "Ubu ngeze hafi y'iwacu,",
+        "Ngiye gusohorayo."
+      ]
+    }
+  ]
+}

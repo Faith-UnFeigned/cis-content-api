@@ -1,0 +1,39 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Ge Jeso A Seba",
+  "title_english": "While Jesus Whispers",
+  "hymnal_references": "AH 167 CH 564",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ge Jeso a seba, Etla, mosenyi",
+        "Ge re go rapela, Etla mosenyi",
+        "Ke nako ya go moitšeela, Etla mosenyi",
+        "Ke nako ya go motseba, Etla mosenyi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na o a imelwa? Etla mosenyi",
+        "Jeso o tho go thuša, Etla",
+        "A ka seke a go radia, Etla mosenyi",
+        "O tlo go rekolla, etla mosenyi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ekwa thapelo ya 'Gwe, Etla mosenyi",
+        "Amogela tšhegofatšo, Etla mosenyi",
+        "Ge Jeso a go sebela, Etla mosenyi",
+        "Ge ke go rapelela, Etla mosenyi"
+      ]
+    }
+  ]
+}

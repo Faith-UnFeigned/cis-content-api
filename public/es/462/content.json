@@ -1,0 +1,42 @@
+{
+  "index": "462",
+  "number": 462,
+  "title": "Dame a Cristo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "De mañana al despertar,",
+        "de mañana al despertar,",
+        "de mañana al despertar,",
+        "dame a Cristo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dame a Cristo, dame a Cristo.",
+        "Nada más quiero yo, dame a Cristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En la noche al descansar,",
+        "en la noche al descansar,",
+        "en la noche al descansar,",
+        "dame a Cristo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dame a Cristo, dame a Cristo.",
+        "Nada más quiero yo, dame a Cristo."
+      ]
+    }
+  ],
+  "revision": 1
+}

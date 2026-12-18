@@ -1,0 +1,38 @@
+{
+  "index": "544",
+  "number": 544,
+  "title": "Hoy el sábado glorioso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hoy el sábado glorioso",
+        "nos invita a descansar.",
+        "¡Qué tranquilo es el reposo,",
+        "tras el arduo trabajar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dios, que el día nos señala",
+        "con mil pruebas de su amor,",
+        "\"santo sábado\" lo llama:",
+        "es el día del Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Para el hombre fue apartado",
+        "en la misma creación;",
+        "fue por Cristo sancionado",
+        "con su ejemplo y bendición."
+      ]
+    }
+  ],
+  "revision": 1
+}

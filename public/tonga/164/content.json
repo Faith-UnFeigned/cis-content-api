@@ -1,0 +1,39 @@
+{
+  "index": "164",
+  "number": 164,
+  "title": "Amaulu A Jesu",
+  "title_english": "At The Feet Of Jesus",
+  "hymnal_references": "CS 648 AH 287 CH 618",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku kala munsi lya Jesu, Ndamvwa imajwi akwe,",
+        "Ncilawo cisetekene! Kuli &#212;me lyonse lyonse,",
+        "Ku kala munsi lya Jesu, Ndilange zya kaindi,",
+        "Luyando lwakwe lubotu, Lwatola moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kukala munsi lya Jesu, Nkotuyakulelekwa;",
+        "Oko ndi la sowa Zibi, Ndijane kulyo &#212;kezya;",
+        "Ku kala munsi lya Jesu, Ndilile ndipaile;",
+        "Ndi kujane luse lwakwe, Ndikomanisye lyonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kondileleka Muvuni, Ndikale munsi lyako;",
+        "Kondipa luyando lwako, Ndibone busyu bwako;",
+        "Ko ndipa moyo wa Jesu, &#212;Me ndibe mbuli nguwe,",
+        "Ndikabe kamboni wakwe, Ngu bululami bwangu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Andime",
+  "title_english": "Lord, I Hear",
+  "hymnal_references": "CS 174 AH 151 CH 208",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami ndamvwa luse lwako ndowa citila bamwi",
+        "Bamwi balelekwa kale Undi leleke ime."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andime andime Undi leleke ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tata &#212;we utandiindi Na kuba ndi mubisyi",
+        "Ukonzya kundeengelela A luse lutamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andime andime Undi leleke ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda li kukala  mu cibi Ku kunyansya ku bya &#212;bi",
+        "Nda kayanda nyika &#212;eyi Lino ndilekelele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andime andime Undi leleke ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O muya uta ndiindi O&#213; tujalula bofu",
+        "Ndibe kamboni wa Jesu Nda &#212;mbile izwi lyako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Andime andime Undi leleke ime."
+      ]
+    }
+  ]
+}

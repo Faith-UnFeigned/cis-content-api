@@ -1,0 +1,73 @@
+{
+  "index": "126",
+  "number": 126,
+  "title": "Mbunda Kafutulwa",
+  "title_english": "Since I Have Been Redeemed",
+  "hymnal_references": "CS 236 AH 194 CH 638",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndila lwimbo ndwe yandisya, Nkaambo ndanununwa,",
+        "Ilwa Mufutuli wangu, Nkaambo ndanununwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkaambo ndanununwa, Nkaambo ndanununwa",
+        "Ndila kulumba Mwami",
+        "Nkaambo ndanununwa, Ndila kulumbaizya Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndijisi Klistu mpa zyoonse, Nkaambo ndanununwa,",
+        "Kucita luyando lwakwe, Nkaambo ndanununwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkaambo ndanununwa, Nkaambo ndanununwa",
+        "Ndila kulumba Mwami",
+        "Nkaambo ndanununwa, Ndila kulumbaizya Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndijisi kamboni mwini, Nkaambo ndanununwa,",
+        "Ugusya kuyoowa kwangu, Nkaambo ndanununwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkaambo ndanununwa, Nkaambo ndanununwa",
+        "Ndila kulumba Mwami",
+        "Nkaambo ndanununwa, Ndila kulumbaizya Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndijisi munzi mubotu, Nkaambo ndanununwa,",
+        "Nkweya kuba kutamani, Nkaambo ndanununwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkaambo ndanununwa, Nkaambo ndanununwa",
+        "Ndila kulumba Mwami",
+        "Nkaambo ndanununwa, Ndila kulumbaizya Mwami."
+      ]
+    }
+  ]
+}

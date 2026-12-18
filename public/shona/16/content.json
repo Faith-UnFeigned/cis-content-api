@@ -1,0 +1,65 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Chengetai Tukumbo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nhasi maoko angu,",
+        "Ndasamba’wo kwazvo;",
+        "Ndaapa kuna Jesu,",
+        "Kuita basa’ro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chengetai tukumbo,",
+        "Apo twafamba;",
+        "Zviro’zvo zvaJesu,",
+        "Basi ndinoda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nzeve dzangu ndaudza,",
+        "Kuterera kunzwa;",
+        "Zvebasa’ro remutsa,",
+        "Zvondingabatsira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chengetai tukumbo,",
+        "Apo twafamba;",
+        "Zviro’zvo zvaJesu,",
+        "Basi ndinoda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maziso anangisa,",
+        "Zvemaoko angu;",
+        "Arege kunyangadza,",
+        "Pam’sana paJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chengetai tukumbo,",
+        "Apo twafamba;",
+        "Zviro’zvo zvaJesu,",
+        "Basi ndinoda."
+      ]
+    }
+  ],
+  "revision": 1
+}

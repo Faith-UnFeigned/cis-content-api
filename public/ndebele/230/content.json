@@ -1,0 +1,59 @@
+{
+  "index": "230",
+  "number": 230,
+  "title": "Ngi Y’Indlela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Njengemv’ ezul’entabeni Iduke nezinye;",
+        "Ngi ngathol’ indlela njani Ebuyel’ ekhaya?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngiy’ iNdlela, ‘Qiniso nok’Phila,",
+        "Ku ngeze muntu kuBaba phandle kwami,",
+        "Ngiy’ iNdlela, ‘Qiniso nok’Phila,",
+        "Ku ngeze muntu kuBaba phandle kwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Insizi zingididile Sengi fun’iNkosi;",
+        "Abanye bathi, Lenale! Iqiniso liphi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngiy’ iNdlela, ‘Qiniso nok’Phila,",
+        "Ku ngeze muntu kuBaba phandle kwami,",
+        "Ngiy’ iNdlela, ‘Qiniso nok’Phila,",
+        "Ku ngeze muntu kuBaba phandle kwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Krest’ ukuPhila neNdlela Ngi ngeze ngamshiya;",
+        "Wongiqondisa kuBaba Ngi hlale ekhaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngiy’ iNdlela, ‘Qiniso nok’Phila,",
+        "Ku ngeze muntu kuBaba phandle kwami,",
+        "Ngiy’ iNdlela, ‘Qiniso nok’Phila,",
+        "Ku ngeze muntu kuBaba phandle kwami."
+      ]
+    }
+  ],
+  "revision": 1
+}

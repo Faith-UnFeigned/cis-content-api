@@ -1,0 +1,50 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Nkhuweme Kusopa",
+  "title_english": "Sweet Hour Of Prayer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuromba 'mwe! Kuromba 'mwe,",
+        "Kukuruwiska vya m'charu,",
+        "Kukunditolera kwinu,",
+        "Vya ku mtima ndikuphara,",
+        "Na mu nyengo za vitima,",
+        "Mzimu wane wavwirika,",
+        "Wataskika ku urwani,",
+        "Pa kwiza kwinu m'kuromba.",
+        "Mu kuromba, mu kuromba,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhumfwatulira vya m'mtima,",
+        "Uyo ngwakugomezgeka,",
+        "Kovwira mzimu uranda,",
+        "Ndipo apa wandichema,",
+        "Kugomezga mazgu ghake,",
+        "Ndim'penge majuvyo ghane,",
+        "Na kulindizga m'kuromba.",
+        "Mu kuromba, mu kuromba,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndimo ndisangurukire,",
+        "Mpaka ndiwe m'chipumulo,",
+        "Nakudukira ku kaya,",
+        "Pa kuvura thupi ili,",
+        "Ndampokera njombe m'chanya,",
+        "Marombo sono ghamara,",
+        "Nkhuwona chisko cha Fumu."
+      ]
+    }
+  ]
+}

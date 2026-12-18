@@ -1,0 +1,65 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "A si Wazi Umzuzu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mhl’ ebuy’ uJesu, umzuzu awaziwa",
+        "Imiqondiso, i bika Yen’ u yeza",
+        "Laph’ esebuya, s’ojabula kakhulu!",
+        "A si waz’ umzuzu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza a si linde, si lunge",
+        "U yeza aleluya! Aleluya!",
+        "U za ngobukhosi buka Yise ngamafu",
+        "A si lwaz’ usuku"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba nokukhanya abafun’ usindiso",
+        "Ba neqiniso abalambulelwayo",
+        "Iz’nduleliso zi yasho u zakuza",
+        "A si waz’ umzuzu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza a si linde, si lunge",
+        "U yeza aleluya! Aleluya!",
+        "U za ngobukhosi buka Yise ngamafu",
+        "A si lwaz’ usuku"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ma si qaphele, si linde, si khuleke",
+        "Si zosebenza ize iNkos’ I fike",
+        "Si jabulele si bheke lolosuku!",
+        "A si waz’ umzuzu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza a si linde, si lunge",
+        "U yeza aleluya! Aleluya!",
+        "U za ngobukhosi buka Yise ngamafu",
+        "A si lwaz’ usuku"
+      ]
+    }
+  ],
+  "revision": 1
+}

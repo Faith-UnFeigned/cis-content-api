@@ -1,0 +1,85 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Ke Boloketšwe Jeso",
+  "title_english": "Kept Fo Jesus",
+  "hymnal_references": "CS 598",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke bolokelwe Jeso",
+        "Ka maatla' Modimo",
+        "Ke thekgwe lefaseng",
+        "Dikgatong tša Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bolokelwe Jeso",
+        "Ke wele naong tša 'Gwe",
+        "Ke be lefela la mafela",
+        "Wena e ba tšohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke bolokelwe Jeso",
+        "Ke dire thato 'a 'Gwe",
+        "Ke thabele Moreneng",
+        "Mošomong wa Morena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bolokelwe Jeso",
+        "Ke wele naong tša 'Gwe",
+        "Ke be lefela la mafela",
+        "Wena e ba tšohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke bolokelwe Jeso",
+        "Kgaoganong ya lefase",
+        "Ke ikokobetše",
+        "Ka pelo e hlwekilego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bolokelwe Jeso",
+        "Ke wele naong tša 'Gwe",
+        "Ke be lefela la mafela",
+        "Wena e ba tšohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke bolokelwe Jeso",
+        "Ke be wa Gwe gohle",
+        "Go ya ka bosafelego",
+        "Ke be wa 'Go fela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bolokelwe Jeso",
+        "Ke wele naong tša 'Gwe",
+        "Ke be lefela la mafela",
+        "Wena e ba tšohle"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Khufika Kimi Ubumnandi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kufika kim’ ubumnandi Bok’hlabelela ngiphinde,",
+        "Ngicule futhi nafuthi Ngesiph’ esihle seNkosi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukuthula, Ukuthula, Isipho esimnandi,",
+        "O, kumangalisay’ ukuthula,",
+        "Sipho sothando se Nkosi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "NgoKrestu ukuthula kwavela Ngokufa ngahlawulelwa,",
+        "Asikh’is’sekelo, Esidlula lesisipho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukuthula, Ukuthula, Isipho esimnandi,",
+        "O, kumangalisay’ ukuthula,",
+        "Sipho sothando se Nkosi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "UJesu sengiMbek’ umqhele Yagcwala eyam’inhliziyo",
+        "Zibusisa zakhe zodwa Ngazuza ukuthula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukuthula, Ukuthula, Isipho esimnandi,",
+        "O, kumangalisay’ ukuthula,",
+        "Sipho sothando se Nkosi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "KuJesu nginokuthula Nxa nginaye kuhl’ impela",
+        "Akuveli luth’olunye Ngaphandle kokuthula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukuthula, Ukuthula, Isipho esimnandi,",
+        "O, kumangalisay’ ukuthula,",
+        "Sipho sothando se Nkosi"
+      ]
+    }
+  ],
+  "revision": 1
+}

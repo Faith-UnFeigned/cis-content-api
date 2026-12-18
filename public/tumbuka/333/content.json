@@ -1,0 +1,40 @@
+{
+  "index": "333",
+  "number": 333,
+  "title": "Para Tiri Na Chitima",
+  "title_english": "We Are Sorrowful",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Para tiri na chitima masozi m'maso ghakwikha,",
+        "Kuwalilira wabali Yesu mutipulike"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mukavwala thupi lithu mukamanyaso masuzgo,",
+        "Mkalilira m'bwezi winu Yesu mutipulike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Apo nase tizamkufwa mvuchi taleka kuthuta,",
+        "Nyifwa yatizingirizga Yesu mutipulike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Namwe mkafwa pa mphinjika mukathiska ndopa zinu,",
+        "Ndipo mkagona m'malaro Yesu mutipulike."
+      ]
+    }
+  ]
+}

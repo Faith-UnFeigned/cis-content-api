@@ -1,0 +1,53 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Kgakala, Gaufi Masimo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kgakala, Gaufi Masimo A Na Le Diako;",
+        "Go phatsima gouda ya one dithabeng, mabaleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena romela barobi: Re ya Go rapela;",
+        "Ba romele go tsa’a diako, Nako e ya feta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba Romele Ka Maphakela, Le Mo Motshegaring,",
+        "Fa letsatsi le ya phirimong ba di phuthe gotlhe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena romela barobi: Re ya Go rapela;",
+        "Ba romele go tsa’a diako, Nako e ya feta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wena O Rongwang Ke Morena, O Phuthe Diako,",
+        "Legodimong maitsiboeng O tla itumela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena romela barobi: Re ya Go rapela;",
+        "Ba romele go tsa’a diako, Nako e ya feta."
+      ]
+    }
+  ],
+  "revision": 1
+}

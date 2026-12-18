@@ -1,0 +1,76 @@
+{
+  "index": "311",
+  "number": 311,
+  "title": "Mphakamisele Phezulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mphakamisele phezulu, Bakhangel’ abafayo;",
+        "Aboni badiniweyo Ubasez’ amanz’ obom;",
+        "Nakuba wakha waphantsi, Waye li-Tshawe noko;",
+        "Nemfam’ ezibhadulayo, Ngenxa yakhe zobona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphakamisen’ u-Msindisi, Yen’ ungolindelweyo,",
+        "Ikwa nguye nothethayo Esithi mus’ukona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngu-Msindis’ onexabiso, Mazibon’ izihlwele;",
+        "Mazimfune ngentliziyo, Woza naz’ ebuhlanti.",
+        "Zoza zivel’ elizweni, Zize kuye ngomngcobo,",
+        "Ziwuthwele umnqamlezo, ’Ze zizuz’ usindiso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphakamisen’ u-Msindisi, Yen’ ungolindelweyo,",
+        "Ikwa nguye nothethayo Esithi mus’ukona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mphakamisen’ enozuko, ungu-Nyana ka-Thixo;",
+        "Wobatsala ngolo thando, Nabanga khathaliyo",
+        "Makhe beve nal’ ibali Lokwehlazo ukufa,",
+        "Lombali yiphindeni qho: adunyiswe zihlwele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphakamisen’ u-Msindisi, Yen’ ungolindelweyo,",
+        "Ikwa nguye nothethayo Esithi mus’ukona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mphakamiseni nengoma, Nangomtandazo nawo,",
+        "Nguy’ u-Mkhululi wozuko, Owazithwal’ izono.",
+        "Nabancinci boguqa kuye, Bahlabel’ abakhulu;",
+        "Zothi nezithulu zive, Zidumis’ izidenge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphakamisen’ u-Msindisi, Yen’ ungolindelweyo,",
+        "Ikwa nguye nothethayo Esithi mus’ukona."
+      ]
+    }
+  ],
+  "revision": 1
+}

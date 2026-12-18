@@ -1,0 +1,53 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Mogang Moatlhodi A Re Lekanyetsang",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mogang Moatlhodi A Re Lekanyetsang Bokhutlo,",
+        "A re tla nna jaaka gouda? Kgotsa jaaka mabebe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O lekantswe ke Morena, Mme O tlhaetse;",
+        "O lekantswe ka foko ja Gwe, O tlhaetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Re Tla Utlwela Go Twe \"Motlhanka Yo Molemo",
+        "O dirile sentle,\" kgotsa \"O tlhaetse,\" Moleofi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O lekantswe ke Morena, Mme O tlhaetse;",
+        "O lekantswe ka foko ja Gwe, O tlhaetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Re Tla Akela Moya, Go Sa Le Tshegofatso,",
+        "Kgotsa re tla diega go Bo go kanelwe tshenyo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O lekantswe ke Morena, Mme O tlhaetse;",
+        "O lekantswe ka foko ja Gwe, O tlhaetse."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Nyali Yanu Iwalire",
+  "title_english": "Let The Lower Lights Be Burning",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tate wathu wa Kumwamba, ’Natipatsa nyali’Ce,",
+        "Koma atiuza ife, Tiwalitse enawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyali yanu iwalire, Kusonyeza njirayo",
+        "Kwa ocimwa ndi ofo’ka, Njira yonka m’Mwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuli mdima m’dziko lino, Ndi namondwe wa bvuto,",
+        "Obvutika alindira Nyali yotsogozayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyali yanu iwalire, Kusonyeza njirayo",
+        "Kwa ocimwa ndi ofo’ka, Njira yonka m’Mwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Konza nyali yako msanga, Pena wobvutikayo",
+        "Atayidwa mu mdima, Akapanda nyaliyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyali yanu iwalire, Kusonyeza njirayo",
+        "Kwa ocimwa ndi ofo’ka, Njira yonka m’Mwambamo."
+      ]
+    }
+  ],
+  "revision": 1
+}

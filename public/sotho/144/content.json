@@ -1,0 +1,68 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Mobung O Phahameng.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke leba tsela ’nyolohang, Ke hloa ka matsatsi ohle;",
+        "Ke tsamaea ke rapela Morena mpee holimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphahamise Morena ’ka, Mobung oo o phahamileng,",
+        "Sebakeng se fetang sena, Morena mpee holimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ke lakatse ho lula mona ho nang le khang fela;",
+        "Mohlomong ba bang ba rata, ’na ke rata leholimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphahamise Morena ’ka, Mobung oo o phahamileng,",
+        "Sebakeng se fetang sena, Morena mpee holimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke se ke rata holimo, mona Satane Oa ntlhopha;",
+        "Tumelo ea ka e utloa pina ea bahalaleli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphahamise Morena ’ka, Mobung oo o phahamileng,",
+        "Sebakeng se fetang sena, Morena mpee holimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke ntse ke hloella holimo, Ke tla be ke bone khanya;",
+        "Ke kope ke be ke thole, Morena mpee holimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphahamise Morena ’ka, Mobung oo o phahamileng,",
+        "Sebakeng se fetang sena, Morena mpee holimo."
+      ]
+    }
+  ],
+  "revision": 1
+}

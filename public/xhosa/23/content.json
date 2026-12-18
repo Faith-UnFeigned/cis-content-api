@@ -1,0 +1,68 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Ndizalise Ngoku",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndizalise O Mkhululi, Ngo-Moya Oyingcwele;",
+        "Ungumhlobo wethu, Mfeli, Yiza, ngena uhlale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moya Oyingcwele Thina sikunxanelwe;",
+        "Sizalise ke ngokwaKho, Yiza usizalise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ungandizalisa wena - Akungexelelwe ndim;",
+        "Ufuneka kakhulu kum, Ngothando ndizalise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moya Oyingcwele Thina sikunxanelwe;",
+        "Sizalise ke ngokwaKho, Yiza usizalise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndizele bubuthathaka; Ndiguqa engyaweni;",
+        "Wena unawo amandla, Ndisize ndiyatshona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moya Oyingcwele Thina sikunxanelwe;",
+        "Sizalise ke ngokwaKho, Yiza usizalise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Thuthuzela undihlambe. Ndihlambe intliziyo;",
+        "Mthuthuzeli, ndisindise, Wen’ undizalisayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moya Oyingcwele Thina sikunxanelwe;",
+        "Sizalise ke ngokwaKho, Yiza usizalise."
+      ]
+    }
+  ],
+  "revision": 1
+}

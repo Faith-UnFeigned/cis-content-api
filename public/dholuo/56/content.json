@@ -1,0 +1,96 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Ruoth, Awinjo Wach Mar Gwethni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ruoth, awinjo",
+        "wach mar gwethni",
+        "Ma iolo ni jogi;",
+        "Gweth mang`won",
+        "mahoyo chuny ji;",
+        "An bende dak ayudi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "An bende,",
+        "an bende;",
+        "Ol gwethni e chunya,",
+        "Ruoth."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kik ikadha,",
+        "yaye Nyasacha,",
+        "Richo oseloyoa;",
+        "Kik iweya,",
+        "yaye Jakonya,",
+        "To inyisa ng`wononi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "An bende,",
+        "an bende;",
+        "Ol gwethni e chunya,",
+        "Ruoth."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kik ikadha,",
+        "In Wuon ng`wono,",
+        "Chik tienda",
+        "e wang`yori;",
+        "An agombo",
+        "luwi pile,",
+        "Taya pile",
+        "e piny ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "An bende,",
+        "an bende;",
+        "Ol gwethni e chunya,",
+        "Ruoth."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kik ikadha,",
+        "yaye Jawarna,",
+        "In Wuon ngima",
+        "maradier;",
+        "Muchi mondo",
+        "dak e chunya,",
+        "Kendo puonja",
+        "wecheni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "An bende,",
+        "an bende;",
+        "Ol gwethni e chunya,",
+        "Ruoth."
+      ]
+    }
+  ],
+  "revision": 2
+}

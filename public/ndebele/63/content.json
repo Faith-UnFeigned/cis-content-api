@@ -1,0 +1,83 @@
+{
+  "index": "063",
+  "number": 63,
+  "title": "Kuphela Ligazi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi ngagezwa ng’ubani? Ng’uJesu ngegazi lAkhe.",
+        "Ngi ngahlanzeka njani? Muhlophe ngegazi lAkhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "La y’igug’ igazi! Li yagezisisa;",
+        "Kuphela igazi, Lona lodwa likaJesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi funa ukugezwa:  Egazini lika Jesu;",
+        "Ngi thol’ ukuxolelwa: Egazini lika Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "La y’igug’ igazi! Li yagezisisa;",
+        "Kuphela igazi, Lona lodwa likaJesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi ngavunywa ng’ubani?  Ng’uJesu ngegazi lAkhe;",
+        "Ngi ngaphete lutho na? Yebo ngal’ igazi lAkhe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "La y’igug’ igazi! Li yagezisisa;",
+        "Kuphela igazi, Lona lodwa likaJesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Li miph’ ithemba lami? Egazini lika Jesu;",
+        "Kuph’ ukulunga kwami? Egazini lika Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "La y’igug’ igazi! Li yagezisisa;",
+        "Kuphela igazi, Lona lodwa likaJesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ngi babaz’ ubani na? UJesu ngegazi lAkhe;",
+        "Ngodums’ ubani na? UJesu ngegazi lAkhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "La y’igug’ igazi! Li yagezisisa;",
+        "Kuphela igazi, Lona lodwa likaJesu!"
+      ]
+    }
+  ],
+  "revision": 1
+}

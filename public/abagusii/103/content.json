@@ -1,0 +1,65 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Aka Eriogi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aka eriogi! Ror' omobisa!",
+        "'Moki' ebendera ya Nyasae",
+        "Beka ebinto bi'esegi yaye,",
+        "Mwegen' Amarik' Amachenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Barwani etanan' ebendera!",
+        "S'oboremu raria ring'ana",
+        "Genda bwango Motere Hosana!",
+        "'Sagini yaito nere Kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tob' abakong'u as' omobisa,",
+        "Twensi twamanya ntobue",
+        "'Nguba, 'bendera chimekameke,",
+        "Rwaner' ekeene ntobue."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Barwani etanan' ebendera!",
+        "S'oboremu raria ring'ana",
+        "Genda bwango Motere Hosana!",
+        "'Sagini yaito nere Kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyasa' otoigwe gatogosaba,",
+        "Tokonye n'obuya, bwao",
+        "Segi ekoera tob'ababui,",
+        "Ntobek' egutwa bosio bwao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Barwani etanan' ebendera!",
+        "S'oboremu raria ring'ana",
+        "Genda bwango Motere Hosana!",
+        "'Sagini yaito nere Kristo."
+      ]
+    }
+  ],
+  "revision": 2
+}

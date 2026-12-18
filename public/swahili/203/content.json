@@ -1,0 +1,53 @@
+{
+  "index": "203",
+  "number": 203,
+  "title": "Siku Sita Fanya Kazi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siku sita fanya kazi, ya saba ni kwa Yesu.",
+        "Hapo tunapopumzika, kwani ni yake Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moja mbili tatu nne, tano sita zote kwetu,",
+        "Lakini tutakumbuka, ya saba ni kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Huonyesha ya kufanya, kwa kuwa ni ya Yesu,",
+        "Na atuonyesha njia, tutamfuata Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moja mbili tatu nne, tano sita zote kwetu,",
+        "Lakini tutakumbuka, ya saba ni kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tuombe kila Sabato, na kujifunza kwake,",
+        "Tutamtii daima, tutakaa na Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moja mbili tatu nne, tano sita zote kwetu,",
+        "Lakini tutakumbuka, ya saba ni kwa Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

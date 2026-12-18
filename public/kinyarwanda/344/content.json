@@ -1,0 +1,37 @@
+{
+  "index": "344",
+  "number": 344,
+  "title": "Nzahimbaza Imana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nzahimbaz'Imana mfite umutima unyuzwe,",
+        "Kubw'urukundo rwawe n'imbabazi wangiriye,",
+        "Mfasha mu ntege nke zanjye, Unsindire icyaha.",
+        "Murikir'umutima wanjye, Nguhimbaze Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mutima wanjye umvira, Wubahe Uwiteka,",
+        "Ungarure hafi yawe, Ne kuyoba Mukiza,",
+        "Narazimiye, Mvana mu nzira y'urupfu Mwami.",
+        "Wampaye ibyiringiro igihe wapfiraga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mfukamye imbere yawe, Ngushima Mwami wanjye,",
+        "Ndakwinginze Mwami mpa umugisha uyu munsi,",
+        "Nkeney'urukundo n'ubuntu biva kuri wowe.",
+        "Maz'imibereho yanjye ijy'iguhesh'ikuzo."
+      ]
+    }
+  ]
+}

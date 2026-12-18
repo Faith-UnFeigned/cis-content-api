@@ -1,0 +1,68 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Yesu O Rengulula Zwothe.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi pfa Yesu u ri, ’A una na Maanda;",
+        "Linda nga thabelo, ndi do u nea zwothe.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mutshidzi, ndi a livhuwa,",
+        "O rengulula zwothe, vhuvhi hanga hothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Murena ndi vhonesa, Maanda kha iwe,",
+        "A tanzwe mapele, na mbilu ya tombo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mutshidzi, ndi a livhuwa,",
+        "O rengulula zwothe, vhuvhi hanga hothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi muvhi muhulu, ndi lila tshilidzi,",
+        "Ndi do tanzwa nguvho, malofhani awe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mutshidzi, ndi a livhuwa,",
+        "O rengulula zwothe, vhuvhi hanga hothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi ima phanda hau, ndo no vha mukhethwa,",
+        "Ndo vhea Maanda anga, phanda ha Iwe-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mutshidzi, ndi a livhuwa,",
+        "O rengulula zwothe, vhuvhi hanga hothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

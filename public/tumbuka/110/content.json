@@ -1,0 +1,65 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Mba Mwawi Awo Wakuchita",
+  "title_english": "Blessed Are They That Do",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pulika mazgu gha mponoski,",
+        "mazgu ghake gha umoyo,",
+        "Mbulakupwerera kumbuka kuti,",
+        "mba mwawii awo akuchita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mba mwawi wakuchita marango,",
+        "Mwe mba mwawi 'mwe mba Iwawi",
+        "Mba mwaWi wakuchita marango,",
+        "Mwe mba mwawi wakuchita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nanga tipulike marango,",
+        "na maphangano gha Fumu,",
+        "Nupuika kwekha ntha kungathaska,",
+        "mba mwawi awo wakucha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mba mwawi wakuchita marango,",
+        "Mwe mba mwawi 'mwe mba Iwawi",
+        "Mba mwaWi wakuchita marango,",
+        "Mwe mba mwawi wakuchita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wamkunjira mu msumba wura,",
+        "wambula uheni, nyifwa,",
+        "Wamtuwiskika kwa muyirayira,",
+        "wamkurya vipasi vya moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mba mwawi wakuchita marango,",
+        "Mwe mba mwawi 'mwe mba Iwawi",
+        "Mba mwaWi wakuchita marango,",
+        "Mwe mba mwawi wakuchita."
+      ]
+    }
+  ]
+}

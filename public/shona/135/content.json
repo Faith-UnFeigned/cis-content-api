@@ -1,0 +1,76 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Ndinomuda Kwazvo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinomuda kwazvo",
+        "Tenzi kune zviro zvese",
+        "Makandipa runyararo",
+        "Rusingaparadzwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hazvisati zvataurwa, Zverudo rukuru",
+        "Hazvisati zvataurwa, Ropa racheniswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinoziva muripetyo",
+        "Kunepasi rino",
+        "Ndofunga imwi chete",
+        "Kune ipi ngoma"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hazvisati zvataurwa, Zverudo rukuru",
+        "Hazvisati zvataurwa, Ropa racheniswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imwi mandisunungura",
+        "Ngandifarisise",
+        "Ndisinaba rudo rwenyu",
+        "Ini ndinga tsamwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hazvisati zvataurwa, Zverudo rukuru",
+        "Hazvisati zvataurwa, Ropa racheniswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tenzi wangu anokosha",
+        "Ndomuitirenyi",
+        "Kuti nzira yakanaka",
+        "Ndozofamba nemwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hazvisati zvataurwa, Zverudo rukuru",
+        "Hazvisati zvataurwa, Ropa racheniswa"
+      ]
+    }
+  ],
+  "revision": 1
+}

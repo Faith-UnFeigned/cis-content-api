@@ -1,0 +1,60 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Mwe Yesu Ndefwaya Ubutuntulu",
+  "title_english": "Lord Jesus, I Long To Be Perfectly Whole",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwe, Yesu ndefwaya ubutuntulu;",
+        "Kaleni shonse mu mutima wandi;",
+        "Tobeni filubi, posa balwani;",
+        "Munsambe ine elyo ndebatutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndebatutu ye, ndebatutu;",
+        "Munsambe ine elyo ndebatutu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moneni ine Yesu Mfumu yandi;",
+        "Mungafwe ine ukupela fyonse;",
+        "Ndepela ine, fyonse ndeishiba;",
+        "Munsambe ine elyo ndebatutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndebatutu ye, ndebatutu;",
+        "Munsambe ine elyo ndebatutu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu Mfumu kul'ici ndepapata.",
+        "Ndepembela Mfumu pankasa shenu,",
+        "Mulopa wenu walinsamba ine:",
+        "Munsambe ine elyo ndebatutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndebatutu ye, ndebatutu;",
+        "Munsambe ine elyo ndebatutu."
+      ]
+    }
+  ],
+  "revision": 1
+}

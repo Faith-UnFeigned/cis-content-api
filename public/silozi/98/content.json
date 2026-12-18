@@ -1,0 +1,83 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Ki Mali Feela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni tapiswa kinto man'i? Mali a Mulena feela;",
+        "Ni keniswa ki nto man'i? Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki mali a Jesu, A ni kenisize;",
+        "Ha kuna siliba, Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Se si ka ni tapisa, Mali a Mulena feela;",
+        "Ni kupa ku swalelwa, Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki mali a Jesu, A ni kenisize;",
+        "Ha kuna siliba, Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha luna ku kutiswa, Mali a Mulena feela;",
+        "Ni si ka eza bunde, Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki mali a Jesu, A ni kenisize;",
+        "Ha kuna siliba, Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sepo ya ka ni kozo, Mali a Mulena feela;",
+        "Tukelo ya ka kiye, Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki mali a Jesu, A ni kenisize;",
+        "Ha kuna siliba, Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kanya! Kanya! Na bina, Mali a Mulena feela;",
+        "Ni tisa toko yaka, Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki mali a Jesu, A ni kenisize;",
+        "Ha kuna siliba, Mali a Mulena feela."
+      ]
+    }
+  ],
+  "revision": 1
+}

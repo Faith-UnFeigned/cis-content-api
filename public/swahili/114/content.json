@@ -1,0 +1,53 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Yesu Mwokozi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Mwokozi ili nitakaswe, nataka moyo uwe enzi yako,",
+        "Ukiangushe kilichoinuka, unioshe sasa niwe mweupe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mweupe tu, ndiyo mweupe,",
+        "Ukiniosha nitakuwa safi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bwana Yesu sasa unitazame, unifanye niwe dhabihu hai,",
+        "Najitoa kwako na moyo vyote, unioshe sana niwe mweupe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mweupe tu, ndiyo mweupe,",
+        "Ukiniosha nitakuwa safi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bwana kwa hiyo nakuomba sana, nakungojea miguuni pako,",
+        "Wanaokuja hutupi kamwe, unioshe sasa niwe mweupe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mweupe tu, ndiyo mweupe,",
+        "Ukiniosha nitakuwa safi."
+      ]
+    }
+  ],
+  "revision": 1
+}

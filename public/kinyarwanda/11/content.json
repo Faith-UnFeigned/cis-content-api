@@ -1,0 +1,75 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Mukiza Ngukurikire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mukiza ngukurikire,",
+        "Ah'unshakira hose;",
+        "Ah'ujya ngukurikire,",
+        "Mwami ngukurikire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukiza ngukurikire, Wamviriy'amaraso;",
+        "Nib'utagir'ukwitaho, Njye nkwikurikirire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nahw'inzira yazitirwa,",
+        "Naho yakukumuka,",
+        "Ko wayinyuzemo mbere,",
+        "Nyicamo mfit'ishimwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukiza ngukurikire, Wamviriy'amaraso;",
+        "Nib'utagir'ukwitaho, Njye nkwikurikirire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Naho naterwa n'ibyago,",
+        "Nkageragezwa cyane,",
+        "Warageragejwe nawe,",
+        "Mwami ngukurikize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukiza ngukurikire, Wamviriy'amaraso;",
+        "Nib'utagir'ukwitaho, Njye nkwikurikirire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nib'unyobora mw'ishavu,",
+        "Niba nkena nkanenwa,",
+        "Wigeze kuba ruvumwa,",
+        "Nanjye ngukurikize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukiza ngukurikire, Wamviriy'amaraso;",
+        "Nib'utagir'ukwitaho, Njye nkwikurikirire."
+      ]
+    }
+  ]
+}

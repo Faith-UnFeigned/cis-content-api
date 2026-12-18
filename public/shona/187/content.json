@@ -1,0 +1,38 @@
+{
+  "index": "187",
+  "number": 187,
+  "title": "Ngoma Yekupatsana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi ndinomuimbiranyizve",
+        "Pamwe rwiyorwo rwekupatsana",
+        "Tomukudza tichimunamata",
+        "Torindirazve norunyararo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tipenyi runyararo munzira",
+        "Timuke tindorare tinemwi",
+        "Muchengete miromo mwoyo",
+        "Yamunamatanyi mumba muno"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tipeyi runyararo muupenyu",
+        "Muve chidziviriro munjodzi",
+        "Apo muchapedza matambudzo",
+        "Tenzi tidane kurunyararo"
+      ]
+    }
+  ],
+  "revision": 1
+}

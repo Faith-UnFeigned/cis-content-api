@@ -1,0 +1,79 @@
+{
+  "index": "147",
+  "number": 147,
+  "title": "Nkgogele Kgauswi Nago",
+  "title_english": "Draw Me Closer To Thee",
+  "hymnal_references": "AH 314 CH 632",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkgogele kgauswi nago Tate",
+        "Kea go kganyoga",
+        "Kgauswi ntsenye matsogong",
+        "Ke nyaka go khutša"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgauswi ka lerato",
+        "Nkgogele go wena",
+        "Nkgogele go wena kgauswi",
+        "(Kgauswi ka thapo tša lerato",
+        "Nkgoge, nkgogele",
+        "Godimo kgauswi ka lerato",
+        "Nkgogele godimo",
+        "Kaguswi nkogele go wena,)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkgogele kgauswi nago M'phološi",
+        "Ke se go tlogele",
+        "Ge ke le matsogong a gago",
+        "Kea itebala"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgauswi ka lerato",
+        "Nkgogele go wena",
+        "Nkgogele go wena kgauswi",
+        "(Kgauswi ka thapo tša lerato",
+        "Nkgoge, nkgogele",
+        "Godimo kgauswi ka lerato",
+        "Nkgogele godimo",
+        "Kaguswi nkogele go wena,)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkgogele kgauswi ka moya",
+        "Ke tshwane le wena",
+        "Ntsoše, ntihatšwe",
+        "O ntire botse",
+        "Ke be ke hlweke"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgauswi ka lerato",
+        "Nkgogele go wena",
+        "Nkgogele go wena kgauswi",
+        "(Kgauswi ka thapo tša lerato",
+        "Nkgoge, nkgogele",
+        "Godimo kgauswi ka lerato",
+        "Nkgogele godimo",
+        "Kaguswi nkogele go wena,)"
+      ]
+    }
+  ]
+}

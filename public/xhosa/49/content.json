@@ -1,0 +1,53 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Ingcinga Eyolileyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inkumbul’ emnandi Iyandifikela,",
+        "Ndikufuphi nekhaya lam Kuna sekuqalen’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufuphi kum, kwikhaya lam; Kufuphi kum,",
+        "Namhla, namhla, Kuna sekuqalen’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kufuphi ku-Bawo, Kuwo lamakhaya;",
+        "Kukufuphi nesihlalo Sobukhosi bakhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufuphi kum, kwikhaya lam; Kufuphi kum,",
+        "Namhla, namhla, Kuna sekuqalen’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kufuph’ ukuhamba, Ndilahle lomthwalo,",
+        "Nokushiya inkathazo Kuna sekuqalen’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufuphi kum, kwikhaya lam; Kufuphi kum,",
+        "Namhla, namhla, Kuna sekuqalen’."
+      ]
+    }
+  ],
+  "revision": 1
+}

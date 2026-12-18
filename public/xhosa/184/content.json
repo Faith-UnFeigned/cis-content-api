@@ -1,0 +1,44 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "Luvuyo Ehlabathini",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Luvuyo, yofika iNkos’! Iza inguKumkan’",
+        "Mazivulek’ iintliziyo, Imculel’ indalo;",
+        "Imculel’ indalo, Kwanezulu limculele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Luvuyo, yolaul’ iNkosi! Mabavum’ abantu;",
+        "Ziz’ iinduli nemilambo, Zitsho ngentlokoma,",
+        "Zitsho ngentlokoma, Ziphinde zitsho ngengoma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "’Sono asinakulaula, Umhlaba woba mtsha;",
+        "Kophela bonke ububi Sisikeleleke,",
+        "Sisikeleleke, Kuphel’ isiqalekiso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wohl’ aphathe ngobabalo, Zibone izizwe",
+        "Uzuko nobulungisa, Nenqaba zothando,",
+        "Nenqaba zothando, Nenqaba zothando lwaKhe."
+      ]
+    }
+  ],
+  "revision": 1
+}

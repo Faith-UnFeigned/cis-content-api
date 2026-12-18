@@ -1,0 +1,48 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "duvha la Vhuawelo Vhukhethwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "duvha la vhuawelo vhukhethwa,",
+        "le Mudzimu a awela ngalo,",
+        "lo fhatutshedza, tsiko yo fhela,",
+        "Kha ri di awela-vho nga mulalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nga heli duvha ri dinekedze,",
+        "Ri gude nga ha lufuno lwawe,",
+        "Thabelo dzashu na thendo khawe,",
+        "Ri tshi thetshelesa u do ri pfa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khosi ya mashango, thetshelesa,",
+        "Ipfi la vhana vhau nga vhulenda,",
+        "Humbula fulufhedziso lau,",
+        "Vhaxeli vha itwe nga tshilidzi-vho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Khosi ya tadulu fulufhela,",
+        "Ri tsileledze nga Maanda au,",
+        "U mulindi na khonani yashu,",
+        "Thendo kha iwe nga hu sa fheliho."
+      ]
+    }
+  ],
+  "revision": 1
+}

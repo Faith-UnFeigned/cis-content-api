@@ -1,0 +1,65 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Ndi A Tenda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi dikumedza kha Iwe,",
+        "’da i vha Mutshidzi,",
+        "Wa mpandela phanda hau,",
+        "Ndi do ya ngafhi naa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zwino ndi a fulufhela,",
+        "Yesu o mpfela,",
+        "Ene we malofha awe,",
+        "A ntanzwa zwivhi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi tenda lufuno lwau,",
+        "Kha U mphe Maanda,",
+        "Mbofholole kha zwikwekwe,",
+        "Ndi phuluswe zwino."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zwino ndi a fulufhela,",
+        "Yesu o mpfela,",
+        "Ene we malofha awe,",
+        "A ntanzwa zwivhi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khotsi anga Mato anga,",
+        "A lilale kha’we,",
+        "Ndi kone u wana dzanga,",
+        "Muya u tshidziwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zwino ndi a fulufhela,",
+        "Yesu o mpfela,",
+        "Ene we malofha awe,",
+        "A ntanzwa zwivhi"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,35 @@
+{
+  "index": "322",
+  "number": 322,
+  "title": "Mazgu Ngakuyuyuka",
+  "title_english": "Words Are Things Of Little Cost",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mazgu ngakuyuyuka, Tikukamba luwiro,",
+        "Ndipo tikughaluwa kweni pakweruzgika,",
+        "Ghamtiwira kaboni pacheruzgo kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ise tikuyowoya mwambula kupwerera,",
+        "Mazgu ghakujikuzga ghakubisa kwananga,",
+        "Na mazgu ghakukwiya kusunjizga wanyithu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fumu mutipe ise nkhongono kulindizga,",
+        "Mtirongozgenge Fumu tingananganga m'mazgu,",
+        "Tizakamwimbirani sumu kumtamikani."
+      ]
+    }
+  ]
+}

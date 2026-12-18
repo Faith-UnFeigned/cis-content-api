@@ -1,0 +1,49 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "Mi Nga Yi Rivali Savata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mi Nga Yi Rivali Savata Ra Xikwembu, I Siku Lero Xonga Ku Tlula Hinkwawo,",
+        "Hi Wisa Emintirhweni Hi Kuma Na Ku Tsaka, Ri Hi Nyika Na Ntsako Wa Le Kaya Tilwen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Amukelen Siku Leri Ra Savata, Ri Amukelen Siku Leri Ra Savata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hlayisani Savata Ku Dzunisa Xikwembu, Yena U Te ‘Hi Mina Ndlela Ni Vutomi’",
+        "Loko Hi Landzela Yesu Hi Ku Titsongahata, U Hi Nyika Vutomi Lebyi Nga Heriki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Amukelen Siku Leri Ra Savata, Ri Amukelen Siku Leri Ra Savata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I Siku Lero Tenga Ha Ri Khensa Swinene, Hi Yimbelela yesu Munghana Lonene,",
+        "Munghana Wa Tintswalo Muponisi Werhu, Switshembiso Swa Yena Hi Leswi Tiyeke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Amukelen Siku Leri Ra Savata, Ri Amukelen Siku Leri Ra Savata."
+      ]
+    }
+  ]
+}

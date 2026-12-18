@@ -1,0 +1,39 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Ndikhulupira ’Nu",
+  "title_english": "My Faith Looks Up To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikhulupira ’Nu, Mwana wa Mlunguyo,",
+        "Mbuyanga ’Nu;",
+        "Mumve popempha ’ne, Tchimo muchotsebe,",
+        "Lero ndikhale ’ne, Wa Inuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mzimu mndipatseko, Wondilimbitsayo",
+        "Mu mtimamo;",
+        "Munandiferadi, Ndiyambe leroli,",
+        "Inu kukonda ndi Mtimangawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Poyenda m’mdima bii, M’mtimamo nsonizi,",
+        "Mndigwiretu;",
+        "Mdima uchoke zi, Msozi ulekedi,",
+        "Ndisasochereyi, Kwa Inuko."
+      ]
+    }
+  ],
+  "revision": 1
+}

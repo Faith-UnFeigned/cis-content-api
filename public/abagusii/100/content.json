@@ -1,0 +1,80 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Tindi N'eki Nyegenete",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tindi n'eki nyegenete;",
+        "Tatig'amanying' a Yeso,",
+        "Tinkonyara Omonyene;",
+        "'Bibe biane kobisibia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes'egetare nteneine,",
+        "S'ande nigo nkorimera,",
+        "S'ande nigo nkorimera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mosunte n'otub' amaiso;",
+        "'Buya bwaye bong'isane,",
+        "Emerindo kerang'ake;",
+        "'Nguru chiaye ching'isane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes'egetare nteneine,",
+        "S'ande nigo nkorimera,",
+        "S'ande nigo nkorimera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amanying' Aye n'eira;",
+        "Binkonye as' emechando,",
+        "Onsi ense gekoera;",
+        "'Monen' Ere nang'isane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes'egetare nteneine,",
+        "S'ande nigo nkorimera,",
+        "S'ande nigo nkorimera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Karache n'ebitureri;",
+        "Tiga ntoke nde ime yaye,",
+        "Nyeboyetie oboronge;",
+        "Ntari nakomocha konde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes'egetare nteneine,",
+        "S'ande nigo nkorimera,",
+        "S'ande nigo nkorimera."
+      ]
+    }
+  ],
+  "revision": 2
+}

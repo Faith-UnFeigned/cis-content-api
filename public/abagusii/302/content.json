@@ -1,0 +1,50 @@
+{
+  "index": "302",
+  "number": 302,
+  "title": "Er'oyoraremeri' Emechando",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Er'oyoraremereri'",
+        "emechando,",
+        "Agenderere gotuny'",
+        "Omotoria;",
+        "Kegocha tikeri",
+        "keramoonchore,",
+        "'Tig'eira yaye",
+        "kob'Omotari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Abakomorosia",
+        "nayar'amake,",
+        "Bagwetutukania",
+        "'R'anyora 'nguru;",
+        "Takobugwa rinde,",
+        "Narwanigwa saki,",
+        "Nekony'ekiagera",
+        "Ar' Omotari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ay'otorwanerera",
+        "n'Omoika,",
+        "Twamanyire omwando",
+        "N'obogima;",
+        "Obobe mbotame,",
+        "Tinkwobo'ay'abanto,",
+        "Botuko na mobaso",
+        "mb'omotari."
+      ]
+    }
+  ],
+  "revision": 2
+}

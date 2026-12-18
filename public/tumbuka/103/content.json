@@ -1,0 +1,62 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Ukababikeso",
+  "title_english": "Ye Must Be Born Again",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mlara yunji wakiza kwa Yesu,",
+        "Kufumba za nthowa ya chiponosko,",
+        "Fumu yithu yikam zgora pakweru,",
+        "Ukababikeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukababikeso, ukababikeso,",
+        "Inya nadi nkhukuphaLira iwe,",
+        "Ukababikeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mose mpulike mazgu gha Fumu,",
+        "Agho iyo yikayowoya nayo,",
+        "Mazgu agha ghangawanga pawaka,",
+        "Ukababikeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukababikeso, ukababikeso,",
+        "Inya nadi nkhukuphaLira iwe,",
+        "Ukababikeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kasi wamunjira kura kuchanya?",
+        "Kukimba pamo na wakuwombokwa?",
+        "Kuhara umoyo wam' yirayıra,",
+        "Ukababikeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukababikeso, ukababikeso,",
+        "Inya nadi nkhukuphaLira iwe,",
+        "Ukababikeso."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Sefapanong Bophelo Bo Gona.",
+  "title_english": "Life In A Look",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go bophelo go leba 'fapanong,",
+        "Jes'o rile ke lebelela,",
+        "Lehumo la lefase boso,",
+        "Ke bona 'phelo mo sefapanong;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo gona le bophelo",
+        "Go leba sefapanong",
+        "Poloko, Tokologo",
+        "Di humanwa fapanong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke sa tšo go bona Mophološi",
+        "A mmyemmyela ka lethabo",
+        "Ge ke tlelwa ke diteko",
+        "Ke humana maatla sefapanong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo gona le bophelo",
+        "Go leba sefapanong",
+        "Poloko, Tokologo",
+        "Di humanwa fapanong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke laletša mahlo sefapanong",
+        "Ke holofetše tshepišo",
+        "Ya tshepileng maatla a Jeso",
+        "A ka se fenywe ke molahletši"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo gona le bophelo",
+        "Go leba sefapanong",
+        "Poloko, Tokologo",
+        "Di humanwa fapanong"
+      ]
+    }
+  ]
+}

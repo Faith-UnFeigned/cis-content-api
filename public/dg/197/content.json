@@ -1,0 +1,28 @@
+{
+  "index": "197",
+  "number": 197,
+  "title": "Ô Jésus, berger fidèle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ô Jésus, berger fidèle,",
+        "Veille sur moi cette nuit,",
+        "Garde ton agneau si frêle",
+        "Jusqu'à l'heure où le jour luit."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aujourd'hui ta main puissante",
+        "M'a conduit et protégé.",
+        "Ma prière confiante dit :",
+        "« Merci, mon bon berger »."
+      ]
+    }
+  ],
+  "revision": 1
+}

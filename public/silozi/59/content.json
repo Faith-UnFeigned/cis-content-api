@@ -1,0 +1,32 @@
+{
+  "index": "059",
+  "number": 59,
+  "title": "Jesu A Nge Sifapano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu a nge sifapano, lifasi lona nya?",
+        "Na, ku na ni sifapano sa mutu ni mutu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni ta lwala sifapano mane ni lukululwe,",
+        "Mane ni yo nga mushukwe, O lukiselizwe na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni lule mushukwe wa ka, fa mautu a Jesu;",
+        "Fa bulilo bo bunde-nde, ni bize ku Yena."
+      ]
+    }
+  ],
+  "revision": 1
+}

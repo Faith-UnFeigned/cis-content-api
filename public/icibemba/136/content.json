@@ -1,0 +1,60 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "Konse 'Kantwala",
+  "title_english": "I Remember Calvary",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Konse kantwala 'ne nkaya.",
+        "Pantu namu cetekela;",
+        "Ndeibukisha pa lwandi;",
+        "Afwilile pa kalfali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes' akula ntangilila, Akasuba no bushiku",
+        "Cibusa wandi wacine, Amfwilile pa kalufali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O ndetemwe funde lyakwe,",
+        "Nokutungululwa nankwe:",
+        "Bufwayo bwakwe nde temwa,",
+        "Bwashishiwe pa kalufali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes' akula ntangilila, Akasuba no bushiku",
+        "Cibusa wandi wacine, Amfwilile pa kalufali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuntanshi 'ne nshakatine,",
+        "Yesu akaba naine;",
+        "Bushiku bumo nsubila,",
+        "Nkamumona mupusushi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes' akula ntangilila, Akasuba no bushiku",
+        "Cibusa wandi wacine, Amfwilile pa kalufali."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,69 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Izuba Lila Bbila",
+  "title_english": "Day Is Dying In The West",
+  "hymnal_references": "CS 339 AH 41 CH 51 SDAH 51",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I &#212;zuba lila bbila, lya swangana anyika",
+        "Linda &#212;we ko paila mimuni yatuba mujulu monse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "&#212;Sweya, sweya, sweya Mwami Leza",
+        "Julu anyika konse balumbaizye Leza u tamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwami wa bumi ansi, Anganda yako mpati",
+        "Tubole tukuyande ku luba lwa luyando lu tamani"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "&#212;Sweya, sweya, sweya Mwami Leza",
+        "Julu anyika konse balumbaizye Leza u tamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Masiku na siya-mbi, Leza ula tu bamba",
+        "Mubulemu a luse Bwanyenyezi zimweka tulyokezye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "&#212;Sweya, sweya, sweya Mwami Leza",
+        "Julu anyika konse balumbaizye Leza u tamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nitu fwa iswe tonse, Twa zinda inyenyezi",
+        "Mwami wa luse bola, Utubusye kulufu lukamane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "&#212;Sweya, sweya, sweya Mwami Leza",
+        "Julu anyika konse balumbaizye Leza u tamani."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Moik' Omochenu O Igoro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Moik' Omochenu o igoro",
+        "Rab' as' enkoro yane",
+        "Oserie Omosunte",
+        "Oyokor' Oborabu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Moika 'nguru chia Igoro",
+        "Ochen' enkoro yane",
+        "Ebibe biangambeire",
+        "As' engaki entambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Moik' omogok' oigoro",
+        "Enkoro yane remia",
+        "Seri' emechand' emenge",
+        "Gwenia enkoro yane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Moika, bionsi bia igoro",
+        "Omenye omoy'one",
+        "Nsererie chisanamu",
+        "Ongamber' aye bweka."
+      ]
+    }
+  ],
+  "revision": 2
+}

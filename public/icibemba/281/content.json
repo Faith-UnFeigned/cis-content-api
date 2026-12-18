@@ -1,0 +1,54 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "Ulutanda Lusuma",
+  "title_english": "A Beautiful Star",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwalyu lutanda ubu-shiku, Lwabeka na ma-ka ya-mulu:",
+        "Lwatungul wi Ie aba-mano, Kwafya-lilwe, Mupu-sushi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lule-beka. Lule-beka, Mu ma-lungu na pa-mpili,",
+        "Lule-beka, Lule-beka, Lupusukilo lwa kwa - Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Amalembo a-yaci-shinka, E yabalangi-le lu-tanda;",
+        "Balukonkele apa-tali, Lwali - luta-nda Iwa - Yesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lule-beka. Lule-beka, Mu ma-lungu na pa-mpili,",
+        "Lule-beka, Lule-beka, Lupusukilo lwa kwa - Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Natulukonke nga ba-kale, Nyali ya calo yaso-belwe;",
+        "Twakulakonka ulu buto, Kufi-ka tu-tushe-kwesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lule-beka. Lule-beka, Mu ma-lungu na pa-mpili,",
+        "Lule-beka, Lule-beka, Lupusukilo lwa kwa - Lesa."
+      ]
+    }
+  ],
+  "revision": 1
+}

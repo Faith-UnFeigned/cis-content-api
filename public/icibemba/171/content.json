@@ -1,0 +1,49 @@
+{
+  "index": "171",
+  "number": 171,
+  "title": "We Kalinda Wa Zion",
+  "title_english": "What Of The Night?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "We kalinda wa Zion, Bushiku buli shani?",
+        "Ngo lutanda lwa lucelo, Bushe nomba lwatula?",
+        "Bushe nomba kwabe mibengelele?",
+        "Bushe nomba kwabe mibengelele?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twebeni filangililo, Filepita fileya?",
+        "Twapalamina ku cabu, Kuti twamone mpanga?",
+        "Bushe cine bufumu bwapalama?",
+        "Bushe cine bufumu bwapalama?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwabengeshima bwalaca! Natwimbe tuweleshe!",
+        "Twalumona ulutanda, Lwabengeshima bwino!",
+        "Sekeleni bupususho nabwisa",
+        "Sekeleni bupususho nabwisa,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Natusange cishibilo, lmpanga ilya pepi",
+        "Endesheni natuleya, Icabu cilya pepi!",
+        "Auleni mutile wa mushilo,",
+        "Auleni mutile wa mushilo"
+      ]
+    }
+  ],
+  "revision": 1
+}

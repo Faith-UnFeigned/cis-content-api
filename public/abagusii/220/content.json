@@ -1,0 +1,84 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Ondaire, Ondaire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ondaire, ondaire,",
+        "n'amang'ana okoremia,",
+        "Ase onsi ense eye,",
+        "Omonene ondaire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ondaire, ondaire,",
+        "Omonene ondaire",
+        "Nokoboko kwaye igo,",
+        "Omonene ondaire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Kero kende nomobaso,",
+        "'Kero kende nomosunte;",
+        "S'amache na ase ense,",
+        "Omonene ondaire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ondaire, ondaire,",
+        "Omonene ondaire",
+        "Nokoboko kwaye igo,",
+        "Omonene ondaire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tinkonyara gotogonya,",
+        "As' emeremo ndaegwe,",
+        "Ekiagera namanyire,",
+        "Omonene ondaire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ondaire, ondaire,",
+        "Omonene ondaire",
+        "Nokoboko kwaye igo,",
+        "Omonene ondaire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Koyaerir' emeremo,",
+        "Konabuire ebibe,",
+        "Nony'ogokwa tinkoiroka,",
+        "Omonene ondaire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ondaire, ondaire,",
+        "Omonene ondaire",
+        "Nokoboko kwaye igo,",
+        "Omonene ondaire."
+      ]
+    }
+  ],
+  "revision": 2
+}

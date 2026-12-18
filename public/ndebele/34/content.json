@@ -1,0 +1,68 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Kuhle Moya Wami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi nokuthula okunjengomfula, Nxa ngi nosiz’ olukhulu",
+        "U ngi fundisile mina ukuthi, Kuhle-ke, kuhle, moya wami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuhle-ke... moya wam’",
+        "Kuhle-ke, kuhle, moya wami"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nanxa-ke uSatani engihlupha, Ngaloku nje, ngi zonqoba",
+        "Ngokuba uJesu ng’uMsizi wami, Wacith’ igazi lAkhe ngami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuhle-ke... moya wam’",
+        "Kuhle-ke, kuhle, moya wami"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umcabango omuhle yilowo-ke, Iz’phosiso zami zonke",
+        "U zibethele esiphambanweni, Bonga iNkosi moya wami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuhle-ke... moya wam’",
+        "Kuhle-ke, kuhle, moya wami"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "‘Nkosi lolosuku maluphangiswe, Amayezi azogoqwa",
+        "Li khal’ icilongo, yehle iNkosi, Njalo-ke, kuhle moya wami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuhle-ke... moya wam’",
+        "Kuhle-ke, kuhle, moya wami"
+      ]
+    }
+  ],
+  "revision": 1
+}

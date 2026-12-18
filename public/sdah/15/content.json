@@ -1,0 +1,56 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "My Maker and My King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "My Maker and my King,",
+        "To Thee my all I owe;",
+        "Thy sovereign bounty is the spring",
+        "Whence all my blessings flow;",
+        "Thy sovereign bounty is the spring",
+        "Whence all my blessings flow."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "The creature of Thy hand,",
+        "On Thee alone I live;",
+        "My God, Thy benefits demand",
+        "More praise than I can give.",
+        "My God, Thy benefits demand",
+        "More praise than I can give."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lord, what can I impart",
+        "When all is Thine before?",
+        "Thy love demands a thankful heart;",
+        "The gift, alas! how poor.",
+        "Thy love demands a thankful heart;",
+        "The gift, alas! how poor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O!  let Thy grace inspire",
+        "My soul with strength divine;",
+        "Let every word and each desire",
+        "and all my days be Thine.",
+        "Let every word and each desire",
+        "and all my days be Thine."
+      ]
+    }
+  ],
+  "revision": 1
+}

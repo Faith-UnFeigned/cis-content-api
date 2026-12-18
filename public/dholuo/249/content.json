@@ -1,0 +1,59 @@
+{
+  "index": "249",
+  "number": 249,
+  "title": "Ruodha, Ok Agomb Moko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ruodha, ok agomb moko, kata mwandu mar piny;",
+        "To adwaro ni mondo achopi e polo;",
+        "E kitapi mar Ngima, Yesu mond` inyisa,",
+        "Kata nyinga ondiki e kitapi kanyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ondik nyinga koso, e kitapi maler?",
+        "E Kitapi mar Ngima, nyinga nitie koso?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "An gi richo mang`eny ngang`, machalo gi kuoyo;",
+        "Kata kamano, Ruodha, Rembi e moromo;",
+        "Nikech isesingo ni kata gibed makwar,",
+        "Ginibedi matar ngang`, moloyo pe matar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ondik nyinga koso, e kitapi maler?",
+        "E Kitapi mar Ngima, nyinga nitie koso?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yaye, dalano maber ngang`, man gi udi marieny,",
+        "Kanyono jo modakie nigi nengni matar;",
+        "Jomalaika nitie e dala malerno;",
+        "Nyinga bende ondiki, e kitapi koso?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ondik nyinga koso, e kitapi maler?",
+        "E Kitapi mar Ngima, nyinga nitie koso?"
+      ]
+    }
+  ],
+  "revision": 2
+}

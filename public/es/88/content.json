@@ -1,0 +1,38 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Oh, aldehuela de Belén",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oh, aldehuela de Belén, afortunada tú,",
+        "pues en tus campos brilla hoy la sempiterna luz.",
+        "El hijo tan deseado con santa expectación,",
+        "el anunciado Salvador, en ti, Belén, nació."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Calladamente Dios nos da su incomparable don;",
+        "así también impartirá sus bendiciones hoy.",
+        "Ningún oído, acaso, perciba su venir;",
+        "mas el de humilde corazón lo habrá de recibir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh, santo Niño de Belén, desciende con tu paz;",
+        "en nuestras almas nace hoy, limpiando todo mal.",
+        "Los ángeles del cielo te anuncian al nacer:",
+        "¡Ven con nosotros a morar, oh Cristo, Emanuel!"
+      ]
+    }
+  ],
+  "revision": 1
+}

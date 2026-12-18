@@ -1,0 +1,66 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Iwe Wilakana",
+  "title_english": "Ask Not To Be Excused",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iwe wilakana, eko ili ncito",
+        "'yo Lesa 'Iefwaya iwe kuyabomba;",
+        "Umfwa bwite bwakwe kuli 'we 'lekwita,",
+        "Cisumo kubomba, kubombelo mulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iseni (seni) mwikana kubomba,",
+        "Iteya (teya) nisheni kubomba,",
+        "Mwikana kubomba mukomfwa 'katila,",
+        "Kukana kubomba, mwakana no mulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iwe wilakana Shikul' alekwita;",
+        "Walekana kale, Shi mumfwile lelo;",
+        "Mabala na yapya babomfi bacepa,",
+        "Sumina kubomba, Shi bombele Mfumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iseni (seni) mwikana kubomba,",
+        "Iteya (teya) nisheni kubomba,",
+        "Mwikana kubomba mukomfwa 'katila,",
+        "Kukana kubomba, mwakana no mulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu kukane ncito no kucelwa celwa,",
+        "Mukano kutemwa kulya kwa ku mulu;",
+        "Ilyo luse lwakwe lulepapatila,",
+        "No kulango mulu, Isa 'sa welelwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iseni (seni) mwikana kubomba,",
+        "Iteya (teya) nisheni kubomba,",
+        "Mwikana kubomba mukomfwa 'katila,",
+        "Kukana kubomba, mwakana no mulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

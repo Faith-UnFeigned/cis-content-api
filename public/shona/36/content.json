@@ -1,0 +1,35 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Ndinonangisa Kunemwi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinokunangisa, nekuzodaira, Muponesi,",
+        "Chinzwai, ndonamata, mubvise zvitema,",
+        "O, mundiregere ndive wenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngemutsa mundipe, moyo ungasimbe, Ndishingise",
+        "Makandifira’wo, zve ndive nerudo,",
+        "Runoyera sezvo moto m'tsvene"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kana kune dima, kana ndatambudzwa, Mundibate,",
+        "Dima mungadzinge, pukuta masodzi,",
+        "Musandibvumire ndirasike"
+      ]
+    }
+  ],
+  "revision": 1
+}

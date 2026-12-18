@@ -1,0 +1,84 @@
+{
+  "index": "246",
+  "number": 246,
+  "title": "Te quiero, mi Señor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Te quiero, mi Señor;",
+        "habita en mí,",
+        "y vencedor seré",
+        "por fe en ti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;",
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Te quiero, ¡ohJesús!,",
+        "mi Salvador.",
+        "¡Oh!, hazme en verdad",
+        "tu servidor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;",
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tu voluntad, Señor,",
+        "enséñame;",
+        "y de tu gran amor,",
+        "¡oh!, cólmame."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;",
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "¡Oh! mi gran Bienhechor,",
+        "en tentación",
+        "concédeme valor",
+        "y protección."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;",
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ]
+    }
+  ],
+  "revision": 1
+}

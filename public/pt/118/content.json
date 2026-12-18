@@ -1,0 +1,65 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Jesus, o Bom Amigo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesus, o bom Amigo,",
+        "O nosso grande Deus,",
+        "Prepara-nos agora",
+        "Moradas lá nos Céus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "No lar feliz e eterno,",
+        "De paz, amor e luz,",
+        "Morar também iremos,",
+        "Com nosso bom Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesus, o bom Amigo,",
+        "O nosso Benfeitor,",
+        "Concede a nós, Seus filhos,",
+        "Maravilhoso amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "No lar feliz e eterno,",
+        "De paz, amor e luz,",
+        "Morar também iremos,",
+        "Com nosso bom Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesus, o bom Amigo,",
+        "O nosso excelso Rei,",
+        "Nos deu fiel promessa:",
+        "\"Em breve voltarei.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "No lar feliz e eterno,",
+        "De paz, amor e luz,",
+        "Morar também iremos,",
+        "Com nosso bom Jesus."
+      ]
+    }
+  ],
+  "revision": 1
+}

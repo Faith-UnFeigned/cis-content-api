@@ -1,0 +1,50 @@
+{
+  "index": "455",
+  "number": 455,
+  "title": "Jésus, ma lumière",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jésus, ma lumière",
+        "Dans la sombre nuit,",
+        "Sois ma joie suprême,",
+        "Quand le matin luit !",
+        "Éclaire mon âme,",
+        "Guide mon chemin;",
+        "Garde-moi du doute,",
+        "Tiens-moi par la main !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sois ma délivrance",
+        "Dans la tentation,",
+        "Et mon assurance",
+        "Dans la confusion !",
+        "Ta parole sainte",
+        "Est mon conseiller,",
+        "Ta chère présence,",
+        "Mon sûr bouclier."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Conduit par ta grâce,",
+        "Je vis chaque jour;",
+        "J'ai déjà ma place",
+        "Au divin séjour.",
+        "Et plein d'allégresse,",
+        "Je chante l'amour",
+        "Dont la douce flamme",
+        "Brûlera toujours."
+      ]
+    }
+  ],
+  "revision": 1
+}

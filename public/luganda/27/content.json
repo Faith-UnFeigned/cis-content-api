@@ -1,0 +1,48 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Ayi Mukama Otuwulire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ayi Mukama otuwulire,",
+        "Nga tukyali wano tukwebaza;",
+        "Nga tukyali mu kusinza kuno,",
+        "Tulindiredde, otusiibule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuwe emirembe nga tuddayo,",
+        "Tube mu ggwe okutuusa ekiro;",
+        "Tuwonye mu kukemebwa kwonna,",
+        "Nga bwe tukowoodde erinnya lyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tuwe essanyu mu bulamu bwaffe,",
+        "Era otuyambe mu nnaku zonna;",
+        "Misana n'ekiro tube babo,",
+        "Tuwumulirwe mu bukuumi bwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku nsi kuno otuwe emirembe,",
+        "Beera naffe mu kifo kyonna;",
+        "Tutuukirize by'otusuubiza,",
+        "Tukusinze emirembe gyonna."
+      ]
+    }
+  ],
+  "revision": 1
+}

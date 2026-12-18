@@ -1,0 +1,50 @@
+{
+  "index": "185",
+  "number": 185,
+  "title": "Kuva Ikoyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tinotaura  nenyika",
+        "Yakanaka inopenya",
+        "Nyika iyo  yakanaka",
+        "Zvofadza  sei kuwayo",
+        "Nenzira dzine ndarama",
+        "Nemadziro anopenya",
+        "Kunoshamisa, zvofadza sei",
+        "Kwayo naTenzi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hakuna zvitema uko",
+        "Neurombo nekuedzwa",
+        "Iko kusina zviedzo",
+        "Zvofadza seyi kuwayo",
+        "Tino taura nerudo",
+        "Nenhumbi dzinopfekwayo",
+        "Sangano dzwene ririko",
+        "Zvofadza senyi kuwayo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nomukati mezviedzo",
+        "Ndogadzirira kudenga",
+        "Ndichazozviziva ini",
+        "Ndozonzwa senyi kuwayo",
+        "Tichafamba muminda’yo",
+        "Munembiri yakanaka",
+        "Newatswene nengirosi",
+        "NaJesu achazowayo"
+      ]
+    }
+  ],
+  "revision": 1
+}

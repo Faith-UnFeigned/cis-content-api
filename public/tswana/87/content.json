@@ -1,0 +1,59 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Rara Re Tla Go Wena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rara Re Tla G’wena Ka Ke Wena Thuso;",
+        "O re sireletse, Rea Go bitsa;",
+        "Fatshe lea boitshega. Fa Wena u seo;",
+        "Re gomotse fano, Rara’ botlhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rara re tla go Wena se fulare;",
+        "Ka re sena thuso, Rea rapela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re Boloke Babeng, Le Mo Mahutsaneng,",
+        "R’ikhutse go Wena Fa re tlhoka;",
+        "Re boi re bokoa, O bue kgomotso,",
+        "Tla O re nonotshe Ka letsogo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rara re tla go Wena se fulare;",
+        "Ka re sena thuso, Rea rapela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Nee Tshwaro Ya Go, Re Nne Ba Go Fela,",
+        "Tlosa nao tsa rona Mo boleong.",
+        "Wena O re goge, Mo botshelong jono,",
+        "Mme kwa kgalalelong, Re tla nna nao"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rara re tla go Wena se fulare;",
+        "Ka re sena thuso, Rea rapela."
+      ]
+    }
+  ],
+  "revision": 1
+}

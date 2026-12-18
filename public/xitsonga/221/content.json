@@ -1,0 +1,56 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Ku Yimbelela Ka Tuva",
+  "title_english": "Galilee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Yimbelela Ka Tuva, Ku Khutaza Emoyeni,",
+        "Ndzi Hleketa Yesu Kreste, Ndzi Tsundzuka Galeliya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galeliya Ro Saseka,",
+        "A Ku Dzumba Yesu Kona, Galeliya Lero Xonga,",
+        "A Hi Yimbelele Swin’we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ya Khuluka Wona Mati, Swinyenyani Swa Dzunisa,",
+        "Swi Tlangela Rona Siku, Hoyo-Hoyo Galeliya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galeliya Ro Saseka,",
+        "A Ku Dzumba Yesu Kona, Galeliya Lero Xonga,",
+        "A Hi Yimbelele Swin’we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ta Yesu Ndzi Ta Ku Byela, Wo Famba Henhla Ka Lwandle,",
+        "Ndzi Navela Nchumu Wun’we, Ku N’wi Landza Galeliya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Galeliya Ro Saseka,",
+        "A Ku Dzumba Yesu Kona, Galeliya Lero Xonga,",
+        "A Hi Yimbelele Swin’we."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Não Há Nome Mais Amável",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Outro nome não existe",
+        "Como o nome de Jesus;",
+        "Ele a glória é dos anjos,",
+        "Dos cristãos fiéis, a luz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesus! Jesus!",
+        "Não há nome mais amável!",
+        "Jesus! Jesus!",
+        "Nome santo e venerável."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Outro nome não existe,",
+        "Quando aflito o coração.",
+        "Nele encontro segurança,",
+        "Paz, amor, consolação."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesus! Jesus!",
+        "Não há nome mais amável!",
+        "Jesus! Jesus!",
+        "Nome santo e venerável."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sempre abrigo esta esperança,",
+        "Quando Cristo aqui voltar,",
+        "De Lhe ver o lindo rosto",
+        "E de ouvi-Lo a me chamar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesus! Jesus!",
+        "Não há nome mais amável!",
+        "Jesus! Jesus!",
+        "Nome santo e venerável."
+      ]
+    }
+  ],
+  "revision": 1
+}

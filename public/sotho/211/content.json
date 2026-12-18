@@ -1,0 +1,80 @@
+{
+  "index": "211",
+  "number": 211,
+  "title": "Ho Tla Ba Mahlohonolo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ho tla ba mahlohonolo,!",
+        "Ts’episo tsa lerato;!",
+        "Linako tsa khatholoho,!",
+        "Tse tla tsoang ho ’Moloki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mahlohonolo ke ao re a hlokang;",
+        "Re ts’olleloa ka mohau,",
+        "Kopang mahlohonolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ho tla ba mahlohonolo,",
+        "A tla re tsosolosa;",
+        "Le lithabeng le likhohlong,",
+        "Ho luma pul’e ngata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mahlohonolo ke ao re a hlokang;",
+        "Re ts’olleloa ka mohau,",
+        "Kopang mahlohonolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ho tla ba mahlohonolo,",
+        "U’a romele Morena;",
+        "Joale re fe khatholoho.",
+        "Tlo joale U rorisoe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mahlohonolo ke ao re a hlokang;",
+        "Re ts’olleloa ka mohau,",
+        "Kopang mahlohonolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ho tla ba mahlohonolo",
+        "A re oele kajeno,",
+        "Ha r’ipolela ho Eena;",
+        "Re bitsa le ho Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mahlohonolo ke ao re a hlokang;",
+        "Re ts’olleloa ka mohau,",
+        "Kopang mahlohonolo."
+      ]
+    }
+  ],
+  "revision": 1
+}

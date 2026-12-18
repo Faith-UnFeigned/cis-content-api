@@ -1,0 +1,55 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Buša O Nkopelele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Buša o nkopelele, Mantšu a bophelo,",
+        "Ke bone botse bja wona, Mantšu a bophelo,",
+        "Ke Mantšu a mogau, Mantšu a a nthutago;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke mantšu a mabotse bjang, Mantšu a makatšang",
+        "Ke mantšu a mabotse bjang, Mantšu a bophelo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jeso o ba file bohle, Mantšu a bophelo",
+        "Modiradibe theetša, Mantšu a bophelo",
+        "Re a filwe fela, A re iša go Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke mantšu a mabotse bjang, Mantšu a makatšang",
+        "Ke mantšu a mabotse bjang, Mantšu a bophelo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsebišang le batho bohle, Mantšu a bophelo",
+        "A re tlišetša khutšo, Ka Jeso M'phološi",
+        "O a hlatswišiša, Dipelo tša rena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke mantšu a mabotse bjang, Mantšu a makatšang",
+        "Ke mantšu a mabotse bjang, Mantšu a bophelo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "index": "273",
+  "number": 273,
+  "title": "Yesu Ntabwo Yakwanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu ntabwo yakwanga, N'ubw'ur'umunyabyaha,",
+        "Niwe nshuti ihebuje, Ntazanga kukwakira,",
+        "Imana yatanze Yesu, Kugira ngo ducungurwe,",
+        "N'ubwo wamuhemukiye, Ntazanga kukwakira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "N'ubw'ujy'umugayisha, Ntazakwirengagiza,",
+        "Niwe nzira n'umucyo, Ntazanga kukwakira,",
+        "Azagusendahw'ibyaha, maz'usigar'utunganye,",
+        "Azagukiz'urupfu, Ntabw'azakwirengagiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngaho ngwin'utiganda, Ntazanga kukwakira,",
+        "Gana ku musaraba, Ntazanga kukwakira,",
+        "Numara gusanga Yesu, Ntuzasubira mu byaha,",
+        "Ngwino uhabw'ubugingo, Butagir'iherezo."
+      ]
+    }
+  ]
+}

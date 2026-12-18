@@ -1,0 +1,64 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Ndzi Fambise Wena Hosi",
+  "title_english": "He Leadeth Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Fambise Wena Hosi, Ndzi Kongome Kaya Tilweni,",
+        "Ndzi Nga Endla Yini Xana, Hosi Yesu Ndzi Fambise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Fambise N’wini Wanga, Hosi Yesu Ndzi Fambise, Ndzi Nyiketa Mbilu Yanga, Ina Hosi Ndzi Fambise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Minkarhi Ya Makhombo, Na Minkarhi Ya Maxangu,",
+        "Susa Na Wona Mapfalo, Hosi Yesu Ndzi Fambise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Fambise N’wini Wanga, Hosi Yesu Ndzi Fambise, Ndzi Nyiketa Mbilu Yanga, Ina Hosi Ndzi Fambise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Lava Ku Ku Landzela, Ndzi Tirhwexa Xihambano,",
+        "Hambi Ku Fika Maxangu, Ndzi Na Hosi A Ndzi Chavi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Fambise N’wini Wanga, Hosi Yesu Ndzi Fambise, Ndzi Nyiketa Mbilu Yanga, Ina Hosi Ndzi Fambise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Loko Ntirho Wanga Kwala, Wu Tava Va Ndzi Wu Hetile,",
+        "Loko Yi Herile Nyimpi, Wena Hosi Ndzi Wisise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Fambise N’wini Wanga, Hosi Yesu Ndzi Fambise, Ndzi Nyiketa Mbilu Yanga, Ina Hosi Ndzi Fambise."
+      ]
+    }
+  ]
+}

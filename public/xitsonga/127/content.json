@@ -1,0 +1,53 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Xindzingiri Lexi Waka",
+  "title_english": "God Sees The Little Sparrow Fall",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xindzingiri Lexi Waka, Yesu Wa Xi vona;",
+        "Loko A Xi Rhandza Xona, U Rhandza Na Mina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Ndzi Rhandza Wena Yesu, Ndza Swi Tiva Mina;",
+        "U Rhandza Ntumbuluko, Na Mina Wa Ndzi Rhandza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Sasekise Makhon’wa, A Ya Ha Nun’hwelo;",
+        "Loko A Rhandza Swivula, U Rhandza Na Mina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Ndzi Rhandza Wena Yesu, Ndza Swi Tiva Mina;",
+        "U Rhandza Ntumbuluko, Na Mina Wa Ndzi Rhandza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Swiluva Na Swinyenyana, Swikulu, Swintsongo;",
+        "Na Vana Lavantsongo, U Rhandza Hinkwavo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Ndzi Rhandza Wena Yesu, Ndza Swi Tiva Mina;",
+        "U Rhandza Ntumbuluko, Na Mina Wa Ndzi Rhandza."
+      ]
+    }
+  ]
+}

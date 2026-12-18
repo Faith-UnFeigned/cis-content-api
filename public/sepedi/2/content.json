@@ -1,0 +1,89 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Kgoši E Etla",
+  "title_english": "The Coming King",
+  "hymnal_references": "AH 414 CH 546",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kgoši e tlang e monyakong",
+        "Yeo e rwelego 'fapano",
+        "Bjale o tla go bakgethwa",
+        "Go ba iša gae"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monyakong…………",
+        "Monyakong,……………",
+        "Kgoši šetše fihlile",
+        "E etla eng e etla",
+        "šetše e le monyakong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Di tšhupo tša go tla ga 'Gwe",
+        "Di diragala ka pele",
+        "Re tlo bona ka pejana",
+        "'Phelo bosafeleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monyakong…………",
+        "Monyakong,……………",
+        "Kgoši šetše fihlile",
+        "E etla eng e etla",
+        "šetše e le monyakong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hlokomelang ba lefaseng",
+        "Meleko ga e fele",
+        "Go tlo fihla Mophološi",
+        "Molahletši a hwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monyakong…………",
+        "Monyakong,……………",
+        "Kgoši šetše fihlile",
+        "E etla eng e etla",
+        "šetše e le monyakong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gona faseng le leswa",
+        "Re tlo phela re le baswa",
+        "Bao ba hwago ba se sa hwa",
+        "Ka mo go sa feleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monyakong…………",
+        "Monyakong,……………",
+        "Kgoši šetše fihlile",
+        "E etla eng e etla",
+        "šetše e le monyakong"
+      ]
+    }
+  ]
+}

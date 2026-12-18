@@ -1,0 +1,69 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ndi do U Tevhela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi do u tevhela Yesu, Hothe hune wa nnyisa;",
+        "Hune wa ya ndi do ya-vho, Murena ndi do di ya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi do u tevhela Yesu, Wo fhaladza malofha;",
+        "Na musi u tshi nyadziwa, Ndi do di U tevhela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naho ndila i na mipfa, Na musi hu madini;",
+        "Ndi do gwadama nga misi, Nda do di U tevhela.3 Naho mathupho e manzhi, Ndi tshi lingwa nga hothe;",
+        "Ndila i dihwa nga iwe, Ndi do di U tevhela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi do u tevhela Yesu, Wo fhaladza malofha;",
+        "Na musi u tshi nyadziwa, Ndi do di U tevhela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndededze ndi matunguni, Naho ndi kha vhushai;",
+        "Iwe wo lingwa nga zwothe, Ndi do di U tevhela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi do u tevhela Yesu, Wo fhaladza malofha;",
+        "Na musi u tshi nyadziwa, Ndi do di U tevhela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Arali U nga ntutshela, Ndi do sala ndi ndothe;",
+        "Nda si divhe hune nda ya, Ndi funa U tevhela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi do u tevhela Yesu, Wo fhaladza malofha;",
+        "Na musi u tshi nyadziwa, Ndi do di U tevhela"
+      ]
+    }
+  ],
+  "revision": 1
+}

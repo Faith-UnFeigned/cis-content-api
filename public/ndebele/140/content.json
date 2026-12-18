@@ -1,0 +1,38 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Izwi Lika Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngezwa izwi lika Jesu; Li thi, \"Woza phumla.",
+        "Nxa u khathele U lale: es’fubeni sami.\"",
+        "Ngeza kuYe uMsindisi, Ngi khathele kabi,",
+        "Ngafuman’ ukuphumula. Wa ngi thokhozisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngezwa izwi lika Jesu; Li thi, \"Bheka wena",
+        "Wena owomel’ amanzi; Khothama u nathe.\"",
+        "Ngeza kuJesu, Ngaphuza amanz’ okuphila.",
+        "Wenela umoya wami; Wa vuka ngaphila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngezwa izwi lika Jesu: Li thi, \"Bheka kimi",
+        "Bheka kimi, sekuyasa, Kuzo khanya kuwe.\"",
+        "Ngabheka kuYe Ngabona kona ukukhanya;",
+        "Ngahamba ngok’ ukukhanya; Nga qeda uhambo."
+      ]
+    }
+  ],
+  "revision": 1
+}

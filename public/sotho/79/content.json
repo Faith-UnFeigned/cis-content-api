@@ -1,0 +1,53 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Pitso Ea Bakotuli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hole haufi masimo a tletse, Mangata a butsoitseng;",
+        "Hole haufi gauda e ea benya, Matsoapong le lithoteng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena roma ba-kotuli Re ea u rapela;",
+        "Ba rome ho ea nka mangata, Nako e-so fete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba rome e sa le ka meso, Le hona mots’eare;",
+        "Ha tsatsi le ea likela, Ba phuthe le kahohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena roma ba-kotuli Re ea u rapela;",
+        "Ba rome ho ea nka mangata, Nako e-so fete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uena u rongoang ke Morena, E ea phutha mangata;",
+        "Leholimong le mantsiboea U tla itulela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena roma ba-kotuli Re ea u rapela;",
+        "Ba rome ho ea nka mangata, Nako e-so fete."
+      ]
+    }
+  ],
+  "revision": 1
+}

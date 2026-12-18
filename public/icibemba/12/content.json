@@ -1,0 +1,59 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Ekwali Kafukauka",
+  "title_english": "There Is A Fountain",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekwali kafukauka,",
+        "Mulopa wa Yesu;",
+        "Na babi basambilwe 'ko",
+        "Bale buta tutu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mupupu asekelela",
+        "Kumona Katula;",
+        "Na ine nga ndi pamo fye",
+        "Nasambilwe uko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwe Katula umulopa",
+        "Tawakapwe iyo,",
+        "Na bantu benu bonse fye",
+        "Ba pusushiwa 'ko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mubusumino namona",
+        "Mulopa wa Yesu;",
+        "Nomba ukutemwa kwakwe",
+        "Ndefwaya nshimike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Lintu Katula akesa",
+        "Kunsenda ku mwakwe;",
+        "Nkalaimba ulwimbo 'lu",
+        "Pa luse lwakwe pe"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,72 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "U Songo Mphira Mutshidzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U songo mphira Mutshidzi, Ipfa tshililo;",
+        "Musi U tshi vhidza vhanwe, U songo mphira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu, Ipfa tshililo;",
+        "Musi U tshi vhidza vhanwe,",
+        "U songo mphira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tshidzuloni tsha tshilidzi, Ndi vhofhololwe;",
+        "Ndo gwadama nda dinyadza, Mphe lutendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu, Ipfa tshililo;",
+        "Musi U tshi vhidza vhanwe,",
+        "U songo mphira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi fulufhela tshilidzi, Ndi U vhone-vho;",
+        "U fhodze-vho muya wanga, thi tsha kona nne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu, Ipfa tshililo;",
+        "Musi U tshi vhidza vhanwe,",
+        "U songo mphira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U tshisima tsha phumudzo, U fhira zwothe,",
+        "Makoleni na shangoni, U thikho yanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu, Ipfa tshililo;",
+        "Musi U tshi vhidza vhanwe,",
+        "U songo mphira."
+      ]
+    }
+  ],
+  "revision": 1
+}

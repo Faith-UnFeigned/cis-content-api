@@ -1,0 +1,64 @@
+{
+  "index": "301",
+  "number": 301,
+  "title": "Reka Yesu Yinjire Mu Mutima Wawe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Reka Yesu yinjire mu mutima",
+        "wawe maz'akuruhure,",
+        "Niba wifuz'ubugingo bushya,",
+        "Umwakire mu mutima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ubu wishidikanya,",
+        "Reka kumwihakana,",
+        "Muh'umutima wawe,",
+        "Wumwegurire burundu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nib'ushaka ku mutunganira,",
+        "Umwemerere akuzemo,",
+        "Hafi yawe har'isoko yeza,",
+        "Sanga Yes'agutunganye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ubu wishidikanya,",
+        "Reka kumwihakana,",
+        "Muh'umutima wawe,",
+        "Wumwegurire burundu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "N'ushaka kuzamuririmbira,",
+        "Umwemerere akuzemo,",
+        "Nib'ushaka kuzabana nawe,",
+        "Umwakire mu mutima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ubu wishidikanya,",
+        "Reka kumwihakana,",
+        "Muh'umutima wawe,",
+        "Wumwegurire burundu."
+      ]
+    }
+  ]
+}

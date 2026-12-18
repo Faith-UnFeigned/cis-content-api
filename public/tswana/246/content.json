@@ -1,0 +1,83 @@
+{
+  "index": "246",
+  "number": 246,
+  "title": "Janong Bua Ka Jeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Janong Bua Ka Jeso Tsala E Rategang,",
+        "Re thamise bolela Se O se diretsweng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fokonyana ka Jeso, Le re thusa tseleng,",
+        "Fokonyana ka Jeso, Pineng le thapelong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Janong Bua Ka Jeso; Ka O Itshwaretswe.",
+        "Mme O leka ka tshwaro Go ya gae godimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fokonyana ka Jeso, Le re thusa tseleng,",
+        "Fokonyana ka Jeso, Pineng le thapelong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Janong Bua Ka Jeso; Mokgoro ’A Se Gore,",
+        "Ke rata Mompoloki Ene yo O ntshwetseng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fokonyana ka Jeso, Le re thusa tseleng,",
+        "Fokonyana ka Jeso, Pineng le thapelong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Janong Bua Ka Jeso; O Se Senye Nako;",
+        "Pelung e latlhang tiro Go tla bofutsana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fokonyana ka Jeso, Le re thusa tseleng,",
+        "Fokonyana ka Jeso, Pineng le thapelong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Janong Bua Ka Jeso; Tumelong E Kgalang,",
+        "Nanoga ’koeng jotlhe, Mme O Mo nee tsotlhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fokonyana ka Jeso, Le re thusa tseleng,",
+        "Fokonyana ka Jeso, Pineng le thapelong."
+      ]
+    }
+  ],
+  "revision": 1
+}

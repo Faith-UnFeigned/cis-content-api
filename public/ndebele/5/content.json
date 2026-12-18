@@ -1,0 +1,48 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Kude Kangakanani eKhaya?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekhaya ku sekude na? Ngi buzil’ umlindi yena.",
+        "Wath’ ub’ suku: Bu yaphela, Manje seku yasa.",
+        "Ngakho: U ngabusakhala,  Kodwa, hamba u phalale;",
+        "U zofik’ ezinsukwini, Ezingasapheli!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Se ngi buzile ibutho, Ingoma yebutho ithi:",
+        "Ngesibindi ngi zokulwa, Ngay’inkemba yodwa",
+        "Ngakho: U ngabusakhala, Empini bekezela-",
+        "Umvuz’ u phiw’ ophumile, Nxa esenqobile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi buzile into zonke, Zi sho ngazwi linye zonke;",
+        "Isikhathi si yaphela, Ikhaya li vele.",
+        "Ngakho: U ngabusakhala, Iziboniso zi yanda",
+        "Konkana ku yabubula, Ku fun’ inkululo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ekhaya a kusekude, Yeka! Umkhumbulo omhle;",
+        "Thokoza ke wena mhambi, Sul’ izinyembezi.",
+        "Ngakho: U ngabusukhala; Si zohlangana phambili,",
+        "Izinhlupho zi phelile: Emzin’ othulile."
+      ]
+    }
+  ],
+  "revision": 1
+}

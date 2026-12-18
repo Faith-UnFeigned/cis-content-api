@@ -1,0 +1,84 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Fumu Yithu Yikwizaso",
+  "title_english": "The Coming King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu yithu yikwizaso,",
+        "Lyo yikafwira ise:",
+        "Kweni watuwa mu mtima,",
+        "Wazamruta nayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inya, mwe, pamryango,",
+        "Yesu wali nadi pamryango;",
+        "Wakwizaso (nadi) Wakwizaso (Fumu)",
+        "Inya wali pa mryango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vimanyikwiro vyakeso,",
+        "Vikufiskika nadi 'mwe;",
+        "Luwiro tamkumuwona,",
+        "Wakwiza m'mabingu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inya, mwe, pamryango,",
+        "Yesu wali nadi pamryango;",
+        "Wakwizaso (nadi) Wakwizaso (Fumu)",
+        "Inya wali pa mryango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mungalawiskanga m'charu,",
+        "Kupenja penja mutende;",
+        "Pakwiza kwa Fumu Yesu,",
+        "Yizam'mazga nyifwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inya, mwe, pamryango,",
+        "Yesu wali nadi pamryango;",
+        "Wakwizaso (nadi) Wakwizaso (Fumu)",
+        "Inya wali pa mryango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pakunjira m'charu chipya,",
+        "Tamkhala kwa myirayira;",
+        "Kulje nthenda na nyifwa,",
+        "Kwa mtatakuya swi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inya, mwe, pamryango,",
+        "Yesu wali nadi pamryango;",
+        "Wakwizaso (nadi) Wakwizaso (Fumu)",
+        "Inya wali pa mryango."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "index": "181",
+  "number": 181,
+  "title": "Re Letile Re Lebeletše",
+  "title_english": "Waiting And Watching",
+  "hymnal_references": "AH 181 CH 398",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nako ya go tla ga e tsejwe",
+        "Mantšiboa goba mesong",
+        "Goba e ka ba ka masa",
+        "Goba le bošegogare",
+        "Goba e ka ba mosegare",
+        "Re lete re lebeletše",
+        "Mabone 'a ren'a se time",
+        "Re letile hlokomelong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le... ta, Lebe.... lela",
+        "Le... ta, Lebe... lela",
+        "(Re letile, Re go lebeletše)",
+        "(Re letile, Re go lebeletše)",
+        "Le... ta, lebe.... lela",
+        "Re santše re go letile",
+        "(Re letile, Re go lebeletše)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke gopola pelohlomogi",
+        "Ka theko e re rekilweng",
+        "A tšwa madulong a bogoši",
+        "Go tlo hwela batimedi",
+        "Ke tseba ge a tlo thaba",
+        "Ge ba barekolotšwego",
+        "Ba thaba tshepong ya bo bowa",
+        "Ba letile hlokomelong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le... ta, Lebe.... lela",
+        "Le... ta, Lebe... lela",
+        "(Re letile, Re go lebeletše)",
+        "(Re letile, Re go lebeletše)",
+        "Le... ta, lebe.... lela",
+        "Re santše re go letile",
+        "(Re letile, Re go lebeletše)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jeso Morekolodi wa ka",
+        "O tseba le tshepo ya ka",
+        "Ke go bona ka mahlo",
+        "Ke go kwe o nkamogela",
+        "Mohlang o tla Moahlodi",
+        "Ba bangwe ba tlo go tšhaba",
+        "Nna ke bone mogwera",
+        "Ke letile hlokomelong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le... ta, Lebe.... lela",
+        "Le... ta, Lebe... lela",
+        "(Re letile, Re go lebeletše)",
+        "(Re letile, Re go lebeletše)",
+        "Le... ta, lebe.... lela",
+        "Re santše re go letile",
+        "(Re letile, Re go lebeletše)"
+      ]
+    }
+  ]
+}

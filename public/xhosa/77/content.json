@@ -1,0 +1,75 @@
+{
+  "index": "077",
+  "number": 77,
+  "title": "Ndiyathanda Ukuxela Indaba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imnandi, au, imnandi Indab’ yaphezulu;",
+        "Kwa neyothando lwaKhe. Kumnand’ ukuyitsho;",
+        "Inenceba nothando Lona lwenyaniso,",
+        "Iya ndanelisa mna Phezu kwento zonke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kumnand’ ukuyilanda, Indaba yaphezulu.",
+        "Ngo-Yesu no-bukhosi, Yena u-Msindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imnandi, au, imnandi, Iya mangalisa,",
+        "Idlula namaphupha Indaba yothando;",
+        "Kumnand’ ukuyilanda, Kuba yandinceda,",
+        "Kungoko ndakuxoxa Indaba yothando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kumnand’ ukuyilanda, Indaba yaphezulu.",
+        "Ngo-Yesu no-bukhosi, Yena u-Msindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imnandi, au, imnandi, Ndiyi phinda njalo,",
+        "Nangokuphindwa kwayo Imnandi, imnandi;",
+        "Kumnandi ukuyitsho Kwabangayaziyo,",
+        "Lendaba yosindiso evela e’Zwini"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kumnand’ ukuyilanda, Indaba yaphezulu.",
+        "Ngo-Yesu no-bukhosi, Yena u-Msindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Imnandi, au, imnandi Ngokukakhulu kum,",
+        "Ndiyi langazelela, Ngayo intliziyo yam;NaKhona ezulwini Ndiya kuyivuma,",
+        "Indaba yoluthando, Indaba endala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kumnand’ ukuyilanda, Indaba yaphezulu.",
+        "Ngo-Yesu no-bukhosi, Yena u-Msindisi."
+      ]
+    }
+  ],
+  "revision": 1
+}

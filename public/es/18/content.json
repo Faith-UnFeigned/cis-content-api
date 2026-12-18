@@ -1,0 +1,38 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Load al Padre",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Load al Padre por su gracia eterna;",
+        "quien tiernamente cuida de sus hijos.",
+        "Ángeles, alabad. Alabadle, cielos.",
+        "Load a Jehová."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Load al Hijo, Salvador amante,",
+        "que compasivo vela por sus hijos.",
+        "Ancianos, jóvenes, padres, niños alabad",
+        "a cristo el Redentor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Load al Santo Espíritu divino,",
+        "que fue enviado para bendecirnos.",
+        "Que tu presencia llene nuestras vidas,",
+        "Santo Consolador."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "360",
+  "number": 360,
+  "title": "Wisubika Kwihana Nshuti",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wisubika kwihana nshuti;",
+        "Ni nko kubwir'Umwuka Wera,",
+        "Ngo genda rwose,",
+        "Jye nzihan'undi munsi.",
+        "Mbega ng'uribuza amahirwe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wisubika kwihana nshuti;",
+        "Dore Yes'atez'ibiganza.",
+        "Ihan'uyu munsi, emer'umusange;",
+        "Aguh'ubugingo agukize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wisubika kwihana nshuti;",
+        "Dor'igihe kirarangiye.",
+        "Rwos'igihe cy'imbabazi kirashize,",
+        "Fatirana bwang'usange Yesu."
+      ]
+    }
+  ]
+}

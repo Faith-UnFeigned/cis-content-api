@@ -1,0 +1,51 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Nyigiza Hafi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyigiza hafi, mbane nawe;",
+        "Nta cyandutira kubana nawe.",
+        "Ngumisha mu gituza cyawe;",
+        "Mpisha nibere mu buhungiro;",
+        "Mpisha nibere mu buhungiro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyigiza hafi, ntacyo mfite;",
+        "Ntacyo nzanyehw'ituro ry'Umwami,",
+        "Kerets'umutim'ushavuye;",
+        "Mpa kuhagizw'amaraso yawe;",
+        "Mpa kuhagizw'amaraso yawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyigiza hafi, Mwami wanjye;",
+        "Nishimiye gucika ku byaha.",
+        "Ndeke kwikuza n'ubwibone;",
+        "Umpe Yes'Umwami wambambiwe;",
+        "Umpe Yes'Umwami wambambiwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nyigiza hafi, ngihumeka;",
+        "Kugez'ubwo nzager'i Budapfa;",
+        "Maze mu bihe bidashira,",
+        "Nzibere hafi y'Umwami wanjye;",
+        "Nzibere hafi y'Umwami wanjye."
+      ]
+    }
+  ]
+}

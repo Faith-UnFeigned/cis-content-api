@@ -1,0 +1,50 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "What A Friend We Have In Jesus.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "What a friend we have in Jesus,",
+        "All our sins and griefs to bear!",
+        "What a privilege to carry to carry,",
+        "Ev’rything to God in prayer.",
+        "O what peace we often forfeit,",
+        "O what needless pain we bear,",
+        "All because we do not carry,",
+        "Ev’rything to God in prayer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Have we trials and temptations?",
+        "Is there trouble anywhere?",
+        "We should never be discouraged,",
+        "Take it to the Lord in prayer.",
+        "Can we find a friend so faithful,",
+        "Who will all our sorrows share?",
+        "Jesus knows our ev’ry weakness,",
+        "Take it to the Lord in prayer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Are we weak and heavy laden,",
+        "Cumbered with a load of care?",
+        "Precious Saviour, still our refuge,",
+        "Take it to the Lord in prayer;",
+        "Do thy friends despise, forsake thee?",
+        "Take it to the Lord in prayer;",
+        "In his arms he’ll take and shield thee,",
+        "Thou wilt find a solace there"
+      ]
+    }
+  ],
+  "revision": 1
+}

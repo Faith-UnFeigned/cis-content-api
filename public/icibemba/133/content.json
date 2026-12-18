@@ -1,0 +1,36 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Munsuminishe Nyende Nemwe",
+  "title_english": "O Let Me Walk",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munsuminishe nyende nemwe, Pamo nga Enoki wakale.",
+        "Njikate ku maboko yenu, Mu nsuminishe nande nemwe,",
+        "Nangwi nshila nshileimona, Katula 'ne nyende nemwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Teti njesho kwenda neka, Makumbi yafisha kumulu,",
+        "Masanso nayo yafula, Ama cusho, nayo bwingi,",
+        "Cimana naco capunga, Shikulu 'ne nyende nemwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbike amaboko palimwe Ndekakulwa ndesekela,",
+        "Inkoseshe namu nshila, Pakusenda ulupanda,",
+        "Ku Zion nsuke mfike katula 'ne nyende nemwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

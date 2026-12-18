@@ -1,0 +1,66 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Kuya Kuba Inyenyezi",
+  "title_english": "Will There Be Any Stars",
+  "hymnal_references": "CS 552 AH 355 CH 626",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndayeya sunu nyika eyo imbotu,",
+        "Nje ndiya kwenda ni lya bbila,",
+        "Muluse nendiya kuima a Jesu,",
+        "Hena ndiya kuba &#212;Nyenyezi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hena Musyini ula kuba &#212;Nyenyezi?",
+        "Nendiya kusika ku julu?",
+        "Nendiya kulyookezya a bal&#213; acolwe,",
+        "Hena ndiya kuba &#212;Nyenyezi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu nguzu zya Mwami andi munyonene,",
+        "Ndibe mbuli uvuna bantu,",
+        "Kuti Nyenyezi zimweka zibe zyangu,",
+        "Nendiya kulumbwa ku Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hena Musyini ula kuba &#212;Nyenyezi?",
+        "Nendiya kusika ku julu?",
+        "Nendiya kulyookezya a bal&#213; acolwe,",
+        "Hena ndiya kuba &#212;Nyenyezi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hena ndiya kukomana nda mubona,",
+        "Ndila ku mutolela bantu,",
+        "Ciya kundikomanisya cini cini,",
+        "Kuti nda pegwa Inyenyezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hena Musyini ula kuba &#212;Nyenyezi?",
+        "Nendiya kusika ku julu?",
+        "Nendiya kulyookezya a bal&#213; acolwe,",
+        "Hena ndiya kuba &#212;Nyenyezi?"
+      ]
+    }
+  ]
+}

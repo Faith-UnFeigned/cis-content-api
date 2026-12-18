@@ -1,0 +1,59 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Upenyu Mukutarisa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pamuchinjiko pane upenyu, Jesu Ati, \"Nditarise.\"",
+        "Pasi nepfuma ngezvenhando, Pamberi ndoona zvakanaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mune u-penyu muku-tarisa muchinjiko.",
+        "(Upenyu m’kutarisa pam’chinjiko vaKristu,)",
+        "Upenyu hwakanaka kutarisa Kalvari",
+        "(Upenyu hwakanaka tarisa paKalvari, pakalvari.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Apo ndakamutarisa Jesu, Iye Akanyemwerera,",
+        "Kuti ndava mumatambudzo, Muchinjiko unondisimbisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mune u-penyu muku-tarisa muchinjiko.",
+        "(Upenyu m’kutarisa pam’chinjiko vaKristu,)",
+        "Upenyu hwakanaka kutarisa Kalvari",
+        "(Upenyu hwakanaka tarisa paKalvari, pakalvari.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinozotarisa muchinjiko, Ndosimbira muchinjiko;",
+        "Hakuna anozoputsika Vanosimbira simba redenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mune u-penyu muku-tarisa muchinjiko.",
+        "(Upenyu m’kutarisa pam’chinjiko vaKristu,)",
+        "Upenyu hwakanaka kutarisa Kalvari",
+        "(Upenyu hwakanaka tarisa paKalvari, pakalvari.)"
+      ]
+    }
+  ],
+  "revision": 1
+}

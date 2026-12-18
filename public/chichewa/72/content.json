@@ -1,0 +1,54 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Tidzaima Bwanji Pa Chiweruzo?",
+  "title_english": "The Judgment Has Set",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chiweruziro ndithu chayambidwa, Mabukhu atsegulidwa;",
+        "Ndipo ntchito iri yonseyo M’lungu adzaweruza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodi ife tidzatani Pa tsiku lalikululo?",
+        "Kodi tidzafika kwa Iye machimo atatsukidwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ayamba kuweruza akufa, Msanga aweruza a moyo,",
+        "Mwa zolembedwa m’mabukhu, Adzaweruza onsewo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodi ife tidzatani Pa tsiku lalikululo?",
+        "Kodi tidzafika kwa Iye machimo atatsukidwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kodi tidzatani pa nthawiyo, Povumbulutsidwa machimo!",
+        "Podzaweruzidwa mlandu, Kodi tidzaloledwatu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodi ife tidzatani Pa tsiku lalikululo?",
+        "Kodi tidzafika kwa Iye machimo atatsukidwa?"
+      ]
+    }
+  ],
+  "revision": 1
+}

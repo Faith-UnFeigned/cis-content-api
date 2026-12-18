@@ -1,0 +1,84 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Tenen' As' Ekeene",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenen' as' ekeene",
+        "Gwer 'Omonene,",
+        "Basike bari 'abake",
+        "'Mogand' o Danieli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mobe buna Danieli,",
+        "Tenena mweka,",
+        "Mobe n'ogwancha",
+        "okonge timoiroka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bant' abange basir'",
+        "as' obwoba bwabo,",
+        "Ng'a mbab' abakong'u",
+        "babe buna Danieli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mobe buna Danieli,",
+        "Tenena mweka,",
+        "Mobe n'ogwancha",
+        "okonge timoiroka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bant' abanene mono",
+        "bare im'as'ense,",
+        "Mbagwe bakoumer",
+        "'omogand' o Danieli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mobe buna Danieli,",
+        "Tenena mweka,",
+        "Mobe n'ogwancha",
+        "okonge timoiroka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Imoki' ebendera",
+        "mobue 'babisa,",
+        "Moserie Saitani",
+        "as'eriogi ria Danieli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mobe buna Danieli,",
+        "Tenena mweka,",
+        "Mobe n'ogwancha",
+        "okonge timoiroka."
+      ]
+    }
+  ],
+  "revision": 2
+}

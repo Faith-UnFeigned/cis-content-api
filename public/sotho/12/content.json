@@ -1,0 +1,68 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Ho Mohloli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mohloli o teng oa mali, A tsoang ho ’’Moloki;",
+        "Baetsalibe ba kena teng, Ba hlatsuoe libe,",
+        "Ba hlatsuoe libe, Ba hlatsuoe libe,",
+        "Baetsalibe ba kena teng, Ba hlatsuoe libe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lesholu le shoang le’a thaba, Ho bona mohloli;",
+        "Le ’na ha ke le lits’ila, Nka hlapa selibeng,",
+        "Nka hlapa selibeng, Nka hlapa selibeng,",
+        "Le ’na ha ke le lits’ila, Nka hlapa selibeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mali a Hao Konyana ’shoang, Ha a na le phokolo;",
+        "Ha bohle ba lopollotsoe, Ba pholosoe sebeng",
+        "Ba pholosoe sebeng, Ba pholosoe sebeng,",
+        "Ha bohle ba lopollotsoe, Ba pholosoe sebeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Haesale ke bone tumelo, mohloli o folisang;",
+        "Lerato la Hao le pelong, Ho fihlela ke ’shoa,",
+        "Ho fihlela ke ’shoa, Ho fihlela ke ’shoa,",
+        "Lerato la Hao le pelong, Ho fihlela ke ’shoa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Morena O ntokiselitse, Leha ke sa ts’oanela;",
+        "Theko ea neo ea mali, “Bophelo ba gauda,”",
+        "Bophelo ba gauda, Bophelo ba gauda,",
+        "Theko ea neo ea mali, “Bophelo ba gauda.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ho teng pina e monate, Ke rorisa poloko;",
+        "Leleme le kokotletsang, Le nts’itsoe lebitleng.",
+        "Le nts’itsoe lebitleng, Le nts’itsoe lebitleng,",
+        "Leleme le kokotletsang, Le nts’itsoe lebitleng."
+      ]
+    }
+  ],
+  "revision": 1
+}

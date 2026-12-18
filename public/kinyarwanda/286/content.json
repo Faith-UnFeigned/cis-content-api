@@ -1,0 +1,37 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "Yes'Arakomang'Ubu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu arakomang'ubu, Mukingurire?",
+        "Aringing'umutima wanjye, Se mukingurire?",
+        "Muri wo harimw'ibyaha, N'umwijima n'agahinda.",
+        "Kristo ashaka ko musanga, Se mukingurire?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Se mubwiran'urukundo, Mukingurire?",
+        "Nakir'uwo Mwami w'ubuntu, Se mukingurire?",
+        "Ntantererana na hato, Ambabarir'ubugome.",
+        "Mbese namwimura burundu, Cyangwa munambeho?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umutima w'ubwibone, Ndawukinguye.",
+        "Mwakirany'ibyishimo byinshi, Ndamukinguriye.",
+        "Mukiza mwiza tubane, Undind'ibishuko byose,",
+        "Mb'amahor'iyo turi kumwe, Ngwino Mwami Yesu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Omotongi One",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Omotongi one,",
+        "bionsi pi nebiao;",
+        "Naye bweka kwabing'ete",
+        "Nay'ogonsesenia,",
+        "Naye bweka kwabing'ete",
+        "Nay'ogonsesenia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Egetongwa kiao,",
+        "Ing'a obogima,",
+        "Nyasae one ngotogie",
+        "omoy'ogotogie,",
+        "Nyasae one ngotogie",
+        "omoy'ogotogie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ninki ndakoe ko",
+        "bionsi bir'ebiao,",
+        "Nkeri keegwa keraisan",
+        "'obwanchani bwao,",
+        "Nkeri keegwa keraisan",
+        "'obwanchani bwao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Buya bwao bombeke",
+        "'nguru chia' igoro,",
+        "Kera ring'ana n'okogania",
+        "bib'ebiao pi,",
+        "Kera ring'ana n'okogania",
+        "bib'ebiao pi."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,41 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Lefatshe Ja Kwa Gae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lefatshe Ja Kwa Gae, Fatshing Ja Go Tsalwa;",
+        "Ga go ’sigo kwa Gae, Moso o’ sa khutleng;",
+        "Ke fegelelwa Gae. Botlhoko mo pelong,",
+        "Ga go setlhabi kwa Gae, Kwa ke atamelang;",
+        "Ga go setlhabi kwa Gae, Kwa ke atamelang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena’ Me O Kwa Gae, O Na Le Ba’ngele;",
+        "Ga go boleo kwa Gae, Ga go thaelo teng,",
+        "Dipina tsa kwa Gae Di Duma ditsebeng,",
+        "Fa ke gopola ka Legae, Dikeledi dia tswa.",
+        "Fa ke gopola ka Legae, Dikeledi dia tswa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Baagi Ba Kwa Gae Ba Mpiletsa Gone,",
+        "Kwa loso, bofutsana, Di sa tseneng mo Gae;",
+        "Lefatshe je ke tsetsweng; Kagiso godimo...",
+        "Jeso re tlisa kwa Gae O re rekolotse.",
+        "Jeso re tlisa kwa Gae O re rekolotse."
+      ]
+    }
+  ],
+  "revision": 1
+}

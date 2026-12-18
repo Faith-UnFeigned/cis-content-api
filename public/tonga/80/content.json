@@ -1,0 +1,69 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Beleka Mulimo",
+  "title_english": "To The Work",
+  "hymnal_references": "CS 576",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kamuya ba similimo bakwe Leza; Tucilile mu maulu a Mwami wesu,",
+        "Mazwi akwe alatupa nguzu lyoonse, Tubeleke ca nguzu a kutayowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Beleka mulimo, Beleka mulimo,",
+        "Tulinde antomwe, Limwi Mwami akaboole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka muya ba similimo bakwe Leza, Banzala, Kamuya muka basanine;",
+        "Kulemekwa kwesu takuka manipe, Nitwamana ku kambauka mulumbe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Beleka mulimo, Beleka mulimo,",
+        "Tulinde antomwe, Limwi Mwami akaboole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulimo mpouli ku bonse bayanda, Nkaambo bulelo bwa nyika buya kuwa;",
+        "Ndilyona izina lya Leza lyakala Aijwi lyompolola ilufutuko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Beleka mulimo, Beleka mulimo,",
+        "Tulinde antomwe, Limwi Mwami akaboole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Konyonesya lyonse mulimo umane; Batebuli baya kuseluka ansi;",
+        "A ku kala mu munzi waba nununwa Nja kuimba nyimbo izya kunununwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Beleka mulimo, Beleka mulimo,",
+        "Tulinde antomwe, Limwi Mwami akaboole"
+      ]
+    }
+  ]
+}

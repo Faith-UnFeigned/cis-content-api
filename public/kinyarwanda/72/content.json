@@ -1,0 +1,65 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Har'Imanz'ubu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Har'imanz'ubu;",
+        "Nta kitarondorwa,",
+        "Mbese tuzamera dute?",
+        "Tugez'imbere y'umucamanza,",
+        "Abony'ibyo twakoze byose?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuzakizwa n'ik'uwo munsi?",
+        "Tuzakizwa n'ik'uwo munsi?",
+        "Mbese tuzaba twiringanije?",
+        "Cyangwa tuzatsindwa n'ibyaha?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zatangiriye mu basinziriye,",
+        "Zizaza no mu bariho.",
+        "Tuzasuzumirwa mu byanditswe,",
+        "Nibyo bizaduhamya rwose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuzakizwa n'ik'uwo munsi?",
+        "Tuzakizwa n'ik'uwo munsi?",
+        "Mbese tuzaba twiringanije?",
+        "Cyangwa tuzatsindwa n'ibyaha?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tuzavug'iki tugeze mu manza,",
+        "Ibitabo bibumbuwe,",
+        "Umuntu wes'abwirw'imanza ze,",
+        "Atakibon'umurokora?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuzakizwa n'ik'uwo munsi?",
+        "Tuzakizwa n'ik'uwo munsi?",
+        "Mbese tuzaba twiringanije?",
+        "Cyangwa tuzatsindwa n'ibyaha?"
+      ]
+    }
+  ]
+}

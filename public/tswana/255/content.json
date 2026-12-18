@@ -1,0 +1,38 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Ke Ya Go Tlhoka Jeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Ya Go Tlhoga Jeso, Ka Ke Bofutsaneng;",
+        "Moeti le mojaki ’Ke na tsa lefatshe.",
+        "Ke tlhoka rato lwa ’Go, Go nkgomotsa tseleng,",
+        "Go nkgoga pelaelong, Go nna thata ya me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Tlhoka Pelo’a Jeso Go Utlwa Tlalelo,",
+        "Go bolela teko’a me, Go nthusa botlhokung.",
+        "Ke tlhoka Mo’a Boitshepo Go nthusta gore k’eng",
+        "Go mpontsha ka ga Jes’u, Go ntshupetsa Kwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke Ya Go Tlhoka Jeso, Mme Ke Tla Go Bona,",
+        "O le mo kgalalelong, teroneng jwa Gago,",
+        "Teng le b’o ba rekileng, Ke tla itumela",
+        "G’opela pako tsa ’Go, leba Morena, Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

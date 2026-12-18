@@ -1,0 +1,65 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Xa Sebe Bizwa Phezulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xa ixilongo likhala nexesha selidlule,",
+        "Kofika usuku olumi njalo,",
+        "Abasindiswayo behlanganiselwa kwelozwe,",
+        "Bebizwa phezulu ndakuba khona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xa sebe . . . bizwa phezulu,",
+        "Xa sebe . . . bizwa phezulu,",
+        "Xa sebe . . . bizwa phezulu,",
+        "Bebizwa phezulu ndakuba khona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngalo ntsasa yhoba ntle apho sebe vuswa bonke,",
+        "Boza benesimo esitsha ngoko;",
+        "Abanyuliweyo behlanganiselwa ekhaya,",
+        "Bebizwa phezulu ndakuba khona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xa sebe . . . bizwa phezulu,",
+        "Xa sebe . . . bizwa phezulu,",
+        "Xa sebe . . . bizwa phezulu,",
+        "Bebizwa phezulu ndakuba khona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Masiyisebenzele iNkosi lide litshone,",
+        "Masazisane ngothando lwe-Nkosi;",
+        "Singafa, uyaphela umsebenzi wethu apha,",
+        "Bebizwa phezulu ndakuba khona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xa sebe . . . bizwa phezulu,",
+        "Xa sebe . . . bizwa phezulu,",
+        "Xa sebe . . . bizwa phezulu,",
+        "Bebizwa phezulu ndakuba khona."
+      ]
+    }
+  ],
+  "revision": 1
+}

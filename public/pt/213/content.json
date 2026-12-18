@@ -1,0 +1,65 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Graça de Deus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Graça de Deus, infinito amor!",
+        "Graça do Céu, dom divinal!",
+        "Por Sua morte em amarga dor,",
+        "Cristo me trouxe este amor real."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Graça, graça,",
+        "Fonte de paz que Jesus me deu;",
+        "Graça, graça,",
+        "Graça maior que o pecado meu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fardos me oprimem, de angústia e dor,",
+        "Quando me vêm ondas do mal,",
+        "Mas pela graça do Salvador,",
+        "Tenho poder para ser leal."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Graça, graça,",
+        "Fonte de paz que Jesus me deu;",
+        "Graça, graça,",
+        "Graça maior que o pecado meu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Quão insondável o amor de Deus!",
+        "Traz salvação ao pecador.",
+        "Por esta graça que vem dos Céus",
+        "Sei que estarei com o meu Senhor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Graça, graça,",
+        "Fonte de paz que Jesus me deu;",
+        "Graça, graça,",
+        "Graça maior que o pecado meu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,76 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "'Mokristo Boka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Mokristo boka, 'Monen' ochikire;",
+        "'Gutwa n' enguba, N'omoro koboko",
+        "Umer' omotemi, Kor' omoremu;",
+        "Bun' omoremu, Rora omobisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'B' omoremu, B' omoremu",
+        "'B' omoremu, Rora omobisa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mechando neba, renda otegesie;",
+        "Toirana nyuma, Gokonywa tikoiyo",
+        "Meganda y'omosunte noyebue;",
+        "Bun' omoremu, Rora omobisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'B' omoremu, B' omoremu",
+        "'B' omoremu, Rora omobisa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Meromo ya Yeso Yerende mono;",
+        "Renda nomokia, Rwana goik'omoerio",
+        "As' arakorae Genda n'oboremu;",
+        "Bun' omoremu, Rora omobisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'B' omoremu, B' omoremu",
+        "'B' omoremu, Rora omobisa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nore nomotang'ani tibwoboa;",
+        "Nako' obuya, Akoremi' ogoke",
+        "Bwanchani bun' ensoko as' eroro;",
+        "Bun' omoremu, Rora omobisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'B' omoremu, B' omoremu",
+        "'B' omoremu, Rora omobisa"
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,53 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Kune Nzvimbo Yakanaka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kune nzvimbo yakanaka, Petyo pana Baba",
+        "Nzvimbo isina chitema , Petyo kuna Baba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Jesu Mununuri, makatuma pasi",
+        "Mutisvededze isu, petyo kuna Baba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kune nzvimbo yerufaro, Petyo kuna Baba",
+        "Apo takumbana Naye, Petyo kuna Baba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Jesu Mununuri, makatuma pasi",
+        "Mutisvededze isu, petyo kuna Baba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kune nzvimbo yezororo, Petyo kuna Baba",
+        "Nzvimbo iyo yerufaro, Petyo kuna Baba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Jesu Mununuri, makatuma pasi",
+        "Mutisvededze isu, petyo kuna Baba"
+      ]
+    }
+  ],
+  "revision": 1
+}

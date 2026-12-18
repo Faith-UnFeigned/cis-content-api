@@ -1,0 +1,68 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "O Ea Tla",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Monate ha litaba li tlela moeti, leha a le hole le lehae;",
+        "Kapeele-peele ’Moloki O tla hlaha, ’Me kapele ’muso’ tla ba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ea tla, O ea tla kapele, O tla lefats’eng lena hape;",
+        "Baeti ba khathetseng ba tla ea khanyeng, ha ’Moloki A tla ho busa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mabitla a baeti batho ba khale, a tla buloa joaleka pele;",
+        "Bongata bo robetseng le leoatleng, bo tla phela hape lefats’eng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ea tla, O ea tla kapele, O tla lefats’eng lena hape;",
+        "Baeti ba khathetseng ba tla ea khanyeng, ha ’Moloki A tla ho busa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re tla kopana lehaeeng la Edene, Re bine lipina tsa thabo,",
+        "Ho tsoa Leboea, Boroa, balopolloa ba tla khumamela Morena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ea tla, O ea tla kapele, O tla lefats’eng lena hape;",
+        "Baeti ba khathetseng ba tla ea khanyeng, ha ’Moloki A tla ho busa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Alleluya amen, Alleluya hape, kapele re tla ba teng bohle;",
+        "Lebelang ka ts’epo le nyakalleng ke hona, re roale moqhaka oa khanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ea tla, O ea tla kapele, O tla lefats’eng lena hape;",
+        "Baeti ba khathetseng ba tla ea khanyeng, ha ’Moloki A tla ho busa."
+      ]
+    }
+  ],
+  "revision": 1
+}

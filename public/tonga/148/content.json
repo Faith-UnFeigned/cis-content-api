@@ -1,0 +1,60 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Koonse A Jesu",
+  "title_english": "Anywhere With Jesus",
+  "hymnal_references": "CS 535 AH 224 CH 589 SDAH 508",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nendil&#213; a Jesu konse ndiya kuunka;",
+        "Muno munyika nandisolelela",
+        "Oko nkwa &#212;tako taku kukomana;",
+        "Nendiyenda a Jesu nsikayowi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufumbwa nkwendiya tandikayowi",
+        "Nendila&#213; Jesu ndiya kukomana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nendil&#213;a Jesu ndizi nseliindike;",
+        "Nobasiya bamwi uli andime,",
+        "Nokuba nzila izwide masunko;",
+        "Nendila&#213; Jesu ndiya kukomana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufumbwa nkwendiya tandikayowi",
+        "Nendila&#213; Jesu ndiya kukomana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nendil&#213; a Jesu nakuba mukoona",
+        "Mapenzi anyika na ndijata,",
+        "Ndilizi ndiya kubuka anguwe;",
+        "Nendil&#213;a a Jesu munzi wa luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufumbwa nkwendiya tandikayowi",
+        "Nendila&#213; Jesu ndiya kukomana."
+      ]
+    }
+  ]
+}

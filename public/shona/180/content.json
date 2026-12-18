@@ -1,0 +1,65 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "Hatizivi Nguva",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hat’zivi nguva Iyo Tenzi anouya",
+        "Zvioneso zvekuuya zvotaura",
+        "Apo ouya tozofara zvikuru",
+        "Hatizivi nguva"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Owuya... ngatirinde titende",
+        "Owuya... Hariruya! Hariruya!",
+        "Owuya nembiri yababa mumakore",
+        "Hatizivi nguva"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wane kupenya wanoda ruponeso",
+        "Kune idi muzvinyorwa zvake",
+        "Zvioniso zvinoti achauya zve",
+        "Hatizivi nguva"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Owuya... ngatirinde titende",
+        "Owuya... Hariruya! Hariruya!",
+        "Owuya nembiri yababa mumakore",
+        "Hatizivi nguva"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngatirindire nemwenje inopfuta",
+        "Tozo sebenza dakara Tenzi auye",
+        "Toimba nekufarira uyo musi",
+        "Hatizivi nguva"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Owuya... ngatirinde titende",
+        "Owuya... Hariruya! Hariruya!",
+        "Owuya nembiri yababa mumakore",
+        "Hatizivi nguva"
+      ]
+    }
+  ],
+  "revision": 1
+}

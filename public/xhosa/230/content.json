@@ -1,0 +1,56 @@
+{
+  "index": "230",
+  "number": 230,
+  "title": "Ndiyindlela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Njengemvu ezintabeni, Ndemka kuMsindisi;",
+        "Kubomi, noxolo, Ndingabuyela njani na?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi . . . yiNdlela . . . Bomi . . . Nyaniso,",
+        "(NdiyiNdlela, NdiyiNdlela, NdibuBomi kwaneNyaniso)",
+        "Akukho uza kuBawo ngaphandle kwam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iintsizi zindiphahlile, Sendifun’ iNkosi;",
+        "Abanye bathi, \"Le nale.\" Iphi iNyaniso?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi . . . yiNdlela . . . Bomi . . . Nyaniso,",
+        "(NdiyiNdlela, NdiyiNdlela, NdibuBomi kwaneNyaniso)",
+        "Akukho uza kuBawo ngaphandle kwam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndibuyela kwiNyaniso, U-Bomi neNdlela;",
+        "NguKristu okhokelela Ekhaya kuBawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi . . . yiNdlela . . . Bomi . . . Nyaniso,",
+        "(NdiyiNdlela, NdiyiNdlela, NdibuBomi kwaneNyaniso)",
+        "Akukho uza kuBawo ngaphandle kwam."
+      ]
+    }
+  ],
+  "revision": 1
+}

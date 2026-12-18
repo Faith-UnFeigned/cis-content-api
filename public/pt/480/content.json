@@ -1,0 +1,32 @@
+{
+  "index": "480",
+  "number": 480,
+  "title": "Em Tuas Mãos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Em Tuas mãos, em Tuas mãos,",
+        "Quero, óDeus, me colocar em Tuas mãos.",
+        "Vem mostrar-me, ó Senhor,",
+        "Teu carinho e Teu amor,",
+        "Meu temores vou depor",
+        "Em Tuas mãos."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Em Tuas mãos, em Tuas mãos,",
+        "Quero, óDeus, me colocar em Tuas mãos.",
+        "Esta é minha oração,",
+        "Ter a vida em Tuas mãos,",
+        "Toma pois meu coração",
+        "Em Tuas mãos."
+      ]
+    }
+  ],
+  "revision": 1
+}

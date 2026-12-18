@@ -1,0 +1,49 @@
+{
+  "index": "116",
+  "number": 116,
+  "title": "Mtima Walemedwa Ko?",
+  "title_english": "Nothing For Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mtima walemedwa ko, Yesu alibe malo?",
+        "Muli tchimo lokha ko, Yesu alibe malo?",
+        "Iye wangoimatu, Agogoda mtimamo,",
+        "Adandaulira ’we, Kodi alibe malo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nthawiyo wataya ko, Sugwira nchito yake?",
+        "Mphamvuzo watayanso, Sugwira ntchito yake?",
+        "Sunaleke tchimolo, Sunakope munthuyo?",
+        "Sunabweze mlendoyo, Sugwira nchito yake?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wangofuna dzikoli, Nthawi ya Yesu ’libe?",
+        "Ntchito yake waleka, Nthawi ya Yesu ’libe?",
+        "Ungotsata dzikoli, Chuma ndi zoipazi,",
+        "Kudzikondweretsa ’we, Nthawi za Yesu ’libe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ee, masamba okhawo, Wamana Yesu mphatso?",
+        "Mmanja mwako muli mbe, Wamana Yesu mphatso?",
+        "Sunasunge kanthui, Sunagwire ntchitoyo?",
+        "Sudzakondwa tsikulo, Pakuonatu Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

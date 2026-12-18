@@ -1,0 +1,36 @@
+{
+  "index": "330",
+  "number": 330,
+  "title": "Lemekeza Mlungu Tate",
+  "title_english": "Groly Be To God The Father",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lemekeza Mlungu ’tate, Lemekeza Mwananso,",
+        "Lemekeza, Mlungu Mzimu, Mlungu Mmodzi mkuruyo;",
+        "Lemekeza, lemekeza, Mlungu wathu yemweyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mlemekeze, anaconda, Natisuka m’mtimamo,",
+        "Anatiombola ife, Tikhale nayeyo;",
+        "Lemekeza, lemekeza, Yesu Mbuye nsembeyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lemekeza Mfumu yathu, Mfumu, Mlengi wathuyo,",
+        "Apambana anthu onse, Pansi ndi kumwambako;",
+        "Lemekeza, lemekeza, Mfumu ya mafumuyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,61 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "N'Igihe Cyo Gusengat",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "N'igihe cyo gusenga, Umwam'ari hafi,",
+        "Kand'adufitiy'ibambe rya kibyeyi.",
+        "Tumuganyir'ibyacu, Dushir'agahinda;",
+        "Mbeg'ihumure ryiza, ryo kumvikana nawe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "N'igihe cyiza cyo kuramy'Umwami,",
+        "Mbeg'ihumure ryiza,",
+        "ryo kwibanira na we!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "N'igihe cyo gusenga, no gushyikirana,",
+        "N'Imana yac'ihor'ituzirikana,",
+        "Iturem'agatima, tub'indahangarwa;",
+        "Mbeg'ihumure ryiza, ryo kumvikana nawe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "N'igihe cyiza cyo kuramy'Umwami,",
+        "Mbeg'ihumure ryiza,",
+        "ryo kwibanira na we!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "N'igihe cyo gusenga, twiringiye Yesu.",
+        "Twizeye kw'azaduh'ibyo, tumusaba,",
+        "Kukw'atangan'ubuntu, ataziganije.",
+        "Mbeg'ihumure ryiza, ryo gutabarwa nawe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "N'igihe cyiza cyo kuramy'Umwami,",
+        "Mbeg'ihumure ryiza,",
+        "ryo kwibanira na we!"
+      ]
+    }
+  ]
+}

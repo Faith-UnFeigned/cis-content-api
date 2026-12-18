@@ -1,0 +1,38 @@
+{
+  "index": "198",
+  "number": 198,
+  "title": "Mukutuli Wa Batu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mukutuli wa batu, u yema feela, kin'i;",
+        "Mane busihu bute, zazi li likele?",
+        "Kin' u yemi ka buzwa, ku litela ba ban'wi?",
+        "Se i li musihali, kin' u yemi feela?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A ku zwe fa malundu, 'zazi ha li punya,",
+        "U si ke wa litela musihali tuna;",
+        "Mi u tahe ka maata, u sike wa saba,",
+        "Lizazi ni salami, sebeza ka nako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ba ni butali tota, tuhela lifoso;",
+        "U si tuheli zibo ye tokwa ki batu,",
+        "U swale musebezi wa Mulena Jesu,",
+        "Mi mushukwe wa gauda ki ona mupuzo."
+      ]
+    }
+  ],
+  "revision": 1
+}

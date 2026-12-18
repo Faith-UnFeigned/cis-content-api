@@ -1,0 +1,48 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Dieu, en qui notre espoir",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dieu, en qui notre espoir se fonde,",
+        "Les anges te rendent l’honneur ;",
+        "Maître de la terre et de l’onde,",
+        "Tu es pour nous plein de douceur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Les rois, les grands de notre monde,",
+        "Devant toi se prosterneront ;",
+        "Et remplis d’une paix profonde",
+        "Tous les peuples te serviront."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le malheureux criant sa peine,",
+        "Celui dont la vie est brisée,",
+        "Sera délivré de la haine",
+        "Et jouira de tes bontés."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Béni sois-tu, Seigneur de gloire,",
+        "Béni soit ce jour merveilleux",
+        "Où les tiens verront la victoire",
+        "De leur Sauveur venu des cieux."
+      ]
+    }
+  ],
+  "revision": 1
+}

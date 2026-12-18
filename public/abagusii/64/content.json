@@ -1,0 +1,50 @@
+{
+  "index": "064",
+  "number": 64,
+  "title": "Ko ndabe Amo Na Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ko ndabe amo na Yeso,",
+        "Nyigw' Amang'ana' Amaya!",
+        "Aase agiya ndabe,",
+        "Mbe aroro botambe!",
+        "Kondabe amo na Yeso,",
+        "Ning'inyore botambe;",
+        "Bwanchani bwaye n'obuya,",
+        "Bwankonyire kegima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kondabe amo na Yeso,",
+        "Ase ndasesenigwe;",
+        "'Bibe biane motigere,",
+        "Anyare gontimokia",
+        "Kondabe amo na Yeso,",
+        "Ninyare komosaba,",
+        "Ere nang' Obuya bwaye,",
+        "Na kondemia botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Onsesenie, Omotoria,",
+        "Kondabe amo n'Aye",
+        "Nyoroki' obwanchani Bwao,",
+        "Ndore obosio bwao",
+        "'Monene ngwekane Yeso,",
+        "Omochenu bun' Ere",
+        "Kondabe amo na Yeso,",
+        "Nere obuya bwane."
+      ]
+    }
+  ],
+  "revision": 2
+}

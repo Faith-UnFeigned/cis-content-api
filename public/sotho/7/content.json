@@ -1,0 +1,53 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Mahakoe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mohlang A tlang, Mohlang A tlang ho etsa mahakoe;",
+        "E leng a Hae a bohlokoa, baratuoa ba Hae"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tje ka naleli mesong,bona moqhakeng oa Hae;",
+        "Ba tla phatsima botleng, moqhakeng oa Hae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O tla phutha, O tla phutha, mahakoe a Hae;",
+        "Ba hloekileng le ba khanyang, baratuoa ba Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tje ka naleli mesong,bona moqhakeng oa Hae;",
+        "Ba tla phatsima botleng, moqhakeng oa Hae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le bana ba banyenyane, ba ratang Jesu;",
+        "Ke mahakoe a bohlokoa, baratuoa ba Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tje ka naleli mesong,bona moqhakeng oa Hae;",
+        "Ba tla phatsima botleng, moqhakeng oa Hae."
+      ]
+    }
+  ],
+  "revision": 1
+}

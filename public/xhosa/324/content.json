@@ -1,0 +1,44 @@
+{
+  "index": "324",
+  "number": 324,
+  "title": "Thetha, Nkosi, Ndilindele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thetha, Nkosi, ndilindele Oko kuthethwayo kum;",
+        "Elolizwi lenkuthazo Malivakaliswe kum.",
+        "Ndimamele, Nkosi yam, Theth’ ilizwi laKho kum."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuze ndibe nokuqonda, Malibizw’ igama lam;",
+        "Ndibe nokukulandela Wen’ ongu-Malusi wam;",
+        "Kumadlelo amahle, Apho ndonwaba khona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Noko ndingento yalutho Maundive Nkosi yam;",
+        "Nguwe wedwa olwaziyo, Ulangazelelo lwam;",
+        "Uyazaz’ intswelo zam, Mandisikelelwe nam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Thetha, ndiv’ ilizwi laKho, Ndizilungiselele",
+        "Ukufeza ngenyameko Wonk’ umyalezo waKho;",
+        "Ndimamele, Nkosi yam, Elolizwi laKho kum."
+      ]
+    }
+  ],
+  "revision": 1
+}

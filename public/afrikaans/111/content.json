@@ -1,0 +1,84 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Van Die Liefde Van Die Heer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Van die liefde van die Heer",
+        "Wil ek sing, soos Hy my leer,",
+        "Want Hy het Sy hof verlaat,",
+        "Om vir my die kruis te dra."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ek wil van Sy liefde sing,",
+        "Ewig loof my siel die Heer;",
+        "Hy moes sterf dat ek mag leef,",
+        "Van Sy liefde sal ek sing."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eer 'n traan my oog verdof,",
+        "Het die Heer oor my geween;",
+        "Voordat ek kon spreek of bid,",
+        "Het die Heer gebid, alleen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ek wil van Sy liefde sing,",
+        "Ewig loof my siel die Heer;",
+        "Hy moes sterf dat ek mag leef,",
+        "Van Sy liefde sal ek sing."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O hoe groot die liefde Gods!",
+        "Niemand sal ooit kan verstaan",
+        "Hoedat Hy my van my skuld",
+        "So genadiglik ontslaan."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ek wil van Sy liefde sing,",
+        "Ewig loof my siel die Heer;",
+        "Hy moes sterf dat ek mag leef,",
+        "Van Sy liefde sal ek sing."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Niks het ek vir Hom gedoen,",
+        "Hoe kon Hy my so bemin!",
+        "U het reeds my hart gewen;",
+        "Help my U nog meer bemin."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ek wil van Sy liefde sing,",
+        "Ewig loof my siel die Heer;",
+        "Hy moes sterf dat ek mag leef,",
+        "Van Sy liefde sal ek sing."
+      ]
+    }
+  ],
+  "revision": 1
+}

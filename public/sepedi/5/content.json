@@ -1,0 +1,65 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "A Gae Ke Kgole Na?",
+  "title_english": "How Far From Home",
+  "hymnal_references": "AH 414 CH 665",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gae ke kgole kudu na?",
+        "Ke botšišitše moleti",
+        "A re 'šego bofetile",
+        "Bjale go tla masa",
+        "Ka gona O se sa lla",
+        "Eupša sepela ka tshepo",
+        "O tlo fihla matšatšing",
+        "Ao a sa feleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke botšišitšese hlopeng",
+        "Košaya sona ke e reng",
+        "Ka sebete ke tlo lwa ntwa",
+        "Ka tshosa le bora",
+        "Ka gona O se sa lla",
+        "Ntweng o kgotlelele",
+        "Moputso ke wa mofenyi",
+        "ge jetšea fentse:"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke botšišitše 'long tšohle",
+        "Di re ka lentšu le letee",
+        "'Nako yona e a fela",
+        "Gae le bonale",
+        "Ka gona o se sa lla",
+        "Di pontšho di a bonala",
+        "Dilo tšohle di tsetsela",
+        "Di nyoretšwe Khutšo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gae ga go sa le kgole",
+        "A kakanyo e botse bjang",
+        "E ba thabong molelere",
+        "Phumola megokgo",
+        "Ka gona O se sa lla",
+        "Re tlo kopana kwa pele",
+        "Matshwenyego a fedile",
+        "Motseng wa khutšo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "index": "326",
+  "number": 326,
+  "title": "Mpingo Wa Akristu ’Fe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpingo wa Akristu ’fe, tikondwra mwa Ambuye",
+        "Tinka m’dziko labwino, tikondwera mwa Ambuye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpulumutsi, Mtitsogoze bwino bwino,",
+        "Pakupita kunka mmwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Timayenda bwinotu, tikondwera mwa Ambuye",
+        "Tigonjetsa mdaniyo, tikondwera mwa Ambuye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpulumutsi, Mtitsogoze bwino bwino,",
+        "Pakupita kunka mmwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Msanga tidzapumadi, tikondwera mwa Ambuye",
+        "Tidzabvala kronayo, tikondwra mwa Ambuye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpulumutsi, Mtitsogoze bwino bwino,",
+        "Pakupita kunka mmwambamo."
+      ]
+    }
+  ],
+  "revision": 1
+}

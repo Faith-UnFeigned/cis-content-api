@@ -1,0 +1,54 @@
+{
+  "index": "335",
+  "number": 335,
+  "title": "Pofunafuna M’malembo Ace",
+  "title_english": "Searching The Scriptures",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pofunafuna m’malembo ace, Pofuna Mpulumutsiyo,",
+        "Momwe tikumva za Ambuye, Bible amati c’ani ko?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pita, kafunse, ati Mfumu, Ka’mba ka iwe, ndinetu",
+        "Pita, gogoda khomo lace, Komwe udzapumulako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pofunafuna m’malembo ace, Tiri kufuna njirayo",
+        "Yonka ku mzinda wopambana, Bible amati c’ani ko?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pita, kafunse, ati Mfumu, Ka’mba ka iwe, ndinetu",
+        "Pita, gogoda khomo lace, Komwe udzapumulako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pofunafuna m’malembo ace, Pofuna otaikawo,",
+        "Kuwatsogoza kwa Ambuye, Bible amati c’ani ko?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pita, kafunse, ati Mfumu, Ka’mba ka iwe, ndinetu",
+        "Pita, gogoda khomo lace, Komwe udzapumulako."
+      ]
+    }
+  ],
+  "revision": 1
+}

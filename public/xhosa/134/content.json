@@ -1,0 +1,53 @@
+{
+  "index": "134",
+  "number": 134,
+  "title": "Uthando Olungummangaliso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngentlokoma ephakame Umphefumlo wam uvuma;",
+        "Uphina kodwa ovuma Ngothand’ olungummangaliso?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oluthando! Oluthando! Uthando luka-Yesu!",
+        "Oluthando! Oluthando! Uthando luka-Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Emini nase busuku, Luluxolo nokuzola,",
+        "Luliyeza kwa namandla, Lona uthando luka-Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oluthando! Oluthando! Uthando luka-Yesu!",
+        "Oluthando! Oluthando! Uthando luka-Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndakubiza, ndixolelwa, Ndakuwa ndiphakanyiswe;",
+        "Ebomini nasekufen’ Lunjal’ uthando luka-Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oluthando! Oluthando! Uthando luka-Yesu!",
+        "Oluthando! Oluthando! Uthando luka-Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,76 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Riu Nikuraatuka (NK 92)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rĩu nĩkuratuka, Andu othe mahuruke,",
+        "Nĩtugucokia ngatho",
+        "Tuona njata na mweri, ikengete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngai wĩ Mũtheru, Wĩ Mũnene,",
+        "Wathaga kũndũ guothe,",
+        "Thĩ-ĩno ona matu-inĩ, Wĩ Mũtheru"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "We Mũgai wa muoyo, Wathaga kũndũ guothe",
+        "Tũmenyerere wega, Tondũ We wĩ hakuhĩ",
+        "Nginya gũkĩe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngai wĩ Mũtheru, Wĩ Mũnene,",
+        "Wathaga kũndũ guothe,",
+        "Thĩ-ĩno ona matu-inĩ, Wĩ Mũtheru"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wendo waku mũnene, ũtũikũrũkĩre,",
+        "Twarĩrie wega waku, Ta njata cĩa matu-inĩ",
+        "Nginya gũkĩe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngai wĩ Mũtheru, Wĩ Mũnene,",
+        "Wathaga kũndũ guothe,",
+        "Thĩ-ĩno ona matu-inĩ, Wĩ Mũtheru"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na rĩrĩa ũgoka thĩ, ũtũtware Igũrũ",
+        "We Ngai wa araika, Tũgatũũrania nawe",
+        "Nginya tene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngai wĩ Mũtheru, Wĩ Mũnene,",
+        "Wathaga kũndũ guothe,",
+        "Thĩ-ĩno ona matu-inĩ, Wĩ Mũtheru"
+      ]
+    }
+  ],
+  "revision": 1
+}

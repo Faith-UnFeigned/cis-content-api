@@ -1,0 +1,49 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "Porque Ele vive",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Deus enviou Seu Filho amado",
+        "Para sofrer em meu lugar;",
+        "Na cruz morreu mas vivo agora está,",
+        "Pois ressurgiu e para sempre viverá."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Coro:",
+        "Porque Ele vive, posso crer no amanha;",
+        "Porque Ele vive, temor não há",
+        "Eu sei que minha vida não será mais vã,",
+        "Pois meu futuro em Suas mãos agora está."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Quão grato é viver com Cristo,",
+        "E desfrutar Seu doce amor,",
+        "E certo estar de Sua proteção,",
+        "Nos dias calmos ou nas horas de aflição."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "E quando, enfim, chegar a hora",
+        "De aqui cessar o meu viver,",
+        "Não temerei, pois Cristo vivo está,",
+        "E eu viverei , pois, vida nova me dará."
+      ]
+    }
+  ],
+  "revision": 1
+}

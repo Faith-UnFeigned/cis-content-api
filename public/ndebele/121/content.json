@@ -1,0 +1,68 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Ngocula Ngothando",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngocula ngaY’ uJesu Ngothando wangithanda",
+        "Washiya lon’ izulu Wafa eKalvari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngocula ngaY’ uJesu, Ngi cule ngi mukhethe",
+        "Wafa ngi ze ngi phile, Ngocula ngob’eng’thanda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Phambi ko-ba ngi khale uJesu wang’ khalela",
+        "Phambi ko-bang’ thandaze uJesu wang’ nxusela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngocula ngaY’ uJesu, Ngi cule ngi mukhethe",
+        "Wafa ngi ze ngi phile, Ngocula ngob’eng’thanda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lunzul’ uthando lwAkhe Umhlaba u ngel’ qonde",
+        "Nezono zam’ ezimbi Zenziwe zabamhlophe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngocula ngaY’ uJesu, Ngi cule ngi mukhethe",
+        "Wafa ngi ze ngi phile, Ngocula ngob’eng’thanda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Akukho kim’ okuhle, uJesu wangithanda",
+        "Jehova ngamukele Ngi size ngi ku thande"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngocula ngaY’ uJesu, Ngi cule ngi mukhethe",
+        "Wafa ngi ze ngi phile, Ngocula ngob’eng’thanda"
+      ]
+    }
+  ],
+  "revision": 1
+}

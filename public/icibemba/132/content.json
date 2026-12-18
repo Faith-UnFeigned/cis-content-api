@@ -1,0 +1,69 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Mbe Pepi Nolupanda",
+  "title_english": "Near The Cross",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbe pepi no lupanda, Ekafukauka,",
+        "Ukundapwa kwa bonse, Kufuma ku Mfumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M’lupanda M‘lupanda, Elulumbi lwandi,",
+        "Kufiko mweo wandi, Ukatushe kulya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uluse no kutemwa Pepi no lupanda,",
+        "No lubuto pali'ne, Nalunshinguluka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M’lupanda M‘lupanda, Elulumbi lwandi,",
+        "Kufiko mweo wandi, Ukatushe kulya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Palupanda ndemona Umwana wa mpanga,",
+        "Ungafwa kuba pepi, Pepi fye na Iwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M’lupanda M‘lupanda, Elulumbi lwandi,",
+        "Kufiko mweo wandi, Ukatushe kulya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Apepi no lupanda nakulalolela,",
+        "Nsuke mfike kwishilya, 'Shilya lya mumana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M’lupanda M‘lupanda, Elulumbi lwandi,",
+        "Kufiko mweo wandi, Ukatushe kulya."
+      ]
+    }
+  ],
+  "revision": 1
+}

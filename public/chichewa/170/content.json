@@ -1,0 +1,45 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Mulungu, Mfumu",
+  "title_english": "My Maker And My King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulungu, Mfumu ’Nu, Ndilibe mphamvutu,",
+        "Munandilenga, mundisunga Nthawi zonsezi.",
+        "Munandilenga, Mundisunga Nthawi zonsezi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndilibe winanso, Ndimatsamira ’Nu;",
+        "Zabwino zanu zipambana, Ndichitenji ko?",
+        "Zabwino zanu zipambana, Ndichitenji ko?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndipatse chiyani ko? Poona zonsezi",
+        "Zakhala zanu kale ndithu.  Ndidzatani ko?",
+        "Zakhala zanu kale ndithu.  Ndidzatani ko?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mufuna mtimanga, Ndipatsa msangatu.",
+        "Ndikhale wanu nthawi zonse, Mndilandire ’ne.",
+        "Ndikhale wanu nthawi zonse, Mndilandire ’ne."
+      ]
+    }
+  ],
+  "revision": 1
+}

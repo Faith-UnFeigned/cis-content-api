@@ -1,0 +1,81 @@
+{
+  "index": "272",
+  "number": 272,
+  "title": "Kowala Intambo Iya Buumi",
+  "title_english": "Throw Out The Life Line",
+  "hymnal_references": "CS 544 AH 349 CH 624",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kowaala lutambo ilwa buumi,",
+        "Mukwesu uyanda kufutulwa,",
+        "Nguni ukonzya kumu futula?",
+        "Kuti afutuke ata fwi limbi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kowaala ntambo, Kowaala ntambo;",
+        "Umwi ula soweka, Kowaala ntambo,",
+        "Kowaala ntambo, Umwi ula nyikila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kowaalisya ntambo anguzu,",
+        "Uta sowi ciindi, Kofwambaana,",
+        "Langa wanyikila kofwambaana,",
+        "Kofwambaana mubwato uka futuke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kowaala ntambo, Kowaala ntambo;",
+        "Umwi ula soweka, Kowaala ntambo,",
+        "Kowaala ntambo, Umwi ula nyikila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kowaala ntambo kuba soweka,",
+        "Bala nyikila uko nkotazyi,",
+        "Myuuwo yamasunko, amapenzi,",
+        "Iya kubatola alwizi lubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kowaala ntambo, Kowaala ntambo;",
+        "Umwi ula soweka, Kowaala ntambo,",
+        "Kowaala ntambo, Umwi ula nyikila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ciindi caku futusya casika,",
+        "Tukabe ambabo kumulonga,",
+        "Kofwamba mukwesu uta muki,",
+        "Kowaala ntambo uba futule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kowaala ntambo, Kowaala ntambo;",
+        "Umwi ula soweka, Kowaala ntambo,",
+        "Kowaala ntambo, Umwi ula nyikila."
+      ]
+    }
+  ]
+}

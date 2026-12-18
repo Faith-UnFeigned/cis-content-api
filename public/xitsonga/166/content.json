@@ -1,0 +1,42 @@
+{
+  "index": "166",
+  "number": 166,
+  "title": "Ribye Ra Masungulo",
+  "title_english": "Rock Of Ages",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ribye Ra Masungulo, Ndzi Tumbela Ka WEna, Ngati Leyi Mpfempfaka,",
+        "Hlangutini Ra Wena, A Yi Hlantswe Vudyoho,",
+        "Ndzi Sala Ndzi Tengile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Hi Mintirho Yanga, Yi Nga Ndzi Khanisaka,",
+        "Ndzi Nga Lwa Hi Matimba, Ndzi Tshonisa Mihloti, Swi Nge Susi Vudyoho, Ndzi Ponise Xikwembu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Ndzi Tshembhanga Nchumu, Handle Ka Xihambani, Fihla Vusweti Byanga,",
+        "Tsetsela Hi Nsovo, Ndzi Ta Exihlobyeni, Ndzi Ponise Ku Loven."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Makun’win Ya Rendzo, Ndzi Ta Rindza Esirhen,",
+        "Ku Kondza Loko Yesu A Ta Ata Ndzi Pfuxa, Ribye Ra Masungulo,",
+        "Ndza Tumbela Ka Wena."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "index": "217",
+  "number": 217,
+  "title": "Niba Mvug'Ijambo Rito",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Niba mvug'ijambo rito, Rihumuriz'abandi,",
+        "Niba ndirimb'indirimbo, Ntibongere kwiheba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mana mfasha mvuge neza,",
+        "Mpa n'indirimbo nziza,",
+        "Mbashisha kurangurura,",
+        "Ngo byumvikane hose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Niba urukundo rwanjye, Rwahumuriz'abandi,",
+        "Niba nagir'icyo nkora, Kikunganir'abandi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mana mfasha mvuge neza,",
+        "Mpa n'indirimbo nziza,",
+        "Mbashisha kurangurura,",
+        "Ngo byumvikane hose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Niba nakor'umurimo, Ukaruhur'abandi,",
+        "Mana mp'urukundo rwinshi, Rutume mfash'abandi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mana mfasha mvuge neza,",
+        "Mpa n'indirimbo nziza,",
+        "Mbashisha kurangurura,",
+        "Ngo byumvikane hose."
+      ]
+    }
+  ]
+}

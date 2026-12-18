@@ -1,0 +1,68 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Ndiye Pothawira Pathu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbuye ali thanthwe lathu, Ndiye pothawira pathu;",
+        "Atipulumutsa m’zonse, Ndiye pothawira pathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyetu thanthwe lilomba, Ndi mthuzi nthawi yotentha;",
+        "Mtsogozi wa aulendo, Ndiye pothawira pathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa nthawi ya usikuwo, Ndiye pothawira pathu;",
+        "Palibe wotiopsa’fe, Ndiye pothawira pathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyetu thanthwe lilomba, Ndi mthuzi nthawi yotentha;",
+        "Mtsogozi wa aulendo, Ndiye pothawira pathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkana chigumula chidze, Ndiye pothawira pathu;",
+        "Mwa Mlungu tipeza bwino, Ndiye pothawira pathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyetu thanthwe lilomba, Ndi mthuzi nthawi yotentha;",
+        "Mtsogozi wa aulendo, Ndiye pothawira pathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Inu thanthwe lokondedwa, Ndinu pothawira pathu;",
+        "Khalani mthangati wathu, Ndinu pothawira pathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyetu thanthwe lilomba, Ndi mthuzi nthawi yotentha;",
+        "Mtsogozi wa aulendo, Ndiye pothawira pathu."
+      ]
+    }
+  ],
+  "revision": 1
+}

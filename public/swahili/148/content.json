@@ -1,0 +1,59 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Univute Karibu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Univute karibu Baba, unikumbatie,",
+        "Unisogeze kifuani, nataka pumziko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Univute karibu, (Vuta univute karibu)",
+        "Kwa kamba za upendo, (Kwa kamba, kamba za upendo)",
+        "Univute (Kwa kamba za upendo, univute karibu)",
+        "Karibu nawe. (Univute karibu)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Univute Mwokozi wangu, na tusiachane,",
+        "Mikono yako juu, yangu leo niione."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Univute karibu, (Vuta univute karibu)",
+        "Kwa kamba za upendo, (Kwa kamba, kamba za upendo)",
+        "Univute (Kwa kamba za upendo, univute karibu)",
+        "Karibu nawe. (Univute karibu)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Univute kwa roho yako, nifanane nawe,",
+        "Unioshe unihuishe, niwe safi huru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Univute karibu, (Vuta univute karibu)",
+        "Kwa kamba za upendo, (Kwa kamba, kamba za upendo)",
+        "Univute (Kwa kamba za upendo, univute karibu)",
+        "Karibu nawe. (Univute karibu)"
+      ]
+    }
+  ],
+  "revision": 1
+}

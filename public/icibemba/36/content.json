@@ -1,0 +1,36 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Ndemumona Imwe",
+  "title_english": "My Faith Looks Up To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndemumona Imwe, Muli pa Kalfali,",
+        "Mwana Lesa; Mumfwe shiwi lyandi. Mufumye ifibi,",
+        "Ndefwaya pe na pe. Kuba wenu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Peleni cikuku, Mukosho ‘mutima,",
+        "Ukubomba; Pantu mwamfwilile, Ndefwaya kutemwa,",
+        "No kubomba 'lelo Ne nshiku pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lintu ndi mu calo, Yafula macusho,",
+        "Mulensunga; Mfifi 'be kasuba, Mufumye bulanda,",
+        "Lelo ne nshiku pe, Ni 'ne wenu"
+      ]
+    }
+  ],
+  "revision": 1
+}

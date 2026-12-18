@@ -1,0 +1,60 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Ndefwaya Ukwimba Ishi Nyimbo",
+  "title_english": "Blessed Be The Name",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndefwaisha kwimbe-shi nyimbo, Lyashuka ishina lyenu:",
+        "Mfumu yandi iya lulumbi, Lyashuka ishina lyenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyashuke shina, Lyashuke shina,",
+        "Lyashuka ishina lyenu;",
+        "Lyashuke shina, Lyashuke shina,",
+        "Lyashuka ishina lyenu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni Yesu, e-shina lisuma; Lyashuka ishina lyenu;",
+        "Ku bantu a-babi-pa bonse, Lyashuka ishina Iyenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyashuke shina, Lyashuke shina,",
+        "Lyashuka ishina lyenu;",
+        "Lyashuke shina, Lyashuke shina,",
+        "Lyashuka ishina lyenu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wafumya ma-ka ya Satana; Lyashuka ishina lyenu;",
+        "Umulopa wakwe wawamya, Lyashuka ishina lyenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyashuke shina, Lyashuke shina,",
+        "Lyashuka ishina lyenu;",
+        "Lyashuke shina, Lyashuke shina,",
+        "Lyashuka ishina lyenu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "310",
+  "number": 310,
+  "title": "Nar'ase Y'obotimoko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nar'ase yobotimoko,",
+        "Ang'e na Nyasae;",
+        "'Gw'ebibe mbikogochanda,",
+        "Ange na Nyasae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aye Yes'Omoboria,",
+        "Korwa ase Nyasae,",
+        "Ir'abwo baganyete,",
+        "Ang'e na Nyasae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nar'as' okoremi 'okuya,",
+        "Ang'e na Nyasae,",
+        "'Gwo toumer' Omotoria,",
+        "Ang'e na Nyasae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aye Yes'Omoboria,",
+        "Korwa ase Nyasae,",
+        "Ir'abwo baganyete,",
+        "Ang'e na Nyasae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nar'as' obosibore,",
+        "Ang'e na Nyasae,",
+        "'S'omogoko n'omorembe,",
+        "Ang'e na Nyasae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aye Yes'Omoboria,",
+        "Korwa ase Nyasae,",
+        "Ir'abwo baganyete,",
+        "Ang'e na Nyasae."
+      ]
+    }
+  ],
+  "revision": 2
+}

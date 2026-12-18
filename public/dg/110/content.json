@@ -1,0 +1,38 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Descends, Esprit",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Descends, Esprit du Dieu vivant,",
+        "Tourne vers nous ta face;",
+        "Demeure en nous, et retrouvons,",
+        "Sur le chemin, ta trace."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Donne-nous des langues de feu,",
+        "L’unité fraternelle,",
+        "Qui ramène les coeurs à Dieu",
+        "Par la bonne nouvelle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "De nos ténèbres, fais le jour,",
+        "Du chaos, l'harmonie.",
+        "Chasse la haine par l'amour,",
+        "Et la mort par la vie!"
+      ]
+    }
+  ],
+  "revision": 1
+}

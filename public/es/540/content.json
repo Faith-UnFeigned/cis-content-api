@@ -1,0 +1,65 @@
+{
+  "index": "540",
+  "number": 540,
+  "title": "Ya asoma el sol brillante",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ya asoma el sol brillante,",
+        "vertiendo luz, calor;",
+        "natura alegre canta:",
+        "es día del Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hoy, sábado, reunidos",
+        "en culto a ti, Señor,",
+        "tus hijos redimidos",
+        "te rinden su loor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Perfume de las flores",
+        "se eleva hacia Dios.",
+        "Los pajarillos trinan",
+        "con melodiosa voz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hoy, sábado, reunidos",
+        "en culto a ti, Señor,",
+        "tus hijos redimidos",
+        "te rinden su loor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Si pájaros y flores",
+        "te alaban, oh Señor,",
+        "tus hijos reverentes",
+        "te alabarán mejor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hoy, sábado, reunidos",
+        "en culto a ti, Señor,",
+        "tus hijos redimidos",
+        "te rinden su loor."
+      ]
+    }
+  ],
+  "revision": 1
+}

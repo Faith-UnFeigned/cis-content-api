@@ -1,0 +1,38 @@
+{
+  "index": "406",
+  "number": 406,
+  "title": "Dieu, ton amour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dieu, ton amour est source intarissable",
+        "De vrai bonheur pour qui s'attache à toi;",
+        "Fais à chacun ce don impérissable,",
+        "Qu'ils soient unis d'un même élan de foi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ô Dieu vivant, conduis en assurance",
+        "Ces cœurs fidèles, tiens-les dans ta main;",
+        "L'âme confiante, riche d'espérance,",
+        "Qu'ils te soumettent chaque lendemain."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "D'un cœur joyeux, qu'ils suivent ta lumière,",
+        "Doux et sereins, qu'ils vivent dans ta paix;",
+        "Dès maintenant, et pour la vie entière,",
+        "Scelle leurs vœux dans un amour parfait."
+      ]
+    }
+  ],
+  "revision": 1
+}

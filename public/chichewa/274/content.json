@@ -1,0 +1,77 @@
+{
+  "index": "274",
+  "number": 274,
+  "title": "Ndiri Ndi Mbuye",
+  "title_english": "I Have A Saviour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiri ndi Mbuye wodandaulira,",
+        "Akonda Iyeyu kuposa dziko;",
+        "Pano andiyang’anira mwacifundo,",
+        "Ndifunatu akhale wa inunso!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipempherera’nu, Ndipempherera’nu,",
+        "Ndipempherera’nu, Ndipempherera’nu,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiri ndi Tate andipatsa ine",
+        "Ciyembekezo ca moyo wosatha;",
+        "Sacedwa kuitana tipite kwathu;",
+        "Ndifuna adzalandire inunso!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipempherera’nu, Ndipempherera’nu,",
+        "Ndipempherera’nu, Ndipempherera’nu,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiri n’zobvala, zopanda mabanga",
+        "Aindilindira mu ulemelero;",
+        "Wowalal monsemo konko ndizalandira,",
+        "Bwenzi ndifuna ukalandirenso!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipempherera’nu, Ndipempherera’nu,",
+        "Ndipempherera’nu, Ndipempherera’nu,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pamene Yesu wakupeza iwe,",
+        "Tauzatu ena za mtendererewo",
+        "Mwini ndiye Kristu yemweyo apatsa,",
+        "Mtendere ndifuna mulandirenso!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipempherera’nu, Ndipempherera’nu,",
+        "Ndipempherera’nu, Ndipempherera’nu,"
+      ]
+    }
+  ],
+  "revision": 1
+}

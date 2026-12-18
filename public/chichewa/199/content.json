@@ -1,0 +1,66 @@
+{
+  "index": "199",
+  "number": 199,
+  "title": "Ulemu Kwa Mulungu",
+  "title_english": "To God Be The Glory",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ulemu kwa Mlungu, Ambuye wathu,",
+        "Akonda, napatsa ’fe Mwana Wake;",
+        "Napatsatu moyo kuombola ’fe,",
+        "Pa khomo la moyo natsegulatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tamani Mbuyeyo, Dziko limvere ’Ye;",
+        "Tamani Mbuyeyo, Anthu akondwetu;",
+        "Idzani kwa ’Tate mwa Mwana Wake,",
+        "Mpatseni ulemu anakonda ’fe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anapulumutsa ndi mwazi Wake",
+        "Amene akhulupirira mwa ’Ye.",
+        "Ngakhale wochimwa koposa ndithu,",
+        "Adzakhululukidwa mwa Yesuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tamani Mbuyeyo, Dziko limvere ’Ye;",
+        "Tamani Mbuyeyo, Anthu akondwetu;",
+        "Idzani kwa ’Tate mwa Mwana Wake,",
+        "Mpatseni ulemu anakonda ’fe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anatiphunzitsa zopambanazo,",
+        "Tikondwa mwa Yesu, Ambuye wathu;",
+        "Komabe ’dzazizwa kopambanadi,",
+        "Pamene atenga ’fe, kumwambako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tamani Mbuyeyo, Dziko limvere ’Ye;",
+        "Tamani Mbuyeyo, Anthu akondwetu;",
+        "Idzani kwa ’Tate mwa Mwana Wake,",
+        "Mpatseni ulemu anakonda ’fe."
+      ]
+    }
+  ],
+  "revision": 1
+}

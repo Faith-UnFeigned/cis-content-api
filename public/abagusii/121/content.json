@@ -1,0 +1,98 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "'Mochakano Nyasae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Mochakano Nyasae,",
+        "'Gatonga Esabato",
+        "Eri' akayesesenia,",
+        "'Kayerwa as'abanto."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twagokire, Twagokire",
+        "Twagokire rituko,",
+        "'Sabato ya Nyasae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Ria gatano narimo,",
+        "'Meremo ekaera",
+        "'Sabato egachaka,",
+        "Toigwere totimoke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twagokire, Twagokire",
+        "Twagokire rituko,",
+        "'Sabato ya Nyasae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Bange bayeonchoire,",
+        "'Timoka Jumapili",
+        "Rigi' Ebuku momanye,",
+        "Teri kobatebia bo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twagokire, Twagokire",
+        "Twagokire rituko,",
+        "'Sabato ya Nyasae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'B'ekeene mbatebe,",
+        "mwanyabant' onchoorete",
+        "Korende as'ebuku,",
+        "Goonchoka tikori oo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twagokire, Twagokire",
+        "Twagokire rituko,",
+        "'Sabato ya Nyasae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nkarigia na ekero,",
+        "narora Esabato",
+        "Nkayerera koigwera,",
+        "hero yoka enchera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twagokire, Twagokire",
+        "Twagokire rituko,",
+        "'Sabato ya Nyasae."
+      ]
+    }
+  ],
+  "revision": 2
+}

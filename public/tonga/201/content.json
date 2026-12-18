@@ -1,0 +1,85 @@
+{
+  "index": "201",
+  "number": 201,
+  "title": "Wakandigusya",
+  "title_english": "He Brought Me Out",
+  "hymnal_references": "Cs 192",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moyo wangu wakabisya ku Mwami;",
+        "Zinyonyono zyangu zya ka ndisowa;",
+        "Ndaka lila ku Mwami, Kundivuna,",
+        "Waka ndifutula kuzwa ku lufu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Waka ndigusya mucibi,",
+        "Walo waka ndiimika a Bbwe,",
+        "Ndiya kumwiimbila lyonse,",
+        "Lwimbo lwa kumu lumbaizya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakandibika a Bbwe liyumu,",
+        "Ndaka zumina ndiya kuba a nguwe,",
+        "Taaku mapenzi neya kuba a nguwe,",
+        "Mu luse lwakwe andipe musyini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Waka ndigusya mucibi,",
+        "Walo waka ndiimika a Bbwe,",
+        "Ndiya kumwiimbila lyonse,",
+        "Lwimbo lwa kumu lumbaizya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Waka ndipa lwiimbo lwa ku mulumba",
+        "Ndiya ku mwiimbila kutamani,",
+        "Moyo wangu ula komana lyonse,",
+        "Ndiya ku mulumba waka ndivuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Waka ndigusya mucibi,",
+        "Walo waka ndiimika a Bbwe,",
+        "Ndiya kumwiimbila lyonse,",
+        "Lwimbo lwa kumu lumbaizya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndiya kwiimba luse lwakwe luyumu;",
+        "Ndiya ku kambauka kuli bonse,",
+        "Ndiya kwiimba lufutuko koonse,",
+        "Limwi nyika isyome muli Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Waka ndigusya mucibi,",
+        "Walo waka ndiimika a Bbwe,",
+        "Ndiya kumwiimbila lyonse,",
+        "Lwimbo lwa kumu lumbaizya."
+      ]
+    }
+  ]
+}

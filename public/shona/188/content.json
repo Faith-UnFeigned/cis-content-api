@@ -1,0 +1,35 @@
+{
+  "index": "188",
+  "number": 188,
+  "title": "Kana Ndirimutadzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kana ndiri mutadzi, Jesu wakandifira,",
+        "Wakafa kuti ini ndichagara kudenga.",
+        "Senhawani pamuti, ndinopona naJesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A, rudo-rwo rwaJesu, runopinda pamsoro.",
+        "Runodzama senyanza, runogara narini.",
+        "Rudo rwakandi-ona apo ndiri-kusada."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kana ndirimutadzi, ndirikumuda Jesu,",
+        "Kuda kwangu aziwa, zve neurombo hwangu.",
+        "Ne-upenyu ne-mwoyo Jesu anochengeta."
+      ]
+    }
+  ],
+  "revision": 1
+}

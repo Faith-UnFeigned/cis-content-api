@@ -1,0 +1,49 @@
+{
+  "index": "207",
+  "number": 207,
+  "title": "Cikhululukiro Coona",
+  "title_english": "Seals My Pardon",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinaona pa Mtandapo",
+        "Wothatha ndi mwazi",
+        "Ali kundiyang’anitsa,",
+        "Pafupi ndi mtanda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sindihta Kuiwala,",
+        "Zomwe ndinaona",
+        "Ngati ndine ndinamupha,",
+        "Zidziwika zokha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anandiyang’anitsanso,",
+        "Ngati kundiuza",
+        "Imfa yino, mwazi uno,",
+        "zikupulumutsa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chimo langa linamupha,",
+        "Loda ngati mdima,",
+        "Cinsisi ca cisomoco,",
+        "Cakhululukira"
+      ]
+    }
+  ],
+  "revision": 1
+}

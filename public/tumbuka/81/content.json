@@ -1,0 +1,38 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Teweta Mlimo Wake",
+  "title_english": "Work, For The Night Is Coming",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Teweta mlimo wake, chisi chitizenge,",
+        "Wambe na mlenjilenji, sono kukucha,",
+        "Teweta zuwa lose kufika ku mise,",
+        "Teweta nyengo yose mwaluwiro 'we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Teweta mlimo wake, chisi chitizenge,",
+        "Teweta zuwa lose, na mbwezga-mise,",
+        "Pakumara kwa mlimo wampumula nadi.",
+        "Teweta nyengo yose mwaluwiro 'we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mkhristu teweta mlimo, chisi chitizenge,",
+        "Dazi laruta kale, chisi chafika,",
+        "Teweta na nkhongono papo undagone",
+        "Luwiro mlimo wose uti umare."
+      ]
+    }
+  ]
+}

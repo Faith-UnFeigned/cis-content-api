@@ -1,0 +1,63 @@
+{
+  "index": "155",
+  "number": 155,
+  "title": "Ndaunka Nkoyanda",
+  "title_english": "I'll Go Where You Want Me To Go",
+  "hymnal_references": "CS 566 AH 352 SDAH 573",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nokutabi mu malundu na ba atala a lwizi;",
+        "Nokutabi kulwana nkondo, Mwami ulandiita,",
+        "Naakuti wandiita kuunka, koonse oko nkwetazyi;",
+        "Ndiya kuvuna ku Mwami, &#210;Nditume konse nkoyanda ndiunke.&#211;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndilaunka konse nkondituma, Mumalundu, a mulwizi;",
+        "Ndila kanana zyoonse nzyondituma, Ndila kuba",
+        "Mbondiyanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Antela ndielede kwaamba majwi a Jesu, Ngayanda;",
+        "Nakuba mubisyi mucibi ngwetikayandaule;",
+        "Muvuni ba mugwasyi wangu, Nzila noisiya mbi;",
+        "Ndila tola mulumbe mubotu, Ndilakanana ncoyanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndilaunka konse nkondituma, Mumalundu, a mulwizi;",
+        "Ndila kanana zyoonse nzyondituma, Ndila kuba",
+        "Mbondiyanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuli munzi mumuunda wakwe, Kutebula takuko;",
+        "Oko nkwetibelekele lyoonse, A Jesu wakayaswa,",
+        "Ndisyome mu luse lwa Jesu, A kuzyiba luyando,",
+        "Ndila cita luyando lwako, Ndila kuba mbondiyanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndilaunka konse nkondituma, Mumalundu, a mulwizi;",
+        "Ndila kanana zyoonse nzyondituma, Ndila kuba",
+        "Mbondiyanda."
+      ]
+    }
+  ]
+}

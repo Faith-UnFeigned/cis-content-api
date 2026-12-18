@@ -1,0 +1,81 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Mošomong",
+  "title_english": "To The Work",
+  "hymnal_references": "CS 576",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Šomang ge bahlanka ba Modimo",
+        "A re šomeleng tsel'a Morena 'rena",
+        "Ka lentšu la Gagwe re tlo humana matla",
+        "A re direng ka matla tšohle tše dirwago"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Šomang....Kodumelang",
+        "Šomang....Kodumelang",
+        "A re tshepeng Morena a be a fihle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Šomang le fee batho ba tlaleng",
+        "Le ba gogele sedibeng sa bophelo",
+        "Mphapahlogo e tlo ba thabo ya rena",
+        "'Re bolela bophelo bosafelego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Šomang....Kodumelang",
+        "Šomang....Kodumelang",
+        "A re tshepeng Morena a be a fihle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Šomang ka kudu mešomo e gona",
+        "Gobane mmušo wa leswiswi o tlo wa",
+        "Ina la Jehova le tlo kwagala",
+        "Go bolelwe bophelo bosafelego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Šomang....Kodumelang",
+        "Šomang....Kodumelang",
+        "A re tshepeng Morena a be a fihle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Šomang go fihla Morena a etla",
+        "Mangeloi a tlo tla punong",
+        "Re tlo dula motseng wa bahalaledi",
+        "Re opele bopelong bosafelego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Šomang....Kodumelang",
+        "Šomang....Kodumelang",
+        "A re tshepeng Morena a be a fihle"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Kgosi E Tlang",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kgosi E Tlang E Mojakong, Yo O Na’rwala Mokgoro:",
+        "Janong O tla baitsheping, Go ba tseela gae"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mojakong, mojakong, Mojakong e, O teng mojakong,",
+        "E, O e tla, O e tla, O fela Fa mojakong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ditshupo Tsa Go Tla Ga ’Gwe Di Dirala Ka Bofefo:",
+        "Kgantele re bona moso Wa ka bosakhutleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mojakong, mojakong, Mojakong e, O teng mojakong,",
+        "E, O e tla, O e tla, O fela Fa mojakong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Se Leteng Kagiso Fatshing, Lo Se Lete Boitumelo,",
+        "Go bo go tle le Mmoloki Go nyeletsa loso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mojakong, mojakong, Mojakong e, O teng mojakong,",
+        "E, O e tla, O e tla, O fela Fa mojakong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Foo Mo Lefatshing Je Lesha Re Tla Nna Ka Bosakhutleng:",
+        "Mo go swang mo ka go sa swe, Nako e sa khutleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mojakong, mojakong, Mojakong e, O teng mojakong,",
+        "E, O e tla, O e tla, O fela Fa mojakong."
+      ]
+    }
+  ],
+  "revision": 1
+}

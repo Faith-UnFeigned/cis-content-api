@@ -1,0 +1,33 @@
+{
+  "index": "308",
+  "number": 308,
+  "title": "Yesu Mfumu Umfwa Kuli 'Ne",
+  "title_english": "Bless Thy Little Lamb Tonight",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Mfumu umfwa kuli 'ne, Upale mwana obe;",
+        "Mu Mfufi 'kala mupepi, Ukufiko lucelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kasuba naunondola, Nedkutasha kuli 'ci",
+        "Wampele ifintu fyonse, Ufwa ipepo lyandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Welele fyabipa fyandi, 'Pale banandi bonse;",
+        "Ukesa senda 'fwe bonse, Ku kwikala na iwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

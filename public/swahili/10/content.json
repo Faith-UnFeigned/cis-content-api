@@ -1,0 +1,38 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Kristo wa Neema Yote",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kristo wa neema yote, imbisha moyo wangu,",
+        "Mifulizo ya baraka, inaamsha shangwe kuu,",
+        "Unifunze nikupende, nikuandame kote,",
+        "Moyo wangu ukajae, furaha na tumai."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Namshukuru sana Bwana, aniwezesha huku.",
+        "Salama aniongoza, hata kule nyumbani,",
+        "Yesu alinitafuta, njiani mbali kwake,",
+        "Akatoa damu yake, nipone hatarini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kweli mimi mwiwa mkubwa, wa neema daima",
+        "Wema wako unifunge, zaidi kwako Bwana,",
+        "Ili nisivutwe tena, kukuacha ee Mponya,",
+        "Nitwalie moyo wangu, uwe wako kamili."
+      ]
+    }
+  ],
+  "revision": 1
+}

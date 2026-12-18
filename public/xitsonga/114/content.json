@@ -1,0 +1,63 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Ku Na Nyangwa Yo Pfuleka",
+  "title_english": "There Is A Gate That Stands Ajar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Na Nyangwa Yo Pfuleka, Yi Humesa Miseve;",
+        "Yi Huma Exihambanwen, I Rirhandzu Ra Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintswalo To Hlamarisa, Nyangwa Yi Ndzi Ahlamele; Yi Pfu. . . .leke Leswaku Ndzi Pona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyangwa Ya Ha Pfulekile, Nghenani Mi Ta Pona; Vafuwi Na Swisiwana, Na Tinxaka Hinkwato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintswalo To Hlamarisa, Nyangwa Yi Ndzi Ahlamele; Yi Pfu. . . .leke Leswaku Ndzi Pona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tiyiselani Maxangwin, Ti Andzile Tintswalo;",
+        "Amukela Xihambano, U Ta Yi Kuma Harhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintswalo To Hlamarisa, Nyangwa Yi Ndzi Ahlamele; Yi Pfu. . . .leke Leswaku Ndzi Pona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Eribuweni Ra Nambu, Xa Sala Xihambano;",
+        "Hi Ta Mbexiwa Tiharhi, Hi Tsaka Ka Xikwembu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintswalo To Hlamarisa, Nyangwa Yi Ndzi Ahlamele; Yi Pfu. . . .leke Leswaku Ndzi Pona."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Ndi Tshi Sedza Tshifhambano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "1.Ndi tshi sedza tshifhambano",
+        "Ho felaho Yesu wanga",
+        "Lupfumo na u dihudza hanga",
+        "Zwothe ndi lifhedzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ri vhona kha zwanda zwawe",
+        "Na milenzhe ndi ntho fhedzi",
+        "O phulelwa zwivhi zwashu",
+        "Mipfa yo vha khare"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "nne ndo vha ndo no xelesa",
+        "Nda wana-vho u hangwelwa",
+        "A thi koni u dikhoda",
+        "Ndi khoda Murena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Naho nne ndi na lupfumo",
+        "Zwi nga si kone u nthusa",
+        "Nga hei mpho ya lufuno",
+        "Ndi mu fha vhutshilo."
+      ]
+    }
+  ],
+  "revision": 1
+}

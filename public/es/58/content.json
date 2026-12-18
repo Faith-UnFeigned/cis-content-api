@@ -1,0 +1,76 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "Grande es el Amor Divino",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Grande es el amor divino,",
+        "es más amplio que el mar.",
+        "¡Qué bondad en su justicia!",
+        "Vino el mundo a libertar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "El nos llama con amor;",
+        "¡oh, sigamos al Señor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En la sangre del Maestro",
+        "hay poder de salvación,",
+        "sanidad hay para el alma,",
+        "y del mal hay protección."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "El nos llama con amor;",
+        "¡oh, sigamos al Señor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mas, oh cuánto limitamos",
+        "por la débil comprensión",
+        "su poder, su magna gracia,",
+        "despreciando su gran don."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "El nos llama con amor;",
+        "¡oh, sigamos al Señor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Respondamos prestamente",
+        "al llamado de Jesús;",
+        "redimionos ampliamente",
+        "por su muerte en la cruz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "El nos llama con amor;",
+        "¡oh, sigamos al Señor!"
+      ]
+    }
+  ],
+  "revision": 1
+}

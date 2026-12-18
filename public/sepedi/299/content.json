@@ -1,0 +1,40 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Lethabo Ka Dinako Tšohle",
+  "title_english": "Always Cheerful",
+  "hymnal_references": "CS 284",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngwathele senkgwa sa bophelo",
+        "Morena bjalo ka ge o ngwatha",
+        "Dinkgwa pele ga lewatle",
+        "Ka puku ya nnete",
+        "Ke 'a go hloka kgoši"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tliša nnete e utullotšwego",
+        "Bjalo ka ge o dirile Galelia",
+        "Ga go tahlego dithapo di wele",
+        "Ke go nea tšohle tša ka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mantšu a Gago ke moya le bophelo",
+        "Ke ragogela go kwa",
+        "Ke a tekateka ke Wena thušo 'a ka",
+        "Go theetša ntšu la Gago go nea Phenyo"
+      ]
+    }
+  ]
+}

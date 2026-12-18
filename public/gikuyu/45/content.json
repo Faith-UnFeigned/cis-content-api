@@ -1,0 +1,43 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Ni Muthenya Wa Munyaka (NZK 36)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩ mũthenya wa mũnyaka ũcio ndaambire gwĩtĩkia!",
+        "Nĩ kĩo ngenaga na ngoro, na ngĩĩraga andũ othe.",
+        "Mũthenya! Mwega ma! ũcio Jesũ aatheririe!",
+        "Nĩwe ũũmenyithĩtie, kwĩhũũga o na kũhooya.",
+        "Mũthenya mwega ma, ũcio Jesũ aatheririe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngwaatanĩro njega mũno, Iitũ na Jesũ mũnyeendi,",
+        "Nĩngũmũinĩra na Nyĩmbo, Ngĩthiaga o harĩ We."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩwe waarutire wĩra, wake ngoro yakwa thĩinĩ:",
+        "Nĩwe waanyonirie njĩra, na niĩ ngĩmũrũmĩrĩra."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndĩ wa Jesũ nake wakwa, twĩ na ũraata mũnene:",
+        "Nĩngenaga mĩndĩ yothe, tondũ nĩ we ũndwaraga."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Kuli Bamunyinane Kuno",
+  "title_english": "With Friends On Earth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuli bamunyinane kuno tulesekelela,",
+        "Lelo bulanda bwaisa kulekana libili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu twakumana, bonse fye kuli Yesu;",
+        "Lintu twakumana, Lesa 'be nemwe tukumane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Icintu cimo tusekesha lintu tulekana,",
+        "Kuti tatwakalekane ku calo ca kwa Lesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu twakumana, bonse fye kuli Yesu;",
+        "Lintu twakumana, Lesa 'be nemwe tukumane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mashiwi yakulekana tayakabe ko kulya,",
+        "Lelo nyimbo sha buseko tukemba mu mulu pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu twakumana, bonse fye kuli Yesu;",
+        "Lintu twakumana, Lesa 'be nemwe tukumane."
+      ]
+    }
+  ],
+  "revision": 1
+}

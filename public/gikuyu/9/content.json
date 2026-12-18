@@ -1,0 +1,44 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Muthamaki Muumbi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mũthamaki mũnyũmbi, mwene indo ciothe",
+        "Nĩũndũ wa ũtugi waku, nĩũndathimaga",
+        "Nĩũndũ wa ũtugi waku,nĩũndathimaga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wee wanyũmbire no we ndĩhokete",
+        "Njagĩrĩirũo nĩgumagie wega waku mũingi",
+        "Njagĩrĩrũo nĩ gũkumagie waku mũingĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩkĩ ingiruta na ciothe nĩ ciaku",
+        "Wee wendaga o tũgũcokagĩrie ngatho",
+        "Wee wendaga o tũgũcokagĩrie ngatho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "ũhe wega waku nĩguo ngĩe na hinya",
+        "Wa  kũhotithagia nĩguo ndũre nawe Ngai",
+        "Wa  kũhotithagia nĩguo ndũrie nawe Ngai."
+      ]
+    }
+  ],
+  "revision": 1
+}

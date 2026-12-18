@@ -1,0 +1,83 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "Mucunguzi Wanjye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mucunguzi wanjye, wumv'uko ntaka;",
+        "Ngwin'unyirokorere.",
+        "Umutima wanjy'ugoswe n'ibyago;",
+        "Ngwin'unyirokorere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nahabiye kure, nd'akahebwe;",
+        "Nahabiye kure y'iwacu.",
+        "Nyakira none, maz'ungez'iwacu;",
+        "Ngwin'unyirokorere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwami, singira shinge na rugero;",
+        "Ngwin'unyirokorere.",
+        "Kwitabwaho nawe nibyo byanyura;",
+        "Ngwin'unyirokorere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nahabiye kure, nd'akahebwe;",
+        "Nahabiye kure y'iwacu.",
+        "Nyakira none, maz'ungez'iwacu;",
+        "Ngwin'unyirokorere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dore ndi jyenyine, nabay'impabe;",
+        "Ngwin'unyirokorere.",
+        "Nubuy'amaso ngo mbeshweho nawe;",
+        "Ngwin'unyirokorere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nahabiye kure, nd'akahebwe;",
+        "Nahabiye kure y'iwacu.",
+        "Nyakira none, maz'ungez'iwacu;",
+        "Ngwin'unyirokorere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntuhinyur'umutim'ushenjaguwe;",
+        "Ngwin'unyirokorere,",
+        "Nyamunek'ita ku gusenga kwanjye,",
+        "Ngwin'unyirokorere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nahabiye kure, nd'akahebwe;",
+        "Nahabiye kure y'iwacu.",
+        "Nyakira none, maz'ungez'iwacu;",
+        "Ngwin'unyirokorere."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "index": "097",
+  "number": 97,
+  "title": "Enkoro Yane Imoka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Enkoro yane imoka,",
+        "Ne chinguru chionsi,",
+        "Esegi n'ey' Omonene,",
+        "Keegwa n'egutwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eriogi n'eria Nyasae,",
+        "Rigokorangeria,",
+        "Ner' omonyene okorwa,",
+        "'Gutwa y'obogima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Barofi nabwo abange,",
+        "Bakorigereria;",
+        "Toinyora as' okorwa,",
+        "Bwatia orogendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Monene gwatochakirie,",
+        "Koamererania;",
+        "Buna intwe tokobua,",
+        "Kobua nokwao."
+      ]
+    }
+  ],
+  "revision": 2
+}

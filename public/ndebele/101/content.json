@@ -1,0 +1,68 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "U Yabiza uJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "uJesu u yakubizel’ ekhaya, U yabizwa, wona namhla.",
+        "Kungani u ngasondeli kuYe U qhela, u zilahla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyabizwa, Uyabizwa",
+        "UJesu uyakubiza wena namhlanje"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "uJes’ u yabiz’ odiniweyo, U yam’biza, u yam’biza;",
+        "Leth’ umthwalo wakho u phumule, Yen’ akafulatheli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyabizwa, Uyabizwa",
+        "UJesu uyakubiza wena namhlanje"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "uJes’ u lindile, woza manje: U lindile, u lindile.",
+        "Woza u zolahl’ izono zonke Woza u ngalibali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyabizwa, Uyabizwa",
+        "UJesu uyakubiza wena namhlanje"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "uJes’ u yanxusa, woza kuYe: Muzwe namhla, muzwe namhla.",
+        "Abakholwayo ngebizo lAkhe, Bona ba zothokoza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyabizwa, Uyabizwa",
+        "UJesu uyakubiza wena namhlanje"
+      ]
+    }
+  ],
+  "revision": 1
+}

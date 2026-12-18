@@ -1,0 +1,53 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Riria Jesu Agacooka (NZK 196)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rĩrĩa Jesũ agacoka Aiyĩre managĩ",
+        "Na managĩ nĩmo andũ arĩa anakũũra"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Magathera ta ngata, ota ya kĩwariĩ",
+        "Noguo magathakara managĩ make."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akongania akongania, amatware gwake;",
+        "Arĩa ega na atheru arĩa anakũũra."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Magathera ta ngata, ota ya kĩwariĩ",
+        "Noguo magathakara managĩ make."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twana tũtũ,twana tũtũ mwendete mũkũũri",
+        "Nĩ inyuĩ mwĩ managĩ,managĩ make."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Magathera ta ngata, ota ya kĩwariĩ",
+        "Noguo magathakara managĩ make."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,63 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Kae Le Kae Le Jeso",
+  "title_english": "Anywhere With Jesus",
+  "hymnal_references": "CH 589",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ge ke nale Jeso nka ya kae le kae",
+        "Kae le kae gona mo lefaseng lekhwi",
+        "Kantle le yena ga gona lethabo",
+        "Kae le kae le Jeso ga go poifo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kae le kae, Kae le kae",
+        "Ga go poifo, Ge ke na le",
+        "Jeso nka ya kae le kae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gohle ke nale Jeso ga ke nnoši",
+        "Bagwera ba ntahla Yena o ntshe",
+        "Le ge a ka ntshepediša bothateng",
+        "Kae le kae le Jeso ke ntiw'a tumišo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kae le kae, Kae le kae",
+        "Ga go poifo, Ge ke na le",
+        "Jeso nka ya kae le kae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gohle ke na le Jeso nka robala",
+        "Ge ke tlelwa ke meriti ya meso",
+        "Ke tseba ge ke sa hlwe ke hwa gape",
+        "Kae le kae le Jeso e tho ba legae"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kae le kae, Kae le kae",
+        "Ga go poifo, Ge ke na le",
+        "Jeso nka ya kae le kae"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "Ntayenda Nanu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntayenda nanu Mulungu!",
+        "Ngati a Kumwamba,",
+        "Ntaunikidwa panjira,",
+        "Yofitsa kwa Yesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mzimu Woyera bwerani,",
+        "Mtehnga wa mpumulo;",
+        "Ndidana nazo zoipa,",
+        "Zotilekanitsa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinakondwa nthawi ija!",
+        "Sindingaiwaile,",
+        "Ndatsala m’zobvuta zokha,",
+        "Dziko ndi lacabe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fano ndinalikondalo,",
+        "Kaya ndi lotani,",
+        "Thangateni kulicotsa,",
+        "nditsale ndi Inu"
+      ]
+    }
+  ],
+  "revision": 1
+}

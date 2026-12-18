@@ -1,0 +1,68 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Ndukandige Muhonokia (NZK 22)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mũhonokia, riu thikĩrĩria,",
+        "ũgĩũka gũcerera arĩa angĩ, ndũkahĩtũke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesũ Jesũ, njigua Mwathani",
+        "ũgĩũka gũcerera  arĩa angĩ, ndũkahĩtũke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gĩtĩ gĩaku kĩrĩa gĩa tha, nĩkĩo ndorete,",
+        "Ndurĩtie ndu o gĩtĩ-inĩ, nĩguo njoherũo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesũ Jesũ, njigua Mwathani",
+        "ũgĩũka gũcerera  arĩa angĩ, ndũkahĩtũke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndĩrĩ ũngĩ ingĩĩhoka, tiga we wiki,",
+        "Njerekeria ũthiũ waku, nĩngũkũhoya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesũ Jesũ, njigua Mwathani",
+        "ũgĩũka gũcerera  arĩa angĩ, ndũkahĩtũke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "No we wiki Mũhoreria, ndirĩ na ũngĩ,",
+        "Igũrũ na thĩ ĩno guothe, ũgũkĩrĩte."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesũ Jesũ, njigua Mwathani",
+        "ũgĩũka gũcerera  arĩa angĩ, ndũkahĩtũke."
+      ]
+    }
+  ],
+  "revision": 1
+}

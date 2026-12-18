@@ -1,0 +1,49 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Mwe Katula Watemwikwa",
+  "title_english": "Sun Of My Soul",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwe Katula wate-mwikwa",
+        "Ulubuto nga mu-lipo;",
+        "Mwileka fintu fya calo",
+        "Kufisha ku menso yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lintu napo-na mu tulo",
+        "Mumpempule no-luse;",
+        "Mupele kutontonkanya",
+        "Kutemwa kwa Mupu-sushi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mube na ine 'nshiku pe,",
+        "Kwabula Imwe nshi-kala;",
+        "Lintu bushiku bwaila",
+        "Mube na ine Ka-tula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mumpale ine lucelo",
+        "Lintu nshate-ndeke ncito;",
+        "Nga lintu Yesu abwela",
+        "Nkekale nankwe ku mulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

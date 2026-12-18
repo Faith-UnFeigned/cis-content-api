@@ -1,0 +1,65 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Tu És Fiel, Senhor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tu és fiel, Senhor, ó Deus eterno!",
+        "Teus filhos sabem que năo falharás!",
+        "Nunca mudaste, Tu nunca falhaste;",
+        "Tal como eras, sim, sempre serás."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu és fiel, Senhor! Tu és fiel, Senhor!",
+        "Dias após dia Tuas bęnçăos nos dás.",
+        "Tua mercę nos sustenta e nos guarda;",
+        "Sim, para sempre, ó Deus, fiel serás."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nuvens no azul do céu, Sol refulgente,",
+        "Montes e vales, campinas em flor,",
+        "Tudo criaste na terra e nos ares,",
+        "E todos louvam-Te, fiel Senhor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu és fiel, Senhor! Tu és fiel, Senhor!",
+        "Dias após dia Tuas bęnçăos nos dás.",
+        "Tua mercę nos sustenta e nos guarda;",
+        "Sim, para sempre, ó Deus, fiel serás."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pleno perdăo nos dás, que segurança!",
+        "Sempre nos guias na senda do bem;",
+        "E no porvir, oh! Que doce esperança!",
+        "Tu nos receberás no lar de além."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu és fiel, Senhor! Tu és fiel, Senhor!",
+        "Dias após dia Tuas bęnçăos nos dás.",
+        "Tua mercę nos sustenta e nos guarda;",
+        "Sim, para sempre, ó Deus, fiel serás."
+      ]
+    }
+  ],
+  "revision": 1
+}

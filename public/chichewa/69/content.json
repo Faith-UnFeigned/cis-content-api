@@ -1,0 +1,59 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Tidzakhalitsa Pa Kasupe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tidzakhalitsa pa kasupe, Wa madzi akewo.",
+        "Kumene Yesu adikira, Kupatsa moyowo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzakhalitsa pa kasupe (wathu),",
+        "’Dzakhalitsa pa kasupe (wathu),",
+        "’Dzakhalitsa pa kasupe (wathu).",
+        "Pali madzi a moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tikatopatu ndi ulendo, Tidzapumulatu,",
+        "Pa mtsinje wopambana yonse, Wokondwakondwatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzakhalitsa pa kasupe (wathu),",
+        "’Dzakhalitsa pa kasupe (wathu),",
+        "’Dzakhalitsa pa kasupe (wathu).",
+        "Pali madzi a moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Idzani nonsenu kwa Khristu, Mudzamwe madziwo,",
+        "Adzatimwetsa kwa ulere, Kasupe wakeyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzakhalitsa pa kasupe (wathu),",
+        "’Dzakhalitsa pa kasupe (wathu),",
+        "’Dzakhalitsa pa kasupe (wathu).",
+        "Pali madzi a moyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

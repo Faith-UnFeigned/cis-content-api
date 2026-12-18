@@ -1,0 +1,59 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "R’itumela Loratong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "R’itumela Loratong, Tsela E Borethe;",
+        "Lo re thusa mogopolong, bonolo go bangwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke Modimo O O lorato:",
+        "Re ba ’Gwe, re ka tshwana Nae.",
+        "Re itumela loratong, Tsela e borethe;",
+        "Lo re thusa mogopolong bonolo go bangwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lefatshe Je Le Tletse Loso Le Boleo,",
+        "Re tla leka ka lorato go gapa mo’a mongwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke Modimo O O lorato:",
+        "Re ba ’Gwe, re ka tshwana Nae.",
+        "Re itumela loratong, Tsela e borethe;",
+        "Lo re thusa mogopolong bonolo go bangwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fa Tshelo Jo Bo ’Etile, Re Bid’wa Godimo,",
+        "Kopelo ya rona e tla Nna ya bosakhutleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke Modimo O O lorato:",
+        "Re ba ’Gwe, re ka tshwana Nae.",
+        "Re itumela loratong, Tsela e borethe;",
+        "Lo re thusa mogopolong bonolo go bangwe"
+      ]
+    }
+  ],
+  "revision": 1
+}

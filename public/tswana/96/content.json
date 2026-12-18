@@ -1,0 +1,32 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Tla Ka Pula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tla Ka Pula Tsatsi Ja Boikhutso Mo Lefatshing;",
+        "O tle mo sefubeng se, Lesedi ja godimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsatsi Ja Tuulalo, Go Fitlha Nako Tsa Go;",
+        "Phodiso bohutsaneng, Re bo re wetse tiro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsatsi Je Le Boitshepo, Ja Pako Le Thapelo,",
+        "Ke je le tlhalefisang, Ja masego a mantsi."
+      ]
+    }
+  ],
+  "revision": 1
+}

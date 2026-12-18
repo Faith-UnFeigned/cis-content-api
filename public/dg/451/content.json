@@ -1,0 +1,38 @@
+{
+  "index": "451",
+  "number": 451,
+  "title": "En quelque lieu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "En quelque lieu que tu me mènes,",
+        "Seigneur, que je sois avec toi.",
+        "Sentier de bonheur ou de peines,",
+        "Qu’il soit toujours sentier de foi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Que je fasse ma nourriture",
+        "De ta Parole, ô Jésus-Christ,",
+        "Et que sans plainte, sans murmure,",
+        "Je marche selon ton Esprit."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dieu tout-puissant, qui m'es propice,",
+        "Je veux t'invoquer chaque jour,",
+        "Chercher ton règne et ta justice;",
+        "J'obtiendrai tout de ton amour."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,50 @@
+{
+  "index": "021",
+  "number": 21,
+  "title": "Adwaro Ket Kod Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Adwaro Ket kod Yesu,",
+        "Ruodha mond` odag koda,",
+        "Pong` chunya gi herane,",
+        "Abed mang`won kaka En.",
+        "Adwaro ket kod Yesu",
+        "kawuotho e pinyni ka;",
+        "Oket Muche e chunya,",
+        "Ruodha mond` odag koda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kowinjo yuak mar winyo,",
+        "kendo ritogi mang`won,",
+        "Ang`eyo nowinj yuakna,",
+        "Ong`eyo chandruokna te;",
+        "Enochikna ngimana,",
+        "Enowena kethona;",
+        "Chunya nobedi maler",
+        "ka Ruodha odak koda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aket kode kuom lemo,",
+        "Amed chal kode pile;",
+        "Kuwe mare opong` chunya",
+        "kasiko bute pile;",
+        "Norita kuom ng`wonone,",
+        "Herane nolo chunya;",
+        "Nabet gi geno chutho",
+        "ka Ruodha odak koda."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,53 @@
+{
+  "index": "141",
+  "number": 141,
+  "title": "Liharepa Ze Sikiti",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U twa manzwi a sikiti, a binwa kwa halimu,",
+        "Jesu Wa busa mwa ten', lihalimu la taba,",
+        "U inzi fa lubona, U busa ni lifasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, Haleluya, Haleluya, Amen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Busa Mulena wa kanya, busa ku ya ku ile,",
+        "Ha ban a ku zwa ku Yena, ba Jesu ba ba swailwe,",
+        "Bao ba ba pulusiwe, ba ta mu bona pata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, Haleluya, Haleluya, Amen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mupulusi, ta kapili, tisa zazi la kanya,",
+        "Ha ku tabiwa mukosi, lifasi li ta fela,",
+        "Lu ta opela lu li: kanya, kanya ku Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, Haleluya, Haleluya, Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

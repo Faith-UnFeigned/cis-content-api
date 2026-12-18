@@ -1,0 +1,72 @@
+{
+  "index": "244",
+  "number": 244,
+  "title": "Idza Kwa Yesu",
+  "title_english": "Come To The Saviour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’Dza kwa YEsu, ’dza kwa Yesu",
+        "’Dza kwa Yesu lero, lero, ’dza kwa Yesu,",
+        "’Dza kwa Yesu lero."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pulumuka, pulumuka,",
+        "Pulumuka lero, lero pulumuka,",
+        "Pulumuka lero."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Akhozadi, akhozadi,",
+        "Akhozadi lero, lero akhozadi,",
+        "Akhozadi lero."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muitane, muitane,",
+        "Muitane lero, lero muitane,",
+        "Muitane lero."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Alindira, alindira",
+        "Alindira lero, lero alindira,",
+        "Alindira lero."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Mkhulupire, mkhulupire,",
+        "Mkhulupire lero, lero mkhulupire",
+        "Mkhulupire lero."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Adalitsa, adalitsa,",
+        "Adalitsa iwe, iwe adalitsa,",
+        "Adalitsa iwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

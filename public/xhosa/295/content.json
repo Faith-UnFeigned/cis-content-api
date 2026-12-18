@@ -1,0 +1,53 @@
+{
+  "index": "295",
+  "number": 295,
+  "title": "Hlabani Umkhosi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hlaban’ umkhosi nalu utshaba, Vusan’ indlela yeNkosi;",
+        "Xhobani nime nonke ngabanye, Thembelan’ ezwini leNkosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vukani madoda, buthanani, Qhubelan’ iLizwi phambili;",
+        "Phambili, Hlabelani, \"Hosana!\" NguKristu umkhokel’ omkhulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngamandla masibheke phambili, Sisazi soze soyiswe;",
+        "Ikhaka nendwe zikhanya njalo, Ngokulunga ngekhe soyiswe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vukani madoda, buthanani, Qhubelan’ iLizwi phambili;",
+        "Phambili, Hlabelani, \"Hosana!\" NguKristu umkhokel’ omkhulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Baw’ ophezulu sive sicela, Sincede sonke ngofefe;",
+        "Xa sesilwile, sesoyisile, Sozuza isithsaba kuWe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vukani madoda, buthanani, Qhubelan’ iLizwi phambili;",
+        "Phambili, Hlabelani, \"Hosana!\" NguKristu umkhokel’ omkhulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

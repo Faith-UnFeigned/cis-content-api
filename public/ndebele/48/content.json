@@ -1,0 +1,53 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Thokoza Phambili",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekupheleni sothokoza, Se si buthana ekhaya;",
+        "Si leth’ izithungu zethu, eJerusalem’ eNtsha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tho...ko...za, thoko-thokoza, Tho…ko…za, thoko-thokoza",
+        "Ku… nge phel’ ukuthokoza Ngob’ usuku buyeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ingoma za khona zi mnandi, Si yobonga si ngathuli;",
+        "S’dums’ iNkosi kamnandi, eJerusalem’ eNtsha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tho...ko...za, thoko-thokoza, Tho…ko…za, thoko-thokoza",
+        "Ku… nge phel’ ukuthokoza Ngob’ usuku buyeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku si lindele ukwethaba, Izindlu zi ningi khona;",
+        "Zi lungiswe nguY’ uJesu, eJerusalem’ eNtsha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tho...ko...za, thoko-thokoza, Tho…ko…za, thoko-thokoza",
+        "Ku… nge phel’ ukuthokoza Ngob’ usuku buyeza."
+      ]
+    }
+  ],
+  "revision": 1
+}

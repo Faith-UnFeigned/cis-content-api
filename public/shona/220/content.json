@@ -1,0 +1,41 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Nyikayekumusha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kumusha! O kumusha!, Kwakasununguka!",
+        "Hakuna usiku, Mangwanani basi",
+        "Ndinoda uyo musha, Ndinouchemera",
+        "Musha usina kurwadza wondoda kusvika",
+        "Musha usina kurwadza wondoda kusvika"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tenzi ari kumusha, Nengirosi dzake",
+        "Hakuna chitemayo, Kana nezviyedzo",
+        "Nzwiyo dzekumusha’yo ndodzinzwa munzebe",
+        "Kuti ndofunga nemusha, Ndinobva ndachema",
+        "Kuti ndofunga nemusha, Ndinobva ndachema"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vagari vekumusha, Vanondidaidza",
+        "Urombozve nerufo hazvisopindimo",
+        "O nyika inodiwa!, Iri kumusosro!",
+        "Kristu tiunze kumusha werudorwo rwenyu",
+        "Kristu tiunze kumusha werudorwo rwenyu"
+      ]
+    }
+  ],
+  "revision": 1
+}

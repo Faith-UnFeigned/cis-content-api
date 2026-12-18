@@ -1,0 +1,34 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "A Ndzi Fane Na Yesu",
+  "title_english": "More Like Jesus Would I Be",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Ndzi Fane Na Yesu, A Tshama Eka Mina,",
+        "Ndzi He Nsovo, Ku Rhula, Na Ku Titsongahata; Hambi Ndzi ri Endlelen, Ndzi Hundza Misaveni, Ndzi Nga Va Vuswetini, Yesu Tshama Na Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku Rila Ka Nhlalala, Xindzingiri Xi Waka,",
+        "Hinkwaswo Wa Swi Vona, Na Swikombelo Swanga; U Dyondzisa Vutomi, U Rivalela Swivi,",
+        "Ndzi Ta Va Lowo Tenga, Yesu Tshama Na Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mikhongelweni Yanga, Hi Masiku Hinkwawo,",
+        "Ndzi Wisise Kusuhi, Na Mati Layo Rhula;",
+        "Ndzi Tswariwa Hi Nsovo, Na Rirhandzu Ra Wena, Ripfumelo Ro Xonga, Eku Tshamen Na Yesu."
+      ]
+    }
+  ]
+}

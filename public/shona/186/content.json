@@ -1,0 +1,48 @@
+{
+  "index": "186",
+  "number": 186,
+  "title": "Ishe Taungana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi taungana",
+        "Muno mumba yenyu",
+        "Uyanyowo zwotapinda",
+        "Mumba yenyu tswene"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iyo mwoyo yedu",
+        "Inokuchemera",
+        "Nawo mweya wedu uyu",
+        "Unokuchemera"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kukudza kwenyu",
+        "Baba tinokunzwa",
+        "Kuzarurwa inzwi renyu",
+        "Nemwi timunzweyi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mutigadzirire",
+        "Isu vanhu venyu",
+        "Kana tichifa tidzoke",
+        "Muvu iro renyu"
+      ]
+    }
+  ],
+  "revision": 1
+}

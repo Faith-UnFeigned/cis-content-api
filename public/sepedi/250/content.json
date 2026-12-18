@@ -1,0 +1,68 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Se Ineele Molekong.",
+  "title_english": "Yeild Not To Temptation",
+  "hymnal_references": "AH 468 CH 498",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Se innele tekong, Seo ke sebe",
+        "Go fenya go thuša, Go goga e mong",
+        "O Iwe senna, Fenya ditlwaelo",
+        "O lebelele Jeso, O tlo fenya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgopela thušo go M'phološi",
+        "Khomotso le maatla",
+        "O rata go go thuša",
+        "O tlo fenya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O nyatše bobe le dithogako",
+        "O hlomphe Modimo",
+        "Se nyatš 'ina Yena",
+        "O dule botshepeging",
+        "Pelotshekeging o lebele Jeso",
+        "O tlo fenya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgopela thušo go M'phološi",
+        "Khomotso le maatla",
+        "O rata go go thuša",
+        "O tlo fenya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Modimo o fa mofenyi mphapahlogo",
+        "Re fenya tumelong,Le ge re ka wa",
+        "M'phološi wa rena,O tlo re tsoša",
+        "Le belela Jeso, o tlo fenya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgopela thušo go M'phološi",
+        "Khomotso le maatla",
+        "O rata go go thuša",
+        "O tlo fenya"
+      ]
+    }
+  ]
+}

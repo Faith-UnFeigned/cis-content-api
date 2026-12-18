@@ -1,0 +1,65 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "Aleluia, Glória a Cristo!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aleluia! Glória a Cristo!",
+        "Glória ao Rei e Vencedor!",
+        "Aleluia! Exaltemos",
+        "Seu poder e grande amor!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Honras demos ao fiel Senhor,",
+        "Glorioso Deus, capaz.",
+        "Cristo deu na cruz a vida;",
+        "Glória ao príncipe da paz!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Oh, cantemos co'alegria,",
+        "Pois do Céu desceu Jesus!",
+        "Aleluia! Adoremos,",
+        "Com fervor, ao Rei da luz!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Honras demos ao fiel Senhor,",
+        "Glorioso Deus, capaz.",
+        "Cristo deu na cruz a vida;",
+        "Glória ao príncipe da paz!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Toda graça vem do alto",
+        "Pra salvar o pecador!",
+        "Aleluia! Glória a Cristo!",
+        "Glória ao Rei e Salvador!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Honras demos ao fiel Senhor,",
+        "Glorioso Deus, capaz.",
+        "Cristo deu na cruz a vida;",
+        "Glória ao príncipe da paz!"
+      ]
+    }
+  ],
+  "revision": 1
+}

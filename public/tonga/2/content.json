@@ -1,0 +1,69 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Mwami A Mulyango",
+  "title_english": "The Coming King",
+  "hymnal_references": "CS 930 CH 546 AH 411",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami uli amulyango Wakayumuna Ciingano",
+        "Elyo abo baluleme Uyakuba bweza"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Am&#213;lyango am&#213;lyango am&#213;lyango E Uli am&#213;lyango",
+        "Ulaboola ulaboola U linvwi amulyango"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zibonisyo zilaamba Kuboola kwakwe kwa swena",
+        "Kufwa mbaana tulabona Kuboola kwa Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Am&#213;lyango am&#213;lyango am&#213;lyango E Uli am&#213;lyango",
+        "Ulaboola ulaboola U linvwi amulyango"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Utalangi zya munyika Mapenzi aya ta mani",
+        "Ulasika Mufutuli kupenga kumane"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Am&#213;lyango am&#213;lyango am&#213;lyango E Uli am&#213;lyango",
+        "Ulaboola ulaboola U linvwi amulyango"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Elyo nyika eyo impya lyakuba kutamani",
+        "Lufu talukabi omo Kube kutamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Am&#213;lyango am&#213;lyango am&#213;lyango E Uli am&#213;lyango",
+        "Ulaboola ulaboola U linvwi amulyango"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Ndipe Ôbaibele",
+  "title_english": "Give Me The Bible",
+  "hymnal_references": "CS 498 AH 164 CH 655 SDAH 272",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndipa &#212;Baibele, nyenyenzi imweka",
+        "Ku komanya mwenzu usoweka",
+        "Kupenga ta ku kwe ku ku zi manya,",
+        "Jesu mbwa ka sika ku ba vuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipa  Baibele, kambo kalomenye",
+        "Kusala kwako kula ndenzya",
+        "Mulawo a cisyomyo ca luyando",
+        "Limwi mudima uka manisye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndipa &#212;Baibele, no ucisa moyo,",
+        "Amuya wa vula zinyonyono,",
+        "Ko ndipa majwi aka ambwa Jesu,",
+        "Ko munika ndi mubone Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipa  Baibele, kambo kalomenye",
+        "Kusala kwako kula ndenzya",
+        "Mulawo a cisyomyo ca luyando",
+        "Limwi mudima uka manisye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndipa &#212;Baibele, lisa lazye &#212;nzila,",
+        "Li tondezya kubi kwa munyika",
+        "Li tondezya kusalala kwa Mwami",
+        "Litondezya Jordani libotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipa  Baibele, kambo kalomenye",
+        "Kusala kwako kula ndenzya",
+        "Mulawo a cisyomyo ca luyando",
+        "Limwi mudima uka manisye."
+      ]
+    }
+  ]
+}

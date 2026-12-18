@@ -1,0 +1,39 @@
+{
+  "index": "287",
+  "number": 287,
+  "title": "M’Mayesoro Anga",
+  "title_english": "In The Hour Of Trial",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M’mayesero anga, Tate mndisunge;",
+        "Ndisakukaneni, Kukusiyani,",
+        "Pondenguma ine, Kumbukireni,",
+        "Nsalekene nanu, Musanditaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Za dziko nzacabe, Ndisatengeke",
+        "Cuma ca poyera, Cisandikope",
+        "Kusunga kwani sisi, Ndikubvomera",
+        "Ndikana zoipa zolakalaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Matsoka si anu, Zolabadira;",
+        "Zowawa zikadza Kusokonzeza;",
+        "Zikumphanitu Ndisacimwe bi;",
+        "Nkhawa zanga zonse, Ndikupatsani."
+      ]
+    }
+  ],
+  "revision": 1
+}

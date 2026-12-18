@@ -1,0 +1,53 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Ukuphila Ekubhekeni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Isiphambano si nokuphila uJesu wathi, \"Ngi bheke\"",
+        "Imfuyo nelizwe ku yize, Phambili ngi zobona okuhle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku khona ukuphila, Ekubhekheni kodwa.",
+        "Ukuphila okuhle Khona eKhalivari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi sandu ukubona uJesu, Wang’ momothekela nami,",
+        "Lapha ngi bona izilingo, Isiphambano si ngamandl’ami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku khona ukuphila, Ekubhekheni kodwa.",
+        "Ukuphila okuhle Khona eKhalivari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi zobheka zonke izinsuku Ngi themba isithembiso;",
+        "Othemb’ amandla aphezulu A ngezawisa ngumlingi yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku khona ukuphila, Ekubhekheni kodwa.",
+        "Ukuphila okuhle Khona eKhalivari"
+      ]
+    }
+  ],
+  "revision": 1
+}

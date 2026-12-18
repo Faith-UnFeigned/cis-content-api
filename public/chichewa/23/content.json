@@ -1,0 +1,68 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Mundifungatire Ine",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mundifungatire ine, Mzimu wakuyera ’Nu,",
+        "Munditsuke mtima wanga, Inde, Mudze leroli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mudzetu, mudzetu, Mzimu wakuyera mbu.",
+        "Munditsuke mtima wanga, Inde, mudze leroli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mzimu, mundidzaze ine, Ndisowatu nzeruzo.",
+        "Ndisowanso inu, Mbuye, Mundidzaze mtimanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mudzetu, mudzetu, Mzimu wakuyera mbu.",
+        "Munditsuke mtima wanga, Inde, mudze leroli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ine ndine wolefuka, Ndikugwadiranitu.",
+        "Mzimu Inu mundidzaze Ndi chikondi Chanucho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mudzetu, mudzetu, Mzimu wakuyera mbu.",
+        "Munditsuke mtima wanga, Inde, mudze leroli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dalitseni ine, Mzimu, Sambitseni mtimanga.",
+        "Inu, Msangalatsi wanga, Mudze, inde leroli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mudzetu, mudzetu, Mzimu wakuyera mbu.",
+        "Munditsuke mtima wanga, Inde, mudze leroli."
+      ]
+    }
+  ],
+  "revision": 1
+}

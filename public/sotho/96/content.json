@@ -1,0 +1,32 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Tla Ka Pula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tlo ka pula letsatsi, La phomolo lefats’eng;",
+        "O tle sefubeng sena, Leseli la holimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Letsatsi la ho Khutsa, Li’a feta nako tsa Hao;",
+        "Pholiso bofutsaneng, Re qete mosebetsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Letsatsi la bohlokoa, Le pako le thapelo;",
+        "Ke le ka hlalefisang, La hlohonolofatso."
+      ]
+    }
+  ],
+  "revision": 1
+}

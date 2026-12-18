@@ -1,0 +1,44 @@
+{
+  "index": "308",
+  "number": 308,
+  "title": "Pakulenga Charu",
+  "title_english": "Let There Be Light",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pakulenga charu kupulika mkuti,",
+        "\"kungweruke\", Mpulike lurombo ndipo",
+        "penepapo muwalenge paljeso mazgu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imwe mkiza nadi kuwachizga wose",
+        "wamatenda, Nakupa umoyo, kuwona mumaso,",
+        "muwalenge na pa wanthu wose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mzimu muneneska na wachitemwa",
+        "'mwe zani kuno, Mchanya mulengemo,",
+        "apo pali chisi muialenge, na pa charu pose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Imwe mwawatatu, mwa Chiuta yumo,",
+        "mtipulike, Ku vyakulengeka kuli",
+        "chisi nadi, muwalenge, mutumeko Mazgu."
+      ]
+    }
+  ]
+}

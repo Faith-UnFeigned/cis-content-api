@@ -1,0 +1,38 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Esanyenyeza UJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "UJesu enyenyeza, Woza moni!",
+        "Nxa si kukhulekela, Woza moni!",
+        "Ku yilithub’ elihle, Woza moni!",
+        "Ku yisikhathi manje, Woza moni!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unomthwalo onzima?, Woza moni!",
+        "U yakukuphumuza, Woza moni!",
+        "UJesu kakhohlisi, Woza moni!",
+        "U ya kunik’ ubomi, Woza moni!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O, yizwa esancenga, Woza moni!",
+        "U yakukubusisa, Woza moni!",
+        "Kuwe u yanyenyeza, Woza moni!",
+        "Nxa si kukhulekela, Woza moni!"
+      ]
+    }
+  ],
+  "revision": 1
+}

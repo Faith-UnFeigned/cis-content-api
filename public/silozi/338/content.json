@@ -1,0 +1,44 @@
+{
+  "index": "338",
+  "number": 338,
+  "title": "Tahen' Mina Ba Sepehi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mute basepehi ka tabo ni tulo;",
+        "A mu tahe kwa Betelehema,",
+        "Mu to mu bona Mulen'a mang'eloi,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu te lu to Mu lumba,",
+        "Mu te lu to Mu lumba,",
+        "Mu te lu to Mu lumba,",
+        "Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu lumba Mulena Yena Ya pepilwe,",
+        "Jesu, litumbo li be ku Wena,",
+        "Linzwi la Ndate li tile mwa batu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu te lu to Mu lumba,",
+        "Mu te lu to Mu lumba,",
+        "Mu te lu to Mu lumba,",
+        "Mulena."
+      ]
+    }
+  ],
+  "revision": 1
+}

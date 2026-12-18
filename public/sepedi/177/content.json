@@ -1,0 +1,85 @@
+{
+  "index": "177",
+  "number": 177,
+  "title": "Gago Bošego Kua",
+  "title_english": "No Night There",
+  "hymnal_references": "AH 421 CH 558",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lefaseng la lesedi",
+        "Go na le motse ntshe",
+        "O ka seke wa feta",
+        "Bošego a bo go"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Modim'o tlo phumula",
+        "Dikeledi le lehu",
+        "Ga go balwe mengwaga",
+        "Bošego ga bo go"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mejako ya perela",
+        "E motseng wola",
+        "Mebila ke'a gauta",
+        "Ga go bošego gona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Modim'o tlo phumula",
+        "Dikeledi le lehu",
+        "Ga go balwe mengwaga",
+        "Bošego ga bo go"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mejako ga e tšwalwe",
+        "Gona motseng wola",
+        "Go nako ya bophelo",
+        "“Bošego ga bo go"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Modim'o tlo phumula",
+        "Dikeledi le lehu",
+        "Ga go balwe mengwaga",
+        "Bošego ga bo go"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ga ba hloke letšatši",
+        "Gona motseng wola",
+        "Lesedi ke konyana",
+        "Bošego ga bo go"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Modim'o tlo phumula",
+        "Dikeledi le lehu",
+        "Ga go balwe mengwaga",
+        "Bošego ga bo go"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Tshegelediwa Jeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "\"Tshegelediwa Jeso\" Thateng Ya Modimo;",
+        "\"Tshegediwa lefatshing,\" Kgatong tsa ga Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Tshegelediwa Jeso.\" Morena naong tsa ’Go;",
+        "Ke nne lefela la mafela; Nna tsotlhe go tsotlhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "\"Tshegelediwa Jeso.\" Ke Dire Thato’a ’Gwe;",
+        "\"Tshegeled’wa Morena; Tirong ya Morena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Tshegelediwa Jeso.\" Morena naong tsa ’Go;",
+        "Ke nne lefela la mafela; Nna tsotlhe go tsotlhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "\"Tshegelediwa Jeso.\" Kgaoganong Le ’Fatshe;",
+        "Boingotlo mo moyeng, Boitsheko mo pelong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Tshegelediwa Jeso.\" Morena naong tsa ’Go;",
+        "Ke nne lefela la mafela; Nna tsotlhe go tsotlhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "\"Tshegelediwa Jeso.\" Go Nna Wa ’Gwe Gotlhe.",
+        "Go ya ka bosakhutleng Ke nne wa’ Go fela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Tshegelediwa Jeso.\" Morena naong tsa ’Go;",
+        "Ke nne lefela la mafela; Nna tsotlhe go tsotlhe."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,81 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "Pa Mtanda Pomwe Naferapo",
+  "title_english": "Glory To His Name",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pa mtanda pomwe naferapo,",
+        "Pomwe ndalira ndi tchimolo,",
+        "Anandipaka ndi mwaziwo,",
+        "Tama dzinalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tama dzinalo, Tama dzinalo,",
+        "Anandipaka ndi mwaziwo,",
+        "Tama dzinalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nandiwombola m’zoipazo,",
+        "Yesu akhala mu mtimanga,",
+        "Nandilandira pa mtandapo,",
+        "Tama dzinalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tama dzinalo, Tama dzinalo,",
+        "Anandipaka ndi mwaziwo,",
+        "Tama dzinalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiye Kasupe Woyerayo!",
+        "Ndikondwa kuti ndasambamo,",
+        "Yesu watsukadi inenso,",
+        "Tama dzinalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tama dzinalo, Tama dzinalo,",
+        "Anandipaka ndi mwaziwo,",
+        "Tama dzinalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Idza kwa Yesu kasupeyo,",
+        "Igwa pa mapazi akewo,",
+        "Sambamo lero uyeretu,",
+        "Tama dzinalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tama dzinalo, Tama dzinalo,",
+        "Anandipaka ndi mwaziwo,",
+        "Tama dzinalo."
+      ]
+    }
+  ],
+  "revision": 1
+}

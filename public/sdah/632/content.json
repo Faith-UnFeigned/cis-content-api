@@ -1,0 +1,48 @@
+{
+  "index": "632",
+  "number": 632,
+  "title": "Until Then",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "My heart can sing when I pause to remember",
+        "A heartache here is but a stepping stone",
+        "Along a trail that’s winding always upward,",
+        "This troubled world is not my final home."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "But until then my heart will go on singing,",
+        "Until then with joy I’ll carry on",
+        "Until the day my eyes behold the city,",
+        "Until the day God calls me home."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "The things of earth will dim and lose their value",
+        "If we recall they’re borrowed for awhile;",
+        "And things of earth that cause the heart to tremble,",
+        "Remembered there will only bring a smile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "But until then my heart will go on singing",
+        "Until then with joy I’ll carry on",
+        "Until the day my eyes behold the city,",
+        "Until the day God calls me home."
+      ]
+    }
+  ],
+  "revision": 1
+}

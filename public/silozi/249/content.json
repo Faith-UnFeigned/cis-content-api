@@ -1,0 +1,68 @@
+{
+  "index": "249",
+  "number": 249,
+  "title": "Na Jesu Wa Tokomela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na Jesu wa ni tokomela, ha ni opela pina,",
+        "Ha ni imelwa ki mitiyo ni ha ni katala mwa nzila?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ziba kuli wa tokomela, wa ni mamela,",
+        "Ni mwa linako ze tata, na ziba wa ni babalela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na Jesu wa ni tokomela, nzila ha i fuubezi?",
+        "Kanya ya lizazi hai fela, kana U ta ba kaufi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ziba kuli wa tokomela, wa ni mamela,",
+        "Ni mwa linako ze tata, na ziba wa ni babalela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na Jesu wa ni tokomela, ha ni li mwa miliko?",
+        "Mwa maswabi ha ni tokwa tuso, ni lila busihu bote?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ziba kuli wa tokomela, wa ni mamela,",
+        "Ni mwa linako ze tata, na ziba wa ni babalela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na Jesu wa ni tokomela, ha ni si ya balatiwa,",
+        "Pilu ya ka i ba mwa maswabi, na ku Jesu ni lifela?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ziba kuli wa tokomela, wa ni mamela,",
+        "Ni mwa linako ze tata, na ziba wa ni babalela."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,64 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "N'Igihe Cy'Isarura",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nib'umunt'agend'arira,",
+        "Asohoy'imbuto nziza,",
+        "Ntacogora ngw'agw'isari,",
+        "Ahirwa n'Uwiteka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yemwe ga ngo zirakura!",
+        "Reba uko zingana!",
+        "Imirima yos'ireze,",
+        "N'igihe cy'isarura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ikime kiva mw'ijuru,",
+        "N'umucy'urabagirana.",
+        "Bizatum'imbuto zera,",
+        "Kubw'ubuntu bw'Imana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yemwe ga ngo zirakura!",
+        "Reba uko zingana!",
+        "Imirima yos'ireze,",
+        "N'igihe cy'isarura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bib'imbuto wicogora,",
+        "Woye gukuk'umutima,",
+        "N'ubw'iby'ubon'ar'umwaku,",
+        "Uzasarur'ishimwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yemwe ga ngo zirakura!",
+        "Reba uko zingana!",
+        "Imirima yos'ireze,",
+        "N'igihe cy'isarura."
+      ]
+    }
+  ]
+}

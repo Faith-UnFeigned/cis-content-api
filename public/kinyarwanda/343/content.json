@@ -1,0 +1,64 @@
+{
+  "index": "343",
+  "number": 343,
+  "title": "Shimwa Ntama Y'Imana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Shimwa Ntama y'Imana,",
+        "Turagushima Ntama,",
+        "Shimwa Ntama y'Imana,",
+        "Turagushima cyane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shimwa haleluya,",
+        "Shimwa haleluya,",
+        "Singizwa Mukiza,",
+        "Wowe Ntama y'Imana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ubwami bwawe buze,",
+        "Dutsindire icyaha,",
+        "Waradukunze cyane,",
+        "Shimwa Ntama y'Imana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shimwa haleluya,",
+        "Shimwa haleluya,",
+        "Singizwa Mukiza,",
+        "Wowe Ntama y'Imana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tukunambeho Mwami,",
+        "Tujye tuguh'ikuzo,",
+        "Turi kumwe n'Umwami,",
+        "Ku musozi Siyoni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shimwa haleluya,",
+        "Shimwa haleluya,",
+        "Singizwa Mukiza,",
+        "Wowe Ntama y'Imana."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Kufika Kum Ubumnandi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kufika kum ubumnandi, Ingom’ emnandi yovuyo;",
+        "Ndicula ndiphindaphinde, Ngesipho seNkosi yam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Awu! Uxolo Oluvela phezulu,",
+        "Lona luyamangalisa,",
+        "Sipho sothando lweNkos’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "NgoKristu kwabakh’ uxolo, Lahlaulwa lonk’ ityala lam;",
+        "Kuphela kweso siseko Isipho seNkosi yam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Awu! Uxolo Oluvela phezulu,",
+        "Lona luyamangalisa,",
+        "Sipho sothando lweNkos’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "X’ uYesu ndimenz’ iNkosi, Intliziy’ izal’ uthando;",
+        "Ndizuza intsikelelo, Uxolo, Sipho seNkos’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Awu! Uxolo Oluvela phezulu,",
+        "Lona luyamangalisa,",
+        "Sipho sothando lweNkos’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Xa ndisondela kuYesu, Ndihlale naYe ngoxolo;",
+        "Maxa onke kukh’ uxolo, Sipho sothando lweNkos’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Awu! Uxolo Oluvela phezulu,",
+        "Lona luyamangalisa,",
+        "Sipho sothando lweNkos’."
+      ]
+    }
+  ],
+  "revision": 1
+}

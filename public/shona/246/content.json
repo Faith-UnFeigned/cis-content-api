@@ -1,0 +1,83 @@
+{
+  "index": "246",
+  "number": 246,
+  "title": "Taura Inzvi Rimwe RaJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inzvi rimwe raJesu, Shamwari yeidi",
+        "Tiudze tifare, Zvaakakuitira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inzvi rimwe naJesu, rinotibatsira",
+        "Inzvi duku naJesu, imba unamate"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inzvi rimwe naJesu, Kwete muchinjiko",
+        "Netsitsi tichapinda, Kumusha wedenga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inzvi rimwe naJesu, rinotibatsira",
+        "Inzvi duku naJesu, imba unamate"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inzvi rimwe naJesu,Kwete muchinjiko",
+        "Uti ndinoda Tenzi,Akandifirawo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inzvi rimwe naJesu, rinotibatsira",
+        "Inzvi duku naJesu, imba unamate"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Inzvi rimwe naJesu, Usinganonoki",
+        "Unyope mubasa,Hwunounza urombo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inzvi rimwe naJesu, rinotibatsira",
+        "Inzvi duku naJesu, imba unamate"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Inzvi rimwe naJesu, Kana wonyorova",
+        "Simuka mukuneta, Anokusimbisa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inzvi rimwe naJesu, rinotibatsira",
+        "Inzvi duku naJesu, imba unamate"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Jesu Mulisana Yo Munde",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu Mulisana yo munde u lu etelele ka bunolo,",
+        "Lu cele mwa machelo a mande, ni mwa sakana,",
+        "Jesu ya litohonolo, Wena ya lu lekile;",
+        "Jesu ya litohonolo,Wena ya lu lekile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu ba Hao, lu eze bana, lisa nzila ya luna,",
+        "U lu lise lu mwa sibi, lu bate lwa timela,",
+        "Jesu ya litohonolo, Utwa ha lu lapela;",
+        "Jesu ya litohonolo, Utwa ha lu lapela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U lu sepisize kuli, u ta lu amuhela,",
+        "Muhau u ta lu lukulula, u lu matafaze,",
+        "Jesu ya litohonolo, lu ta kuta ku Wena;",
+        "Jesu ya litohonolo, lu ta kuta ku Wena."
+      ]
+    }
+  ],
+  "revision": 1
+}

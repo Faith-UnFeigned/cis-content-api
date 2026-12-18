@@ -1,0 +1,64 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Naratuwe Mu Gipimo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umucamanza n'agera,",
+        "Akarondor'ibyacu,",
+        "Tuzamera nk'izahabu,",
+        "Cyangwa s'inkamb'itabwa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naratuwe mu gipimo,",
+        "Nsangwa ntashyitse;",
+        "Naratuwe n'ijambo rye,",
+        "Nsangwa ntashyitse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbese tuzumv'ishimwe ngo:",
+        "Nuko, wakoze neza;",
+        "Cyangw'iteka ryo gupfa ngo:",
+        "Mwasanzwe mudashyitse?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naratuwe mu gipimo,",
+        "Nsangwa ntashyitse;",
+        "Naratuwe n'ijambo rye,",
+        "Nsangwa ntashyitse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nimutyo twite kw'ijwi rye,",
+        "Igihe kikiriho.",
+        "Tureke gutindiganya,",
+        "Tumaramaze rwose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naratuwe mu gipimo,",
+        "Nsangwa ntashyitse;",
+        "Naratuwe n'ijambo rye,",
+        "Nsangwa ntashyitse."
+      ]
+    }
+  ]
+}

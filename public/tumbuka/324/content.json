@@ -1,0 +1,84 @@
+{
+  "index": "324",
+  "number": 324,
+  "title": "Timbe Sumu Yakukondweska",
+  "title_english": "Sing A Lovely Hymn",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Timbe sumu yakukondweska pa nthowa",
+        "luwiro tamfika kukaya,",
+        "Cnisi chzam zgoka ungweru wandanda",
+        "luwiro tamfika kukaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa sono sono, kwa sono",
+        "sono tamujumpha mayigha,",
+        "Tamukumana chimphupulu chamaa,",
+        "luiro tamfika kukaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tam'teweta mlimo uwo tamusanga",
+        "luwiro tamfika kukaya,",
+        "Wezi wa Chiuta ukutichinthiska",
+        "luwiro tamfika kukaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa sono sono, kwa sono",
+        "sono tamujumpha mayigha,",
+        "Tamukumana chimphupulu chamaa,",
+        "luiro tamfika kukaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tamunozga nthowa ya awo wavuka",
+        "luwiro tamfika kukaya,",
+        "Chitemwa chitandazge fuzi yiwemi",
+        "luwiro tamfika kukaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa sono sono, kwa sono",
+        "sono tamujumpha mayigha,",
+        "Tamukumana chimphupulu chamaa,",
+        "luiro tamfika kukaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tampumula nadi kukwenjerwa kose",
+        "luwiro tamfika kukaya,",
+        "Masozi kulije ku musumba uwo",
+        "luwiro tamfika kukaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa sono sono, kwa sono",
+        "sono tamujumpha mayigha,",
+        "Tamukumana chimphupulu chamaa,",
+        "luiro tamfika kukaya."
+      ]
+    }
+  ]
+}

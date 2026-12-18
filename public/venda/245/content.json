@@ -1,0 +1,83 @@
+{
+  "index": "245",
+  "number": 245,
+  "title": "A Hu Na Linwe Dzina.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Heli dzina la Murena, li todea kha rine,",
+        "tadulu vha funa lone, Na rine ndi lashu-vho;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina la Murena, A huna linwe,",
+        "Dzina la Murena, A li ho dzina linwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A hu na na dzina linwe, li takadzaho mbilu,",
+        "A hu na na linwe dzina, li no nga la Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina la Murena, A huna linwe,",
+        "Dzina la Murena, A li ho dzina linwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi a fulufhela ndi do mu vhona, a tshi vhuya.",
+        "Ndi a fulufhela ndi do mu vhona, nda takala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina la Murena, A huna linwe,",
+        "Dzina la Murena, A li ho dzina linwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi do shuma na Murena, Tsimuni ya Mudzimu,",
+        "Zwi do vha zwithu zwavhudi, ndi tshi fhatutshedzwa-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina la Murena, A huna linwe,",
+        "Dzina la Murena, A li ho dzina linwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "A tshi funa u ri ndi fe, ndi do fela kha Ene,",
+        "Ndi zwavhudi musi Yesu, E fulufhelo langa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina la Murena, A huna linwe,",
+        "Dzina la Murena, A li ho dzina linwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

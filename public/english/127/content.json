@@ -1,0 +1,65 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "He Loves, Me Too.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "God sees the little sparrow fall,",
+        "It meets his tender view,",
+        "If God so loves the little birds,",
+        "I know he loves me, too."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "He loves me, too, he loves me, too,",
+        "I know he loves me too;",
+        "Because he loves the little things,",
+        "I know he loves me too."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "He paints the lily of the field,",
+        "Perfumes each lily bell;",
+        "If he so loves the little flow’rs,",
+        "I know he loves me too."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "He loves me, too, he loves me, too,",
+        "I know he loves me too;",
+        "Because he loves the little things,",
+        "I know he loves me too."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "God made the little birds and flow’rs,",
+        "And all things large and small;",
+        "He’ll not forget his little ones;",
+        "I know he loves me too."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "He loves me, too, he loves me, too,",
+        "I know he loves me too;",
+        "Because he loves the little things,",
+        "I know he loves me too."
+      ]
+    }
+  ],
+  "revision": 1
+}

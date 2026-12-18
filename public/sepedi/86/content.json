@@ -1,0 +1,49 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "Khunamelang Morena",
+  "title_english": "O Worship The King",
+  "hymnal_references": "CH 75",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khunamelang Kgoši ya 'Godimo",
+        "Le opelele 'rato la Gagwe",
+        "Ke sephemelo le mošireletši",
+        "Ya aperego kgalalelo le theeto"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Boleleng matla le kgougelo tša 'Gwe",
+        "Ya aperego lesedi Godimo",
+        "Koloi tša bogale bja 'Gwe, ke maru",
+        "Tsela ya 'Gwe e leswiswi sefefong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hlokomelo ya Gago e kgolo",
+        "E ka bolelwa ke mang? E phatsima",
+        "Leseding, dithabeng le mabaleng",
+        "Mme e khudile phokeng le mo puleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bana ba lerole ba ba fokolago",
+        "Re tshepile wena, O wa matla",
+        "Kgaugelo ya gago key a bosafeleng",
+        "Mmopi warena le Morekolodi"
+      ]
+    }
+  ]
+}

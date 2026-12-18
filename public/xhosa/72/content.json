@@ -1,0 +1,53 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Ukugweba Sekuqalile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sekuqalile ukugweba khona, Azi siya kuma njani",
+        "Xa amazwi nengcinga nezenzo u-Thixo wokhetha?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya kuma sithinina? Siya kuma sithinina?",
+        "Siya kuma sifuna yena Oza kusimela thina?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umsebenzi woqala kwabafayo, Kulandel’ abaphilayo;",
+        "’Ze balahlwe abagwetywayo, Abadela u-Thixo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya kuma sithinina? Siya kuma sithinina?",
+        "Siya kuma sifuna yena Oza kusimela thina?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O, sothinina xa ehlolisiswa konke uku khohlisisa!",
+        "Angab’ uya kusisindisa? Kuhle simnxuse namhla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya kuma sithinina? Siya kuma sithinina?",
+        "Siya kuma sifuna yena Oza kusimela thina?"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,39 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Okwanamhla Nje",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi, angi thandezeli kwangomuso",
+        "Ma ngi ngawi esonweni okwanamhla",
+        "Ma ngi ngasho lizwi ngi ngacabanganga",
+        "Bek’ uphawu ez’ndlebeni okwanamhla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngo sebenza ngi khuthale, ngi thandaze",
+        "Ngi zoba mnene, ngi thobe okwanamhla",
+        "Ngiph’ amandla, ngi sheshe ukuhlonipha",
+        "Ngi vum’ ukuzinikela okwanamhla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uma kungathi ngi fe khona namhlanje",
+        "Ma ngi ncike kuzo iz’thembiso namhla",
+        "Ngak’ okwangomso a ngi kukhulekeli",
+        "Ngi gcine, ngeluse, ngi bambe kwanamhla.",
+        "Amen"
+      ]
+    }
+  ],
+  "revision": 1
+}

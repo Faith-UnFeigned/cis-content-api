@@ -1,0 +1,71 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "It Took a Miracle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "My Father is Omnipotent,",
+        "And that you can’t deny;",
+        "A God of might and miracles-",
+        "’Tis written in the sky."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "It took a miracle to put the stars in place,",
+        "It took a miracle to hang the world in space;",
+        "But when He saved my soul,",
+        "Cleansed and made me whole,",
+        "It took a miracle of love and grace!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Though here His glory has been shown,",
+        "We still can’t fully see",
+        "The wonders of His might, His throne-",
+        "’Twill take eternity."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "It took a miracle to put the stars in place,",
+        "It took a miracle to hang the world in space;",
+        "But when He saved my soul,",
+        "Cleansed and made me whole,",
+        "It took a miracle of love and grace!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "The Bible tells us of His power",
+        "And wisdom all way through,",
+        "And every little bird and flower",
+        "Are testimonies too."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "It took a miracle to put the stars in place,",
+        "It took a miracle to hang the world in space;",
+        "But when He saved my soul,",
+        "Cleansed and made me whole,",
+        "It took a miracle of love and grace!"
+      ]
+    }
+  ],
+  "revision": 1
+}

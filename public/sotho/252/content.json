@@ -1,0 +1,68 @@
+{
+  "index": "252",
+  "number": 252,
+  "title": "Its’epele Eena Feela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bohle ba imetsoeng, Sebeng Morena O na le mohau,",
+        "O tla nea phomolo, Ha le mo ts’epile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo ts’epeng, Mo ts’epeng, Mo ts’epeng kajeno;",
+        "Oa boloka, oa boloka, Boloka joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu ka lefu la Hau, Hlohonolofatsa",
+        "Ikakheleng joale hle, Maling a soeufatsang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo ts’epeng, Mo ts’epeng, Mo ts’epeng kajeno;",
+        "Oa boloka, oa boloka, Boloka joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E, Jesu e ’nete, Tsela, E isang phomolong.",
+        "Lumelang joale ho Eena, Le hlohono’fale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo ts’epeng, Mo ts’epeng, Mo ts’epeng kajeno;",
+        "Oa boloka, oa boloka, Boloka joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tlong joale kenang sehlopheng, Tle le ee khanyeng,",
+        "Ho aha fats’eng la holimo, Le linyakallong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo ts’epeng, Mo ts’epeng, Mo ts’epeng kajeno;",
+        "Oa boloka, oa boloka, Boloka joale."
+      ]
+    }
+  ],
+  "revision": 1
+}

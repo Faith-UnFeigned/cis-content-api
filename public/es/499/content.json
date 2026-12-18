@@ -1,0 +1,38 @@
+{
+  "index": "499",
+  "number": 499,
+  "title": "Jesús anduvo por aquí",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesús anduvo por aquí",
+        "haciendo siempre el bien.",
+        "Su amor demuestra hoy en ti",
+        "sirviéndole también."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A todos siempre ayudó,",
+        "amó al pecador.",
+        "Ayuda a aquel por quien murió",
+        "Jesús, tu Salvador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesús pagó, de la maldad,",
+        "rescate eficaz.",
+        "Si siembras hechos de bondad",
+        "cosecharás la paz."
+      ]
+    }
+  ],
+  "revision": 1
+}

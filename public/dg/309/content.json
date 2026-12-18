@@ -1,0 +1,65 @@
+{
+  "index": "309",
+  "number": 309,
+  "title": "Mon Sauveur, mon divin...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mon Sauveur, mon divin Maître,",
+        "Pour toujours je suis à toi,",
+        "Tu possèdes tout mon être,",
+        "Purifie et blanchis-moi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dans la parfaite lumière,",
+        "Fais-moi marcher avec toi;",
+        "Règne sur ma vie entière.",
+        "Pour toujours, sois tout pour moi !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dans l'heureuse bergerie,",
+        "J'apprends à me décharger",
+        "Des fardeaux de cette vie,",
+        "Sur ton cœur, ô bon Berger."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dans la parfaite lumière,",
+        "Fais-moi marcher avec toi;",
+        "Règne sur ma vie entière.",
+        "Pour toujours, sois tout pour moi !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jésus, sauveur adorable,",
+        "Que j'avance chaque jour",
+        "Sur le chemin véritable,",
+        "Dans la joie et dans l'amour !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dans la parfaite lumière,",
+        "Fais-moi marcher avec toi;",
+        "Règne sur ma vie entière.",
+        "Pour toujours, sois tout pour moi !"
+      ]
+    }
+  ],
+  "revision": 1
+}

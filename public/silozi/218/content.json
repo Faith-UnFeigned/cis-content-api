@@ -1,0 +1,40 @@
+{
+  "index": "218",
+  "number": 218,
+  "title": "Mulimu Wa Betele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulimu wa Betele, U fepa batu ba Hao;",
+        "Ya etelezi bo Ndat'a luna mwa lieto le."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu fitisa li tapelo fa pil'a lubona,",
+        "Mulimu wa masika kaufela U lu tuse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U luetelele mwa butata bwa bupilo,",
+        "Lu fe buhobe ka zazi ni za ku apala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lu kwa hele mafufa mane lu fite kwa hae,",
+        "Lu fumane kozo kwa munzi wa Ndat'a luna."
+      ]
+    }
+  ],
+  "revision": 1
+}

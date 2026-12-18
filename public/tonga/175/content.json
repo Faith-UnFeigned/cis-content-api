@@ -1,0 +1,39 @@
+{
+  "index": "175",
+  "number": 175,
+  "title": "Mufutuli Mbuli Mwembezi",
+  "title_english": "Saviour Like A Shepherd",
+  "hymnal_references": "CS 729 AH 294 CH 394 SDAH 545",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbuli Mwembezi kotuenzya twakulomba Mufutuli;",
+        "Kotusanina muya wako, Tukwabilile tonse;",
+        "Mufutuli Jesu wesu, Wakatuula tonse,",
+        "Mufutuli Jesu wesu, Wakatuula tonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuli bako kotuenzya, Ba musololi wesu;",
+        "Tugusye mu zibi zyesu, Tuta soweki limbi,",
+        "Mufutuli Jesu wesu, Kotumvwa twapaila,",
+        "Mufutuli Jesu wesu, Kotumvwa twapaila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Watusyomya kututambula, Muzibi naa twaboola;",
+        "Uli aluse kutugwasya, Ula tuangulula,",
+        "Mufutuli Jesu wesu, Twabola kuli ndiwe",
+        "Mufutuli Jesu wesu, Twabola kuli ndiwe."
+      ]
+    }
+  ]
+}

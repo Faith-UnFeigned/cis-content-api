@@ -1,0 +1,68 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Ndi divhe Zwinzhi Nga Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi divhe zwinzhi nga Yesu, ndi funze vhanwe nga Ene.",
+        "Ndi vhone u tshidza hawe, lufuno nge a mpfela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi divhe nga Yesu, ndi divhe nga Yesu,",
+        "Ndi vhone u tshidza hawe, lufuno nge a mpfela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Amba hafhu nga Murena, bula vhuhulwane hawe,",
+        "A mphe na muya wawe, u divhise Yesu wanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi divhe nga Yesu, ndi divhe nga Yesu,",
+        "Ndi vhone u tshidza hawe, lufuno nge a mpfela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "di-funze hafhu nga Yesu, sendela nga u rabela,",
+        "Thetshelesa ipfi lawe, u kone u vhudza vhanwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi divhe nga Yesu, ndi divhe nga Yesu,",
+        "Ndi vhone u tshidza hawe, lufuno nge a mpfela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Amba nga Yesu Murena, nga tshidzulo tsha vhuhosi,",
+        "Vhulunga idzo ndaela, dza u vhuya ha vhakhethwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi divhe nga Yesu, ndi divhe nga Yesu,",
+        "Ndi vhone u tshidza hawe, lufuno nge a mpfela."
+      ]
+    }
+  ],
+  "revision": 1
+}

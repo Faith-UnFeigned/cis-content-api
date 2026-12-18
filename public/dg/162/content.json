@@ -1,0 +1,44 @@
+{
+  "index": "162",
+  "number": 162,
+  "title": "Gloire à l'Éternel",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gloire, gloire à l'Éternel !",
+        "Qu'un cantique solennel (bis)",
+        "De nos cœurs monte à son trône !",
+        "Quand il crée, oh ! qu'il est grand, (bis)",
+        "Qu'il est juste en punissant !",
+        "Qu'il est bon quand il pardonne !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Il parle! ... et cet univers",
+        "Se lève aux puissants concerts (bis)",
+        "De sa parole vivante ;",
+        "Et des astres radieux (bis)",
+        "Sa main jette dans les cieux",
+        "La poussière étincelante."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ô Dieu, que tes rachetés",
+        "Toujours chantent les bontés (bis)",
+        "De celui qui leur pardonne !",
+        "Gloire, gloire à l'Éternel ! (bis)",
+        "Ce cantique solennel",
+        "Montera jusqu'à son trône."
+      ]
+    }
+  ],
+  "revision": 1
+}

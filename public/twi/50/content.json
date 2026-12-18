@@ -1,0 +1,48 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Wo Ne Me Ntra",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wo ne me ntra, onwini redwo ntɛm,",
+        "Esum red'ru, 'Wura, Wo ne me ntra;",
+        "Sɛ boafo sa, na 'w'rɛkyekye tu kɔ a,",
+        "Mmɔb'rɔfo boafo, O, Wo ne me ntra."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nɔkwa da ketewa yi retwam ntɛm,",
+        "Ha dɛw resa, n'anuonyam retwam kɔ,",
+        "Nsakrae ne p'rɔe na mihu baabiara;",
+        "O, Wo a Wonsakra, Wo ne me ntra."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mihia Wo wɔ dɔnhwere biara mu,",
+        "Wo dom na etum' di bonsam so nim,",
+        "Hena n' ɔbɛyɛ me wɛmfo sɛ Wo,",
+        "Munumkum ne awiam', Wo ne me ntra."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sɛ Woka me ho a minsuro dɔm, nwene,",
+        "Haw mu nyɛ d'ru, na nusu nyɛ",
+        "'Wu nwowɔe, asaman nkonim wɔ he?",
+        "Mɛkɔ so adi nim, Wo ne me ntra."
+      ]
+    }
+  ],
+  "revision": 1
+}

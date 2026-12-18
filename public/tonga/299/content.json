@@ -1,0 +1,69 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Lyoonse Ku Komana",
+  "title_english": "Always Cheerful",
+  "hymnal_references": "CS 284",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Myoyo yesu ikomane, Tutabi a kuyowa;",
+        "Taata wesu wa luyando, Watu tambula kwakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukomane tukomane, Kusalala twabona,",
+        "Bubotu mbwatucitila, Tukomane ku Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Janza lyakwe sololela, Notunjila mucibi,",
+        "Watu syomya luse lwakwe, Cisyomyo citamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukomane tukomane, Kusalala twabona,",
+        "Bubotu mbwatucitila, Tukomane ku Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Notwasiya imulimo, Twanjila mu kubisya",
+        "Acimvule catuvumba, Tatu kaimbi nyimbo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukomane tukomane, Kusalala twabona,",
+        "Bubotu mbwatucitila, Tukomane ku Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Basalala balaseka, Nzila zyabo zibotu,",
+        "Atuyiye ijwi lyakwe, Tusiye zibi zyonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukomane tukomane, Kusalala twabona,",
+        "Bubotu mbwatucitila, Tukomane ku Mwami."
+      ]
+    }
+  ]
+}

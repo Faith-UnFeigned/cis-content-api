@@ -1,0 +1,64 @@
+{
+  "index": "366",
+  "number": 366,
+  "title": "Isoko Itemba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Har'isoko y'ubunt'",
+        "Isokw'ihor'itemba.",
+        "Mu mitim'inaniwe,",
+        "Sokw'iryoshye cyane.",
+        "N'isoko nziza cyane pe!",
+        "N'isokw'itumar'inyota."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iyo Soko, Ihora itemba;",
+        "Uyinywaho iramukiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndumv'ijwi ryongorera,",
+        "Nk'indirimbo nziza!",
+        "Rituruka mw'isoko",
+        "Nziza idakama.",
+        "Ni yo soko y'ubugingo,",
+        "Ni y'idukiz'ubwihebe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iyo Soko, Ihora itemba;",
+        "Uyinywaho iramukiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "N'isoko y'umugisha,",
+        "Itang'ibyishimo.",
+        "N'amaraso ya Yes'",
+        "Akiz'abanyabyaha.",
+        "N'amaraso y'Umukiza,",
+        "Kand'aratunganye rwose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iyo Soko, Ihora itemba;",
+        "Uyinywaho iramukiza."
+      ]
+    }
+  ]
+}

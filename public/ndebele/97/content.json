@@ -1,0 +1,48 @@
+{
+  "index": "097",
+  "number": 97,
+  "title": "Si Zwile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si zwile into enhle, uJes’ uMsindisi;",
+        "Ye! u yasisindisa, uJes’ uMsindisi,",
+        "Yazais’ izizwe zonke, Ngaphesheya kolwandle;",
+        "iNkos’ i yasithuma, NgoJes’ uMsindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dumisa, dumisani uJes’ uMsindisi;",
+        "Zixoxele izoni, NgoJes’ uMsindisi,",
+        "Hlabel’ ezinqhingini, Sabela nawe lwandle;",
+        "Ngaleyondaba enhle, ke Jes’ uMsindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hlaba kakhul’ umkhosi, ngoJes’ uMsindisi;",
+        "Nokufa nangempilo, ka Jes’ uMsindisi,",
+        "Wusho nasemnyameni, Nxa wondel’ isihawu;",
+        "Wolinqoba ithuna, NgoJes’ uMsindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Phonsa emoyen’ izwi, NgoJes’ uMsindisi;",
+        "Thabani nonke zizwe, NgoJes’ uMsindisi,",
+        "Memeza usindiso, ebintabeni zonke;",
+        "Ingoma yokunqoba, Ka Jes’ uMsindisi."
+      ]
+    }
+  ],
+  "revision": 1
+}

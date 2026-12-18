@@ -1,0 +1,64 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Tana Yesu Muponisi",
+  "title_english": "I Must Have The Saviour With Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tana Yesu Muponisi,",
+        "A Ndzi Nge Fambi Ndzexe, A Ndzi N’wi Twe Kusuhani, A Ndzi Anga Mavokwen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Ndzi Nge Chavi Nchumu, Ndzi Ya La A Rhandzaka; Ndzi Ta Ya Ndzi Nga Vileri, Loko Ndzi N’wi Landzela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tana Yesu Muponisi, Hikuva Ndzi Tsanile,",
+        "U Chavelela Hi Rito, Leri Pfuxelelaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Ndzi Nge Chavi Nchumu, Ndzi Ya La A Rhandzaka; Ndzi Ta Ya Ndzi Nga Vileri, Loko Ndzi N’wi Landzela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tana Yesu Muponisi, Rendzweni Ra Vutomi,",
+        "Miringweni, Ku Tsakeni, Na Kona Tinyimpini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Ndzi Nge Chavi Nchumu, Ndzi Ya La A Rhandzaka; Ndzi Ta Ya Ndzi Nga Vileri, Loko Ndzi N’wi Landzela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tana Yesu Muponisi, U Ta Ndzi Komba Ndlela,",
+        "Ku Fikela Eyordani, Loko Ndzi Pela Nambu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Ndzi Nge Chavi Nchumu, Ndzi Ya La A Rhandzaka; Ndzi Ta Ya Ndzi Nga Vileri, Loko Ndzi N’wi Landzela."
+      ]
+    }
+  ]
+}

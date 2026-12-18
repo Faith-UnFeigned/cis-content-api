@@ -1,0 +1,44 @@
+{
+  "index": "371",
+  "number": 371,
+  "title": "Jesús te ama",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gracias te doy por darme esperanza",
+        "que muy pronto volverás.",
+        "Gracias te doy por tu sacrificio",
+        "que me dio la salvación."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesús te ama, Jesús en la cruz lo",
+        "demostró.",
+        "Jesús hoy te invita: Dame tu corazón."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gracias te doy por darte alabanza",
+        "y feliz poder cantar.",
+        "Gracias te doy por la vida eterna",
+        "que en breve he de gozar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesús te ama, Jesús en la cruz lo",
+        "demostró.",
+        "Jesús hoy te invita: Dame tu corazón."
+      ]
+    }
+  ],
+  "revision": 1
+}

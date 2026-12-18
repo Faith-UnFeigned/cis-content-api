@@ -1,0 +1,68 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Mfumu E Cilibwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfumu e cilibwe cesu, E Iinga lyesu pe na pe",
+        "Mu macusho tulekosa, E linga lyesu pe na pe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cilibwe-e cesu ca maka, cintelelwe muciswebebe,",
+        "Ntungulu-shi yesu yacine E linga lyesu pe na pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cintelelwe pa kasuba, E linga lyesu pe na pe,",
+        "Tatwabe no mwenso nomba, E linga lyesu pe na pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cilibwe-e cesu ca maka, cintelelwe muciswebebe,",
+        "Ntungulu-shi yesu yacine E linga lyesu pe na pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nga milamba yafulisha, Elinga lyesu pe na pe.",
+        "Lesa wesu atusunga, Elinga lyesu pe na pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cilibwe-e cesu ca maka, cintelelwe muciswebebe,",
+        "Ntungulu-shi yesu yacine E linga lyesu pe na pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwe cilibwe catemwikwa, Elinga lyesu pe na pe,",
+        "Mube mupepi na ifwe, Elinga lyesu pe na pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cilibwe-e cesu ca maka, cintelelwe muciswebebe,",
+        "Ntungulu-shi yesu yacine E linga lyesu pe na pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

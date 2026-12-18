@@ -1,0 +1,53 @@
+{
+  "index": "339",
+  "number": 339,
+  "title": "Tula Cita Buti?",
+  "title_english": "What Shall We Do?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngaaya makani aku sininzya, Na ila mana insi eyi;",
+        "Makani ala tuyoosya toonse, Tula cita buti?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula cita buti? Tula cita buti?",
+        "Na ila mana insi eyi, Tula cita buti?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Amu teelele nobasizibi, Mulilo ubambidwe babi;",
+        "Ku julu nkwa baluleme, Tula cita buti?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula cita buti? Tula cita buti?",
+        "Na ila mana insi eyi, Tula cita buti?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na ilamana insi eyi, Na kuti sunu",
+        "Jesu aboole, Nakuti waita bakwe Tulacita buti?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula cita buti? Tula cita buti?",
+        "Na ila mana insi eyi, Tula cita buti?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "M’mawa Tidzafesa",
+  "title_english": "Sowing In The Morning",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M’mawa tidzafesa mbeu zakukoma,",
+        "Msana ndi usiku tidzafesanso,",
+        "Nyengo ya masika tidzatema m’munda",
+        "Tidzabwera tonse ndi zipatsozo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi zipatsozo, ndi zipatsozo",
+        "Tidzabwera tonse ndi zipatsozo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tidzifesa m’dzuwa tidzifesa m’thunzi,",
+        "Sitiopa ife mtambo ndi mphepo.",
+        "Athatu masika nchitozi zidzatha,",
+        "Tidzabwera tonse ndi zipatsozo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi zipatsozo, ndi zipatsozo",
+        "Tidzabwera tonse ndi zipatsozo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tingolira kaya koma tidzafesa",
+        "Mbeu za Ambuye ntchito ya Yesu.",
+        "Adzachotsa msozi adzatilandira,",
+        "Tidzabwera tonse ndi zipatsozo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi zipatsozo, ndi zipatsozo",
+        "Tidzabwera tonse ndi zipatsozo."
+      ]
+    }
+  ],
+  "revision": 1
+}

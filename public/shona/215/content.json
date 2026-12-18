@@ -1,0 +1,92 @@
+{
+  "index": "215",
+  "number": 215,
+  "title": "Rinda Wakatiwira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musha unosimbirwayo",
+        "Umo musina urombo",
+        "Hunde, wakakomborerwa",
+        "Tozorora tese umo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rinda, rinda wakatiwira,",
+        "(rindira)",
+        "Rinda, rinda wakatiwira,",
+        "(rindira)",
+        "Rinda, rinda usingashori",
+        "(Rindira)  (rindira) (usashore)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuti mutoro warema",
+        "Uyo wapiwa namwari",
+        "Musha uyo unodisa",
+        "Rinda, rinda usashore"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rinda, rinda wakatiwira,",
+        "(rindira)",
+        "Rinda, rinda wakatiwira,",
+        "(rindira)",
+        "Rinda, rinda usingashori",
+        "(Rindira)  (rindira) (usashore)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuti nzira inemhinzwa",
+        "Funga akayitakura",
+        "Kuti mwoyo watambudzwa,",
+        "NaIye wakatambudzwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rinda, rinda wakatiwira,",
+        "(rindira)",
+        "Rinda, rinda wakatiwira,",
+        "(rindira)",
+        "Rinda, rinda usingashori",
+        "(Rindira)  (rindira) (usashore)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ramba wakatsungirira",
+        "Usarege kunamata",
+        "Kuzorora kwaswedera",
+        "Rinda, rinda usashore"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rinda, rinda wakatiwira,",
+        "(rindira)",
+        "Rinda, rinda wakatiwira,",
+        "(rindira)",
+        "Rinda, rinda usingashori",
+        "(Rindira)  (rindira) (usashore)"
+      ]
+    }
+  ],
+  "revision": 1
+}

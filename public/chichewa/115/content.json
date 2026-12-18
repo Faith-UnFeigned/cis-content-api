@@ -1,0 +1,69 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "Sing’anga Mkulu Ndiye Yesu",
+  "title_english": "The Great Physician",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sing’anga mkulu ndiye Yesu,  Mwana wa Mulungu.",
+        "Asangalatsa a chisoni, Ali wa chifundo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina la Yesu ndi lokoma, Dzina la Yesu lipambana,",
+        "Dzina lake la kukonda, Yesu, inde, Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zoipa zakhululukidwa, Yesu amatero;",
+        "Tiyende bwino m’njira yake, Tilowemo lero."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina la Yesu ndi lokoma, Dzina la Yesu lipambana,",
+        "Dzina lake la kukonda, Yesu, inde, Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nditama nsembe ya Mulungu, Ndilandira Yesu;",
+        "Ndikonda dzinalo labwino, Dzina lanu, Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina la Yesu ndi lokoma, Dzina la Yesu lipambana,",
+        "Dzina lake la kukonda, Yesu, inde, Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Akulu inu mbwere nonse, Ana inu nomwe;",
+        "Ambuye akuitanani, Vomerani nonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina la Yesu ndi lokoma, Dzina la Yesu lipambana,",
+        "Dzina lake la kukonda, Yesu, inde, Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

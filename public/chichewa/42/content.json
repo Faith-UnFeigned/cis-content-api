@@ -1,0 +1,54 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Sitidzalekananso",
+  "title_english": "With Friends On Earth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tikakhala ndi abwenzitu, M’dziko lathu lino,",
+        "Posachedwa timalekana Nao mwa chisoni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sitidzalekana m’mwamba, Sitidzalekana,",
+        "M’dziko lokometsetsalo, Sitidzalekana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Timakhala ndi ch’yembekezo, Pakufa anzathu,",
+        "Kuti pakutha dziko lino, Tidzakhala nao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sitidzalekana m’mwamba, Sitidzalekana,",
+        "M’dziko lokometsetsalo, Sitidzalekana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sitidzalekananso ai, M’dziko lokomalo,",
+        "Nyimbo za chimwemwe, mtendere, ’Dzayimba kosatha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sitidzalekana m’mwamba, Sitidzalekana,",
+        "M’dziko lokometsetsalo, Sitidzalekana."
+      ]
+    }
+  ],
+  "revision": 1
+}

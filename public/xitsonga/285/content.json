@@ -1,0 +1,50 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Ku Na Ndhawu Ya Ku Wisa",
+  "title_english": "There Is A Place Of Quiet Rest",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Na Ndhawu Ya Ku Wisa, Mbilwini Ya Hosi;",
+        "Ndhawu Yo Kala Vudyoho, Mbilwini Ya Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka Yesu Mukutsuri, La Pfaka Tilweni; Hi Hlayise Ka Wena Mbilwini Ya Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku Na Ndhawu Yo Tiphina, Mbilwini Ya Hosi;",
+        "Hi Hlangana Na Muferi, Mbilwini Ya Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka Yesu Mukutsuri, La Pfaka Tilweni; Hi Hlayise Ka Wena Mbilwini Ya Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I Ndhawu Ya Ku Ntshuxiwa, Mbilwini Ya Hosi,",
+        "Hi Na Ntsako Na Ku Rhula, Mbilwini Ya Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka Yesu Mukutsuri, La Pfaka Tilweni; Hi Hlayise Ka Wena Mbilwini Ya Hosi."
+      ]
+    }
+  ]
+}

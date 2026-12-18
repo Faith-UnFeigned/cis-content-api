@@ -1,0 +1,40 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Musebezi Wa Mazazi A Mang'wi A Silezi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lu felize musebezi, yak ala Sabata yeng'wi;",
+        "Kuta, moyo, u to taba, ka zazi le li kenile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu te lulumbe Mulena, Ya lufa pumulo ye nde;",
+        "Ku fiwa litohonolo, ka lona lizazi leo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mi hupulo, buitumelo za luna li lumbe Jesu;",
+        "Lu fiwe pumulo yende, ye zibiwa ki ya lumezi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku kuza koo kwa mwa pilu, ki sepiso ya pumulo,",
+        "Ye beezwi ba lumeli, maungulo a manyando."
+      ]
+    }
+  ],
+  "revision": 1
+}

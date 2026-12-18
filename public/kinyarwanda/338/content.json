@@ -1,0 +1,52 @@
+{
+  "index": "338",
+  "number": 338,
+  "title": "Ku Rutare Har'Isoko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Rutare har'isoko itemb'imar'inyota,",
+        "Mugenzi ngwino kw'isoko maz'unywe ushir'inyota."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu niwe Gitare, Yaradupfiriye twese,",
+        "Mugenzi ngwino kw'isoko, Maz'unywe ushir'inyota."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Arahamagar'ati: Ngwino kw'isoko y'ubuntu,",
+        "Mugenz'ufit'inyota, Mbese ntiwakwitaba Yesu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu niwe Gitare, Yaradupfiriye twese,",
+        "Mugenzi ngwino kw'isoko, Maz'unywe ushir'inyota."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munyabyaha ngwino Yesu akwambuts'ubutayu,",
+        "Umukiz'aragutegereje, Ngwino umusange."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu niwe Gitare, Yaradupfiriye twese,",
+        "Mugenzi ngwino kw'isoko, Maz'unywe ushir'inyota."
+      ]
+    }
+  ]
+}

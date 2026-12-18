@@ -1,0 +1,53 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Modimo O Bona Go Wa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Modimo O Bona Go Wa Thaga Wa E Tshola;",
+        "Fa a rata dinonyane, Kea itse Wa nthata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O wa nthata, O Wa nthata, Kea itse Oa nthata;",
+        "Gonne O rata tse dinnye, Kea itse Wa nthata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Taka Dithunya Nageng, O Di Naya Lonko,",
+        "Mme fa A rata dithunya, Kea itse Wa nthata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O wa nthata, O Wa nthata, Kea itse Oa nthata;",
+        "Gonne O rata tse dinnye, Kea itse Wa nthata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Modimo O Di Dirile, Tsotlhe Le Tse Kgolo;",
+        "Ga A na go di lebala, Kea itse Wa nthata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O wa nthata, O Wa nthata, Kea itse Oa nthata;",
+        "Gonne O rata tse dinnye, Kea itse Wa nthata."
+      ]
+    }
+  ],
+  "revision": 1
+}

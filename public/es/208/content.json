@@ -1,0 +1,56 @@
+{
+  "index": "208",
+  "number": 208,
+  "title": "¡Santa Biblia!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "¡Santa Biblia!, para mí",
+        "eres un tesoro aquí.",
+        "Tú contienes con verdad",
+        "la divina voluntad;",
+        "tú me dices lo que soy,",
+        "de quién vine y a quién voy."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tú reprendes mi dudar;",
+        "tú me exhortas sin cesar.",
+        "Eres faro que a mi pie",
+        "va guiando, por la fe,",
+        "a las fuentes del amor",
+        "del benigno Salvador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eres la infalible voz",
+        "del Espíritu de Dios,",
+        "que vigor al alma da",
+        "cuando en aflicción está.",
+        "Tú me enseñas a triunfar",
+        "de la muerte y el pecar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Por tu santa letra sé",
+        "que con Cristo reinaré.",
+        "Yo, que tan indigno soy,",
+        "por tu luz al cielo voy.",
+        "¡Santa Biblia!, para mí",
+        "eres un tesoro aquí."
+      ]
+    }
+  ],
+  "revision": 1
+}

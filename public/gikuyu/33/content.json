@@ -1,0 +1,35 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Turaatime Tugithii (NZK 33)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tũraathime tũkĩinũka Na ũtũme tũkenage;",
+        "Na tũgĩe na wendo waku, Wega na gũtoorania,",
+        "Na ũtũkenagie ma, Twĩ rũgeendo-inĩ thĩ ĩno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twagũkumia twĩ na ngaatho, Nĩ ũndũ Wĩ Roho Mwega,",
+        "Maciaro ma ũhonokio, Tũgĩe na mo ithuothe,",
+        "Tũrũũgame hingo ciothe, Kiugo-inĩ kĩa Ngai."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Matukũ maitũ maingĩha, Tũmanengere Jesũ,",
+        "Tũgĩe na hinya ngoro-inĩ, Tũtikae kũnoga;",
+        "Nginya hĩndĩ ĩrĩa tũkoona, Riiri wa Jesũ witũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

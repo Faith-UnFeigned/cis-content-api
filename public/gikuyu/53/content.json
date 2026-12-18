@@ -1,0 +1,32 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Muumbi Wa Thi O Na Iria",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mũũmbi wa thĩ o n oroa Nĩtwamũriruo nyũmba ĩno",
+        "Nĩ wĩra wa moko maitũ Twahe Ngai o na Mũrũwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rehe wega waku nyũmba ĩno nĩguo ehia mangĩũngana,",
+        "Atheru o na araika, Mainagĩre wendani waku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Arĩa mena kĩeha ngoro-inĩ Mone kĩhuurũkio gĩaku",
+        "Mũhonokia ũmohere nao hamwe makumie Ngai."
+      ]
+    }
+  ],
+  "revision": 1
+}

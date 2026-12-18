@@ -1,0 +1,69 @@
+{
+  "index": "215",
+  "number": 215,
+  "title": "Linda Usadandaule",
+  "title_english": "Wait And Murmur Not",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwathu kosasinthikako,  Ndi masautso kulibe;",
+        "Inde kwathu kowalako, Kodi sudzapumulako?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda, usadandauletu, Linda usadandauletu;",
+        "Linda, Linda, Usadandauletu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Walemedwa ndi katundu, Wa zinthu za dziko lino,",
+        "Tsiku lopuma lidzadza( fatsa usadandaule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda, usadandauletu, Linda usadandauletu;",
+        "Linda, Linda, Usadandauletu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M’njira muli minga kodi, Iye anabvala minga;",
+        "Wapeza cisoni kodi, Iye cinamgwera kale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda, usadandauletu, Linda usadandauletu;",
+        "Linda, Linda, Usadandauletu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gwira ntchito upirire, Ngakhale umanyozeka;",
+        "Tsiku lopuma lifika, Linda usadandaule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda, usadandauletu, Linda usadandauletu;",
+        "Linda, Linda, Usadandauletu."
+      ]
+    }
+  ],
+  "revision": 1
+}

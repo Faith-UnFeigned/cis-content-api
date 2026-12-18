@@ -1,0 +1,65 @@
+{
+  "index": "178",
+  "number": 178,
+  "title": "'Ker' Arache",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Ker'arache, 'Ker'arache",
+        "'sangereri abaye;",
+        "Abare abana baye,",
+        "Abanchwa baye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buna ching'enang'eni,",
+        "mbarab' as'egutwa",
+        "Bamekameke buya,",
+        "'s'egutwa yaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nasangereri' Ere bwango,",
+        "Abanchw' as'obonda;",
+        "Chilulu 'kobara mono",
+        "Abanchwa baye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buna ching'enang'eni,",
+        "mbarab' as'egutwa",
+        "Bamekameke buya,",
+        "'s'egutwa yaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abana bonsi abake,",
+        "'Banchet' Omotoria;",
+        "Nabwo chilulu chingiya,",
+        "Abanchwa baye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buna ching'enang'eni,",
+        "mbarab' as'egutwa",
+        "Bamekameke buya,",
+        "'s'egutwa yaye."
+      ]
+    }
+  ],
+  "revision": 2
+}

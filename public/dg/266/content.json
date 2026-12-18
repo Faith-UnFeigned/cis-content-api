@@ -1,0 +1,71 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Nous voguons vers...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nous voguons vers un beau rivage",
+        "Que Jésus nous prépara;",
+        "Nous ne craignons aucun naufrage,",
+        "Sa grâce nous conduira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Viens avec nous, la voile est prête,",
+        "Frère, viens, que rien ne t'arrête.",
+        "Plus d'ouragan, de tempête,",
+        "Au séjour du Dieu d'amour,",
+        "Plus d'ouragan, de tempête,",
+        "Au séjour du Dieu d'amour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pour notre céleste patrie",
+        "Voici l'heure du départ;",
+        "À venir Jésus te convie;",
+        "Demain il serait trop tard."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Viens avec nous, la voile est prête,",
+        "Frère, viens, que rien ne t'arrête.",
+        "Plus d'ouragan, de tempête,",
+        "Au séjour du Dieu d'amour,",
+        "Plus d'ouragan, de tempête,",
+        "Au séjour du Dieu d'amour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Devant nous, de la cité sainte",
+        "Bientôt va s'ouvrir le port;",
+        "De nos coeurs banissant la crainte,",
+        "Chantons tous d'un même accord."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Viens avec nous, la voile est prête,",
+        "Frère, viens, que rien ne t'arrête.",
+        "Plus d'ouragan, de tempête,",
+        "Au séjour du Dieu d'amour,",
+        "Plus d'ouragan, de tempête,",
+        "Au séjour du Dieu d'amour."
+      ]
+    }
+  ],
+  "revision": 1
+}

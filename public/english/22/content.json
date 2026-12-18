@@ -1,0 +1,72 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Lord I Hear",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lord, I hear of show`rs of blessing,",
+        "thou art scattering full and free;",
+        "Show`rs the thirsty soul refreshing;",
+        "Let some drop now fall on me;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Even me, even me, let some drops fall on me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pass me not, O gracious Father!",
+        "Sinful though my heart may be;",
+        "Though mightest leave me,",
+        "but the rather let thy mercy rest on me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Even me, even me, let some drops fall on me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Have I long in sin been sleeping?",
+        "Long been sighting, grieving thee?",
+        "Has the world my heart been keeping?",
+        "O forgive and rescue me!."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Even me, even me, let some drops fall on me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pass me not, O Holy Spirit!",
+        "Thou canst make the blind to see;",
+        "Testify of Jesus` merit;",
+        "speak the word of peace to me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Even me, even me, let some drops fall on me."
+      ]
+    }
+  ],
+  "revision": 1
+}

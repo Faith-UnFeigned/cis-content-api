@@ -1,0 +1,48 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "O, Jehova Waphakade",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, Jehova waphakade!",
+        "Themba elimile",
+        "Kuko konke Nqaba yethu",
+        "Ulikhaya lethu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Phansi kwesihlalo sAkho",
+        "Kukhon’ is’phephelo",
+        "Kothokoza izingcwele",
+        "Nathi sivikelwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zingaka dalwa izintaba",
+        "Ungekho nomhlaba",
+        "Phakade ung’ uNkulunkulu",
+        "Wena wedw’ umkhulu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Inkulungwane zem’nyaka",
+        "KuWe liny’ ilanga",
+        "Zona z’phelela ezeni",
+        "Wen’ ukhona nini"
+      ]
+    }
+  ],
+  "revision": 1
+}

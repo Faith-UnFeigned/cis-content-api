@@ -1,0 +1,69 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "Shing' Anga All Mupepi",
+  "title_english": "The Great Physician",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Shing’anga ali mupepi, Uwa luse ni Yesu;",
+        "Lisansamusho mutima, Ishina lya kwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I-mba lwimbo lusuma, Lwe-shina lya kwa Yesu;",
+        "'Shina ili lyacila, Yesu uwapalwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lulumbi lube ku Mfumu. Ndemusumina Yesu,",
+        "Nalilitemwa Ishina, Ishina lya kwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I-mba lwimbo lusuma, Lwe-shina lya kwa Yesu;",
+        "'Shina ili lyacila, Yesu uwapalwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lifumya fibi no mwenso, Ishina lya kwa Yesu;",
+        "Ndatemwa ‘lyo ng'ufwe shina Lisuma lya kwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I-mba lwimbo lusuma, Lwe-shina lya kwa Yesu;",
+        "'Shina ili lyacila, Yesu uwapalwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lint' a-kalete citebo, Ca mweo no lulumbi;",
+        "Tukekala 'kalatweba, Ifyalupusukilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I-mba lwimbo lusuma, Lwe-shina lya kwa Yesu;",
+        "'Shina ili lyacila, Yesu uwapalwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

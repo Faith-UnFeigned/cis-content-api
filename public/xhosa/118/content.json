@@ -1,0 +1,68 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "U-Yesu Usihlaule Sonke",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uthi um-Sindisi, \"Mandlana mancinci;",
+        "Linda ngokuthandaza, Ndikunik’ into zonke.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uhlaule konke, Ndiya mbulela,",
+        "’Sono sindidyobhile, Yen’ usihlambile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkosi ndifumana Amandl’ aKho odwa,",
+        "Angahlamb’ iqhenqa, kwa nale ntliziyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uhlaule konke, Ndiya mbulela,",
+        "’Sono sindidyobhile, Yen’ usihlambile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "’Ndingo ngalunganga, Ukubang’ inceba",
+        "’Ngubo zam ndozihlamb’ Egazini le-Mvana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uhlaule konke, Ndiya mbulela,",
+        "’Sono sindidyobhile, Yen’ usihlambile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndize phambi kwe-tron’, Sendifezekile,",
+        "Ndibek’ ixoba lam Phambi kuka-Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uhlaule konke, Ndiya mbulela,",
+        "’Sono sindidyobhile, Yen’ usihlambile."
+      ]
+    }
+  ],
+  "revision": 1
+}

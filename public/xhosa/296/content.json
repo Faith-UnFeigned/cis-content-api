@@ -1,0 +1,53 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Msindisi Ndikhokhele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Msindisi Ndikhokhele, Ndingaduk’ endleleni,",
+        "Ndosinda xa ndinaWe, Ndiva uthando lwaKho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikho . . . kele, Msindisi ndikhokhele (khokele),",
+        "Kuyo yonke lendlela (ndlela), Msindisi ndikhokhele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wena uliliwa lam, Kuyo yonk’ imimoya,",
+        "Ndosinda ukufuphi, Wena uliThemba lam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikho . . . kele, Msindisi ndikhokhele (khokele),",
+        "Kuyo yonke lendlela (ndlela), Msindisi ndikhokhele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Msindisi ndikhokhele, kude kuphel’ ubomi;",
+        "Ndifike kwelo lizwe, Ndisulwe inyembezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikho . . . kele, Msindisi ndikhokhele (khokele),",
+        "Kuyo yonke lendlela (ndlela), Msindisi ndikhokhele."
+      ]
+    }
+  ],
+  "revision": 1
+}

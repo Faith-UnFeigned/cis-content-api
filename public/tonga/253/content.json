@@ -1,0 +1,33 @@
+{
+  "index": "253",
+  "number": 253,
+  "title": "Bona Mweembezi",
+  "title_english": "See, Isreal's Gentle Shephard",
+  "hymnal_references": "CS 182 CH 411",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bona mwembezi waima, Mwembezi mubotu,",
+        "Ulaita imbelele kuya kulinguwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zileke zibole kwangu, Ulaita Mwami",
+        "Zilelekedwe kwa Leza Mwami wa makamu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bana bako Mufutuli, Twaba leta kwako,",
+        "Mukukomana twalomba, Tola myoyo yesu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Nasibiri'Amaboko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nasibiri'amaboko",
+        "buya bono mambia;",
+        "Akor'emeremo ya",
+        "Yeso goika boire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Magor'ane renda",
+        "'se mokong'ira;",
+        "Mokorere Yeso",
+        "bwek'emeremo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ninyateg'amat'ane,",
+        "ntegerere buya;",
+        "Nyigw'eki amabok'an",
+        "'aranyare gokora."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Magor'ane renda",
+        "'se mokong'ira;",
+        "Mokorere Yeso",
+        "bwek'emeremo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amais'an'arend'amabok",
+        "'as'emeremo,",
+        "Tayakor'amabe",
+        "akore aya yeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Magor'ane renda",
+        "'se mokong'ira;",
+        "Mokorere Yeso",
+        "bwek'emeremo."
+      ]
+    }
+  ],
+  "revision": 2
+}

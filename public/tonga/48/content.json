@@ -1,0 +1,54 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Kukomana Kwa Swena",
+  "title_english": "O There'll Be Joy",
+  "hymnal_references": "CS 863 SDAH 430",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kulaba ku komana koonse, Ba ku kotoka mulimo",
+        "Baleta micelo yabo Bainjizye mu munzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuya kuba ku komana Ku komana kutamani",
+        "Nkaambo ciindi cabo casika Ca kunjila mu munzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuya kwiimba nyimbo zibotu A kulemeka muvuni",
+        "Tuya kulumba Muvuni Mu munzi mubot&#213; omo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuya kuba ku komana Ku komana kutamani",
+        "Nkaambo ciindi cabo casika Ca kunjila mu munzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kukoman kula tulinda Ku munzi iwa golide",
+        "Jesu ula tuba mbila Cilawo mu munz&#213; omo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuya kuba ku komana Ku komana kutamani",
+        "Nkaambo ciindi cabo casika Ca kunjila mu munzi."
+      ]
+    }
+  ]
+}

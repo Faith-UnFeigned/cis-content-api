@@ -1,0 +1,85 @@
+{
+  "index": "214",
+  "number": 214,
+  "title": "Hena Jesu Ula Gwasya",
+  "title_english": "Does Jesus Care?",
+  "hymnal_references": "CS 492 AH 122 SDAH 181",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hena Jesu wandengelela,",
+        "Nandili mumapenzi",
+        "Mikuli yalema zya munyika,",
+        "Anzila ya ndilampila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inzya ula nde ngelela,",
+        "Umvwa ku penga kwangu;",
+        "Buzuba a masiku bwa lampa;",
+        "Mwami ula ndi langa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hena Jesu uli ndi bwene?",
+        "Ku solwa nkwe ndi sunkwa,",
+        "Nda penga masiku nku ndalila;",
+        "Nda bula tulo nda ona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inzya ula nde ngelela,",
+        "Umvwa ku penga kwangu;",
+        "Buzuba a masiku bwa lampa;",
+        "Mwami ula ndi langa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hena Jesu undengelela?",
+        "Kukaka mu masunko.",
+        "Nendi pengesya, Nsikwe lumuno;",
+        "Nda lila limwi bukace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inzya ula nde ngelela,",
+        "Umvwa ku penga kwangu;",
+        "Buzuba a masiku bwa lampa;",
+        "Mwami ula ndi langa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu ula ndi engelela,",
+        "Nendi laya mukwesu,",
+        "Moyo wa penga, Moyo wa usa;",
+        "Hena mbwa ndi engelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inzya ula nde ngelela,",
+        "Umvwa ku penga kwangu;",
+        "Buzuba a masiku bwa lampa;",
+        "Mwami ula ndi langa."
+      ]
+    }
+  ]
+}

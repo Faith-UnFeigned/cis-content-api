@@ -1,0 +1,56 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Re Thaba Leratong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re thabisoa ke rato, Tsela e bonolo;",
+        "Le re thusa le khopolong, Ho ba mosa bathong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke Molimo O tletseng lerato; Re ba Hae, re ts’oana le Eena,",
+        "Re thabisoa leratong; Tsela e bonolo",
+        "Le re Thusa le khopolong Ho ba mosa bathong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fats’e le tletse lefu, Le eona ts’enyeho;",
+        "Re tla leka ka lerato, Ho sokolla ba bang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke Molimo O tletseng lerato; Re ba Hae, re ts’oana le Eena,",
+        "Re thabisoa leratong; Tsela e bonolo",
+        "Le re Thusa le khopolong Ho ba mosa bathong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bophelo ha bo se teng, Re bitsoa holimo;",
+        "Pina ea rona e tla ba, Ea ka hosafeleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke Molimo O tletseng lerato; Re ba Hae, re ts’oana le Eena,",
+        "Re thabisoa leratong; Tsela e bonolo",
+        "Le re Thusa le khopolong Ho ba mosa bathong."
+      ]
+    }
+  ],
+  "revision": 1
+}

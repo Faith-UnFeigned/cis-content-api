@@ -1,0 +1,53 @@
+{
+  "index": "134",
+  "number": 134,
+  "title": "Lufuno Lu Mangadzaho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muya wanga u a khoda, vhuhulu ha makoleni;",
+        "Ndi nnyi a khodaho, a ambaho lufuno lwa lu na Yesu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lufuno lu mangadzaho, lufuno lwa Murena,",
+        "Lu sa fheli, lwa Murena, lufuno lwa Murena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu a ri linda vhusiku, lu a penya lu swiswini;",
+        "Lufuno lwa Mudzimu, ndi mushonga une wa ilafha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lufuno lu mangadzaho, lufuno lwa Murena,",
+        "Lu sa fheli, lwa Murena, lufuno lwa Murena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi a fulufhela tshothe, ndi do thuswa-vho ndi tshi wa;",
+        "Vhutshiloni na lufuni lufuno lwa Yesu lu hone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lufuno lu mangadzaho, lufuno lwa Murena,",
+        "Lu sa fheli, lwa Murena, lufuno lwa Murena."
+      ]
+    }
+  ],
+  "revision": 1
+}

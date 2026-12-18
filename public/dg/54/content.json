@@ -1,0 +1,38 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "Ô Dieu, tout-puissant",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ô Dieu, tout-puissant créateur,",
+        "Tu deviens homme et serviteur,",
+        "Et pour nous sauver de la mort,",
+        "Tu viens partager notre sort."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pour compagnons tu a choisi",
+        "Les pauvres de tous les pays,",
+        "Pour serviteurs tu recevras",
+        "De tous les peuples, tous les rois."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Heureux nous sommes en ce jour",
+        "D’être au pouvoir de ton amour,",
+        "Heureux serons-nous à jamais",
+        "D’être au royaume de la paix."
+      ]
+    }
+  ],
+  "revision": 1
+}

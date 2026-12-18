@@ -1,0 +1,85 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Ke A Go Rata Morena",
+  "title_english": "I Love Thee Better, Lord",
+  "hymnal_references": "CS 301",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke a go rata Morena",
+        "Go feta tša 'fase",
+        "Gobane o mphile khutšo",
+        "E sa senyegego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ga se go bolelwe tšohle",
+        "Ka rato le ntletšego",
+        "Ga se go bolelwe tšohle",
+        "Madi a ntlhatšwago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O kgauswi go feta",
+        "Bohle ba lefase",
+        "Monate go gopola wena",
+        "Go fetisa koša"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ga se go bolelwe tšohle",
+        "Ka rato le ntletšego",
+        "Ga se go bolelwe tšohle",
+        "Madi a ntlhatšwago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O mphile lethabo",
+        "Mme ke tlo thakgala",
+        "Kantle go lerato la gago",
+        "Ke dula ke swabile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ga se go bolelwe tšohle",
+        "Ka rato le ntletšego",
+        "Ga se go bolelwe tšohle",
+        "Madi a ntlhatšwago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mophološi yo botse wa ka",
+        "Go tlo ba bjang gonna",
+        "Ge re ka rwešwa thakgalo",
+        "Go wena 'faseng le"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ga se go bolelwe tšohle",
+        "Ka rato le ntletšego",
+        "Ga se go bolelwe tšohle",
+        "Madi a ntlhatšwago"
+      ]
+    }
+  ]
+}

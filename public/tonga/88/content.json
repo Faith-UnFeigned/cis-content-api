@@ -1,0 +1,73 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "U Ta Ndi Indi",
+  "title_english": "Pass Me Not",
+  "hymnal_references": "CS 87 AH 187 CH 559 SDAH 569",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U ta ndi indi Muvuni, Ko ndi telela;",
+        "Wa cili ku ita bamwi, U ta ndi indi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mufutuli ko ndi telela;",
+        "Wa cili ku ita bamwi,",
+        "U ta ndi indi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A cuno cako ca bwami, Ndi jane luse;",
+        "Ndi cili ku vuntamina, Ndi pe kukondwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mufutuli ko ndi telela;",
+        "Wa cili ku ita bamwi,",
+        "U ta ndi indi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda syoma kuloma kwako, Nda ku yandisya,",
+        "Ko futula moyo wangu, Vuna Siluse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mufutuli ko ndi telela;",
+        "Wa cili ku ita bamwi,",
+        "U ta ndi indi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Itinti li ndi sekesya, Li inda konse,",
+        "A kujulu a munyika, Kunze kwa Jesu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mufutuli ko ndi telela;",
+        "Wa cili ku ita bamwi,",
+        "U ta ndi indi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Yima Ngesibindi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, Vuka Mkristu! Utsho umyalelo;",
+        "Qubul’ ikhaka Nekrele kamsinya,",
+        "Nalo utshaba, Hamba ungoyiki;",
+        "Njengekhalipha, Jongana notshaba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima, Yima Njengekroti,",
+        "Ngesibindi, Jongana notshaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ingoz’ inkulu, Lumka hlakanipha;",
+        "Mus’ ukuhlehla, Utshaba lulula.",
+        "Ukuz’ uloyise lonke utshaba,",
+        "Njengekhalipha Jongana notshaba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima, Yima Njengekroti,",
+        "Ngesibindi, Jongana notshaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khusel’ indaba yeNkosi ngamandla;",
+        "Ngesibindi, yilwa ude woyise;",
+        "Ngobukroti yiyaph’usiwa khona;",
+        "Njengekhalipha, Jongana notshaba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima, Yima Njengekroti,",
+        "Ngesibindi, Jongana notshaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Phambili! iNkosi yaKho ikhona;",
+        "NguMthuthuzeli, Uyakonwabisa.",
+        "Lunjengomlambo uthando lweNkosi.",
+        "Ke, ngesibindi, Jongana notshaba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima, Yima Njengekroti,",
+        "Ngesibindi, Jongana notshaba."
+      ]
+    }
+  ],
+  "revision": 1
+}

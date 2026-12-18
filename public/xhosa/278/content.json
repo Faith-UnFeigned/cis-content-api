@@ -1,0 +1,38 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "Ndikhethele Indlela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikhokele, Nkosi, Nox’ indlel’ imnyama;",
+        "Mandihambe naWe Ndiqondiswe nguWe.",
+        "Mandingakheth’ okwam, Andikwaz’ okuhle.",
+        "Ndikhethele, Bawo, Ndibesendleleni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndilangazelela Obo bukumkani,",
+        "Mandibon’ indlela Eya khona apho.",
+        "Gcina ubomi bam, Undinike okwam,",
+        "Okuhle nokubi, Kukuthanda kwaKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kheth’ abalingane, Ukufa nempilo,",
+        "’Butyebi nendlala, Ndikhethele wena.",
+        "Mandingakhethi mna, Kokuhle nokubi",
+        "Wen’ unguMkhokeli, ’Bulumko naMandla."
+      ]
+    }
+  ],
+  "revision": 1
+}

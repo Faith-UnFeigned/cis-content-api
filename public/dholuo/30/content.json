@@ -1,0 +1,65 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Apako Hera Nyasaye Wuora",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Apako hera Nyasaye Wuoro mochiwona Rohone;",
+        "Maloko kuyona bedo mor koweyona richona;",
+        "Kata mudho olil manade, osesingo nobed buta",
+        "Omiya ler marieny e mudho, Kendo ber e kar richo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omiya mor - - - e saa mar kuyo",
+        "Ogolona luoro mar tho",
+        "Omiya ler marieny e mudho",
+        "Kendo ber e kar richo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Awero hera mar Jawarna manotho e yath ni an,",
+        "Ni mondo kobedo e chunya nogonya kuom twech duto;",
+        "Obiro waro jomaricho obiro konyo chuny mool,",
+        "Omiya mor e saa mar kuyo, kendo ber e kar richo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omiya mor - - - e saa mar kuyo",
+        "Ogolona luoro mar tho",
+        "Omiya ler marieny e mudho",
+        "Kendo ber e kar richo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Apako ber mar wach injili monyisa weche mamit;",
+        "Nomiya mor mar nyiso lerna, ka manade ma antie,",
+        "Orwaka gi law mar herane ka chunya opong` gi luoro;",
+        "Omiya ler marieny e mudho, kendo ber e kar richo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omiya mor - - - e saa mar kuyo",
+        "Ogolona luoro mar tho",
+        "Omiya ler marieny e mudho",
+        "Kendo ber e kar richo."
+      ]
+    }
+  ],
+  "revision": 2
+}

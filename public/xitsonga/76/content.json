@@ -1,0 +1,64 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "A Hi Pfuneni Lava Lovaka",
+  "title_english": "Rescue The Perishing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Hi Pfuneni Lava Lovaka,",
+        "Hi Va Vutla Vudyohwen Ne Rifin Hi Rilela Lava Hlulekaka, Hi Va Byela Hi Yesu Muferi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pfuxa Lava Yaka Eku Loveni, Yesu Una Musa Wa Ponisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hambi Va N’wi Tsan’wa U Va Rindzerile, Ku Amukela La Tisolaka;",
+        "Va Khongoteleni Hi Ku Olova, Loko Va Ta U Ta Va Khomela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pfuxa Lava Yaka Eku Loveni, Yesu Una Musa Wa Ponisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hambi Mbilu Yaku Yi Pfilungene, Hi Tintswalo U Ta Herisiwa,",
+        "Mbilu Ya Rirhandzu Ni Ya Tintswalo Yi Pfuxelela Lava Tsaneke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pfuxa Lava Yaka Eku Loveni, Yesu Una Musa Wa Ponisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A Hi Va Pfuneni Swi Fanerile, Hosi Yi Ta Hi Nyika Matimba, Va Landzeleleni Mi Va Vuyisa,",
+        "Muponisi U Ferile Vona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pfuxa Lava Yaka Eku Loveni, Yesu Una Musa Wa Ponisa."
+      ]
+    }
+  ]
+}

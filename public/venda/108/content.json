@@ -1,0 +1,65 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "U Vhidza Nga Lufuno",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murena ndi Mulisa, U ri Ida kha nne,",
+        "U dzumbame dangani, u wane vhuthsilo;",
+        "Ida u tshe na Maanda, Ida u tshe muswa,",
+        "Dzhena dangani lawe, kha ndila ya ngoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nga lufuno Yesu u a ri vhidza,",
+        "’Iwe wo xelaho Ida kha nne.’",
+        "Na zwino u tshe o ri lindela,",
+        "Yesu Mulisa wanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu Mulisa wanga; we a ri fela-vho,",
+        "U a u fhembeledza, ’Ida kha nne zwino.’",
+        "Afho nnda hu na khombo, Ipfa u tshi vhidzwa,",
+        "Dzhena dangani lawe kha ndila ya ngoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nga lufuno Yesu u a ri vhidza,",
+        "’Iwe wo xelaho Ida kha nne.’",
+        "Na zwino u tshe o ri lindela,",
+        "Yesu Mulisa wanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dzhena ’si tima-time, nnda hu na phele,",
+        "Dzine dza nga huvhadza nngu dzo xelaho;",
+        "Yesu mulisa washu u a ri vhidza-ha,",
+        "Dzhena dangani lawe, kha ndila ya ngoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nga lufuno Yesu u a ri vhidza,",
+        "’Iwe wo xelaho Ida kha nne.’",
+        "Na zwino u tshe o ri lindela,",
+        "Yesu Mulisa wanga."
+      ]
+    }
+  ],
+  "revision": 1
+}

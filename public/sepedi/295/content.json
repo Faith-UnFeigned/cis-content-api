@@ -1,0 +1,65 @@
+{
+  "index": "295",
+  "number": 295,
+  "title": "Hlabang Mokgosi Wa Ntwa",
+  "title_english": "Sound The Battle Cry",
+  "hymnal_references": "AH 469 CH 499",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hlabang mogoši sera se kgauswi",
+        "Emiša lešela la Morena",
+        "Itlemeng matheka le lokele ntwa",
+        "Letshepeleng mo ntšung la 'Gwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjale emiša mašole",
+        "A re Iweng re emišitše lešela",
+        "Loka! Tsepama! Goelelang hosanna!",
+        "Kreste ke Yena molaodi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka maatla re thulana Le sera, Re tlo fenya",
+        "Šela la Morena le phadime seding",
+        "Re ka se šitwe ke ntwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjale emiša mašole",
+        "A re Iweng re emišitše lešela",
+        "Loka! Tsepama! Goelelang hosanna!",
+        "Kreste ke Yena molaodi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Modimo wa bohle re a rapela!",
+        "Re thuše bohle ka Kgaugelo",
+        "Ntwa e fedile, Phenyo e humanwe",
+        "Re rwale mphapahlogo pel'a 'Go"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjale emiša mašole",
+        "A re Iweng re emišitše lešela",
+        "Loka! Tsepama! Goelelang hosanna!",
+        "Kreste ke Yena molaodi"
+      ]
+    }
+  ]
+}

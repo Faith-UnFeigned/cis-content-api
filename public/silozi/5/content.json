@@ -1,0 +1,48 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "A Mu Lapele Mulena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A mu lapele Mulena Jesu;",
+        "Ni ku bina za lilato la Hae;",
+        "Ki tebe ya luna, Musilelezi,",
+        "U umbilwe ki bunde ni litoko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zibisa maata, bina musa' Hae.",
+        "Siapalo sa Hae ki liseli;",
+        "Ku halifa kwa hae inge mamonyi.",
+        "Wa izamaela ni mwa ling'ungwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pabalelo ya Hao ha I balwi,",
+        "I bonwa mwa moya ni liseli;",
+        "I zwa mwa malundu ku ta libala.",
+        "I hakuluha mwa puka ni pula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lu tu mbututu, ha luna maata,",
+        "Lu sepile ku wena ya maata;",
+        "Mawe! Sishemo sa Hao ha si feli!",
+        "Mubupi, muyemeli, ni mutusi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Dra Jesus dan die Kruis Alleen",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dra Jesus dan die kruis alleen?",
+        "Is ons volkome vry?",
+        "Nee, daar's 'n kruis vir elke een",
+        "En daar's 'n kruis vir my."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Die kruis sal ek geduldig dra",
+        "Totdat Hy my bevry;",
+        "En my 'n kroon skenk deur gena,",
+        "Want daar's 'n kroon vir my."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dan werp ek self my goue kroon",
+        "As offer voor Hom neer,",
+        "En kniel aanbiddend voor Sy troon",
+        "Sy grote naam ter eer."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,46 @@
+{
+  "index": "279",
+  "number": 279,
+  "title": "Transfórmame a tu imagen",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hoy pido en oración",
+        "que perdones mi tibieza;",
+        "pues quiero, de corazón,",
+        "consagrarme a ti, Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renuévame, Señor;",
+        "inspírame valor;",
+        "transfórmame a tu imagen;",
+        "renuévame, Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A otros quiero llevar",
+        "tu mensaje de esperanza;",
+        "viviendo para servir,",
+        "compartiendo tu amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renuévame, Señor;",
+        "inspírame valor;",
+        "transfórmame a tu imagen;",
+        "renuévame, Señor."
+      ]
+    }
+  ],
+  "revision": 1
+}

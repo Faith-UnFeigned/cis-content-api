@@ -1,0 +1,66 @@
+{
+  "index": "141",
+  "number": 141,
+  "title": "Ndiwako",
+  "title_english": "Wholly Thine",
+  "hymnal_references": "CS 395 AH 236 CH 597 SDAH 308",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndilaba wako Mufutuli ndiisye ndiisye,",
+        "Ndilacita luyando lwako, Ndigwasye lino."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbe wako&#201;Mbe wako &#201;.",
+        "MwamiMwami",
+        "Ndayandisya mbe wako.",
+        "Mbe wako&#201;Mbe wako &#201;.",
+        "Mwami Mwami",
+        "Ndibambe ndibe wako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nsiyandi lubono lwa nyika, Kotako, kotako,",
+        "Ndilayanda izina lyako mbuvubi bwangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbe wako&#201;Mbe wako &#201;.",
+        "MwamiMwami",
+        "Ndayandisya mbe wako.",
+        "Mbe wako&#201;Mbe wako &#201;.",
+        "Mwami Mwami",
+        "Ndibambe ndibe wako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nendigusya bubi bwanyika, koboola, koboola,",
+        "Mulindiwe ndijane zyoonse, Ndilakomana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbe wako&#201;Mbe wako &#201;.",
+        "MwamiMwami",
+        "Ndayandisya mbe wako.",
+        "Mbe wako&#201;Mbe wako &#201;.",
+        "Mwami Mwami",
+        "Ndibambe ndibe wako."
+      ]
+    }
+  ]
+}

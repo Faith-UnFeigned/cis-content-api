@@ -1,0 +1,59 @@
+{
+  "index": "414",
+  "number": 414,
+  "title": "Santa Hora de Oração",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Santa hora de oração! Reina paz divinal,",
+        "E volvemos a Cristo, o Amigo leal;",
+        "Hora santa em que a Jesus nós podemos falar.",
+        "Que poder para a alma! Oh! quão doce é orar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Doce é orar, com fervor, orar!",
+        "Que poder para a alma! Oh! quão doce é orar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Santa hora de oração, quando a alma conduz",
+        "Os pesares da vida aos pés de Jesus,",
+        "E prorrompe em Seu louvor como as ondas do mar.",
+        "Que poder para a alma! Oh! quão doce é orar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Doce é orar, com fervor, orar!",
+        "Que poder para a alma! Oh! quão doce é orar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Santa hora de oração, quando o vil tentador",
+        "É vencido com forças que vem do Senhor;",
+        "E do Céu faz descer Sua graça sem par.",
+        "Que poder para a alma! Oh! quão doce é orar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Doce é orar, com fervor, orar!",
+        "Que poder para a alma! Oh! quão doce é orar!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,50 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "Ku Vangama Ka Yo Nyeleti",
+  "title_english": "A Beautiful Star",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Vangama Ka Yo Nyeleti, Handzula Nguvu Ya Vusiku;",
+        "Ku Kombeta Tintlharhi Tshama, La Yesu A Tswariweke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintshaveni, Magoveni, Vangama Wena Nyeleti; Vonakarisa Namuntlha, Vukulu Bya Nsovo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ntiyiso Wa Rito Ra Hosi, Wu Ti Byerile To Tintlharhi, Hi Ta Nyelelti Ya Vurhonga,",
+        "Ya Loya A Tswariweke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintshaveni, Magoveni, Vangama Wena Nyeleti; Vonakarisa Namuntlha, Vukulu Bya Nsovo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ya Voninga Tanihi Khale, Rivoningo Ra Le Misaven;",
+        "Hi Ta Fika Kaya Tilweni, Loko Hi Ri Sala Ndzhaku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tintshaveni, Magoveni, Vangama Wena Nyeleti; Vonakarisa Namuntlha, Vukulu Bya Nsovo."
+      ]
+    }
+  ]
+}

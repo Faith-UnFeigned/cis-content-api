@@ -1,0 +1,68 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "UJesu Wahlawula Konke",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "uMsindisi u the, Aw’ u naw’ amandla",
+        "Linda u khuleke Letha kimi konke"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Mhlauli Ngi phiwe nguWe",
+        "Izono zi susiwe, Zenziwa zamhlophe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkosi, ngi bonile AwAkho amandla",
+        "Aguqul’isoni Nenhliziyo embi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Mhlauli Ngi phiwe nguWe",
+        "Izono zi susiwe, Zenziwa zamhlophe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Angi nakulunga Okwomusa wAkho",
+        "Ngogeza izono Ngegazi leWundlu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Mhlauli Ngi phiwe nguWe",
+        "Izono zi susiwe, Zenziwa zamhlophe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Phambili kweNkosi Ngi zozincengela",
+        "Ngi kubeke konke Enyaweni zAkhe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Mhlauli Ngi phiwe nguWe",
+        "Izono zi susiwe, Zenziwa zamhlophe"
+      ]
+    }
+  ],
+  "revision": 1
+}

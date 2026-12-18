@@ -1,0 +1,77 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Kufutusya Bafwa",
+  "title_english": "Rescue The Perishing",
+  "hymnal_references": "CS 479 AH 348 CH 623 SDAH 367",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kofutula bantu bayanda kufwa",
+        "Ubagusye mu zyumbwe zya bubi",
+        "Lilila babisyi ubaimike,",
+        "U baambile Jesu ngu futusya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kofutula bantu bayanda kufwa",
+        "Jesu ula luse ngu futusya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba musulaika ula balinda,",
+        "Uyanda kutambula babisyi",
+        "Na waba tondeezya luyando lwakwe",
+        "Mukalo wa Satani ulazwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kofutula bantu bayanda kufwa",
+        "Jesu ula luse ngu futusya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu moyo wa muntu mulakatazya",
+        "Pesi Jesu ula ngusya zyoonse",
+        "Ko ku mya ku luyando lwakwe Jesu",
+        "Ntambo zya Satani zyanguluka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kofutula bantu bayanda kufwa",
+        "Jesu ula luse ngu futusya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kofutula bantu bayanda kufwa",
+        "Koyumya balenga ababombe",
+        "Kobapilusyila munzila yakwe",
+        "Ndibambila bakafutusyigwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kofutula bantu bayanda kufwa",
+        "Jesu ula luse ngu futusya."
+      ]
+    }
+  ]
+}

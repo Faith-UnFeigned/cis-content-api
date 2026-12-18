@@ -1,0 +1,62 @@
+{
+  "index": "102",
+  "number": 102,
+  "title": "Rend' Engaki Nenke",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rend' engaki nenke, Ndero ibaga rire,",
+        "Rend'ense tebua, Morende mosabe",
+        "Renda ntw' abareu. mobisa mokong'u,",
+        "Renda tari are, 'Monene bw'enyangi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda, Saba, Renda, Saba,",
+        "Rend' osabe obotuko na omobaso,",
+        "Renda mosabe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Oserie chitoro, Nechitang'utang'u,",
+        "Eira Neyao, 'Mogoko botambe;",
+        "'Monen' akarenda, As'engencho yao,",
+        "Akagoiterera Amanyinga Aye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda, Saba, Renda, Saba,",
+        "Rend' osabe obotuko na omobaso,",
+        "Renda mosabe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aye mwanche Yeso nenchinguru chiao,",
+        "'Mobisa ng'ang\" are, 'boyi' ebirwanero,",
+        "Bono ribaga ndire, Tirieta bosa,",
+        "Renda na gosaba, 'Bakristo renda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda, Saba, Renda, Saba,",
+        "Rend' osabe obotuko na omobaso,",
+        "Renda mosabe."
+      ]
+    }
+  ],
+  "revision": 2
+}

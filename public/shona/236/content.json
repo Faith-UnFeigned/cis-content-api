@@ -1,0 +1,64 @@
+{
+  "index": "236",
+  "number": 236,
+  "title": "Mutsa Wake Werudo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muka mwoyo murufara, Imba rukudzo rwaTenzi",
+        "Anoda ndimuimbire, Mutsa wake wakanaka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsa wake wakanaka, Mutsa wake wakanaka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akandivona muzvivi, Akandidisisa kwazvo",
+        "Ndiye akandiponesa, Mutsa wakanaka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsa wake wakanaka, Mutsa wake wakanaka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kana mukati memhandu, Kana pasi rindishore",
+        "Anotungamira mweya, Mutsa wake wakanaka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsa wake wakanaka, Mutsa wake wakanaka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kanapo matambudziko, Azowandisisa seyi",
+        "O mira nemweya wangu, Mutsa wakanaka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutsa wake wakanaka, Mutsa wake wakanaka"
+      ]
+    }
+  ],
+  "revision": 1
+}

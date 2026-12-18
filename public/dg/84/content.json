@@ -1,0 +1,62 @@
+{
+  "index": "084",
+  "number": 84,
+  "title": "Chrétiens, mes frères, sonnez",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chrétiens, mes frères, sonnez le clairon !",
+        "Oui, c’est Jésus qui revient !",
+        "Et que la foule chante à l’unisson :",
+        "Oui, c’est Jésus qui revient !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oui, il revient !",
+        "Oui, il revient !",
+        "C’est le Seigneur qui revient !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Monts et vallées, criez le bien haut :",
+        "Oui, c’est Jésus qui revient !",
+        "Il vient en gloire, le Vainqueur, l’Agneau!",
+        "Oui, c’est Jésus qui revient !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oui, il revient !",
+        "Oui, il revient !",
+        "C’est le Seigneur qui revient !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fleuves et déserts, clamez tout autour :",
+        "Oui, c’est Jésus qui revient !",
+        "Vents et tempêtes, annoncez le jour :",
+        "Oui, c’est Jésus qui revient !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oui, il revient !",
+        "Oui, il revient !",
+        "C’est le Seigneur qui revient !"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,37 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Mtuwa, Mtuwa, Mtuwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mtuwa, mtuwa, mtuwa! Fumu mwa mphavu",
+        "Namacherochero tikumwimbirani!",
+        "Mtuwa, mtuwa, mtuwa! mwalusungu lose,",
+        "Fumu yakuwusa myirayira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mtuwa, mtuwa, mtuwa! kwimba wangelo,",
+        "Nakuponya pasi mphumphu kumrumbani,",
+        "Vikwi vikwi m'chanya vikumlambiran,",
+        "Mkawako, mliko, muwengeko swi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mtuwa, mtuwa, mtuwa! chisi chabisa,",
+        "Maso gha tawanthu ntha ghakumwonani,",
+        "Mtuwa ndimwe pera palijeso m'nyake,",
+        "wamphavu, m'weme, wakufikapo."
+      ]
+    }
+  ]
+}

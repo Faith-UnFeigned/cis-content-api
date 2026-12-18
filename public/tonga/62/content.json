@@ -1,0 +1,39 @@
+{
+  "index": "062",
+  "number": 62,
+  "title": "Jesu Ndila Kuyanda",
+  "title_english": "My Jesus, I Love Thee",
+  "hymnal_references": "AH 234 CH 276 SDAH 321",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu nda kuyanda Ndiwe Muvuni",
+        "Zinyo nyono zyangu Nda zizumina",
+        "Mwa ngululi wangu Ngu mufutuli",
+        "Nda kuyanda lino ku indakale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "We waka ndiyanda Nce nku yandila",
+        "Wanduula bulowa A Kalivali",
+        "Nda Kuyanda mamvwa Ngo wakasama",
+        "Nda kuyanda lino ku indakale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Manda a bulemu A ku komana",
+        "Nja kulumbizya ndakunununwa",
+        "Nkaimbe a musyini U mwekesya",
+        "Nda kuyanda lino ku indakale"
+      ]
+    }
+  ]
+}

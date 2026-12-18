@@ -1,0 +1,59 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Leina Je Le Boitshepo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Leina Je Lentle Gotlhe Monate Pelong Ya Me,",
+        "Le ne la newa ke Rara, Morwawe yo o ratwang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke leina je le Boitshepo le dule",
+        "Kwa go Rara ja tla mo lefatshing.",
+        "Le lerwe ke baengele mo bosigong,",
+        "Ke leina jaga Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mo Pelong Le Lere Sego, Mme Ke Tla Tsaya Pako,",
+        "K’ipolela ina ja Gwe, Ke le bolela gape."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke leina je le Boitshepo le dule",
+        "Kwa go Rara ja tla mo lefatshing.",
+        "Le lerwe ke baengele mo bosigong,",
+        "Ke leina jaga Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ekete Ke Ka Opela, Thekololo Ya Gagwe,",
+        "Dipako tsa bosakhutleng, Leineng je le golo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke leina je le Boitshepo le dule",
+        "Kwa go Rara ja tla mo lefatshing.",
+        "Le lerwe ke baengele mo bosigong,",
+        "Ke leina jaga Jeso."
+      ]
+    }
+  ],
+  "revision": 1
+}

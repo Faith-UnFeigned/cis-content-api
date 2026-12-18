@@ -1,0 +1,44 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Menzi No-Kumkani Wam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Menzi, Kumkani wam, Ndiyakubulela;",
+        "’Sisa saKho singumthombo Wentsikelelo zam;",
+        "’Sisa saKho singumthombo Wentsikelelo zam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndisis’ adalwa saKho, Ndiphile kuwe qha;",
+        "Thixo wam, wen’ ufuna kum Indumis’ ebanzi;",
+        "Thixo wam, wen’ ufuna kum Indumis’ ebanzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndingathinina, Nkos’ Ngezi zinto zaKho?",
+        "Unga ndingakubulela; Ath’ ukukhohlwa kwam!",
+        "Unga ndingakubulela; Ath’ ukukhohlwa kwam!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndivuselele Nkos’ Ngamandla angcwele;",
+        "Ndize ndibe kukho konke Ukuthanda kwaKho;",
+        "Ndize ndibe kukho konke Ukuthanda kwaKho."
+      ]
+    }
+  ],
+  "revision": 1
+}

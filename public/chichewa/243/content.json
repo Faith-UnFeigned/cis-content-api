@@ -1,0 +1,48 @@
+{
+  "index": "243",
+  "number": 243,
+  "title": "Dzuwa Moyowe",
+  "title_english": "Arise My Soul, Arise",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzuka moyo wanga, Cotsa mantha ako;",
+        "Nsembe ya mwaziwo, Cifukwa ca ine;",
+        "Indiimira ku mpando, Indiimira ku mpando;",
+        "Dzina langa lalembedwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kumwamba alipo, Kundipembedzera,",
+        "Cikondi caceco, Cinakhetsa mwazi;",
+        "Anatifera tonsefe, Anatiferea tonsefe,",
+        "Awaza mpando wansisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mabala asanu, Anapwetekapo;",
+        "Mutu \"khululukani\" Atitu \"khululukani,\"",
+        "Msalole wolapa afe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tate amamumva, Wodzozedwa wace;",
+        "Sangacotse mwana, Wofika kwa Iye,",
+        "Mzimu ubvomera mwazi, Mzimu ubvomera mwazi,",
+        "Ndabadwira mwa mulungu."
+      ]
+    }
+  ],
+  "revision": 1
+}

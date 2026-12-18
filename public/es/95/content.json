@@ -1,0 +1,84 @@
+{
+  "index": "095",
+  "number": 95,
+  "title": "Un día",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Un día que el cielo sus glorias cantaba,",
+        "un día que el mal imperaba más cruel,",
+        "Jesús descendió y al nacer de una virgen",
+        "nos dio por su vida un ejemplo tan fiel."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vivo, me amaba; muerto, salvome;",
+        "y en el sepulcro mi mal enterró;",
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo prometió."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Un día lleváronle al monte Calvario,",
+        "un día enclaváronle sobre una cruz;",
+        "sufriendo dolores y pena de muerte,",
+        "expiando el pecado, salvome Jesús."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vivo, me amaba; muerto, salvome;",
+        "y en el sepulcro mi mal enterró;",
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo prometió."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Un día la tumba ocultarle no pudo,",
+        "un día el ángel la piedra quitó;",
+        "habiendo Jesús ya a la muerte vencido,",
+        "a estar con su Padre en su trono, ascendió."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vivo, me amaba; muerto, salvome;",
+        "y en el sepulcro mi mal enterró;",
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo prometió."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Un día vendrá y con voz de arcángel",
+        "un día en su gloria el Señor brillará.",
+        "¡Oh día admirable en que unido su pueblo",
+        "loores a Cristo por siempre dará!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vivo, me amaba; muerto, salvome;",
+        "y en el sepulcro mi mal enterró;",
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo prometió."
+      ]
+    }
+  ],
+  "revision": 1
+}

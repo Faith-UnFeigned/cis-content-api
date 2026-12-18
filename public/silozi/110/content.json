@@ -1,0 +1,72 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Ku Kena Mwa Pilu Yaka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku kena mwa pilu ya ka (ya ka),",
+        "Buitumelo ni pumulo (mulo),",
+        "Na bina hape za kozo, ili mpo ya Mulimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kozo ni mpo ye zwile kwa halimu,",
+        "Ki kozo ye makalize, kozo yende ya Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka Jesu kozo iten' (ten'),",
+        "Sibi sa ka si lifezwi (fezwi),",
+        "Ha kun a mutom'o mun'wi o fita mpo ya kozo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kozo ni mpo ye zwile kwa halimu,",
+        "Ki kozo ye makalize, kozo yende ya Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu h'a sa busa kuna (ku na),",
+        "Pilu ya ka ya wabelwa (belwa),",
+        "Ni fumani mbuyoti ku Yena, ni kozo ye nde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kozo ni mpo ye zwile kwa halimu,",
+        "Ki kozo ye makalize, kozo yende ya Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni fiwe kozo ki Jesu (Jesu),",
+        "Ha ni nze ni li fa kaufi (kaufi),",
+        "Mi ni bona feela kozo, ili mpo ya Mulimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kozo ni mpo ye zwile kwa halimu,",
+        "Ki kozo ye makalize, kozo yende ya Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

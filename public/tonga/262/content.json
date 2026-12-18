@@ -1,0 +1,68 @@
+{
+  "index": "262",
+  "number": 262,
+  "title": "Klistu Na Balabas",
+  "hymnal_references": "CS 1",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndicite nzi a Jesu ngomwandiletela,",
+        "Usamide munjila, Amamvwa kumutwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoyu mubuzyo ndicite nzi lino?",
+        "Ndibambule Jesu Mwami ndileke Balabasi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mubuzyo utaambiki, Ncinzi cisalala,",
+        "Siluse na mubisyi ndicite buti?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoyu mubuzyo ndicite nzi lino?",
+        "Ndibambule Jesu Mwami ndileke Balabasi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Acuno calubeta utakaki nyika,",
+        "Majwi abo amvwika, &#210;Tutambule Jesu&#211;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoyu mubuzyo ndicite nzi lino?",
+        "Ndibambule Jesu Mwami ndileke Balabasi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mubuzyo ulaita, Kuli bantu bonse,",
+        "Muziindi zya masunko muyume ba Klistu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoyu mubuzyo ndicite nzi lino?",
+        "Ndibambule Jesu Mwami ndileke Balabasi."
+      ]
+    }
+  ]
+}

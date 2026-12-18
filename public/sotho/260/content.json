@@ -1,0 +1,59 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Phula Ea Beula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke feta hona phuleng eo ba reng e bolutu,",
+        "Athe ke fumana tsel’e tletseng lipalesa,",
+        "Ho n’a ke khohloana ea Beula, E ntlehali,",
+        "Hoba ke tsamaea le ’Moloki, Molekane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ao Beula, Ao Beula, Ua hlokeha ho ’na!",
+        "Ao, ke bona fats’e le letle la lits’episo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ho na moriti o ka fifatsang le tsela,",
+        "Hoba, phatsimo ea khalalelo ke ea mehla.",
+        "Meloli e binoang teng ke ba leholimo,",
+        "E utloahala phuleng eo, e nkhatholla pelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ao Beula, Ao Beula, Ua hlokeha ho ’na!",
+        "Ao, ke bona fats’e le letle la lits’episo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eka boikakaso ho ea motseng oa leseli,",
+        "Boikakaso ba ka boa hola, le phatsimo.",
+        "Ke atamela khoro tsa borena holimo,",
+        "Hobane tsel’e nyolohela pusong ea lerato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ao Beula, Ao Beula, Ua hlokeha ho ’na!",
+        "Ao, ke bona fats’e le letle la lits’episo."
+      ]
+    }
+  ],
+  "revision": 1
+}

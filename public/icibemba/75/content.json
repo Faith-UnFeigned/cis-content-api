@@ -1,0 +1,53 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Umfwe Mashiwi Ya Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umfwe mashiwi ya Yesu, Uyu mu mpanga yamfimfi,",
+        "Aita abo baluba, Balekele ng'anda yakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leteni leteni bwesheni bampulumushi;",
+        "Leteni leteni bwesheni kuli Yesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nani akafwa Katula, kwafwa kufwaya baluba,",
+        "Nani ababwesha nomba, Ku ng'anda ya wishi wabo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leteni leteni bwesheni bampulumushi;",
+        "Leteni leteni bwesheni kuli Yesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu mpanga umfwa balila, Pa lupili lwa ku mfimfi;",
+        "Nomba Yesu amuita \"Fwayeni abantu bandi.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leteni leteni bwesheni bampulumushi;",
+        "Leteni leteni bwesheni kuli Yesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

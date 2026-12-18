@@ -1,0 +1,69 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Kotu Bbapatizya",
+  "title_english": "Baptize Us A New",
+  "hymnal_references": "CS 134 AH 155 CH 525 SDAH 258",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tu bbapatizye mu nguzu zyako",
+        "A luse, tu busye, Ko kala munsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku komba a lubomba Mwami",
+        "Ko to bbapatizya mu muya sunu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ta tu elele, tujisi tombe,",
+        "Tu sanzye kabotu mukubi koonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku komba a lubomba Mwami",
+        "Ko to bbapatizya mu muya sunu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inziba yako seluka kwangu,",
+        "Twa lomba kulelwa, swena mu luse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku komba a lubomba Mwami",
+        "Ko to bbapatizya mu muya sunu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Teelela I jwi! Lizwa kujulu:",
+        "Ndi we ngwe ndi yanda, ndi la komana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku komba a lubomba Mwami",
+        "Ko to bbapatizya mu muya sunu."
+      ]
+    }
+  ]
+}

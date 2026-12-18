@@ -1,0 +1,65 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "Nyenyezi Yakuwala Mchanya",
+  "title_english": "A Beautiful Star",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyenyezi yakuwala m'chanya",
+        "na uchindami wa Chiuta,",
+        "Kuwala kwake ku'rongozga",
+        "wazeru kumsanga mwana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "YIKuwaLa yikuwaLa nyenyezi",
+        "yiweme m phin,",
+        "YIKU WaLa yiku waLa",
+        "chiponosko chitnu chiza"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mazgu ghakayowoya kuti nyengo",
+        "yakwana ya nyenyezi,",
+        "wakayirondezga nyenyezi - ndi",
+        "\"Khristu nthanda ya mlenje.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "YIKuwaLa yikuwaLa nyenyezi",
+        "yiweme m phin,",
+        "YIKU WaLa yiku waLa",
+        "chiponosko chitnu chiza"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nase tirondezge nga ndiwo,",
+        "kuwala kwa charu chapasi,",
+        "Tirombe mpaka tikafike",
+        "ku chipumulo kuchanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "YIKuwaLa yikuwaLa nyenyezi",
+        "yiweme m phin,",
+        "YIKU WaLa yiku waLa",
+        "chiponosko chitnu chiza"
+      ]
+    }
+  ]
+}

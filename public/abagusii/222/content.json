@@ -1,0 +1,65 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Ekerengererio Kiang'iranereire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekerengererio,",
+        "Kiang'iranereire;",
+        "Naikire ang'e na seito,",
+        "Kobua riria kare."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ang'e seito,",
+        "Ang'e seito;",
+        "Angie seito rero, rero,",
+        "Kobua riria kare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ang'e nka ya Tata,",
+        "'S'obomeny' obonge;",
+        "Ase Yeso akogamba,",
+        "Nyancha y'ekerore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ang'e seito,",
+        "Ang'e seito;",
+        "Angie seito rero, rero,",
+        "Kobua riria kare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ang'e goika seito,",
+        "Ntore chigurube;",
+        "K'emechando yaerire,",
+        "Mbek'egutw' engiya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ang'e seito,",
+        "Ang'e seito;",
+        "Angie seito rero, rero,",
+        "Kobua riria kare."
+      ]
+    }
+  ],
+  "revision": 2
+}

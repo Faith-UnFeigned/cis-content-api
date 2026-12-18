@@ -1,0 +1,69 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Inyimbo E Shisuma",
+  "title_english": "Our King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inyimbo e shisu-ma twimba ku-li 'Mwe;",
+        "Tumutasha Katu-Ia Inshila ya - mwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tule ... tasha E Katula - wesu (tasha)",
+        "Tule… imba Ubufumu - bwakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Atemenwe aba-na lintu ali - pano;",
+        "Nomba ali ku mu-lu Atutemwi-sha pe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tule ... tasha E Katula - wesu (tasha)",
+        "Tule… imba Ubufumu - bwakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tutemwa ukuta-sha no kumfwe mi-lumbe:",
+        "Ilintu ali pa-nshi Epo ku Ga-lile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tule ... tasha E Katula - wesu (tasha)",
+        "Tule… imba Ubufumu - bwakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwe Katula washu-ka Twaisa ku-Ii 'Mwe;",
+        "Tulelomba mutwa-fwe Kumupala-mina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tule ... tasha E Katula - wesu (tasha)",
+        "Tule… imba Ubufumu - bwakwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

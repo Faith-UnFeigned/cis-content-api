@@ -1,0 +1,76 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Yesu Resan Aba Bio'",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Momma t'robɛnto no so na monhyɛn:",
+        "Yesu resan aba bio!",
+        "Akwantufo, munni dew monto dwom;",
+        "Yesu resan aba bio'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ɔreba bio, ɔreba bio.",
+        "Yesu resan aba bio'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mmepɔ ne nɔsaseta monka sɛ:",
+        "Yesu resan aba bio!",
+        "'Guammaā a wokum No reba 'nuonyam mu,",
+        "Yesu resan aba bio."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ɔreba bio, ɔreba bio.",
+        "Yesu resan aba bio'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Asase wosow ma mpempem hu sɛ:",
+        "Yesu resan aba bio!",
+        "Ahum ne mframa gu so to dwom sɛ;",
+        "Yesu resan aba bio!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ɔreba bio, ɔreba bio.",
+        "Yesu resan aba bio'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yɛnam amn abufuw so hu sɛ:",
+        "Yesu resan aba bio!",
+        "Nimdeɛ ne akɔneaba redɔɔso;",
+        "Yesu resan aba bio!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ɔreba bio, ɔreba bio.",
+        "Yesu resan aba bio'."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Ku Mulimo Wa Fumu",
+  "title_english": "To The Work",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku mulimo wa Fumu, tiri walimi,",
+        "Tilondezge umo wali kwenda Yesu,",
+        "Na fundo yake titikhomeskekenge",
+        "Tilime na mphavu mlimo withu wose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Limani, Limani,",
+        "Limani, Limani,",
+        "Timtemwe, sekuru,",
+        "tiLime wasuke wize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku mulimo wake m'waryeske wanjala,",
+        "Wanyota muwamweske maji gha moyo,",
+        "Mu mphinjika ndimo titiluskirenge,",
+        "Tipharazge kuti \"Mphonokwa nja wose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Limani, Limani,",
+        "Limani, Limani,",
+        "Timtemwe, sekuru,",
+        "tiLime wasuke wize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku mulimo wose akukhumbikwako,",
+        "Ufumu wachisi na masovyo ngwachi,",
+        "Zina la Chiuta tilikuzgikenge,",
+        "Wimbenge \"Chiponosko ncha wali yose!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Limani, Limani,",
+        "Limani, Limani,",
+        "Timtemwe, sekuru,",
+        "tiLime wasuke wize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku mulimo wake munkhongono zake,",
+        "Kuli vyakukondweska walimi wOse,",
+        "Para tamukhala mkaya la watuwa,",
+        "Nakuchemerezga, \"Mphonokwa nja wose"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Limani, Limani,",
+        "Limani, Limani,",
+        "Timtemwe, sekuru,",
+        "tiLime wasuke wize."
+      ]
+    }
+  ]
+}

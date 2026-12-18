@@ -1,0 +1,48 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Tena Mwokozi Twalitukuza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tena Mwokozi twalitukuza,",
+        "Jina lako lenye kupendeza,",
+        "Twangojea neno la amani,",
+        "Kabla hatujakwenda nyumbani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tupe amani njiani mwetu,",
+        "Wewe u mwanzo u mwisho wetu,",
+        "Dhambini kamwe isiingie,",
+        "Midomo ikutajayo wewe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Utupe amani usiku huu,",
+        "Ili gizani kuwe nuru kuu,",
+        "Tulinde kwa kuwa kwako Bwana,",
+        "Usiku ni sawa na mchana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tupe amani ulimwenguni,",
+        "Ndiyo dawa yetu majonzini,",
+        "Na ikitwita sauti yako,",
+        "Tupe amani milele kwako."
+      ]
+    }
+  ],
+  "revision": 1
+}

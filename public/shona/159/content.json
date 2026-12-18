@@ -1,0 +1,84 @@
+{
+  "index": "159",
+  "number": 159,
+  "title": "Ndinomudai Zvikuru",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi ndinom’da kwazvo",
+        "Ndine ubofu ne’rombo",
+        "Nditungamire ndisimbe",
+        "Kunemwi kunesimba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nguva dzese nguva dzese,",
+        "Tenzi ndinomudisisa;",
+        "Nguva dzese Nguva dzese,",
+        "M’ponesi ndichengete"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndipfekedzenyi kupfava",
+        "Nguwo yangu yaipa",
+        "Ndidzidzise nekusimba",
+        "Ndokumbira kusimba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nguva dzese nguva dzese,",
+        "Tenzi ndinomudisisa;",
+        "Nguva dzese Nguva dzese,",
+        "M’ponesi ndichengete"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nditungamire ndifare",
+        "Musipo ndoputsika",
+        "Fambanyi muneni kwese",
+        "Muri zvese kuneni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nguva dzese nguva dzese,",
+        "Tenzi ndinomudisisa;",
+        "Nguva dzese Nguva dzese,",
+        "M’ponesi ndichengete"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Handichatyi chinouya",
+        "Kufara kana nhamo",
+        "Mweya wangu unomuda",
+        "Munondi nunura"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nguva dzese nguva dzese,",
+        "Tenzi ndinomudisisa;",
+        "Nguva dzese Nguva dzese,",
+        "M’ponesi ndichengete"
+      ]
+    }
+  ],
+  "revision": 1
+}

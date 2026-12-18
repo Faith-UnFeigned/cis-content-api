@@ -1,0 +1,69 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Ndiona Mwazi Wakewo",
+  "title_english": "The Cleansing Wave",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiona mwazi wakewo, Kasupe wodzaza;",
+        "Ambuye Yesu, Mp’lumutsi, Aloza balalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiona mwazi wakewo, Unditsuka ’ne mtimamo!",
+        "Nditama Mbuye Yesuyo, Ndiyere mtima mwangamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndibadwa mwa tsopanotu, Za kale zafanso;",
+        "Ndikhala moyo mwa Yesu, Ndasamba m’mwazi ’ke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiona mwazi wakewo, Unditsuka ’ne mtimamo!",
+        "Nditama Mbuye Yesuyo, Ndiyere mtima mwangamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiyenda m’nyali ya mmwamba, Kupewa tchimolo;",
+        "Ambuye Yesu alowa, Mu mtima mwangamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiona mwazi wakewo, Unditsuka ’ne mtimamo!",
+        "Nditama Mbuye Yesuyo, Ndiyere mtima mwangamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chisomo chozizwitsatu Kusamba mwaziwo;",
+        "Ambuye wopachikwayo, Ndimdziwa yekhayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiona mwazi wakewo, Unditsuka ’ne mtimamo!",
+        "Nditama Mbuye Yesuyo, Ndiyere mtima mwangamo."
+      ]
+    }
+  ],
+  "revision": 1
+}

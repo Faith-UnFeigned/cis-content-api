@@ -1,0 +1,53 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "U A Mpfuna Na nne",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musi thongola i tshi wa u a i vhona-vho;",
+        "U funa zwothe zwinoni u funa na nne-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a mpfuna, U a mpfuna, U funa na nne-vho;",
+        "Na zwithu zwitukutuku U a zwi funa-vho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U nakisa na maluvha a tshi tou fhefheda;",
+        "U funa othe maluvha, na nne u a mpfuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a mpfuna, U a mpfuna, U funa na nne-vho;",
+        "Na zwithu zwitukutuku U a zwi funa-vho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mudzimu o sika zwothe, zwa fhano shangoni;",
+        "Vhana vhatuku ndi vhawe, na nne U a mpfuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a mpfuna, U a mpfuna, U funa na nne-vho;",
+        "Na zwithu zwitukutuku U a zwi funa-vho."
+      ]
+    }
+  ],
+  "revision": 1
+}

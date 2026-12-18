@@ -1,0 +1,78 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Ge Matšatši A Feta Bjalo",
+  "title_english": "While The Days Are Going By.",
+  "hymnal_references": "CS 486",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pelo di hloile ge",
+        "Matšatši a feta bjalo",
+        "Meoya e a timela ge",
+        "Matšatši a feta bjalo",
+        "Re tlo myemyela gona",
+        "Tseleng yohle ya rena",
+        "Tse botse re ka di dira",
+        "Ge matšatši a feta"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A feta, a feta",
+        "A feta, a feta",
+        "Bo botse re ka bo",
+        "Dira ge matšatši a feta"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga go nako 'a papadi",
+        "Ge matšatši a feta",
+        "Fahlogo di phadime",
+        "Ge matšatši a feta",
+        "Faseng la mathata",
+        "Dikeledi di maahlong",
+        "Thuša ngwaneno a tsoge",
+        "Ge matšatši a feta"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A feta, a feta",
+        "A feta, a feta",
+        "Bo botse re ka bo",
+        "Dira ge matšatši a feta"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tlemo tšohle tša lerato",
+        "Ge matšatši a feta",
+        "Re di tlogela morago",
+        "Ge matšatši a feta",
+        "Re bjala peu tše botse",
+        "Di gola moriting, leseding",
+        "Di re thabiša dipelo",
+        "Ge matšatši a feta"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A feta, a feta",
+        "A feta, a feta",
+        "Bo botse re ka bo",
+        "Dira ge matšatši a feta"
+      ]
+    }
+  ]
+}

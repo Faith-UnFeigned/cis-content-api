@@ -1,0 +1,50 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Hina Hi Na Wo Ntsako",
+  "title_english": "Tis Love That Makes Us Happy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hina Hina Wo Ntsako, Ntsako Wa Rirhandzu;",
+        "Hi Rona Leri Fumaka, Vutomi Bya Hina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I Yesu Hosi Ya Rirhandzu, Ka Yesu Hi Kuma Ntsako, Hina Hina Wo Ntsako, Ntsako Wa Rirhandzu, Hi Rona Leri Fumaka, Vutomi Bya Hina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kambe Yona Misava, Yi Tele Makhombo,",
+        "Hi Ta Twarisa Rirhandzu, Marito Ya Hosi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I Yesu Hosi Ya Rirhandzu, Ka Yesu Hi Kuma Ntsako, Hina Hina Wo Ntsako, Ntsako Wa Rirhandzu, Hi Rona Leri Fumaka, Vutomi Bya Hina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu U Na Vutomi Nala Wa Lovisa,",
+        "Ndzita N’wi Dzunisa Yesu, Minkarhi Hinkwayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I Yesu Hosi Ya Rirhandzu, Ka Yesu Hi Kuma Ntsako, Hina Hina Wo Ntsako, Ntsako Wa Rirhandzu, Hi Rona Leri Fumaka, Vutomi Bya Hina."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "A nuestro Padre Dios",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A nuestro Padre Dios",
+        "alcemos nuestra voz.",
+        "¡Gloria a él!",
+        "Tal fue su amor que dio",
+        "al Hijo que murió,",
+        "en quien confío yo.",
+        "¡Gloria a él!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A nuestro Salvador",
+        "demos con fe loor.",
+        "¡Gloria a él!",
+        "Su sangre derramó;",
+        "con ella me lavó;",
+        "y el cielo me abrió.",
+        "¡Gloria a él!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Espíritu de Dios,",
+        "elevo a ti mi voz.",
+        "¡Gloria a ti!",
+        "Con celestial fulgor",
+        "me muestras el amor",
+        "de Cristo, mi Señor.",
+        "¡Gloria a ti!"
+      ]
+    }
+  ],
+  "revision": 1
+}

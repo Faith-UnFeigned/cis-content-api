@@ -1,0 +1,50 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Ngikudingile, Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngikudingile Jesu",
+        "Loku ngingo mpofu",
+        "Nging’ umuntu’ ozulayo",
+        "Angi nay’ imfuyo",
+        "Ngidinga Wena Jesu",
+        "Ngibambe umgudu",
+        "Welus’ inyawo zami",
+        "Nayo inhliziyo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngidinga Yen’ uJesu",
+        "Njalo anginake",
+        "Ngize ngilwe nes’lingo",
+        "Engelekelela",
+        "Ngiding’ uMoy’ oNgcwele",
+        "Nami ngibe naYe",
+        "Ngifundiswe ngoJesu",
+        "Onge yam’ indlela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Jesu, oligugu!",
+        "Ngoza nini kuWe",
+        "Ngihlotshiswe ngobuhle",
+        "Ngibe nobukhosi",
+        "Kuthi naba sindiswa",
+        "Njalo ngeneliswe",
+        "Ngicule ngingaphezi",
+        "Ngibusa neNkosi, Amen!"
+      ]
+    }
+  ],
+  "revision": 1
+}

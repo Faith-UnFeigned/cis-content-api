@@ -1,0 +1,68 @@
+{
+  "index": "047",
+  "number": 47,
+  "title": "Indonga ze-Jordane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiyakuma e-Jordane, nangaphesheya le,",
+        "Ndiphos’ iliso lam khona, Kwilizwe le-Kanan."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sakuphumla ezweni elihle, Elizweni eliluhlaza;",
+        "Sihlabela ingoma ka-Yesu apho Sihlale no-yesu njalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Emathafeni amahle, akhanya kuphela;",
+        "U-Yesu ilanga lethu, Ugxoth’ ubusuku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sakuphumla ezweni elihle, Elizweni eliluhlaza;",
+        "Sihlabela ingoma ka-Yesu apho Sihlale no-yesu njalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndoya ninina phezulu Ndisikeleleke,",
+        "Apho ndobona u-Bawo Ndiphuml’ embusweni?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sakuphumla ezweni elihle, Elizweni eliluhlaza;",
+        "Sihlabela ingoma ka-Yesu apho Sihlale no-yesu njalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Iya vuya intliziyo Kuba ndiya hamba;",
+        "Naxa ndirhanqiwe ke mna ngesibindi ndoya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sakuphumla ezweni elihle, Elizweni eliluhlaza;",
+        "Sihlabela ingoma ka-Yesu apho Sihlale no-yesu njalo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "223",
+  "number": 223,
+  "title": "Goika Nche Mbe N'Omotoria",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Goika nche mbe n'Omotoria,",
+        "Tingotara nche bweka,",
+        "'Moigwe ore ang'e nainche'",
+        "Mabok' ay' amboanie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moy'one tokwoboa (tokwoboa),",
+        "'S' arandae ningende (ningende)",
+        "Gose tinkwemurungania,",
+        "Mbwatie chinchera chiaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Goika nche mbe n'Omotoria,",
+        "'Kiagera nd'omoreu;",
+        "Nanyare kong' oboremu,",
+        "Ond' atanyare bori."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moy'one tokwoboa (tokwoboa),",
+        "'S' arandae ningende (ningende)",
+        "Gose tinkwemurungania,",
+        "Mbwatie chinchera chiaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Goika nche mbe n'Omotoria,",
+        "As' orogendo rwane;",
+        "'S'emechando n'as'obuya,",
+        "Nonya nase chisegi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moy'one tokwoboa (tokwoboa),",
+        "'S' arandae ningende (ningende)",
+        "Gose tinkwemurungania,",
+        "Mbwatie chinchera chiaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Goika nche mbe n'Omotoria,",
+        "Ab'Omorai nchera;",
+        "Goika ngik'ekiambokero,",
+        "Nsoe as'ens'eri'enyia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moy'one tokwoboa (tokwoboa),",
+        "'S' arandae ningende (ningende)",
+        "Gose tinkwemurungania,",
+        "Mbwatie chinchera chiaye."
+      ]
+    }
+  ],
+  "revision": 2
+}

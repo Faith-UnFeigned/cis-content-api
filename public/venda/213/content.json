@@ -1,0 +1,68 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Luimbo Lwanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Mutshidzi wanga, U luimbo lwanga,",
+        "Yesu Mutshidzi wanga, Vhutunguni hanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Muvhofhololi, Ndi a u imbela,",
+        "Khonani inwe a iho, Shangoni lothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U fulufhelo langa, Minwahani yothe,",
+        "Naho hu tshi da swiswi, U luimbo lwanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Muvhofhololi, Ndi a u imbela,",
+        "Khonani inwe a iho, Shangoni lothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi fushwa nga’we Yesu, Iwe khotsi-anga,",
+        "Ndi ’we Mufunwa wanga, kha lifhasi lothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Muvhofhololi, Ndi a u imbela,",
+        "Khonani inwe a iho, Shangoni lothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dzithendo na zwirendo, Hone fhano fhasi,",
+        "Dzithendo na zwirendo, Na ngei tadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Muvhofhololi, Ndi a u imbela,",
+        "Khonani inwe a iho, Shangoni lothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

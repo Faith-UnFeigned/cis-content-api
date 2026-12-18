@@ -1,0 +1,67 @@
+{
+  "index": "303",
+  "number": 303,
+  "title": "Ciindi Ca Ku Boola Kwa Mwami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ciindi ca ku boola kwa Mwami, Ndateelela bantu bonse,",
+        "Nyenyezi zya leka kubala, Nkokuti busiku bwamana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkokuti busiku bwamana, Nkokuti busiku bwamana;",
+        "Masiku amana izuba lilazwa, nkokuti busiku bwamana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kumweka kwa zuba a mwezi, mujulu, munyika lwizi",
+        "Zyompola ku bantu bonse, Kubola kwa Mwami kwaswena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkokuti busiku bwamana, Nkokuti busiku bwamana;",
+        "Masiku amana izuba lilazwa, nkokuti busiku bwamana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cindi ca nkumu ilindila, Kusowa kulisumpula;",
+        "Zyangwe nkanya malamb &#212;amweka, Kulanga masiku amana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkokuti busiku bwamana, Nkokuti busiku bwamana;",
+        "Masiku amana izuba lilazwa, nkokuti busiku bwamana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fwambana imunzila zyonse, A amunzila zipati;",
+        "Mwite izilema a bofu, Bali ndile kuzwa kwa zuba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkokuti busiku bwamana, Nkokuti busiku bwamana;",
+        "Masiku amana izuba lilazwa, nkokuti busiku bwamana."
+      ]
+    }
+  ]
+}

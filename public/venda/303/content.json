@@ -1,0 +1,98 @@
+{
+  "index": "303",
+  "number": 303,
+  "title": "Hu Na Vhudzulo Nduni Ya Ngwana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu na vhudzulo nduni ya Ngwana",
+        "I a ni vhidza vhoinwi nothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hu na vhudzulo dzhenani nothe,",
+        "Hu na vhudzulo dzhenani nothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "duvha lo tuwa lo no kovhela",
+        "lo no swifhala ni khou lenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hu na vhudzulo dzhenani nothe,",
+        "Hu na vhudzulo dzhenani nothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I khou dala nndu ya tshedza",
+        "tavhanyedzani i saathu u dala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hu na vhudzulo dzhenani nothe,",
+        "Hu na vhudzulo dzhenani nothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nndu ya Yesu i khou dala",
+        "U tshee o vula Idani nothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hu na vhudzulo dzhenani nothe,",
+        "Hu na vhudzulo dzhenani nothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Hone vhudzulo vhu a wanala",
+        "Mune wa nndu o ni lindela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hu na vhudzulo dzhenani nothe,",
+        "Hu na vhudzulo dzhenani nothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Musi ho valwa ni do ya ngafhi?",
+        "Hu tshi do pfala uri ho valwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni do khokhonya ni si vulelwe",
+        "Na mona-mona ni si vhu wane."
+      ]
+    }
+  ],
+  "revision": 1
+}

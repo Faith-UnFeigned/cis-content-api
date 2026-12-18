@@ -1,0 +1,52 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "Ahar'Uburuhukiro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ahar'uburuhukiro, Ni hafi y'Imana,",
+        "Ahw'icyaha kitarangwa, Ni hafi y'Imana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami Yesu Mukiza watumwe n'Imana,",
+        "Dukomereze twese bugufi bw'Imana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ahatab'impagarara, Ni hafi y'Imana,",
+        "Ahw'icyaha kitarangwa, Ni hafi y'Imana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami Yesu Mukiza watumwe n'Imana,",
+        "Dukomereze twese bugufi bw'Imana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ahahor'umudendezo, Ni hafi y'Imana,",
+        "Ahahor'umunezero, Ni hafi y'Imana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami Yesu Mukiza watumwe n'Imana,",
+        "Dukomereze twese bugufi bw'Imana."
+      ]
+    }
+  ]
+}

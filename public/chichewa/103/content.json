@@ -1,0 +1,54 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Anadza Kwa Yesu Mkuru Wina",
+  "title_english": "Ye Must Be Born Again",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Anadza kwa Yesu mkuru wina, Kufunsa za njira ya chipulumutso;",
+        "Nayankha momveka Ambuyathuyo, Mukabadwensotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukabadwensotu, mukabadwensotu;",
+        "Indetu ndinenadi kwa inuyo, Mukabadwensotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nonsenu mverani mau ake Amene Ambuye nanena Kwa ‘ye,",
+        "Msanyozetu mau a uthengawu, Mukabadwensotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukabadwensotu, mukabadwensotu;",
+        "Indetu ndinenadi kwa inuyo, Mukabadwensotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mufuna kulowa mmwamba kodi? Kuyimba pamodzi ndi odalawo?",
+        "Mukafuna moyo wa nthawi zonse, Mukabadwensotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukabadwensotu, mukabadwensotu;",
+        "Indetu ndinenadi kwa inuyo, Mukabadwensotu."
+      ]
+    }
+  ],
+  "revision": 1
+}

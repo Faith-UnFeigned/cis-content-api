@@ -1,0 +1,63 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Muzyalwe Alimwi",
+  "title_english": "Ye Must Be Born Again",
+  "hymnal_references": "CS 26",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muleli wakaya kuli Jesu,",
+        "Kubuzya inzila ya lufutuko,",
+        "Jesu wakasandulula kabotu",
+        "Uzyalwe alimwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "&#210;Uzyalwe alimwi,&#211; Uzyalwe alimwi",
+        "Kasimpe ime ndakwambila kuti,",
+        "&#210;Uzyalwe alimwi.&#211;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inywe amutelele makani,",
+        "Nga&#213;kaambisya Jesu Mwami wesu;",
+        "Makani aya atabi abuyo;",
+        "&#210;Muzyalwe alimwi,&#211;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "&#210;Uzyalwe alimwi,&#211; Uzyalwe alimwi",
+        "Kasimpe ime ndakwambila kuti,",
+        "&#210;Uzyalwe alimwi.&#211;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inywe no mu yanda kulyokezya,",
+        "Akwiimba aba setekene bakwe;",
+        "Mwayanda kufutuka kutamani;",
+        "&#210;Muzyalwe alimwi.&#211;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "&#210;Uzyalwe alimwi,&#211; Uzyalwe alimwi",
+        "Kasimpe ime ndakwambila kuti,",
+        "&#210;Uzyalwe alimwi.&#211;"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Muthenya Uyu Wa Thabatu (NZK 88)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mũthenya ũyũ wa Thabatũ, Nĩ wega gwĩciiria,",
+        "Maũndũ na Ngai, na gũtiga marĩa ma thĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩ mwega tũkĩigua kiugo, Kuuma kwĩ mũhuunjia,",
+        "ũrĩa ũrarutana, twĩrire tũgie na muoyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twĩ mbaara-inĩ ya meehia, Tũngĩaga kũhootwo,",
+        "We wonaga ngoro, We no atũhootanĩre."
+      ]
+    }
+  ],
+  "revision": 1
+}

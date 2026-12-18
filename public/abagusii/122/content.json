@@ -1,0 +1,50 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Rituko Ri' Omogoko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rituko ri'omogoko,",
+        "Rire ri'amasase",
+        "Eriagi ri'omoichano,",
+        "Ri'ekieni rigiya",
+        "'S'ore', banene, 'bake,",
+        "'Bacha gosasima",
+        "Batera Omochenu,",
+        "O kare na kare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aye nekiambokero,",
+        "'S' emerind' etache",
+        "'Mogondo bwe chinsoko,",
+        "Chingiya chia Igoro",
+        "Ensoko y'ogokendia,",
+        "Bogima bokong'u",
+        "'S' ore negetengero,",
+        "Gia ense y'omwando."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rituko ri'okomesia,",
+        "Naye bw'obwanchani",
+        "Rikoboki' amaiga,",
+        "Y'ebinto bia Igoro",
+        "Tonyor'obuy'oboyia,",
+        "As' ogotimoka",
+        "Torigi' ogotimoka,",
+        "Ogosesenirie."
+      ]
+    }
+  ],
+  "revision": 2
+}

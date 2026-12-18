@@ -1,0 +1,49 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Izuba Lya Muya Wangu",
+  "title_english": "Sun Of My Soul",
+  "hymnal_references": "CS 775 AH 35 CH 321 SDAH 502",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ozuba lya muya wangu,",
+        "Taku masiku noliko",
+        "Nsi yandi kuti ikumbi",
+        "Li sinkile meso angu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ukuti tulo tubotu",
+        "Tu sinkizya meso angu",
+        "Ndi simpe ku yeya ndiwe,",
+        "Elyo ndi la ku onesya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ko kala ambebo lyonse,",
+        "Nsi kwe ku kala ndilike",
+        "Kala ambebo masiku,",
+        "Nda yowa ku fwa, ko te wo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kuti nda buka ndi lele",
+        "Ndi tana unka ku nyona;",
+        "Limwi ndi ka linyikizye",
+        "Mu mulonga wa luyando"
+      ]
+    }
+  ]
+}

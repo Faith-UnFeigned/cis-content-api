@@ -1,0 +1,91 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Ngah'Umuns'Urakuze",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngah'umuns'urakuze,",
+        "Burije turuhuke;",
+        "Kand'ubw'imuri z'ijoro",
+        "zaka turamy'Uwiteka,",
+        "Twebwe twese."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wera, Wera,",
+        "Wera, Mwam'Imana.",
+        "Wigwij'ahantu hose,",
+        "Nta kitaguh'ishimwe,",
+        "Mwam'Imana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwami nyir'ubugingo,",
+        "Terany'abagushaka;",
+        "Buzuze bos'urukundo,",
+        "Ubagir'ubwoko bwawe,",
+        "Bakuramye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wera, Wera,",
+        "Wera, Mwam'Imana.",
+        "Wigwij'ahantu hose,",
+        "Nta kitaguh'ishimwe,",
+        "Mwam'Imana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umwijima n'ugwira,",
+        "Dukingir'imbabazi;",
+        "Tukwegerez'imitima,",
+        "Hirya y'ubwiza bw'ijuru,",
+        "Ngo duhirwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wera, Wera,",
+        "Wera, Mwam'Imana.",
+        "Wigwij'ahantu hose,",
+        "Nta kitaguh'ishimwe,",
+        "Mwam'Imana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Duhe kukwiringira,",
+        "Ng'ubwo tuzapfa Mwami,",
+        "Twongere kubon'umucyo,",
+        "Ijoro rishir'iteka,",
+        "Tugushime."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wera, Wera,",
+        "Wera, Mwam'Imana.",
+        "Wigwij'ahantu hose,",
+        "Nta kitaguh'ishimwe,",
+        "Mwam'Imana."
+      ]
+    }
+  ]
+}

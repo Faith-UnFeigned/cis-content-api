@@ -1,0 +1,65 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "'Se Kalvari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Se Kalvari yes'agakwa,",
+        "'Monen'one akabambwa;",
+        "'S'amanying'ay' akangora,",
+        "Erio nyore amabera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Kalvari y'omosunte,",
+        "Ase Yeso ankwerete; (inche)",
+        "O Kalvari 'sesenirie!",
+        "Nao 'Motori'ankwerete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Bitare bigatandoka,",
+        "'Rioba rikab'omosunte;",
+        "'Getambaa gotandoka",
+        "bikarag'ogotoreka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Kalvari y'omosunte,",
+        "Ase Yeso ankwerete; (inche)",
+        "O Kalvari 'sesenirie!",
+        "Nao 'Motori'ankwerete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Monen'one naki yare,",
+        "Ay'okang'a obogima;",
+        "'Kabogori' omosalaba,",
+        "N'oboror'aria Kalwari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Kalvari y'omosunte,",
+        "Ase Yeso ankwerete; (inche)",
+        "O Kalvari 'sesenirie!",
+        "Nao 'Motori'ankwerete."
+      ]
+    }
+  ],
+  "revision": 2
+}

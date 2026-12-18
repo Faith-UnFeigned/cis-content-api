@@ -1,0 +1,53 @@
+{
+  "index": "193",
+  "number": 193,
+  "title": "Mvumele Akulaule",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uya mphilela-na u-Yesu ngobunyulu? Kule ndlel’ imxinwa wohamba naye?",
+        "Womyeka-na ayithwal’ imithwalo yaKho? Mvumele akulaule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Okwenz’ ufanelek’ amandl’ akhe; Lokuhlambulul’ igazi lakhe;",
+        "Uthando lwakhe lokuhluthisa. Kanye-ke mvumele akulaule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unga angakukhulula, Wosabela-ke? Kwa noxolo lokunikela konke?",
+        "Akusindise ungaze uwe-ke? Mvumele akulaule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Okwenz’ ufanelek’ amandl’ akhe; Lokuhlambulul’ igazi lakhe;",
+        "Uthando lwakhe lokuhluthisa. Kanye-ke mvumele akulaule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Unga ungazuz’ indaw’ ekhayeni lakhe? Womcikida-na ke ngayo lendawo?",
+        "Kuyo lenkonzo yakhe wozilahlela-na? Mvumele akulaule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Okwenz’ ufanelek’ amandl’ akhe; Lokuhlambulul’ igazi lakhe;",
+        "Uthando lwakhe lokuhluthisa. Kanye-ke mvumele akulaule."
+      ]
+    }
+  ],
+  "revision": 1
+}

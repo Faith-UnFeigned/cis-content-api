@@ -1,0 +1,69 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Antungulula Konse Fye",
+  "title_english": "He Leadth Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Antungulula konse fye! Mashiwi yalenkosesha!",
+        "No ko konse kuntu ndeya, A cili alenondola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anondola, anondola! Anondola no kuboko;",
+        "Nkaba kakonka wawama Pantu anondola ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nshita shimo mu bulanda, Nangu ndesekela bwino:",
+        "Mu buseko na macusho, Acili alenondola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anondola, anondola! Anondola no kuboko;",
+        "Nkaba kakonka wawama Pantu anondola ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndefwaya ukwikatisha, Nokushing'wing'wintikila;",
+        "Lelo nkekushiwa fyonse, Pantu wene anondola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anondola, anondola! Anondola no kuboko;",
+        "Nkaba kakonka wawama Pantu anondola ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Umulimo wandi wapwa, Na ine nayansha fyonse;",
+        "Nangu kufwa teti ntine, Pantu Lesa anondola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anondola, anondola! Anondola no kuboko;",
+        "Nkaba kakonka wawama Pantu anondola ine."
+      ]
+    }
+  ],
+  "revision": 1
+}

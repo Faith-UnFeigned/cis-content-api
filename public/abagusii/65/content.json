@@ -1,0 +1,84 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Omonene Ningwanchete",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Omonene ningwanchete",
+        "Kobua ebiense",
+        "Kwang'eire omoremb' oo",
+        "Kende getasarie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abange tibaramanya (bamanye)",
+        "'Bwanchani obuya;",
+        "Abange tibaramanya (bamanye)",
+        "'Manying' ansibirie (nsibirie)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Namanyire nore ang'e",
+        "Kobua abense",
+        "Aye n'omuya Kobua,",
+        "Kobua bionsi pi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abange tibaramanya (bamanye)",
+        "'Bwanchani obuya;",
+        "Abange tibaramanya (bamanye)",
+        "'Manying' ansibirie (nsibirie)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwangokirie as'omoyo,",
+        "Nsasoke Kobua",
+        "Ntware obwanchani bwao,",
+        "Ting'ichana mono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abange tibaramanya (bamanye)",
+        "'Bwanchani obuya;",
+        "Abange tibaramanya (bamanye)",
+        "'Manying' ansibirie (nsibirie)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Omotori' omuya mono,",
+        "Otar' amo nainche",
+        "Natonyore omogoko,",
+        "Gatorakorore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abange tibaramanya (bamanye)",
+        "'Bwanchani obuya;",
+        "Abange tibaramanya (bamanye)",
+        "'Manying' ansibirie (nsibirie)"
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,69 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "Leza A Be Anywebo",
+  "title_english": "God Be With You!",
+  "hymnal_references": "CS 504 AH 479 CH 35 SDAH 65",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Leza a be anywebo nyonse, Tu ka swangane alimwi;",
+        "A mu sololele konse, Leza a be anywebo nyonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyoonse, lyoonse, tu ka sike kwa Jesu",
+        "A kale anywebo, tu ka swangane alimwi ko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Leza a be anywebo nyonse, A Mu vumbe a mababa,",
+        "A mu abile mikamu, Leza a be anywebo nyoonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyoonse, lyoonse, tu ka sike kwa Jesu",
+        "A kale anywebo, tu ka swangane alimwi ko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Leza a be anywebo nyoonse; No mu li mu ku pengesya,",
+        "A mu kumbate kabotu. Leza a be anywebo nyoonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyoonse, lyoonse, tu ka sike kwa Jesu",
+        "A kale anywebo, tu ka swangane alimwi ko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Leza a be anywebo nyoonse; A mu tondezye luyando,",
+        "A gusye lufu kuli &#212;nywe, Leza a be anywebo nyoonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyoonse, lyoonse, tu ka sike kwa Jesu",
+        "A kale anywebo, tu ka swangane alimwi ko."
+      ]
+    }
+  ]
+}

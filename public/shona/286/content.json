@@ -1,0 +1,53 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "O Nditakure",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndoona rini’ko musi, Apo vaponeswa Vaswika Zioni",
+        "Musha werufaro kwazvo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nditakure, nditakure, kuZioni",
+        "O chinditakura kuguta’ro revatsvene"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O ndichanzva Hariruya, Rwoimbwa nechita",
+        "Nerufaro chichaimba, Rwiyo rwenunuro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nditakure, nditakure, kuZioni",
+        "O chinditakura kuguta’ro revatsvene"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Onayi mbiri yosvika, Iyo m’fambi anoda",
+        "Inonyaradza vachemi, Rufaro rwosvika"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nditakure, nditakure, kuZioni",
+        "O chinditakura kuguta’ro revatsvene"
+      ]
+    }
+  ],
+  "revision": 1
+}

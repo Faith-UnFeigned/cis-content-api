@@ -1,0 +1,90 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Se Nyake Seširo",
+  "title_english": "Ask Not To Be Excused",
+  "hymnal_references": "CS 513",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Se nyake seširo",
+        "Go na le mošomo",
+        "'Swanetše go dirwa",
+        "O tšwa go Modimo",
+        "Kgopelo ya Gagwe",
+        "O santš'o e newa",
+        "Hle e amogele",
+        "O šomele Yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tla hle, Tla (bjale)",
+        "Senyake seširo",
+        "Tla hle, Tla (bjale)",
+        "Lokela mošomo",
+        "Se nyake seširo",
+        "Go tlothwe godimo",
+        "'Ganne thato ya",
+        "k'o gomišwe godimong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Se nyake seširo",
+        "Morena wa bitša",
+        "Be ntš'o sa dumele",
+        "Phakiš 'o theeletše",
+        "Mašem 'a budule",
+        "Bašomi ga ga go",
+        "Thabela mošom 'o",
+        "Šomele Modimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tla hle, Tla (bjale)",
+        "Senyake seširo",
+        "Tla hle, Tla (bjale)",
+        "Lokela mošomo",
+        "Se nyake seširo",
+        "Go tlothwe godimo",
+        "'Ganne thato ya",
+        "k'o gomišwe godimong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Se nyake seširo",
+        "Go kotse tiegong",
+        "Rato le nyaditšwe",
+        "Le tlo ela ruri",
+        "Kgaugelo e bitša",
+        "Mme e šupa tsela",
+        "Jes 'o a go kgopela",
+        "Tla o tlo tshwarelwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tla hle, Tla (bjale)",
+        "Senyake seširo",
+        "Tla hle, Tla (bjale)",
+        "Lokela mošomo",
+        "Se nyake seširo",
+        "Go tlothwe godimo",
+        "'Ganne thato ya",
+        "k'o gomišwe godimong"
+      ]
+    }
+  ]
+}

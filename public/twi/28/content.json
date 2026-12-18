@@ -1,0 +1,44 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "Momma Yenyi Aw'rade Ayɛ",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Momma yenyi Aw'rade ayɛ,",
+        "Ade fɛfɛ a Wayɛ nti;",
+        "Yɛbɛda No ase asom No;",
+        "'Nigye rentumi nsi yɛn kwan;",
+        "Momma yenyi Aw'rade ayɛ,",
+        "Ade fɛfɛ a Wayɛ nti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Munyi No ayɛ, Nea N'ani sɔ",
+        "Mmabun' a wɔyɛ adɔfo;",
+        "Monna N'ase, Nea ɔma 'wia pue",
+        "Sɛ yefor'kun' rehyia ne y're;",
+        "Munyi No ayɛ, Nea N'ani sɔ",
+        "Mmabun' a wɔyɛ adɔfo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munyi No ayɛ, Nea ɔde nhw'ren",
+        "Ma yɛn koma so kɔ s'ro no;",
+        "Monna N'ase, ɔma obiara",
+        "Tum' a yɛde hu yɛn dɔfo;",
+        "Munyi No ayɛ, Nea ɔde nhw'ren",
+        "Ma yɛn koma so kɔ s'ro no."
+      ]
+    }
+  ],
+  "revision": 1
+}

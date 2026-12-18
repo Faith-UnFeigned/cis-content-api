@@ -1,0 +1,39 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "Rufaro Mupasi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Farai Tenzi owuya! Mugashire mwese",
+        "Mugadzirirenyi nzwimbo",
+        "Mwese mumukudze",
+        "Mwese mumukudze",
+        "Mukudze, mwese mukudze"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Farai Tenzi otonga, Mukudzenyi vanhu",
+        "Apo minda nematombo",
+        "Zvichikudza mambo",
+        "Zvichikudza mamboZvichikudza kudza mambo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Achazotonga nemutsa, Ndidzi dzioneswe",
+        "Mdir’ ekururama Kwake",
+        "Rudo rwoshamisa,  Rudo rwoshamisa",
+        "Rwoshamisa rudo Rwake"
+      ]
+    }
+  ],
+  "revision": 1
+}

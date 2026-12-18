@@ -1,0 +1,54 @@
+{
+  "index": "021",
+  "number": 21,
+  "title": "Nda Boola Ku Ciingano",
+  "title_english": "I Am Coming To The Cross",
+  "hymnal_references": "CS 109 AH 184 CH 600 SDAH 307",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda bo&#213;la ku Ci ngano Nda penga nda ce tala",
+        "Nda sowa zintu zyonse Ndi jane lufutuko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mwami nda syoma Ndiwe Mwana mbelele",
+        "Nda komba ku Cingano Undifutule lino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndali ku yandaula Bubi bwa ndi vulila",
+        "Jesu u landambila Ndila ku kutu bya bu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mwami nda syoma Ndiwe Mwana mbelele",
+        "Nda komba ku Cingano Undifutule lino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lino nda lisungula Nda siya zya munyika",
+        "Ndibe muntu u yeya Ku kabe kutamani"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mwami nda syoma Ndiwe Mwana mbelele",
+        "Nda komba ku Cingano Undifutule lino"
+      ]
+    }
+  ]
+}

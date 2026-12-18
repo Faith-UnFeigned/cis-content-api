@@ -1,0 +1,68 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Swa Nandziha Ngopfu",
+  "title_english": "How Sweet Are The Tidings",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Swa Nandziha Ngopfu Eka Mutsendzeleki, Loka Twa Timhaka To Nghasi;",
+        "Leswaku Muponisi U Ta Vuya Sweswi, Na Wo Mfumo Wakwe Wa Ta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Vuya, Wa Vuya Wa Hatlisa, U ta Kwala Emisaveni,",
+        "Vatsendzeleki Va Kuma Vutshamo, Loko Hosi Yi Ta Fika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lava Etleleke Kona Emasirheni, Va Ta Pfuxiwa Siku Rero;",
+        "Na Vona Lava Va Mitiweke Hi Lwandle, Va Ta Huma Kona Va Khana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Vuya, Wa Vuya Wa Hatlisa, U ta Kwala Emisaveni,",
+        "Vatsendzeleki Va Kuma Vutshamo, Loko Hosi Yi Ta Fika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Ta Hlangana Etikweni Leri Rintshwa, Hi Tinsimu Ta Ku Ntshuxeka;",
+        "Na Lava Pfaka Matikweni Ya Le Henhla, Hi Khongela Hosi Ya Tilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Vuya, Wa Vuya Wa Hatlisa, U ta Kwala Emisaveni,",
+        "Vatsendzeleki Va Kuma Vutshamo, Loko Hosi Yi Ta Fika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Aleluya Amen, Aleluya Amen, Hi Ta Hatlisa Hi Ya Fika;",
+        "Tshemba U Tlakusa Nhloko U Langutisa, Harhi Ya Vutomi Yi Kona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Vuya, Wa Vuya Wa Hatlisa, U ta Kwala Emisaveni,",
+        "Vatsendzeleki Va Kuma Vutshamo, Loko Hosi Yi Ta Fika."
+      ]
+    }
+  ]
+}

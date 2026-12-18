@@ -1,0 +1,77 @@
+{
+  "index": "149",
+  "number": 149,
+  "title": "Enda Mumumuni",
+  "title_english": "Walk In The Light",
+  "hymnal_references": "CS 540",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Enda Mumumuni wa Mwami Akusololele;",
+        "Muya wakwe usalala Ukumunikile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Mumumuni wakwe Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Enda mumumuni wa ijwi lya kazwa kwa Leza",
+        "Mumuni usololela basyomeka boonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Mumumuni wakwe Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nakuba musinze wajala, Enda mumumuni,",
+        "Musinze ula kutija buzuba bwa Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Mumumuni wakwe Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mumumuni uya kuzyiba luyando lwa Leza,",
+        "Bweenzinyina ano ansi akujulu koonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Enda mumumuni (Enda mumumuni wini wa Leza)",
+        "Mumumuni wakwe Leza."
+      ]
+    }
+  ]
+}

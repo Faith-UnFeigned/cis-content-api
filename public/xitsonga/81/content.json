@@ -1,0 +1,33 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Tirha Vusiku Bya Ta",
+  "title_english": "Work, For The Night Is Coming",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tirha Vusiku Bya Ta, Tirha Na Nimixo,",
+        "Ka Ha Ri Na Xiverha, Na Swo Swiluva;",
+        "Dyambu Ri Nga Si Tlhava, Hambi Se Ri Hisa, Tirha Ntirho Wu Hela, Ri Nga Si Pela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tirha Vusiku Bya Ta, Tirha Nanhlikani,",
+        "Tirha Swi Vonakala, Ku Wisa Ka Ta; Nyiketa Nkarhi Waku, Ka Swo Vuyerisa, Tirha Ntirho Wu Hela, Ri Nga Si Pela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tirha Vusiku Bya Ta, Na Loko Ri Rhenga,",
+        "Ka Ha Tlhave Miseve, Wa Ta Munyama; Tirha Ri Ko Ri Pela, Munyama Wu Nghena, Tirha Ntirho Wu Hela, Ri Nga Si Pela"
+      ]
+    }
+  ]
+}

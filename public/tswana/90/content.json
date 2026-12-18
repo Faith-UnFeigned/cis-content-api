@@ -1,0 +1,40 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Go Fedile Nako’a Tiro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go Fedile Nako’a Tiro. Sabata E Simolotswe;",
+        "Tla boikhutsong moya wa me, Mo letsatsing ja Modimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Baka Morena, Rato Lwa ’Gwe Lo Na’a Boikhutso Pelong;",
+        "Go masego mo tsatsing je Go gaisa a mangwe otlhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Megopolo Ya Rona Le Tebogo Di Tlhatloge,",
+        "Di amogele boikhutso Jo bo tswang kwa go Morena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tidimalo E Mo Pelong, Boikhutso Jwa Kgalalelo,",
+        "Jwa phuthego ya Modimo, Ke bokhutlo jwa ditlhabi."
+      ]
+    }
+  ],
+  "revision": 1
+}

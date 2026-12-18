@@ -1,0 +1,66 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Kufuna Antchito",
+  "title_english": "Far And Near The Fields",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mindatu yayera kale",
+        "Dzinthu dzonse dzachanso;",
+        "Pafupi ndi kutaliko",
+        "M’dziko lonse lapansi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuye tikupempha Inu,",
+        "Kokosani antchito;",
+        "Atumizeni msangatu,",
+        "Nthawi isanethe’i."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Atumizeni m’mawatu,",
+        "Ndi nthawi ya usana;",
+        "Ngakhale dzuwa lilowa,",
+        "Agwirebe ntchitoyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuye tikupempha Inu,",
+        "Kokosani antchito;",
+        "Atumizeni msangatu,",
+        "Nthawi isanethe’i."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndipo inu otumidwa,",
+        "Gwirani ntchitoyo;",
+        "Ndipo potsiriza ntchito",
+        "Mudzadza ndi chimwemwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuye tikupempha Inu,",
+        "Kokosani antchito;",
+        "Atumizeni msangatu,",
+        "Nthawi isanethe’i."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,63 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Moya Wokwetsima Hlantswa Mbilu Ya Mina",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moya Wo Kwetsima, Hlantswa Mbilu Na Mobo Wanga;",
+        "Nghena, Tshama Ka Mina, Hosi Yanga Tana Sweswi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Tate, Ndzi Tate, Yesu Ndzi Tate Sweswi; Ndzi Tate Hiku Kwetsima, Aku Tshame Ka Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Nge Koti Ku Ku Rhuma, Ku Ndzi Tata Hi Moya;",
+        "Hi Mbilu Yanga Hinkwayo, Ndza Kombela Ndzi Tate."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Tate, Ndzi Tate, Yesu Ndzi Tate Sweswi; Ndzi Tate Hiku Kwetsima, Aku Tshame Ka Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Tsanile Hosi",
+        "Ndzi Khinsame Ka Wena Sweswi; Moya Lowo Kwetsima Ndzi Tate Rirhandzu Raku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Tate, Ndzi Tate, Yesu Ndzi Tate Sweswi; Ndzi Tate Hiku Kwetsima, Aku Tshame Ka Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wena Wa Ndzi Chavelela Loko Ndzi Ri Maxangwini;",
+        "U Basisa Mbilu Yanga Yi Kwetsima Na Sweswi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Tate, Ndzi Tate, Yesu Ndzi Tate Sweswi; Ndzi Tate Hiku Kwetsima, Aku Tshame Ka Mina."
+      ]
+    }
+  ]
+}

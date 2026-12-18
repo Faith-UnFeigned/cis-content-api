@@ -1,0 +1,65 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "U Ndzi Fele Xihambanweni",
+  "title_english": "Glory To His Name",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U Ndzi Fele Xihambanweni,",
+        "U Ndzi Hlantswile Swivi Swanga, Yesu U Ndzi Xuve Hi Ngati N’wi Dzunisen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Dzuniseni, Vito Ra Yena, Yesu U Ndzi Xuve Hi Ngati, N’wi Dzuniseni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xihlamariso Lexikulu,",
+        "U Ndzi Ponise Vudyohweni, U Ve Mhamba Xihambanweni,",
+        "N’wi Dzuniseni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Dzuniseni, Vito Ra Yena, Yesu U Ndzi Xuve Hi Ngati, N’wi Dzuniseni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Xihlovo Xo Hlantswa Vudyoho, Ndzi Tsaka Ku Nghena Ka Xona,",
+        "Yesu Yena A Ndzi Hlantswa, N’wi Dzuniseni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Dzuniseni, Vito Ra Yena, Yesu U Ndzi Xuve Hi Ngati, N’wi Dzuniseni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Xihlovo Lexi Xa Vutomi, Tipete Endzeni Ka Xona,",
+        "Nghena Uta Hlantswiwa Swivi, N’wi Dzuniseni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Dzuniseni, Vito Ra Yena, Yesu U Ndzi Xuve Hi Ngati, N’wi Dzuniseni."
+      ]
+    }
+  ]
+}

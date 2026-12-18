@@ -1,0 +1,39 @@
+{
+  "index": "302",
+  "number": 302,
+  "title": "Tuli Bana Ba Mfumu",
+  "title_english": "We Are Children Of A King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tuli bana ba Mfumu, ba Mfumu, ba Mfumu,",
+        "Tuli bana ba Mfumu, tuleimba nomba;",
+        "Tulekonka Yesu pe, nomba tatuletina,",
+        "Tulekonka mupepi, tuleimba pe pe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tule-enda kumwesu, kumwesu, kumwesu,",
+        "Tule-enda kumwesu, tuleimba nomba;",
+        "Ku ng'anda yakwa Tala, mfifi takuli kulya,",
+        "Yes' elubuto kulya, tuleimba pe pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sekela tule-enda, kumwesu, kumulu,",
+        "Sekela tule-enda, tuleimba nomba;",
+        "Tuleimba nshiku pe, bakosa baleimba,",
+        "Palwendo tuleimba, tuleimba pe pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

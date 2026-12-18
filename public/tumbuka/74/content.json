@@ -1,0 +1,65 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Ise Tikusewa",
+  "title_english": "Sowing In The Morning",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ise tikusewa mbuto za lusungu,",
+        "Namachero chero na mise wuwo,",
+        "Tikulindilira masika na vuna,",
+        "Tizam'mwemwetera pakuvironga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakuvironga, pakuvironga,",
+        "Tizam mwemwetera, pakuvironga,",
+        "Pakuvironga. pakuvironga,",
+        "Tizam mwemwetera pakuvironga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tichali kusewa nanga ndi muhanya,",
+        "Panji mu mututu, m'mphepo na mvura,",
+        "Masika ghakwiza, mulimo umare,",
+        "Tizam mwemwetera pakuvironga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakuvironga, pakuvironga,",
+        "Tizam mwemwetera, pakuvironga,",
+        "Pakuvironga. pakuvironga,",
+        "Tizam mwemwetera pakuvironga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nanga tikusewa mu masozi pera,",
+        "Nanga zitayike waka zinyake,",
+        "Chaleka chiliro wamkutihenera,",
+        "Tizam mwemwetera pakuvironga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakuvironga, pakuvironga,",
+        "Tizam mwemwetera, pakuvironga,",
+        "Pakuvironga. pakuvironga,",
+        "Tizam mwemwetera pakuvironga."
+      ]
+    }
+  ]
+}

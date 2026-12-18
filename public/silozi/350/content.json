@@ -1,0 +1,68 @@
+{
+  "index": "350",
+  "number": 350,
+  "title": "U Nge Libizo La Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U nge libizo la Jesu, mwana ya mwa manyando;",
+        "Li ta ku fa nyakalalo, u ikungele lona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Libizo (libizo) le linde (le linde) sepo ya mwa lifasi,",
+        "Libizo (libizo) le linde tabo ya kwa halimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U nge libizo kamita ki tebe mwa miliko,",
+        "Ha u telwa ki miliko, u lapele ka lona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Libizo (libizo) le linde (le linde) sepo ya mwa lifasi,",
+        "Libizo (libizo) le linde tabo ya kwa halimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mawe! Libizo la Jesu li tabisa lipilu,",
+        "Ha ka t'o lu amuhela, lu ka to mu binela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Libizo (libizo) le linde (le linde) sepo ya mwa lifasi,",
+        "Libizo (libizo) le linde tabo ya kwa halimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mi lu ta yo mu lapela, lu ta yo showelela,",
+        "Jesu, Mulen'a Malena, lieto ha li fela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Libizo (libizo) le linde (le linde) sepo ya mwa lifasi,",
+        "Libizo (libizo) le linde tabo ya kwa halimu."
+      ]
+    }
+  ],
+  "revision": 1
+}

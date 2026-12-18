@@ -1,0 +1,38 @@
+{
+  "index": "514",
+  "number": 514,
+  "title": "Ô Jésus, j'ai besoin de toi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ô Jésus, j'ai besoin de toi,",
+        "Ô Jésus, j'ai besoin de toi.",
+        "Quand je suis lassé du voyage,",
+        "Ô Jésus, viens, conduis mes pas."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dans mes luttes soutiens ma foi,",
+        "Dans mes luttes soutiens ma foi.",
+        "Quand sur moi descend la nuit sombre",
+        "Ô Jésus, viens, protège-moi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dans ma peine révèle-toi,",
+        "Dans ma peine révèle-toi.",
+        "Quand mon cœur attend ta présence,",
+        "Ô Jésus, viens, demeure en moi."
+      ]
+    }
+  ],
+  "revision": 1
+}

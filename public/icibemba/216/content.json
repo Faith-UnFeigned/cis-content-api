@@ -1,0 +1,60 @@
+{
+  "index": "216",
+  "number": 216,
+  "title": "Nshili Neka",
+  "title_english": "Never Alone",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nshili no mwenso ine nga Yesu ali pepi;",
+        "Ukubapo kwakwe kulansansamusha lyonse,",
+        "Nangu nshili na Cibusa Yesu Cibusa;",
+        "Ndaluka, Ena lantemwisha lyonse ukwa pe na pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Takanshe neka, kunsha neka, nkaba nankwe;",
+        "Alindaya takanshe neka, Akulaba na Ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Teti nake ilyo Yesu ali na Ine,",
+        "Mutima wandi wacetekela ubutusho;",
+        "Nshakwata maka lelo nshintilila uko ali,",
+        "Mu maboko yakwemo nakula sungwe nshiku pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Takanshe neka, kunsha neka, nkaba nankwe;",
+        "Alindaya takanshe neka, Akulaba na Ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nakulalolela pantu efyo anjeba,",
+        "Nshishibe cinshi Mfumu yandi yacelwo kwisa,",
+        "Ndi no buseko ubushingalondololwa;",
+        "Bucetekelo bwandi bwa cine bwaba muli Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Takanshe neka, kunsha neka, nkaba nankwe;",
+        "Alindaya takanshe neka, Akulaba na Ine."
+      ]
+    }
+  ],
+  "revision": 1
+}

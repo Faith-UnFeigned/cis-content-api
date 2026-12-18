@@ -1,0 +1,66 @@
+{
+  "index": "218",
+  "number": 218,
+  "title": "Motheo O Tee",
+  "title_english": "One Foundation",
+  "hymnal_references": "AH 334 CH 433",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Motheo wa phuthego",
+        "ke Jeso Morena",
+        "Ke popo mpšha",
+        "Ka madi le lentšu",
+        "O tile go e nyaka",
+        "Go ba monyadiwa",
+        "Ka madi o e rekile",
+        "A ba a e hwela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba ba tšwago",
+        "Mahlakoreng ohle",
+        "Bohle ba tee fela",
+        "Morena o tee fela",
+        "Tumelo, go tswalwa",
+        "Ba tumiša leina",
+        "Ba ja sejo se tee",
+        "Ba na le tshepo e tee",
+        "Le tšhegofatšo yohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le ge go e sotla",
+        "Batho ba e lebelela",
+        "Le ge dira di thuba",
+        "leswika la yona",
+        "Bakgethwa ba re",
+        "Go fihla neng?",
+        "Bosego bja go lla",
+        "E tong goba bja tumišo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mošomong, matshwenyegong",
+        "Le dintweng tša yona",
+        "E letile ka khutšo",
+        "Ya ka bosafelego",
+        "Ponong ya kgalalelo",
+        "E šegofaditšwego",
+        "Mme ka phenyo phuthego",
+        "E tlo dula khutšong"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "index": "512",
+  "number": 512,
+  "title": "Às Águas do Jordão",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Às águas do Jordão desceu",
+        "Jesus, o Redentor,",
+        "O Deus eterno que morreu",
+        "Por nós em santo amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O exemplo Seu devemos ter",
+        "Por lei a nos cingir.",
+        "Quem salvo está por Seu poder,",
+        "Seus passos quer seguir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Por nós morreu Jesus na cruz,",
+        "E nos remiu do mal;",
+        "Abriu caminho que conduz",
+        "À vida divinal."
+      ]
+    }
+  ],
+  "revision": 1
+}

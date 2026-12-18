@@ -1,0 +1,68 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Ntlatse Joale",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moea o halalelang, hlatsoa pelo e ts’ohileng;",
+        "Ntlatse ka boteng ba Hao, tlo U ntlatse hona joale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ntlatse joale hle, Jesu tlo ntlatse joale;",
+        "Ntlatse ke boteng ba Hao, tlo U ntlatse hona joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moea O bonolo O ka ntlatsa, ha ke tsebe joang;",
+        "Me ke ea U hloka haholo, tlo U ntlatse joale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ntlatse joale hle, Jesu tlo ntlatse joale;",
+        "Ntlatse ke boteng ba Hao, tlo U ntlatse hona joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tletse bofokoli, maotong a halalelang;",
+        "Moea O lehlohonolo, ntlatse ka rato la Hao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ntlatse joale hle, Jesu tlo ntlatse joale;",
+        "Ntlatse ke boteng ba Hao, tlo U ntlatse hona joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntlhatsoe, nts’elise, mpholose; U hlatsoe pelo ea ka;",
+        "U ’a ts’elisa oa pholosa, U ntse U ntlatsa joale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ntlatse joale hle, Jesu tlo ntlatse joale;",
+        "Ntlatse ke boteng ba Hao, tlo U ntlatse hona joale."
+      ]
+    }
+  ],
+  "revision": 1
+}

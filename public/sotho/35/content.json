@@ -1,0 +1,53 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Ho Its’etleha Matsohong A Sa Feleng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A setsoalle, le nyakallo, matsohong a sa feleng,",
+        "Lehlohonolo, le khotso ea ka, matsohong a sa feleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Its’etlehe (ho Jesu Morena) O bolokehe kahohle;",
+        "Itsetlehe (ho Jesu Morena) Matsohong a sa feleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Monate ho tsamaea leetong, matsohong a sa feleng;",
+        "Ho khanya joang tseleng kamehla, matsohong a sa feleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Its’etlehe (ho Jesu Morena) O bolokehe kahohle;",
+        "Itsetlehe (ho Jesu Morena) Matsohong a sa feleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tla ts’oha eng ke ts’abe le eng matsohong a sa feleng?",
+        "Ke na le khotso ho Morena, matsohong a sa feleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Its’etlehe (ho Jesu Morena) O bolokehe kahohle;",
+        "Itsetlehe (ho Jesu Morena) Matsohong a sa feleng."
+      ]
+    }
+  ],
+  "revision": 1
+}

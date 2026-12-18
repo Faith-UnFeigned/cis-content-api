@@ -1,0 +1,93 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Mabutho ka Krestu Phambili",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mabutho ka Krestu, Hlomani nonke;",
+        "Nilwe noSathani, Isitha kini.",
+        "Nang’ uMholi wethu, NguYe uKrestu",
+        "‘Nkosi yamakhosi, NguYe uMnqobi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pambili Mabutho, Yanin’ empini",
+        "Nang’ uJes’ uMholi, Ma ni mlandele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bhekhanini ‘bandla, Ithuthumela;",
+        "Impi ka Sathani, Hlabelelani;",
+        "I yesab’ uJesu, U zoyicitha!",
+        "Ngezwi lokunqoba, I yokwahlulwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pambili Mabutho, Yanin’ empini",
+        "Nang’ uJes’ uMholi, Ma ni mlandele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hambisan’ okwempi, ‘Bandla leNkosi;",
+        "Ma si balingise, Abanqobile",
+        "Noko sahlukene, Si semi kanye;",
+        "Lon’ ithemba lethu, Linye kuKrestu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pambili Mabutho, Yanin’ empini",
+        "Nang’ uJes’ uMholi, Ma ni mlandele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Amakhos’ omhlaba, Wonk’ a yabhubha",
+        "Keph’ iBandla lethu, Limi kuKrestu;",
+        "Qhabo! A lahlulwa, Ngeke ladlula",
+        "Wathembis’ uKrestu, Ng’ uMlawuli wethu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pambili Mabutho, Yanin’ empini",
+        "Nang’ uJes’ uMholi, Ma ni mlandele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Hlanganani bantu, Nebandla lethu",
+        "Vumanini nonke, Si bandla linye",
+        "Ingoma yodumo, YeNkos’ uqobo",
+        "Zi dumise nathi, Nezingelosi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pambili Mabutho, Yanin’ empini",
+        "Nang’ uJes’ uMholi, Ma ni mlandele"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "Ni Fa Mautu A Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni fa mautu a Jesu, ku 'twa manzwi a mande,",
+        "Sibaka se sin de luli, ni be ten' kamita;",
+        "Ni fa mautu a Jesu, ni talime za kale;",
+        "'Lato la Hae la muhau, lihapa pilu ya ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni fa mautu a Jesu, mi ni fiwe ku sa shwa.",
+        "Ten' ni lula libi za ka, ni fumane pumulo,",
+        "Ni fa mautu a Jesu, ni lile ni lapele,",
+        "Kuli ka lilato la Hae, ni fuyolwe kamita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tohonolofaza Jesu, ha ni 'inzi fa mautu,",
+        "Ni talime ka lilato, ni buhe pata ya Hao.",
+        "Ni fe muhupulo wa Hao, ni kenise Mulena,",
+        "I be bupaki bwa kuli, ne ni nzi ni Mulena."
+      ]
+    }
+  ],
+  "revision": 1
+}

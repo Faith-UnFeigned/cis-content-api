@@ -1,0 +1,38 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Prece ao Trino Deus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ó grande e eterno Deus! Ouve-nos lá dos Céus;",
+        "Eis a oração: Vem, Pai, presente estar,",
+        "Vem, Teu poder nos dar,",
+        "Com Tua voz falar Ao coração."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ó encarnado Deus, Sim, Te adoramos nós,",
+        "Bom Redentor; Vem nos purificar,",
+        "Vem nos santificar;",
+        "Dá-nos a Tua paz E o Teu amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ó, vem, Consolador, Com tua voz falar",
+        "Ao coração; E vem em nós morar,",
+        "Consolação nos dar,",
+        "Também nos confirmar Na redenção."
+      ]
+    }
+  ],
+  "revision": 1
+}

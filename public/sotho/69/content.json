@@ -1,0 +1,53 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Re Tla Phomola Pela’ metsi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re tla phomola pel’a metsi, Metsi a hloekileng;",
+        "Jesu re tla mo bona teng, O re lebeletse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla phomola pel’a metsi, Re phomole pel’a metsi,",
+        "Re phomole pel’a metsi, A liba sa bophelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha re khathetse ke leeto, Re tla lula hantle,",
+        "Pel’a seliba sa bophelo, Seliba se secha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla phomola pel’a metsi, Re phomole pel’a metsi,",
+        "Re phomole pel’a metsi, A liba sa bophelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tlo ho Jesu Kreste u tiisoe, U tsebe ho ema,",
+        "Ke eena metsi a bophelo, Noa u se k’a nyoroa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla phomola pel’a metsi, Re phomole pel’a metsi,",
+        "Re phomole pel’a metsi, A liba sa bophelo."
+      ]
+    }
+  ],
+  "revision": 1
+}

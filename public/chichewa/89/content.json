@@ -1,0 +1,39 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Zokoma Ndithu Nthawizi",
+  "title_english": "Sweet Hour Of Prayer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zokoma ndithu nthawizi, Zakupemphera kwanuko,",
+        "Ku mpando wa chifumuwo, Ndiuza zanga zonsezo;",
+        "Pakundivuta m’mtimanga, Ndimamuuza Yesuyo,",
+        "Pakundiyesa mdaniyo, Ndinena kwa Ambuyeyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zokoma ndithu nthawizi, Zopempha kwa Mulunguyo,",
+        "Kwa Yemwe ali wo’natu, Kwa Iye wodalitsa ’fe.",
+        "Ndilakalaka Iyeyu, Amene ’nandiferatu,",
+        "Posautsika m’dzikoli, Ndipempha m’dzina la Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zokoma etu nthawizi, Za kupemphera Mbuyeyo;",
+        "Zimandisangalatsa ’ne, M’mavuto anga onsewo.",
+        "Ndilakalaka mphotho ya Kumwamwamba komweko.",
+        "Ndigwira mosalekatu Pakupemphera kwanuko."
+      ]
+    }
+  ],
+  "revision": 1
+}

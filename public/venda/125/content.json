@@ -1,0 +1,62 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Tshedza Mbiluni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu na duvha dzithavhani; Hu a penya na lwanzhe,",
+        "Hu a penya midavhini, na hatsini havhudi;",
+        "Tshedza tshavhudi tshi penya ngomu mbiluni yanga.",
+        "Hune Yesu a vha e hone, hu na tshedza tshavhudi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Itsho tshedza, tshedza tshavhudi;",
+        "Tshi vhonetshela mbilu,",
+        "Yesu u bvisa vhutungu, hu a penya mbiluni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi sia matungu anga, u nga nguvho ya kale;",
+        "Wo nyambadza nga dakalo, wa mpfunza u U renda,",
+        "Haya hu swa ha tadulu, he nda lugiselwa-vho.",
+        "Ndi a disa mbilu yanga, na muya wa dakalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Itsho tshedza, tshedza tshavhudi;",
+        "Tshi vhonetshela mbilu,",
+        "Yesu u bvisa vhutungu, hu a penya mbiluni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndo rengwa nga Yesu wanga, zwanga zwothe ndi zwawe;",
+        "Luvhone lwanga lwo fungwa, lu mu rende nga misi.",
+        "Haya huswa ha tadulu, he nda lugiselwa-vho.",
+        "Ndi a disa mbilu yanga, na muya nga dakalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Itsho tshedza, tshedza tshavhudi;",
+        "Tshi vhonetshela mbilu,",
+        "Yesu u bvisa vhutungu, hu a penya mbiluni."
+      ]
+    }
+  ],
+  "revision": 1
+}

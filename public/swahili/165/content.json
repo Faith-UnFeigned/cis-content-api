@@ -1,0 +1,53 @@
+{
+  "index": "165",
+  "number": 165,
+  "title": "Ahadi Tamu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ahadi tamu kwa waamini, tazama nakuja upesi sana,",
+        "Uwe imara hatari kubwa, ndugu usilale, bali ukeshe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uihifadhi imani yako, dunia mpya itatolewa.",
+        "Njoo ingia furaha yangu, taji zinangoja, uwe imara."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tutakesha na kutoa sala, atakuja kama mwivi kwa wengi,",
+        "Ya kwamba yu karibu twajua, ila hatujui ni siku gani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uihifadhi imani yako, dunia mpya itatolewa.",
+        "Njoo ingia furaha yangu, taji zinangoja, uwe imara."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tunategemea neno lake, ambalo latangaza kuja kwake,",
+        "Tumaini letu ni ahadi, “naja karibuni,” uwe imara."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uihifadhi imani yako, dunia mpya itatolewa.",
+        "Njoo ingia furaha yangu, taji zinangoja, uwe imara."
+      ]
+    }
+  ],
+  "revision": 1
+}

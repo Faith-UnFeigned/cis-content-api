@@ -1,0 +1,59 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Phumula Ngas’eManzini Okuphila",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "S’ophumula ngas’emanzini, Acwengekileyo;",
+        "Khona uJesu u lindile Si yombona lapho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S’ophumula ngas’ emanzi…ni...",
+        "Si phumule ngas’ emanzi…ni...",
+        "Phumula ngas’ emanzi…ni...",
+        "Omthombo wokuphila!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nxa si diniwe ukuhamba, Ku mnand’ ukuhlala;",
+        "Duze namanzi okuphila, Emthonjen’ omusha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S’ophumula ngas’ emanzi…ni...",
+        "Si phumule ngas’ emanzi…ni...",
+        "Phumula ngas’ emanzi…ni...",
+        "Omthombo wokuphila!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngako k’uJesu Krestu woza, U qiniswe, u me;",
+        "Ng’Yen’ amanzi okuphila, Nath’ u ngabusoma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S’ophumula ngas’ emanzi…ni...",
+        "Si phumule ngas’ emanzi…ni...",
+        "Phumula ngas’ emanzi…ni...",
+        "Omthombo wokuphila!"
+      ]
+    }
+  ],
+  "revision": 1
+}

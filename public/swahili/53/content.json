@@ -1,0 +1,76 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Napenda Kuhubiri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Napenda kuhubiri, habari ya Yesu,",
+        "Ya Bwana wa fahari, na pendo lake kuu.",
+        "Kuhubiri napenda, kwa hali na mali,",
+        "Mwenyewe nimeonja, najua ni kweli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Napenda kuhubiri, kisa cha Bwana Yesu,",
+        "Cha Bwana wa fahari, na pendo lake kuu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Napenda kuhubiri, mambo ya ajabu,",
+        "Na tukiyafikiri, yapita dhahabu,",
+        "Kuhubiri napenda, ya yaliyonifaa,",
+        "Nami sana napenda, hayo kukwambia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Napenda kuhubiri, kisa cha Bwana Yesu,",
+        "Cha Bwana wa fahari, na pendo lake kuu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Napenda kuhubiri, hunifurahisha,",
+        "Tamu yake habari, haiwezi kwisha,",
+        "Napenda kuhubiri, wa gizani nao,",
+        "Hawana mhubiri, wa kueleza chuo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Napenda kuhubiri, kisa cha Bwana Yesu,",
+        "Cha Bwana wa fahari, na pendo lake kuu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kuhubiri napenda, hata wajuao,",
+        "Kusikia hupenda, kama wenzi wao,",
+        "Nako kwenye fahari, nikiimba wimbo,",
+        "Nitaimba habari, ya Mwokozi huyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Napenda kuhubiri, kisa cha Bwana Yesu,",
+        "Cha Bwana wa fahari, na pendo lake kuu."
+      ]
+    }
+  ],
+  "revision": 1
+}

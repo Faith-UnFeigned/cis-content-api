@@ -1,0 +1,65 @@
+{
+  "index": "320",
+  "number": 320,
+  "title": "Jamás se dice \"adiós\" allá",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cuan grato es con amigos vernos",
+        "en tiempo tan veloz;",
+        "mas siempre llega el día triste",
+        "en que se dice \"adiós\"."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jamás se dice \"adiós\" allá,",
+        "jamás se dice \"adiós\";",
+        "en el país de gozo y paz",
+        "jamás se dice \"adiós\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cuán dulce es el consuelo dado",
+        "por ellos al partir:",
+        "que cuando venga Cristo en gloria,",
+        "nos hemos de reunir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jamás se dice \"adiós\" allá,",
+        "jamás se dice \"adiós\";",
+        "en el país de gozo y paz",
+        "jamás se dice \"adiós\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "jamás habrá una despedida,",
+        "tan dolorosa aquí;",
+        "mas grata unión y paz eterna",
+        "se gozarán allí."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jamás se dice \"adiós\" allá,",
+        "jamás se dice \"adiós\";",
+        "en el país de gozo y paz",
+        "jamás se dice \"adiós\"."
+      ]
+    }
+  ],
+  "revision": 1
+}

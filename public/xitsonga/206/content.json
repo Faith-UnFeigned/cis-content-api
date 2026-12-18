@@ -1,0 +1,33 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "U Ndzi He Vutomi",
+  "title_english": "I Gave My Life For Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U Ndzi He Vutomi, Hi Ngati Ya Wena, U Ndzi Kutsurile, Leswaku Ndzi Nga Fi:",
+        "U Ndzi He Vutomi, Ndzi Ku Nyikile Yini Ke?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kaya Ro Phatima, Tilo Ro Kwetsima, U Siye Hinkwaswo, Ku Taa Maxangwini; Hikokwalaho Ka Mina, U Siye Ku Xonga,",
+        "Ndzi Ku Siyele Yini Ke? Lexi Nga Xa Nkoka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muxanisekeri, Ku Tlula Na Mpimp, Hi Gome Ro Vava, Ku Ponisa Mina;",
+        "U Rhwele Ndzhwalo Wa Mina, U Nga Siyi Nchumu,",
+        "Ndzi Ku Pfune Ha Yini Ke? Ndzi Rhwale Yini Ke?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "index": "226",
+  "number": 226,
+  "title": "Cisho Ngivume",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi cisho ukuba l’kholwa,",
+        "Ngi cisho uKrestu ngi Mkholwe,",
+        "Noko uthi ombi, Namhla, moya hamba,",
+        "Ngelinye ilanga, ngokubiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U yacisho ukuphenduka,",
+        "U cish’ ukuvum’ inguquko,",
+        "Ng’oba usancengwa, Futhi usanxuswa,",
+        "Ng’uJesu noMoya, Moni buya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cish’ ukuvuma kudlulile,",
+        "Cish’ ukuvuma s’u silele,",
+        "U ngebeleselwe, Nxa se ulahliwe,",
+        "Isililo sizwe, Ngi lahliwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

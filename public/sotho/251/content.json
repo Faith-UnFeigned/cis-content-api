@@ -1,0 +1,72 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Lillo Li Ke Ke Tsa Mpholosa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lillo ha li mpoloke, sita le likeleli,",
+        "Ha li’alafe matsoalo, Ha li ntlhatsoe le libe,",
+        "Lillo ha li mpoloke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu o na ntelela, A nchoela sefapanong,",
+        "Jesu O tla ntokolla, Ebe oa mpoloka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ts’ebetso ha e boloke, Liketso tse hloekileng,",
+        "Khopolo ’e halalelang, Ke ke ea ntokafatsa,",
+        "Ts’ebetso ha e boloke!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu o na ntelela, A nchoela sefapanong,",
+        "Jesu O tla ntokolla, Ebe oa mpoloka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tebello ha e mpoloke, Ke timela molatong",
+        "Ke utloa ntsoe la mohau. Ha ke leta kea shoa,",
+        "Tebello ha e mpoloke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu o na ntelela, A nchoela sefapanong,",
+        "Jesu O tla ntokolla, Ebe oa mpoloka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tumelo ea boloka. Ke ts’epe Mor’a Hao,",
+        "Ts’epe ts’ebetso ea Hae, Ke ts’abele ho Eena,",
+        "Tumelo ea boloka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu o na ntelela, A nchoela sefapanong,",
+        "Jesu O tla ntokolla, Ebe oa mpoloka."
+      ]
+    }
+  ],
+  "revision": 1
+}

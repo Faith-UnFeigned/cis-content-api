@@ -1,0 +1,44 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "Tenzi Wevamambo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kudzanyi zita raJesu, Dzese ngirozi’dzo",
+        "Unzanyi chiremba chake, Tenzi wevamambo",
+        "Unzanyi chiremba chake, Tenzi wevamambo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rudzi ruduku rwaMwari, Mune rusimbiro",
+        "Mutendenyi Muponesi, Tenzi wevamambo",
+        "Mutendenyi Muponesi, Tenzi wevamambo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndudzi dzese’dzo nevanhu vari pasi pano",
+        "Kudzanyi’vo Tenzi Jesu, Tenzi wevamambo",
+        "Kudzanyi’vo Tenzi Jesu, Tenzi wevamambo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndinodisa kumukudza nengirozi idzo",
+        "Murwiyo’wo rwekukudza, Tenzi wevamambo",
+        "Murwiyo’wo rwekukudza, Tenzi wevamambo"
+      ]
+    }
+  ],
+  "revision": 1
+}

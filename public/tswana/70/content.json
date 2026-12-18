@@ -1,0 +1,103 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "Fa Jeso A Phutha Merafe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fa Jeso A Phutha Merafe,",
+        "Pel’a Gagwe go bonala,",
+        "Foo re tla ema jang Katlholong,",
+        "Fa re bid’wa go utluwa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla phutha mabele segotlong,",
+        "Mme mmoko O tla o gasaka;",
+        "Foo re tla ema jang Katlholong,",
+        "Tsatsing legolo ja tsogo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Re Tla Utlwa Mo Mmoloking,",
+        "Go twe \"O dirile sentle,\"",
+        "Gongwe re roroma ka poifo,",
+        "Re nyelediwe pel’a Gagwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla phutha mabele segotlong,",
+        "Mme mmoko O tla o gasaka;",
+        "Foo re tla ema jang Katlholong,",
+        "Tsatsing legolo ja tsogo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Tla Nyenya Fa A Leba Bana,",
+        "A bona lotshwao lwa Gagwe;",
+        "O ba pesa bontle jwa godimo,",
+        "Ba khubame naong tsa Gagwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla phutha mabele segotlong,",
+        "Mme mmoko O tla o gasaka;",
+        "Foo re tla ema jang Katlholong,",
+        "Tsatsing legolo ja tsogo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Foo A Re Leteng, Mme Re Diseng,",
+        "Dipone di ntse di tuka;",
+        "Fa Monyadi A tsena modirong,",
+        "Re tshwanelwe ke go fofa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla phutha mabele segotlong,",
+        "Mme mmoko O tla o gasaka;",
+        "Foo re tla ema jang Katlholong,",
+        "Tsatsing legolo ja tsogo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Dipelo Di Lebile Godimo,",
+        "Re itshoketse lobaka,",
+        "’Eto lwa rona fa lo fedile,",
+        "Re tla ’ramela boitshepong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla phutha mabele segotlong,",
+        "Mme mmoko O tla o gasaka;",
+        "Foo re tla ema jang Katlholong,",
+        "Tsatsing legolo ja tsogo?"
+      ]
+    }
+  ],
+  "revision": 1
+}

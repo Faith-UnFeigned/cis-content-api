@@ -1,0 +1,60 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Muli Dzuwa M’phiri Muja",
+  "title_english": "Sunlight In The Heart",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muli dzuwa m’phiri muja, Muli dzuwa m’nyanjamo;",
+        "K’wala kwake kumagwera Pa maudzu ponsepo;",
+        "Koma dzuwa lopambana Lili m’mtima mwangamu;",
+        "Ka’mba komwe mukhalitsa, Kuli dzuwa lowala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muli dzuwa lakuwalitsa! Muli dzuwa m’mtimanga.",
+        "Yesu adzachotsa mdima, Muli dzuwa m’mtimanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndisiya ’ne nsoni zanga Ndi zovala za nsanza;",
+        "Mundivekatu zoyera, Ndiyamika m’mtimamo;",
+        "Kuli malo a ulemu Munandikonzera ’ne;",
+        "Mtima wanga ufunako, Ndidzatsata Inutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muli dzuwa lakuwalitsa! Muli dzuwa m’mtimanga.",
+        "Yesu adzachotsa mdima, Muli dzuwa m’mtimanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inu, Yesu, mwandigula, Ndine wanu konseko,",
+        "Munayatsa nyali yanga, Iwalire Inuyo;",
+        "Kuli malo a ulemu Munandikonzera ’ne,",
+        "Mtima wanga ufunako, Ndidzatsata Inuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muli dzuwa lakuwalitsa! Muli dzuwa m’mtimanga.",
+        "Yesu adzachotsa mdima, Muli dzuwa m’mtimanga."
+      ]
+    }
+  ],
+  "revision": 1
+}

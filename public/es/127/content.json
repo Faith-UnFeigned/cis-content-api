@@ -1,0 +1,41 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Cristo, nombre dulce",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cristo, nombre dulce para mí;",
+        "Cristo, escuchas siempre mi",
+        "oración.",
+        "Oh, Cristo, tú me levantas si caí;",
+        "es muy dulce tu nombre, mi",
+        "Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cristo, alabarte es mi placer,",
+        "Cristo, primero y último eres tú.",
+        "Oh, Cristo, por mí moriste en la",
+        "cruz;",
+        "es muy dulce tu nombre, mi Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cristo, eres Rey que volverá;",
+        "Cristo, necesitamos tu amor.",
+        "Oh, Cristo, a ti cantamos con fervor;",
+        "es muy dulce tu nombre, mi Jesús."
+      ]
+    }
+  ],
+  "revision": 1
+}

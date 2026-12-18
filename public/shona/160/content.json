@@ -1,0 +1,76 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Kuchengeterwa Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndachengeterwa Jesu",
+        "Nesimba raMwari",
+        "Kusina zvakaipa",
+        "Kana ndina Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndachengeterwa Jesu. Mwari ndinouya",
+        "Handidi Chiro! Chiro! Chiro!  Imwi muri zvese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndachengeterwa Jesu,",
+        "Ndi’te zvamareva",
+        "Nezvamunoda imwi,",
+        "Kuita basa renyu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndachengeterwa Jesu. Mwari ndinouya",
+        "Handidi Chiro! Chiro! Chiro!  Imwi muri zvese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndachengeterwa Jesu,",
+        "Nomweya munyoro",
+        "Ndasiyana nenyika",
+        "Ndazvininipisa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndachengeterwa Jesu. Mwari ndinouya",
+        "Handidi Chiro! Chiro! Chiro!  Imwi muri zvese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndachengeterwa Jesu",
+        "Ini ndiri wenyu",
+        "Ndizove wenyu chose",
+        "Ndizove wenyu chete"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndachengeterwa Jesu. Mwari ndinouya",
+        "Handidi Chiro! Chiro! Chiro!  Imwi muri zvese"
+      ]
+    }
+  ],
+  "revision": 1
+}

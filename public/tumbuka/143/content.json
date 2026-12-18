@@ -1,0 +1,35 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Fumu Mutendeske Tose",
+  "title_english": "Lord Dismiss Us",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu mutendeske tose na vitumbiko vinu,",
+        "Tose muchitemwa chinu tkondwe taponoskeka,",
+        "Mupamphuske, mtipamphuske pa kwenda m charu ichi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tikutamika 'mwe Fumu chifukwa cha uthenga,",
+        "Chawanangwa cha chiponosko chinu chiwe nase,",
+        "Tigomezge Imwe Fumu tende mu unenesko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umoyo withu 'mwe Fumu tikumupani Imwe,",
+        "Mutikhwimiskenge tose tingavukanga chara,",
+        "Mpaka tizakamwonani mu uchindami winu."
+      ]
+    }
+  ]
+}

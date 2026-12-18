@@ -1,0 +1,83 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Har'Amakuru Meza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Har'amakuru mez'amenywa n'abagenzi,",
+        "Bazerera kure y'iwabo,",
+        "Kuk'Umukiz'agiye kuza mu bwiza bwe,",
+        "Kand'agiye kwim'ingoma ye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Azaza, ndabizi kw'azagaruka,",
+        "Nukw'azaza rwos'azaza.",
+        "Abagenzi bose barembye,",
+        "Bazakir'Umukiza n'aza kwima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ibituro by'abera bos'uko bangana,",
+        "Byose bizakingurwa rwose;",
+        "Kand'inteko z'abasinzira mu kuzimu,",
+        "Bazongera gutura kw'isi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Azaza, ndabizi kw'azagaruka,",
+        "Nukw'azaza rwos'azaza.",
+        "Abagenzi bose barembye,",
+        "Bazakir'Umukiza n'aza kwima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nta kizadutanya mur'iyo si nshya nziza,",
+        "Tuzaririmb'uko twakize.",
+        "Abacunguwe bazaba bavuye hose,",
+        "Baramy'Umwami wo mw'ijuru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Azaza, ndabizi kw'azagaruka,",
+        "Nukw'azaza rwos'azaza.",
+        "Abagenzi bose barembye,",
+        "Bazakir'Umukiza n'aza kwima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Haleluy'amina, Haleluya iteka;",
+        "Nitwitonda tuzahatura.",
+        "Ba maso nezerwa, Kand'ujye wiringira,",
+        "Maz'uzambar'ikamba ryiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Azaza, ndabizi kw'azagaruka,",
+        "Nukw'azaza rwos'azaza.",
+        "Abagenzi bose barembye,",
+        "Bazakir'Umukiza n'aza kwima."
+      ]
+    }
+  ]
+}

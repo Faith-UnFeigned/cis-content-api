@@ -1,0 +1,68 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Ndovuma Ngothando Luka-Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndovuma ngolothando, Lowandithanda tanci;",
+        "Washiy’ amazw’ amahle,  Wafa emnqamlezweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndovuma (ndovuma) ngolothando, ’ntliziyo (’ntliziyo) yam yobonga;",
+        "Waf’ ukuze (ukuze) Ndidl’ ubom,--Ndovum’ uthando lwakhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndathi ndingekalili ’Yesu walila tanci;",
+        "Ndingekenzi mthandazo Wabe ethandazile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndovuma (ndovuma) ngolothando, ’ntliziyo (’ntliziyo) yam yobonga;",
+        "Waf’ ukuze (ukuze) Ndidl’ ubom,--Ndovum’ uthando lwakhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thando Lungcwele nzulu! Alunamlinganiso,",
+        "Luth’ izono zimnyama Luzenze zibe mhlophe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndovuma (ndovuma) ngolothando, ’ntliziyo (’ntliziyo) yam yobonga;",
+        "Waf’ ukuze (ukuze) Ndidl’ ubom,--Ndovum’ uthando lwakhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Andenzanga ’kulunga, Noko undithandile,",
+        "Wazuz’ intliziyo yam; Ndincede ndikuthande."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndovuma (ndovuma) ngolothando, ’ntliziyo (’ntliziyo) yam yobonga;",
+        "Waf’ ukuze (ukuze) Ndidl’ ubom,--Ndovum’ uthando lwakhe."
+      ]
+    }
+  ],
+  "revision": 1
+}

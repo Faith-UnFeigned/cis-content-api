@@ -1,0 +1,60 @@
+{
+  "index": "227",
+  "number": 227,
+  "title": "Aciingano",
+  "title_english": "At The Cross",
+  "hymnal_references": "CS 212 SDAH 163",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mufutuli wandifwida watila bulowa;",
+        "Kuti ime ndifutuke nditafwi alimwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aciingano cakwe wakandisalazya,",
+        "Akundiangulula mumoyo (mu moyo)",
+        "Wakandiyumya mulusyomo lwangu,",
+        "Ncekomana mazuba onse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Luyando lupati buti kufwa aciingano",
+        "Kundigusya zibi zyangu akundisalazya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aciingano cakwe wakandisalazya,",
+        "Akundiangulula mumoyo (mu moyo)",
+        "Wakandiyumya mulusyomo lwangu,",
+        "Ncekomana mazuba onse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuusa takundigwasyi pele nguzu zyakwe",
+        "O Mwami ndaboola kwako ndimuntu mubisyi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aciingano cakwe wakandisalazya,",
+        "Akundiangulula mumoyo (mu moyo)",
+        "Wakandiyumya mulusyomo lwangu,",
+        "Ncekomana mazuba onse."
+      ]
+    }
+  ]
+}

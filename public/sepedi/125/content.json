@@ -1,0 +1,78 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Lesedi Pelong",
+  "title_english": "Sunlight In The Heart",
+  "hymnal_references": "CH 612",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go letšatši kua dithabeng",
+        "Go letšatši lewatleng",
+        "Mahlasedi a gauta",
+        "A bonwa le botaleng",
+        "Mme lesedi le legolo",
+        "Le tlatša pelo ya ka",
+        "Gobane o dula ntshe",
+        "M'phološi, Lesedi le go Wena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A letšatši le lebotse",
+        "Ke letšatši ka pelong",
+        "Jeso o tloša maswabi",
+        "Ke letšatši ka pelong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Leroleng ke tlogela maswabi",
+        "A matšatši a fetilego",
+        "O nkapeša ka lethabo",
+        "'Mme o ntlatša tumišo",
+        "Legaeng la kgalalelo",
+        "Leo o nthwaletšego lona",
+        "Ke rotoga ka pelo",
+        "Moya wa ka o latele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A letšatši le lebotse",
+        "Ke letšatši ka pelong",
+        "Jeso o tloša maswabi",
+        "Ke letšatši ka pelong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O nthekile M'phološi",
+        "Gohle ga ka ga Gago",
+        "Lebone la 'rato la 'Go",
+        "Le tuke go go tumiša",
+        "Legaeng la kgalalelo",
+        "Leo o nthwaletšego lona",
+        "Ke rotoga ka pelo",
+        "Moya wa ka o latele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A letšatši le lebotse",
+        "Ke letšatši ka pelong",
+        "Jeso o tloša maswabi",
+        "Ke letšatši ka pelong"
+      ]
+    }
+  ]
+}

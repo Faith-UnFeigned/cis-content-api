@@ -1,0 +1,65 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Re Jale Mo Mosong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re Jale Mo Mosong Peo Tsa Pelonomi,",
+        "Jalang motshegare le maitsiboa;",
+        "Re letile thobo, nako ya go roba,",
+        "Re tla itumela, rorang diako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rorang diako, Rorang diako,",
+        "Re tla itumela, Rorang diako.",
+        "Rorang diako, Rorang diako,",
+        "Re tla itumela, Rorang diako;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re Jaleng Letsatsing, Re Jaleng Moruting,",
+        "Lo se tshabe serame sa mariga;",
+        "Kgantele go roba, tiro e tla fela,",
+        "Re tla itumela, rorang diako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rorang diako, Rorang diako,",
+        "Re tla itumela, Rorang diako.",
+        "Rorang diako, Rorang diako,",
+        "Re tla itumela, Rorang diako;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Tswa Ka Selelo Jalelang Morena,",
+        "Lefa ka dinako re hutsafala;",
+        "Re se na go lela, O tla re gomotsa,",
+        "Re tla itumela, rorang diako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rorang diako, Rorang diako,",
+        "Re tla itumela, Rorang diako.",
+        "Rorang diako, Rorang diako,",
+        "Re tla itumela, Rorang diako;"
+      ]
+    }
+  ],
+  "revision": 1
+}

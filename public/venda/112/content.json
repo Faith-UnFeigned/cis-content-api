@@ -1,0 +1,53 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Huna Vhutshilo Kha Tshifhambano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu na vhutshilo kha tshifhambano, Yesu u ri sedza tshone;",
+        "Zwa lino shango ndi lifhedzi, Sedza lupfumo kha tshifhambano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sedzesa, U do tshila, sedzesa tshifhambano;",
+        "Humbula-vho vhukhethwa, sedzesa tshifhambano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nga duvha le nda vhona Mutshidzi, a takala a tshi mmbona;",
+        "Musi ndi tshi dzhena zwivhini, nda sedza Tshifhambano ndo tshila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sedzesa, U do tshila, sedzesa tshifhambano;",
+        "Humbula-vho vhukhethwa, sedzesa tshifhambano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndo dzula ndo sedza Tshifhambano, ndo fulufhela Mudzimu;",
+        "Sathane ha fhenyi muthu o fulufhela Maanda a tadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sedzesa, U do tshila, sedzesa tshifhambano;",
+        "Humbula-vho vhukhethwa, sedzesa tshifhambano."
+      ]
+    }
+  ],
+  "revision": 1
+}

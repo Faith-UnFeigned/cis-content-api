@@ -1,0 +1,49 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Emakun’wini Hi Ta Tsaka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Emakun’wini Hi Ta Tsaka, Vatshoveri Va Ta Fika;",
+        "Nimadyambu Ni Tshovelo, Kona Eyerusalem"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntsa…ko Ku Ta Va Ni Ntsako, Ntsa…ko Lowu Nga Heriki; Vatshoveri Va Ta Tsaka, Va Hlangana Ekaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Ta Yimba Tona Tinsimu, Hi Timbilu Ta Ku Tsaka;",
+        "Hi Bonga Yesu Muferi, Kona Eyerusalem"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntsa…ko Ku Ta Va Ni Ntsako, Ntsa…ko Lowu Nga Heriki; Vatshoveri Va Ta Tsaka, Va Hlangana Ekaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku Tsaka Ku Hi Rindzerile, Emutini Wa Wo Nsuku;",
+        "Mutini Wo Hlawuleka, Wona Wa Yerusalem"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntsa…ko Ku Ta Va Ni Ntsako, Ntsa…ko Lowu Nga Heriki; Vatshoveri Va Ta Tsaka, Va Hlangana Ekaya."
+      ]
+    }
+  ]
+}

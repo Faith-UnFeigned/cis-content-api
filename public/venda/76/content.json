@@ -1,0 +1,56 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Tshidzani Vha Faho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshidzani vhafaho, na vho xelaho,",
+        "Ni vha tuwise kha zwivhi zwavho, A vuse vho waho,",
+        "Vusa vha ime, vha vhudze nga Yesu a tshilaho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshidzani vha faho na vho xelaho,",
+        "Yesu u na vhuthu u a tshidza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naho vhu mu sanda, o di lindela,",
+        "U do tanzwa a rembuluwaho, lingedza nga Maanda,",
+        "A vha vhuise, vha litshe zwivhi vha tende Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshidzani vha faho na vho xelaho,",
+        "Yesu u na vhuthu u a tshidza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vho vhaisalaho dzimbilu dzavho,",
+        "Vha vhudze uri u do vha tanzwa, vha vuse vha ime,",
+        "Vha tende Yesu, vha de khae, ndi Mutshidzi wavho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshidzani vha faho na vho xelaho,",
+        "Yesu u na vhuthu u a tshidza."
+      ]
+    }
+  ],
+  "revision": 1
+}

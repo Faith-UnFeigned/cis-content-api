@@ -1,0 +1,69 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Chipata Chochinjikacho",
+  "title_english": "The Gate Ajar For Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chipata chochinjikacho, Chionetsera cheza;",
+        "Kuchokatu ku mtandawo, Chikondi chioneka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwachinjikira ine ko, Chipata cha kumwambako?",
+        "Ine, Ine, Mwachinjikira ’ne?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chipata n’chauleretu Kwa onse akufuna;",
+        "Achuma, osaukanso, A mtundu uli wonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwachinjikira ine ko, Chipata cha kumwambako?",
+        "Ine, Ine, Mwachinjikira ’ne?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pitanitu mtsogolomo, Chipata n’chosatseka;",
+        "Landira mtanda wakewo, Mbonitu ya chikondi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwachinjikira ine ko, Chipata cha kumwambako?",
+        "Ine, Ine, Mwachinjikira ’ne?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Patsidya tidzatulapo, Mtandawo wa manyazi;",
+        "’Dzavalatu koronayo, ’Dzamkonda ’Ye koposa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwachinjikira ine ko, Chipata cha kumwambako?",
+        "Ine, Ine, Mwachinjikira ’ne?"
+      ]
+    }
+  ],
+  "revision": 1
+}

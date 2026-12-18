@@ -1,0 +1,48 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "O Ringi Jesu Nitwarikumia (NZK 27)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O rĩĩngĩ, Jesũ, nĩtwarĩkumia,",
+        "Rĩĩtwa rĩu rĩaku rĩrĩ ngumo,",
+        "Twetereire ciugo ciaku njega,",
+        "Tũtanainũka na gwitũ mũciĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tũhe thaayũ rũgeendo-inĩ rwitũ,",
+        "Tondũ wee ni ũteithio witũ,",
+        "Tũrigiririe tũtikahitie,",
+        "Na tũnua tũũtũ tũkũinagira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "ũtũhe thaayũ ũtukũ ũyũ,",
+        "Niguo nduma ituike ũtheri.",
+        "ũtũmenyerere Mũhonokia,",
+        "Mũthenya o ũndũ ũmwe na ũtukũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "ũtũhe thaayũ riria tũri thi,",
+        "Thaayũ ni mũthaiga twi na kieha;",
+        "Riria ũgaatwita tũũke gwaku,",
+        "ũtũhe thaayũ tene na tene."
+      ]
+    }
+  ],
+  "revision": 1
+}

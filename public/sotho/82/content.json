@@ -1,0 +1,32 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "Hoseng Kameso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena ha e-sa le hoseng, Utloa kopo ea ka;",
+        "Ho Uena ke tla rapela, Ke talimme Uena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A u ke U nkhule moeeng, Tseleng ena ea Hau;",
+        "Mesebetsi eohle ea ka, E tle loke hantle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bao ba O ratang Jesu, E ba tla kholisoa;",
+        "Molimo O tla ba thusa, Ka mohau oa Hae."
+      ]
+    }
+  ],
+  "revision": 1
+}

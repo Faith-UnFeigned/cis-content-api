@@ -1,0 +1,94 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Akristu Tiyeni",
+  "title_english": "Onward, Christian Soldiers!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Akhristu tiyeni! Nkhondo tigwire,",
+        "Yesu Mbuye wathu, Atitsogoza,",
+        "Ona mbuye yekha, Atithandiza;",
+        "Ndi mbendera yake, Tiyitsatira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akristu tiyeni! Nkhondo tigwire,",
+        "Yesu Mbuye wathu, Atitsogoza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhondo ya Satana, Msanga ithawa,",
+        "Akristu tiyeni, Tidzapambana;",
+        "Mphamvu zake zitha, Yesu titama;",
+        "Yimbani anzathu Nyimbo tikweza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akristu tiyeni! Nkhondo tigwire,",
+        "Yesu Mbuye wathu, Atitsogoza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gulu lalikulu, Adza Akhristu;",
+        "Titsatana nawo, Ana a Mlungu;",
+        "Sitipatukana, Tonse tikhala,",
+        "Ndi mtima umodzi, Timakondana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akristu tiyeni! Nkhondo tigwire,",
+        "Yesu Mbuye wathu, Atitsogoza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zonse za pa dziko, Zidzatheratu;",
+        "Koma mpingo wake, Ukhalitsabe;",
+        "Mphamvu ya Satana, Idzalefuka;",
+        "Yesu nalonjeza Ndidzalimbitsa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akristu tiyeni! Nkhondo tigwire,",
+        "Yesu Mbuye wathu, Atitsogoza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Idzani Akhristu, Kutithandiza,",
+        "Nyimbo za Mulungu, Tidzayimbitsa;",
+        "Khristu ayenera, Ndiye Mfumuyo,",
+        "Tidzamlemekeza, Nthawi zonsezo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akristu tiyeni! Nkhondo tigwire,",
+        "Yesu Mbuye wathu, Atitsogoza."
+      ]
+    }
+  ],
+  "revision": 1
+}

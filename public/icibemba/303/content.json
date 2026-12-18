@@ -1,0 +1,54 @@
+{
+  "index": "303",
+  "number": 303,
+  "title": "Ukukuta Kuleumfwikwa Konse",
+  "title_english": "Send The Light",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ukukuta kuleumfwikwa konse, \"Tupeni ulubuto.\"",
+        "Bantu balelila lupusukilo, Bapeni ulubuto."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumeni ilandwe lyabuta, Libutishishe konse,",
+        "Tumeni ilandwe lyabuta, Libutishishe konse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twabomfwa baleita konse konse, \"Tupeni ulubuto.\"",
+        "Twaleto bupe bwesu no buseko, Bapeni ulubuto"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumeni ilandwe lyabuta, Libutishishe konse,",
+        "Tumeni ilandwe lyabuta, Libutishishe konse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cikuku ca Yesu cibakumane, Bapeni ulubuto.",
+        "Tuleba no mupashi wakwa Yesu, Bapeni ulubuto."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumeni ilandwe lyabuta, Libutishishe konse,",
+        "Tumeni ilandwe lyabuta, Libutishishe konse."
+      ]
+    }
+  ],
+  "revision": 1
+}

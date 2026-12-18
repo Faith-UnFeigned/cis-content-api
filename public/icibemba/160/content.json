@@ -1,0 +1,69 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Nindaminwa Fye Yesu",
+  "title_english": "Kept For Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nindaminwa fye Yesu! mpe-lwa maka yakwe;",
+        "Nokufuma kubu-bi, Kwendo mwaendele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nalaminwa fye Yesu! Ndi pankasa shakwe;",
+        "Nshilipwe cintu, Ndifyo wafye, kano Yesu eka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Kulaminwa fye Ye-su! Kucitefya fwaya,",
+        "Neite bufwayo bwa-kwe, Mubombele ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nalaminwa fye Yesu! Ndi pankasa shakwe;",
+        "Nshilipwe cintu, Ndifyo wafye, kano Yesu eka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu munsunge bwino, Ntaluke fya calo,",
+        "Uwaitwa-la panshi, Wabuto mu-tima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nalaminwa fye Yesu! Ndi pankasa shakwe;",
+        "Nshilipwe cintu, Ndifyo wafye, kano Yesu eka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Kulaminwa fye Ye-su kuba wakwe lyonse,",
+        "Ukubafye uwa-kwe, ukwamuya-yaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nalaminwa fye Yesu! Ndi pankasa shakwe;",
+        "Nshilipwe cintu, Ndifyo wafye, kano Yesu eka."
+      ]
+    }
+  ],
+  "revision": 1
+}

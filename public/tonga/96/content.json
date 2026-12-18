@@ -1,0 +1,39 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Twa Bu Yanda",
+  "title_english": "Welcome, Welcome, Day Of Rest",
+  "hymnal_references": "CS 431 AH 383 CH 459 SDAH 391",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndabuyanda buzuba",
+        "Bwa kulyokezya kwakwe",
+        "Nda bu yanda buzuba",
+        "Mbubona mbuli &#212;zuba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Buzuba bwa ku &#212;muna",
+        "Bula inda kubotu;",
+        "Bu la silika bwalo",
+        "Limwi tu ka kotoke"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Buzuba bulomenye,",
+        "Buzuba bwa ku lumba,",
+        "Bu la pa kucenjela",
+        "Ca vula colwe cako!"
+      ]
+    }
+  ]
+}

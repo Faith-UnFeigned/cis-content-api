@@ -1,0 +1,62 @@
+{
+  "index": "229",
+  "number": 229,
+  "title": "Ndi Nnyi A Nangaho Murena?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi Nnyi A Nangaho Murena?",
+        "Dzindila ndi mbili nga ngoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nanga! Zwino!",
+        "Vhukati ha vhudi na vhuvhi, Nanga-ha.",
+        "(Nanga iwe zwino),",
+        "(Nanga iwe zwino),",
+        "(Vhukati ha vhudi na vhuvhi, Nanga-ha)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vha zwigidi vhone vha nanga,",
+        "U ima na vhuvhi, U’mini?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nanga! Zwino!",
+        "Vhukati ha vhudi na vhuvhi, Nanga-ha.",
+        "(Nanga iwe zwino),",
+        "(Nanga iwe zwino),",
+        "(Vhukati ha vhudi na vhuvhi, Nanga-ha)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I da u ime nga Murena",
+        "Vhunga hu si na ndila inwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nanga! Zwino!",
+        "Vhukati ha vhudi na vhuvhi, Nanga-ha.",
+        "(Nanga iwe zwino),",
+        "(Nanga iwe zwino),",
+        "(Vhukati ha vhudi na vhuvhi, Nanga-ha)."
+      ]
+    }
+  ],
+  "revision": 1
+}

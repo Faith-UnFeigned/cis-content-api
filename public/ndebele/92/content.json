@@ -1,0 +1,59 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "U Ngakhohlwa iSabatha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni ngabokhohlwa iSabatha leNkosi;",
+        "Yebo, lihle kunawo wonke amalanga.",
+        "Li yasiphumuza emsebenzini yethu;",
+        "Li silethel’ ukuphumula kwaphezulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li thokozelele ilanga leSabatha,",
+        "Li thokozelele ilanga leSabatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Li londoloze iSabatha Mdumise",
+        "Owathi Yena, Ngi yindlela yokuphila",
+        "Nxa si mlandela uMsindisi wethu lapha",
+        "U zosipha amanzi okuphila Yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li thokozelele ilanga leSabatha,",
+        "Li thokozelele ilanga leSabatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngelanga eliNgcwele si zakumbonga;",
+        "uJesu iSihlobo esithandekayo;",
+        "NguMsindisi Yena onothando nomusa;",
+        "Izithembiso zAkhe zi ukuthokoza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li thokozelele ilanga leSabatha,",
+        "Li thokozelele ilanga leSabatha."
+      ]
+    }
+  ],
+  "revision": 1
+}

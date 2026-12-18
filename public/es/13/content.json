@@ -1,0 +1,48 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Al Dios invisible",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Al Dios invisible, al Rey inmortal,",
+        "que habita en la altura y en la santidad;",
+        "Anciano de dias, Señor sin igual,",
+        "Rendimos honores con sinceridad."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sin prisa, ni pausa, constante y leal,",
+        "gobiernas el mundo con solicitud;",
+        "Tú muestras a todos justicia imparcial;",
+        "Abundas en gracia, amor y virtud."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "De cada ser vivo Tú eres autor;",
+        "sustentas la vida de todo mortal.",
+        "Nosotros morimos, cual flor al calor;",
+        "Mas tú permaneces por siempre inmortal."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Señor, te rodea infinito fulgor;",
+        "los ángeles cubren su rostro ante ti.",
+        "Nosotros con gran reverencia y fervor,",
+        "te damos sincera alabanza aquí."
+      ]
+    }
+  ],
+  "revision": 1
+}

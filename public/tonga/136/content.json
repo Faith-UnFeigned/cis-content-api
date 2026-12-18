@@ -1,0 +1,54 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "Ndayeeya Kulivali",
+  "title_english": "I Remember Calvary",
+  "hymnal_references": "CS 305",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkwayanda koonse ndilaunka, Muli nguwe ndi lasyoma,",
+        "Akaambo kangu ndilizyi, Wakafwa a Kalivali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya kundi sololela, Uya kundi sololela,",
+        "Ngu kasimpe mweenzuma, Kuti ndayeya Kalivali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndila komana mu Mwami, Luyando lwakwe wandipa,",
+        "Ndila mulumba Muvuni, Bulowa bwa Kalivali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya kundi sololela, Uya kundi sololela,",
+        "Ngu kasimpe mweenzuma, Kuti ndayeya Kalivali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndilaya koonse nsiyowi, A Klistu Muvuni wangu,",
+        "Ndizi ndiya ku mubona, Mweenzuma wa Kalivali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya kundi sololela, Uya kundi sololela,",
+        "Ngu kasimpe mweenzuma, Kuti ndayeya Kalivali."
+      ]
+    }
+  ]
+}

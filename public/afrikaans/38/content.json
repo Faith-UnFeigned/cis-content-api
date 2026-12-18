@@ -1,0 +1,38 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Saggies Taan Die Daglig Nou",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Saggies taan die daglig nou",
+        "Weg tot avondskemer grou;",
+        "Vry van elke sorg en plig",
+        "Soek ons, Heer, U aangesig."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U alsiende oog ontbloot",
+        "Al ons sondes klein en groot;",
+        "O, vergewe alles, Heer,",
+        "En wil ons U weë leer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Spoedig sal ons lewe kwyn,",
+        "In die lig vir ons verdwyn;",
+        "Mag ons dan, van sorge vry,",
+        "In U ligpaleise bly."
+      ]
+    }
+  ],
+  "revision": 1
+}

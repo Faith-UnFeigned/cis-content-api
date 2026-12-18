@@ -1,0 +1,59 @@
+{
+  "index": "229",
+  "number": 229,
+  "title": "Ngubani Ongecala LeNkosi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nguban’ ongecala leNkosi?",
+        "Mabin’ amacela, Wen’ uphi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyu . . . la, Nyu . . . la Kuwo la macala mabini;",
+        "(Ongecala leNkos’, Ongecala leNkos’)",
+        "Nyu . . . la, Nyu . . . la Kuwo la macala wen’ uphi?",
+        "(Ongecala leNkos’, Ongecala leNkos’)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Baninzi kwelibi icala;",
+        "Icala elingenamandla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyu . . . la, Nyu . . . la Kuwo la macala mabini;",
+        "(Ongecala leNkos’, Ongecala leNkos’)",
+        "Nyu . . . la, Nyu . . . la Kuwo la macala wen’ uphi?",
+        "(Ongecala leNkos’, Ongecala leNkos’)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyula eleNkosi icala;",
+        "Lilo lodwa ke elililo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyu . . . la, Nyu . . . la Kuwo la macala mabini;",
+        "(Ongecala leNkos’, Ongecala leNkos’)",
+        "Nyu . . . la, Nyu . . . la Kuwo la macala wen’ uphi?",
+        "(Ongecala leNkos’, Ongecala leNkos’)"
+      ]
+    }
+  ],
+  "revision": 1
+}

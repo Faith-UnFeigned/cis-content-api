@@ -1,0 +1,83 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "Ngaka E Kgolo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngaka E Kgolo E Gaufi, Jes’ O Pelotlhomogi",
+        "O bua ka go nametsa, Utlwa lentswe ja Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O opelwa godimong, O ratwa le ke batho,",
+        "Monate go opelwa, Jeso yo o sego."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dibeng O Go Itshwaretse, Utlwa Lentswe Ja Jeso;",
+        "Ya godimong ka kagiso. Rwala rwalo sa Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O opelwa godimong, O ratwa le ke batho,",
+        "Monate go opelwa, Jeso yo o sego."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tlotlo Go Kwana E E Swang, Ke Dumela Go Jeso;",
+        "Ke rat’ina ja mmoloki, Ke rat’ina ja Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O opelwa godimong, O ratwa le ke batho,",
+        "Monate go opelwa, Jeso yo o sego."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Le Tlosa Molato Wa Me Leina La Ga Jeso;",
+        "Ke itumela go utlwa Leina la ga Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O opelwa godimong, O ratwa le ke batho,",
+        "Monate go opelwa, Jeso yo o sego."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mogang A Tlang Le Serwalo, Serwalo Sa Botshelo;",
+        "Foo re tla nna fatshe nae, Re bua ka thekololo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O opelwa godimong, O ratwa le ke batho,",
+        "Monate go opelwa, Jeso yo o sego."
+      ]
+    }
+  ],
+  "revision": 1
+}

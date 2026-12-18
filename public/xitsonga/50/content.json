@@ -1,0 +1,49 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Tiko Ra Xikwembu Ri Kona",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tiko Ra Xikwembu Ri Kona, A Ri Voniwanga Hi Mahlo;",
+        "Tatana U Hi Rindzerile, U Hi Lunghisela Vutshamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku Tsakeni,…… Enkhubyen, (Ku Tsaken)(Enkhubyen) Hi Ta Hlengeletana Kona; Entsakwen…… Enkhubyen, (Entsakwen)(Enkhubyen) Hi Ta Hlengeletana Tilweni!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Ta Ti Yimbelela Tilwen, Tinsimu Ta Lavo Kwetsima;",
+        "Hi Nga Ka Hi Nga Xaniseki, Hambi Ku Ri Ku Karhateka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku Tsakeni,…… Enkhubyen, (Ku Tsaken)(Enkhubyen) Hi Ta Hlengeletana Kona; Entsakwen…… Enkhubyen, (Entsakwen)(Enkhubyen) Hi Ta Hlengeletana Tilweni!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tatana Wa Hina Matilwen, Vito Rakwe A Ri Dzuniwe;",
+        "Hi Nyiko Yakwe Ya Rirhandzu, Hi Masiku Ma Nga Heriku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku Tsakeni,…… Enkhubyen, (Ku Tsaken)(Enkhubyen) Hi Ta Hlengeletana Kona; Entsakwen…… Enkhubyen, (Entsakwen)(Enkhubyen) Hi Ta Hlengeletana Tilweni!"
+      ]
+    }
+  ]
+}

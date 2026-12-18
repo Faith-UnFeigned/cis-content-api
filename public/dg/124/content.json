@@ -1,0 +1,41 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "Alléluia! Louez l’Éternel",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Alléluia! Louez l’Éternel",
+        "Car il est bon,",
+        "Car sa miséricorde dure à toujours,",
+        "Dure à toujours, amen,",
+        "Dure à toujours, amen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Non pas à nous, Seigneur, pas à nous,",
+        "Mais à ton nom,",
+        "À ton nom donne gloire pour ton amour,",
+        "Pour ta fidélité,",
+        "Pour ta fidélité."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oui, chaque jour, louons l’Éternel !",
+        "Il est pour nous",
+        "Le Dieu des délivrances, le Dieu puissant",
+        "Qui sauve de la mort,",
+        "Qui sauve de la mort."
+      ]
+    }
+  ],
+  "revision": 1
+}

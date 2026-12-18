@@ -1,0 +1,76 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Mira Se Gamba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "MuKristu muka! Tenzi akutuma;",
+        "Nenhowo nemu-nondo mumaoko,",
+        "Enda, sangana nemuedzi shinga,",
+        "Mira segamba, utarise mhandu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iwa gamba, Iwa gamba, Iwa gamba,",
+        "Utarise mhandu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kana mungozi, chenjera ngwarira,",
+        "Usadzokere, Hakuna chishangu;",
+        "Wakani wedima, Ungawakunde,",
+        "Mira segamba, utarise mhandu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iwa gamba, Iwa gamba, Iwa gamba,",
+        "Utarise mhandu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Basa raTenzi dziwira nesimba;",
+        "Rinda udise, urwe kumagumo;",
+        "Kwa anokutuma, enda kasika,",
+        "Mira segamba utarise mhandu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iwa gamba, Iwa gamba, Iwa gamba,",
+        "Utarise mhandu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Enda usatye, tenzi ari petyo,",
+        "Anopa tsitsi, nekukunyaradza;",
+        "Rudo rwake sekarwizi mugwenga;",
+        "Mira segamba, utarise mhandu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iwa gamba, Iwa gamba, Iwa gamba,",
+        "Utarise mhandu."
+      ]
+    }
+  ],
+  "revision": 1
+}

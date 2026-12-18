@@ -1,0 +1,37 @@
+{
+  "index": "244",
+  "number": 244,
+  "title": "Muze Dusingiz'Umwami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muze dusingiz'Umwami,",
+        "Abera muz'imbere ye,",
+        "Abahora mumuramya,",
+        "Mwamamaz'ububasha bwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mumusingiriz'ahera,",
+        "Muririmbe mwisanzuye,",
+        "Nimumuramye mwunamye,",
+        "Mumwubahe kukw'abumva."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Murahoran'ubuntu bwe",
+        "butemba buv'i Siyoni,",
+        "N'Umuremyi, N'Uhoraho,",
+        "Bose nibamusingize."
+      ]
+    }
+  ]
+}

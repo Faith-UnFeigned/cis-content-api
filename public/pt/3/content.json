@@ -1,0 +1,38 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "O Deus Eterno Reina",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "0 Deus eterno reina no monte de Sião.",
+        "Chegai-vos ante o trono Seu em santa adoração.",
+        "Trazei, humildemente, o vosso coração",
+        "Ao Deus eterno e Rei dos reis, Senhor da redenção."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "0 Deus eterno reina no monte de Sião.",
+        "Os astros na amplidão sem fim, sustenta com a mão.",
+        "A Ele seja a honra, a glória e o poder,",
+        "E ascendam os louvores mil ao mais sublime Ser."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "0 Deus eterno reina no monte de Sião.",
+        "Entrai no santo templo Seu, buscai o Seu perdão.",
+        "Buscando Sua face, a paz encontrareis;",
+        "E reine para sempre, enfim, o eterno Rei dos reis."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Ubuso ngoBuso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ukubonana ngobuso No-Kristu uMsindisi;",
+        "Loba njanina uvuyo, Lokumbona uYesu!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukubonana ngobuso Ngaphaya kwenkwenkwezi.",
+        "Ebuqaqaulini Bakhe, ndakumbona ngobuso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngok’ ndibona kaluzizi, kuko okusithayo;",
+        "Liyez’ ilanga elihle, ndobon’ uzuko lwaKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukubonana ngobuso Ngaphaya kwenkwenkwezi.",
+        "Ebuqaqaulini Bakhe, ndakumbona ngobuso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiya kugcob’ ukumbona, Kophela ukukhala;",
+        "Konke okungaziwayo kwa kukhanyiswa khona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukubonana ngobuso Ngaphaya kwenkwenkwezi.",
+        "Ebuqaqaulini Bakhe, ndakumbona ngobuso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ukubonana ngobuso Naye uMphathi wami;",
+        "Siya kubukana thina noYesu uMsindisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukubonana ngobuso Ngaphaya kwenkwenkwezi.",
+        "Ebuqaqaulini Bakhe, ndakumbona ngobuso."
+      ]
+    }
+  ],
+  "revision": 1
+}

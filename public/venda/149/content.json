@@ -1,0 +1,68 @@
+{
+  "index": "149",
+  "number": 149,
+  "title": "Tshimbila Tshedzani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshimbila tshedzani tsha Yesu, U vhonetshele,",
+        "Muya une wa bva tadulu, u thutha swiswi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enda tshedzani, enda tshedzani,",
+        "Tshimbila tshedzani, tshaweMurena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tshimbidza mafhungo ngoho, ndi ipfi la Yesu,",
+        "Vhonetshela na vha re vhaswa, vha de ha Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enda tshedzani, enda tshedzani,",
+        "Tshimbila tshedzani, tshaweMurena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Naho hu na swiswi livhi, musi u ndilani,",
+        "Tshedza tshi do u vhonetshela, tsha pandela swiswi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enda tshedzani, enda tshedzani,",
+        "Tshimbila tshedzani, tshaweMurena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tshimbila tshedzani tshawe, nga lufuno lwawe,",
+        "Na zwivhuya zwa vhukonani, ha ngei tadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Enda tshedzani, enda tshedzani,",
+        "Tshimbila tshedzani, tshaweMurena."
+      ]
+    }
+  ],
+  "revision": 1
+}

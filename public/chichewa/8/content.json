@@ -1,0 +1,66 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Pakwitana Mbuye Wanga",
+  "title_english": "When The Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pakwitana Mbuye wanga potsiriza dzikoli,",
+        "Pakufika tsiku la kuwalalo,",
+        "Posonkhana akumvera, pakuona Yesuyo,",
+        "Ndidzakondwerera naye komweko"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakwitana Mbuye wanga (Mbuyanga),",
+        "Pakwitana Mbuye wanga (Mbuyanga),",
+        "Pakwitana Mbuye wanga,",
+        "Ndidzakondwerera naye komweko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Potuluka mmanda mwao, anthu ake onsewo,",
+        "Tidzasanganatu nao nthawiyo.",
+        "Pakuuka osankhidwa, kunka naye Yesuyo,",
+        "Ndidzakondwerera naye komweko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakwitana Mbuye wanga (Mbuyanga),",
+        "Pakwitana Mbuye wanga (Mbuyanga),",
+        "Pakwitana Mbuye wanga,",
+        "Ndidzakondwerera naye komweko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tisaleke kugwirabe ntchito ya Mulunguyo,",
+        "Tibukitse mbiri yake mdzikoli,",
+        "Ndi podzatha moyo wathu ndi zintchito zathuzo,",
+        "Tidzakondwerera naye komweko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakwitana Mbuye wathu (Mbuyathu),",
+        "Pakwitana Mbuye wathu (Mbuyathu),",
+        "Pakwitana Mbuye wathu,",
+        "Tidzakondwerera naye komweko."
+      ]
+    }
+  ],
+  "revision": 1
+}

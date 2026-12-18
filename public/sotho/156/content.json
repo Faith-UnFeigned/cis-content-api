@@ -1,0 +1,59 @@
+{
+  "index": "156",
+  "number": 156,
+  "title": "Mantsoe A Khalefo A Se Tsoe.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ho se tsoe melomong ea lona mantsoe a khalefo,",
+        "Tse boima tse kapelong Li lahloe li e so senye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ke le rataneng (Le rataneng) Ho bua ’Moloki (Le rataneng),",
+        "Bana utloang taelo ea Ntate; (Ke taelo ea Ntate)",
+        "Le ke le rataneng, (Le rataneng) Ho bua ’Moloki,",
+        "(Le rataneng) Bana utloang taelo ea Hae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lerato ke le hloekileng Metsoalle e ts’epehang;",
+        "Li se ke tsa sengoa fela Ka bona booatla fela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ke le rataneng (Le rataneng) Ho bua ’Moloki (Le rataneng),",
+        "Bana utloang taelo ea Ntate; (Ke taelo ea Ntate)",
+        "Le ke le rataneng, (Le rataneng) Ho bua ’Moloki,",
+        "(Le rataneng) Bana utloang taelo ea Hae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lentsoenyana la khalefo,  Le ferekanya pelo;",
+        "Tse ntle tsa bophelo li rojoa ke le le leng fela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ke le rataneng (Le rataneng) Ho bua ’Moloki (Le rataneng),",
+        "Bana utloang taelo ea Ntate; (Ke taelo ea Ntate)",
+        "Le ke le rataneng, (Le rataneng) Ho bua ’Moloki,",
+        "(Le rataneng) Bana utloang taelo ea Hae."
+      ]
+    }
+  ],
+  "revision": 1
+}

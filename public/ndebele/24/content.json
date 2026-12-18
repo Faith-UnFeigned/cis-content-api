@@ -1,0 +1,83 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Ngi Kufisa Izikhathi Zonke",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi yakufisa nje, Ngcwele-Ngcwele",
+        "Akukh’ ongangipha, Ukuthula"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yakufisa, Nkosi Izikhathi zonke",
+        "Ngi busise, Msindisi, Ngi ze kuWe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi yakufisa nje, Hlala nami",
+        "Ngi ngeke ngahlulwe, Nxa u nami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yakufisa, Nkosi Izikhathi zonke",
+        "Ngi busise, Msindisi, Ngi ze kuWe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi yakufisa nje, Enhlungwini",
+        "Woza masinyane, Hlala nami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yakufisa, Nkosi Izikhathi zonke",
+        "Ngi busise, Msindisi, Ngi ze kuWe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngi yakufisa nje, Ngi fundise",
+        "Iz’thembiso zonke, Uz’ u ngipe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yakufisa, Nkosi Izikhathi zonke",
+        "Ngi busise, Msindisi, Ngi ze kuWe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ngi yakufisa nje, Wen’ oNgcwele",
+        "Mangibe njengaWe, ‘Nkosi enhle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yakufisa, Nkosi Izikhathi zonke",
+        "Ngi busise, Msindisi, Ngi ze kuWe"
+      ]
+    }
+  ],
+  "revision": 1
+}

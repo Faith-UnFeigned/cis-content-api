@@ -1,0 +1,69 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Kondizuzya Lino",
+  "title_english": "Hover O'er Me Holy Spirit",
+  "hymnal_references": "CS 308 AH 152 CH 212 SDAH 260",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndivumbe muya mubotu, Kosanzya bumi bwangu;",
+        "Kobola lino nda penga, Kondi zuzya a muya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobola, kobola, undinjile mu moyo",
+        "Kondizuzya nsetekane uzuzye moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nzuzye a muya mubotu Nakuba ndi mulwazi",
+        "Pesi nda ku yanda iwe Koboola undi zu zye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobola, kobola, undinjile mu moyo",
+        "Kondizuzya nsetekane uzuzye moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi mubombe bombe mubi, Ndona ansi ku komba",
+        "Muya utamani bola, U ndi zu zye luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobola, kobola, undinjile mu moyo",
+        "Kondizuzya nsetekane uzuzye moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nsa nzye, ntube, ndifutule, Nko manisye, ndeleke;",
+        "Ndiwe undi komanisye, A ku nzuzya mu moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kobola, kobola, undinjile mu moyo",
+        "Kondizuzya nsetekane uzuzye moyo wangu."
+      ]
+    }
+  ]
+}

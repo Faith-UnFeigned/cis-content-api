@@ -1,0 +1,39 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "Kutali Nzila Ya Ngu",
+  "title_english": "Not My Way",
+  "hymnal_references": "CS 661",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nzila nji yako Mwami, Nakuba yasiya mbi",
+        "Kondisololela Mwami, Undisalile nzila,",
+        "Nsikonzyi kulisalila, Nakuba ndielede,",
+        "Ndisalile O Leza, Ndiende munzila yako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bulelo bwako ndalomba, Mbubwako a nzila yoonse,",
+        "Iyo itola ku munzi, Ndita soweki limbi,",
+        "Koba buumi bwangu, Muku komana &#212;mukuusa.",
+        "Muluyando lwa Mwami, Kondipa kubotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndisalile beenzuma, Nendiciswa, nendi pona;",
+        "Ndisalile zya kucita, Mubucete, &#212;mubwami,",
+        "Kusala takuli kwangu, Mubupati &#212;mubusyoonto,",
+        "Ndisololele, ndiyumye, Ube koonse nkwelomba."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "index": "215",
+  "number": 215,
+  "title": "Linda Uta Tongauki",
+  "title_english": "Wait And Murmur Not",
+  "hymnal_references": "CS 551 AH 258 CH 616",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imunzi wesu mubotu oko kunyina mapenzi;",
+        "O munzi wakalelekwa tuya ku lyookezya kuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda &#201;. Linda uta katali, Linda &#201;linda&#201;",
+        "Lindila.",
+        "Linda uta katali, linda &#201;. Linda &#201;linda &#201;",
+        "lindila.",
+        "Linda uta katali (uta katali)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na walemenwa mikuli, Nja kakupa Mwami Leza;",
+        "Nko uli munzi mubotu, Linda uta katali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda &#201;. Linda uta katali, Linda &#201;linda&#201;",
+        "Lindila.",
+        "Linda uta katali, linda &#201;. Linda &#201;linda &#201;",
+        "lindila.",
+        "Linda uta katali (uta katali)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inzila noiba amamvwa, Uta utuli mukuli;",
+        "Moyo wako noupenga, Kolanga ku Mufutuli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda &#201;. Linda uta katali, Linda &#201;linda&#201;",
+        "Lindila.",
+        "Linda uta katali, linda &#201;. Linda &#201;linda &#201;",
+        "lindila.",
+        "Linda uta katali (uta katali)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Koya musa uta cebi, Uta lubi kupaila;",
+        "Buzuba bwa ku lyookezya bula fwambana kusika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda &#201;. Linda uta katali, Linda &#201;linda&#201;",
+        "Lindila.",
+        "Linda uta katali, linda &#201;. Linda &#201;linda &#201;",
+        "lindila.",
+        "Linda uta katali (uta katali)"
+      ]
+    }
+  ]
+}

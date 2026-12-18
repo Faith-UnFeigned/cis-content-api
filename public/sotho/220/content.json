@@ -1,0 +1,39 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Naha Ea Haeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naha ea Haeso, Naha ea Botsoalle,",
+        "Ha ho bosiu teng. Lipina tsa haeso,",
+        "Li luma litsebeng, Ho bohloko pelong,",
+        "Ha ho sehlabi moo hae, Moo ke atamelang,",
+        "Ha ho sehlabi moo hae, Moo ke atamelang"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena’ ka O moo hae, O na le mangeloi,",
+        "Ha ho sebe haeso moo, Ha ho moleko teng.",
+        "Lipina tsa haeso li luma litsebeng,",
+        "Ha ke hopola lehae, Likeleli lia tsoa, (bis)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Baahi ba haeso moo, Ba mpiletsa teng,",
+        "Moo lefu, Masoabi, Li sa keneng hae;",
+        "Lefats’e la heso le la khotso holimo,",
+        "Jesu O re tlisa Hae re lopolotsoe. (bis)"
+      ]
+    }
+  ],
+  "revision": 1
+}

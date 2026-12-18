@@ -1,0 +1,54 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Timapazi Inu, Samalirani",
+  "title_english": "I Washed My Hands",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndasamba m’manja mwanga, Mwayeretsedwatu,",
+        "Ndi kwapereka iwo, Ku ntchito ya Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Timapazi inu Samalirani,",
+        "Musanditengere, Kuli zoipa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Makutu amvetsere Pa tsiku lonseli,",
+        "Ntchito yonse yabwino, Manjawa achite."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Timapazi inu Samalirani,",
+        "Musanditengere, Kuli zoipa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maso anga aone, Ntchito zawo zonse,",
+        "Kutitu asachimwe, Chifukwa cha Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Timapazi inu Samalirani,",
+        "Musanditengere, Kuli zoipa."
+      ]
+    }
+  ],
+  "revision": 1
+}

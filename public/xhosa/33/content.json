@@ -1,0 +1,68 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Uya Ndikhokela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U-Yes’ uya ndikhokela, Ngeyakhe intuthuzelo;",
+        "Noko konk’ endikwenzayo Isandla sakhe sikho kum."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya ndirhola u-Yesu, Ngaso esakhe isandla;",
+        "Ndiza kumlandela ke mna, Ekuben’ endikhokela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Noba kumnyama kuthe thsu, Nasemanzin’ enkathazo;",
+        "Andinanto ithusayo, Kuba ungaphambili kwam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya ndirhola u-Yesu, Ngaso esakhe isandla;",
+        "Ndiza kumlandela ke mna, Ekuben’ endikhokela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Andisoli, andikhali, Nkosi ndiya qinisela;",
+        "Kuko konke ndiya vuya, Ekuben’ undikhokela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya ndirhola u-Yesu, Ngaso esakhe isandla;",
+        "Ndiza kumlandela ke mna, Ekuben’ endikhokela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wakuphela umsebenzi, NgaWe Yesu ndingoyisa;",
+        "Andikoyika ukufa, U-Yesu endikhokela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya ndirhola u-Yesu, Ngaso esakhe isandla;",
+        "Ndiza kumlandela ke mna, Ekuben’ endikhokela"
+      ]
+    }
+  ],
+  "revision": 1
+}

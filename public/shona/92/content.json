@@ -1,0 +1,59 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "Musarikanganwe Sabata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musarikanganwe Sabata raMwari,",
+        "Riri rakanaka kupinda misi yese,",
+        "Rinounza zororo, rudo nerufaro ,",
+        "Kunaka kwekudenga kunojeka naro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tinotenda ngeSabata, musi waMwari,",
+        "Tinotenda ngeSabata, musi waMwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chengeta Sabata, mum’kudze’di Jesu,",
+        "Wakati, Ndirinzira, Idi neUpenyu,",
+        "Kuti timuteere Jesu pasi pano,",
+        "Anotipa kudenga kugara ikwoyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tinotenda ngeSabata, musi waMwari,",
+        "Tinotenda ngeSabata, musi waMwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musi unoyera, ngatiimbe nhasi,",
+        "Zviyimbo zvekutenda Jesu Muponesi,",
+        "O, M’ponesi wemutsa, ngerudo rukuru,",
+        "Tatenda ngechitsidzo, munogara nesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tinotenda ngeSabata, musi waMwari,",
+        "Tinotenda ngeSabata, musi waMwari"
+      ]
+    }
+  ],
+  "revision": 1
+}

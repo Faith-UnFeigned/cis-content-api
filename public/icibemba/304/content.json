@@ -1,0 +1,60 @@
+{
+  "index": "304",
+  "number": 304,
+  "title": "Lintu Wasakamikwa",
+  "title_english": "Count Your Blessings",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lintu wasakamikwa na macusho,",
+        "Lintu wanashiwa mulwendo lobe,",
+        "Penda mapalo yobe limo limo,",
+        "Fikakupapishe fyacite Mfumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Penda mapalo limo limo Yantu Lesa akucitila;",
+        "Penda mapalo limo limo Umone ci kakucitile Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bushe wanashiwa we ne cisendo?",
+        "Bushe naufininwa no lupanda,",
+        "Penda mapalo yobe limo limo,",
+        "Elyo ukembo mwaye nshiku shonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Penda mapalo limo limo Yantu Lesa akucitila;",
+        "Penda mapalo limo limo Umone ci kakucitile Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lint'wa mona 'bukankala bwa bambi,",
+        "Tontonkanye fyuma fyobe ku mulu,",
+        "Na mapalo yobe ya shinga shitwa,",
+        "Namalipilo yobe yaku mulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Penda mapalo limo limo Yantu Lesa akucitila;",
+        "Penda mapalo limo limo Umone ci kakucitile Lesa."
+      ]
+    }
+  ],
+  "revision": 1
+}

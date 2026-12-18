@@ -1,0 +1,47 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Nshim'Isabato Yera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nshim'Isabato yera,",
+        "Imana yaduhaye.",
+        "Ngo tujye turuhuka,",
+        "Tuwunezererwemo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "N'umuns'ubamw'ituza,",
+        "Uhoramw'ibyishimo.",
+        "Biduhuz'agahinda,",
+        "Kugeza ku mperuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "N'umuns'uduhimbara,",
+        "Tukawizihirwamo,",
+        "Twongerwamw'imbaraga,",
+        "Tukuzuzw'umugisha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kaze Sabato nziza,",
+        "Munsi w'ikiruhuko,",
+        "Duhabwamw'umugisha,",
+        "Tukamererwa neza."
+      ]
+    }
+  ]
+}

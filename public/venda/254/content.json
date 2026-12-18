@@ -1,0 +1,35 @@
+{
+  "index": "254",
+  "number": 254,
+  "title": "Rendani Dzina la Yehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rendani Yehova, vhudza vhathu vhothe vha mu rende,",
+        "Na vha re tadulu vha rende lufuno,",
+        "Na tshilidzi tshihulu na Maanda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lidza phalaphala hu pfale mubvumo mashangoni,",
+        "disani na mbila ni mu rende ngadzo,",
+        "Vhothe nga dakalo, nga vha imbe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni rende nga ngosha ni rende nga mbila dzi difhaho,",
+        "U ri fha vhutshilo, vhothe vha tshilaho,",
+        "Kha vha rende dzina la Yehova."
+      ]
+    }
+  ],
+  "revision": 1
+}

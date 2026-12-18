@@ -1,0 +1,84 @@
+{
+  "index": "599",
+  "number": 599,
+  "title": "En este bello día",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "En este bello día",
+        "de gozo, amor y luz,",
+        "cantamos alabanzas",
+        "a nuestro Rey, Jesús."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantad, cantad,",
+        "a Cristo dad loor;",
+        "cantad, cantad",
+        "la gloria del Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesús amó a los niños",
+        "estando aún aquí,",
+        "y ahora en los cielos",
+        "los ama siempre así."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantad, cantad,",
+        "a Cristo dad loor;",
+        "cantad, cantad",
+        "la gloria del Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "La historia de su vida",
+        "nos gusta escuchar;",
+        "su amor y mansedumbre",
+        "queremos imitar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantad, cantad,",
+        "a Cristo dad loor;",
+        "cantad, cantad",
+        "la gloria del Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "¡Oh! Salvador bendito,",
+        "rogamos hoy a ti",
+        "nos guardes del maligno",
+        "en nuestra senda aquí."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantad, cantad,",
+        "a Cristo dad loor;",
+        "cantad, cantad",
+        "la gloria del Señor."
+      ]
+    }
+  ],
+  "revision": 1
+}

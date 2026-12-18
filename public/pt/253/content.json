@@ -1,0 +1,62 @@
+{
+  "index": "253",
+  "number": 253,
+  "title": "Minha Esperança",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Em nada ponho minha fé",
+        "Senão na graça de Jesus,",
+        "No sacrifício remidor,",
+        "No sangue do bom Redentor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A minha fé e o meu amor",
+        "Estão firmados no Senhor;",
+        "Estão firmados no Senhor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Se não Lhe posso a face ver,",
+        "Eu mesmo assim não vou temer;",
+        "Em cada transe a suportar,",
+        "Vou sempre nEle confiar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A minha fé e o meu amor",
+        "Estão firmados no Senhor;",
+        "Estão firmados no Senhor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Seu amor é mui leal,",
+        "Abriga-me no temporal;",
+        "Ao vir cercar-me a tentação,",
+        "É Cristo minha salvação."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A minha fé e o meu amor",
+        "Estão firmados no Senhor;",
+        "Estão firmados no Senhor."
+      ]
+    }
+  ],
+  "revision": 1
+}

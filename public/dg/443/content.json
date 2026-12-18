@@ -1,0 +1,65 @@
+{
+  "index": "443",
+  "number": 443,
+  "title": "Comme un phare",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Comme un phare sur la plage",
+        "Perçant l'ombre de la nuit,",
+        "L'amour de Dieu, dans l'orage,",
+        "Cherche l'homme et le conduit."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ô Sauveur! Que ta lumière",
+        "Resplendisse sur les flots,",
+        "Et, vers le ciel, qu'elle éclaire",
+        "Et sauve les matelots."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nulle étoile n'étincelle",
+        "Pour guider le voyageur.",
+        "Qui gardera la nacelle",
+        "Des dangers et des frayeurs?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ô Sauveur! Que ta lumière",
+        "Resplendisse sur les flots,",
+        "Et, vers le ciel, qu'elle éclaire",
+        "Et sauve les matelots."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dans la nuit qui m'environne",
+        "De ton amour, ô Jésus!",
+        "Que par moi l'éclat rayonne",
+        "Aux yeux des marins perdus!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ô Sauveur! Que ta lumière",
+        "Resplendisse sur les flots,",
+        "Et, vers le ciel, qu'elle éclaire",
+        "Et sauve les matelots."
+      ]
+    }
+  ],
+  "revision": 1
+}

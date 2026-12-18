@@ -1,0 +1,50 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Fumu Zani",
+  "title_english": "Come, Thou Fount",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu zani mtitumbike,",
+        "mtima wane wimbenge,",
+        "Mtilawiske na uchizi,",
+        "kuti timchindikani,",
+        "Tilondezge imwe pera,",
+        "na mtima wakusangwa,",
+        "Ndipo chigomezgo chane,",
+        "chizure m'mtima wane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fumu ndimwe m'vwiri wane,",
+        "mwandifikiska pano,",
+        "Mwalusungu lwinu pera,",
+        "nkhafikeko kuchanya.",
+        "Apo ine nkhatayika,",
+        "Yesu wakandipenja,",
+        "Ndopa zake zikathika",
+        "kundiwombola ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fumu m'ndipe wezi winu,",
+        "ndawakwananga ine,",
+        "Chitemwa chinu nchikulu,",
+        "mundiguzile kwinu,",
+        "Nditolani ndize kwinu,",
+        "Fumu m'ngandilekanga,",
+        "Mtima wane muwunozge,",
+        "uwenge winu lero."
+      ]
+    }
+  ]
+}

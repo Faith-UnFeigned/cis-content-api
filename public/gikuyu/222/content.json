@@ -1,0 +1,65 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Ndingicaria Utoonga (NZK 170)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndingĩcaria ũtoonga, kana indo cia thĩ;",
+        "Nĩngwenda kũheeo indo cia igũrũ,",
+        "Nĩngenaga ndaigwa, atĩ rĩĩtwa rĩakwa,",
+        "Nĩrĩandĩkĩtwo wega, ibuku-inĩ rĩake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rĩĩtwa rĩakwa rĩĩ ho,",
+        "Mbuku-inĩ ya muoyo,",
+        "Handũ heega igũrũ,",
+        "Rĩĩtwa rĩakwa rĩĩ ho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Meehia makwa maingĩ, matingĩtarĩka,",
+        "ĩndĩ thakame yake nĩĩnjiganĩte,",
+        "Nĩnjĩrĩĩtwo nĩ Jesũ, atĩ ũũru wakwa,",
+        "Atheretie ngathera, ngathera o ta ira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rĩĩtwa rĩakwa rĩĩ ho,",
+        "Mbuku-inĩ ya muoyo,",
+        "Handũ heega igũrũ,",
+        "Rĩĩtwa rĩakwa rĩĩ ho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mũciĩ ũcio nĩ mwega, kũrĩ mĩciĩ ya thĩ,",
+        "Gwĩ gĩkeno kĩnene kĩa andũ ake,",
+        "Arĩa mahonoketio, nĩ Jesũ Kristo,",
+        "Rĩĩtwa rĩakwa e na rĩo, mbuku-inĩ ya muoyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rĩĩtwa rĩakwa rĩĩ ho,",
+        "Mbuku-inĩ ya muoyo,",
+        "Handũ heega igũrũ,",
+        "Rĩĩtwa rĩakwa rĩĩ ho."
+      ]
+    }
+  ],
+  "revision": 1
+}

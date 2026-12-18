@@ -1,0 +1,42 @@
+{
+  "index": "405",
+  "number": 405,
+  "title": "Sé quién es Jesús",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "No tengo duda, sé quién es Jesús;",
+        "ya no me engañará el tentador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Él es mi Salvador, mi Amigo fiel;",
+        "me guía siempre con su amor.",
+        "Él es mi Salvador, mi Amigo fiel,",
+        "me guía siempre con su amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Estoy markdowno, pues conmigo está",
+        "a toda hora y en cualquier lugar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Él es mi Salvador, mi Amigo fiel;",
+        "me guía siempre con su amor.",
+        "Él es mi Salvador, mi Amigo fiel,",
+        "me guía siempre con su amor."
+      ]
+    }
+  ],
+  "revision": 1
+}

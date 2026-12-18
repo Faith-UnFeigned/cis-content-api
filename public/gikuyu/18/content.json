@@ -1,0 +1,38 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Tutongorie O Ta Muriithi (NZK 18)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tũtongorie o ta Mũrĩithi, Jesũ tũmenyerere.",
+        "Tũtware nyeki-inĩ, nĩguo tũgũkenagie.",
+        "Jesũ witũ, Jesũ witũ, Nĩwe watũgũrire,",
+        "Jesũ witũ, Jesũ witũ, Nĩwe watũgũrire,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rĩu tuĩka mũrata witũ, Na ũtũtongoragie,",
+        "Tũgirie gũcoka kwĩhia, twora ũtũũcaragie,",
+        "Jesũ witũ, Jesũ witũ, Rĩu tũthikĩrĩrie,",
+        "Jesũ witũ, Jesũ witũ, Rĩu tũthikĩrĩrie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩugĩte tũũke kũrĩ we, O na tũrĩĩ ehia mũno,",
+        "Tha ciaku nĩigũtuohora nga, Tũtherie twamũkĩre.",
+        "Jesũ witũ, Jesũ witũ, Nĩtwagũcokerera,",
+        "Jesũ witũ, Jesũ witũ, Nĩtwagũcokerera."
+      ]
+    }
+  ],
+  "revision": 1
+}

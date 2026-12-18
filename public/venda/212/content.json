@@ -1,0 +1,76 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Mulalo U Takadzaho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zwi no do takadza mbilu,",
+        "(mbilu) Zwa dakalo misi yothe, (yothe)",
+        "Ndi dovha hafhu nda imba; mulalo wavhudi-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulalo u difhaho wa tadulu, (tadulu)",
+        "Mulalo u mangadzaho,",
+        "U bvaho kha Mudzimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mulalo kha tshifhambano,",
+        "Wo lifha na lufu wanga, (lwanga)",
+        "A huna munwe murango, Ndi lufuno lwawe-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulalo u difhaho wa tadulu, (tadulu)",
+        "Mulalo u mangadzaho,",
+        "U bvaho kha Mudzimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndo nanga Yesu Murena;",
+        "(nanga) Mbilu yo dala tshilidzi, (dala)",
+        "Kha Ene ndi wana shudu, Tshifhiwa tsha Mudzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulalo u difhaho wa tadulu, (tadulu)",
+        "Mulalo u mangadzaho,",
+        "U bvaho kha Mudzimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi di-sendeka kha Yesu,",
+        "(tsini) Ndi dzula ndi tsini hawe, (tsini)",
+        "Ndo vhoxwa-vho nga mulalo, Tshifhiwa tsha Mudzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulalo u difhaho wa tadulu, (tadulu)",
+        "Mulalo u mangadzaho,",
+        "U bvaho kha Mudzimu."
+      ]
+    }
+  ],
+  "revision": 1
+}

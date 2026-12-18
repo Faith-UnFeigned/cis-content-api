@@ -1,0 +1,66 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Bupe Bwa Kwa Lesa",
+  "title_english": "Hear The Pennies Dropping",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bupe bwa kwa Lesa",
+        "Tuleta nomba",
+        "Fyonse kuli Yesu",
+        "Apoka ifi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leta, leta, leta, leta,",
+        "Ubupe nomba:",
+        "Fyonse kuli Yesu",
+        "Apoka ifi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ubupe tuleta,",
+        "Panono nomba,",
+        "Lelo tulepela,",
+        "Pantu twam'temwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leta, leta, leta, leta,",
+        "Ubupe nomba:",
+        "Fyonse kuli Yesu",
+        "Apoka ifi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tupela kutemwa,",
+        "Mwe Mupusushi,",
+        "Yesu Mfumu yesu,",
+        "Pokeni uku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leta, leta, leta, leta,",
+        "Ubupe nomba:",
+        "Fyonse kuli Yesu",
+        "Apoka ifi."
+      ]
+    }
+  ],
+  "revision": 1
+}

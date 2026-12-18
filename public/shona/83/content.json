@@ -1,0 +1,65 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Ngarikudzwe Zita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngatiimbe pamwe tese,",
+        "Kudza zita’ro raTenzi,",
+        "Mbiri yaMambo’yo Mwari,",
+        "Kudza zita’ro raTenzi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwese kudzanyi zita raTenzi;,",
+        "Kudza zita’ro raTenzi,",
+        "Rine simba kuponesa,",
+        "Kudza zita’ro raTenzi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu zita remasimba,",
+        "Kune tsime yedi unza vakaneta,",
+        "Tinoshumaira, Jesu vatifira,",
+        "Pamchinjiko wake wakatiponesa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwese kudzanyi zita raTenzi;,",
+        "Kudza zita’ro raTenzi,",
+        "Rine simba kuponesa,",
+        "Kudza zita’ro raTenzi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngatibvume zvinyangadzo,",
+        "Kudza zita’ro raTenzi,",
+        "Tachenurwa ngeroparo,",
+        "Kudza zita’ro raTenzi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwese kudzanyi zita raTenzi;,",
+        "Kudza zita’ro raTenzi,",
+        "Rine simba kuponesa,",
+        "Kudza zita’ro raTenzi"
+      ]
+    }
+  ],
+  "revision": 1
+}

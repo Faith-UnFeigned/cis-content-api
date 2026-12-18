@@ -1,0 +1,69 @@
+{
+  "index": "259",
+  "number": 259,
+  "title": "Tidzakomana Kodi?",
+  "title_english": "Shall We Meet?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tidzakomana patsidya, Mafunde akadzatha?",
+        "Kowala kosalekeza, Kulibe cisoninso?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzakomanako? Tidzakomane patsidya?",
+        "Tikakomane patsidya, Mabvuto akadzatha?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tikakomana padoko, Akadzatha mabvuto?",
+        "Tidzaiponya nangula Pagombe lokomalo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzakomanako? Tidzakomane patsidya?",
+        "Tikakomane patsidya, Mabvuto akadzatha?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tikakomana m’mudzimo; Nyumba zonyezimira,",
+        "Makomanso nga yasipi, omangidwa ndi Mbuye?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzakomanako? Tidzakomane patsidya?",
+        "Tikakomane patsidya, Mabvuto akadzatha?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tikakomana ndi Yesu Potenga anthu ace;",
+        "Ubwino tidzaudziwa Ntakhala mu mpando’ce."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzakomanako? Tidzakomane patsidya?",
+        "Tikakomane patsidya, Mabvuto akadzatha?"
+      ]
+    }
+  ],
+  "revision": 1
+}

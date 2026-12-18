@@ -1,0 +1,48 @@
+{
+  "index": "288",
+  "number": 288,
+  "title": "Ni Lumbeka Sifapano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni lumbeka sifapano;",
+        "Sa ka nako ni nako,",
+        "Liseli la likande le,",
+        "Likopanela ten'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ni tahelwa ki bumai;",
+        "Kapa ku tokwa sepo,",
+        "Sifapano sa ni tiisa,",
+        "Si tezi kozo, tabo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lizazi ha li bonisa;",
+        "Kanya mwa nzila ya ka,",
+        "Ku benya kwa sifapano,",
+        "Ku ekeza liseli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lifu mbuyoti, butuku;",
+        "Li liba sifapano;",
+        "Ku na ni kozo ye tuna,",
+        "Ni tabo ya kamita."
+      ]
+    }
+  ],
+  "revision": 1
+}

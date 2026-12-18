@@ -1,0 +1,53 @@
+{
+  "index": "317",
+  "number": 317,
+  "title": "Pizo Ya Buiswalo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si nwi bucwala, balukuluhi, utwa kupo ya naha,",
+        "Naha ya henu i bata tuso, mu te balukuluhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shenja sila mwa naha, shenja puso ya sona;",
+        "Shenja sila mwa naha, shenja puso ya sona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu zwe mwa minzi musiye mandu, mu puluse matahwa,",
+        "Manduna a be a sepahala, lindume ze sa sabi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shenja sila mwa naha, shenja puso ya sona;",
+        "Shenja sila mwa naha, shenja puso ya sona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ehe! Ki fa lu yemi, lu kopani hamoho,",
+        "Mi mwa buiswalo lu sa fokoli! Lu itamile cwalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shenja sila mwa naha, shenja puso ya sona;",
+        "Shenja sila mwa naha, shenja puso ya sona."
+      ]
+    }
+  ],
+  "revision": 1
+}

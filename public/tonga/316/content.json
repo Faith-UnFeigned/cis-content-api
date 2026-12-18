@@ -1,0 +1,53 @@
+{
+  "index": "316",
+  "number": 316,
+  "title": "Lityani Ibbaibbele?",
+  "title_english": "What Says The Bible?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lityani Bbaibbela libotu, Mbwendiya kubuzya ime,",
+        "Kwisya kwabantu kula tusowa, Ibbuku lyakwe lityani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Banji ta baliteeleli, Lityani hena libalisye,",
+        "Lomya milawo ili kkumi, Langa kuboola kwa Jesu,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbasyonto ba iya milawo, mbasyonto iba ibamba,",
+        "Pesi bamwi basola kwibamba, Akusandula iwane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Banji ta baliteeleli, Lityani hena libalisye,",
+        "Lomya milawo ili kkumi, Langa kuboola kwa Jesu,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mula kutyani Jesu abola, Inywe no mu isandula,",
+        "Mula kuingula twailomya, Jesu wati tamwizyi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Banji ta baliteeleli, Lityani hena libalisye,",
+        "Lomya milawo ili kkumi, Langa kuboola kwa Jesu,"
+      ]
+    }
+  ]
+}

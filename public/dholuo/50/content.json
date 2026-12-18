@@ -1,0 +1,84 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Kristo Obedo Misango Mar Golo Richo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kristo noluoko richona,",
+        "En Jawar miwuoro ngang`!",
+        "Ochulo nengo nikech wan,",
+        "En Jawar miwuoro ngang`!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En Jawar miwuoro ngang`!",
+        "En Yesu, En Yesu,",
+        "En Jawar miwuoro ngang`!",
+        "En Yesu Ruodha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Apake kuom remo maler,",
+        "En Jawar miwuoro ngang`!",
+        "Moriwo chunya gi Nyasaye,",
+        "En Jawar miwuoro ngang`."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En Jawar miwuoro ngang`!",
+        "En Yesu, En Yesu,",
+        "En Jawar miwuoro ngang`!",
+        "En Yesu Ruodha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ogolo richo e chunya,",
+        "En Jawar miwuoro ngang`!",
+        "Koro obedo Ruoth maduong`,",
+        "En Jawar miwuro ngang`."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En Jawar miwuoro ngang`!",
+        "En Yesu, En Yesu,",
+        "En Jawar miwuoro ngang`!",
+        "En Yesu Ruodha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Owuotho koda yo duto,",
+        "En Jawar miwuoro ngang`!",
+        "Omiya teko mar ritruok,",
+        "En Jawar miwuoro ngang`!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En Jawar miwuoro ngang`!",
+        "En Yesu, En Yesu,",
+        "En Jawar miwuoro ngang`!",
+        "En Yesu Ruodha."
+      ]
+    }
+  ],
+  "revision": 2
+}

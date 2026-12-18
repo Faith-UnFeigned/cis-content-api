@@ -1,0 +1,54 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Kufutuka Mu Cingano",
+  "title_english": "Life In A Look",
+  "hymnal_references": "CS 65",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kufutuka Mucingano caakwe, Jesu wamba langa ndime;",
+        "Lubono lwa munyika ndubi, Mucingano ndabona lu bono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufutuka kolanga &#201; Kolanga&#201;Kalivari",
+        "Tupegwa&#201;Kufutuka&#201;.Kolanga&#201;Kalivari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nenda kalanga ku Mufutuli, Wandisekela Kabotu;",
+        "Nenda sunkwa mwami wa luwo, Ndalanga cingano ndabe nguzu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufutuka kolanga &#201; Kolanga&#201;Kalivari",
+        "Tupegwa&#201;Kufutuka&#201;.Kolanga&#201;Kalivari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lyonse ndila kulanga cingano, Ndila syoma ijwi lyakwe;",
+        "Takwe nga ulategwa mubi, Usyoma nguzu zya Jesu Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufutuka kolanga &#201; Kolanga&#201;Kalivari",
+        "Tupegwa&#201;Kufutuka&#201;.Kolanga&#201;Kalivari"
+      ]
+    }
+  ]
+}

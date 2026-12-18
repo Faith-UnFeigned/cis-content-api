@@ -1,0 +1,38 @@
+{
+  "index": "116",
+  "number": 116,
+  "title": "Muthenya Wa Gikeno (NZK 82)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muthenya wa gĩkeno, Muthenya Mutheru,",
+        "Ithuĩ nĩtukenaga; tugĩuka kuhooya;",
+        "Um ‘uthĩ andu a Ngai, anyinyi na anene;",
+        "Nĩmamukuhĩrĩirie nĩguo maraathimwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umuthĩ, nĩ Thabatu, muthenya urĩa mwega;",
+        "Uhaana ta muguunda, u yuire iraathimo.",
+        "Na rĩrĩa tungĩnyota, no tukanyua maaĩ,",
+        "Ma karuuĩ gatheru kahehete wega."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Namo meciiria maitu, marorage iguru,",
+        "Nĩtutige meciiria, marĩa ma guuku thĩ,",
+        "Rĩu nĩtwĩgagure, irio cia matu-inĩ,",
+        "Na tugĩkenagĩra maundu ma Ngai."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Loko Ku Ta Fika Nkarhi",
+  "title_english": "When He Cometh",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Loko Ku Ta Fika Nkarhi, U Ta Teka Vakwe,",
+        "Xuma Xakwe Lexikulu, Varhandzwa Vakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tani Hi Tinyeleti, Ku Vangama Tiharhi;",
+        "Va Kwetsima Swonghasi, Na To Tiharhi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wa Va Hlengeleta Swin’we, Malandza Ya Yena,",
+        "Va Ta Hatima Swinene, Varhandzwa Vakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tani Hi Tinyeleti, Ku Vangama Tiharhi;",
+        "Va Kwetsima Swonghasi, Na To Tiharhi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na Swihlangi Leswintsongo, Swi Rhandza Yesu,",
+        "I Rifuwo Ra Xikwembu, Varhandzwa Vakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tani Hi Tinyeleti, Ku Vangama Tiharhi;",
+        "Va Kwetsima Swonghasi, Na To Tiharhi."
+      ]
+    }
+  ]
+}

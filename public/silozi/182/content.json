@@ -1,0 +1,59 @@
+{
+  "index": "182",
+  "number": 182,
+  "title": "Mazazi Ha A Fita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku na ni ba ba ka tuswa, mazazi ha a fita;",
+        "Ku na ni ba ba timela, mazazi ha a fita;",
+        "Lu ka tabisa mutu ha lu nze lu zamaya,",
+        "Ka be lu eza bunde, mazazi ha a fita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "H'a fita, h'a fita, h'a fita, h'a fita,",
+        "Ka be lu eza bunde, mazazi ha a fita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U sike wa n'o nyefula, mazazi ha a fita;",
+        "Pata ya hao i wabelwe, mazazi ha a fita;",
+        "Mwa lifasi lwa nyanda ni ku lila hahulu,",
+        "Tusa wa henu ya wa, mazazi ha a fita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "H'a fita, h'a fita, h'a fita, h'a fita,",
+        "Ka be lu eza bunde, mazazi ha a fita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lilato le li lu tama, mazazi ha a fita;",
+        "Lu li siya kwa mulaho, mazazi ha a fita;",
+        "Kono 'peu za bunde,ze lucala za mela,",
+        "Li ka yo lu tabisa, mazazi ha a fita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "H'a fita, h'a fita, h'a fita, h'a fita,",
+        "Ka be lu eza bunde, mazazi ha a fita."
+      ]
+    }
+  ],
+  "revision": 1
+}

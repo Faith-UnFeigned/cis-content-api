@@ -1,0 +1,38 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Enkoro Yane Renda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Nkoro yane renda;",
+        "Babis' emeganda,",
+        "B'ebibe babetereria;",
+        "Gokorusia Igoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Renda rwana saba;",
+        "Timotig'esegi,",
+        "Rwan'as'oboyia botambe;",
+        "Saba ogokonywa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Segi teraera;",
+        "Totig' amatimo",
+        "'Segi eye tekoera;",
+        "Goik'onyore egutwa."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,69 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Dzula Wo Takala Mbilu Yanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzula wo takala mbilu yanga,",
+        "U si gungule.",
+        "Ngauri Khotsi U di ri vhavhalela nga misi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzula wo takala tshothe, Ro tangiwa nga tshedza",
+        "Tshavhudi ndilani ya Murena, Kha ri takale tshothe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ri kungwa nga tshanda tshaWe, tshivhi a tshi ri koni.",
+        "O lindela u ri thusa, Ri songo litsha thuso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzula wo takala tshothe, Ro tangiwa nga tshedza",
+        "Tshavhudi ndilani ya Murena, Kha ri takale tshothe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ra litsha u shuma ri pfa zwi tshi ri tungufhadza,",
+        "Ra mbo di swifhalelwa-vho, dakalo la mbo fhela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzula wo takala tshothe, Ro tangiwa nga tshedza",
+        "Tshavhudi ndilani ya Murena, Kha ri takale tshothe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kheli dakalo vhukuma! Ndila yo tshena tshothe,",
+        "Kha ri fune ndayo, ri vhenge vhuvhi, funa vhudi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzula wo takala tshothe, Ro tangiwa nga tshedza",
+        "Tshavhudi ndilani ya Murena, Kha ri takale tshothe"
+      ]
+    }
+  ],
+  "revision": 1
+}

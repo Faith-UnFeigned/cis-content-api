@@ -1,0 +1,60 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Dzina Lopambana Mmwamba",
+  "title_english": "Holiest Name",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzina lopambana m’mwamba, Ndi pa dziko lonselo,",
+        "Lomwe ’Tate anamutcha Mwana wake mmodziyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina loyeratu (loyera), Dzina lofatsanso (lofatsa),",
+        "Lomwe nalinena angelowo.",
+        "Pa usiku uja (dzinalo), Dzina lokomatu (dzinalo),",
+        "Ndilo la Ambuye Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dzinalo lipatsa dalo, Ndi chimwemwe mtimanga,",
+        "Ndidzauza anthu ena Za chokoma chakecho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina loyeratu (loyera), Dzina lofatsanso (lofatsa),",
+        "Lomwe nalinena angelowo.",
+        "Pa usiku uja (dzinalo), Dzina lokomatu (dzinalo),",
+        "Ndilo la Ambuye Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moyo wanga udzayimba Za chikondi chakecho;",
+        "Ndidzatamandabe dzina, Lopambana onsewo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina loyeratu (loyera), Dzina lofatsanso (lofatsa),",
+        "Lomwe nalinena angelowo.",
+        "Pa usiku uja (dzinalo), Dzina lokomatu (dzinalo),",
+        "Ndilo la Ambuye Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

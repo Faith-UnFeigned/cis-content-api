@@ -1,0 +1,77 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Mwincila Ine Katula",
+  "title_english": "Pass Me Not",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwinchila ine Katula,",
+        "Mumfwe kuli 'ne;",
+        "Apo mulemona bambi,",
+        "Mwinchila ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu, mumfwe kuli 'ne;",
+        "Apo mulemona bambi, Mwinchila ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku ci puna ca kwa Lesa,",
+        "Ndefwayo kwafwa;",
+        "Ndefukama mu bulanda,",
+        "Mungafwe ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu, mumfwe kuli 'ne;",
+        "Apo mulemona bambi, Mwinchila ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu kutemwa kwakwa Yesu,",
+        "Ndesumina 'ne;",
+        "Mutima wandi 'kalipa,",
+        "Muntule ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu, mumfwe kuli 'ne;",
+        "Apo mulemona bambi, Mwinchila ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mu ntulo ya nsansamusho,",
+        "No mweo wandi;",
+        "N'ani umbi pano calo,",
+        "N’ani ku mulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, Yesu, mumfwe kuli 'ne;",
+        "Apo mulemona bambi, Mwinchila ine."
+      ]
+    }
+  ],
+  "revision": 1
+}

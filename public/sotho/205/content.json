@@ -1,0 +1,38 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Ha Jesu A Seba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha Jesu A seba, tlo, moetsalibe,",
+        "Ha re u rapelela, tlo moetsalibe;",
+        "Ke nako ea ho mo rua tlo molibe",
+        "Ke nako ea ho mo tseba tlo molibe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U imeloa ke moroalo? Moetsalibe,",
+        "Jesu O tla u thusa, tlo? moetsalibe.",
+        "Ha ka ke a u thetsa, tlo molibe,",
+        "O tla lopolla joale tlo molibe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Utloa thapelo ea, Hae tlo",
+        "Fumana ’hlohonolo, tlo moetsalibe",
+        "Ha Jesu A u sebela, tlo molibe,",
+        "Ha re u rapelela, tlo moetsalibe"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "146",
+  "number": 146,
+  "title": "Ni en la tierra",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni en la tierra ni en el cielo",
+        "nombre hay como el de Jesús;",
+        "sobre todo siempre reina,",
+        "él es solo eterna luz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Es Jesús mi gran sustento,",
+        "Pan divino y celestial;",
+        "de mis dichas y mi gozo,",
+        "es el rico manantial."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Infinita es su ternura.",
+        "¿Quién la puede agotar?",
+        "Con los ángeles, hoy quiero",
+        "su grandeza pregonar."
+      ]
+    }
+  ],
+  "revision": 1
+}

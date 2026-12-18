@@ -1,0 +1,69 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Nipe Biblia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nipe Biblia nyota ya furaha,wapate nuru wasafirio,",
+        "Hakuna la kuzuia amani, kwani Yesu alituokoa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nipe Biblia neno takatifu, nuru yake itaniongoza,",
+        "Sheria na ahadi na upendo, hata mwisho vitaendelea."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nipe Biblia nihuzunikapo, ikinijaza moyoni dhambi,",
+        "Nipe neno zuri la Bwana Yesu, nimwone Yesu",
+        "Mwokozi wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nipe Biblia neno takatifu, nuru yake itaniongoza,",
+        "Sheria na ahadi na upendo, hata mwisho vitaendelea."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nipe biblia nipate kuona, hatari zilizo duniani,",
+        "Nuru ya neno lake Bwana Yesu, itaangaza njia ya kweli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nipe Biblia neno takatifu, nuru yake itaniongoza,",
+        "Sheria na ahadi na upendo, hata mwisho vitaendelea."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nipe Biblia taa ya maisha, mfariji tunapofiliwa,",
+        "Unionyeshe taa ya mbinguni, nione utukufu wa Bwana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nipe Biblia neno takatifu, nuru yake itaniongoza,",
+        "Sheria na ahadi na upendo, hata mwisho vitaendelea."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Bushe Twaya Ku Mulonga",
+  "title_english": "Shall We Gather?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushe twaya ku mulonga, Kulya fyonse fisuma;",
+        "Amenshi ayenda pe pe Yafuma kwa Yehofa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eya twaya ku mulonga. Menshi yawama yawama-kulya;",
+        "Tulongana pa-mo nabo abatemwa-Yehofa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa mupuma wa mulonga Tukaya no kupepa;",
+        "Tukaya tasha Katula Nshiku shonse pe na pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eya twaya ku mulonga. Menshi yawama yawama-kulya;",
+        "Tulongana pa-mo nabo abatemwa-Yehofa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lintu tukafika uko, Ifipe tukaposa; Yesu Mfumu ali uko Akatufwika bwino"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eya twaya ku mulonga. Menshi yawama yawama-kulya;",
+        "Tulongana pa-mo nabo abatemwa-Yehofa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nomba tulepalamina, Bwangu ulwendo lwapwa;",
+        "Elyo imitima yesu Ikasekelela pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eya twaya ku mulonga. Menshi yawama yawama-kulya;",
+        "Tulongana pa-mo nabo abatemwa-Yehofa"
+      ]
+    }
+  ],
+  "revision": 1
+}

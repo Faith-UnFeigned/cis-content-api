@@ -1,0 +1,38 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "Lusuku Lokuphumla Nokugcoba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Au! Suku lokuphumla kwa nolwemvuyiso,",
+        "Olususa intsizi kwa naz’ inkathazo;",
+        "Baya dumisa ngalo abasezulwini,",
+        "Baya tsholoza bathi, \"Ngcwele, Ngcwele Nkosi.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I-Sabatha eyona inqabe kakuhle,",
+        "Iyintsim’ ebaleka amanzi amahle;",
+        "Injengomthomb’ othandwa ngaba nxaniweyo,",
+        "Intaba zibonisa izwe elizayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usuku olumnandi luhle ebantwini,",
+        "Usuku lokucinga ngezasezulwini,",
+        "Sizuz’ ufef’ olutsha ngawo wona lo mhla;",
+        "Siyakuphumla njalo xa sesiphezulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

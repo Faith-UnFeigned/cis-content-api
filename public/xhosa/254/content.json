@@ -1,0 +1,35 @@
+{
+  "index": "254",
+  "number": 254,
+  "title": "Dumisa U-Yehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dumis’ uYehova, Nawo wonk’ umhlaba,",
+        "Makabongwe, Bong’ inceba yaKhe, Nothand’ olukhulu;",
+        "Makabongwe kuba unamandla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vuthel’ ixilongo, Khwaza indumiso",
+        "Zoloyiso. Thabatha uhadi, udlale ingoma,",
+        "’Ngoma yokubong’ iGama laKhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngexa udumisa Vuma ngentlokoma,",
+        "Kube mnandi. Wokupha uMoya, Akusikelele.",
+        "Makabongwe kuba uyiNkosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

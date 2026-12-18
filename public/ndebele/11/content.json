@@ -1,0 +1,83 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ngi Zokulandela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngokulandela, Msindisi, Kuzo zonk’ izinsizi;",
+        "Laph’ u khona ngolandela, Yebo ngi zolandela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngokulandela, Msindisi, Wen’ owacith’ igazi",
+        "Noma bonke bekudela, Ngomsa ngi zolandela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Noma indlel’ i nameva, Njengolwandle lugubha",
+        "Wayihamba leyondlela, Ngako ngi zolandela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngokulandela, Msindisi, Wen’ owacith’ igazi",
+        "Noma bonke bekudela, Ngomsa ngi zolandela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nakuzo izinhlupheko, Noma ngi lingwa ngazo",
+        "‘Nkosi walingwa impela,  Ngako ngi zolandela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngokulandela, Msindisi, Wen’ owacith’ igazi",
+        "Noma bonke bekudela, Ngomsa ngi zolandela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U ngi hol’ ezinhlungwini, Nakhon’ ebupofwini",
+        "Wahlushwa waze wadelwa, Noko ngokulandela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngokulandela, Msindisi, Wen’ owacith’ igazi",
+        "Noma bonke bekudela, Ngomsa ngi zolandela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nom’ iJordan’ ebilayo, I ngeyesabekayo;",
+        "Loku wena wayiwela, Nami ngokulandela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngokulandela, Msindisi, Wen’ owacith’ igazi",
+        "Noma bonke bekudela, Ngomsa ngi zolandela"
+      ]
+    }
+  ],
+  "revision": 1
+}

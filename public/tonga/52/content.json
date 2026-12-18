@@ -1,0 +1,39 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Tinti Lya Zileleko",
+  "title_english": "Come, Thiu Fount",
+  "hymnal_references": "CS 398 AH 197 CH 291 SDAH 334",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mubole a zileleko Moyo wangu uimbe;",
+        "Luse lwako luta nsiyi Anditambule luse",
+        "Kondi yisya kuzumina A kuti ndi kuzyibe",
+        "Elyo kulangila kwangu kwazuzya moyo onse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mugwasyi ndiwe wandeta A kundigwasya lyoonse",
+        "Muluse lwenu nkasike kumunzi wa kujulu",
+        "Jesu wandiyandaula nda kali sowekede",
+        "Wakatila ibulowa naka ndiangulula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu ndipe luse lwako Nkaambo ime ndabula",
+        "Undi kwele iwe, kwako a luyando lupati,",
+        "Kuzimina nsikuyandi A ku kusiya iwe",
+        "Tola moyo wangu mubi, ukabe wako lyoonse."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "Entendez-vous...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Entendez-vous la dernière trompette",
+        "Qui retentit là-haut dans le saint lieu?",
+        "Alléluia! Le ciel entier s’apprête",
+        "À faire escorte au puissant Fils de Dieu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh! Gloire, gloire à l’Éternel,",
+        "Gloire au Sauveur qui vient du ciel!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Il vient, il vient, bientôt il va paraître,",
+        "Le Roi divin, vêtu de majesté.",
+        "Les rachetés pourront le reconnaître",
+        "Et rendre hommage à sa grande bonté."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh! Gloire, gloire à l’Éternel,",
+        "Gloire au Sauveur qui vient du ciel!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Du jour sans fin, viens saluer l’aurore,",
+        "Sois dans la joie, ô peuple racheté,",
+        "Le Roi des rois de sa gloire t’honore,",
+        "Il t’introduit dans la sainte cité."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh! Gloire, gloire à l’Éternel,",
+        "Gloire au Sauveur qui vient du ciel!"
+      ]
+    }
+  ],
+  "revision": 1
+}

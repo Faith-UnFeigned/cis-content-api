@@ -1,0 +1,51 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Lentšu La Jeso",
+  "title_english": "The Voice Of Jesus",
+  "hymnal_references": "CH 226 AH 171",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke kwa ntšu la Jeso",
+        "Le re Tia go nna ikhutše",
+        "Ithekge ge o lapile",
+        "Mo sefegeng sa ka,*",
+        "Ka tla go M'phološi",
+        "Ke lapile ka kudu",
+        "Ka hwetša khutšo",
+        "Yena a nthakgatša"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke kwa Jeso a re",
+        "Ke go nea fela",
+        "Wena o nyorilwego",
+        "Meets šea enwa o phele'",
+        "Ka tla go jeso ka",
+        "Nwa meetse 'a phedišago",
+        "Ka omologa ka mpšhafala",
+        "Bjale ke phedile"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke kwa Jeso a re",
+        "Ke seetša sa 'fase",
+        "Leba go nna o tihabelwe",
+        "Tšatši la phadimo*",
+        "Ka leba Jeso, mme",
+        "Yena ke letšatši la ka",
+        "Ke tlo sepela 'seding le",
+        "Ke be ke fetše leeto"
+      ]
+    }
+  ]
+}

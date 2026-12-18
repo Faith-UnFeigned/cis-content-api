@@ -1,0 +1,50 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "Ya Khenseka Nyimpfana",
+  "title_english": "Worthy, Worthy, Is The Lamb",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ya Khenseka Nyimpfana, Khanimambo Ha Tsaka; Khanimambo Ha Tsaka,",
+        "Muferi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Kwetsima Yesu, Dzunisani Yena; Mi Ku: ‘Aleluya’ Nyimpfana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tisa Mfumo Wa Wena, Wu Herisa Vudyoho;",
+        "Hi Ta Kuma Ku Wisa, Nyimpfana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Kwetsima Yesu, Dzunisani Yena; Mi Ku: ‘Aleluya’ Nyimpfana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tshamani Mi Tsundzuka, Mi Tirha Hi Rirhandzu;",
+        "Ku Fika Hi N’wi Vona, Siyoni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Kwetsima Yesu, Dzunisani Yena; Mi Ku: ‘Aleluya’ Nyimpfana."
+      ]
+    }
+  ]
+}

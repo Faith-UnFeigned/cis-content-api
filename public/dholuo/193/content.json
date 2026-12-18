@@ -1,0 +1,59 @@
+{
+  "index": "193",
+  "number": 193,
+  "title": "Winj Weche Ma Yesu Nowacho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Winj weche ma Yesu nowacho,",
+        "Weche madier, mag ngima winjiuru ji duto, mondo upargi;",
+        "\"Gin johawi momako chikna.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gin johawi momako chik duto, gin johawi;",
+        "Gin johawi momako chik duto;",
+        "Hawi, hawi, gin johawi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Winjo nono onge gi konyruok;",
+        "Mit singruokne bedo kayiem; winjogi, luorogi, ok onyal konywa;",
+        "Gin johawi momako chikne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gin johawi momako chik duto, gin johawi;",
+        "Gin johawi momako chik duto;",
+        "Hawi, hawi, gin johawi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jogo ma nodonji e dala, jo maler, maonge richo,",
+        "Jo mowar, mopwodhi, e remb Nyarombo,",
+        "Ginichopi e yath mar ngima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gin johawi momako chik duto, gin johawi;",
+        "Gin johawi momako chik duto;",
+        "Hawi, hawi, gin johawi."
+      ]
+    }
+  ],
+  "revision": 2
+}

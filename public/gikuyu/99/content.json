@@ -1,0 +1,58 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Wiigue Uhooe (NZK 71)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wĩigue ũhoe, Rĩrĩa wĩ na ihinda, Ihinda ti inene, ũkĩra wĩhũge,",
+        "Mwĩri ndũrĩ hinya, Thũ iitũ nĩ njamba",
+        "Mũhikania nĩegũka, Rĩu e hakuhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wĩhũge ũhoe, Wĩhũge, ũhoe,",
+        "Wĩigue ũhoe mũthenya na ũtukũ",
+        "Ndũkae gũcũnga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nina toro waku, Nina mathangania,",
+        "Nĩwĩrĩirũo kiheo, Gĩkeno matu-inĩ,",
+        "Jesũ nĩeiguire, Agĩkũhoera, Athithinire thakame no ũndũ waku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wĩhũge ũhoe, Wĩhũge, ũhoe,",
+        "Wĩigue ũhoe mũthenya na ũtukũ",
+        "Ndũkae gũcũnga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "ĩtĩkĩra Jesũ, Nowe hinya waku, Wĩyohe mathaita, Thũ ndĩrĩ kũraya",
+        "Rĩu hena hingo, Tiga gũte ihinda, Ndũkagonderere, ũkĩra wĩhũũge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wĩhũge ũhoe, Wĩhũge, ũhoe,",
+        "Wĩigue ũhoe mũthenya na ũtukũ",
+        "Ndũkae gũcũnga."
+      ]
+    }
+  ],
+  "revision": 1
+}

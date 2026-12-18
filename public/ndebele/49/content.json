@@ -1,0 +1,56 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Yinye Inkumbul’ Emnandi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inkumbul’ emnandi, I yabuya kimi;",
+        "Ngi sondel’ ekhaya lami, Ku nokoqala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi sondel’ ekhaya lami;",
+        "Ngi sondel’ ekhaya namhla",
+        "Ku nokokuqala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eduze k’uBaba, Ezindlini zAkhe;",
+        "Ku seduze nesiHlalo, Sobukhosi bAkhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi sondel’ ekhaya lami;",
+        "Ngi sondel’ ekhaya namhla",
+        "Ku nokokuqala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku duze ngi hambe, Ngi lahle im’thwalo;",
+        "Ngi shiy’ inhlupheko lapha, Ng’amukel’ umqhele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi sondel’ ekhaya lami;",
+        "Ngi sondel’ ekhaya namhla",
+        "Ku nokokuqala."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Ndazvipira Zvese",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zvese, Jesu, ndazvipira,",
+        "KwaMuponesi wangu,",
+        "Ndosimbira nekumuda,",
+        "O, chengeta upenyu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvese ndikupa,",
+        "Zvese ndikupa,",
+        "Zvese kuna Muponesi,",
+        "Zvese ndikupa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zvese, Jesu, ndazvipira,",
+        "Tenzi pamberi penyu,",
+        "Ndarega pfuma dzepasi,",
+        "Mundigashire Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvese ndikupa,",
+        "Zvese ndikupa,",
+        "Zvese kuna Muponesi,",
+        "Zvese ndikupa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zvese, Jesu, ndazvipira,",
+        "Ndinofanana nemwi,",
+        "Ndizadzenyi Mweya wenyu,",
+        "Muri wangu M’ponesi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvese ndikupa,",
+        "Zvese ndikupa,",
+        "Zvese kuna Muponesi,",
+        "Zvese ndikupa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zvese, Jesu, ndazvipira,",
+        "Ndanzwa moto mutsvene,",
+        "O, rufaro rweupenyu.",
+        "Mbiri, Mbiri kunemwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvese ndikupa,",
+        "Zvese ndikupa,",
+        "Zvese kuna Muponesi,",
+        "Zvese ndikupa."
+      ]
+    }
+  ],
+  "revision": 1
+}

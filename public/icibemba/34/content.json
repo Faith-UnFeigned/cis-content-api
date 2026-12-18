@@ -1,0 +1,65 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Lintu Mweo Wandi Waenda Bwino",
+  "title_english": "When Peace Like A River",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lintu mweo wandi waenda bwino, Nangu malanda yafula;",
+        "Muli fyonse 'fi mwalinsambilisha ukuti, Cawama mutima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cawama .... Mutima .... Cawama mutima wandi pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nangu Ciwa alencusha kuno pe, Ubulayo bulengafwa,",
+        "Yesu aleshiba kunaka kwandi, Afwile kumpela amaka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cawama .... Mutima .... Cawama mutima wandi pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nasekela nomba kwishiba ici, Ububi nangu bwafula;",
+        "Asendele nomba tebwandi iyo, Lulumbi lulumbi ku Mfumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cawama .... Mutima .... Cawama mutima wandi pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwe Katula wandi mwendeshe kwisa Lintu tukamona fyonse,",
+        "Penga likalila apo akesa, Cawama mutima wandi pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cawama .... Mutima .... Cawama mutima wandi pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

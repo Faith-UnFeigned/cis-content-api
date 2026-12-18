@@ -1,0 +1,60 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Ntungululeni Mwe Mupusushi",
+  "title_english": "Lead Me, Saviour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ye-su nyensha niluba (niluba)",
+        "Nye-nsha bwino mu nshila (mu nshila)",
+        "Ndi bwino nga ulipo (ulipo)",
+        "Ku-temwa kobe mbepo (be mbepo)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nye-nshya, Nye-nshya, Ye ... su nyensha niluba;",
+        "Nye ... nshya bwino mu nshila, Munsunge nshita shonse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U-li cubo kuli ‘ne (kuli 'ne),",
+        "Ilyo kwaba macusho (macusho);",
+        "Ndi-bwino ngo li pepi (apepi),",
+        "Nce-tekela muli 'We (muli 'we)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nye-nshya, Nye-nshya, Ye ... su nyensha niluba;",
+        "Nye ... nshya bwino mu nshila, Munsunge nshita shonse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nsu-ngwe kufike mpela (impela),",
+        "'Lyo cipupu capita (capita);",
+        "Nsu-ke mfike kwi shilya (kwishilya),",
+        "Nkakumune filamba (filamba)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nye-nshya, Nye-nshya, Ye ... su nyensha niluba;",
+        "Nye ... nshya bwino mu nshila, Munsunge nshita shonse"
+      ]
+    }
+  ],
+  "revision": 1
+}

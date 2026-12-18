@@ -1,0 +1,44 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Wuonwa, Gonywa Gi Gweth Mari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wuonwa, gonywa gi gweth mari,",
+        "Pong` chunywa gi mor gi kuwe;",
+        "Miwa duto herruok mari,",
+        "kethowa bende iwe.",
+        "Miwa geno, miwa geno,",
+        "Ka wawuotho e pinyni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wachiwo pak gi mor bende,",
+        "Kuom weche mioronwa;",
+        "Ka wamako chikni chutho,",
+        "Wanabed e herani.",
+        "Konywa timo, konywa timo,",
+        "gi kinda nyaka ibi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka wawuotho e piny kae,",
+        "Ber wati ni In kende;",
+        "konywa ka walu e yori,",
+        "Kik wajogi, kik wawe.",
+        "Bedi kodwa, bedi kodwa,",
+        "Ka wawuok, bende kwake."
+      ]
+    }
+  ],
+  "revision": 2
+}

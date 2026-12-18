@@ -1,0 +1,44 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Kumiai Riitwa Ria Jesu (NZK 113)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kumiai Rĩĩtwa rĩa Jesũ! Mũinamĩrĩrei,",
+        "Inyuĩ mũrĩ igũrũ, kumiai mũmũnenehie,",
+        "Inyuĩ mũrĩ igũrũ kumiai, Mũmũnenehie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mũmũnenehiei inyuĩ, Mũrũagĩrĩra Ngai;",
+        "Mũmũnenehie Mwathi wanyu, Kumiai! Mũmũnenehie.",
+        "Nenehiai Mwathi wanyu, Kumiai! Mũmũnenehie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inyuĩ rũciaro rũiguĩre tha mũkumiei,",
+        "Mũhonoketio nĩ Jesu, kumiai, mũmũnenehie,",
+        "Inyuĩ rũciaro rũiguĩre tha mũkumiei mũmũnenehie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Inyuĩ eehia ririkanai mũtharaba,",
+        "Mũgoocei mũkenete, Kumiai, mũmũnenehie,",
+        "Mũgoocei mũkenete, Kumiai, mũmũnenehie."
+      ]
+    }
+  ],
+  "revision": 1
+}

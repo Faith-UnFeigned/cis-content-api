@@ -1,0 +1,65 @@
+{
+  "index": "228",
+  "number": 228,
+  "title": "Eu Ouço um Cantar Divinal",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eu ouço um cantar divinal,",
+        "Um coro sublime, ideal.",
+        "Ouvi-lo é prazer sem igual:",
+        "Ó paz! És dom de meu Deus!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Paz, paz, paz, paz,",
+        "Dom precioso dos Céus!",
+        "Excelsa e dulcíssima paz,",
+        "És dom do amor de meu Deus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Por Cristo nos veio esta paz;",
+        "É bênção que nos satisfaz;",
+        "Infinda alegria nos traz",
+        "O excelso dom de meu Deus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Paz, paz, paz, paz,",
+        "Dom precioso dos Céus!",
+        "Excelsa e dulcíssima paz,",
+        "És dom do amor de meu Deus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Um dia, no belo porvir,",
+        "Ao lar perenal vou subir,",
+        "E então hei de sempre fruir",
+        "A eterna paz de meu Deus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Paz, paz, paz, paz,",
+        "Dom precioso dos Céus!",
+        "Excelsa e dulcíssima paz,",
+        "És dom do amor de meu Deus."
+      ]
+    }
+  ],
+  "revision": 1
+}

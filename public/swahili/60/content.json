@@ -1,0 +1,59 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Pengine Siyo Mlimani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pengine siyo mlimani, utakaponiita,",
+        "Pengine siyo baharini, wala palipo vita,",
+        "Lakini unaponiita, na njia siijui,",
+        "Bwana nitajibu ni tayari, kwenda uniagizapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukiwa pamoja nami Bwana, mlimani baharini,",
+        "Niende utakaponiita; na fuata uendako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pengine leo kuna neno, neno tamu la pendo,",
+        "Ambalo Yesu anataka, ninene kwa upole,",
+        "Ukiwa pamoja nami Bwana, nitamtafuta leo,",
+        "Yule aliyepotea mbali, nitasema upendavyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukiwa pamoja nami Bwana, mlimani baharini,",
+        "Niende utakaponiita; na fuata uendako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pahali pako bila shaka, pa kuvuna shambani,",
+        "Kazi niwezayo kufanya, kwa Yesu Mkombozi,",
+        "Hivi nikikutegemea, kwa kuwa wanipenda,",
+        "Mapenzi yako nitayafanya, na niwe upendavyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukiwa pamoja nami Bwana, mlimani baharini,",
+        "Niende utakaponiita; na fuata uendako."
+      ]
+    }
+  ],
+  "revision": 1
+}

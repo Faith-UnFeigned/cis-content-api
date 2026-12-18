@@ -1,0 +1,54 @@
+{
+  "index": "026",
+  "number": 26,
+  "title": "Ji Duto Te Mondo Giwer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ji duto te mondo giwer",
+        "ka gipako Jawar,",
+        "Ka gipako Jawar;",
+        "Gipak duong` mar",
+        "Ruoth Nyasachwa",
+        "kod ng`uonone maduong`."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ruodha maduong` gi Nyasacha",
+        "konya mondo ahul;",
+        "Konya mondo ahul",
+        "Duong` mar Nying Ruoth",
+        "gi Jawarna",
+        "E kuonde duto te."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu en nying makelo mor,",
+        "Ogolo kuyowa;",
+        "Ogolo kuyowa",
+        "En wer mamit ni jaricho",
+        "En ngimana kod kuwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Oketho teko mar richo",
+        "Ogonyo jomotwe,",
+        "ogonyo jomotwe;",
+        "Rembe nyalo luoko richo",
+        "Rembeno nochwerna."
+      ]
+    }
+  ],
+  "revision": 2
+}

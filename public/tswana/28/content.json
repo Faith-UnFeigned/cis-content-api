@@ -1,0 +1,48 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "O Tsee Lobaka Go Itshepisiwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Tsee Lobaka Go Itshepisiwa,",
+        "Bua Le Morena Nna Fokung ja ’Gwe;",
+        "Tsala’a ba Modimo, Thusa bokoeng,",
+        "Se lebale gope masego a ’Gwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Tsee Lobaka Go Itshepisiwa,",
+        "Lefatshe lea duma, Bua le Jeso",
+        "Ka go leba Jeso, Tshwana le Ene;",
+        "Ditsala tsa gago Di Mmone g’wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Tsee Lobaka Go Itshepisiwa,",
+        "A go etelele Mo dilong tsotlhe;",
+        "Thamong bohutsaneng, Latela Jeso,",
+        "O lebile Ene, O Mo ikanye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O Tsee Lobaka Go Itshepisiwa,",
+        "O ingotle Moeeng, A go laole;",
+        "O isiwa metsweding ya lorato",
+        "O tla tshwanela tirelo godimo."
+      ]
+    }
+  ],
+  "revision": 1
+}

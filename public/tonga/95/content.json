@@ -1,0 +1,49 @@
+{
+  "index": "095",
+  "number": 95,
+  "title": "Leza Watubamba",
+  "title_english": "Safely Through Another Week",
+  "hymnal_references": "CS 388 AH 386 CH 462 SDAH 384",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Watubamba imvwiki alimwi yamana",
+        "Tuyandaule tonse zileleko zyeelede;",
+        "Buzuba ibutondwa motuya kulyokezya",
+        "Buzuba ibutondwa motuya kulyokezya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuyanda luse lwenu lututambule tonse",
+        "Siluse koboola tulekelele tonse",
+        "Kotwangulula Tata mumapenzi anyika",
+        "Kuti tuka lyokezye Andiwe kutamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twabola kukulumba, Tukumvwe ul&#213;aswebo",
+        "Tutondezye bulemu, Muno mu ng&#213;anda yako",
+        "Tuzumizye O Mwami, Tukomanisye lyonse",
+        "Tuzumizye O Mwami, Tukomanisye lyonse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A mulumbe mubotu ugusye zinyonyono",
+        "Micelo itamani iba &#212;luse lupati",
+        "Bantu bonse bakale MaSabata alyonse",
+        "Kukabe kutamani mubulelo kujulu."
+      ]
+    }
+  ]
+}

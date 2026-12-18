@@ -1,0 +1,64 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Kuhle Emoyeni Wam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xa uxolo lunje-ngomlamb’ omkhulu, Xa ndinosiz’ olukhulu;",
+        "Use undifundisile ukuthi, Kuhle ke, kuhle ke Moya wam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuhle ke. . . . Moya wam. . . . Kuhle ke, kuhle ke moya wam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xa u-Satana endikhathazayo, Ndiya kunqaba kaloku",
+        "Ngokuthi u-Yesu undincedile, Waphalaz’ igazi laKhe ngam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuhle ke. . . . Moya wam. . . . Kuhle ke, kuhle ke moya wam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ingcamang’ entle yileyo yokuba Zonke iziphosiso zam",
+        "Uzibethelele emnqamlezweni; Yibonge i-Nkosi moya wam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuhle ke. . . . Moya wam. . . . Kuhle ke, kuhle ke moya wam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkosi phangisisa usuku lwaKho, Amafu aza kusongwa;",
+        "Yehl’ i-Nkosi ixilongo lakhala, Njalo ke kuhle ke moya wam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuhle ke. . . . Moya wam. . . . Kuhle ke, kuhle ke moya wam."
+      ]
+    }
+  ],
+  "revision": 1
+}

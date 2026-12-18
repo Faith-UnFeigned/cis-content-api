@@ -1,0 +1,76 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Nako Ntle Ya Thapelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nako ’Ntle Ya Thapelo, Fa Re Ingotlile,",
+        "Re phuthegetse Jeso Mmoloki Tsala;",
+        "Fa re tla ka tumelo, Oa re sireletsa.",
+        "A kgomotso molaping; Go sego go nna teng,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nako’a thapelo, Nako’a thapelo,",
+        "A kgomotso molaping; Go sego go nna teng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nako Ntle Ya Thapelo Mmoloki O Gone,",
+        "Ka bonolo go utlwa bana ba Gagwe,",
+        "Fa A re re latlhele merwalo naong tsa Gwe,",
+        "Ke kgomotso molaping. Go sego go nna teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nako’a thapelo, Nako’a thapelo,",
+        "A kgomotso molaping; Go sego go nna teng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nako ’Ntle Ya Thapelo, Fa Ba Ba Raelwang,",
+        "Ba lere Mmoloking tlalelo tsa bone;",
+        "Ka kutlwelo-botlhoko, O di tlosa tsotlhe;",
+        "A kgomotso molaping. Go sego go nna teng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nako’a thapelo, Nako’a thapelo,",
+        "A kgomotso molaping; Go sego go nna teng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nako ’Ntle Ya Thapelo, Re Ya Mo Dumela,",
+        "Gore kannete re tla bona masego,",
+        "Go Mo ikanyeng, re tla gololwa go tsotlhe;",
+        "A kgomotso molaping. Go sego go nna teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nako’a thapelo, Nako’a thapelo,",
+        "A kgomotso molaping; Go sego go nna teng."
+      ]
+    }
+  ],
+  "revision": 1
+}

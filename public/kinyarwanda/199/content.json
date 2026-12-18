@@ -1,0 +1,64 @@
+{
+  "index": "199",
+  "number": 199,
+  "title": "Imana Ihimbarizw'Ibyo Yakoze",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iman'ihimbarizw 'ibyo yakoze;",
+        "Yakunz'ab'is'itang'Umwana wayo;",
+        "Niwe Yesu waducunguye twese,",
+        "Akaducir'icyanzu ngo dukire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dushime, dushime, Yes'Umwami wacu;",
+        "Dushime, dushime, Twese tumushime.",
+        "Niwe watwujuje n'Imana yacu;",
+        "Tumuhimbariz'iyo neza nyinshi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu yaducunguj'amaraso ye,",
+        "Maz'aduca kuri kamere yacu;",
+        "Ngo n'ubwo twaba twarashayishije,",
+        "Tube nk'abatigeze gucumura."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dushime, dushime, Yes'Umwami wacu;",
+        "Dushime, dushime, Twese tumushime.",
+        "Niwe watwujuje n'Imana yacu;",
+        "Tumuhimbariz'iyo neza nyinshi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ibyo yadukoreye ntibigerwa,",
+        "Twakiran'Umwana w'Imana ishimwe;",
+        "Ariko tuzarushaho kwishima,",
+        "Nitumurebesh'aya maso yacu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dushime, dushime, Yes'Umwami wacu;",
+        "Dushime, dushime, Twese tumushime.",
+        "Niwe watwujuje n'Imana yacu;",
+        "Tumuhimbariz'iyo neza nyinshi."
+      ]
+    }
+  ]
+}

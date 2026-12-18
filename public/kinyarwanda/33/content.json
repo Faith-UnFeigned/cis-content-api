@@ -1,0 +1,83 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Ndanezerwa Kw'Anyobora",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndanezerwa kw'anyobora,",
+        "Arampumurish'Ijambo rye.",
+        "Mu byo nkora, n'aho ngenda,",
+        "N'ukoboko kwa Yesu kunyobora."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aranyobora nkanezerwa,",
+        "N'ukw'anyoboresh'ukuboko kwe.",
+        "Nshaka kumukorera neza,",
+        "Yuk'ukuboko kwe kunyobora."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Niba ngir'ishavu ryinshi,",
+        "Cyangwa nubwo nezerwa cyane.",
+        "Mu mahoro n'amakuba,",
+        "N'ukuboko kwa Yesu kunyobora."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aranyobora nkanezerwa,",
+        "N'ukw'anyoboresh'ukuboko kwe.",
+        "Nshaka kumukorera neza,",
+        "Yuk'ukuboko kwe kunyobora."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwami nshaka ko tubana;",
+        "Ntabwo nzinuba nitotomba;",
+        "Nzagumya nishime cyane,",
+        "K'ukuboko kwa Yesu kunyobora."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aranyobora nkanezerwa,",
+        "N'ukw'anyoboresh'ukuboko kwe.",
+        "Nshaka kumukorera neza,",
+        "Yuk'ukuboko kwe kunyobora."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndangij'imirimo yanjye,",
+        "Nesheje kubw'imbabazi ze;",
+        "Ntacyo nzatinya n'urupfu,",
+        "K'ukuboko kwa Yesu kunyobora."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aranyobora nkanezerwa,",
+        "N'ukw'anyoboresh'ukuboko kwe.",
+        "Nshaka kumukorera neza,",
+        "Yuk'ukuboko kwe kunyobora."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "index": "259",
+  "number": 259,
+  "title": "Siyakuhlangana Yini?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’Ngaba sohlangana khona, Ngaphesheya komlambo?",
+        "Apho kuhleli uxolo, Kungekho nalusizi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siyakuhlangana, Phesheya kwalo mlambo;",
+        "Sowela ngapha komlambo, Apho kuhlel’ uxolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sobonan’ ezibukweni Seluphelil’ uhambo?",
+        "Sohlangana sime apho Kunxweme lokuzola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siyakuhlangana, Phesheya kwalo mlambo;",
+        "Sowela ngapha komlambo, Apho kuhlel’ uxolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sohlangana kuwo lo mzi, Ozindlu zikhanyayo?",
+        "Ondonga zinqabileyo, Wakhiwa nguy’ uYesu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siyakuhlangana, Phesheya kwalo mlambo;",
+        "Sowela ngapha komlambo, Apho kuhlel’ uxolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sohlangana noMsindisi Xa ezothath’ abaKhe?",
+        "Sobonga inceba yaKhe, Sihlale etroneni?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siyakuhlangana, Phesheya kwalo mlambo;",
+        "Sowela ngapha komlambo, Apho kuhlel’ uxolo."
+      ]
+    }
+  ],
+  "revision": 1
+}

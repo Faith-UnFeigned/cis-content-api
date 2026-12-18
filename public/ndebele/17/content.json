@@ -1,0 +1,56 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Luthando Olusithabisayo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si yathaba ngothando, Lu yasithabisa;",
+        "Lu senza sibe nenqgondo, Kwabanye umusa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inkos’ i thanda bonk’ abaYo, Si fis’ ukuba njengaYo;",
+        "Si yathaba ngothando, Lu yasithabisa;",
+        "Lu senza sibe nenqgondo, Kwabanye umusa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku khon’ usizi lapha;",
+        "Ukufa nezono Ngokuthoba si ngazama, Si zuze umoni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inkos’ i thanda bonk’ abaYo, Si fis’ ukuba njengaYo;",
+        "Si yathaba ngothando, Lu yasithabisa;",
+        "Lu senza sibe nenqgondo, Kwabanye umusa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ekupheleni lapha, Ebuya uJesu;",
+        "Sohlabelela ingoma, Yothand’ olukhulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inkos’ i thanda bonk’ abaYo, Si fis’ ukuba njengaYo;",
+        "Si yathaba ngothando, Lu yasithabisa;",
+        "Lu senza sibe nenqgondo, Kwabanye umusa"
+      ]
+    }
+  ],
+  "revision": 1
+}

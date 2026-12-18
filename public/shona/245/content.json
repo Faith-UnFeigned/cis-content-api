@@ -1,0 +1,83 @@
+{
+  "index": "245",
+  "number": 245,
+  "title": "Hakuna Zita SeraJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tinoda zita raJesu, Kukunda amwe ese",
+        "Rinozadza wekudenga, Rinofadza vepasi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita rake rinokunda amwe ese",
+        "Zita rake rinokunda amwe ese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hakunazve rimwe zita, Kana mwoyo wasuwa",
+        "Hakunazve rimwe zita, Kana mwoyo wofara"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita rake rinokunda amwe ese",
+        "Zita rake rinokunda amwe ese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinovimba ndicham’ona, Ouya ane mbiri",
+        "Ndinovimba ndichatorwa, Mweya wangu wofara"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita rake rinokunda amwe ese",
+        "Zita rake rinokunda amwe ese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kuti achida ndishande, Mumunda make Tenzi",
+        "Ndoda andikomborere, Mumazvi nemabasa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita rake rinokunda amwe ese",
+        "Zita rake rinokunda amwe ese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kana oda kuti ndife, Ndingafire kwaari",
+        "Ndoda kuti ndisimbire, Nekugara kwaari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita rake rinokunda amwe ese",
+        "Zita rake rinokunda amwe ese"
+      ]
+    }
+  ],
+  "revision": 1
+}

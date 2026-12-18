@@ -1,0 +1,38 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Let Us Praise the Name of the Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Let us praise the name of the Lord!",
+        "Give Him glory, Amen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Go ye into all the world,",
+        "Alleluia, Amen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amen, amen,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Amen, amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

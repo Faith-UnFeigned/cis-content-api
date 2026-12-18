@@ -1,0 +1,35 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Kune Rudairo Rumwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kune rudairo rumwe,Handizhinjiba kwete",
+        "Rwuri chishangu chaMwari",
+        "Runoda mabasa chete"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Tenzi regererayi,Mtemo wenyu wasvibiswa;",
+        "Iwo wakachena asi,",
+        "Chitema chausvibisa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sunungura kusachema, Bvisa kusachema m’mwoyo",
+        "Tibatsire kuchengeta",
+        "M’temo wenyu wese Tenzi"
+      ]
+    }
+  ],
+  "revision": 1
+}

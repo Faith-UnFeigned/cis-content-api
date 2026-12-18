@@ -1,0 +1,77 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Yesu Alikuitana",
+  "title_english": "Jesus Is Calling",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu alikuitana iwe, Lero lomwe, lero lomwe;",
+        "Bwanji unasocherera iwe, Kutali kutaliko?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aitana lero lomwe; Yesu alikuitana iwe tsopano.",
+        "(Tenor and Bass):",
+        "Aitana lero lomwe; Aitana lero lomwe;",
+        "Yesu alikuitana lero, ’itana iwe tsopano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu aitana wotopa ’we, Lero lomwe, lero lomwe",
+        "Tula katundu wako pa Iye; Ndipo sadzakukana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aitana lero lomwe; Yesu alikuitana iwe tsopano.",
+        "(Tenor and Bass):",
+        "Aitana lero lomwe; Aitana lero lomwe;",
+        "Yesu alikuitana lero, ’itana iwe tsopano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu alikulindira iwe, Lero lomwe, lero lomwe;",
+        "Idza ndi machimo ako onse; Idzatu usachedwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aitana lero lomwe; Yesu alikuitana iwe tsopano.",
+        "(Tenor and Bass):",
+        "Aitana lero lomwe; Aitana lero lomwe;",
+        "Yesu alikuitana lero, ’itana iwe tsopano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu ali kudandaulira, Lero lomwe, lero lomwe;",
+        "Okhulupira adzakondwera; Podzakomana naye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aitana lero lomwe; Yesu alikuitana iwe tsopano.",
+        "(Tenor and Bass):",
+        "Aitana lero lomwe; Aitana lero lomwe;",
+        "Yesu alikuitana lero, ’itana iwe tsopano."
+      ]
+    }
+  ],
+  "revision": 1
+}

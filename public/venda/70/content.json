@@ -1,0 +1,83 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "U do Kuvhanganya Dzitshakha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U do kuvhanganya dzitshakha, Dzi do vhonala phanda hawe,",
+        "Ri do vha ri kha tshiimo-de, vhanwe vha tshi mu tanganedza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rine henefho ri do ima ’fhi, nga duvha lihulu,",
+        "Musi vhathu vha tshi vho khethwa, Nga ilo duvha lihulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hu do vha hu tshi vhusa Mutshidzi, Ene Ngwana yo lugaho,",
+        "A ri nga do tetemela naa, Ra mu shavha ra ya thavhani?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rine henefho ri do ima ’fhi, nga duvha lihulu,",
+        "Musi vhathu vha tshi vho khethwa, Nga ilo duvha lihulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vhanwe u do vha kuvhatedza, Vha re na luswayo lwawe-vho,",
+        "U do vha ambadza u luga, Vha dzula marumbini awe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rine henefho ri do ima ’fhi, nga duvha lihulu,",
+        "Musi vhathu vha tshi vho khethwa, Nga ilo duvha lihulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Arali ri vha lindelaho, Ri na mbone dzi tshi di duga,",
+        "Musi muhwe a tshi do swika, Ri do kona u fhufha rothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rine henefho ri do ima ’fhi, nga duvha lihulu,",
+        "Musi vhathu vha tshi vho khethwa, Nga ilo duvha lihulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mbilu yanga lilala tadulu, ndi kone u kondelela,",
+        "Ri khalwo lwendo lwa u tuwa, Lwa u ya muvhusoni wawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rine henefho ri do ima ’fhi, nga duvha lihulu,",
+        "Musi vhathu vha tshi vho khethwa, Nga ilo duvha lihulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "index": "317",
+  "number": 317,
+  "title": "Jerusalema Ngotulindila",
+  "title_english": "We Await Jerusalem",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jelusalema uyo ngotulindila (2)",
+        "Oyo ngo munzi mubotu umwekamweka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aswebo atweende kuya, Tukaimbe (2)",
+        "Tukaimbe abangele ku Jelusalema"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Joshua a Kalebi bakasala (2)",
+        "Bakasala baisilaili kuya ku Keenani"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Basa atweende sunu tukaimbe (2)",
+        "Tukaimbe abangele ku Jelusalema."
+      ]
+    }
+  ]
+}

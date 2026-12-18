@@ -1,0 +1,39 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Ndekukabila Yesu",
+  "title_english": "I Need Thee Precious Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndekukabila Ye-su pantu ndi mupina,",
+        "Ndi mwe-ni u-mule-ndo, Nshakwata fya calo,",
+        "Kute-mwa kwa kwa Ye-su, Kula-nsansa-mu-sha.",
+        "Ku-tungulu-le nshi-la mubulendo bwandi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndefwaya umuti-ma, Uwa-Mfumu Yesu,",
+        "Waku-ngafwa mu-me-sho, Pamo mu-malanda.",
+        "Ndefwa-ya Umupa-shi Waku-nsambi -li -sha,",
+        "U-nange fya kwa Ye-su, Umwana wa-mpanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndekukabila Y e-su Kumu-mona bwangu,",
+        "Nkafi-mbwe no bu-ka-ta Nka-mo-ne cipuna",
+        "Pamo-naba lubu-lwa Tuka-lasekela,",
+        "Tu-kembo lwimbo pe-fye, Tukamone Mfumu"
+      ]
+    }
+  ],
+  "revision": 1
+}

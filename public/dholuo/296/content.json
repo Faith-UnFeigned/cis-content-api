@@ -1,0 +1,65 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Chon Nyithindo Nower Wer Mamit",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chon nyithindo nower wer mamit,",
+        "Ka ne gipako Yesu Ruodh polo;",
+        "\"Hosana, Hosana,",
+        "Hosana e polo malo.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Weruru, weruru,",
+        "Nyithindo mondo giwer wendgi mamit;",
+        "Weruru, weruru",
+        "Yesu ohero winjo wer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu pod ohero winjo wer,",
+        "Koro kwapake, Yesu Ruodh Polo;",
+        "\"Hosana, Hosana,",
+        "Hosana e polo malo.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Weruru, weruru,",
+        "Nyithindo mondo giwer wendgi mamit;",
+        "Weruru, weruru",
+        "Yesu ohero winjo wer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wabiro wero wer mamit chutho,",
+        "gi jo mowar, eka wanamor ngang`;",
+        "\"Hosana, Hosana,",
+        "Hosana e polo malo.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Weruru, weruru,",
+        "Nyithindo mondo giwer wendgi mamit;",
+        "Weruru, weruru",
+        "Yesu ohero winjo wer."
+      ]
+    }
+  ],
+  "revision": 2
+}

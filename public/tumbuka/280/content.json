@@ -1,0 +1,68 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Fumu Yitnu",
+  "title_english": "Our King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sumu zithu ziweme tiza nazo sono,",
+        "Kuyitamika Fumu nthowa na umoyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikwimba mwe kutamika Fumu (Fumu)",
+        "Tikwimba 'mwe kum pa 'mwe ntchindi Fumu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakututemwa twana pakuwa pa charu,",
+        "Nanga wali kuchanya wakutemwa mbwenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikwimba mwe kutamika Fumu (Fumu)",
+        "Tikwimba 'mwe kum pa 'mwe ntchindi Fumu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Titemwe kumwimbira, kup'lika vya lyo,",
+        "Apo wakakhalanga m'charu chino kale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikwimba mwe kutamika Fumu (Fumu)",
+        "Tikwimba 'mwe kum pa 'mwe ntchindi Fumu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mponoski withu m'weme tikuwa m'malundi,",
+        "Kuti mutovwirenge kugomezga Imwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikwimba mwe kutamika Fumu (Fumu)",
+        "Tikwimba 'mwe kum pa 'mwe ntchindi Fumu"
+      ]
+    }
+  ]
+}

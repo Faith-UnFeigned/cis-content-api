@@ -1,0 +1,65 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Toumerane N'Abasani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Toumerane n'abasani",
+        "as'ens 'engaki egoeta,",
+        "Twaichana korengereria",
+        "ng'a, goika totigane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntogotigana Igoro",
+        "titogotigana.",
+        "Ens'engiya y'omogoko,",
+        "titogotigana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twasemeirie 'ker'emeremo",
+        "y 'ens 'ekoera,",
+        "Ntomeny'amo n'abasani",
+        "baito twatiganete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntogotigana Igoro",
+        "titogotigana.",
+        "Ens'engiya y'omogoko,",
+        "titogotigana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mang'ana y'ogotigana",
+        "takab'as'enk'eri' enyia,",
+        "Toter'amatera y'omogoko",
+        "kare na kare."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntogotigana Igoro",
+        "titogotigana.",
+        "Ens'engiya y'omogoko,",
+        "titogotigana."
+      ]
+    }
+  ],
+  "revision": 2
+}

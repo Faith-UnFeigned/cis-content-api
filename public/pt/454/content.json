@@ -1,0 +1,38 @@
+{
+  "index": "454",
+  "number": 454,
+  "title": "Vem Entre Nós Morar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vem, ó Jesus, entre nós morar,",
+        "Seja também Teu o nosso lar;",
+        "Sê com mamãe e com papai;",
+        "Vem-nos, Senhor, abençoar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Reine afeição e perfeito amor,",
+        "Longe do mal, de qualquer temor;",
+        "Nosso viver, em tudo aqui,",
+        "Honre tão só o Salvador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Quando a manhã perenal raiar,",
+        "E a redenção se concretizar,",
+        "Nós Te rogamos, ó Senhor,",
+        "Salva também o nosso lar."
+      ]
+    }
+  ],
+  "revision": 1
+}

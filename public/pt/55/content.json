@@ -1,0 +1,65 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Cantarei a Linda História",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cantarei a linda história",
+        "De Jesus, o Salvador",
+        "Que deixou Seu lar na glória",
+        "Pra salvar o pecador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantarei a linda história",
+        "De Jesus e Seu amor;",
+        "Com fervor, na Sua glória,",
+        "Louvarei ao Salvador"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eu andei, do lar, distante,",
+        "Prestes já a perecer,",
+        "Mas Jesus, entăo, buscou-me",
+        "E salvou meu pobre ser."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantarei a linda história",
+        "De Jesus e Seu amor;",
+        "Com fervor, na Sua glória,",
+        "Louvarei ao Salvador"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muitas vezes dias tristes",
+        "E afliçőes me sobrevęm,",
+        "Mas Jesus depressa estende",
+        "Sua măo que me sustém."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantarei a linda história",
+        "De Jesus e Seu amor;",
+        "Com fervor, na Sua glória,",
+        "Louvarei ao Salvador"
+      ]
+    }
+  ],
+  "revision": 1
+}

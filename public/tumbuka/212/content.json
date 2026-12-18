@@ -1,0 +1,82 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Nkhwimba Mkukondwa Mu Mtima",
+  "title_english": "There Comes To My Heart",
+  "hymnal_references": "CH 609",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhwimba m'kukondwa mu mtima (nkhwimba)",
+        "Sumu ya chimwemwe nadi (nadi),",
+        "Nkhuyiyimba ruta-ruta (ruta),",
+        "Mtende mu mtima wane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtende, mtende kufumira kwa Fumu (Fumu)",
+        "Mwe mtende wakuzizwiska,",
+        "Kufumira kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mphinjika yatipa mtende (mtende),",
+        "Nhnstu wakamala mlandu (mlandu),",
+        "Kulje mtende kunyake (nyake),",
+        "Kweni kwa Fumu yane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtende, mtende kufumira kwa Fumu (Fumu)",
+        "Mwe mtende wakuzizwiska,",
+        "Kufumira kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakumuzormenna mwa yadi).",
+        "Pakumuzomera Yesu (Yesu),",
+        "Mtende nkhasanga mwa lyo (Iyo)",
+        "Knasanga thumbiko nadi (nadi)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtende, mtende kufumira kwa Fumu (Fumu)",
+        "Mwe mtende wakuzizwiska,",
+        "Kufumira kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na mtende ndiri mwa Yesu (Yesu),",
+        "Mutende mwa Chiuta.",
+        "Pakukhala m'fupi nayo (nayo),",
+        "Mtende wakuzala nadi (nadi),",
+        "Mutende mwa Chiuta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mtende, mtende kufumira kwa Fumu (Fumu)",
+        "Mwe mtende wakuzizwiska,",
+        "Kufumira kuchanya."
+      ]
+    }
+  ]
+}

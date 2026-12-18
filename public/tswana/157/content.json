@@ -1,0 +1,53 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Yo O Tswang A Ntse A Lela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yo O Tswang A Ntse A Lela, Ka Peo Ya Lorato",
+        "A sa lape a robala, O bona tshegofatso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonang phatsimo e kgolo; Go bonala ditlhaka;",
+        "Lebang, masimo, masweu, Gonne thobo e gaufi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Go Wa Monyo Wa Godimo, Go Marang A Phatsimang;",
+        "Go tla newa tse ’ tlhokegang, Ka boitshepo jotlhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonang phatsimo e kgolo; Go bonala ditlhaka;",
+        "Lebang, masimo, masweu, Gonne thobo e gaufi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jala Peo Ya Go Se Lape, O Se Nne Le Poifo",
+        "O tla roba boipelo, O nne yo sa tenegang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonang phatsimo e kgolo; Go bonala ditlhaka;",
+        "Lebang, masimo, masweu, Gonne thobo e gaufi."
+      ]
+    }
+  ],
+  "revision": 1
+}

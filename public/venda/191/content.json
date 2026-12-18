@@ -1,0 +1,53 @@
+{
+  "index": "191",
+  "number": 191,
+  "title": "Fulufhelo likhethwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu wanga u fulufhelo na vhugala ha ngei tadulu",
+        "Ndi mulaifa wa u tshidzwa, Ndo bebiwa nga Muya wawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luimbo lwanga thendo yanga, Ndi do renda Mutshidzi wanga",
+        "Luimbo lwanga thendo yanga, Ndi do renda Mutshidzi wanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi ya nekedza tshothe nne, Ndi na mahono a ntakadzaho",
+        "Vharunwa vha da na tshilidzi, Vha tshi ntsunbedza na lufuno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luimbo lwanga thendo yanga, Ndi do renda Mutshidzi wanga",
+        "Luimbo lwanga thendo yanga, Ndi do renda Mutshidzi wanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi nekedza dzaweloni, Ndi takalele Mutshidzi wanga",
+        "Ndi lavhelese ngei tadulu, Ndo dadzwa nga lufuno lwawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Luimbo lwanga thendo yanga, Ndi do renda Mutshidzi wanga",
+        "Luimbo lwanga thendo yanga, Ndi do renda Mutshidzi wanga"
+      ]
+    }
+  ],
+  "revision": 1
+}

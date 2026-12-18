@@ -1,0 +1,44 @@
+{
+  "index": "194",
+  "number": 194,
+  "title": "Ô mon Dieu, je cherche",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ô mon Dieu! Je cherche ta face",
+        "Aux clartés de l'aube du jour;",
+        "Je cherche ta paix et ta grâce,",
+        "Le vrai bonheur dans ton amour;",
+        "Je cherche ta paix et ta grâce,",
+        "Le vrai bonheur dans ton amour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ô mon Dieu! Fais luire en mon âme",
+        "Le flambeau divin de ta loi.",
+        "Oh! gagne mon coeur et l'enflamme",
+        "D'une vivante et sainte foi.",
+        "Oh! gagne mon coeur et l'enflamme",
+        "D'une vivante et sainte foi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ô mon Dieu! Bénis mes pensées,",
+        "Mes paroles et mes travaux.",
+        "Qu'après mes terrestres journées,",
+        "En toi, je trouve un doux repos.",
+        "Qu'après mes terrestres journées,",
+        "En toi, je trouve un doux repos."
+      ]
+    }
+  ],
+  "revision": 1
+}

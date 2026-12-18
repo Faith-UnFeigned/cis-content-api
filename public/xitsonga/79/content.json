@@ -1,0 +1,47 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Hinkwako-nkwako Masimu",
+  "title_english": "Far And Near The Fields Are Teeming",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hinkwako-nkwako Masimu Ya Vupfile Swinene; Hi Wo Nkarhi Wa Ntshovelo, Ku Vuyisiwa Kaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Rhuma Vatshoveri, Hosi Ha Ku Khongela, Hi Wo Nkarhi Wa Ntshovelo, A Wu Tisiwe Kaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Va Rhumele Emixweni, Va Rhumele Na Ndzhenga; Va Rhume Na Ko Namadyambu, Va Tshovela Hinkwako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Rhuma Vatshoveri, Hosi Ha Ku Khongela, Hi Wo Nkarhi Wa Ntshovelo, A Wu Tisiwe Kaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "N’we Varhumiwa Va Hosi, Rhwalelani Tinyandza; Mi Kongomile Etilweni, Mi Ta Nghena Hi Ntsako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Rhuma Vatshoveri, Hosi Ha Ku Khongela, Hi Wo Nkarhi Wa Ntshovelo, A Wu Tisiwe Kaya."
+      ]
+    }
+  ]
+}

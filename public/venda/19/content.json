@@ -1,0 +1,38 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Dzula Wo dilinda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iwe muya wanga,",
+        "Dzula wo dilinda;",
+        "Mudzimu ndi thavha yanga",
+        "Musi ndo no neta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dzula nga thabelo,",
+        "U vhe mulaifa;",
+        "Yesu U ’tsumbedze ngoho,",
+        "Na vhutshilo vhuswa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ilwa na mulingi,",
+        "U ’tsumbedze Yesu;",
+        "Fhuluta mitodzi yanga,",
+        "Ndi sendze litadulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

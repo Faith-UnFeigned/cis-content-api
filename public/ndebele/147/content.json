@@ -1,0 +1,53 @@
+{
+  "index": "147",
+  "number": 147,
+  "title": "Ngi Sondeze KuWe Eduze",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Baba ngi sondeze eduze Ngifun’ u ngi gone.",
+        "Ngi singath’ engalweni zAkho Ngi fun’ ukuphumla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi sondeze ngothando, Ngi donsele phezulu",
+        "Ngisondeze, Ngidonse ngi ze kuWe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Msindisi ngi sondeze kuWe Ngi ngadedi kuWe;",
+        "Ngothab’ ezingalweni zAkho, Ngithi se kwanele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi sondeze ngothando, Ngi donsele phezulu",
+        "Ngisondeze, Ngidonse ngi ze kuWe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi sondeze ngoMoya wAkho Ngi fanane naWe;",
+        "Ng’vuse, ng’lungise, ngi hlanzeke; Ngi ze ngi bemsulwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi sondeze ngothando, Ngi donsele phezulu",
+        "Ngisondeze, Ngidonse ngi ze kuWe"
+      ]
+    }
+  ],
+  "revision": 1
+}

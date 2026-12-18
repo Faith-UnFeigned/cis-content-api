@@ -1,0 +1,44 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Gikeno Guuku Thi Guothe (NZK 166)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gĩkeno gũũkũ thĩ guothe, Jesũ nĩegũcooka!",
+        "Mũndũ o wothe amwĩhoke, Mũndũ o wothe amwĩhoke",
+        "Ciũmbe inai, ciũmbe inai, ciũmbe ciothe inai."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na Jesũ nĩ Mũthamaki: Andũ nĩ mainei;",
+        "Mĩtĩ, irĩma, na mahiga: Mĩtĩ, irĩma, na mahiga,",
+        "Onaniai gĩkeno, Onaniai gĩkeno, onaniai gĩkeno kĩnene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩagathamaka wega ma: Na nĩakarutana,",
+        "Ndũũrĩrĩ ũthiingu wake, Ndũũrĩrĩ ũthingu wake,",
+        "Wendo mũnene ma, wendo mũnene ma, wendo mũnene ma wa Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gũtigakorũo na meehia: Thĩ-inĩ wa thĩ njerũ, Jesũ nĩwe Mũthamaki,",
+        "Jesũ nĩwe Mũthamaki, ũrĩa ũgaathana, ũrĩa ũgaathana,",
+        "O kũu thĩ-inĩ wa thĩ njerũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

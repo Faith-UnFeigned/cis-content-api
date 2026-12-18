@@ -1,0 +1,48 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "'Ba Igoro Mosasim' Omogambi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aba Igoro sasim' Omogambi,",
+        "Tera Obwanchani bw'ogokumia;",
+        "Enguba Embingwa nere botambe.",
+        "Y'oichire n'obuya n'ogotogigwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ter'obobui n'obuya bwaye,",
+        "Ere bwenisetie Oborabu;",
+        "'Ndamwamu yaye yareta rirumbe,",
+        "Nabuet'obotindi bwemerindo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Borendi bwao mbogokwaneka,",
+        "Bwarosi'embeo bwarabi'omobaso;",
+        "Bwaika korw'ebitunwa gochi'omweya,",
+        "Bwatoerer'ase rime n'embura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntw'ab'eriroba ntor'abareu,",
+        "Twagosemeri'aye n'omobui;",
+        "'Maber'ao y'obworor'a botambe,",
+        "'Motongi, Omoboria, n'Omosani'oito."
+      ]
+    }
+  ],
+  "revision": 2
+}

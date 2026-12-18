@@ -1,0 +1,59 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Nkete Pele Mopholosi",
+  "title_english": "Lead Me, Saviour",
+  "hymnal_references": "CS 527",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M'phološi, ntshepediše ke se timele teleng",
+        "Jeso ke se timele, Kreste tseleng yohle",
+        "Ntshepediše botse Leratong la 'Go"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntshepediše ke šireletšegile go Wena",
+        "Ke dule leratong, M'phološi ntshepediše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Maphotho a bophelo Ge a fela a biloga",
+        "Wena sebo sa botšhabelo, Moy a ka o go tshepile",
+        "M'phološi, ntshepetše Ke sešo ke timele",
+        "Ntshepediše botse Tate ke go tshepile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntshepediše ke šireletšegile go Wena",
+        "Ke dule leratong, M'phološi ntshepediše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sefefo sa bophelo ge šetše se fetile!",
+        "Kreste ke humanwe gae, Nageng yeo ya goloka",
+        "M'phološi, ntshepetše ke sešo ke timele",
+        "Tate megokgo yohle, Wena e phumule hle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntshepediše ke šireletšegile go Wena",
+        "Ke dule leratong, M'phološi ntshepediše"
+      ]
+    }
+  ]
+}

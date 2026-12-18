@@ -1,0 +1,69 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Pempuleni Iwe Bonse",
+  "title_english": "Watch, Ye Saints",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pempuleni imwe bonse, Nomba macusho yafula;",
+        "Wamisheni nyali shenu, Bwino ku-kwisa kwakwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa! Yesu akesa! Mululumbi lwacilile;",
+        "Yesu akesa no bwansho, Akesa bwangu nomba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moneni bulayo bwakwe, 'Kwelela ububi bwenu;",
+        "Sambwa mumulopa wakwe, Mwendeshe mukebe bambi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa! Yesu akesa! Mululumbi lwacilile;",
+        "Yesu akesa no bwansho, Akesa bwangu nomba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pa calo ifintu fyonse fya macusho no kulila;",
+        "Bebeni cikuku cakwe, Ukuti bonse beshibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa! Yesu akesa! Mululumbi lwacilile;",
+        "Yesu akesa no bwansho, Akesa bwangu nomba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwe babi iseni nomba, Yesu amwita no luse;",
+        "Mwendeshe 'nshita yacepa, Mwikokola ukwasuka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa! Yesu akesa! Mululumbi lwacilile;",
+        "Yesu akesa no bwansho, Akesa bwangu nomba"
+      ]
+    }
+  ],
+  "revision": 1
+}

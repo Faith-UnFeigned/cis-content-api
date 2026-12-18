@@ -1,0 +1,51 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Wa Kutsula Yesu",
+  "title_english": "Able To Deliver",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wa Kutsula Yesu, N’wi Twakarise, Ina Wa Kutsula La Pfumelaka; Tiven Ra Ndzilo Leri Lovisaka,",
+        "U Ta N’wi Kutsula La Pfumelaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Kutsula, Wa Ponisa Pfumela, Makwerhu Pfumela U Kutsuriwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xana Swi Tiyile Wa Kutsula Ke? Ya Kona Matimba Yo Ndzi Kutsula;",
+        "Xana Swi Tiyile? Kreste Muferi,",
+        "A Nga Ndzi Kutsula Ntlhan’win Wa Nala?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Kutsula, Wa Ponisa Pfumela, Makwerhu Pfumela U Kutsuriwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wa Kutsula Yesu Lava Tsaneke, Wa Va Tirhela Ke, Va Ta Pona Ke?",
+        "U Nga Chavi Nala Tiya Ka Yesu, U Nga Kanakani Yima U Tiya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Kutsula, Wa Ponisa Pfumela, Makwerhu Pfumela U Kutsuriwa."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "index": "204",
+  "number": 204,
+  "title": "Bwela We Wa Luba",
+  "title_english": "Welcome Wanderer Welcome",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mu-mpanga ya bwe-ni mo walubila",
+        "Ukomfwe shiwi, \"We mwana wandi.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwela wewalubile, Bwela ku mushi!",
+        "Waliye chiyeyeye, We bwela! Bwela!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U-mo muli nsa-la, No kutembuka",
+        "'Sa kubuseko, we mwana wandi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwela wewalubile, Bwela ku mushi!",
+        "Waliye chiyeyeye, We bwela! Bwela!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fu-ma ku fika-nsa, No kushumfwana;",
+        "Mutima wacu-la mwana wandi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwela wewalubile, Bwela ku mushi!",
+        "Waliye chiyeyeye, We bwela! Bwela!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ci -bi nacisu-lwa, U-cili wandi;",
+        "Ndekulolela, we mwana wandi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwela wewalubile, Bwela ku mushi!",
+        "Waliye chiyeyeye, We bwela! Bwela!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ku-tali 'ko wa-ya, Na nombo leya?",
+        "Nalikwelela, Bwela we mwana wandi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwela wewalubile, Bwela ku mushi!",
+        "Waliye chiyeyeye, We bwela! Bwela!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Mo-na ifya ku-lya, Ni-mpekanisha;",
+        "'So ipakishe, we mwana wandi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwela wewalubile, Bwela ku mushi!",
+        "Waliye chiyeyeye, We bwela! Bwela!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Fi-busa tapa-li, Ng'anda ne ncito;",
+        "Nalikutemwa, We mwana wandi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwela wewalubile, Bwela ku mushi!",
+        "Waliye chiyeyeye, We bwela! Bwela!"
+      ]
+    }
+  ],
+  "revision": 1
+}

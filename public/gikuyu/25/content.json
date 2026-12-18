@@ -1,0 +1,48 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Jesu Gikeno Kia Ngoro (NZK 23)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ gĩkeno kĩa ngoro! Mũthithũ wa wendo, na ũtheri",
+        "Marĩa tũkenagio nĩmo, matingĩigananio nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wee wĩ wama hingo ciothe, nĩũcookagĩria arĩa maagwĩta;",
+        "Na hingo Ciothe we mwega kũrĩ arĩa magũcaragia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wee wĩ mũgate wa muoyo, kũwamũkĩra nĩ kĩraathimo.",
+        "Ngoro nĩĩcanjamũkaga twanyua Gĩthima-inĩ gĩaku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nĩũtũbatairie Mũkũũri, harĩ wee ngoro nĩihurũkaga,",
+        "Twakũrũmia na wĩtĩkio, Wee nĩũrĩtũraathimaga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Jesũ nĩwe ũtheri witũ, tũkenagie hingo ciothe,",
+        "Ingata nduma ya meehia, ũtuĩke ũtheri wa muoyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

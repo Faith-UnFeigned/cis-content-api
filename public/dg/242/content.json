@@ -1,0 +1,59 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Viens en cette heure",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Viens en cette heure, ô tendre Père !",
+        "Te révéler à tes enfants !",
+        "Ensemble, unis dans la prière,",
+        "Vers toi nous élevons nos chants."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Remplis nos cœurs, par ta présence,",
+        "De foi, d'amour et d'espérance."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Permets, Seigneur, qu'à ta voix sainte",
+        "Nos cœurs se rangent sous ta loi,",
+        "Vivant toujours selon ta crainte,",
+        "Conduits et soutenus par toi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Remplis nos cœurs, par ta présence,",
+        "De foi, d'amour et d'espérance."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Viens nous parler de ton Royaume",
+        "Où nous appelle ton amour,",
+        "Et pour livrer nos luttes d'hommes,",
+        "Arme nos bras jour après jour."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Remplis nos cœurs, par ta présence,",
+        "De foi, d'amour et d'espérance."
+      ]
+    }
+  ],
+  "revision": 1
+}

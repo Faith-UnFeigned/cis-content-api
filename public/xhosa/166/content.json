@@ -1,0 +1,44 @@
+{
+  "index": "166",
+  "number": 166,
+  "title": "Liwa Laphakade",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Liwa lamaphakade, Wakrazulwa ngenxa yam;",
+        "Mandizifihle kuWe, Ndiphiliswe ngegazi",
+        "Elaphum’ ephangweni, Lindihlam’ esonweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndikhohliwe kukwenza Okuyalwe ngumthetho;",
+        "Nangani ndingayeki Ukuzama ndilila,",
+        "Andingecimi sono, Ndosinda ngaWe wedwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiza ndingaphethe nto, Ndithe nca eKrusini;",
+        "Ndingoze, ndambathise; Ndikholiwe, ndincede;",
+        "Ndingcolile, Mthombo wam, Ndihlambe ’ze ndingafi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndisahleli nje apha, Akucim’ amehlo am,",
+        "Ndophumla engcwabeni, Ndilindele umgwebo,",
+        "Liwa lamaphakade, Mandizifihle kuWe."
+      ]
+    }
+  ],
+  "revision": 1
+}

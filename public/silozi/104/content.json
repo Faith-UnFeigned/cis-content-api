@@ -1,0 +1,83 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "Kreste Kapa Barabas",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni ezen' ka Jesu ya yemi fa pil'a ka,",
+        "Mwa kubo ye fubelu ni husi ya miutwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cwale ki ye puzo, kalabo ki ifi?",
+        "Fa, ni takise Jesu nji, kapa barabas?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni zwise lisholi, mutu wa sibangoki,",
+        "Sibi kapa Mulena? Kapa ku shwe man'i?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cwale ki ye puzo, kalabo ki ifi?",
+        "Fa, ni takise Jesu nji, kapa barabas?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Puzo ye sabisa, nit a likanya cwan'i?",
+        "Musa wa kata-kata u nze u ni kupa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cwale ki ye puzo, kalabo ki ifi?",
+        "Fa, ni takise Jesu nji, kapa barabas?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni atule cwani, ni kete lifasi nji?",
+        "Ba huweleza ba li, ku takiswe Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cwale ki ye puzo, kalabo ki ifi?",
+        "Fa, ni takise Jesu nji, kapa barabas?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Fa ha ku buziwi, muezalibi a nosi,",
+        "Mamela mukreste nako ya miliko"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cwale ki ye puzo, kalabo ki ifi?",
+        "Fa, ni takise Jesu nji, kapa barabas?"
+      ]
+    }
+  ],
+  "revision": 1
+}

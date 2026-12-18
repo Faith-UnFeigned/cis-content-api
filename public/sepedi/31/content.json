@@ -1,0 +1,49 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Tšatši La Moya Wa Ka.",
+  "title_english": "Sun Of My Soul",
+  "hymnal_references": "AH 35 CH 321",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tšatši la moya wa ka Mphološi",
+        "Ga go bošego ge o le gona",
+        "Go se be le maru lefaseng",
+        "Go tla mahlong a ka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ge ke tlelwa ke boroko",
+        "Maahlo a ka a otsela",
+        "Mogopolo wa ka 'fobeng",
+        "sa M'phološi o ikhutse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dula le nna mantšiboa",
+        "Ke le nosi nka se phele",
+        "Dula le nna Ke bošego",
+        "Gobane ga ke nyake go hwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntshegofatse ge ke tsoga",
+        "Ke sepela mo lefaseng",
+        "Leratong la gago ke be ke",
+        "Tsene legodimong"
+      ]
+    }
+  ]
+}

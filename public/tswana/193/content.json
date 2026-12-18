@@ -1,0 +1,65 @@
+{
+  "index": "193",
+  "number": 193,
+  "title": "O Ka Tshelela Jeso Boitshekong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Ka Tshelela Jeso Boitshekong Ka Metlha?",
+        "O ka tsama’a Nae tseleng tshesane?",
+        "O ka Mo lesa A go rwalela morwalo?",
+        "Mma A tsamae nao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thata ’Gwe e ka go siamisa;",
+        "Madi a ’Gwe a ka go ntlafatsa;",
+        "Rato lwa ’Gwe lo ka go bontsha,",
+        "Fa Go tshwanetse a tsamae nao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A O Ka Mo Lesa Gore A Go Golole?",
+        "O ka itse kagiso go neeleng tsotlhe?",
+        "A O ka Mo lesa gore A go boloke?",
+        "Mma A tsamae nao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thata ’Gwe e ka go siamisa;",
+        "Madi a ’Gwe a ka go ntlafatsa;",
+        "Rato lwa ’Gwe lo ka go bontsha,",
+        "Fa Go tshwanetse a tsamae nao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A O Ka Bona Boikhutso Bogosing Jwa ’Gwe?",
+        "A O ka supa boammaaruri jwa ’Gwe?",
+        "A mo tirong ya ’Gwe O ka dira bojotlhe",
+        "Mma A tsamae nao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thata ’Gwe e ka go siamisa;",
+        "Madi a ’Gwe a ka go ntlafatsa;",
+        "Rato lwa ’Gwe lo ka go bontsha,",
+        "Fa Go tshwanetse a tsamae nao."
+      ]
+    }
+  ],
+  "revision": 1
+}

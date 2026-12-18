@@ -1,0 +1,66 @@
+{
+  "index": "179",
+  "number": 179,
+  "title": "Ehena Mwanenthengwa Wakwiza",
+  "title_english": "Behold The Bridegroom",
+  "hymnal_references": "CS 868",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wanozgeka pakwiza mwenenthengwa, wakwiza!",
+        "Wano geka pakwiza mwenenthengwa, wakwiza!",
+        "Hena wakwiza, hena wakwiza!",
+        "Vwala mwenenthengwa 'mwe wakwiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ehena mwenenthengwa 'mwe wakwiza!",
+        "Ehena mwenenthengwa mwe wakwiza!",
+        "Hena wakwiza, hena wakwiza!",
+        "VwaLa, mwenenthengwa 'mwe wakwiza!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gozganinge nyali zinu ziwale, wakwiza!",
+        "Gozganinge nyali zinu ziwale, wakwiza!",
+        "Wakwiza l'wiro, wakwiza l'wiro;",
+        "Nozgeka mwenenthengwa wakwiza!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ehena mwenenthengwa 'mwe wakwiza!",
+        "Ehena mwenenthengwa mwe wakwiza!",
+        "Hena wakwiza, hena wakwiza!",
+        "VwaLa, mwenenthengwa 'mwe wakwiza!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tose tayakum' temerera m'chanya, wakwiza!",
+        "Tose tayakum'temerera m'chanya, wakwiza!",
+        "Wizenge nadi, wizenge nadi;",
+        "Tayakumutemerera m'chanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ehena mwenenthengwa 'mwe wakwiza!",
+        "Ehena mwenenthengwa mwe wakwiza!",
+        "Hena wakwiza, hena wakwiza!",
+        "VwaLa, mwenenthengwa 'mwe wakwiza!"
+      ]
+    }
+  ]
+}

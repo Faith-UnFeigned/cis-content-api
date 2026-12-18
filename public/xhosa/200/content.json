@@ -1,0 +1,38 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Ngcwele, Ngcwele, Ngcwele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngcwele, ngcwele, ngcwele, Thixo Somandla!",
+        "Kwakusasa siyakudumisa Wena;",
+        "Ngcwele, ngcwele, ngcwele, Unenceba yonke!",
+        "Ophezu konke ngonaphakade."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngcwele, ngcwele, ngcwele, Wen’ ukhungwayo",
+        "Zingelosi zonke zimi phambi kwaKho;",
+        "Amawaka-waka akunqula wena,",
+        "Ohlal’ uhleli ngonaphakade."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngcwele, ngcwele, ngcwele, Ofihlakele,",
+        "Thina boni singe nakukubona nje;",
+        "Nguwe wedw’ ongcwele, kungekho wumbi nje,",
+        "Ufezekile ngendawo zonke."
+      ]
+    }
+  ],
+  "revision": 1
+}

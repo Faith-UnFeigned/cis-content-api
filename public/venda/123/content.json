@@ -1,0 +1,59 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Dzina Li Re likhethwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzina lone li funwaho, ndi line nda li divha;",
+        "lo nekedzwa nga Mudzimu, nga murwa a funwaho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi lone likhethwa, ndi lone likhethwa;",
+        "lo bva tadulu la swika fhano,",
+        "lo da na vharunwa nga vhunwe vhusiku,",
+        "ndi lone dzina la Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kha nne li da na mashudu, uri ndi mu rende-vho;",
+        "Ndi imba dzina la Ene na hone vhudi halo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi lone likhethwa, ndi lone likhethwa;",
+        "lo bva tadulu la swika fhano,",
+        "lo da na vharunwa nga vhunwe vhusiku,",
+        "ndi lone dzina la Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi imbela luimbo ngauri ndo vhofhololwa,",
+        "Ndi rende lini na lini, dzina lo ambiwaho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi lone likhethwa, ndi lone likhethwa;",
+        "lo bva tadulu la swika fhano,",
+        "lo da na vharunwa nga vhunwe vhusiku,",
+        "ndi lone dzina la Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

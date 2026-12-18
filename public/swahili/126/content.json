@@ -1,0 +1,83 @@
+{
+  "index": "126",
+  "number": 126,
+  "title": "Nina Haja Nawe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nina haja nawe, kila saa,",
+        "Hawezi mwingine, kunifaa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu nakuhitaji, vivyo kila saa,",
+        "Niwezeshe Mwokozi, nakujia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nina haja nawe, kaa nami,",
+        "Na maonjo haya, hayaumi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu nakuhitaji, vivyo kila saa,",
+        "Niwezeshe Mwokozi, nakujia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nina haja nawe, kila hali,",
+        "Maisha ni bure, uli mbali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu nakuhitaji, vivyo kila saa,",
+        "Niwezeshe Mwokozi, nakujia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nina haja nawe, nifundishe,",
+        "Na ahadi zako, zifikishe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu nakuhitaji, vivyo kila saa,",
+        "Niwezeshe Mwokozi, nakujia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nina haja nawe, mweza yote,",
+        "Ni wako kabisa, siku zote."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu nakuhitaji, vivyo kila saa,",
+        "Niwezeshe Mwokozi, nakujia."
+      ]
+    }
+  ],
+  "revision": 1
+}

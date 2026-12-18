@@ -1,0 +1,65 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Allá la puerta abierta está",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Allá la puerta abierta está,",
+        "su luz es refulgente.",
+        "La cruz se mira más allá,",
+        "señal de amor ferviente."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, cuánto me ama Dios a mí!",
+        "La puerta abierta está por mí,",
+        "por mí, por mí.",
+        "Sí, quiero entrar allí."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si tienes fe avanza tú;",
+        "la puerta es franca ahora.",
+        "Si quieres palma, ten la cruz,",
+        "señal de eterna gloria."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, cuánto me ama Dios a mí!",
+        "La puerta abierta está por mí,",
+        "por mí, por mí.",
+        "Sí, quiero entrar allí."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pasando el río, más allá,",
+        "en celestial pradera,",
+        "con Cristo gozo y paz habrá,",
+        "¡eterna primavera!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, cuánto me ama Dios a mí!",
+        "La puerta abierta está por mí,",
+        "por mí, por mí.",
+        "Sí, quiero entrar allí."
+      ]
+    }
+  ],
+  "revision": 1
+}

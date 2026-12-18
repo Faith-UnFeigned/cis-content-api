@@ -1,0 +1,65 @@
+{
+  "index": "057",
+  "number": 57,
+  "title": "Uyo Wakhumba Wize",
+  "title_english": "Whosoever Heareth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uyo wapulika, mazgu ghake,",
+        "Waphalire wose m'charu chapasi,",
+        "Pharazgani mazgu ku wanthu wose,",
+        "Uyo wakhumba wize"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyo wakhumba, uyo wakhumba,",
+        "Pnarazga chimwemwe mphiri",
+        "na m'dambo Wadada wakuchema awo mbawo,",
+        "Uyo wakhumba wize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uyo wapulika 'za luwiro,",
+        "Muryango uli mwazi njiranga 'we,",
+        "Yesu ndiyo nthowa na unenesko,",
+        "Uyo wakhumba wize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyo wakhumba, uyo wakhumba,",
+        "Pnarazga chimwemwe mphiri",
+        "na m'dambo Wadada wakuchema awo mbawo,",
+        "Uyo wakhumba wize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uyo wakupenjapenja m'tende,",
+        "Uyo wakhumbiska wati wakhale,",
+        "Uyo wakhumba umoyo wandanda,",
+        "Uyo wakhumba wize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyo wakhumba, uyo wakhumba,",
+        "Pnarazga chimwemwe mphiri",
+        "na m'dambo Wadada wakuchema awo mbawo,",
+        "Uyo wakhumba wize."
+      ]
+    }
+  ]
+}

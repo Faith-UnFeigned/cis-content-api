@@ -1,0 +1,40 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Iqhina Elisikelelekileyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Intamb’ ebophelel’ intliziyo zethu,",
+        "Ngolo thando lwaphezulu, Iyintsikelelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ebusweni baKho, bawo sinikela",
+        "Lonk’ usizi, nokoyika Namathemba ethu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iintlupheko zethu Nemithwalo yethu,",
+        "Nokukhalelana kwethu, Konke kundawonye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Xa sisahlukana, Siphathwa lusizi,",
+        "Sihlangana ngentliziyo Side sibonane."
+      ]
+    }
+  ],
+  "revision": 1
+}

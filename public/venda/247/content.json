@@ -1,0 +1,65 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Lidza Tsimbi Dza tadulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lidzani tsimbi, duvha la dakalo,",
+        "Hu vhe na dakalo tadulu.",
+        "Khotsi a mu tanganedze ndilani,",
+        "O netaho a kuvhatedzwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vharunwa vha ri ndi Mukhethwa,",
+        "Na mbila dzi ri ndi Mukhethwa,",
+        "Ndi magogo, vha nga naledzi nandi,",
+        "Vha imba nyimbo dza u tshidzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lidzani tsimbi, duvha la dakalo,",
+        "nwana o xelaho o vhuya;",
+        "Na mbilu yo no furalela zwivhi.",
+        "Mbilu i ngaho nwana muswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vharunwa vha ri ndi Mukhethwa,",
+        "Na mbila dzi ri ndi Mukhethwa,",
+        "Ndi magogo, vha nga naledzi nandi,",
+        "Vha imba nyimbo dza u tshidzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lidzani tsimbi, vha de munyanyani,",
+        "Na vharunwa vha imbelele,",
+        "Ambani nga ha mafhungo Madifha,",
+        "Ngauri o bebwa nga huswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vharunwa vha ri ndi Mukhethwa,",
+        "Na mbila dzi ri ndi Mukhethwa,",
+        "Ndi magogo, vha nga naledzi nandi,",
+        "Vha imba nyimbo dza u tshidzwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

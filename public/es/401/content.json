@@ -1,0 +1,65 @@
+{
+  "index": "401",
+  "number": 401,
+  "title": "Eterna Roca es mi Jesús",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eterna Roca es mi Jesús,",
+        "refugio en la tempestad;",
+        "confianza he puesto yo en él,",
+        "refugio en la tempestad."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Roca eterna, nuestra protección,",
+        "nuestra fuerza, nuestro Salvador,",
+        "nuestro auxilio en la tribulación,",
+        "consolación en el dolor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Es sombra en día de calor,",
+        "refugio en la tempestad;",
+        "defensa eterna es mi Señor,",
+        "refugio en la tempestad."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Roca eterna, nuestra protección,",
+        "nuestra fuerza, nuestro Salvador,",
+        "nuestro auxilio en la tribulación,",
+        "consolación en el dolor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "¡Oh!, Roca eterna, mi Jesús,",
+        "refugio en la tempestad,",
+        "sé tú mi guía, fuerza y luz,",
+        "refugio en la tempestad."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Roca eterna, nuestra protección,",
+        "nuestra fuerza, nuestro Salvador,",
+        "nuestro auxilio en la tribulación,",
+        "consolación en el dolor."
+      ]
+    }
+  ],
+  "revision": 1
+}

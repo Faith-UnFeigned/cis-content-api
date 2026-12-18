@@ -1,0 +1,65 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Shay’ Insimbi Namuhla Injabulo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Shay’ insimbi! Namhla injabulo.",
+        "Ngomuntu obuy’ enkangala,",
+        "Nang’ uyis’ emhlangabeza ngendlela,",
+        "Was’ emanga, okhatheleyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele! Ngcwele! Kush’ iz’ngelosi:",
+        "Ngcwele! Ngcwele! Kusho ugubhu.",
+        "Yimpi enjengo lwandle lugubhuza,",
+        "Lwandis ingoma eligugu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Shay’ insimbi! Namhla yinjabulo.",
+        "Ngoba umzuli ubuyile;",
+        "Inhliziyo ison’ isishiyile,",
+        "Ingumntwana ozelweyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele! Ngcwele! Kush’ iz’ngelosi:",
+        "Ngcwele! Ngcwele! Kusho ugubhu.",
+        "Yimpi enjengo lwandle lugubhuza,",
+        "Lwandis ingoma eligugu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Shay’ insimbi! Mema idili namhla",
+        "Ngokunqoba ziyacul’ iz’ingelosi;",
+        "Xox’ indab’ emnandi njenge zinyosi",
+        "Ngob’ umuntu uzelwe busha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele! Ngcwele! Kush’ iz’ngelosi:",
+        "Ngcwele! Ngcwele! Kusho ugubhu.",
+        "Yimpi enjengo lwandle lugubhuza,",
+        "Lwandis ingoma eligugu."
+      ]
+    }
+  ],
+  "revision": 1
+}

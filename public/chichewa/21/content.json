@@ -1,0 +1,84 @@
+{
+  "index": "021",
+  "number": 21,
+  "title": "Ndiri Kudza Kwa Yesu",
+  "title_english": "I Am Coming To The Cross",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiri kudza kwa Yesu, Ndasauka ndachimwa;",
+        "Zonse zanga ndisiya, Kukapeza moyotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ndikhulupira, Munafera inedi,",
+        "Mwa umphawi ndipempha, Mundipulumutsetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inde Inu ndifuna, Ndinachimwa kwambiri;",
+        "Yesu ati, Ndichotsa Zakuipa zakozo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ndikhulupira, Munafera inedi,",
+        "Mwa umphawi ndipempha, Mundipulumutsetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu zonse ndipatsa, Zili zanu tsopano,",
+        "Mtima wanga wonsewu, Muli mwini waketu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ndikhulupira, Munafera inedi,",
+        "Mwa umphawi ndipempha, Mundipulumutsetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndikukhulupirani, Mwazi wanu ndidziwa,",
+        "Wayeretsa inenso, Ndapachikwa ndi Khristu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ndikhulupira, Munafera inedi,",
+        "Mwa umphawi ndipempha, Mundipulumutsetu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yesu adzandidzaza Mtima wanga wonsewu,",
+        "Ine ndiri woyera, Yesu wanga nditama."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ndikhulupira, Munafera inedi,",
+        "Mwa umphawi ndipempha, Mundipulumutsetu."
+      ]
+    }
+  ],
+  "revision": 1
+}

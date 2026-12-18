@@ -1,0 +1,69 @@
+{
+  "index": "182",
+  "number": 182,
+  "title": "Bushiku Bulya",
+  "title_english": "Gleams Of The Golden Morning",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushiku bulya nabupalama; Yesu alaisa.",
+        "Ukwisa senda babusumino, Ukuya kumushi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yangu twamona mibengelele kutandule mfifi yonse!",
+        "Mibengelele yakwisa kwakwe, Nshishi shikesuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ilandwe ili lyalaya nomba konse mucalwe ci",
+        "Shibwinga nao tale kokola, Penga lyalalila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yangu twamona mibengelele kutandule mfifi yonse!",
+        "Mibengelele yakwisa kwakwe, Nshishi shikesuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bangeli bakwe akesa nabo, Mulu ukabeka,",
+        "Akesa senda abantu bakwe, Kuyo kushabe mfwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yangu twamona mibengelele kutandule mfifi yonse!",
+        "Mibengelele yakwisa kwakwe, Nshishi shikesuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tuka kumana nabatemwika. Abailya kale.",
+        "Akala bakumune filamba abo balelila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yangu twamona mibengelele kutandule mfifi yonse!",
+        "Mibengelele yakwisa kwakwe, Nshishi shikesuka."
+      ]
+    }
+  ],
+  "revision": 1
+}

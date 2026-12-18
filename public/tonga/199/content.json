@@ -1,0 +1,85 @@
+{
+  "index": "199",
+  "number": 199,
+  "title": "A Tulumbe Leza",
+  "title_english": "To God Be The Glory",
+  "hymnal_references": "CS 191 AH 144 CH 647 SDAH 341",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Tulumbe Mwami Nkwatucitila",
+        "Wa kayanda nyika wa tupa Jesu;",
+        "Waka fwila tonse watu nununa;",
+        "Wajula mulyango Tunjile tonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu mulumbe Leza nyika imvwe ijwi,",
+        "Mu mulumbe Leza, Inywe bantu bonse,",
+        "Bola kuli Tata mu Mwana wakwe,",
+        "Tumu tembaule nkwa tucitila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kunununwa kwakaulwa bulowa;",
+        "Ncisyomyo ca Mwami kuli ba syoma;",
+        "Mubisyi ubola a kumusyoma,",
+        "Ku fwambana zibi zya lekelelwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu mulumbe Leza nyika imvwe ijwi,",
+        "Mu mulumbe Leza, Inywe bantu bonse,",
+        "Bola kuli Tata mu Mwana wakwe,",
+        "Tumu tembaule nkwa tucitila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkunji nkwakacita akutuyisya,",
+        "Nkukomana kunji ku Mwana Leza;",
+        "Kuli sumpukide nkupati pati,",
+        "Cikankamanisya twabona Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu mulumbe Leza nyika imvwe ijwi,",
+        "Mu mulumbe Leza, Inywe bantu bonse,",
+        "Bola kuli Tata mu Mwana wakwe,",
+        "Tumu tembaule nkwa tucitila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkunji nkwatugwasya, Nkunji nkwatupa;",
+        "Atu komanisye mu Mwana wakwe",
+        "Tuya kukomana wa bola Jesu,",
+        "Mu bulemu bwakwe tuya kubona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu mulumbe Leza nyika imvwe ijwi,",
+        "Mu mulumbe Leza, Inywe bantu bonse,",
+        "Bola kuli Tata mu Mwana wakwe,",
+        "Tumu tembaule nkwa tucitila."
+      ]
+    }
+  ]
+}

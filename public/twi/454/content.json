@@ -1,0 +1,44 @@
+{
+  "index": "454",
+  "number": 454,
+  "title": "So Wunhu Sɛ Yesu Reba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "So wunhu sɛ Yesu reba",
+        "Wɔ soro munumkum mu?",
+        "Abɔfo mpempem ka Ne ho,",
+        "Hwɛ sɛ wɔatwa Ne ho 'hyia!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Merekɔ ahenni nom,",
+        "Wo ne me bɛkɔ 'nuonyam mu?",
+        "Haleluya! Kamfo Aw'rade."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wunhu sɛ hotefo rekɔ?",
+        "Tie sɛ wɔreteam wɔ wim,",
+        "Yesu serew, t'robɛnto bom,",
+        "Wobenya N'anuonyam bi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Merekɔ ahenni nom,",
+        "Wo ne me bɛkɔ 'nuonyam mu?",
+        "Haleluya! Kamfo Aw'rade."
+      ]
+    }
+  ],
+  "revision": 1
+}

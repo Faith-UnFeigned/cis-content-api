@@ -1,0 +1,49 @@
+{
+  "index": "029",
+  "number": 29,
+  "title": "Ube Na Ine",
+  "title_english": "Abide With Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ube naine kasuba kawa,",
+        "Mfimfi yafula ube naine!",
+        "No wakungafwa wine nshikwete,",
+        "We kafwa wandi ube na ine!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inshiku shandi shilepwa bwangu",
+        "Fintu fyamucalo fili fyafye,",
+        "Fyonse fili fyakupitilila,",
+        "We ushaluka ube na ine!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndekufwaya inshiku shonse pe",
+        "Uluse lobe lwaansha fyonse,",
+        "Ube intungulushi yandi,",
+        "Muli fyonsefye ube na ine!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nshatine kuti ube na ine,",
+        "Amacusho tekuti yancushe,",
+        "Wamfwa ukwansha kobe kulikwi?",
+        "Nkansha ne pantu uti na ine!"
+      ]
+    }
+  ],
+  "revision": 1
+}

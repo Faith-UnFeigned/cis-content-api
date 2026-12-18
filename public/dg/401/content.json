@@ -1,0 +1,41 @@
+{
+  "index": "401",
+  "number": 401,
+  "title": "Rompons ensemble...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rompons ensemble le pain à genoux,",
+        "Rompons ensemble le pain à genoux.",
+        "Quand je tombe à genoux,",
+        "Le regard tourné vers le ciel,",
+        "Ô Dieu, prends pitié de moi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Buvons ensemble le vin à genoux;",
+        "Buvons ensemble le vin à genoux.",
+        "Quand je tombe à genoux,",
+        "Le regard tourné vers le ciel,",
+        "Ô Dieu, prends pitié de moi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Louons ensemble le Père à genoux,",
+        "Louons ensemble le Père à genoux,",
+        "Quand je tombe à genoux,",
+        "Le regard tourné vers le ciel,",
+        "Ô Dieu, prends pitié de moi."
+      ]
+    }
+  ],
+  "revision": 1
+}

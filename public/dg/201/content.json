@@ -1,0 +1,48 @@
+{
+  "index": "201",
+  "number": 201,
+  "title": "Seigneur, quand vient...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Seigneur, quand vient l'obscurité,",
+        "Éclaire-nous de vérité,",
+        "Et, dans la paix de cette nuit,",
+        "Refais nos corps et nos esprits !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ta grâce efface les péchés;",
+        "À nous aussi, pardonne-les !",
+        "Délivre-nous de ce fardeau",
+        "Et nous aurons le vrai repos."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Si le sommeil nous fuit parfois,",
+        "Que notre esprit s'élève à toi,",
+        "Se souvenant d'intercéder",
+        "Pour ceux que tu nous as donnés."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Seigneur, tu veux, pour notre bien,",
+        "Après le jour, la nuit qui vient.",
+        "Dans ce repos, tu nous bénis,",
+        "Ô Père, ô Fils, ô Saint-Esprit !"
+      ]
+    }
+  ],
+  "revision": 1
+}

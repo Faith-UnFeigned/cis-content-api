@@ -1,0 +1,39 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Ilyo Yesu Alekwita",
+  "title_english": "While Jesus Whispers",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I-lyo Yesu alekwita, I-sa- mubi,",
+        "Tu-le-kupa-pati-la, I -sa- mubi.",
+        "No-mba nshita isu-ma, l-sa- mubi,",
+        "No-mba nshita yakwi-sa, l-sa mubi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U-le-pita cafi-na, l-sa- mubi,",
+        "Ye-su 'kase-nda co-be, l-sa- mubi,",
+        "Ilyo Yes' a-kute-mwa, I -sa- mubi,",
+        "E-u-katu-la i-we, l-sa- mubi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U-mfwa ishi-wi lya-kwe, l-sa- mubi,",
+        "I-so poke mapa-lo, I-sa- mubi",
+        "l-lyo Yesu a-lekwi-ta, I-sa- mubi,",
+        "Tu-le kupa-pati-la, I-sa- mubi."
+      ]
+    }
+  ],
+  "revision": 1
+}

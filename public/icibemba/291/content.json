@@ -1,0 +1,54 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "Ewalinga Fye Eka",
+  "title_english": "Worthy, Worthy Is The Lamb",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Mwana wa Mpanga. E walinga fye eka,",
+        "Yesu Mwana wa Mpanga; Wa--fwi--Ie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu-lumbi ku Mfu-mu, Mwimbe Haleluyah,",
+        "Lu-lumbi ku Mfu-mu, Ku-mwa-na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Leteni ubufumu, Bwise pwisha macusho",
+        "Leteni myake kana, Wa--shi--la."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu-lumbi ku Mfu-mu, Mwimbe Haleluyah,",
+        "Lu-lumbi ku Mfu-mu, Ku-mwa-na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kanshi 'fwe nshita shonse, Tubombe tumutashe.",
+        "Tusuke tumumone, Ku--Zi--yon',"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu-lumbi ku Mfu-mu, Mwimbe Haleluyah,",
+        "Lu-lumbi ku Mfu-mu, Ku-mwa-na."
+      ]
+    }
+  ],
+  "revision": 1
+}

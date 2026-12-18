@@ -1,0 +1,68 @@
+{
+  "index": "283",
+  "number": 283,
+  "title": "Ni Itute Ka Za Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni itute ka za Jesu, ni bonise musa wa Hae,",
+        "Ni bone puluso ya Hae, ni lilato la Hae Ku 'na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni utwe za Jesu, Ni utwe za Jesu;",
+        "Ni bone puluso ya Hae, Ni lilato la Hae ku 'na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni itute ka za Jesu, ni ka za lilato la Hae,",
+        "Moya, ba muluti waka, U ni bonise za Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni utwe za Jesu, Ni utwe za Jesu;",
+        "Ni bone puluso ya Hae, Ni lilato la Hae ku 'na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni utwe za Hae mwa linzwi, ni ku ambola ni Jesu,",
+        "Linzwi la Hae ni li utwe, Ni te ni nge li sepiso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni utwe za Jesu, Ni utwe za Jesu;",
+        "Ni bone puluso ya Hae, Ni lilato la Hae ku 'na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ka za Jesu fa lubona, maluwo, kanya, ki za Hae,",
+        "Kututa kwa 'muso wa Hae, ku ta kwa nabi ya kozo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni utwe za Jesu, Ni utwe za Jesu;",
+        "Ni bone puluso ya Hae, Ni lilato la Hae ku 'na."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,60 @@
+{
+  "index": "102",
+  "number": 102,
+  "title": "Moeng O Teng Mojako",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moeng O Teng Mojako, Mmulele;",
+        "(Bulela Mmoloki, O mmulele);",
+        "O na A le teng pele, Mmulele;",
+        "(Bulela Mmoloki, O mmulele);",
+        "Mmulele A ise A ye, Mmulele Moitshepi,",
+        "Jeso Morwa Modimo, Mmulele",
+        "(Bulela Mmoloki, O mmulele)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mmulele Pelo Ya Go A Tsene; Mmulele;",
+        "(Bulela Mmoloki O mmulele);",
+        "Fa O leta Oa feta, Mmulele;",
+        "(Bulela Mmoloki, O mmulele);",
+        "Mmulele ke tsal’a go, O tla go sireletsa,",
+        "Go ya ka bosakhutleng, Mmulele,",
+        "(Bulela Mmoloki, O mmulele)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Janong Wa Mo Utlwa? Mmulele:",
+        "(Bulela Mmoloki O mmulele);",
+        "Janong Mo itlhaolele, Mmulele;",
+        "(Bulela Mmoloki, O mmulele);",
+        "O eme fa mojako, O tla go fa boipelo,",
+        "O tlotle ina ja Gwe, Mmulele,",
+        "(Bulela Mmoloki, O mmulele)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Moeng Wa Legodimo, Mmulele",
+        "(Bulela Mmoloki, O mmulele);",
+        "O tla nna mo modirong, Mmulele;",
+        "(Bulela Mmoloki, O mmulele);",
+        "O tla go itshwarela, Fa tsa lefatshe di ile,",
+        "O tla go isa gae, Mmulele,",
+        "(Bulela Mmoloki, O mmulele)."
+      ]
+    }
+  ],
+  "revision": 1
+}

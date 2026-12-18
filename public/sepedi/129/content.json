@@ -1,0 +1,60 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Jeso Šegofatša",
+  "title_english": "Jesus, Come And Bless Us",
+  "hymnal_references": "CH 602",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jes 'o rile mo go phuthegetšeng",
+        "Ba babedi, ba bararo o gona",
+        "Re dumela lentšu re Khunamile",
+        "Jeso e tla o re šegofatše"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso šegofatša Ge re le mokhwi",
+        "Jeso šegofatša o  Be kgauswi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jeso o be o kopana le rena",
+        "Tla o be le rena Ka bosafeleng",
+        "Tla wena M'phološi Bonatša mogau",
+        "Ekwa šegofatša ge re rapela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso šegofatša Ge re le mokhwi",
+        "Jeso šegofatša o  Be kgauswi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jeso o re rute tumišo tša Go",
+        "E re ge re kgopela o kwe",
+        "Re tiiše tumelong, Le kholofelong",
+        "Re sekege ratong, lesedi, tseleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso šegofatša Ge re le mokhwi",
+        "Jeso šegofatša o  Be kgauswi"
+      ]
+    }
+  ]
+}

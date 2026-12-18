@@ -1,0 +1,47 @@
+{
+  "index": "333",
+  "number": 333,
+  "title": "Icyampa Kugendana N'Imana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Icyampa kugendana n'Imana,",
+        "Mu nzir'ijya mw'ijuru,",
+        "Nibyo byamber'umucy'ungeza,",
+        "Ku Mwana w'Intama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Garuka, Mukunzi garuka,",
+        "Ntumwa nziza y'amahoro,",
+        "Nang'ibyaha byakubabaje,",
+        "Bikantanya nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbega ngo ndagir'amahoro,",
+        "Ntazigera nibagirwa!",
+        "Ariko byansizemw'imvun'",
+        "itakungwa n'ab'isi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Icyo nagusimbuje cyose,",
+        "Uko cyaba kiri kose,",
+        "Mfasha nitandukanye nacyo,",
+        "Ngusenge wenyine."
+      ]
+    }
+  ]
+}

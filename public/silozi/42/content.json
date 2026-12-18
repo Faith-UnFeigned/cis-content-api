@@ -1,0 +1,65 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Ha Lu Zibi Nako",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha lu zibi nako, ya tat aha Jesu;",
+        "Mi liponiso , li lubonisa nako,",
+        "Muta a kuta, I taba nako ye nde;",
+        "Ha lu zibi nako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ta ta (u ta ta) lu yemele, lu tone,",
+        "U ta ta (u ta ta) aleluya, aleluya.",
+        "U ta ka bulena bwa kanya ya Ndatahe,",
+        "Ha lu zibi nako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'seli li ten' ku ya bata puluso;",
+        "Niti i ten' mwa buka ye sinuzwi,",
+        "Bu polofita bu supa nako yeo;",
+        "Ha lu zibi nako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ta ta (u ta ta) lu yemele, lu tone,",
+        "U ta ta (u ta ta) aleluya, aleluya.",
+        "U ta ka bulena bwa kanya ya Ndatahe,",
+        "Ha lu zibi nako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu ta lapela, maboni a nza tuka;",
+        "Lu ta sebeza mane Mulena ate,",
+        "Mi lu tabele ku bona zazi leo;",
+        "Ha lu zibi nako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ta ta (u ta ta) lu yemele, lu tone,",
+        "U ta ta (u ta ta) aleluya, aleluya.",
+        "U ta ka bulena bwa kanya ya Ndatahe,",
+        "Ha lu zibi nako."
+      ]
+    }
+  ],
+  "revision": 1
+}

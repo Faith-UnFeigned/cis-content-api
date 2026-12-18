@@ -1,0 +1,63 @@
+{
+  "title": "Waliwo Ensi Ennungi Ennyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndibafuula abavubi,",
+        "Abavubi ab’abantu",
+        "Ndibafuula abavubi",
+        "Mmwe mujje gyendi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmwe mujje gyendi,",
+        "Muyite nange,",
+        "Ndibafuula abavubi,",
+        "Mmwe mujje gyendi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wulira Yesu ayita,",
+        "Jjangu gyendi, jjangu gyendi,",
+        "Wulira Yesu ayita, Akuwummuze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmwe mujje gyendi,",
+        "Muyite nange,",
+        "Ndibafuula abavubi,",
+        "Mmwe mujje gyendi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu Kristo ajja kudda,",
+        "ajja mangu, ajja mangu",
+        "Yesu Kristo ajja mangu,kututwaala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmwe mujje gyendi,",
+        "Muyite nange,",
+        "Ndibafuula abavubi,",
+        "Mmwe mujje gyendi."
+      ]
+    }
+  ],
+  "revision": 1,
+  "number": 216,
+  "index": "216"
+}

@@ -1,0 +1,59 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Kuchengetwa Mumaoko AJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndachengetwa na Jesu, pachipfuwa chake,",
+        "Rudo rwakaparadzwa, Mweya wozorora,",
+        "Tereranyi ngirosi, Dzoimba kwandiri,",
+        "Mumundawo wembiri, Munyanza inokosha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndachengetwa na Jesu, Pachipfuwa chake,",
+        "Ropa rakaparadzwa, Mweya wozororo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndachengetwa naJesu, Kubva mudambudzo,",
+        "Nezviyedzo zvepasi, Handityi chitema,",
+        "Ndabviswa mukusuwa, Nemukutya kwese.",
+        "Asara matambudzo, nemasodzi mashoma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndachengetwa na Jesu, Pachipfuwa chake,",
+        "Ropa rakaparadzwa, Mweya wozororo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu, bako remwoyo, Iye andifira;",
+        "Dombo iro rekare, Ndosimbira imi",
+        "Ndomira ndakatiwa, Dima ripfuure;",
+        "Ndomirira dakara, Zuva ritirobuda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndachengetwa na Jesu, Pachipfuwa chake,",
+        "Ropa rakaparadzwa, Mweya wozororo."
+      ]
+    }
+  ],
+  "revision": 1
+}

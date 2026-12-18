@@ -1,0 +1,50 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Twanani Marito Ya Yesu",
+  "title_english": "Blessed Are They That Do",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twanani Marito Ya Yesu, I Marito Ya Vutomi;",
+        "Tsundzukani Leswaku Yesu U Te: “Ku Katekile La Endlaka”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Va Katekile Lava Endlaka, Ku Rhandza Ka Mukutsuri. Va Katekile Lava Endlaka, Ku Rhandza Yena Muvumbi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Swi Hi Pfuni Ku Va Vatwi, Ntsena Va Swo Switshembiso;",
+        "A Hi Ponisiwi Hi Swona Ntsena, “Ku Katekile La Endlaka”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Va Katekile Lava Endlaka, Ku Rhandza Ka Mukutsuri. Va Katekile Lava Endlaka, Ku Rhandza Yena Muvumbi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Va Ta Nghena Kaya Hi Ntsako, Va Tshunxiwe Swidyohweni;",
+        "Va Kwetsima Va Vangama Swinene, Va Dya Mihandzu Ya Vutomi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Va Katekile Lava Endlaka, Ku Rhandza Ka Mukutsuri. Va Katekile Lava Endlaka, Ku Rhandza Yena Muvumbi."
+      ]
+    }
+  ]
+}

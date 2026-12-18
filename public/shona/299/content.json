@@ -1,0 +1,68 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Garai Makafara",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwoyo yedu ngaifare, Tinogununguneyi",
+        "Kana ivo Baba vedu, Vachingotichengeta?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngatifare, ngatifare, Tinovona kupenya",
+        "Nzira yebasa yakanakisa, Kana tichifara"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Apo achitungamira, Kana izvo zvitema",
+        "Zvinozotikurirazve, Jesu anotibatsira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngatifare, ngatifare, Tinovona kupenya",
+        "Nzira yebasa yakanakisa, Kana tichifara"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kana tichirega basa, Tino rwadziwa mwoyo",
+        "Mumvuri unoswedera, Kuzodzinga rufaro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngatifare, ngatifare, Tinovona kupenya",
+        "Nzira yebasa yakanakisa, Kana tichifara"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O! vatsvene vanogara, Vachifarisisazve",
+        "Nzira yavo inopenya, Idayi zvakanaka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngatifare, ngatifare, Tinovona kupenya",
+        "Nzira yebasa yakanakisa, Kana tichifara"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,37 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Kor'Ugifit'Uburyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kor'ugifit'uburyo, Kora hakibona!",
+        "Jy'ukora no mu kime, Jy'ushir'ubute!",
+        "Kora no ku manyw'akaze! Ntucogore rwose!",
+        "Kora bugiye kwira, Mar'imirimo!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kora bugiye kwira! Kor'amanywa yose!",
+        "Komez'ukor'iteka, Ntukaruhuke!",
+        "Mu bihe byos'ukiriho, Ntugahweme rwose!",
+        "Komeza butarira, Mar'imirimo!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kora bugiye kwira! Ubu harabona.",
+        "Bugiye kugoroba, Gira n'ingoga!",
+        "Ugeze ko bwira rwose, Izuba rirenze,",
+        "Ntugatuze gukora, Mar'imirimo!"
+      ]
+    }
+  ]
+}

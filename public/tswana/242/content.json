@@ -1,0 +1,40 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Go Sego Kopano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go Sego Kopano Ya Rona Loratong,",
+        "Botsalano fano ’kete Jwa kwa legodimong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwa Pele Ga Rara, Re Thela Thapelo;",
+        "Re mongwe mo dilong tsotlhe, Le gone kgomotsong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Ya Lelelana, Re Thusanya Tirong,",
+        "Re ya futsafalelana Le kutlong botlhoko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fa Re Kgaogana, Re Utlwa Botlhoko;",
+        "Mme re tla nna re kopana Pelung Tsholofelong."
+      ]
+    }
+  ],
+  "revision": 1
+}

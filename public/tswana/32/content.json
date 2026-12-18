@@ -1,0 +1,68 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Morena Fika Ja Rona",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena Fika Ja Rona, Phemelo Tsatsing Ja Phefo",
+        "Re boloke mo dintelong, Phemelo tsatsing ja phefo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lefika ’le nonofileng, Moruti kwa go mogote,",
+        "Moeteledi wa rona, Phemelo tsatsing ja phefo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sekhukhu Le Tshireletso, Phemelo Tsatsing Ja Phefo;",
+        "Ga go poifo ya mmaba, Phemelo tsatsing ja phefo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lefika ’le nonofileng, Moruti kwa go mogote,",
+        "Moeteledi wa rona, Phemelo tsatsing ja phefo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Morwalela Lefa O Tla, Phemelo Tsatsing Ja Phefo;",
+        "Re iphitlha mo Modimong, Phemelo tsatsing ja phefo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lefika ’le nonofileng, Moruti kwa go mogote,",
+        "Moeteledi wa rona, Phemelo tsatsing ja phefo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lefika Je Le Boitshepo, Phemelo Tsatsing Ja Phefo",
+        "O nna mothusi wa rona, Phemelo tsatseng ja phefo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lefika ’le nonofileng, Moruti kwa go mogote,",
+        "Moeteledi wa rona, Phemelo tsatsing ja phefo."
+      ]
+    }
+  ],
+  "revision": 1
+}

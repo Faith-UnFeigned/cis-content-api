@@ -1,0 +1,57 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Naga Ya Geso",
+  "title_english": "The Homeland",
+  "hymnal_references": "CH 639",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naga ya gešo",
+        "Naga ya matšwalo",
+        "Ga go bošego gona",
+        "Dikoša tša gešo",
+        "Di dula ditsebeng",
+        "Go bohloko pelong",
+        "Ga go sehlabi kua gae",
+        "Moo ke batamelago",
+        "Ga go sehlabi kua gae",
+        "Moo ke batamelago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moren'a ka o mo gae",
+        "O na le mangeloi",
+        "Ga go na sebe gona",
+        "Ga go diteko kwa gae",
+        "Dikoša tša gešo",
+        "Di duma ditsebeng",
+        "Ge ke gopola gae",
+        "Dikeledi dia itšwela",
+        "Ge ke gopola gae",
+        "Dikeledi dia itšwela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Baagi ba kua gae",
+        "Ga mpiletša gona",
+        "Moo lehu, maswabi",
+        "Di sa tsenego ke gae",
+        "Naga ya gešo",
+        "Ya khutšo 'a godimo",
+        "Jeso o re tliša gae",
+        "Re rekolotšwe",
+        "Jeso o re tliša gae",
+        "Re rekolotšwe"
+      ]
+    }
+  ]
+}

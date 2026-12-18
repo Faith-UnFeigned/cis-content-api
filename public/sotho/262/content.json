@@ -1,0 +1,83 @@
+{
+  "index": "262",
+  "number": 262,
+  "title": "Ke Etseng Ka Jesu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke tla etsang ka Jesu? O eme pel’a ka.",
+        "Ka kobo e khubelu. O meutloa hlohong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ena ke potso joale. Karabo e tla ba efe?",
+        "Na ke tla thakhisa Jesu. Ke lese Barabas?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke tla lokolla sholu? Motho oa takatso?",
+        "Sebe kapa ’Moloki? Ke mang ea tla lahloa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ena ke potso joale. Karabo e tla ba efe?",
+        "Na ke tla thakhisa Jesu. Ke lese Barabas?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Potso ea ho loka hona. Sekala ha se thetsehe!",
+        "Mohau o oa qeaqea. Oa thothomela liatleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ena ke potso joale. Karabo e tla ba efe?",
+        "Na ke tla thakhisa Jesu. Ke lese Barabas?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uena tulo sa kahlolo, Na u ka lahla lefats’e?",
+        "Mohoo oa eketseha: Mo thakise! Mo thakhise!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ena ke potso joale. Karabo e tla ba efe?",
+        "Na ke tla thakhisa Jesu. Ke lese Barabas?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ha se bomolibe feela, Potso e tla ka matla.",
+        "E mamele Mokreste. Horeng tsohle tsa teko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ena ke potso joale, karabo e tla ba efe",
+        "Ke tla thakhisa Barnabas, Ke lokolle Morena"
+      ]
+    }
+  ],
+  "revision": 1
+}

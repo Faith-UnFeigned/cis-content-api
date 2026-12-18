@@ -1,0 +1,65 @@
+{
+  "index": "320",
+  "number": 320,
+  "title": "A Todo Semelhante Meu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A todo semelhante meu",
+        "Contarei que Deus é amor.",
+        "O mundo desconhece o bem",
+        "E Jesus, o Redentor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Falarei de Deus",
+        "E do Seu amor.",
+        "Para o mundo mostrarei Jesus,",
+        "Com maior fervor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Da eterna graça sem igual",
+        "Aos perdidos falarei,",
+        "Guiando-os deste mundo mau",
+        "Para os pés do amado Rei."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Falarei de Deus",
+        "E do Seu amor.",
+        "Para o mundo mostrarei Jesus,",
+        "Com maior fervor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mais vasto que o imenso mar",
+        "É de Deus o grande amor;",
+        "Por isso proclamá-lo-ei",
+        "Para todo pecador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Falarei de Deus",
+        "E do Seu amor.",
+        "Para o mundo mostrarei Jesus,",
+        "Com maior fervor."
+      ]
+    }
+  ],
+  "revision": 1
+}

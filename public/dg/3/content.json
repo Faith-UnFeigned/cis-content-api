@@ -1,0 +1,50 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Il est tant de beautés",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Il est tant de beautés en ce monde,",
+        "Merveilles qui s'offrent à moi!",
+        "Mais je sais, mon Seigneur, que rien n'égalera",
+        "Le grand amour qui me vient de toi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rien ne me séparera,",
+        "Mon Seigneur et mon Roi,",
+        "De l'amour que tu as pour moi.",
+        "Rien ne me séparera,",
+        "Mon Seigneur et mon Roi,",
+        "De l'amour que tu as pour moi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni la mort, ni la vie, ni les ombres,",
+        "Non rien ne t'éloigne de moi.",
+        "Ton amour généreux qui me suit pas à pas",
+        "Me libère et me montre la voie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rien ne me séparera,",
+        "Mon Seigneur et mon Roi,",
+        "De l'amour que tu as pour moi.",
+        "Rien ne me séparera,",
+        "Mon Seigneur et mon Roi,",
+        "De l'amour que tu as pour moi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,71 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "'Monene Nakwegene?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Segi yokorwanerera,",
+        "'Keene noboronge",
+        "'Segi ndoro yokorwania,",
+        "chinguru chi'omosunte",
+        "Baremu barigirie,",
+        "Eri'ere nakwegene?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monene Nakwegene,",
+        "Nomoe, obonene",
+        "Rem' okwane nomokia,",
+        "Eri'ere nakwegene?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rora bacha nendamwamu,",
+        "Nechinguru chi'omobe",
+        "Nechinguru chi'omobisa",
+        "korw' ense y'omosunte,",
+        "'Baremu barigirie,",
+        "Eri' ere nakwegene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monene Nakwegene,",
+        "Nomoe, obonene",
+        "Rem' okwane nomokia,",
+        "Eri'ere nakwegene?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tata igo atoroche,",
+        "'Malaik' atotoria",
+        "Yeso ner' Omorai oito,",
+        "titokonyara kogwa",
+        "Baremu nababua,",
+        "Eri' ere nakwegene?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monene Nakwegene,",
+        "Nomoe, obonene",
+        "Rem' okwane nomokia,",
+        "Eri'ere nakwegene?"
+      ]
+    }
+  ],
+  "revision": 2
+}

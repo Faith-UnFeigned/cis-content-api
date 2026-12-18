@@ -1,0 +1,53 @@
+{
+  "index": "294",
+  "number": 294,
+  "title": "Jesu Ngukuuma Thuutha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ ngũkuuma thuutha, Tondũ nĩũranjĩta,",
+        "Ngũũka ngwĩhokete ma, ũnginyie matu-inĩ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩngũũka Jesũ, Nĩngũũka Jesũ,",
+        "Ngũrũmĩrĩre o ro handũ hothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tũitho no twage kuona, Na tũgũrũ no tũũre,",
+        "O na hinya no njage, No we wĩ na hinya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩngũũka Jesũ, Nĩngũũka Jesũ,",
+        "Ngũrũmĩrĩre o ro handũ hothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kĩeha na thĩĩna nĩ thũ, meehia maahinga njĩra,",
+        "Ndĩiyuragwo nĩ hinya, Ndakũrũmĩrĩra."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩngũũka Jesũ, Nĩngũũka Jesũ,",
+        "Ngũrũmĩrĩre o ro handũ hothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

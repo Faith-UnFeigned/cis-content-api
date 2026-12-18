@@ -1,0 +1,49 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Tsoga Kgothala",
+  "title_english": "Awake, My Soul",
+  "hymnal_references": "AH 323 CH 355",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsoga kgothala moy",
+        "'a ka O ko tšwele pele",
+        "Ba sebotša legodimong",
+        "Mphapahlogo ruri"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke 'ntšu la ya Legodimong",
+        "Leo le go bitšago",
+        "Le ne moputso wa Gagwe",
+        "Go eo a kgothetseng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Leru la ba go hlatsetsang",
+        "Le go bokanetse",
+        "Lebala ka te fetileng",
+        "Kodumela pele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mophološi ke mothomi",
+        "wa lebelo lekhwi",
+        "Re tlo bea naong tša 'Gwe",
+        "Meputso ya rena"
+      ]
+    }
+  ]
+}

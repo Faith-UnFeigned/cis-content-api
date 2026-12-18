@@ -1,0 +1,53 @@
+{
+  "index": "193",
+  "number": 193,
+  "title": "Nzira Yake Newe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Unoda kuraramira Jesu vohere? Ungafamba naye here panzira?",
+        "Ungamupe here yese mitoro yako? Bvumira kuda kwake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Masmb’ Ake angakupindura, Ropa rake rino sunungura,",
+        "Ropa rake rinokuchenura; Mwoyo, nekuzokusunungura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unoda kusunungurwa na Jesu here? Unoda runyararo rwake here?",
+        "Unoda kuponiswa usazo putsike? Bvumira kuda kwake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Masmb’ Ake angakupindura, Ropa rake rino sunungura,",
+        "Ropa rake rinokuchenura; Mwoyo, nekuzokusunungura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Unoda zororo muvushe hwake here? Ungedza simba rakevo here?",
+        "Ungamushandira nemwoyo wese here? Bvumira kuda kwake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Masmb’ Ake angakupindura, Ropa rake rino sunungura,",
+        "Ropa rake rinokuchenura; Mwoyo, nekuzokusunungura."
+      ]
+    }
+  ],
+  "revision": 1
+}

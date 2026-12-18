@@ -1,0 +1,72 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "’Ndiri Wenyu Tenzi’",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiri wenyu Tenzi, Ndanzwa Izwi, Rataura nerudo,",
+        "Ndinoda kusimba murudairo. Ndiwe petyo nemwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipfuwe-nyi Petyo naTenzi: (Pe-tyo pe-tyo)",
+        "Petyo nemuchinjiko. Ndipfuwenyi ndiwe",
+        "Petyo naTenzi, Petyo nedivi renyu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndipirenyi kubasaro renyu, nesimbaro retsitsi",
+        "Mweya wangu utarise imwi, nerudo ruwe rwenyu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipfuwe-nyi Petyo naTenzi: (Pe-tyo pe-tyo)",
+        "Petyo nemuchinjiko. Ndipfuwenyi ndiwe",
+        "Petyo naTenzi, Petyo nedivi renyu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndine rufaro Tenzi panguva ndiri-pamberi penyu,",
+        "Ndichipfugama nemwizve Mwari Tichitaurirana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipfuwe-nyi Petyo naTenzi: (Pe-tyo pe-tyo)",
+        "Petyo nemuchinjiko. Ndipfuwenyi ndiwe",
+        "Petyo naTenzi, Petyo nedivi renyu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kune rudo rwondisingazivi, Dakara ndiswikeko;",
+        "Rufaro rwo-ndisingasvikiri, Dakara ndiwe nemwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndipfuwe-nyi Petyo naTenzi: (Pe-tyo pe-tyo)",
+        "Petyo nemuchinjiko. Ndipfuwenyi ndiwe",
+        "Petyo naTenzi, Petyo nedivi renyu."
+      ]
+    }
+  ],
+  "revision": 1
+}

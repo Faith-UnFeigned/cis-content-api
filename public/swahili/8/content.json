@@ -1,0 +1,68 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Unisikie Ninapolia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Unisikie ninapolia, uje Mkombozi,",
+        "Moyo wangu hukutazamia, uje Mkombozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimepotea mbali na kwangu, nimetanga peke",
+        "yangu, Unichukulie sasa kwako, uje Mkombozi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sina pahali pa kupumzika, uje Mkombozi,",
+        "Unipe raha, nuru, uzima, uje Mkombozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimepotea mbali na kwangu, nimetanga peke",
+        "yangu, Unichukulie sasa kwako, uje Mkombozi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nimechoka, Njia ni ndefu uje Mkombozi,",
+        "Macho yako kuona nataka, uje Mkombozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimepotea mbali na kwangu, nimetanga peke",
+        "yangu, Unichukulie sasa kwako, uje Mkombozi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bwana, daima hutanidharau, uje Mkombozi, Kilio",
+        "changu utanijibu, uje Mkombozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimepotea mbali na kwangu, nimetanga peke",
+        "yangu, Unichukulie sasa kwako, uje Mkombozi."
+      ]
+    }
+  ],
+  "revision": 1
+}

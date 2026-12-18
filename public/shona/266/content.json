@@ -1,0 +1,53 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Jesu Ndokutewera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ndokutewera, Muri kundidaidza",
+        "Ndinouya kuenda, Nemwi kumusha’ko"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokutevera, Ndokutevera",
+        "Ndokutevera kwese unoenda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Maziso angatadze,Makumbo akuhunwa",
+        "Ndaneta asi Imwi, Murisimba rangu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokutevera, Ndokutevera",
+        "Ndokutevera kwese unoenda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Urombo nekushaya, Zvitadzo zveubenzi",
+        "Zvingandiputsa, Asi ndinokutevera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokutevera, Ndokutevera",
+        "Ndokutevera kwese unoenda"
+      ]
+    }
+  ],
+  "revision": 1
+}

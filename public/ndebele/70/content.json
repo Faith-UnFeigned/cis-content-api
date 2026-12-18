@@ -1,0 +1,83 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "S’oma Kanjani Ekwahlulelweni?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nxa uJes’ ebutha izizwe Ukuma ngapambi kwAkhe;",
+        "Si zobonakala kanjani: Ukamkel’ ukwahlulelwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokuma kanjani thina le? Ngelanga leli elikhulu;",
+        "Ekwahlulelweni kwabantu, Ngelanga lel’ elikhulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kumb’ uMsindisi u yakusho? \"Khuhle ncek’ elungileyo;\"",
+        "Mhlaumbe ngokuthuthumela, Si zoxoshwa ngakuYena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokuma kanjani thina le? Ngelanga leli elikhulu;",
+        "Ekwahlulelweni kwabantu, Ngelanga lel’ elikhulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U yabathabela abAkhe Lab’ abahophau lwAkhe;",
+        "U yabagqokisa ngobuhle, Sebe guqile ngakuYe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokuma kanjani thina le? Ngelanga leli elikhulu;",
+        "Ekwahlulelweni kwabantu, Ngelanga lel’ elikhulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Masibe ngabalindileyo Ngeziban’ ezikhanyayo;",
+        "Nxa uMyeni esesibiza, Si lungele ukundiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokuma kanjani thina le? Ngelanga leli elikhulu;",
+        "Ekwahlulelweni kwabantu, Ngelanga lel’ elikhulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ngenhliziy’ ebhek’ ezulwini Nasekubekezeleni;",
+        "Nxa ukuhamba ku phelile, Si zobon’ ubuso bAkhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokuma kanjani thina le? Ngelanga leli elikhulu;",
+        "Ekwahlulelweni kwabantu, Ngelanga lel’ elikhulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

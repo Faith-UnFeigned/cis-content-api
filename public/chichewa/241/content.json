@@ -1,0 +1,73 @@
+{
+  "index": "241",
+  "number": 241,
+  "title": "Dziko Labwino",
+  "title_english": "Beulah Land",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndapeza dziko lokoma, Ndi zinthu zonse ndi zanga;",
+        "Zokometsetsa konseko, Usiku wandicokera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, dzikolo, lokomalo, Pa phiri lokometsalo,",
+        "Ndipenyetsetsa ku Nyanja, Manyumba andikonzera,",
+        "Ndiyang’anitsa dzikolo, Komwe ndidzakhalitsako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiyenda ndi Mpulumutsi, Andikondwera m’njiramo;",
+        "Anditsogolera bwino, Kumwamba ndikafikeko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, dzikolo, lokomalo, Pa phiri lokometsalo,",
+        "Ndipenyetsetsa ku Nyanja, Manyumba andikonzera,",
+        "Ndiyang’anitsa dzikolo, Komwe ndidzakhalitsako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mphepo zinunkhira bwino, Za mitengo ya dzikolo,",
+        "Maluwa nao safota, Mitsinje simaumako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, dzikolo, lokomalo, Pa phiri lokometsalo,",
+        "Ndipenyetsetsa ku Nyanja, Manyumba andikonzera,",
+        "Ndiyang’anitsa dzikolo, Komwe ndidzakhalitsako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mphepo za kumadzulozo, Ndi nyimbo kumwambako,",
+        "Angelo onyezimira Ayimba za mphamvu zace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, dzikolo, lokomalo, Pa phiri lokometsalo,",
+        "Ndipenyetsetsa ku Nyanja, Manyumba andikonzera,",
+        "Ndiyang’anitsa dzikolo, Komwe ndidzakhalitsako."
+      ]
+    }
+  ],
+  "revision": 1
+}

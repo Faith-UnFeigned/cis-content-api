@@ -1,0 +1,43 @@
+{
+  "index": "365",
+  "number": 365,
+  "title": "Dor'Umwami Yes'Araje",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dor'Umwami Yes'araje,",
+        "Nguriya araje mu bicu.",
+        "Ashagawe n'abamarayika,",
+        "Benshi batabarika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndatwaranira rwose,",
+        "Kugera mw'ijuru heza.",
+        "Haleluya Yesu nahimbazwe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Reb'abera bazamurwa,",
+        "Baririmb'indirimbo nziza.",
+        "Impanda zirangurura,",
+        "Mbega ngo Yes'aramwenyura!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndatwaranira rwose,",
+        "Kugera mw'ijuru heza.",
+        "Haleluya Yesu nahimbazwe!"
+      ]
+    }
+  ]
+}

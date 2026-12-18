@@ -1,0 +1,44 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Karibu Sana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Karibu sana univute, karibu sana daima niwe,",
+        "Bwana napenda unishike, unilinde nisitengwe nawe,",
+        "Unilinde nisitengwe nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Karibu sana sina kitu, sina sadaka kwa Bwana Yesu,",
+        "Isipokuwa moyo wangu, uutakase katika damu,",
+        "Uutakase katika damu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Karibu sana wewe nami ninafurahi kuacha dhambi,",
+        "Anasa zote na kiburi, nipe niliyemsulibisha,",
+        "Nipe niliyemsulibisha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Karibu ssana hata mwisho, hata mbinguni nisimamapo,",
+        "Daima dawamu niwepo, nitakapoona uso wako,",
+        "Nitakapoona uso wako."
+      ]
+    }
+  ],
+  "revision": 1
+}

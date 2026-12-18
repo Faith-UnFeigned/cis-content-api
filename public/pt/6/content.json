@@ -1,0 +1,35 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Por Belezas Naturais",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Por belezas naturais, pelo azul do lindo céu,",
+        "Por encantos imortais, ó Senhor, ao trono Teu",
+        "Se erguerá, e com fervor, nossa voz em Teu louvor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Por amigos e irmăos, pela luz do puro amor,",
+        "Por poderem nossas măos trabalhar em Teu favor,",
+        "Se erguerá, também, Senhor, nossa voz em Teu louvor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Por Jesus, o Salvador, que por nós morreu na cruz,",
+        "Pelo Espírito de amor que ŕ verdade nos conduz,",
+        "Se erguerá, também, Senhor, nossa voz em Teu louvor."
+      ]
+    }
+  ],
+  "revision": 1
+}

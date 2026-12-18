@@ -1,0 +1,64 @@
+{
+  "index": "047",
+  "number": 47,
+  "title": "Yeso Omotoria Bethlehemu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yes' Omotoria Bethlehemu,",
+        "'S'obweri bw'ororo n'obosoku;",
+        "Nakumirie buna antoririe,",
+        "Agacha kondigia.",
+        "Agatha kondigia,",
+        "Agacha kondigia",
+        "Nakumirie buna antoririe,",
+        "Agacha kondigia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yes' Omotoria ase Kalwari,",
+        "Agaakan' esir' akamboria;",
+        "Naichanire ng'aki yabete bo,",
+        "Ere agankwera",
+        "Ere agankwera,",
+        "Ere agankwera",
+        "Naichanire ng'aki yabete bo,",
+        "Ere akandigia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yes' Omotori' one korwa kare,",
+        "'Kandigia konare gotayaya",
+        "As' obwororo agansorora,",
+        "Er' akandangeria",
+        "Er' akandangeria,",
+        "Er' akandangeria",
+        "As' obwororo agansorora,",
+        "Er' akandangeria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Motori'one nache korw' Igoro,",
+        "Bun'eira yaye egoteba",
+        "O nimorore ere kagocha,",
+        "Gochicha konyoyia",
+        "Gochicha konyoyia,",
+        "Gochicha konyoyia",
+        "O nimorore ere kagocha,",
+        "Gochicha konyoyia."
+      ]
+    }
+  ],
+  "revision": 2
+}

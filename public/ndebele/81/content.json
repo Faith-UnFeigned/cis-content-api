@@ -1,0 +1,38 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Qina, Bu Yeza Ubusuku",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Qina ku yez’ ukuhlwa; Qin’ imin’ i khona.",
+        "Namazol’ a sekhona; Imbal’ i hluma;",
+        "Ku se khon’ ukukhanya, Qin’ imin’ i khona;",
+        "Qina ku yez’ ukuhlwa, Kophela konke!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Qina ku yez’ ukuhlwa, Li zoshon’ ilanga.",
+        "Sebenz’ imini yonke, U nga phumuli;",
+        "Yenza ku gcwale konke, Ku nga phuthi lutho;",
+        "Qina ku yez’ ukuhlwa, Kophela konke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Qina ku yez’ ukuhlwa, A yez’ amathunzi.",
+        "Laphay’ entshonalanga, se ku ntambama;",
+        "Qina sekuzophela, Zama u kuthale;",
+        "Ngoba ku yez’ ukuhlwa, Kophela konke."
+      ]
+    }
+  ],
+  "revision": 1
+}

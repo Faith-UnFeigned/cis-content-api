@@ -1,0 +1,38 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Ndifuna Wena Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndifuna wena Yesu Kuba ndilihlwempu;",
+        "Ndingobhadulayo Andinant’ emhlabeni;",
+        "Ndifuna wena Yesu Ndikhaph’ endleleni;",
+        "Ndikhokele, Nkosi, Ndiphe amandla aKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndifuna yen’ uYesu Andikhathalele,",
+        "Ndimxelel’ izilingo zam Nenkathazo zam.",
+        "Ndifun’ uMoy’ oNgcwele Az’ andifundise,",
+        "Ndifundiswe ngoYesu Ndibone iMvana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O, Yesu oligugu Kufuph’ ukubona,",
+        "Ndihlal’ etronen’ yaKho Ndirhanqwe nguMnyama.",
+        "Ndiyakonwaba apha nabathengiweyo,",
+        "Ndicule ndingaphezi Phambi kweNkosi yam."
+      ]
+    }
+  ],
+  "revision": 1
+}

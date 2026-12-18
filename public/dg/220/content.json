@@ -1,0 +1,74 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Jésus, apprends-moi",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "Jésus, apprends-moi, je t'en prie,",
+        "À vivre selon ton Esprit.",
+        "Jésus, apprends-moi, je t'en prie,",
+        "À vivre selon ton Esprit."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Seigneur, voici tout mon péché",
+        "D'hier, d'aujourd'hui, de demain.",
+        "Je ne peux pratiquer le bien;",
+        "Merci de m'avoir pardonné."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jésus, apprends-moi, je t'en prie,",
+        "À vivre selon ton Esprit.",
+        "Jésus, apprends-moi, je t'en prie,",
+        "À vivre selon ton Esprit."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Seigneur, je ne désire pas",
+        "Laisser le péché vivre en moi.",
+        "Tu peux me montrer, chaque fois,",
+        "Ce qui dans mon cœur ne va pas."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jésus, apprends-moi, je t'en prie,",
+        "À vivre selon ton Esprit.",
+        "Jésus, apprends-moi, je t'en prie,",
+        "À vivre selon ton Esprit."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Seigneur, fais ce que tu voudras;",
+        "Ma vie maintenant est à toi.",
+        "Je veux être prêt au combat",
+        "En sachant que tu vis en moi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jésus, apprends-moi, je t'en prie,",
+        "À vivre selon ton Esprit.",
+        "Jésus, apprends-moi, je t'en prie,",
+        "À vivre selon ton Esprit."
+      ]
+    }
+  ],
+  "revision": 1
+}

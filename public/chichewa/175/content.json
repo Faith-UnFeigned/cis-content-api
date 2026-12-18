@@ -1,0 +1,49 @@
+{
+  "index": "175",
+  "number": 175,
+  "title": "Mpulumutsi, Mbusa Wathu",
+  "title_english": "Saviour, Like A Shepherd",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpulumutsi, Mbusa wathu, Mutitsogolere ’fe;",
+        "Mutiwete, mutisunge, M’khola mwanu tinkemo;",
+        "Yesu wathu, Yesu wathu, Mnatigula ana ’nu,",
+        "Yesu wathu, Yesu wathu, Mnatigula ana ’nu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndife anu, mutikonda, Mutiperekeze ’fe,",
+        "Mchotse nsoni ndi zoipa, Mbweze osocherawo;",
+        "Yesu wathu, Yesu wathu, Mumve mapempherowo,",
+        "Yesu wathu, Yesu wathu, Mumve mapempherowo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munanena mulandira Osauka omwewo;",
+        "Inu ndinu wa chifundo, Ndi wopulumutsayo;",
+        "Yesu wathu, Yesu wathu, Tidzatu, tiana ’fe,",
+        "Yesu wathu, Yesu wathu, Tidzatu, tiana ’fe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tifunitsa Inu tere, Chifuniro chanucho;",
+        "Mbuye wathu, Mpulumutsi, Mutikonze mkatimo.",
+        "Yesu wathu, Yesu wathu, Mtikondebe ana ’fe.",
+        "Yesu wathu, Yesu wathu, Mtikondebe ana ’fe."
+      ]
+    }
+  ],
+  "revision": 1
+}

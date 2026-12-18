@@ -1,0 +1,49 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "E Seng Nna Kreste",
+  "title_english": "Not I But Christ",
+  "hymnal_references": "CH 271",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E seng nna, Krest 'a retw 'a tumišwe",
+        "A gole a bonwe a tsejwe",
+        "E seng nna, Kreste, Tebelelong, modirong",
+        "Kreste kakanyong, Le mafokong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E seng nna, Ke Kreste Yo 'a homotšang",
+        "Ke le bohlokingle selling",
+        "Kreste go emiša, Morwalo o imelang",
+        "Boima go homotša letsogo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kreste fela e seng mellae",
+        "Kreste fela e seng dipapadi",
+        "Kreste fela e seng go ikgodiša",
+        "Kreste fela gose bonwe nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "E seng nna ke Kreste o neya tšohle",
+        "Kreste matla le bophelo bja ka",
+        "Kreste fela mmeleng, Bophelong, Moyeng",
+        "Kreste fela le ka bosafeleng"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "index": "253",
+  "number": 253,
+  "title": "UMalusi Umile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nank’ umalusi umile, Enobuhle bonke;",
+        "Yiva ubiza izimvu, Aziwole zonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "\"Mazize kum apha zonke, Ngobulali bazo;\"",
+        "\"Kwakungenxa yezi zimvu Ukufa kweNkosi.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sinikela kuWe, Nkosi, Ezo zimvu zaKho;",
+        "Sizizimvu zaKho thina, Nabantwana bethu."
+      ]
+    }
+  ],
+  "revision": 1
+}

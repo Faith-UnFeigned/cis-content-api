@@ -1,0 +1,68 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Uratya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ilanga liya tshona, Izulu liya phumza,",
+        "Linda uz’ uthandaze, Ubusuku bukhanyis’ izibane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele, ngcwele, ngcwele ku-Yehova;",
+        "Izulu kwa nomhlaba ziyambonga uBawo, u-Somandla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkosi yokuphila kwam, Izulu likhaya lam,",
+        "Sibutha amadinga ombuso wokulunga; wasithenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele, ngcwele, ngcwele ku-Yehova;",
+        "Izulu kwa nomhlaba ziyambonga uBawo, u-Somandla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ukuhlwa kusondele, Ngofefe yenz’ inceba,",
+        "Ubuso nobukhosi busithwe zinkwenkwezi, Uyingcwele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele, ngcwele, ngcwele ku-Yehova;",
+        "Izulu kwa nomhlaba ziyambonga uBawo, u-Somandla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Xa singasaboniyo Ubusuku nemini,",
+        "Nkosi yaz’ ingelosi, Makufike ukusa Buka-Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele, ngcwele, ngcwele ku-Yehova;",
+        "Izulu kwa nomhlaba ziyambonga uBawo, u-Somandla."
+      ]
+    }
+  ],
+  "revision": 1
+}

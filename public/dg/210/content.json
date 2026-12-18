@@ -1,0 +1,53 @@
+{
+  "index": "210",
+  "number": 210,
+  "title": "Ô Seigneur suprême",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ô Seigneur suprême,",
+        "Dieu toujours le même,",
+        "Daigne entendre ceux qui t'aiment !",
+        "L'ange au ciel t'adresse",
+        "Son chant d'allégresse",
+        "Pour te célébrer sans cesse.",
+        "Nous aussi, nous voici",
+        "Pour te rendre hommage,",
+        "Dieu seul bon, seul sage !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Que dans la lumière",
+        "Notre âme en prière",
+        "S'ouvre à ton amour, ô Père !",
+        "Chaque instant qui passe",
+        "Nous redit ta grâce,",
+        "Toute crainte en nous s'efface.",
+        "Ô Dieu fort, reste encor’",
+        "Notre confiance,",
+        "Même en la souffrance !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pour nous, dans le monde,",
+        "Sur toi seul se fonde",
+        "Tout espoir de paix profonde.",
+        "Grâce salutaire,",
+        "Dans ce jour, viens faire",
+        "De nos cœurs ton sanctuaire !",
+        "Gloire à toi, divin roi,",
+        "Qui nous fortifies",
+        "Par l'Esprit de vie."
+      ]
+    }
+  ],
+  "revision": 1
+}

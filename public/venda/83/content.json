@@ -1,0 +1,53 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Vhathu Vhothe Kha Ri Imbe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vhathu rothe kha ri imbe, ri rende dzina la Yesu;",
+        "Ndi dzina li ri tshidzaho, rendani dzina la Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri li khethe-vho, ri li khethe-vho;",
+        "Ri li khethe-vho, ri li khethe-vho; dzina la Yesu Murena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu ndi Mutshidzi washu, rendani dzina la Yesu;",
+        "Mu rendeni nga dzithendo, ni rende dzina la Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri li khethe-vho, ri li khethe-vho;",
+        "Ri li khethe-vho, ri li khethe-vho; dzina la Yesu Murena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "li ri tanzwa zwivhi zwashu, rendani dzina la Yesu;",
+        "Yesu o fulufhedzea, rendani dzina la Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri li khethe-vho, ri li khethe-vho;",
+        "Ri li khethe-vho, ri li khethe-vho; dzina la Yesu Murena."
+      ]
+    }
+  ],
+  "revision": 1
+}

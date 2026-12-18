@@ -1,0 +1,68 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Mlango Uko wa Wema",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mlango uko wa wema, mlango wazi huo,",
+        "Yesu ameufungua, na hakuna kufunga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlango wazi ajabu, uliachwa wazi kwangu.",
+        "Kwangu, Kwangu? Wazi wazi kwangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mlango hukaa wazi, watu waokolewe.",
+        "Maskini na matajiri, wa mataifa yote."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlango wazi ajabu, uliachwa wazi kwangu.",
+        "Kwangu, Kwangu? Wazi wazi kwangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maadam mlango wazi, rafiki kaza mwendo,",
+        "Msalaba ukubali, amana ya upendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlango wazi ajabu, uliachwa wazi kwangu.",
+        "Kwangu, Kwangu? Wazi wazi kwangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Msalaba tutabeba, daima na furaha,",
+        "‘Pendo wa Yesu hushinda, tunainama kwake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlango wazi ajabu, uliachwa wazi kwangu.",
+        "Kwangu, Kwangu? Wazi wazi kwangu."
+      ]
+    }
+  ],
+  "revision": 1
+}

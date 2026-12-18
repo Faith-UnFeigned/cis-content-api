@@ -1,0 +1,63 @@
+{
+  "index": "158",
+  "number": 158,
+  "title": "Fwamba Buzuba",
+  "title_english": "Hasten On Glad Day",
+  "hymnal_references": "CS 589",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I kutebula kwa nyika kwaswena,",
+        "Mwami uita batebuli bakwe,",
+        "Michelo yabizwa koonse koonse,",
+        "Yali bambila kuti &#212;tebulwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buzuba &#201;&#201;&#201;&#201;Bola",
+        "Kobweza &#201;&#201;&#201;.Micelo",
+        "Tutole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cifumo fum &#212;eco buzuba obo,",
+        "Bwaswena afwafwi myaka yainda,",
+        "Zibi zyavulisya munyika eyi,",
+        "Atu libambile cindi camana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buzuba &#201;&#201;&#201;&#201;Bola",
+        "Kobweza &#201;&#201;&#201;.Micelo",
+        "Tutole"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulimo iwa luyando mubotu,",
+        "Mulonga ukunka kuzwa ku julu,",
+        "Luyando lutu tamba ku mulimo",
+        "I micelo mibotu ya luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buzuba &#201;&#201;&#201;&#201;Bola",
+        "Kobweza &#201;&#201;&#201;.Micelo",
+        "Tutole"
+      ]
+    }
+  ]
+}

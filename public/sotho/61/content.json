@@ -1,0 +1,68 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Se Seng Ka Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Boholo ka Jesu ke tsebe, Boholo ka mohau ke bonts’e.,",
+        "Ke bone poloko ea Hae; Lerato le Ea nchoetseng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Se seng ka Jesu, ho hong ka Jesu oa ka,",
+        "Se seng ka poloko ea Hae, se seng ha hoba A nchoetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Qoqa se seng ka Jesu, Le ka kelello ea Hae;",
+        "Moea oa Molimo mphe, Ho tseba ka Jesu oa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Se seng ka Jesu, ho hong ka Jesu oa ka,",
+        "Se seng ka poloko ea Hae, se seng ha hoba A nchoetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ithute se seng ka Jesu, Atamela ka thapelo;",
+        "Mamela lentsoe la Hae; Bolella ba bang ka Eena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Se seng ka Jesu, ho hong ka Jesu oa ka,",
+        "Se seng ka poloko ea Hae, se seng ha hoba A nchoetse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Se seng ka Jesu Morena, Ka setulo sa borena;",
+        "Paka taba tseo le uena; Le ka tsa ho khutla ha Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Se seng ka Jesu, ho hong ka Jesu oa ka,",
+        "Se seng ka poloko ea Hae, se seng ha hoba A nchoetse."
+      ]
+    }
+  ],
+  "revision": 1
+}

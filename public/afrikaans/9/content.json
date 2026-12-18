@@ -1,0 +1,44 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Prys Die Heer Met Blye Galme",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Prys die Heer met blye galme,",
+        "O my siel, daar's ryke stof;",
+        "Heel my lewe sal ek psalme",
+        "Juigend sing Sy naam tot lof",
+        "En solank ek lig geniet,",
+        "Hom verhoog in elke lied."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moet geen hoop op mense bou nie;",
+        "Waar kom tog jou hulp vandaan?",
+        "As jy nie op God vertrou nie,",
+        "Sal hul jou beskaamd laat staan.",
+        "Keer hul na die aarde weer,",
+        "Stort hul planne met hul neer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Salig Hy wat in die lewe",
+        "Op die God van jakob steun;",
+        "Hy wat Hom tot God begewe",
+        "As die onweer om Hom dreun;",
+        "Wat Sy hoop in elke lot",
+        "Vestig op die Heer Sy God."
+      ]
+    }
+  ],
+  "revision": 1
+}

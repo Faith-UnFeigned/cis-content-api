@@ -1,0 +1,66 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "E-kwa Lentšu La Modiši",
+  "title_english": "Hark! 't Is The Shepherd's Voice",
+  "hymnal_references": "AH 347 CH 625",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekwa lentšu la modiši",
+        "Kwa sethokgweng ka leswiswing",
+        "A bitša tše di timetšeng",
+        "Kgole le lešaka la 'Gwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Di tsenyeng, di tsenyeng",
+        "di tšwa kgole dithabeng",
+        "Di tsenyeng, di tsenyeng",
+        "Di tlišeng go Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke mang yo'a ka mo thušago",
+        "Go nyaka ba ba timetšeng",
+        "Ke mang yo'a ka dibušang",
+        "Moo di ka bang polokegong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Di tsenyeng, di tsenyeng",
+        "di tšwa kgole dithabeng",
+        "Di tsenyeng, di tsenyeng",
+        "Di tlišeng go Jeso"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ekwa di lla sethokgweng",
+        "Kwa dithabeng godimo",
+        "Ekwa Morena ge a re",
+        "'Eya o bone 'nku tša ka'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Di tsenyeng, di tsenyeng",
+        "di tšwa kgole dithabeng",
+        "Di tsenyeng, di tsenyeng",
+        "Di tlišeng go Jeso"
+      ]
+    }
+  ]
+}

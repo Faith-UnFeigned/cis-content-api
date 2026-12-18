@@ -1,0 +1,32 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Shalom",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Que Dios te dé su bendición, shalom, shalom.",
+        "Te guarde Dios de todo mal, shalom, shalom."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Misericordia tenga de ti, shalom, shalom.",
+        "Y resplandezca su bondad, shalom, shalom."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Él alce su rostro sobre ti, shalom, shalom.",
+        "Que ponga en ti su paz y amor, shalom, shalom."
+      ]
+    }
+  ],
+  "revision": 1
+}

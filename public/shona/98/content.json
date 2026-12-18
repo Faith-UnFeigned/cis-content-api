@@ -1,0 +1,84 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Muponesi Aneni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muponesi garai neni",
+        "Handichafamba ndega",
+        "Ndinoda kuziva kuti",
+        "Munonditungamira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndizvo moyo hautyi,",
+        "Munditungamire’di",
+        "Ndinoenda kwese kwese,",
+        "Ndikuteera ini"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muponesi garai neni",
+        "Handina’ba masimba",
+        "Asi munesimba imwi,",
+        "Munozondibatsira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndizvo moyo hautyi,",
+        "Munditungamire’di",
+        "Ndinoenda kwese kwese,",
+        "Ndikuteera ini"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muponesi garai neni",
+        "Muupenyu hwangu’wo",
+        "Mukutambudzika kwangu",
+        "Nezvemurufaro’wo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndizvo moyo hautyi,",
+        "Munditungamire’di",
+        "Ndinoenda kwese kwese,",
+        "Ndikuteera ini"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muponesi garai neni",
+        "Mundione munzira",
+        "Kuti ndizosvika ini",
+        "Kumusha wekudenga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndizvo moyo hautyi,",
+        "Munditungamire’di",
+        "Ndinoenda kwese kwese,",
+        "Ndikuteera ini"
+      ]
+    }
+  ],
+  "revision": 1
+}

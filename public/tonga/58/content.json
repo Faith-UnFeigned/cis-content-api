@@ -1,0 +1,45 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "Nguzu Zya Jesu",
+  "title_english": "All Hail The Power",
+  "hymnal_references": "CS 258 AH 126 CH 156 SDAH 229",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lumba nguzu zya Jesu bangele bavuntame",
+        "Mulete musyini oyo mu musamike Mwami,",
+        "Mulete musyini oyo mu musamike Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inywe mwakasalwa alimwi mwakafutulwa",
+        "Tula ku mulumbaizya waka tu futula.",
+        "Tula ku mulumbaizya waka tu futula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bantu bonse mikowa yonse balumbaizye",
+        "Bamusamike musyini aku mulemeka",
+        "Bamusamike musyini aku mulemeka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tulayanda tuka muvuntamine kufwafwi",
+        "Tuka mwimbile kutamani aku komana.",
+        "Tuka mwimbile kutamani aku komana."
+      ]
+    }
+  ]
+}

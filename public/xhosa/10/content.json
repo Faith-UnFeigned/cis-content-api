@@ -1,0 +1,68 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Sohlangana Emlanjeni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sohlangana emlanjeni, Apho kukhanya kuhle;",
+        "Amanzi emahle lawo, avela ku-Yehova."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sohlangana emlanjeni, Komhle wona, komhle wona umlambo;",
+        "Sakuhlangana nabangcwele, Ngasetronen’ ka-Thixo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Elunxwemeni lomlambo, sohamba sibulisa;",
+        "Sidumis’ uThixo wethu, Imihla yonke khona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sohlangana emlanjeni, Komhle wona, komhle wona umlambo;",
+        "Sakuhlangana nabangcwele, Ngasetronen’ ka-Thixo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Emlanjeni wokukhanya, sowulahla umthwalo;",
+        "Ngesisa saku khululwa, samkele izitsaba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sohlangana emlanjeni, Komhle wona, komhle wona umlambo;",
+        "Sakuhlangana nabangcwele, Ngasetronen’ ka-Thixo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Emlanjeni okhanyayo, usizi alukho tu",
+        "Intliziyo zakuvuya, Ngobuhle obukhulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sohlangana emlanjeni, Komhle wona, komhle wona umlambo;",
+        "Sakuhlangana nabangcwele, Ngasetronen’ ka-Thixo."
+      ]
+    }
+  ],
+  "revision": 1
+}

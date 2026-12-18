@@ -1,0 +1,64 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "E Le ’Na",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena k’utloa ha ’ntse u nesa mahlohololo;",
+        "A khorisang ba nyoriloeng, le ’na hle a ka ’nele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E le ’na, e le ’na, a ke a ’nele le ’na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ntate ea pelo-hlomohi, se mphete ’na molibe",
+        "Leha u ka mpheta hle ’se ntime lehlohonolo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E le ’na, e le ’na, a ke a ’nele le ’na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "’Me leha ke le mosenyi fela ke hlolohetsoe",
+        "Lefats’e le ntsoareletse mpholose u ntsoarele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E le ’na, e le ’na, a ke a ’nele le ’na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Se mphete moea oa ’nete, khantsetsa le lifofu",
+        "Paka ka Jesu, bua lentsoe la khotso ka ho ’na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E le ’na, e le ’na, a ke a ’nele le ’na."
+      ]
+    }
+  ],
+  "revision": 1
+}

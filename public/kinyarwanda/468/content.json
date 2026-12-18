@@ -1,0 +1,31 @@
+{
+  "index": "468",
+  "number": 468,
+  "title": "Tang'Ubuto Bwawe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tang'ubuto bwawe, Ukorer'Imana;",
+        "Umutima wawe wos'uwegurir'Imana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uwitek'ashaka umutima wawe,",
+        "Numuh'umutima waw'araguh'amahoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu by'ukora byose, Iman'ib'imbere;",
+        "Na y'izajy'ikwikorerer'imitwaro yawe."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "index": "161",
+  "number": 161,
+  "title": "Mwami Wangu Andime",
+  "title_english": "My Lord And I",
+  "hymnal_references": "CS 599 AH 112 CH 532 SDAH 456",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nd&#213;amwenzuma mubotu, ndila muyandisya,",
+        "Ula ndiyanda kapati, Mweenzuma mubotu",
+        "Nsikali katako walo, Nyanda kali munsi,",
+        "Kuti tube antoomwe, Mwami ame."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muziindi nda netuka, Ulizi ndimubi;",
+        "Kuti ndayama kwakwe, Lugwasyo Ndalomba;",
+        "Nandi sololela konse, Munzila zyans&#213;ano",
+        "Elyo tulaya &#212;nguwe, Mwami ame"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndamwambila kuusa &#212;kukomana kwangu;",
+        "Ndaamba cindi komanisya, A ciindi ne nyema;",
+        "Wandaambila nce ti cite, A mbwenga ndasola,",
+        "Tula kanana nguwe, Mwami ame."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ulizi ndayandisya, I kuleta bamwi;",
+        "Elyo ula ndituma, Ndibaambile ijwi,",
+        "Ndi ambe luyando lwakwe, A ncaakatufwida;",
+        "Tula sebenza &#212;ntomwe, Mwami ame"
+      ]
+    }
+  ]
+}

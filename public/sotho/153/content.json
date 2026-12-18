@@ -1,0 +1,38 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Molebeli Mpolelle.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena ha ke rapelle tsa ka moso,",
+        "Ke se ke ka u siteloa hona joale;",
+        "Ke se ke ka bua ke sa inahana,",
+        "Bea selebeli molomong kajeno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke tla khothalla ts’ebetso ke rapele,",
+        "Ke tla ikokobetsa hona kajeno;",
+        "Phakisa ho mpha matla ke u hlonephe,",
+        "Ke lumele ho ineela hona joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "’Me leha bophelo ba ka bo ka feta,",
+        "Lits’episo tsa Hao li ke li nts’ehetse;",
+        "’Me le tsa ka moso ha ke li rapelle,",
+        "Nts’ehetse, nkhule Morena hona joale."
+      ]
+    }
+  ],
+  "revision": 1
+}

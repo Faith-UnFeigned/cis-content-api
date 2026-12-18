@@ -1,0 +1,73 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Tisekere Nyengo Zose",
+  "title_english": "Always Cheerful",
+  "hymnal_references": "CS 284",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tisekere nyengo zose tikusuzgikirachi,",
+        "Apo Dada, Chata withu, wakutipwererera?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "TIsekere nyengo zose pakuwaLa kwa zu we,",
+        "Nthowa za miLimon ziweme,",
+        "Tikondwe nyengo zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Woko lake lirongozge para kwananga kwiza,",
+        "Lusungu lwake lovwire ntha watileke tekha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "TIsekere nyengo zose pakuwaLa kwa zu we,",
+        "Nthowa za miLimon ziweme,",
+        "Tikondwe nyengo zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usange taleka mlimo tichitenge uheni,",
+        "Ndipo mtambo wa chitima uchimbizge chimwemwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "TIsekere nyengo zose pakuwaLa kwa zu we,",
+        "Nthowa za miLimon ziweme,",
+        "Tikondwe nyengo zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Awo mbaweme wakondwe na mutende wandanda,",
+        "Tip'likire mazgu ghake, titemwenge viweme."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "TIsekere nyengo zose pakuwaLa kwa zu we,",
+        "Nthowa za miLimon ziweme,",
+        "Tikondwe nyengo zose."
+      ]
+    }
+  ]
+}

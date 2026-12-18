@@ -1,0 +1,53 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Baba Sina Msaada",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Baba sina msaada ila kwako pekee,",
+        "Kama kwangu ungefichwa, nifanyeje Baba?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sasa hivi naamini, Yesu alikufa,",
+        "Aliimwaga damu yake, nitoke dhambini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naamini mwana wako, nipe nguvu zako,",
+        "Nijazie mahitaji, katika saa hii."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sasa hivi naamini, Yesu alikufa,",
+        "Aliimwaga damu yake, nitoke dhambini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni furaha gani kwangu, kukuona uso,",
+        "Nijue sauti yako, nipate neema."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sasa hivi naamini, Yesu alikufa,",
+        "Aliimwaga damu yake, nitoke dhambini."
+      ]
+    }
+  ],
+  "revision": 1
+}

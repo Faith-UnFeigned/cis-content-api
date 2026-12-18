@@ -1,0 +1,40 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Siku ya Sabato",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siku ya Sabato, siku takatifu,",
+        "Watu wako Mungu wetu, waipenda sana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uliitakasa, uliibariki,",
+        "Siku hiyo ya Sabato, siku yako Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nasi tubariki, tukikuabudu,",
+        "Katika siku ya raha, siku yako Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Halafu mbinguni, pamoja na Wewe,",
+        "Tunataka kuzishika, Sabato za Bwana."
+      ]
+    }
+  ],
+  "revision": 1
+}

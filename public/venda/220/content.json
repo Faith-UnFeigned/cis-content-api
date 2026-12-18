@@ -1,0 +1,40 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Shango li Re Haya Hashu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Haya havhudi Shango lashu la mulalo!",
+        "A huna vhusiku khalo, Ndi mutsho fhedzi;",
+        "Ndo li lindela tshothe, Fhano ndi la mbilu;",
+        "Shango ilo a li na mathupho, A no dina;",
+        "Shango ilo a li na matungu, vhu no dina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khotsi o dzula khalo na vharunwa vhawe;",
+        "A hu’ tshivhi na mulingo kha ilo shango;",
+        "Nyimbo dza hone dzi bvuma ndevheni dzanga;",
+        "Mitodzi i a bva nda humbula kha ilo shango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vhadzuli vha hone mmbidza uri ndi ye;",
+        "Hayani hu si na lufu na zwi vhavhaho;",
+        "Yawee! Shango lifunwa! la dzawelo fulu!",
+        "Kristo ri ise rothe hayani ha lufuno;",
+        "Kristo ri ise rothe hayani ha lufuno."
+      ]
+    }
+  ],
+  "revision": 1
+}

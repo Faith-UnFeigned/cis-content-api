@@ -1,0 +1,84 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Nkogenda Nde Bo Igoro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkogenda nde bo igoro,",
+        "Ngosukande gochia ang'e;",
+        "Ngosaband' amatuk'onsi,",
+        "\"Yes' antenenie igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onyimokie Ontenenie,",
+        "'Sokwegen' ense ya igoro",
+        "'Ns' engiya kobua chionsi,",
+        "Yes' antenenie igoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinkogoka komeny' as' obwoba,",
+        "ne chitang'utang'u;",
+        "'Bande mbancha komenyao,",
+        "Gosaba kwane nchie igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onyimokie Ontenenie,",
+        "'Sokwegen' ense ya igoro",
+        "'Ns' engiya kobua chionsi,",
+        "Yes' antenenie igoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nindigetie 'menye igoro,",
+        "Nonya Saitani ogontema",
+        "'S'okwegena naigur'",
+        "ogotera kw' abachenu Igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onyimokie Ontenenie,",
+        "'Sokwegen' ense ya igoro",
+        "'Ns' engiya kobua chionsi,",
+        "Yes' antenenie igoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndigetie ng'ike igoro,",
+        "Ndor' amasas' obonene;",
+        "Ngosaba nde goika ng'ike,",
+        "Yeso Ndae ng'ike igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onyimokie Ontenenie,",
+        "'Sokwegen' ense ya igoro",
+        "'Ns' engiya kobua chionsi,",
+        "Yes' antenenie igoro."
+      ]
+    }
+  ],
+  "revision": 2
+}

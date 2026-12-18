@@ -1,0 +1,48 @@
+{
+  "index": "243",
+  "number": 243,
+  "title": "Muka, Mwoyo, Muka!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muka mwoyo wangu, Bvisa kutya kwese",
+        "Mupiro weropa vakapirwa ini",
+        "Ur’pamberi penyupo, Ur’pamberi penyu",
+        "zvino; Zita rangu raka nyorwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ari kumusoro, Kumirira ini",
+        "Nekundinunura, Neropa’ro rake",
+        "Iye Akatifira, Aparadza ropa rake",
+        "Riri pachigaro chemutsa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Madzvadzi mashanu, Epa Karivari",
+        "Ondinamatira, Nekundimirira",
+        "Oti musunungure, Otizve musunungure",
+        "Musarege mutadzi afe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Baba anomunzwa, Anoyera wake",
+        "Haanga musiyi, Mwana wake ega",
+        "Mweya wake wonzvika, Uchitaura uchiti",
+        "Wabarwa patsva kuna Mwari"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Lefats’e Le Letle-Letle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fats’e le teng le letle-letle, Tumelong le bonoa hojana,",
+        "Ntate O re lebeletse teng, O re lokisetsa litulo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monateng kapele, re se re tla kopana bohle",
+        "Monateng kapele, re se re tla kopana bohe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re tla rorisa botle bola,Ka lipina tse nyakallatsang,",
+        "Ha re ka ke ra hlokofala, eseng ka baka la phomolo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monateng kapele, re se re tla kopana bohle",
+        "Monateng kapele, re se re tla kopana bohe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ho Ntate oa rona holimo, re tla isa pina tsa Pako,",
+        "Ka neo ea hae ea lerato, le matlotlo a khalalelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monateng kapele, re se re tla kopana bohle",
+        "Monateng kapele, re se re tla kopana bohe"
+      ]
+    }
+  ],
+  "revision": 1
+}

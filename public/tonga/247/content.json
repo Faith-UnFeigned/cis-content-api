@@ -1,0 +1,66 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Lizya Milangu Ya Ku Julu",
+  "title_english": "Ring The Bells Of Heaven",
+  "hymnal_references": "CS 29",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uma milangu ya kujulu sunu,",
+        "O wakazimina wa zyoka,",
+        "Langa wisi wamucinga munzila,",
+        "Wamutambula Mwana wakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Colwe colwe baimba kwakwe,",
+        "Colwe colwe balaimbisya,",
+        "Basilumamba a bakanununwa,",
+        "Baimba lwakuangululwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uma milangu ya Kujulu sunu",
+        "Waka swekede wapiluka",
+        "Mubisyi wafutusigwa mukubi",
+        "Wazyalwa Mwana wanununwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Colwe colwe baimba kwakwe,",
+        "Colwe colwe balaimbisya,",
+        "Basilumamba a bakanununwa,",
+        "Baimba lwakuangululwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uma milangu ya kujulu sunu,",
+        "Bangele balizya impeta",
+        "Koambisya kambo kalufutuko",
+        "Mwana uyandika wazyalwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Colwe colwe baimba kwakwe,",
+        "Colwe colwe balaimbisya,",
+        "Basilumamba a bakanununwa,",
+        "Baimba lwakuangululwa."
+      ]
+    }
+  ]
+}

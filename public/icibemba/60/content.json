@@ -1,0 +1,41 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Yesu Mwe Katula Wesu",
+  "title_english": "Jesus Thou Joy Of Loving Hearts",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Mwe Katula wesu, Kafu-ka-u-ka ka mweo;",
+        "Kuli fisuma fya calo-, Tulebwela kuli Imwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tulemusonda Mukate, Lelo-tu-fwa-ya kulisha;",
+        "Tulenwa Imwe Mwe M'longa-, Tulefwaya ukunwa pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Myeo yesu yamufwaya, Ise-ni-no-kwikala pe;",
+        "Tulesekela icibi-, Kumona cimwemwe cenu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwe Katula mwituleka, Pale-ni-i-nshita-shesu;",
+        "Fumyeni ububi bwesu-; Paleni lubuto lwenu."
+      ]
+    }
+  ],
+  "revision": 1
+}

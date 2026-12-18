@@ -1,0 +1,80 @@
+{
+  "index": "337",
+  "number": 337,
+  "title": "Padazi Ilo Ndizamkuwukaso",
+  "title_english": "When I Shall Awake",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pa dazi ilo ndizamkuwukaso",
+        "kuluta uko kulije chisi,",
+        "Ukuwalako mbuchindami pera",
+        "ine ndamkuhenera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ine ndamkuhenera ine ndamkuhenera,",
+        "Pa dazi iLo ndizamkuwukaso",
+        "ndizamukuhenera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa dazi ilo ndizakumuwona",
+        "wamkundipokerera mkukondwa,",
+        "Pakupokerera uchizi wake",
+        "ine ndamkuhenera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ine ndamkuhenera ine ndamkuhenera,",
+        "Pa dazi iLo ndizamkuwukaso",
+        "ndizamukuhenera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakukumana na wakutemweka",
+        "Awo tikalekana mu nyifwa,",
+        "Penepapo ine ndakum'chindika",
+        "ine ndamkuhenera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ine ndamkuhenera ine ndamkuhenera,",
+        "Pa dazi iLo ndizamkuwukaso",
+        "ndizamukuhenera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndakummuwona Yesu sono sono",
+        "Uyo wakandifwira 'ne kale,",
+        "Ndakum'mwimbira kwa muyirayira",
+        "ine ndamkuhenera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ine ndamkuhenera ine ndamkuhenera,",
+        "Pa dazi iLo ndizamkuwukaso",
+        "ndizamukuhenera."
+      ]
+    }
+  ]
+}

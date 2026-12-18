@@ -1,0 +1,68 @@
+{
+  "index": "343",
+  "number": 343,
+  "title": "I Will Sing of My Redeemer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I will sing of my Redeemer,",
+        "And His wondrous love to me;",
+        "On the cruel cross He suffered",
+        "From the curse to set me free."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Sing, Oh, sing of my Redeemer,",
+        "With His blood He purchased me;",
+        "On the cross He sealed my pardon,",
+        "Paid the debt and made me free."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I will tell the wondrous story,",
+        "How my lost estate to save,",
+        "In His boundless love and mercy,",
+        "He the ransom freely gave."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Sing, Oh, sing of my Redeemer,",
+        "With His blood He purchased me;",
+        "On the cross He sealed my pardon,",
+        "Paid the debt and made me free."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I will sing of my redeemer,",
+        "And His heav’nly love to me;",
+        "He from death to life hath brought me,",
+        "Son of God, with Him to be."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Sing, Oh, sing of my Redeemer,",
+        "With His blood He purchased me;",
+        "On the cross He sealed my pardon,",
+        "Paid the debt and made me free."
+      ]
+    }
+  ],
+  "revision": 1
+}

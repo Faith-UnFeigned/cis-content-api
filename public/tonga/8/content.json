@@ -1,0 +1,60 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Ni Ba Ya Kuzulwa Boonse",
+  "title_english": "When The Trumpet",
+  "hymnal_references": "CS 865 SDAH 216",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Niya ku lila impeta cindi Ciya ku mana, Bwasika buzuba obu ta mani;",
+        "Bafutulwa ba ya ku bangana",
+        "Kunyika kuya ndi laku ba &#213;ko, ni  ba ya ku zulwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ba ya &#201;ku zulwa bonse, Nibaya &#201; ku zulwa bonse,",
+        "Ni ba ya &#201;ku zulwa bonse, Ni ba ya &#201;.",
+        "Ku zulwa bonse, nda ba&#213;ko"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku cindi cibotu, ni ba ya ku buka baKlistu,",
+        "Ba la ku ba a kufutuka kupya; Basalilwe ni ba ya ku",
+        "Bunganyiwa mu munzi, Ndi ya ku ba ko, ni ba ya ku zulwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ba ya &#201;ku zulwa bonse, Nibaya &#201; ku zulwa bonse,",
+        "Ni ba ya &#201;ku zulwa bonse, Ni ba ya &#201;.",
+        "Ku zulwa bonse, nda ba&#213;ko"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A tu mu nyonene Mwami, li ka bbile izuba,",
+        "A tu ambilane luyando lwakwe, Kwa mana kufutuka kwesu",
+        "Mulimo wa mana Ndi ya ku ba ko, ni ba ya ku zulwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ba ya &#201;ku zulwa bonse, Nibaya &#201; ku zulwa bonse,",
+        "Ni ba ya &#201;ku zulwa bonse, Ni ba ya &#201;.",
+        "Ku zulwa bonse, nda ba&#213;ko"
+      ]
+    }
+  ]
+}

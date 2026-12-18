@@ -1,0 +1,38 @@
+{
+  "index": "429",
+  "number": 429,
+  "title": "Lieflike velde van Eden",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lieflike velde van Eden,",
+        "stil is jul middaguur;",
+        "salig die hoop vir die pelgrim,",
+        "wyl hy nog leed verduur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bokant die hart van bedroeftes",
+        "straal reeds die goue dag;",
+        "hoor tog die lied van die eng’le,",
+        "vêr deur die donker nag."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Daar in die Vader se woning",
+        "juig die verloste skaar;",
+        "Daar op die velde van glorie",
+        "vir ons die jubeljaar!"
+      ]
+    }
+  ],
+  "revision": 1
+}

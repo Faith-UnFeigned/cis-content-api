@@ -1,0 +1,29 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "Buzuba Bwa Ku Seka",
+  "title_english": "O Day Of Rest And Gladness",
+  "hymnal_references": "CS 386 AH 389 CH 463 SDAH 382",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Buzuba bwa kuseka, Buzubs bwa Mwami;",
+        "Mucelo usilika, Bu la inda onse;",
+        "Basyonto a bapati, Kubuzuba obu",
+        "Ba la imbila Mwami, Mwami ulomenye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Buzuba bwa ku vuna, Mu luwo lupati,",
+        "Bu koya munda wakwe, U la menda manji",
+        "Buli mbuli itinti, Munkanda injumu;",
+        "Kuli buzuba oubu, twa yeya Kenani."
+      ]
+    }
+  ]
+}

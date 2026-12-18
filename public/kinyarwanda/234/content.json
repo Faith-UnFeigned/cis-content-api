@@ -1,0 +1,47 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Nind'Uzagera Mu Rurembo?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nind'uzagera mu rurembo, Ruhorahw'ibihe byose,",
+        "Akabon'ibyiza bihari, Mbese nijye, Cyangwa wowe?",
+        "Akahabon'inzira zose zisizemw'izahabu nziza,",
+        "Agahora mu munezero, Mbese nijye, Cyangwa wowe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nind'uzatur'umusaraba, Ngw'aruhuk'iteka ryose,",
+        "Umwizer'azahabw'ikamba, Mbese nijye, Cyangwa wowe?",
+        "Azareb'Umwami mu maso, Akiz'imibabaro yose,",
+        "Abane naw'iteka ryose, Mbese nijye, Cyangwa wowe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kandi har'uzakingiranwa, Ubutazakingurirwa,",
+        "Azabwirwa ngo ntabwo nkuzi, Mbese nijye, Cyangwa wowe?",
+        "Azahamagarir'ubusa, Urugi ruzaba rwakinzwe,",
+        "Bazagororerw'asigare, Mbese nijye cyangwa wowe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Harih'uzishimir'intsinzi, Anesheje, Anesheje,",
+        "Ari hamwe n'abacunguwe, Mbese nijye, Cyangwa wowe?",
+        "Har'uzaramukanya n'abe, Batandukanijwe n'ibyago,",
+        "Be kongera gutandukana, Mbese nijye, Cyangwa wowe?"
+      ]
+    }
+  ]
+}

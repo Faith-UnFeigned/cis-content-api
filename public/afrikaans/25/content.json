@@ -1,0 +1,44 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Heiland, Ons Loof Nogmaals",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Heiland, ons loof nogmaals",
+        "U dierb're naam;",
+        "in hierdie slotsang",
+        "prys ons U tesaam.",
+        "eerbiedig staande sing ons U ter eer,",
+        "en need'rig wag ons",
+        "op U seën, o Heer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Skenk ons U vrede as ons",
+        "huiswaarts keer;",
+        "ons wil die dag ook met U eindig, Heer",
+        "waak oor ons lippe, hou ons harte rein",
+        "vir U aanbidding as die daglig kwyn."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Skenk ons U vrede op ons lewensweg,",
+        "balsem vir droefheid,",
+        "sterkte om te veg;",
+        "het ons dan eenmaal, Heer,",
+        "die stryd volstry,",
+        "gee ons die vrede wat vir ewig bly."
+      ]
+    }
+  ],
+  "revision": 1
+}

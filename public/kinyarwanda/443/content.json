@@ -1,0 +1,64 @@
+{
+  "index": "443",
+  "number": 443,
+  "title": "Nshuti Zanjye Munsabire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi mu ntambar'ikomeye,",
+        "Intambara yo kwizera;",
+        "Nimunsabire ku Mana,",
+        "Rwose nd'uwo gusabirwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nshuti zanjye munsabire,",
+        "Kugira ngo mbashe kunesha.",
+        "Ni munsabire ku Mana,",
+        "Rwose nd'uwo gusabirwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi mu ntambar'ikomeye,",
+        "Intambara yo kwizera;",
+        "Nshuti zanjye bavandimwe,",
+        "Muntwerer'amasengesho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nshuti zanjye munsabire,",
+        "Kugira ngo mbashe kunesha.",
+        "Ni munsabire ku Mana,",
+        "Rwose nd'uwo gusabirwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Buri gihe mba mpanganye",
+        "n'ibigeragezo byinshi;",
+        "Ndifuza kubashishwa",
+        "kunyura mu nzir'ifunganye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nshuti zanjye munsabire,",
+        "Kugira ngo mbashe kunesha.",
+        "Ni munsabire ku Mana,",
+        "Rwose nd'uwo gusabirwa."
+      ]
+    }
+  ]
+}

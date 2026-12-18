@@ -1,0 +1,47 @@
+{
+  "index": "293",
+  "number": 293,
+  "title": "Koko! Коко",
+  "title_english": "Knocking, Knocking",
+  "hymnal_references": "CS 35",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Koko! Koko! Ke mang?",
+        "Eme, eme botseng!",
+        "Ke moeng le Morena wa ka",
+        "Yo bjalo sešo a bonwe pele",
+        "Moya wa ka, go a makatša",
+        "O ka se bule mojako?",
+        "O ka se bule na?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koko! Koko! O gona!",
+        "O eme, botseng!",
+        "Lebati le boima go bulega",
+        "Bobi le manti di tlemme lebati",
+        "Di tlemeletše mojakong",
+        "Di tlemeletše mojakong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Koko! Koko! Boning!",
+        "O eme, botseng!",
+        "Tsogo le mabadi lea opaopa",
+        "Kgare ya mmetlwa e hlogong",
+        "Go phadima mahlo ka bonolo",
+        "Na o tlo tlogela M'phološi",
+        "A eme, a eme?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "index": "217",
+  "number": 217,
+  "title": "Bienvenida da Jesús",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bienvenida da Jesús",
+        "en los brazos de su amor",
+        "al que en busca de la luz",
+        "vague ciego y con temor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Volveremos a cantar:",
+        "\"Él recibe al pecador\".",
+        "Claro hacedlo resonar:",
+        "\"Él recibe al pecador\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A sus pies descansarás;",
+        "ejercita en él tu fe;",
+        "de tus males sanarás;",
+        "a Jesús, tu amigo, ve."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Volveremos a cantar:",
+        "\"Él recibe al pecador\".",
+        "Claro hacedlo resonar:",
+        "\"Él recibe al pecador\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Recibirte prometió,",
+        "date prisa en acudir;",
+        "necesitas como yo",
+        "vida que él te hará vivir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Volveremos a cantar:",
+        "\"Él recibe al pecador\".",
+        "Claro hacedlo resonar:",
+        "\"Él recibe al pecador\"."
+      ]
+    }
+  ],
+  "revision": 1
+}

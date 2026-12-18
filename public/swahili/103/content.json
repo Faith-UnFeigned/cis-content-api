@@ -1,0 +1,68 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Yesu Huita kwa Upole",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu huita kwa upole mwingi, atwita wewe nami,",
+        "Moyoni mwetu hungoja hukesha, hukungojea wewe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "“Njoni, kwangu, mliochoka njoni”",
+        "Yesu huita kwa upole mwingi, akwita, “uje kwangu”."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Atuombeapo usikawie, hutuombea sisi,",
+        "Usidharau wema na huruma, huruma kwetu sisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "“Njoni, kwangu, mliochoka njoni”",
+        "Yesu huita kwa upole mwingi, akwita, “uje kwangu”."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Siku za maisha hupita hima, hupita kwako kwangu,",
+        "Usiku waja kifo kinakuja, huja kwao na kwangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "“Njoni, kwangu, mliochoka njoni”",
+        "Yesu huita kwa upole mwingi, akwita, “uje kwangu”."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fikiri juu ya upendo wake, upendo kwako kwangu;",
+        "Dhambi zetu amekwisha samehe, msamaha ni wetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "“Njoni, kwangu, mliochoka njoni”",
+        "Yesu huita kwa upole mwingi, akwita, “uje kwangu”."
+      ]
+    }
+  ],
+  "revision": 1
+}

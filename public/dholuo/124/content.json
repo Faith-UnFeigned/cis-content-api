@@ -1,0 +1,64 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "Walamo Nyasaye Tinde",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Walamo Nyasaye tinde,",
+        "Ka wabiro nyime ka;",
+        "Tinende waweyo tich,",
+        "Ni mondo Nyasaye gwedhwa;",
+        "Ka wapako nyinge ka,",
+        "Nobedi mana kodwa;",
+        "Ka wapako nyinge ka,",
+        "Nobedi mana kodwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kaka Ruodhwa yandi chon,",
+        "ka nosetieko tichne,",
+        "Nobiro e Sabato,",
+        "Wabiro bende koro;",
+        "Wan waparo ng`wonone,",
+        "kak` omiyowa ngima;",
+        "Wan waparo ng`wonone,",
+        "kak` omiyowa ngima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kata koro wadiro,",
+        "Kaka En nochikowa,",
+        "Chieng`no wanadir kuno,",
+        "Kama wanane Ruodhwa;",
+        "Eka wanabed gi kuwe,",
+        "Bende kethruok wanawe;",
+        "Eka wanabed gi kuwe,",
+        "Bende kethruok wanawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Injili mari mondo",
+        "Omak chuny jo maricho;",
+        "Omed teko ni jonyawo,",
+        "Okony jo machandore;",
+        "Kamano wanayud gwethni",
+        "Ndalo duto nyak` ibi;",
+        "Kamano wanayud gwethni",
+        "Ndalo duto nyak` ibi."
+      ]
+    }
+  ],
+  "revision": 2
+}

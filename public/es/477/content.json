@@ -1,0 +1,71 @@
+{
+  "index": "477",
+  "number": 477,
+  "title": "Los que aman al Señor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Los que aman al Señor",
+        "eleven su canción,",
+        "que en dulces notas de loor,",
+        "que en dulces notas de loor,",
+        "ascienda a su mansión,",
+        "ascienda a su mansión."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Sion caminamos,",
+        "nuestra ciudad tan gloriosa;",
+        "marchando todos cantamos",
+        "de Dios y la bella mansión."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unida está, oh Dios,",
+        "tu fiel y amada grey;",
+        "y cantan todos a una voz,",
+        "y cantan todos a una voz,",
+        "los hijos del gran Rey,",
+        "los hijos del gran Rey."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Sion caminamos,",
+        "nuestra ciudad tan gloriosa;",
+        "marchando todos cantamos",
+        "de Dios y la bella mansión."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cantemos con fervor,",
+        "dejemos el pesar,",
+        "marchemos libres de temor,",
+        "marchemos libres de temor,",
+        "al más feliz hogar,",
+        "al más feliz hogar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Sion caminamos,",
+        "nuestra ciudad tan gloriosa;",
+        "marchando todos cantamos",
+        "de Dios y la bella mansión."
+      ]
+    }
+  ],
+  "revision": 1
+}

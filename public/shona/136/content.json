@@ -1,0 +1,62 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "Ndotondera Kalvari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndomutewera kweseko",
+        "Ndadzidza kumusimbira",
+        "Ndotondera kundifira",
+        "Pam’chinjiko we Kalvari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu anditungamira, M’rwendo rwese",
+        "Nguva dzese, Ari shamwari yeidi",
+        "Ndinotondera Kalvari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndofarira m’temo wake",
+        "Ndoda anditungamire",
+        "Rudo rwake rwakanaka",
+        "Rwayerera paKalvari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu anditungamira, M’rwendo rwese",
+        "Nguva dzese, Ari shamwari yeidi",
+        "Ndinotondera Kalvari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinofamba ndisingatyi",
+        "Ndofara naKristu petyo",
+        "Ndosimbira ndichaona",
+        "Shamwari ye paKalvari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu anditungamira, M’rwendo rwese",
+        "Nguva dzese, Ari shamwari yeidi",
+        "Ndinotondera Kalvari"
+      ]
+    }
+  ],
+  "revision": 1
+}

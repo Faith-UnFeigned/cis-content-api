@@ -1,0 +1,44 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Nkosi Busisa Ukuphuma Kwethu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi busis’ ukuphuma;",
+        "Thabis’ umoya wethu:",
+        "Si phe sonk’ uthando lwAkho;",
+        "Ngomusa si yonqoba",
+        "Si ph’ amandla, u sivuse;",
+        "Nxa si hamba ehlane!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si kubonga, si dumisa;",
+        "Ngelizwi leVangeli.",
+        "Izithelo zosindiso;",
+        "Zi bonakale kithi.",
+        "Si kholele, njalo, njalo;",
+        "Si neqiniso lAkho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nxa insuku zethu zanda;",
+        "‘Ngathi kunga ezAkho.",
+        "Si kuthale mihla yonke;",
+        "Si gijime, si ngemi;",
+        "Si ncome udumo lwAkho,",
+        "Izulu li vuleke."
+      ]
+    }
+  ],
+  "revision": 1
+}

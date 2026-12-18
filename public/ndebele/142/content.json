@@ -1,0 +1,38 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Yeka Ubumnandi!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yek’ ubumnandi bosuku!",
+        "Luhle kuzo zonke;",
+        "Si lahl’ im’camango yezwe;",
+        "Si camang’izulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O! mahl’ amazw’ okuthula,",
+        "Kowamukelayo;",
+        "A nosizi lwenguquko;",
+        "Esisa ekhaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nanxa si xosha ukona;",
+        "Amandla engekho,",
+        "Lo obona inhliziyo;",
+        "Yena wosisiza."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,33 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Bwali Wama",
+  "title_english": "How Sweet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushiku bwa mushilo bwali cile nshiku shonse,",
+        "Twitontonkanyapo fibi, Kano Lesa wesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cisumo kumfwa ipepo, Ku-ule pepelela;",
+        "Kuti babi bala-pile, Kulola ku mulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nga tufwaya kutamfyo bubi Ekw'ali umona;",
+        "Amona mu kati kesu, Kuti atwelela."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,49 @@
+{
+  "index": "139",
+  "number": 139,
+  "title": "Ndajana Mweenzuma",
+  "title_english": "I've Found A Friend",
+  "hymnal_references": "CS 332 AH 113 CH 531 SDAH 186",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndajana mweenzuma mwini, Wandiyanda lutanzi;",
+        "Walo wakandiyandisya, Wakanditola kwakwe;",
+        "Wauanga moyo wangu, Intambo zifutusya,",
+        "Ndaba wakwe awalo wangu, Kube kutamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndajana Mweenzuma mwini, I wakandiyasilwa;",
+        "Wakandipa kufutuka, I lwakwe mwini Jesu;",
+        "Kunyina nce ndamba cangu, Nkwendijisi nkukwakwe,",
+        "Moyo wangu, buumi bwangu, nzizyakwe kutamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndajana mweenzuma mwini, Wapegwa nguzu zyoonse,",
+        "Zyakundiezya munzila, Ndikasike kujulu,",
+        "Bulemu bwakwe bumweka, Bundiyumya mumoya,",
+        "Lino ndanyona ndalwana, Ndilakulyokezya ko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndajana mweenzuma mwini, Ujisi luse lonse,",
+        "Walo undisololela, Singuzu Mufutuli,",
+        "Ndapegwa inguzu zyoonse, Kuzwa ku Mwami wangu;",
+        "Nsiyandi buumi bwa nyika, Ndiwakwe kutamani."
+      ]
+    }
+  ]
+}

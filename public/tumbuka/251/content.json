@@ -1,0 +1,73 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Kulira Nkhanthu Cha",
+  "title_english": "Weeping Will Not Save Me",
+  "hymnal_references": "CS 92",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kulira nkhanthu cha nanga chisko chingawa,",
+        "Ntha kungamazga soka na kusuka kwananga,",
+        "Kulira nkhanthu cha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu wakandifwira wakafwa pa mphinjika,",
+        "WakuLindizga ine kuti wandithaske."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Milimo nayoso nanga yitowe uli,",
+        "K'ghanaghana makora ntha yingatozga ine,",
+        "Mlimo nkhanthu chara."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu wakandifwira wakafwa pa mphinjika,",
+        "WakuLindizga ine kuti wandithaske."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kulindizga nako kugona mkusuzgika,",
+        "Nkhupulika kuchema kulindizga nkhwawaka,",
+        "Kuti nkhanthu chara."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu wakandifwira wakafwa pa mphinjika,",
+        "WakuLindizga ine kuti wandithaske."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A Yesu Mponoski Imwe mukandifwira,",
+        "Nkhugomezga mwa Imwe mundithaske mkwananga,",
+        "Kuti ndiwombokwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu wakandifwira wakafwa pa mphinjika,",
+        "WakuLindizga ine kuti wandithaske."
+      ]
+    }
+  ]
+}

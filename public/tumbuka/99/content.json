@@ -1,0 +1,48 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Pakulawiska Mphinjika",
+  "title_english": "When I Survey The Wondrous Cross",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pakulawiska mphinjika,",
+        "apo yikafwira Fumu,",
+        "Chandulo chose nkhuwavye,",
+        "nkhujinyumwa nda muheni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wonani mutu, mawoko,",
+        "malundi na m'mbambo wuwo,",
+        "Enya pakawavye m nyake,",
+        "wakundivwalira minga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nanga uli ndiri mheni,",
+        "wali kundipokerera,",
+        "Ndingajitemwanga ndekha,",
+        "ndithuwuskenge mphinjika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nanga ndipereke vyuma,",
+        "mucharu chose cha pasi,",
+        "Ntha vingakwana kuthaska,",
+        "ndipereke mtima wane."
+      ]
+    }
+  ]
+}

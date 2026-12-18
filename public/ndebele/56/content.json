@@ -1,0 +1,85 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Nkosi, Ngi Yeza Ekhaya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi zulile kude, Nkosi,",
+        "Se ngi yabuya",
+        "Ngi dinwe yizono zami",
+        "Nkosi, ngi yeza"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yeza ekhaya, Se ngi khathele",
+        "Vul’ ingalo zothando, Nkosi ng’amkele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kade ngi cita im’nyaka, Se ngi yabuya;",
+        "Manje, se ngi yaphenduka Nkosi, ngi yeza ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yeza ekhaya, Se ngi khathele",
+        "Vul’ ingalo zothando, Nkosi ng’amkele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi dinwe ukulahleka, Se ngi yabuya;",
+        "Ngi themba ilizwi lAkho, Nkos, ngi yeza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yeza ekhaya, Se ngi khathele",
+        "Vul’ ingalo zothando, Nkosi ng’amkele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngi ncenga ngokukwethemba, Se ngi yabuya;",
+        "uJesu wafela mina, Nkosi ngi yeza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yeza ekhaya, Se ngi khathele",
+        "Vul’ ingalo zothando, Nkosi ng’amkele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nkosi, hlanzisisa mina, Se ngi yabuya;",
+        "Ma ngi bemhlope njengeqhwa, Nkosi, ngi yeza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi yeza ekhaya, Se ngi khathele",
+        "Vul’ ingalo zothando, Nkosi ng’amkele"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,59 @@
+{
+  "index": "230",
+  "number": 230,
+  "title": "Ndi nne Ndila",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi teka-teka sa nngu yo xelaho thavhani,",
+        "Ndi do wana hani ndila ya u ya hayani?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi nne ndila . . Ngoho . . Vhutshilo;",
+        "Ndi nne ndila, Ndi nne ná¸",
+        "’ila, na ngoho-vho na vhutshilo hothe,",
+        "A hu di na muthihi ha Khotsi, a sa di nga nne."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Matungu o no nndina, ndi vho funa Murena,",
+        "vhanwe vha ri ngei na ngei ngoho i nga ngafhi naa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi nne ndila . . Ngoho . . Vhutshilo;",
+        "Ndi nne ndila, Ndi nne ná¸",
+        "’ila, na ngoho-vho na vhutshilo hothe,",
+        "A hu di na muthihi ha Khotsi, a sa di nga nne."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kristo vhutshilo na ndila, ndi nga si mu litshe,",
+        "O ntsumbedza ha Khotsi, ndi dzule hayani-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi nne ndila . . Ngoho . . Vhutshilo;",
+        "Ndi nne ndila, Ndi nne ná¸",
+        "’ila, na ngoho-vho na vhutshilo hothe,",
+        "A hu di na muthihi ha Khotsi, a sa di nga nne."
+      ]
+    }
+  ],
+  "revision": 1
+}

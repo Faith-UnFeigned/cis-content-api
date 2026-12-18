@@ -1,0 +1,69 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Ali Kudza",
+  "title_english": "He Is Coming",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Timamva uthenga wabwinotu, M’mene tiri kunka kwathu;",
+        "Msanga Mpulumutsi adzabwera, Kukhala Mfumu yathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ali kudza posacedwa, Inde ali kudza pa dzikoli;",
+        "Ndipo tidzapita tonse kumwamba, Pakubwera Yesuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Manda a anthu oyera mtima, Adzatsegulidwa ndithu;",
+        "Ndipo onse ogonera m’mandamo, Adzakhalanso moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ali kudza posacedwa, Inde ali kudza pa dzikoli;",
+        "Ndipo tidzapita tonse kumwamba, Pakubwera Yesuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sitidzalekananso kwathu ko, Tidzayimba za chombolo;",
+        "Anthu a mitundu yonse adzadza, Kupembedza Mfumuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ali kudza posacedwa, Inde ali kudza pa dzikoli;",
+        "Ndipo tidzapita tonse kumwamba, Pakubwera Yesuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tidzayimba aleluya, Amen! Msanga tikasamalira;",
+        "Dikirani ndi kupemphera nonse, Tidzabvala korona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ali kudza posacedwa, Inde ali kudza pa dzikoli;",
+        "Ndipo tidzapita tonse kumwamba, Pakubwera Yesuyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

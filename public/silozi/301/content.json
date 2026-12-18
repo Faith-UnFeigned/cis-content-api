@@ -1,0 +1,68 @@
+{
+  "index": "301",
+  "number": 301,
+  "title": "Ni Utwa Linzwi La Hao",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu na ku utwa  ha u nze U biza;",
+        "Ni to tapiswa mwa mali, a zwa fa kalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ta Mulena, Na ta ku wena;",
+        "Ni tapise mwa mali, a zwa fa kalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Maata a felile, maata a ku wena,",
+        "U tapise libi zote, ni be ya kenile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ta Mulena, Na ta ku wena;",
+        "Ni tapise mwa mali, a zwa fa kalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu wa ni biza ka lilato la Hae,",
+        "Kuli ni petahalele, kozo ya 'halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ta Mulena, Na ta ku wena;",
+        "Ni tapise mwa mali, a zwa fa kalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lumba mali a Hae, tumisa puluso;",
+        "Lolisa mpo ya Mulena, Yena maat'a luna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ta Mulena, Na ta ku wena;",
+        "Ni tapise mwa mali, a zwa fa kalvari."
+      ]
+    }
+  ],
+  "revision": 1
+}

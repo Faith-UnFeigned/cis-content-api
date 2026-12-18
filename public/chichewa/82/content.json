@@ -1,0 +1,39 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "M’mawa",
+  "title_english": "Lord, In The Morning",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M’dzamva mau anga m’mawa",
+        "Mbuye popemphera;",
+        "Ndidzayang’ana kwa Inu",
+        "M’mene ndipemphera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mzimu anditsogolere",
+        "M’njira zolungama!",
+        "Andisonyeze njira za",
+        "Ntchito zanga zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anthu okonda dzinalo",
+        "Adzakwanitsidwa;",
+        "Mulungu adzawaphimba",
+        "Ndi chikopa chake."
+      ]
+    }
+  ],
+  "revision": 1
+}

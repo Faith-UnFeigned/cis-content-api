@@ -1,0 +1,49 @@
+{
+  "index": "298",
+  "number": 298,
+  "title": "Ndiribe Zanga, Zonse Nzanu",
+  "title_english": "None Of Self And All Of Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinali nayotu nthawi Yowawa yacisoni,",
+        "Ndinauza Yesu \"Zonse nzanga ndiribe zanu,\"",
+        "Ine ndiribe canu Ine ndiribe canu,",
+        "Monyada ndinati \"Zonse nzanga ndiribe canu.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nandipeza, ndinamwona pa mtanda wopwetekwa",
+        "Mtimabe unati, \"zina n’zangatu zina n’zanu\".",
+        "Zina n’zanga ndi zanu, Zina n’zanga ndi zanu,",
+        "Mtimabe unati \"Zina n’zanga zina ndi zanu.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsiku ndi tsiku cifundo cace cinanditsitsa,",
+        "Ndipo ndinati, \"Ndicepe ndithu mukule Inu.\"",
+        "Ndicepe ine ndithu, mukule Inu Mbuye,",
+        "Ndipo ndinatu, \"Ndicepe ndithu, mukule Inu.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Cokwera kuposa myamba, Kuya kuposa Nyanja",
+        "Cikondi canu caposa Tiribe kanthu n’zanu",
+        "Ndiribe zanga, Ndiribe zanga n’zanu.",
+        "Cikondi canu coposa, \"Tiribe kanthu n’zanu\""
+      ]
+    }
+  ],
+  "revision": 1
+}

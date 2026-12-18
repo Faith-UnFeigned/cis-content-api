@@ -1,0 +1,48 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Ku Khona uMthombo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku khon’ uMthombo wegazi Ovel’ eNkosini, Zonk’ izoni zi ngagezwa, Ngokuy’ eNkosini",
+        "Zi ngahlanjululwa Ezonweni zazo, Zonke zi ngathethelwa Ebubini bazo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Isela elalengayo, Lathab’ ukubona, Lowo ‘Mthombo ofunayo Ukugez’ aboni",
+        "Noma ngi nezono, Ngi ngahlanjululwa, Kuwo uMthombo waboni, Ngi nga gezisiswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yebo, Wundlu elafayo Si yabona Wena, Ibandl’ elasindiswayo Selomele Wena",
+        "Li namandl’ igazi Ukugez’ izono, Ibandla li ngasindiswa Li zonde ukwona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "‘Nkosi u ngilungisele Indawo ekhaya, Noma-nje ngi ngafanele Wena wa ngifela",
+        "Wongipha umvuzo Ngay’ impilo entsha, Wongipha njalo umvuzo Ngay’ impilo entsha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ku khon’ isihlabelelo, Ngaso ngi babaza, Amandlayo insindiso, Seloku ngahlanzwa",
+        "Ngi vuk’ engcwabeni Ngobabaza Wena, Lu phinde kaning’ ulimi Lu dumisa Wena"
+      ]
+    }
+  ],
+  "revision": 1
+}

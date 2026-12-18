@@ -1,0 +1,80 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Pass Me Not, O Gentle Saviour.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pass me not, O gentle Saviour,",
+        "Hear my humble cry;",
+        "While on others Thou art calling,",
+        "Do not pass me by."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saviour, Saviour, hear my humble cry,",
+        "While on others Thou art calling,",
+        "Do not pass me by."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Let me at the throne of mercy,",
+        "Find a sweet relief;",
+        "Kneeling there in deep contrition,",
+        "Help my unbelief."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saviour, Saviour, hear my humble cry,",
+        "While on others Thou art calling,",
+        "Do not pass me by."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Trusting only in Thy merit,",
+        "Would I seek Thy face;",
+        "Heal my wounded, broken spirit,",
+        "Save me by Thy grace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saviour, Saviour, hear my humble cry,",
+        "While on others Thou art calling,",
+        "Do not pass me by."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Thou the Spring of all my comfort,",
+        "More than life to me;",
+        "Whom have on earth beside thee!",
+        "Whom in heaven but Thee?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saviour, Saviour, hear my humble cry,",
+        "While on others Thou art calling,",
+        "Do not pass me by."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Mmene Mbuye Adzayeza",
+  "title_english": "Weighed And Wanting",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mmene Mbuye adzayeza, Zinthu za mu mtimamo;",
+        "Koditu tidzapambana, Pena ’dzalepheranso?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuye wayeza iwetu, Nuperewera;",
+        "Ndi malamulo akewo, Nuperewera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kodi ’dzamva mau ake Wachitadi bwino ’we?",
+        "Pena kumva akunena, Choka iwe wochimwa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuye wayeza iwetu, Nuperewera;",
+        "Ndi malamulo akewo, Nuperewera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kodi ’dzamva Mzimu wake Nthawi isanathei?",
+        "Pena tizengerezabe, Ndi kuonongekadi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuye wayeza iwetu, Nuperewera;",
+        "Ndi malamulo akewo, Nuperewera."
+      ]
+    }
+  ],
+  "revision": 1
+}

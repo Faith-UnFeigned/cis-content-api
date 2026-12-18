@@ -1,0 +1,75 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "A Ka Phološa",
+  "title_english": "Able To Deliver",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O goeletše ka kudu",
+        "Wena tokologo yeo,",
+        "Go lokolla bona bana",
+        "Ba nago le hlompo,",
+        "Mollong go lahlelwe",
+        "Bona ba imelwago;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ka go lokolla",
+        "O na le phološo",
+        "Wena hle ngwanešo",
+        "O modumele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na a ka lokolla?",
+        "O a rereša",
+        "Na agona le matla",
+        "Ao a kago nthuša?",
+        "Mpotše ka Kreste",
+        "Yo a bapotšwego",
+        "Na a ka ntokolla",
+        "Le go satane?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ka go lokolla",
+        "O na le phološo",
+        "Wena hle ngwanešo",
+        "O modumele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na a ka lokolla!",
+        "O tiee o be le matla",
+        "O se tšhabe",
+        "Tshwarelo ka Jeso",
+        "O se tšhabe",
+        "Tshwarelo ka Jeso",
+        "Leleka pelaelo",
+        "O eme go yena (Jeso)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ka go lokolla",
+        "O na le phološo",
+        "Wena hle ngwanešo",
+        "O modumele"
+      ]
+    }
+  ]
+}

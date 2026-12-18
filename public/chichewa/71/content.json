@@ -1,0 +1,60 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Kodi Dzina Langa Lalembedwamo?",
+  "title_english": "Is My Name Written There?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbuye sindisamala kukhala wachuma;",
+        "Ndifuna kukalowa m’dziko la kumwamba;",
+        "M’bukhu lokometsetsa la ufumu wanu,",
+        "Kodi lalembedwamo Mbuye dzina langa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodi dzina langa, Lalembedwa m’mwamba?",
+        "M’bukhu la ufumuwo, Kodi lalembedwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Machimo anga alipo ambiri-mbiri,",
+        "Koma mwazi wa Mpulumutsi wandikwana;",
+        "Chifukwa lonjezano lanu lilipobe,",
+        "Ngakhale afiire, ndidzawayeretsa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodi dzina langa, Lalembedwa m’mwamba?",
+        "M’bukhu la ufumuwo, Kodi lalembedwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku mzinda wokoma wa malo owala’wo",
+        "Ndi anthu ovala za ulemelerozo;",
+        "Kumene choipa sichidzaonongako,",
+        "Kodi dzina langali lilipo m’bukhumo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kodi dzina langa, Lalembedwa m’mwamba?",
+        "M’bukhu la ufumuwo, Kodi lalembedwa?"
+      ]
+    }
+  ],
+  "revision": 1
+}

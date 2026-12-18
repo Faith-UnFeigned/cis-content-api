@@ -1,0 +1,59 @@
+{
+  "index": "566",
+  "number": 566,
+  "title": "Doce Lar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "À terra nós vamos dos fiéis e dos santos,",
+        "País de glória infinda, de bênçãos e luz;",
+        "Já fartos estamos de vaguear pelas trevas;",
+        "Ao lar em breve iremos com Cristo Jesus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Doce lar! Doce lar! Doce lar! Doce lar!",
+        "No lar habitaremos com o nosso Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Não entram desgostos neste lar, nem tristeza",
+        "Só paz e alegria ali reinarão.",
+        "Em nosso caminho vamos, pois, animosos,",
+        "Pois Cristo, nosso Mestre, nos deu salvação."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Doce lar! Doce lar! Doce lar! Doce lar!",
+        "No lar habitaremos com o nosso Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Andemos ousados para o lar, bem markdownes,",
+        "Embora carregando o opróbrio da cruz.",
+        "A terra avistamos com os seus lindos campos;",
+        "Ali nós viveremos com nosso Jesus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Doce lar! Doce lar! Doce lar! Doce lar!",
+        "No lar habitaremos com o nosso Jesus."
+      ]
+    }
+  ],
+  "revision": 1
+}

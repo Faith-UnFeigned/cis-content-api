@@ -1,0 +1,56 @@
+{
+  "index": "039",
+  "number": 39,
+  "title": "Ndi Ruimbo Nyendeete Kuina (NZK 32)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi rũimbo nyendete kũina, Kuuma ndarutwo mehia-inĩ,",
+        "Nyinagĩra Mũkũũri wakwa Na Mũthamaki wakwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tondũ nĩngũũrĩtwo, Tondũ nĩngũũrĩtwo,",
+        "Ngũgoca rĩĩtwa rĩake, Tondũ nĩngũũrĩtwo",
+        "Ngũgoca rĩĩtwa rĩũ rĩake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kristo nĩanjĩganĩte kuuma ndarutwo mehia-inĩ,",
+        "Ndĩmũtungatage na kũmũigua Tondũ nĩangũũrĩte."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tondũ nĩngũũrĩtwo, Tondũ nĩngũũrĩtwo,",
+        "Ngũgoca rĩĩtwa rĩake, Tondũ nĩngũũrĩtwo",
+        "Ngũgoca rĩĩtwa rĩũ rĩake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndĩ mũira ũtarĩ nganja kuuma ndarutwo mehia-inĩ,",
+        "Ndirĩ guoya kana nganja Tondũ niĩ nĩangũũrĩte."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tondũ nĩngũũrĩtwo, Tondũ nĩngũũrĩtwo,",
+        "Ngũgoca rĩĩtwa rĩake, Tondũ nĩngũũrĩtwo",
+        "Ngũgoca rĩĩtwa rĩũ rĩake."
+      ]
+    }
+  ],
+  "revision": 1
+}

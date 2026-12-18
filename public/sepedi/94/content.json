@@ -1,0 +1,66 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Sekolo Sa Sabata Se Monate",
+  "title_english": "Sweet Sabbath School",
+  "hymnal_references": "AH 294 CS 608",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke sekolo sa sabata",
+        "Seo ke se ratago",
+        "Pelo ya ka e thabile",
+        "tšatšing la Sabata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabata e botse",
+        "Sabata e botse",
+        "Pelo ya ka e thabile",
+        "tšatšing la Sabata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke ile ka thoma go bona",
+        "Tsela ya bophelo",
+        "Ke 'ile ka nagana botse",
+        "Ka kgetha Sabata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabata e botse",
+        "Sabata e botse",
+        "Pelo ya ka e thabile",
+        "tšatšing la Sabata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jeso o be a le gona",
+        "A mpitšaka 'rato",
+        "Gore ke mo kgethe yena",
+        "Le Sabata ya 'Gwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabata e botse",
+        "Sabata e botse",
+        "Pelo ya ka e thabile",
+        "tšatšing la Sabata"
+      ]
+    }
+  ]
+}

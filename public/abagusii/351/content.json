@@ -1,0 +1,48 @@
+{
+  "index": "351",
+  "number": 351,
+  "title": "'Moe Yes'ebibe Biane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Moe Yes'ebibe biane,",
+        "'Ng'ondi ya Nyasae,",
+        "'Bibogori'antimokie,",
+        "Korw'as'emechando."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Moe 'Kogania Kwane,",
+        "Oyo bw'oboikeranu,",
+        "Angwenia Oborwaire,",
+        "Abori'omoy'one."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Moe 'bororo bware,",
+        "N'ogwechanda gwonsi,",
+        "Nansibore Korwa o,",
+        "'Sange nainche onsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nganetie mobwekane,",
+        "'Mwororo, 'moitongo",
+        "Ngwekane buna Yeso,",
+        "Omwan'O Nyasae."
+      ]
+    }
+  ],
+  "revision": 2
+}

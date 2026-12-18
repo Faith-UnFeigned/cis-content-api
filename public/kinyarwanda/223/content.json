@@ -1,0 +1,75 @@
+{
+  "index": "223",
+  "number": 223,
+  "title": "Yes'Aje Yasanga Twiteguye?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yes'aje yasanga twiteguye, Yasanga turi maso?",
+        "Igihe cyose yagarukamo, Se twaba twiteguye?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbese mugenzi twavuga tuti:",
+        "Ubu turiteguye?",
+        "Mbes'ah'Umwam'azasanga wowe nanjye,",
+        "Tukimutegereje?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbese n'az'umusek'utambitse akaduhamagara,",
+        "Umunt'akabazw'icyo yakoze, Mbes'ahw'azadushima?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbese mugenzi twavuga tuti:",
+        "Ubu turiteguye?",
+        "Mbes'ah'Umwam'azasanga wowe nanjye,",
+        "Tukimutegereje?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbese tujya tub'abanyakuri cyangwa turinezeza?",
+        "Niba tuboneye mu mitima, Tuzagera mw'ijuru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbese mugenzi twavuga tuti:",
+        "Ubu turiteguye?",
+        "Mbes'ah'Umwam'azasanga wowe nanjye,",
+        "Tukimutegereje?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hahirw'ab'Umwami azasanga bakimutegereje,",
+        "Mbese n'agaruka mu gicuku, Tuzaba turi maso?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbese mugenzi twavuga tuti:",
+        "Ubu turiteguye?",
+        "Mbes'ah'Umwam'azasanga wowe nanjye,",
+        "Tukimutegereje?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Namuntlha Ndzi Hleketa",
+  "title_english": "I Am Thinking Today Of That Beautiful",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Namuntlha Ndzi Hleketa Tiko Ro Xonga, Ndzi Ta Nghena Loko Ri Pela;",
+        "Ndzi Yima Tintswalweni Ta Mukutsuri, Ku Amukela Harhi Yanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tinyeleti Ti Ta Va Kona Harhini, Loko Dyambu Se Ri Ta Pela (Ri Pela); Loko Ndzi Ta Pfuka Na Vahlawuriwa,",
+        "Ti Ta Va Kona Tinyeleti Harhini (Ya Mina)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndza Khongela Ndzi Tirha Hi Ntamu Waku, Ku Ponisa Va pepetseki;",
+        "Hi Ta Tlhomiwa Hi Tona Tinyeleti, Hi Karhi Hi Dzunisa Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tinyeleti Ti Ta Va Kona Harhini, Loko Dyambu Se Ri Ta Pela (Ri Pela); Loko Ndzi Ta Pfuka Na Vahlawuriwa,",
+        "Ti Ta Va Kona Tinyeleti Harhini (Ya Mina)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Ta Tsaka Ku Vona Mombo Wa Yena, Ndzi Ta Na Ntshovelo Wa Yena;",
+        "Moya Wa Mina Wu Ta Tsaka Ekaya, Ti Ta Va Kona Tinyeleti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tinyeleti Ti Ta Va Kona Harhini, Loko Dyambu Se Ri Ta Pela (Ri Pela); Loko Ndzi Ta Pfuka Na Vahlawuriwa,",
+        "Ti Ta Va Kona Tinyeleti Harhini (Ya Mina)."
+      ]
+    }
+  ]
+}

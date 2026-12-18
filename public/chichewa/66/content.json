@@ -1,0 +1,73 @@
+{
+  "index": "066",
+  "number": 66,
+  "title": "Poyambapo Ndakondwadi",
+  "title_english": "O Happy Day!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Poyambapo ndakondwadi, Ntapeza Inu Mbuyetu,",
+        "Ndiyimba nyimbo yomweyi, Kukondwa sindikhala du."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kalelo! Kalelo! Wandisambitsa mmtimamo;",
+        "Wandiweruza lomwelo, Kupemba ndi kukondwako.",
+        "Kalelo! Kalelo! Wandisambitsa mmtimamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndamuza ndimakhalatu Ku nyumba kwake komweko;",
+        "Mnyamata wake ndinetu, Ndampatsa Mtima wonsewo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kalelo! Kalelo! Wandisambitsa mmtimamo;",
+        "Wandiweruza lomwelo, Kupemba ndi kukondwako.",
+        "Kalelo! Kalelo! Wandisambitsa mmtimamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Omwewo mapanganowo, Sitilekana ifetu.",
+        "Ndamvera ine mauwo, Wandiloleza m’mtimamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kalelo! Kalelo! Wandisambitsa mmtimamo;",
+        "Wandiweruza lomwelo, Kupemba ndi kukondwako.",
+        "Kalelo! Kalelo! Wandisambitsa mmtimamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndampatsa mtima wonsewo, Kupuma mwa Ambuyeyo:",
+        "Ndikhala, osamlekai, Kuthawa ndi kumsiya ’Ye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kalelo! Kalelo! Wandisambitsa mmtimamo;",
+        "Wandiweruza lomwelo, Kupemba ndi kukondwako.",
+        "Kalelo! Kalelo! Wandisambitsa mmtimamo."
+      ]
+    }
+  ],
+  "revision": 1
+}

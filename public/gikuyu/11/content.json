@@ -1,0 +1,59 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Jesu Uugite Eri Kana Atatu (NZK 13)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ uugĩte erĩ kana atatũ",
+        "Mongana magwĩte no ũkamaigua,",
+        "Nĩtũgwĩtĩkie We, Nĩtwakũhoya,",
+        "ũũka Jesũ rĩũ ũtũrathime."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ũka ũtũrathime, Nĩtũgwetereire,",
+        "Ndũgĩũke ũtũrathime, Tũkuhĩrĩrie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesũ nĩũcemanagia hamwe na ithui,",
+        "O na rĩu ũka ũtũceerere",
+        "Tondũ wĩ mũrathime ũtwamũkĩre,",
+        "Tũhe wega waku nĩtwagũthaitha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ũka ũtũrathime, Nĩtũgwetereire,",
+        "Ndũgĩũke ũtũrathime, Tũkuhĩrĩrie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesũ tũhe mĩgambo ĩrĩa mĩega",
+        "Tũkũinĩre nayo tũgũthathaiye,",
+        "Tũhe wĩtĩkio mũingi O na mwĩhoko",
+        "Tũhe wendo waku ũrĩa mũtheru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ũka ũtũrathime, Nĩtũgwetereire,",
+        "Ndũgĩũke ũtũrathime, Tũkuhĩrĩrie."
+      ]
+    }
+  ],
+  "revision": 1
+}

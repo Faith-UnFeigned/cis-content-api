@@ -1,0 +1,53 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Ho Lehlohonolo Lebitso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mphe maleme a sekete, Ho rorisoe ’bitso la Hae;",
+        "Khalalelo ea Molimo, Ho rorisoe ’bitso la Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lehlohonolo, lehlohonolo; Le teng lebitsong la Jesu;",
+        "Lehlohonolo, lehlohonolo, Le teng lebitsong la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu ke ea re ts’elisang, Ho bokoe ’bitso la Jesu,",
+        "Ke pina ho moetsalibe; Ho bokoe ’bitso la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lehlohonolo, lehlohonolo; Le teng lebitsong la Jesu;",
+        "Lehlohonolo, lehlohonolo, Le teng lebitsong la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O roba matla a sebe, Ho bokoe ’bitso la Jesu,",
+        "Re itlhatsoa maling a Hae; Ho bokoe ’bitso la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lehlohonolo, lehlohonolo; Le teng lebitsong la Jesu;",
+        "Lehlohonolo, lehlohonolo, Le teng lebitsong la Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

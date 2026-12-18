@@ -1,0 +1,65 @@
+{
+  "index": "297",
+  "number": 297,
+  "title": "Monene Ng'Emeremo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Monene ng'emeremo,",
+        "Nkore as'omogoko;",
+        "Nonya timbwati nguru,",
+        "Ko ndigeti'emeremo,",
+        "'Mabok'ane neng'ea,",
+        "Merem'emeke nkore:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Monene ng'emeremo,",
+        "Nkore as'omogoko"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyegene kand'omoke,",
+        "Amang'an'a Biblia;",
+        "Ntare chinchera chiao,",
+        "Nkore n'ogwancha kwao,",
+        "'Nkoro, 'Maboko nkoe,",
+        "Ngokorer'Omorwoti:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Monene ng'emeremo,",
+        "Nkore as'omogoko"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ninsimek'embusuro,",
+        "Nkor'emerem'emiya;",
+        "As'Obwanchani nkonya,",
+        "Ng'ikeranie nkwegene,",
+        "Nyorokie ngokorere,",
+        "'Meremo korwa bono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Monene ng'emeremo,",
+        "Nkore as'omogoko"
+      ]
+    }
+  ],
+  "revision": 2
+}

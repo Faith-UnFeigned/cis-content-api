@@ -1,0 +1,68 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Jesu Akaripa Zwese",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muponesi ati, \"Hauna masimba,\"",
+        "Rinda unamate, Ndinokupa zvese."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu M’nunuri, zvese ngezwake,",
+        "Zvitema zvakatsvuka \"zwachena Sechero\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tenzi ndazoona Munesimba rese,",
+        "Munobvisa hosha ne mwoyo we dombo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu M’nunuri, zvese ngezwake,",
+        "Zvitema zvakatsvuka \"zwachena Sechero\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Handina kunaka kungadiwa tsitsi,",
+        "Nguwo ya-ngu ndogeza muropa renyenye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu M’nunuri, zvese ngezwake,",
+        "Zvitema zvakatsvuka \"zwachena Sechero\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pachigaro chenyu ndichamiranemi,",
+        "Ndicha isa zwese pamakumbo Ake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu M’nunuri, zvese ngezwake,",
+        "Zvitema zvakatsvuka \"zwachena Sechero\""
+      ]
+    }
+  ],
+  "revision": 1
+}

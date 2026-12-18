@@ -1,0 +1,48 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Lele KuJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U lele kuJesu yena,",
+        "Lapha ku ngakhalwa khona;",
+        "U thol’ ubuthongo yena,",
+        "Angevuswe kubo yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U lele kuJesu kahle,",
+        "U lele njal’ elindile;",
+        "Yen’ ekholwa ebhekile,",
+        "Lelo themba elingcwele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U lele kuJesu – thula!",
+        "U zolala ngokuphumla;",
+        "U namandla uMsindisi,",
+        "Ukumvus’ ekupheleni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U lele kuJes’ iNkosi,",
+        "U yovuswa ng’uMsindisi;",
+        "Ka salesabi iliba,",
+        "uMphilisi wolivula"
+      ]
+    }
+  ],
+  "revision": 1
+}

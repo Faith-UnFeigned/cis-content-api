@@ -1,0 +1,65 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Cantarei de Meu Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cantarei de meu Jesus,",
+        "Seu amor leal, sem fim,",
+        "Pois desceu dos altos Céus,",
+        "E na cruz morreu por mim."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantarei do meu Salvador,",
+        "Sem cessar Lhe darei louvor,",
+        "Pois morreu pra me salvar.",
+        "Cantarei do Seu amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Antes de eu poder chorar,",
+        "Cristo já por mim pranteou.",
+        "Antes de eu poder orar,",
+        "Na angústia Ele orou."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantarei do meu Salvador,",
+        "Sem cessar Lhe darei louvor,",
+        "Pois morreu pra me salvar.",
+        "Cantarei do Seu amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nada fiz por meu Senhor,",
+        "Como, pois, me pôde amar?",
+        "Quero, assim, em gratidão",
+        "Minha vida Lhe entregar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantarei do meu Salvador,",
+        "Sem cessar Lhe darei louvor,",
+        "Pois morreu pra me salvar.",
+        "Cantarei do Seu amor."
+      ]
+    }
+  ],
+  "revision": 1
+}

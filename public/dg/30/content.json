@@ -1,0 +1,47 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Devant ta crèche",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Devant ta crèche, tu me vois,",
+        "Penché sur ton visage.",
+        "Tout ce que j’ai, je le dois,",
+        "Je veux t’en faire hommage,",
+        "Prends-moi tout entier, prends mon cœur,",
+        "À toi, Jésus, divin Sauveur,",
+        "J’appartiens sans partage."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Perdu dans l’ombre de la mort,",
+        "Je pleurais de détresse;",
+        "Mais ton amour change mon sort,",
+        "Dissipe ma tristesse.",
+        "Tu viens pour m’attacher à toi,",
+        "Et dès ce jour tu mets en moi",
+        "Ta joie et ta richesse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jésus, jette un regard sur moi!",
+        "Accorde-moi la grâce",
+        "De vivre et de mourir en toi,",
+        "De contempler ta face.",
+        "Choisi mon cœur pour ton séjour;",
+        "Qu’il t’appartienne et, chaque jour,",
+        "Reviens y prendre place."
+      ]
+    }
+  ],
+  "revision": 1
+}

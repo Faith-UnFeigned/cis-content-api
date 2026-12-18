@@ -1,0 +1,68 @@
+{
+  "index": "190",
+  "number": 190,
+  "title": "Igama Elinexabiso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nal’ igama lika-Yesu, Wena mntwana wentsizi;",
+        "Liya kukuthuthuzela, Lithath’ uhambe nalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Gama linencasa! Ulithemba lomhlaba;",
+        "’Gama linencasa! Ulithemba lomhlaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lithathe ngonaphakade, Loba likhaka laKho;",
+        "Wakungqongwa zizihendo, Libize elo gama."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Gama linencasa! Ulithemba lomhlaba;",
+        "’Gama linencasa! Ulithemba lomhlaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "’Gam’ emnandi lika-Yesu! Uvuyis’ umphefumlo,",
+        "Akusamkelela kuye, Size sitsho ngengoma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Gama linencasa! Ulithemba lomhlaba;",
+        "’Gama linencasa! Ulithemba lomhlaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sakuguqa kweli gama, Siw’ enyaweni zakhe,",
+        "U-Kumkani wo-kumkani, Soba nay’ ekukphelen’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Gama linencasa! Ulithemba lomhlaba;",
+        "’Gama linencasa! Ulithemba lomhlaba."
+      ]
+    }
+  ],
+  "revision": 1
+}

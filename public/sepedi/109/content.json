@@ -1,0 +1,65 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "O Lekanyeditšwe 'mme O Bofefo",
+  "title_english": "Weighed And Wanting",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mohlang moahlodi a re,",
+        "Lekanyetšago bofelong,",
+        "Re tlo ba Bja ka gauta?",
+        "Goba bja ka malahla?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O lekanyeditšwe ke Morena",
+        "Mme o bofefo",
+        "O lekilwe ka molao",
+        "Mme o imetšwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A re tlo kwa gothwe",
+        "Mohlanka wa potego",
+        "O šomile gabotse",
+        "Goba o paletšwe mosinyi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O lekanyeditšwe ke Morena",
+        "Mme o bofefo",
+        "O lekilwe ka molao",
+        "Mme o imetšwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na re tlo kwa moya?",
+        "Go san a le kgaugelo?",
+        "Goba re tlo diega",
+        "Go be go laelwe tshenyo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O lekanyeditšwe ke Morena",
+        "Mme o bofefo",
+        "O lekilwe ka molao",
+        "Mme o imetšwe"
+      ]
+    }
+  ]
+}

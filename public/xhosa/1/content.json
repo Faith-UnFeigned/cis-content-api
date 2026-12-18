@@ -1,0 +1,68 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Vuthelani Ixilongo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mlindi, vuthel’ ixilongo, Banike isiyalo;",
+        "Lowo uvayo indaba, Angaguquk’ aphile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlindi, khalis’ ixilongo, Likhalise kakhulu;",
+        "u-Thixo uthi, \"khalisa\"! Banga philiswa bonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Likhalise entabeni, Kuyo yonke indawo;",
+        "Base lwandle mememzani, Indaba yokuphila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlindi, khalis’ ixilongo, Likhalise kakhulu;",
+        "u-Thixo uthi, \"khalisa\"! Banga philiswa bonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Limemeze endleleni, Endaweni emnyama;",
+        "Nitsho \"Zinto zilungile, uBaw’ usilindile.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlindi, khalis’ ixilongo, Likhalise kakhulu;",
+        "u-Thixo uthi, \"khalisa\"! Banga philiswa bonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Xelela abasindwayo, Abanwenel’ uYesu;",
+        "Isimemo so-Msindisi Sithi, \"Yizani kumi.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mlindi, khalis’ ixilongo, Likhalise kakhulu;",
+        "u-Thixo uthi, \"khalisa\"! Banga philiswa bonke."
+      ]
+    }
+  ],
+  "revision": 1
+}

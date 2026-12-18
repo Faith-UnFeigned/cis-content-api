@@ -1,0 +1,56 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Rituko Riaerire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rituko riaerire,",
+        "Tata mbuya mono;",
+        "Chinsa chia omosunte",
+        "tichib' echi'ebibe.",
+        "O Yes' ototengerere,",
+        "Torend' as' obotuk' obo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Megoko yaerire,",
+        "Toiranie mbuya;",
+        "Chinsa chi' omosunte",
+        "tichitobera chimbe.",
+        "Yeso tomorekere,",
+        "Torend' as' obotuk' obo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Meremo yaerire,",
+        "Natogoterere",
+        "Chinsa chi'omosunte",
+        "nchib' echi' emechando.",
+        "O Yes' ototengerere,",
+        "Torend as' obotuk' obo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tokanyekie chinkoro,",
+        "Nyasae kwamanyire,",
+        "'Mechand' eng'aki eng'ana",
+        "etoganyet' ense.",
+        "Yes' omwanchwa otoigwe,",
+        "Otorend' otorusie oo."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,68 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Mwikale Na Ine",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwikale na ine nomba, Mupashi Wamushilo;",
+        "Mwikale muli ine pe, Mwise mube na ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwikale, mwikale, Yesu mube na ine;",
+        "Mwikale muli ine pe, mwise mube na ine"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwaishiba ukumpala, Nangu ine nanaka;",
+        "Ine ndemukabila pe, Mwise mube na ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwikale, mwikale, Yesu mube na ine;",
+        "Mwikale muli ine pe, mwise mube na ine"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ine ndi muntu wanaka, Ndemulomba uluse;",
+        "Pela kuli ine nomba, Amaka yakutemwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwikale, mwikale, Yesu mube na ine;",
+        "Mwikale muli ine pe, mwise mube na ine"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Munsamba nokupususha, Mutima wabutisha;",
+        "Wansekesha ine nomba, Mwise mube na ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwikale, mwikale, Yesu mube na ine;",
+        "Mwikale muli ine pe, mwise mube na ine"
+      ]
+    }
+  ],
+  "revision": 1
+}

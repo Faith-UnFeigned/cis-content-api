@@ -1,0 +1,84 @@
+{
+  "index": "262",
+  "number": 262,
+  "title": "Kristuu Kapena Barab",
+  "title_english": "Christ Or Barabas",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nditani naye Yesu? Waima panoyu",
+        "Wabvala cinyong’onyo, Ndi minga pamutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsopano ndifunse, Muyankha cotani?",
+        "Ndimpacike Mfumu Yesu, Atsale Baraba?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndimasule mbalayi, Cimunthu ca dama?",
+        "Wocimwa, ngosacimwa? Mukanapo yani?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsopano ndifunse, Muyankha cotani?",
+        "Ndimpacike Mfumu Yesu, Atsale Baraba?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Funsotu loopsali! Litengeni bwino,",
+        "Nsisi zilindirabe, Koma mwa mabvuto."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsopano ndifunse, Muyankha cotani?",
+        "Ndimpacike Mfumu Yesu, Atsale Baraba?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mpando waciweruzo sungakane dziko?",
+        "Anapfuula \"Cotsa, Mumpacike Yesu!\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsopano ndifunse, Muyankha cotani?",
+        "Ndimpacike Mfumu Yesu, Atsale Baraba?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Si kwa ocimwa okha Funso linenetse;",
+        "Mvani Akristu nomwe, Ora loyesedwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tsopano ndifunse, Muyankha cotani?",
+        "Ndimpacike Mfumu Yesu, Atsale Baraba?"
+      ]
+    }
+  ],
+  "revision": 1
+}

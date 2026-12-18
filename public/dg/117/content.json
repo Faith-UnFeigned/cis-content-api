@@ -1,0 +1,65 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "Réponds à ma prière",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Réponds à ma prière,",
+        "Esprit saint et puissant,",
+        "Et verse ta lumière",
+        "Dans mon coeur ignorant."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esprit qui vivifie,",
+        "Répands ta vie en moi,",
+        "Réveille et sanctifie",
+        "Mon coeur qui croit en toi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Viens, parle à ma conscience,",
+        "Convaincs-moi de péché,",
+        "Et mets en évidence",
+        "Le mal le plus caché."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esprit qui vivifie,",
+        "Répands ta vie en moi,",
+        "Réveille et sanctifie",
+        "Mon coeur qui croit en toi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Et si tu viens surprendre",
+        "En moi quelque interdit,",
+        "Oh! fais-le moi comprendre,",
+        "Sonde mon coeur contrit."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esprit qui vivifie,",
+        "Répands ta vie en moi,",
+        "Réveille et sanctifie",
+        "Mon coeur qui croit en toi."
+      ]
+    }
+  ],
+  "revision": 1
+}

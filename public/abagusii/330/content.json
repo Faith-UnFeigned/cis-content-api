@@ -1,0 +1,46 @@
+{
+  "index": "330",
+  "number": 330,
+  "title": "Borabu Ndae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Borabu ndae as' omoichano,",
+        "Ndae rioka,",
+        "Obotuko, ng'arende korwa nka,",
+        "Ndae rioka,",
+        "Ndend' amagoro;",
+        "Timboreti korora egeka,",
+        "Kogoro okomo kong'isane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinanarete iga, gosaba ng'a,",
+        "Ay'ondae",
+        "Nigo nanchete gochor' ayane,",
+        "Bono ndae.",
+        "Ngancha omogoko ko inde omwoba,",
+        "Nkaenena,",
+        "Toinyor' ayaetire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chinguru chiao chiansesenirie,",
+        "Nchindae rioka",
+        "As'amanani nas' emerindo,",
+        "Goika bokie",
+        "Kobwakire 'Malaika bagoka,",
+        "'Banyanchete ko bansireirie ake."
+      ]
+    }
+  ],
+  "revision": 2
+}

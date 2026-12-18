@@ -1,0 +1,62 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Le Tsoaloe Hape.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’Musi O tlile ho Jesu bosiu,",
+        "Ho botsa ka poloko le leseli;",
+        "Moruti A etsa karabo e ntle,",
+        "“Phetang le tsoaloe hape.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pheta u tsoaloe hape.",
+        "Ka ’nete-nete ke re ho uena;",
+        "“Phetang le tsoaloe hape.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bana ba batho le mameleng lentsoe,",
+        "Le builoeng ke Jesu Morena,",
+        "Se keng la etsa thomo ea lefeela",
+        "“E ka khona U tsoaloe hape.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pheta u tsoaloe hape.",
+        "Ka ’nete-nete ke re ho uena;",
+        "“Phetang le tsoaloe hape.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lona ba le ka kenang moo phomolong,",
+        "La bina pina le ba lopollotsoeng;",
+        "Bophelo bo sa feleng ke ba lona,",
+        "“Phetang le tsoaloe hape.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pheta u tsoaloe hape.",
+        "Ka ’nete-nete ke re ho uena;",
+        "“Phetang le tsoaloe hape.”"
+      ]
+    }
+  ],
+  "revision": 1
+}

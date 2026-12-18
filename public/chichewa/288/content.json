@@ -1,0 +1,60 @@
+{
+  "index": "288",
+  "number": 288,
+  "title": "Anadzatu Kwa Yesu",
+  "title_english": "They Brought Their Gifts To Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Anadzatu kwa Yesu ndi mphatso zaozo,",
+        "Ndi Mtima wa cikondi Natula zonsezo",
+        "Zokoma Mtima ntchito Zothandizanatu,",
+        "Ndi zopereka zao Ndizo za mtengotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tulani mphatso zanu kwa Yesu Mbuyeyo",
+        "Pereka Mtima wanu Pa guwa lacelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pakati pa opatsa Naima mlendoyo",
+        "Naona anthu ena Napatsa zaozo,",
+        "Naye nalakalaka Kupatsa zacezo,",
+        "Analibetu kanthu Kopatsa Mbuyeyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tulani mphatso zanu kwa Yesu Mbuyeyo",
+        "Pereka Mtima wanu Pa guwa lacelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nalira, Mbuye wanga, Wokoma Mtima ’Nu,",
+        "Tengani Mtima wanga Wodzadza chimolo",
+        "Ambuye namuyankha Usati yachepa;",
+        "Yakoyo, mwana wanga Yaposa zonsezo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tulani mphatso zanu kwa Yesu Mbuyeyo",
+        "Pereka Mtima wanu Pa guwa lacelo."
+      ]
+    }
+  ],
+  "revision": 1
+}

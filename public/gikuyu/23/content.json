@@ -1,0 +1,48 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Ningwendete Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩngwendete Jesũ, Nĩngwendete ma,",
+        "Nĩngwendete Jesũ na Ngai wakwa.",
+        "Nĩngwendete mũno, nawe nĩũũĩ,",
+        "Nacio ciĩko ciakwa nĩciumbũraga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngenaga na ngoro, na ndigĩtiga,",
+        "Nĩ ũtonga njĩrĩirũo ngenda ndĩwone.",
+        "Ngaikara na Jesũ, na araika,",
+        "Na andũ ngiri nyingĩ arĩa mendaine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndaikara na Jesũ no ngarathimwo,",
+        "No ngona gĩkeno na kĩhurũko,",
+        "ũhonokio waku na wendo waku,",
+        "Nĩcio ndĩinagĩra na kanua gakwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "We Mũkũũri wakwa, Wĩ Mũthamaki,",
+        "Wa salemu njega na ũndeithagia,",
+        "Ngũgũkumia na mũgambo wa igũrũ,",
+        "Ngũkenera Jesũ rũĩ rũa muoyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,96 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "'Buya Mbore Nka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Buya mbore nka",
+        "k'obwachani boreo,",
+        "'Mogok'oigweke",
+        "k'obwanchani bore nka;",
+        "'Morembe n'omoigoto,",
+        "N'omogoko bibeo,",
+        "Ng'aki ere buya",
+        "k'obwanchani bore nka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bwanchani, bore nka,",
+        "Ng'aki ere buya",
+        "k'obwanchani bore nka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Mogoko nyomba",
+        "k'obwanchani boreo,",
+        "Moko tegocha,",
+        "k'obwanchani bore nka;",
+        "Bisicha biam'as'ense,",
+        "As'emegond'emiya,",
+        "Bogima bwagokigwa,",
+        "'Bwanchani nyomba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bwanchani, bore nka,",
+        "Ng'aki ere buya",
+        "k'obwanchani bore nka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "lgor'egoka k'obwanchani",
+        "bore nka,",
+        "Ens'eichorw'obwanchani",
+        "ko bore nyomba;",
+        "Agansoko gatera,",
+        "Igoro ner'eraba,",
+        "k'obwanchani bore nka,",
+        "Yes'agokigwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bwanchani, bore nka,",
+        "Ng'aki ere buya",
+        "k'obwanchani bore nka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yeso nkore mb'oyoo",
+        "bwanchani boche,",
+        "Nsang'ekeng'wanso kiao,",
+        "'Rio twanchane nka;",
+        "Ntimoke korw'obobe,",
+        "Tindengereri 'ebibe,",
+        "'S'obuya nseseneke,",
+        "Bwanchani nyomba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bwanchani, bore nka,",
+        "Ng'aki ere buya",
+        "k'obwanchani bore nka."
+      ]
+    }
+  ],
+  "revision": 2
+}

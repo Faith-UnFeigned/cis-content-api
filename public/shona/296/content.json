@@ -1,0 +1,53 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Nditungamire Muponesi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi nditungamire, Munzira yangu yose",
+        "Ndachengetwa, ndinemwi, Ndichagara murudo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenzi, kuti ndisarasike m’nzira",
+        "Mukuchinja kwenguva, Nditungamire Tenzi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muribako’ro rangu, Cham’pupuri chauya",
+        "Handizotyi ndinemwi, Ndinosimbira imwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenzi, kuti ndisarasike m’nzira",
+        "Mukuchinja kwenguva, Nditungamire Tenzi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndisvitse kumagumo, Cham’pupuri chapera",
+        "Ndozosvika nyika’yo, Masodzi opukutwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tenzi, kuti ndisarasike m’nzira",
+        "Mukuchinja kwenguva, Nditungamire Tenzi"
+      ]
+    }
+  ],
+  "revision": 1
+}

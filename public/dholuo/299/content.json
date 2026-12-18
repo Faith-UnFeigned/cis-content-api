@@ -1,0 +1,65 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Nende Aluoko Lueta",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nende aluoko lueta,",
+        "Mondo gibed maler;",
+        "Kendo giti ni",
+        "Yesu saa duto tinende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onego aritra",
+        "Kwonde madhiye,",
+        "Mond` ati ni Yesu",
+        "tich maber kende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ita ni mond` owinje",
+        "E kinde duto te;",
+        "Abed gi chuny mar timo",
+        "tich ma nyathi nyalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onego aritra",
+        "Kwonde madhiye,",
+        "Mond` ati ni Yesu",
+        "tich maber kende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wang`a mond` orit lueta",
+        "kuom duto matimo;",
+        "Ni kik atim wach moro",
+        "ma Yesu ok morgo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onego aritra",
+        "Kwonde madhiye,",
+        "Mond` ati ni Yesu",
+        "tich maber kende."
+      ]
+    }
+  ],
+  "revision": 2
+}

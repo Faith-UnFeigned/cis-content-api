@@ -1,0 +1,53 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Yeka Ubudlelwano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yek’ubudlelwano bu ka Jesu!, Oseyamise’ ezingalweni",
+        "Izibusiso zona zi nkulu,  Nxa weyama kuY’ engalweni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ya ... ma, ya ... ma U sinde ekwesabeni",
+        "Ya ... ma, ya ... ma Eyama kuY’ezingalweni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O, ku mnandi, ukuba ngumhambi, Mangeyam’ engalweni y’Akhe",
+        "Indlela i yakhanya kumhambi, Nxas’ eyam’ engalweni yAkhe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ya ... ma, ya ... ma U sinde ekwesabeni",
+        "Ya ... ma, ya ... ma Eyama kuY’ezingalweni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi ngesabani? Ngi ngesabani?, Se ngi nokuthula okuhle",
+        "Nanxa ngi fika ekulingweni, Ngoyama engalweni yAkhe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ya ... ma, ya ... ma U sinde ekwesabeni",
+        "Ya ... ma, ya ... ma Eyama kuY’ezingalweni"
+      ]
+    }
+  ],
+  "revision": 1
+}

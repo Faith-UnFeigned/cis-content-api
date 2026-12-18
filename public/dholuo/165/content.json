@@ -1,0 +1,103 @@
+{
+  "index": "165",
+  "number": 165,
+  "title": "Asebayo Mabor Kod Ruoth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Asebayo mabor kod Ruoth,",
+        "koro aduogo;",
+        "Asebayo marach chutho,",
+        "koro aduogo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abiro, abiro,",
+        "Ruoth abironi;",
+        "Yie mondo iruaka chuth,",
+        "Ruoth, abironi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Asebayo ndalo mang`eny,",
+        "Koro aduogo;",
+        "Chunya olokreni, Ruodha,",
+        "koro aduogo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abiro, abiro,",
+        "Ruoth abironi;",
+        "Yie mondo iruaka chuth,",
+        "Ruoth, abironi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Awito keth kod tim marach,",
+        "koro aduogo;",
+        "Nagen herani kod wachni,",
+        "koro aduogo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abiro, abiro,",
+        "Ruoth abironi;",
+        "Yie mondo iruaka chuth,",
+        "Ruoth, abironi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu Ruodha, isewara,",
+        "An abironi;",
+        "Nitho e Kalwari ni an,",
+        "An abironi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abiro, abiro,",
+        "Ruoth abironi;",
+        "Yie mondo iruaka chuth,",
+        "Ruoth, abironi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Pwodha gi rembi mochwerna,",
+        "an abironi;",
+        "Luoka, abed maler chutho,",
+        "Ruoth, abironi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abiro, abiro,",
+        "Ruoth abironi;",
+        "Yie mondo iruaka chuth,",
+        "Ruoth, abironi."
+      ]
+    }
+  ],
+  "revision": 2
+}

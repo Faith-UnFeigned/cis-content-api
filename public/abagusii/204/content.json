@@ -1,0 +1,84 @@
+{
+  "index": "204",
+  "number": 204,
+  "title": "Naigw'eriogi Riao",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naigw'eriogi riao,",
+        "Kondangeria nchiche,",
+        "Nsibigwe n'amanyinga o",
+        "'Tegete Kalwari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngochand' as'ore,",
+        "Ngocha nde bono,",
+        "Onsibi' as' amanyinga,",
+        "'Tegete Kalwari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nonya nche nd'omworo,",
+        "nomente chinguru,",
+        "Nonsibi 'obobe bwane pi,",
+        "Goika mb'omochenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngochand' as'ore,",
+        "Ngocha nde bono,",
+        "Onsibi' as' amanyinga,",
+        "'Tegete Kalwari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yeso ondangeirie,",
+        "mb'omoikeranu,",
+        "Gosemeria n'omorembe,",
+        "As'ense na Igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngochand' as'ore,",
+        "Ngocha nde bono,",
+        "Onsibi' as' amanyinga,",
+        "'Tegete Kalwari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Goker'amanyinga",
+        "Buya bw'okoboria,",
+        "Gokera Yes'Ekeegwa,",
+        "Oboronge bwaito."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngochand' as'ore,",
+        "Ngocha nde bono,",
+        "Onsibi' as' amanyinga,",
+        "'Tegete Kalwari."
+      ]
+    }
+  ],
+  "revision": 2
+}

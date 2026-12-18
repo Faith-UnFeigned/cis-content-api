@@ -1,0 +1,68 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Ulimwengu Siutaki",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ulimwengu siutaki, namtaka Bwana Yesu,",
+        "Dunia hunidanganya, Yesu yu mwaminifu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rehema ni ya ajabu, pendo bila kipimo,",
+        "Wokovu mkamilifu, amana ya uzima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ulimwengu siutaki, namtaka Bwana Yesu,",
+        "Kati ya dhoruba kali, yeye wimbo mtamu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rehema ni ya ajabu, pendo bila kipimo,",
+        "Wokovu mkamilifu, amana ya uzima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ulimwengu siutaki, namtaka Bwana Yesu,",
+        "Safarini duniani, yeye furaha yangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rehema ni ya ajabu, pendo bila kipimo,",
+        "Wokovu mkamilifu, amana ya uzima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ulimwengu siutaki, namtaka Bwana Yesu,",
+        "Msalaba naamini, hata namwona Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rehema ni ya ajabu, pendo bila kipimo,",
+        "Wokovu mkamilifu, amana ya uzima."
+      ]
+    }
+  ],
+  "revision": 1
+}

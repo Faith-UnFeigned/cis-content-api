@@ -1,0 +1,50 @@
+{
+  "index": "283",
+  "number": 283,
+  "title": "O Jesus, Thou Art Standing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesus, Thou art standing",
+        "Outside the fast-closed door,",
+        "In lowly patience waiting",
+        "To pass the threshold o’er:",
+        "O shame, professing Christian,",
+        "His name and sign who bear,",
+        "O shame, thrice shame upon us,",
+        "To keep Him standing there!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Jesus, Thou art knocking;",
+        "And, lo, that hand is scarred,",
+        "And thorns Thy brow encircle,",
+        "And tears Thy face have marred.",
+        "O love that passeth knowledge,",
+        "So patiently to wait!",
+        "O sin that hath no equal,",
+        "So fast to bar the gate!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Jesus, Thou art pleading",
+        "In accents meek and low,",
+        "“I died for you, My children",
+        "And will ye treat Me so?”",
+        "O Lord, with shame and sorrow",
+        "We open now the door;",
+        "Dear Saviour, enter, enter,",
+        "And leave us nevermore."
+      ]
+    }
+  ],
+  "revision": 1
+}

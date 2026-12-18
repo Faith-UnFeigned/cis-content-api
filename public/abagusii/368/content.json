@@ -1,0 +1,50 @@
+{
+  "index": "368",
+  "number": 368,
+  "title": "'Kero Kia Botuko Gati",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kero kia botuko gati,",
+        "Malaik' agatera,",
+        "Ogotera Kw'Obonene,",
+        "'Makan'echahabu;",
+        "'Morembe n'obuy'as'ense,",
+        "Korw'ase Nyasae,",
+        "Ense egakira eigwe,",
+        "Malaik' agotera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naende abande bagacha,",
+        "'Maganda ya Igoro,",
+        "'Gotera okwo gokaigweka,",
+        "'b'ense yarosire;",
+        "Igoro y'ebitii ebio,",
+        "Bakairurukao,",
+        "'Riogi riabo nikaigweka",
+        "as'ens'ey'embe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Ba more inse y'egurube,",
+        "'Ba mwaisire gokwa,",
+        "Mwechandete as'enchera,",
+        "Y'emechand'emenge;",
+        "Rora engaki y'obuya,",
+        "Ngoch'er 'as' obwango,",
+        "Timok'as'encher' ensemo,",
+        "Moigwe bagotera."
+      ]
+    }
+  ],
+  "revision": 2
+}

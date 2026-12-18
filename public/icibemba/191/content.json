@@ -1,0 +1,66 @@
+{
+  "index": "191",
+  "number": 191,
+  "title": "Cacine Cine Yesu Wandi",
+  "title_english": "Blessed Assurance",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cacine cine Yesu wandi,",
+        "Kuwama kwakwe kwa lulumbi!",
+        "Ndi mpyani nali-shitwa nankwe,",
+        "Kufyalwa ku Mupashi wakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Elyashi lyandi, lwimbo lwandi,",
+        "ndetasha Yesu Mfumu yandi,",
+        "Elyashi lyandi, lwimbo lwandi,",
+        "Ndetesha Yesu Mfumu yandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kumfwila Yesu e buseko,",
+        "Cimonwa ca-kutemwa kwakwe,",
+        "Abangeli e bandetela,",
+        "Uluse lwakwe lwa kutemwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Elyashi lyandi, lwimbo lwandi,",
+        "ndetasha Yesu Mfumu yandi,",
+        "Elyashi lyandi, lwimbo lwandi,",
+        "Ndetesha Yesu Mfumu yandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mutima wandi watalala,",
+        "Ine mu Mfumu nde sekela,",
+        "Ndelolela nde-lindilila,",
+        "Bucetekelo bwa kutemwa,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Elyashi lyandi, lwimbo lwandi,",
+        "ndetasha Yesu Mfumu yandi,",
+        "Elyashi lyandi, lwimbo lwandi,",
+        "Ndetesha Yesu Mfumu yandi."
+      ]
+    }
+  ],
+  "revision": 1
+}

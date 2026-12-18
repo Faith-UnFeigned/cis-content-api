@@ -1,0 +1,84 @@
+{
+  "index": "201",
+  "number": 201,
+  "title": "Akandi Buritsa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndakarwanziwa Jehova atsamwa",
+        "Zvitema zvakandipfuwira pasi",
+        "Ndakachema ndiri’mo mumatope",
+        "Tenzi akandiburitsa kunzezwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A’ndiburitsa mumatope,",
+        "Andimisa ini padombo",
+        "Nhasi andipa rwiyo m’mwoyo,",
+        "Rwekukudza, hareruya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A’ndimisa padombo petyo naye",
+        "Matsiko angu asimbiswa pano",
+        "Handizomboputsiki ndiripano",
+        "Ndomirira ndizopfeka chiremba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A’ndiburitsa mumatope,",
+        "Andimisa ini padombo",
+        "Nhasi andipa rwiyo m’mwoyo,",
+        "Rwekukudza, hareruya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A’ndipa rwiyo, rutswa rwerukudzo",
+        "Ndoruimba usiku nesikati",
+        "Mwoyo wangu wazara nerufaro,",
+        "Ndichazokudza mununuri wangu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A’ndiburitsa mumatope,",
+        "Andimisa ini padombo",
+        "Nhasi andipa rwiyo m’mwoyo,",
+        "Rwekukudza, hareruya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndichaimba tsitsi dzake kuneni",
+        "Zve nekunaka kwake kune vese",
+        "Ndichazoimba ruponeso kwese",
+        "Dakara vese vasimbire Mwari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A’ndiburitsa mumatope,",
+        "Andimisa ini padombo",
+        "Nhasi andipa rwiyo m’mwoyo,",
+        "Rwekukudza, hareruya"
+      ]
+    }
+  ],
+  "revision": 1
+}

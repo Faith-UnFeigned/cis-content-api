@@ -1,0 +1,76 @@
+{
+  "index": "047",
+  "number": 47,
+  "title": "Seli Na Yorodane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi do ima Yorodane, Nda vhona zwa seli,",
+        "Ndi sedze shango la-vhudi, lone li re Kanana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ra awela shangoni la-vhudi,",
+        "seli shangoni la-vhudi-sa,",
+        "Ri do imba nyimbo dza Mushe na",
+        "Ngwana, ra dzula na Yesu tshothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngei midavhini yavhudi, duvha lo tavha,",
+        "Yesu ndi tshedza tsha hone, swiswi li do tuswa-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ra awela shangoni la-vhudi,",
+        "seli shangoni la-vhudi-sa,",
+        "Ri do imba nyimbo dza Mushe na",
+        "Ngwana, ra dzula na Yesu tshothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi do swika lini hone, ndi fhatutshedzwe-vho,",
+        "Ndi do vhona lini khotsi, nda dzula vhurenani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ra awela shangoni la-vhudi,",
+        "seli shangoni la-vhudi-sa,",
+        "Ri do imba nyimbo dza Mushe na",
+        "Ngwana, ra dzula na Yesu tshothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mbilu yanga yo takala, a i tshe ho fhano,",
+        "Nangwe maswina e manzhi, ndi do kondelela-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ra awela shangoni la-vhudi,",
+        "seli shangoni la-vhudi-sa,",
+        "Ri do imba nyimbo dza Mushe na",
+        "Ngwana, ra dzula na Yesu tshothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

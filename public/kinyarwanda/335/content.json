@@ -1,0 +1,52 @@
+{
+  "index": "335",
+  "number": 335,
+  "title": "Nejejwe N'Iri Turo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nejejwe n'iri turo ntuy'Umwami Yesu,",
+        "Igitambo kizima nicyo jyew'ubwanjye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akir'ituro ryanjye We Mwana w'Imana,",
+        "Kand'umanurire ku mucyo uv'ahera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mpaz'ubugingo bwanjye, Nticuza, ntatinya,",
+        "Kubw'ubuntu bwawe warancunguye Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akir'ituro ryanjye We Mwana w'Imana,",
+        "Kand'umanurire ku mucyo uv'ahera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu ngwin'unyigishe wowe wancunguye,",
+        "Nshaka kubana naw'ibihe bidashira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akir'ituro ryanjye We Mwana w'Imana,",
+        "Kand'umanurire ku mucyo uv'ahera."
+      ]
+    }
+  ]
+}

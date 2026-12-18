@@ -1,0 +1,68 @@
+{
+  "index": "197",
+  "number": 197,
+  "title": "Hakuna Dima Jesu Owuya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hakuna zve dima Jes’ owuya; Hakuna zve dima Jes’ owuya",
+        "Hakuna zve dima Jes’ owuya, Kuzotora vake’vo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tora vake kum’sha, O tora vake kum’sha,",
+        "Hakuna zve dima Jes’ owuya Kuzotora vakevo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hakuna kusuwa Jes’ owuya; Hakuna kusuwa Jes’ owuya,",
+        "Hakuna kusuwa Jes’ owuya; Kuzotora vakevo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tora vake kum’sha, O tora vake kum’sha,",
+        "Hakuna zve dima Jes’ owuya Kuzotora vakevo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hakuna kuchema Jes’ owuya; Hakuna kuchema Jes’ owuya,",
+        "Hakuna kuchema Jes’ owuya; Kuzotora vakevo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tora vake kum’sha, O tora vake kum’sha,",
+        "Hakuna zve dima Jes’ owuya Kuzotora vakevo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vachaimba rwiyo Jes’ owuya; Dzekuchingamidza Jes’ owuya,",
+        "Vachafara pamwe Jes’ owuya Kuzotora vakevo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tora vake kum’sha, O tora vake kum’sha,",
+        "Hakuna zve dima Jes’ owuya Kuzotora vakevo."
+      ]
+    }
+  ],
+  "revision": 1
+}

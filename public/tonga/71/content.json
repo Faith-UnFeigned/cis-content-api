@@ -1,0 +1,60 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Sena Ndi Lembendwe Mo?",
+  "title_english": "Is My Name Written There?",
+  "hymnal_references": "CS 860 AH 281 CH 617",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lubono nsi lu yandi, na ba mali onse;",
+        "Ndi la yanda kujulu, ku njila mu luba;",
+        "MwiBbuku lya kujulu, li salalisya ngwa,",
+        "Ko ndi ambila Jesu, wa ka ndi lemba mo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ka ndi lemba mo, mwiBbuku lituba,",
+        "Ilya bulelo bwako? Sena ndi lembedwe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nzinji zibi zyangu zili mbuli musenga,",
+        "Pesi bulowa bwako bwelele imebo;",
+        "Cisyomyo ci lembedwe mabala amweka",
+        "Zibi nazi vula, zila ku tubizigwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ka ndi lemba mo, mwiBbuku lituba,",
+        "Ilya bulelo bwako? Sena ndi lembedwe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munzi oyo mubotu, manda a salala,",
+        "Bantu basetekene ba vumbwe kutuba;",
+        "Ta ku siki kubi ko, ku bisya kubotu,",
+        "Bangele ba la linda, sena ndi lembedwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ka ndi lemba mo, mwiBbuku lituba,",
+        "Ilya bulelo bwako? Sena ndi lembedwe?"
+      ]
+    }
+  ]
+}

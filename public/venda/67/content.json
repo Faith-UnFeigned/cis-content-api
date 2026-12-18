@@ -1,0 +1,76 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Kha Vha de Vha Murena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kha vha de vha Yesu, ri hashe lufuno,",
+        "Ri imba nyimbo dzavhudi, Ri imba nyimbo dzavhudi,",
+        "Ri hulisa Yesu, ri hulisa Yesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kha ri ye Tsioni,",
+        "A si u naka Tsioni, Ri khou ya tadulu,",
+        "Mudi wavhudi wa Mudzimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vha sa mu divhiho, vha litshe u imba,",
+        "Fhedzi vhana vha Mudzimu, Fhedzi vhana vha Mudzimu,",
+        "Vha do imbelela, vha do imbelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kha ri ye Tsioni,",
+        "A si u naka Tsioni, Ri khou ya tadulu,",
+        "Mudi wavhudi wa Mudzimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thavhani Tsioni, ri do takalesa,",
+        "Ndila ya u tadulu, Ndila ya u tadulu,",
+        "Ndi mususku, fhedzi, ndi musuku fhedzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kha ri ye Tsioni,",
+        "A si u naka Tsioni, Ri khou ya tadulu,",
+        "Mudi wavhudi wa Mudzimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Renda-ha nga nyimbo, Fhuluta mitodzi,",
+        "Thendo kha Immanuele, Thendo kha Immanuele,",
+        "U murangaphanda, Khosi ya tadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kha ri ye Tsioni,",
+        "A si u naka Tsioni, Ri khou ya tadulu,",
+        "Mudi wavhudi wa Mudzimu."
+      ]
+    }
+  ],
+  "revision": 1
+}

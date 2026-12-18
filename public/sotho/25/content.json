@@ -1,0 +1,68 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Kea Inehela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hohle Jesu ke inehela, Eena tokolohong;",
+        "Ke tla mo rata kamehla, ke ts’epe Eena feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea inehela, ke lahle tsohle;",
+        "Hohle ho Uena ’Moloki ea inehela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hohle ke inehela Jesu, ke khumama maotong;",
+        "Menyaka ea lefats’e, ke e lahlile nkuke hle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea inehela, ke lahle tsohle;",
+        "Hohle ho Uena ’Moloki ea inehela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hohle k’inehela Jesu, ’Moloki nketse oa hao,",
+        "Ke utloe moea oa hao Jesu, ke tsebe hore O’aka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea inehela, ke lahle tsohle;",
+        "Hohle ho Uena ’Moloki ea inehela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hohle k’inehela Jesu, ke utloa moea oa ’nete,",
+        "Thabo ea poloko, khalalelo lebitsong la Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea inehela, ke lahle tsohle;",
+        "Hohle ho Uena ’Moloki ea inehela."
+      ]
+    }
+  ],
+  "revision": 1
+}

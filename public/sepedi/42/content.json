@@ -1,0 +1,66 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Le Bagwera Re Ka Se Sa Laelana.",
+  "title_english": "With Friends On Earth",
+  "hymnal_references": "CS 860",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ge re kopana le bagwera",
+        "go tlala lethabo",
+        "Eupša go tla manyami",
+        "ge šetše re tlo kgaogana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Godimong ga go kgaoganwe",
+        "Ga go laelanwe",
+        "Go lona fase le botse",
+        "Gaeng la bakgethwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re thaba kudu ge re bona",
+        "Bana bešo mokhwi",
+        "Eupša re sa goletše",
+        "lona fase la lethabo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Godimong ga go kgaoganwe",
+        "Ga go laelanwe",
+        "Go lona fase le botse",
+        "Gaeng la bakgethwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mantšu a go re šala botse!",
+        "A se sa bolelwa",
+        "Eupša dikoša tše dikgethwa",
+        "di tlo go opelwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Godimong ga go kgaoganwe",
+        "Ga go laelanwe",
+        "Go lona fase le botse",
+        "Gaeng la bakgethwa"
+      ]
+    }
+  ]
+}

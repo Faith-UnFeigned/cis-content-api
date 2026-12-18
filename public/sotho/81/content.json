@@ -1,0 +1,38 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Sebetsa Bosiu Bo ’’a Tla",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sebetsa ’siu bo ea tla, sebetsa ka meso;",
+        "Sebetsa phoka e teng, ’lemo se thoasa,",
+        "Sebetsa le sa phahama, sebetsa ts’ehareng,",
+        "Sebetsa s’iu bo ea tla, ho sa sebetsoeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sebetsa ’siu bo ea tla, le teng mots’ehareng,",
+        "Phetha nako ts’ebetsong; phomolo e ea tla,",
+        "Sebelisa metsotso, hohle ho ka bang teng;",
+        "Sebetsa ’siu bo ea tla, ho sa sebetsoeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sebetsa ’siu bo ea tla, tsatsing le phirimang;",
+        "Sebetsa le ea fubela",
+        "Sebetsa ka sholane, le khitleng ea bosiu,",
+        "Sebetsa le lefifing, se ho felile."
+      ]
+    }
+  ],
+  "revision": 1
+}

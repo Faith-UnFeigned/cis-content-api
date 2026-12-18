@@ -1,0 +1,72 @@
+{
+  "index": "141",
+  "number": 141,
+  "title": "Ke Wa Gago Ka Nnete",
+  "title_english": "Wholly Thine",
+  "hymnal_references": "CH 597 AH 236",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A nka ba wa Gago M'phološi",
+        "O nthute O nthute",
+        "Nka dira thatw 'a Gago",
+        "Nthuše gona bjale"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Gago (Jeso)",
+        "Wa Gago (Jeso)",
+        "Kea kana Morena",
+        "Wa Gago (Jeso)",
+        "Wa Gago (Jeso)",
+        "Morena gona bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tša lefase tšohle ke eng na?",
+        "O se gona, O se gona",
+        "Ke tlo di tlogelela wena",
+        "O humo laka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Gago (Jeso)",
+        "Wa Gago (Jeso)",
+        "Kea kana Morena",
+        "Wa Gago (Jeso)",
+        "Wa Gago (Jeso)",
+        "Morena gona bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge ke hularela tša lefase",
+        "Tla kgauswi, tla kgauswi",
+        "Go wena ke humane tšohle",
+        "Khomotšo ya ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Gago (Jeso)",
+        "Wa Gago (Jeso)",
+        "Kea kana Morena",
+        "Wa Gago (Jeso)",
+        "Wa Gago (Jeso)",
+        "Morena gona bjale"
+      ]
+    }
+  ]
+}

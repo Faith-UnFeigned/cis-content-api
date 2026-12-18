@@ -1,0 +1,76 @@
+{
+  "index": "330",
+  "number": 330,
+  "title": "Si Ni Fiteleli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si ni fiteleli Jesu,",
+        "Utwa tapelo;",
+        "M'o potela ku ba ba ng'wi'",
+        "Si fiteleli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu utwa tapelo;",
+        "M'o potela ku ba bang'wi, si fiteleli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwa lubona lwa muhau,",
+        "Ni bone tuso;",
+        "Ni kubame ka likute,",
+        "Ni tuse Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu utwa tapelo;",
+        "M'o potela ku ba bang'wi, si fiteleli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka ku ku sepa mutusi,",
+        "Na ku lapela;",
+        "U ni foliseze pilu,",
+        "U ni puluse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu utwa tapelo;",
+        "M'o potela ku ba bang'wi, si fiteleli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Siliba sa masiliso,",
+        "Bupilo bwaka;",
+        "Fafasi ni kwa Halimu,",
+        "Yo mung'wi h'a yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu utwa tapelo;",
+        "M'o potela ku ba bang'wi, si fiteleli."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Okunye NgoJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngo Jesu ngi thand’ukwazi,",
+        "Ngi tshel’ abanye ngomusa",
+        "Ba thole ukuxolelwa;",
+        "Ngoweza ukusifela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Okunye ngo Jesu,",
+        "Okunye ngo Jesu,",
+        "Yena mina wang’ophela;",
+        "Yena ngami wazidela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngo Jesu ma ngi fundiswe!",
+        "NgeyAkh’ ingqondo ng’aziswe?",
+        "Moy’ oNgcwele Mfundisi wam’,",
+        "Veza okuka Krestu kim’."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Okunye ngo Jesu,",
+        "Okunye ngo Jesu,",
+        "Yena mina wang’ophela;",
+        "Yena ngami wazidela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "NaY’ uJesu ma ngi zwane,",
+        "NaY’ uJesu ngi thandane;",
+        "Ngi zwe izwi lAkhe kimi:",
+        "Li khuluma konke kimi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Okunye ngo Jesu,",
+        "Okunye ngo Jesu,",
+        "Yena mina wang’ophela;",
+        "Yena ngami wazidela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "NgoJesu nab’ ubukhosi,",
+        "Ngize ngi hlabe lomkhosi;",
+        "Ngi babaze ngi ngathuli,",
+        "Ngal’ iWundlu loKuthula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Okunye ngo Jesu,",
+        "Okunye ngo Jesu,",
+        "Yena mina wang’ophela;",
+        "Yena ngami wazidela."
+      ]
+    }
+  ],
+  "revision": 1
+}

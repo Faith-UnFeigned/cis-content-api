@@ -1,0 +1,32 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Ripfumelo Ra Xikwembu",
+  "title_english": "One Living Faith",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ripfumelo Ra Xikwembu, Ri Yimile Emanwini,",
+        "A Ri Fani Na Man’wana, Ri Dzikile Entiyisweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Tsetselele We Hosi, Hi Wu Tlurile Wo Nawu,",
+        "Wona Wu Hetisekile, Na Loko Hi Wu Tlurile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsetselela lavo Biha, Hi Basise Na Swivati,",
+        "Ku Dyoha A Hi Ku Lavi, Pfuna Wena Mukutsuri."
+      ]
+    }
+  ]
+}

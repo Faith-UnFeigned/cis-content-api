@@ -1,0 +1,51 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Nawinjo Yesu Kowacho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nawinjo Yesu kowacho,",
+        "\"Bii Ira mond` iyue;",
+        "In ng`a mojony,",
+        "bi mond` iyue,",
+        "Iyud yueyo kuoma.\"",
+        "Nabirone kaka nabet,",
+        "Najony, naol chutho;",
+        "Yesu nomiyoa yueyo,",
+        "Omiyo chunya mor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nawinjo Yesu kowacho,",
+        "\"Namii pi ngima;",
+        "Ka riyo maki, bi ira,",
+        "modhi, iyud ngima.\"",
+        "Nabirone mit namodho,",
+        "pigno momiyoa;",
+        "Riyo norumo, to koro",
+        "angima kuom Ruodha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nawinjo Yesu kowacho,",
+        "\"Abedo ler mar piny;",
+        "Ng`iya koro, mudho norum,",
+        "nibed gi ler pile.\"",
+        "Nang`iyo Yesu, mayudo,",
+        "ler kaka mar wang` chieng`;",
+        "Nawuothi koro e lerno",
+        "nyaka wuodha norum."
+      ]
+    }
+  ],
+  "revision": 2
+}

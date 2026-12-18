@@ -1,0 +1,84 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "Moyo Wakachena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinoda chimwe’cho chiro",
+        "Kuti Tenzi, anondipa",
+        "Kana ngemvura, ngemoto",
+        "Ndinochema, ndinochema"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mundisambe moyo wese",
+        "Kana m’moto mundipise",
+        "Hazvinei izvozvitema",
+        "Zvinopera, zvinopera"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuti mundipe kuona",
+        "Ngepachena, ndichafara",
+        "Asi kucheneswa moyo",
+        "Kwondifadza, kwondifadza"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mundisambe moyo wese",
+        "Kana m’moto mundipise",
+        "Hazvinei izvozvitema",
+        "Zvinopera, zvinopera"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Asi kuti ndacheneswa",
+        "Ndizvo ndingazonzwisisa",
+        "Ndizvozvo zviro’zvo zvenyu",
+        "Tinoona, tinoona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mundisambe moyo wese",
+        "Kana m’moto mundipise",
+        "Hazvinei izvozvitema",
+        "Zvinopera, zvinopera"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndinosiya zvakaipa",
+        "Nezvifungo zvakashata",
+        "Asi kana ndichiyedza",
+        "Ndakaipa, ndakaipa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mundisambe moyo wese",
+        "Kana m’moto mundipise",
+        "Hazvinei izvozvitema",
+        "Zvinopera, zvinopera"
+      ]
+    }
+  ],
+  "revision": 1
+}

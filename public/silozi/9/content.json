@@ -1,0 +1,59 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Akufa, Zazi La Tabo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kutulo ya lifasi i kaufi,",
+        "Mulena biza ba kutuli ba Hao,",
+        "Hule, kaufi mabel'a buzwize,",
+        "A litezi kutulo Jesu ha ta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akufa - zazi - u tute - mang'ata",
+        "A ise - kwa lihalimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku sa kwa tabo ye si key a fela,",
+        "Ku nze ku sutelela ka lilimo,",
+        "Mabele a hasanyizwe ki sibi.",
+        "A putwe 'tabula li si ka fita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akufa - zazi - u tute - mang'ata",
+        "A ise - kwa lihalimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ko ku nde ku sebeza ka lilato,",
+        "Nukana i ten' ye zwa halimu.",
+        "Lu memwa ni ku hohwa ki lilato,",
+        "Mwa simu ya miselo ye makaza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akufa - zazi - u tute - mang'ata",
+        "A ise - kwa lihalimu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,50 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "Omoika Omochenu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Omoika Omochenu,",
+        "Omorai 'Mwegenwa;",
+        "Tobwate okoboko,",
+        "Abator' abatari;",
+        "Toche as'ore toigwe,",
+        "Eriogi ri'obwororo,",
+        "\"'Motari, nchwo ase nde,",
+        "Ningoikie Igoro.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naye or'Omosani,",
+        "'Gokonywa kore ang'e;",
+        "Tototiga emechando,",
+        "N'ase omosunt' ime;",
+        "K'emerind' ekogusa,",
+        "Chinkoro chikwoboa,",
+        "Monyerere \"'Motari,",
+        "Inchuo ningotang'ane.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Meremo gekoera,",
+        "Togany'ogotimoka;",
+        "Totari n' okogania,",
+        "Tatiga Igoro oka;",
+        "Titori n'okogania,",
+        "Manyinga a Yes'oka,",
+        "Monyerere \"'Motari,",
+        "Notimoke Igoro.\""
+      ]
+    }
+  ],
+  "revision": 2
+}

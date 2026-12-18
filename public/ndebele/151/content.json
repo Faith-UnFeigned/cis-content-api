@@ -1,0 +1,53 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Zoba Khona Inkanyezi Na?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi yacabanga namhla ngezwe elihle, Engiya kulo ezulwini;",
+        "Ngomsa woMsindisi ngom’ eduze kwAkhe, Woba nenkanyez’ umqhele na?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Woba nenkanyezi umqhele wami na?  Ekufiken ezulwini",
+        "Ngi vuka nababusiswa ngi yekhaya  Woba nenkanyezi umqhele?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngamandl’ eNkosi ngo ‘ebenza ng’khuthele, Ma ngi linde, ngi zuz’ abantu",
+        "Ngize ngithol’ inkanyezi ngalolosuku, Mhla edunyiswayo uJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Woba nenkanyezi umqhele wami na?  Ekufiken ezulwini",
+        "Ngi vuka nababusiswa ngi yekhaya  Woba nenkanyezi umqhele?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Koba mnandi njani nxa ngi mbona Yena? Ngi beke kuYe amagugu",
+        "Kongithokozisa ngobuhl’ emzini, Ngi phiw’ inkanyezi ng’uKrestu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Woba nenkanyezi umqhele wami na?  Ekufiken ezulwini",
+        "Ngi vuka nababusiswa ngi yekhaya  Woba nenkanyezi umqhele?"
+      ]
+    }
+  ],
+  "revision": 1
+}

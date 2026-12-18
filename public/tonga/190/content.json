@@ -1,0 +1,69 @@
+{
+  "index": "190",
+  "number": 190,
+  "title": "Zina Libotu",
+  "title_english": "Precious Name",
+  "hymnal_references": "CS 216 AH 100 CH 523 SDAH 474",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tola izyina lya Jesu, Mwana waka pengede;",
+        "Lila kuku komanisya, Tola izyina eli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izyina &#201; Libotu &#201;&#201; lila colwe munyika;",
+        "Izyina &#201; Libotu &#201;&#201; lila colwe ku julu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Izyina libotu lyakwe, Lili intobo yako;",
+        "Kuti wabona kusunkwa, Syoma izyina eli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izyina &#201; Libotu &#201;&#201; lila colwe munyika;",
+        "Izyina &#201; Libotu &#201;&#201; lila colwe ku julu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Izyina libotu lyakwe, Lila sekesya moyo;",
+        "Tata naya kutu ita, Tula kwimbila Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izyina &#201; Libotu &#201;&#201; lila colwe munyika;",
+        "Izyina &#201; Libotu &#201;&#201; lila colwe ku julu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tula kumuvuntamina, Tula kumu lemeka;",
+        "Ula kuba Mwami wesu, Twaku sika ku julu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izyina &#201; Libotu &#201;&#201; lila colwe munyika;",
+        "Izyina &#201; Libotu &#201;&#201; lila colwe ku julu."
+      ]
+    }
+  ]
+}

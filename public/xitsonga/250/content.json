@@ -1,0 +1,52 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Ku Wela Endzingweni",
+  "title_english": "Yield Not To Temptation",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Wela Endzingweni,",
+        "I Vudyoho U Ta Va Muhluri, Loko U Nga Wi,",
+        "Hlula Ku Navela Swo Homboloka, Languta Ka Yesu, U Ta Tiyela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Langutela Ka Yesu U Ku Khongotela, Kombela Mukutsuri Yena Ku Ku Pfuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lava Vo Homboloka, Va Rhukana Vito Ra Xikwembu Va Ri Tlangisa,",
+        "Hambana Na Vona, Endla Vunene, Nsovo Na Ntiyiso, U Landza Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Langutela Ka Yesu U Ku Khongotela, Kombela Mukutsuri Yena Ku Ku Pfuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loyi A Hlalaka, U Kuma Harhi, Hi Nga Khudlunyeki,",
+        "A Hi Ti Tiyisen Ka Mukutsuri, Ku Hi Ha Matimba,",
+        "Languta Ka Yesu, Ku Va A Pfuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Langutela Ka Yesu U Ku Khongotela, Kombela Mukutsuri Yena Ku Ku Pfuna."
+      ]
+    }
+  ]
+}

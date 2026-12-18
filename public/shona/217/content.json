@@ -1,0 +1,48 @@
+{
+  "index": "217",
+  "number": 217,
+  "title": "Chimwe Kuna Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi rudo rwenyu makandipa",
+        "Tenzi ndisamunyime nechiro",
+        "Nerudo ndim’kudze, ndizadze chitsidzo",
+        "Ndomuunziranyi chipo zvino"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pachigaro chem’tsa mondimirira",
+        "Ndomutarisa murudairo",
+        "Ndibatsire kutakura muchinjiko",
+        "Rwiyo munamato Ndomupanyi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndipenyi mwoyo, Unodairika",
+        "Kuti zuwa rese rizoona",
+        "Mabasa erudo nemamwe emutsa",
+        "M’pumhuki awanwa zvekunemwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zvipozvo ndinazvo, Ndinozviunza",
+        "Kunemwi Tenzi, kana zvidini",
+        "Kana ndamuona, Mweya wangu",
+        "Uchazofara narini, Nemwi Tenzi"
+      ]
+    }
+  ],
+  "revision": 1
+}

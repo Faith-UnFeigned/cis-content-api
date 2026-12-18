@@ -1,0 +1,40 @@
+{
+  "index": "077",
+  "number": 77,
+  "title": "Jesu U Ta Busa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu U busa ko 'zazi, li sweli ku no fitanga,",
+        "U busa ka kai ni ka kai, mane kweli ibe siyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwa mutulo ni kwa mboela, Nabi za mu kubamela,",
+        "Ba kwa wiko ba mulumba, lisinyi ba utwa linzwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tapelo i ye ku Yena, litumbo li ye ku Yena,",
+        "Libizo la Hae le linde, li ka hupulwa ka zazi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ba macaba ni mibuso ba ta opela ka za Hae,",
+        "Bana ba ta Mu lumbeka, ka limbuyoti za ba fa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,50 @@
+{
+  "index": "077",
+  "number": 77,
+  "title": "Tori' Abagosiria",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tori' abagosira, Gweni' abagokwa,",
+        "Taboria korw' embera y'ebibe",
+        "Rer 'abakomocha, 'Moki' abakogwa,",
+        "Batebie Yeso ner'Omotoria.",
+        "Tori' abagosira, Gweni' abagokwa",
+        "Yes' omonyamaber' abatorie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nonya bachayete, Nabaganyete,",
+        "'Ganyete oyom'ogoonchoka",
+        "Bakurere mono, Baebererie,",
+        "Nababere kabaramwegene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Motemi'osaririe, chinkoro chiabo,",
+        "'Buya bokony' ebirengererio",
+        "'Bwanchani, Bwororo, Bikun'enkoro,",
+        "Nebe moyo ase Omonene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tori' abagosira, Nab'eganeirie,",
+        "'Monene ere nakoe chinguru",
+        "'S'oboremereria, obairanie,",
+        "Batebi' Omotori' obakwereire."
+      ]
+    }
+  ],
+  "revision": 2
+}

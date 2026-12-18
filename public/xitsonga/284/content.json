@@ -1,0 +1,50 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Loko Timbilu Ti Vava",
+  "title_english": "While The Days Are Going By",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Loko Timbilu Ti Vava, Hambi Moya Wu Tsana, Hi Ku Famba Ka Masiku, U Ta Kuma Ku Rhula;",
+        "Hambi Rendzo Ri Tika, Vonakarisa Ntsako, Swa Koteka Ku Endla, Mintirho Leyinene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha Ha Ri Na NKarhi, Ha Ha Ri Na Nkarhi, Hi Endla Leswinene, Nkarhi Wa Ha Pfumela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Nga Tshuki Hi Loloha, Loko Ri Xa Ri Pela, Misava Yi Na Switlhavi, Maxanga Na Swirilo;",
+        "Hinkwako Kuna Gome, Vanhu Va Kalakala, Va Khongotele Wena, NKarhi Wa Ha Pfumela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha Ha Ri Na NKarhi, Ha Ha Ri Na Nkarhi, Hi Endla Leswinene, Nkarhi Wa Ha Pfumela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Swilo Swa La Misaveni, Swona Swa Tshumbitela, A Swi Sale Kwala Hansi, Siku Rin’wana Ra Ta;",
+        "Hikuva Hi Haxile, Mbewu Ya Ku Lulama, Hi Ta Kuma Ku Rhula, Nkarhi Wa Ha Pfumela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha Ha Ri Na NKarhi, Ha Ha Ri Na Nkarhi, Hi Endla Leswinene, Nkarhi Wa Ha Pfumela."
+      ]
+    }
+  ]
+}

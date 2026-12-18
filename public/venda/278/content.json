@@ -1,0 +1,38 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "Murena Ntsumbedze Ndila",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murena ntsumbedze ndila swiswini,",
+        "’Tsumbedze ndila i re mbuya Murena;",
+        "A thi nangi, nnyise hune wa funa,",
+        "Mudzimu, ’nangele ndila yo lugaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muvhuso ndi Wau, ntsumbedze ndila,",
+        "Ine ya ya ha Iwe, ndi sa do xela;",
+        "U fare vhutshilo hanga, vhu si lovhe,",
+        "Vhona ndila nkhethele zwi tshidzaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nnangele vhutshilo, kana vhulwadze,",
+        "’Nangele tshedza, vhushai na lupfumo;",
+        "Ndi si nange zwihulu kana zwituku,",
+        "U tshimbidze vhutali hanga na zwothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

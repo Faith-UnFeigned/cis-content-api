@@ -1,0 +1,77 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Mombolo Akhale Nane",
+  "title_english": "I Must Have The Saviour With Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mombolo akhale nane, Kwenda ndekha sinditha",
+        "Akhale pafupi nane, An’gwire m’dzanja lake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sindidzaopa nthenda (E! nthenda),",
+        "Akanditsogolera (tsogoza)",
+        "N’dzapita wosang’ung’udza,",
+        "Kutsata mapazi’ke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chikhulupiro changachi, Chili chofoka ndithu;",
+        "Andilimbikitsa Iye, Ndi mau ake okha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sindidzaopa nthenda (E! nthenda),",
+        "Akanditsogolera (tsogoza)",
+        "N’dzapita wosang’ung’udza,",
+        "Kutsata mapazi’ke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mombolo akhale nane, Nd’yende m’njira ya moyo;",
+        "Kupyola mayeso onse, Ndikumenyana nkhondo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sindidzaopa nthenda (E! nthenda),",
+        "Akanditsogolera (tsogoza)",
+        "N’dzapita wosang’ung’udza,",
+        "Kutsata mapazi’ke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mombolo akhale nane, Kuti anditsogoze;",
+        "Kufikira nditafika, Ku tsidya lina lija."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sindidzaopa nthenda (E! nthenda),",
+        "Akanditsogolera (tsogoza)",
+        "N’dzapita wosang’ung’udza,",
+        "Kutsata mapazi’ke."
+      ]
+    }
+  ],
+  "revision": 1
+}

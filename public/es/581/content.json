@@ -1,0 +1,38 @@
+{
+  "index": "581",
+  "number": 581,
+  "title": "El Pan de vida soy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "\"El Pan de vida soy\", dice el Señor;",
+        "\"ven, alma hambrienta, ahora al Salvador;",
+        "hambre jamás tendrá quien viene a mí,",
+        "sed nunca sentirá quien cree en mí\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vertiste tú por mí, buen Salvador,",
+        "tu sangre, en prueba de tu santo amor.",
+        "Cristo, hazme recordar tu gran dolor;",
+        "aprecie yo tu amor y salvación."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hazme vivir, Señor, cerca de ti;",
+        "la deuda de tu amor la siento en mí;",
+        "te entrego a ti mi ser, mi corazón.",
+        "¡Loor a ti, Señor, y bendición!"
+      ]
+    }
+  ],
+  "revision": 1
+}

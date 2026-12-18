@@ -1,0 +1,76 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Mtende Nga Ndi Mronga",
+  "title_english": "When Peace Like A River",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mtende nga ndi mronga wandizingizga,",
+        "Nanga vitima viwuke;",
+        "Kweni nkhukhumba kuti ndisorepo;",
+        "Mutende, mutende wa m'mtima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutende mu mtima,",
+        "mutende wuzure mu mtima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nanga Satana wangandipamantha;",
+        "Tindifwiririrengepo;",
+        "Pa Yesu uyo wakafwira ine,",
+        "Wakandiwombola ku nyifwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutende mu mtima,",
+        "mutende wuzure mu mtima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhum'wongani Yesu mwandisutula,",
+        "Uheni wane wamala,",
+        "Ukamalira para pa mphinjika;",
+        "Mrumbe Yesu wa mtima wane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutende mu mtima,",
+        "mutende wuzure mu mtima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kwa imwe a Yesu, tikulindizga;",
+        "Thegha ntha lingatiruska;",
+        "Mbata ya mungelo yiwawatenge!",
+        "Fumu yikhirenge mudera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutende mu mtima,",
+        "mutende wuzure mu mtima."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Jesu U Mema Ba Hae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu U memela kwa tafule ya Hae,",
+        "Baketwa kwa mulalelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Buhobe ni veine li hupuza lifu,",
+        "Mulena U tuse mioya, lu ce ka tumelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tumelo ku Yena i lu cisa zende,",
+        "Mi i bonisa ni ku lungungeka ku Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Han'i kwa sac wale, Mulena wa ta hape,",
+        "Mi linyalo la Ngunyana litaha ni puso."
+      ]
+    }
+  ],
+  "revision": 1
+}

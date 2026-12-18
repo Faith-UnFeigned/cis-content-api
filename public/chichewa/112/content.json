@@ -1,0 +1,54 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Yang’ana Pa Mtanda Kwa Yesuyo",
+  "title_english": "Life In A Look",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yang’ana pa mtanda kwa Yesuyo, Kuti upeze moyowo;",
+        "Chuma cha m’dziko nchakuthatu, Chosatha tipeza pa mtandapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Poyang’ana Yesuyo, Pakuona mtandawo,",
+        "Tingapeze moyowo, Poyang’ana Yesuyo (E, Yesuyo)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ambuye anandikondweratu, Mmene ndinayan’gana ’Ye;",
+        "Pondifikira mayesowo, Pa mtandapo ndipeza mphamvuzo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Poyang’ana Yesuyo, Pakuona mtandawo,",
+        "Tingapeze moyowo, Poyang’ana Yesuyo (E, Yesuyo)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndidzayang’anabe pa mtandapo, Pokhulupira Yesuyo;",
+        "Yemwe amakhulupira ’Ye Sadzagwa m’mayeso a m’dzikoli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Poyang’ana Yesuyo, Pakuona mtandawo,",
+        "Tingapeze moyowo, Poyang’ana Yesuyo (E, Yesuyo)."
+      ]
+    }
+  ],
+  "revision": 1
+}

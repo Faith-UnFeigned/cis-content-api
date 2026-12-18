@@ -1,0 +1,68 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Ukuhwalala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ilanga li yashona, Izulu li yasitha",
+        "Linda u zukhuleke, Nxa ukukhanya kuthe Kwafiphala!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele! Ngcwele! Ngcwele! KuJehova!",
+        "Umhlaba nezulu le, Ku yabonga uBaba uSomandla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "‘Nkosi, yokuphila kwam’, Izulu likhaya lam’",
+        "Si buthe si yadinga, Umbuso wokulinga Oseduze!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele! Ngcwele! Ngcwele! KuJehova!",
+        "Umhlaba nezulu le, Ku yabonga uBaba uSomandla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ukuhlwa ku sondele, Ngomsa si haukele",
+        "Ubuso nobukhosi, Ku sithwe zinkanyezi U yiNgcwele!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele! Ngcwele! Ngcwele! KuJehova!",
+        "Umhlaba nezulu le, Ku yabonga uBaba uSomandla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lapho si ngasaboni, Ubusuku nemini",
+        "Nazo izingelosi, Zi tusa ubukhosi Bu ka Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngcwele! Ngcwele! Ngcwele! KuJehova!",
+        "Umhlaba nezulu le, Ku yabonga uBaba uSomandla"
+      ]
+    }
+  ],
+  "revision": 1
+}

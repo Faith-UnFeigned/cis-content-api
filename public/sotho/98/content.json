@@ -1,0 +1,68 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Ke Na Le ’Moloki Ho ’Na",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke tla lula le moloki ha ke tsamae A se teng;",
+        "Ke utloa ha a le ho ’na Ants’oara ka letsoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale nke ke ka ts’oha, A nkise moo A ratang;",
+        "Ke tla ea ke sa belaele, Ke ntse ke mo latela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke tla lula le ’Moloki, Tumelong ee fokolang;",
+        "O tla nts’elisa ka mantsoe, Ho se mang ea ka buang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale nke ke ka ts’oha, A nkise moo A ratang;",
+        "Ke tla ea ke sa belaele, Ke ntse ke mo latela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tla lula le ’Moloki, Leetong la bophelo,",
+        "Lifefong le letsatsing; Le hona har’a lintoa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale nke ke ka ts’oha, A nkise moo A ratang;",
+        "Ke tla ea ke sa belaele, Ke ntse ke mo latela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke tla lula le ’Moloki, Ihlo la Hae le nkhule;",
+        "Ke fihle le Jordane, Ke ts’ele ho ea mose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale nke ke ka ts’oha, A nkise moo A ratang;",
+        "Ke tla ea ke sa belaele, Ke ntse ke mo latela."
+      ]
+    }
+  ],
+  "revision": 1
+}

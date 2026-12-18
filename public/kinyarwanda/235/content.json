@@ -1,0 +1,61 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Ngufitiy'Ubutumwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngufitiy'ubutumwa, Haleluya,",
+        "N'ubutumwa bw'Umukiza,",
+        "Bwanditse mw'Ijambo rye, Haleluya,",
+        "Muhugukire urakizwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tyo reba (tyo reba) maz'ukire (maz'ukire),",
+        "Reba Yes'Urakizwa. Byanditswe mw'Ijambo rye,",
+        "Haleluya Muhugukire urakizwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngufitiy'ubutumwa bw'urukundo,",
+        "Mwene Data, Haleluya,",
+        "Buturutse mw'ijuru, Haleluya,",
+        "Bwatanzwe n'Umukiza Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tyo reba (tyo reba) maz'ukire (maz'ukire),",
+        "Reba Yes'Urakizwa. Byanditswe mw'Ijambo rye,",
+        "Haleluya Muhugukire urakizwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Weguriw'ubugingo, Haleluya,",
+        "Buhorahw'iteka ryose,",
+        "N'uhanga Yes'amaso, Haleluya,",
+        "Niwe wenyine ugukiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tyo reba (tyo reba) maz'ukire (maz'ukire),",
+        "Reba Yes'Urakizwa. Byanditswe mw'Ijambo rye,",
+        "Haleluya Muhugukire urakizwa."
+      ]
+    }
+  ]
+}

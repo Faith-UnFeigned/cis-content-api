@@ -1,0 +1,65 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Tlhomamang Lo Emele Modimo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tlhomamang Lo Emele Modimo,",
+        "Modumong wa ntwa, le mo dintelong;",
+        "Ke ’Fika fela, je le nonotshang,",
+        "Fa sebe se le gaufi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re emeng ’Fikeng, Re tlhomame, Fikeng,",
+        "Lefikeng ja ga Kresete",
+        "Mme fa re itshoka, Re tla tlhomama,",
+        "Gare ga ba’ mo teroneng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tlhomamang Lo Emele Tshiamo,",
+        "Lo itsheke pelo, lo nne tumelong;",
+        "Ke Lefika je le nayang phenyo,",
+        "Diphosong tsa lefatshe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re emeng ’Fikeng, Re tlhomame, Fikeng,",
+        "Lefikeng ja ga Kresete",
+        "Mme fa re itshoka, Re tla tlhomama,",
+        "Gare ga ba’ mo teroneng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tlhomamang Mme Lo Emele Nnete,",
+        "E tla lo thusa, lefa e diega;",
+        "Ke ’Fika je le nayang kagiso,",
+        "Fa go fetile phefo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re emeng ’Fikeng, Re tlhomame, Fikeng,",
+        "Lefikeng ja ga Kresete",
+        "Mme fa re itshoka, Re tla tlhomama,",
+        "Gare ga ba’ mo teroneng."
+      ]
+    }
+  ],
+  "revision": 1
+}

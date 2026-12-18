@@ -1,0 +1,74 @@
+{
+  "index": "431",
+  "number": 431,
+  "title": "Over Yonder",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Come, let us sing of homeland,",
+        "Down by the crystal sea;",
+        "Wonderful land where Jesus",
+        "Buildeth a mansion for me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Over yonder, down by the crystal sea,",
+        "Over yonder,",
+        "There’s where I long to be,",
+        "No more sorrow, toil, grief, nor care,",
+        "In the homeland bright and fair,",
+        "Over, over there."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Water of life there floweth,",
+        "Fruit in abundant store;",
+        "Citizens of that country",
+        "Hunger and thirst nevermore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Over yonder, down by the crystal sea,",
+        "Over yonder,",
+        "There’s where I long to be,",
+        "No more sorrow, toil, grief, nor care,",
+        "In the homeland bright and fair,",
+        "Over, over there."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Come go with me to homeland,",
+        "Jesus invites you there;",
+        "Help spread the invitation,",
+        "Tell it to men everywhere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Over yonder, down by the crystal sea,",
+        "Over yonder,",
+        "There’s where I long to be,",
+        "No more sorrow, toil, grief, nor care,",
+        "In the homeland bright and fair,",
+        "Over, over there."
+      ]
+    }
+  ],
+  "revision": 1
+}

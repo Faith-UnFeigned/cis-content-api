@@ -1,0 +1,60 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Njebo Mulumbe Wakale",
+  "title_english": "Tell Me The Old, Old Story",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Njeba umulumbe wakale wa fya kwa Yesuu no lulumbi,",
+        "Nokutemwa kwaakwe;",
+        "Loondoolola mulumbe, kwati-nikumwana nalikana,",
+        "Wama cusho, uwabuula maaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unjebe umulu-mbe, umulumbe wakale,",
+        "Unjebe umulumbe, Yesu nokutemwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Njebe umulumbe ukuti njishibishe,",
+        "Ine ndi waa mpuulumushi, untu aafwilile;",
+        "Njeebo mulumbe lyoonse nokuunjeebe cine,",
+        "Mushita iishaa macusho, ukusansamusha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unjebe umulu-mbe, umulumbe wakale,",
+        "Unjebe umulumbe, Yesu nokutemwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Njeba umulumbe, lintu waba no mweenso,",
+        "Pamulanduu waacalweci, Naifiifyabaamo,",
+        "Ee, lulumbi lwacaalo, lulii kuumutima",
+        "Njeba muulumbe, wakale, Yeswaleekupoosha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Unjebe umulu-mbe, umulumbe wakale,",
+        "Unjebe umulumbe, Yesu nokutemwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,39 @@
+{
+  "index": "305",
+  "number": 305,
+  "title": "Mwami Yesu Mugenga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami Yesu Mugenga w'ibi bintu byose,",
+        "Wambay'ubumuntu ku bwacu,",
+        "Ndakwiyeguriye nzakubaha,",
+        "Kuk'ur'ikuzo n'ikamba ryanjye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Icyanya cyiza n'amashyamba ni meza,",
+        "N'ibimera nabyo ni byiza,",
+        "Yes'urabirusha kand'uraboneye,",
+        "Uturuhur'imitima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umucyo ni mwiza,",
+        "Umwez'ukawurusha,",
+        "N'umucyo w'inyenyeri nuko,",
+        "Yes'urabirusha",
+        "kand'uraboneye,",
+        "Kurush'abamarayika."
+      ]
+    }
+  ]
+}

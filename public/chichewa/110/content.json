@@ -1,0 +1,66 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Odala Ali Akuchita",
+  "title_english": "Blessed Are They That Do",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imva mau a Mpulumutsi,",
+        "Mau owona a moyo;",
+        "Wosasamalawe kumbukiratu,",
+        "Odala ali akuchita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Odala ochita malamulo,",
+        "Odalatu odalatu;",
+        "Odala ochita malamulo,",
+        "Odala ndi akuchita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngakhale timve malamulo,",
+        "Ndi malonjezano ake;",
+        "Kumvako sikungatipulumutse,",
+        "Odala ali akuchita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Odala ochita malamulo,",
+        "Odalatu odalatu;",
+        "Odala ochita malamulo,",
+        "Odala ndi akuchita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Adzalowa mu mzinda uja,",
+        "Opanda tchimo ndi imfa;",
+        "Atayeretsedwa kwa nthawi zonse,",
+        "Adzadya za mtengo wa moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Odala ochita malamulo,",
+        "Odalatu odalatu;",
+        "Odala ochita malamulo,",
+        "Odala ndi akuchita."
+      ]
+    }
+  ],
+  "revision": 1
+}

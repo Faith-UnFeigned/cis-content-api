@@ -1,0 +1,68 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Fa ’Fatlhogo Di Lebana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fa ’Fatlhogo Di Lebana, Le Kreste Go Tla Nna Jang",
+        "Boitumelo fa ke mmona, Jeso Kreste yo’ ntshwetseng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla mmona re lebanye, kwa moseja godimo,",
+        "Ke tla Mmona re lebanye, Kgalalelong ya Gagwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka Lefitshwana Kea Mmona Go Le Losire Gare;",
+        "Me go tla tsatsi ja sego, Ja kgalalelo ya ’Gwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla mmona re lebanye, kwa moseja godimo,",
+        "Ke tla Mmona re lebanye, Kgalalelong ya Gagwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Boitumelo Mo Go Ene, Botlhoko Bo Fedile;",
+        "Tsela di siamesitswe Lefifi le fedile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla mmona re lebanye, kwa moseja godimo,",
+        "Ke tla Mmona re lebanye, Kgalalelong ya Gagwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "’Fatlhogo Di Tla Lebana Go Bona Le Go Itse;",
+        "’Fatlhogo di tla lebana Le Jeso Yo o nthatang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla mmona re lebanye, kwa moseja godimo,",
+        "Ke tla Mmona re lebanye, Kgalalelong ya Gagwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

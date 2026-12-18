@@ -1,0 +1,52 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Hi Ta Wisa Kwale Matini",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Ta Wisa Kwale Matini, Mati lamo Tenga,",
+        "Yesu Yena U Hi Rindzele, Ku Hi Amukela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Wisa Kwale Matini, Hi Wisa (Kona) Kwale Matini, Hi Wisa (Kona) Kwale Matini,",
+        "Xihlovo Xa Vutomi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Loko Hi Karhele Ku Famba, Hi Ta Tshama Hansi,",
+        "Kwale Matini Ya Vutomi, Exihlobyen Xintshwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Wisa Kwale Matini, Hi Wisa (Kona) Kwale Matini, Hi Wisa (Kona) Kwale Matini,",
+        "Xihlovo Xa Vutomi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tanani Eka Yena Yesu, U Ta Mi Tiyisa,",
+        "Hi Yena Mati Ya Vutomi, Lama Korwisaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Wisa Kwale Matini, Hi Wisa (Kona) Kwale Matini, Hi Wisa (Kona) Kwale Matini,",
+        "Xihlovo Xa Vutomi."
+      ]
+    }
+  ]
+}

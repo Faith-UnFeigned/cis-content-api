@@ -1,0 +1,33 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Usamalire Moyo Wanga ’We",
+  "title_english": "My Soul, Be On Thy Guard",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Usamalire ’we, Adani akowo,",
+        "Ngambiritu mu dzikoli, Angakugwetse ’we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Limbika nkhondoyo, Masiku onsewo,",
+        "Nupempha Mlungu wakoyo, Kukuthangata ’we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usaganize ’we, Kusiya nkhondoyi;",
+        "Sudzapumula mpakatu, Ambuye abwera."
+      ]
+    }
+  ],
+  "revision": 1
+}

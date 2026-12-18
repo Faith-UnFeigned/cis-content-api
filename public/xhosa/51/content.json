@@ -1,0 +1,71 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Sibhaptize Ngokutsha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sibhapatize, Ngamandla aKho,",
+        "Ngothando sivuse! Yesu ngokwaKho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya thandaza, Nkosi sikucenga!",
+        "Ngothando, Ngo-Moya, sibhapatize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Asifanele, O! sinentsila;",
+        "Nkosi sihlambise kokubi konke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya thandaza, Nkosi sikucenga!",
+        "Ngothando, Ngo-Moya, sibhapatize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hobe lezulu, Yihla phezulu!",
+        "Sikucenga ngentsikelelo zaKho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya thandaza, Nkosi sikucenga!",
+        "Ngothando, Ngo-Moya, sibhapatize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Phulaphul’ izwi Lase zulwini-",
+        "Uyathandeka kum, Ndigcobile ke.",
+        "KORAS:",
+        "Siyakudumisa, siyakubonga;",
+        "Mvan’ eyahlatywayo, O, Amen, Amen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siya thandaza, Nkosi sikucenga!",
+        "Ngothando, Ngo-Moya, sibhapatize."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "177",
+  "number": 177,
+  "title": "A Huna Vhusiku Hone",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Shangoni li penyaho, Ndi mudi wavhudi,",
+        "U sa do tahala-ho, A hu na vhusiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotsi I do fhuluta, Mitodzi ya vhakhethwa,",
+        "Minwaha a i vhalwi, Ndi u tshila tshothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khoroni dzi penyaho, Mudini wavhudi,",
+        "Ndila ndi dza musuku, , A hu na vhusiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotsi I do fhuluta, Mitodzi ya vhakhethwa,",
+        "Minwaha a i vhalwi, Ndi u tshila tshothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dzikhoro a dzi valwi, Mudini wavhudi,",
+        "Mulambo wa vhutshilo, A hu na vhusiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotsi I do fhuluta, Mitodzi ya vhakhethwa,",
+        "Minwaha a i vhalwi, Ndi u tshila tshothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "duvha a li todei, Mudini wavhudi,",
+        "Ndi Ngwana i penyaho, A hu na vhusiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotsi I do fhuluta, Mitodzi ya vhakhethwa,",
+        "Minwaha a i vhalwi, Ndi u tshila tshothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Ngi Phe iBhaibhele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi ph’ iBhaibhele elikhanyisayo, Kuze ku thokozisw’ ohambayo",
+        "Akukho ‘lifu elingasisitha, KuJes’ oweza kusisindisa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi ph’ iBhaibhele ‘sithunyw’ esingcwele Lize nami li ngi khanyisele",
+        "Izithembiso nothando ndawonye, Ku zohlala phakade ku kunye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi ph’ iBhaibhele nxa ku khon’ usizi, Nanxa umoya wami u pansi",
+        "Ngi ph’amazwi a khulunywa nguJesu, Kuze ku bonw ‘uMkhululi wethu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi ph’ iBhaibhele ‘sithunyw’ esingcwele Lize nami li ngi khanyisele",
+        "Izithembiso nothando ndawonye, Ku zohlala phakade ku kunye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi ph’ iBhaibhele ekhanyis’ indlela  Lize li bonis’ ingozi lapha",
+        "Li yisiban’ esikhanyisa kahle;  Ukuze ngi mbone ngi mlandele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi ph’ iBhaibhele ‘sithunyw’ esingcwele Lize nami li ngi khanyisele",
+        "Izithembiso nothando ndawonye, Ku zohlala phakade ku kunye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngi ph’iBhaibhele yiso isibane  Ozosiphakamis’ elibeni",
+        "Li nokukhanyisa kwasezulwini, Naphesheya kwalo iJordani"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi ph’ iBhaibhele ‘sithunyw’ esingcwele Lize nami li ngi khanyisele",
+        "Izithembiso nothando ndawonye, Ku zohlala phakade ku kunye"
+      ]
+    }
+  ],
+  "revision": 1
+}

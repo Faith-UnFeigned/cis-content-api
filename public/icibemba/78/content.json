@@ -1,0 +1,63 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "Fwayeni Baluba",
+  "title_english": "Seeking The Lost",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fwayeni ba-lu-ba no kute-mwa,",
+        "Abaluba mu calo conse;",
+        "Basosheni fye ilandwe lya-kwe,",
+        "Bebeni bo-mfwe shiwi lyakwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kabiyeni ... mu calo, mu mpi-li;",
+        "Leteni a ... balubi-lile; Mwi cinka lya ... kwa Mu-pusu-shi,",
+        "Yes'aipa .. .ililwe- 'babi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Abaluba mu balange Ye-su,",
+        "Abanaka na balecula,",
+        "Batungulu-le pe Mupusu-shi;",
+        "Mubalange nshi-la ya mweo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kabiyeni ... mu calo, mu mpi-li;",
+        "Leteni a ... balubi-lile; Mwi cinka lya ... kwa Mu-pusu-shi,",
+        "Yes'aipa .. .ililwe- 'babi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndemuciti-la Yesu na i-ci,",
+        "Ndemukonka nshi-ku ne nshiku,",
+        "Nkabafwa bawa nabo bale-fwa;",
+        "No kubala-nga kuli Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kabiyeni ... mu calo, mu mpi-li;",
+        "Leteni a ... balubi-lile; Mwi cinka lya ... kwa Mu-pusu-shi,",
+        "Yes'aipa .. .ililwe- 'babi."
+      ]
+    }
+  ],
+  "revision": 1
+}

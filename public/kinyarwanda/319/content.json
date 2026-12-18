@@ -1,0 +1,37 @@
+{
+  "index": "319",
+  "number": 319,
+  "title": "Isengesho Ryanjye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Isengesho ryanjye Mwami nyumvira,",
+        "Nyobora mu nzira,",
+        "Mu birushya byo mur'ubu buzima,",
+        "Jy'umpor'iruhande."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Har'ibigeragezo byinshi",
+        "mpura naby'aho njya hose,",
+        "Mfash'umpe kub'umunyakuri,",
+        "Kandi mb'umukiranutsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Igih'ub'ubuzima buzaba",
+        "bugeze kw'iherezo,",
+        "Ndagusaby'uzampe kubana",
+        "nawe mu bwami bw'ijuru."
+      ]
+    }
+  ]
+}

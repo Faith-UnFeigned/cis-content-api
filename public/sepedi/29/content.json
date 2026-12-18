@@ -1,0 +1,59 @@
+{
+  "index": "029",
+  "number": 29,
+  "title": "Mpabalele Le Nna",
+  "title_english": "Abide With Me",
+  "hymnal_references": "AH 40 CH 50",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpabalele tšatši le phirima",
+        "Go tla bošego he mpabalele",
+        "Ge thuso ya bangwe e palelwa",
+        "Wena yo thusago mpabalele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bophelo bo feta ka lebelo",
+        "Monate lefaleng o fela",
+        "Phetogo le go bola di mokhwi",
+        "Wen 'o sa fetogeng mpabalele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke hloka wena metsotso yohle",
+        "Mogau wa Gago o mpha Matla",
+        "Ke mang ya tla nketapele gohle",
+        "Wena Morena he Mpabalele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O dutše o le ka bosafeleng",
+        "Se šuthe go nna hle mpabalele",
+        "Nkgotlelele ka dibe tše tšaka",
+        "E kwa Morena he mpabalele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ge'o le gona ke tlelwa ke maatla",
+        "Le maswabi ga a ntšwabise",
+        "Lehu bo kae bohloko bja gago",
+        "Ke fenya tšohle o mpabaletše"
+      ]
+    }
+  ]
+}

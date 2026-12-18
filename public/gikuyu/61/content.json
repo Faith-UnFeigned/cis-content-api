@@ -1,0 +1,53 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Ndaagia Gikeno Na Ngwataniro (NZK 43)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndagia gĩkeno na ngwatanĩro ingĩĩhokaga Jesũ wiki;",
+        "He kĩrathimo ningĩ na thayũ, ingĩĩhokaga Jesũ wiki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamwĩhoka, ndicoka kuona ũgwatĩ;",
+        "Nĩngwĩhoka, nĩngwĩhoka Mwathani Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩndĩhotaga rũgendo rũrũ, ingĩĩhokaga Jesũ wiki;",
+        "Nayo njĩra nĩ ĩrĩhũthagĩra, ingĩĩhokaga Jesũ wiki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamwĩhoka, ndicoka kuona ũgwatĩ;",
+        "Nĩngwĩhoka, nĩngwĩhoka Mwathani Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndirĩ na ũndũ wa gwĩtigĩra, ingĩĩhokaga Jesũ wiki;",
+        "Nĩarikoragwo hakũhĩ na nĩĩ, ingĩĩhokaga Jesũ wiki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamwĩhoka, ndicoka kuona ũgwatĩ;",
+        "Nĩngwĩhoka, nĩngwĩhoka Mwathani Jesũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

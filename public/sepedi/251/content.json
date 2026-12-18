@@ -1,0 +1,89 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Go Lla Go Ka Se Mpholose",
+  "title_english": "Weeping Will Not Save Me",
+  "hymnal_references": "CS 92",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dillo ga di mphološe",
+        "Ešita le dikeledi",
+        "Ga di alafe matswalo",
+        "Ga di nhlatšwe le dibe",
+        "Dillo ga di mphološe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso o ile 'a ntellela",
+        "A nkhwela sefapanong",
+        "Jeso o tlo ntokolla",
+        "Mme o tlo mpoloka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mešomo ga e phološe",
+        "Ditiro tše hiwekilego",
+        "Kgopolo e halalelago",
+        "E ka se ntokafatše",
+        "Mešomo ga e mphološe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso o ile 'a ntellela",
+        "A nkhwela sefapanong",
+        "Jeso o tlo ntokolla",
+        "Mme o tlo mpoloka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tebelelo ga e mphološe",
+        "Ke timela melatong",
+        "Ke kwa ntšu la mogau",
+        "Ge ke leta ke tlo hwa",
+        "Tebelelo ga e mphološe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso o ile 'a ntellela",
+        "A nkhwela sefapanong",
+        "Jeso o tlo ntokolla",
+        "Mme o tlo mpoloka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tumelo e a phološa",
+        "Ke tshepa Morw’a Gago",
+        "Ke tshepa tiro ya 'Gwe",
+        "Ke tšhabela go Yena",
+        "Tumelo e a mphološa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso o ile 'a ntellela",
+        "A nkhwela sefapanong",
+        "Jeso o tlo ntokolla",
+        "Mme o tlo mpoloka"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Kamfō Abraham Nyame",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kamfō Abraham Nyame,",
+        "Nea Odi hen' s'ro no;",
+        "ɔyɛ Tetekwaframoa",
+        "ne ɔdo Nyame;",
+        "Yehowa! Meara no!",
+        "ɔs'ro ne 'sase ntie;",
+        "Mekoto hy'ra din kronkron no,",
+        "Nhy'ra nka No daa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kamfō Abraham Nyame,",
+        "Nea N'ahyɛde mu no,",
+        "Mesɔr' hwehwɛ 'niká a ɛwɔ",
+        "Ne nifa no,",
+        "Enti mepow wiase,",
+        "Nyansa, din ne tumi;",
+        "ɔno ne me kyɛfa,",
+        "me kyɛm, M'abankɛse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mo nkonim dɔm nyinaa,",
+        "Monna s'ro Nyamč ase;",
+        "Wɔteam daa sɛ: Mo! Agyā,",
+        "ɔba, Honhom Kronkron;",
+        "Mo ne s'ro bom to sɛ:",
+        "Mo! Abraham Nyame,",
+        "Tumi, kɛseyɛ, ne nkamfo",
+        "Yɛ Wo de daa"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,72 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Utalombi Kuzwa",
+  "title_english": "Ask Not To Be Excused",
+  "hymnal_references": "CS 513",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uta lombi kuzwa, Mulimo wavula, Unka konse uko;",
+        "Leza nkwa kutuma.",
+        "Uciita ndiwe, Umubelekele, Zumina fwambana",
+        "Mulimo wa Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koboola Utazwi mulimo",
+        "(sunu)",
+        "KoboolaKoya usebenze",
+        "(sunu)",
+        "Uta lombi kuzwa, Ingula ku Mwami, Talubi luyando",
+        "Lwa kuya ku Julu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uta lombi kuzwa, Mwami ulaita, Zumina kuunka,",
+        "Fwamba ku teelela.",
+        "Micelo ya yuma, Taku batebuli, Kosyoma ku Mwami,",
+        "Uyakubelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koboola Utazwi mulimo",
+        "(sunu)",
+        "KoboolaKoya usebenze",
+        "(sunu)",
+        "Uta lombi kuzwa, Ingula ku Mwami, Talubi luyando",
+        "Lwa kuya ku Julu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uta lombi kuzwa, Fwamba utamuki, Luyando ku Mwami",
+        "Nolutana kuzwa.",
+        "Nacikombelezya, Mwami wa ku Julu, Jesu ulaita",
+        "Bola ulelekwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koboola Utazwi mulimo",
+        "(sunu)",
+        "KoboolaKoya usebenze",
+        "(sunu)",
+        "Uta lombi kuzwa, Ingula ku Mwami, Talubi luyando",
+        "Lwa kuya ku Julu."
+      ]
+    }
+  ]
+}

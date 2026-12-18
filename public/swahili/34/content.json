@@ -1,0 +1,59 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Nipe Habari za Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nipe habari za Yesu, kwangu ni tamu sana,",
+        "Kisa chake cha thamani, hunipendeza sana,",
+        "Jinsi malaika wengi, walivyoimba sifa,",
+        "Alipoleta amani, kwa watu wa dunia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nipe habari za Yesu, kaza moyoni mwangu,",
+        "Kisa chake cha thamani, hunipendeza sana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kisa cha alivyofunga, peke yake jangwani,",
+        "Jinsi alivyolishinda, jaribu la Shetani,",
+        "Kazi aliyoifanya, na siku za huzuni,",
+        "Jinsi walivyomtesa; yote ni ya ajabu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nipe habari za Yesu, kaza moyoni mwangu,",
+        "Kisa chake cha thamani, hunipendeza sana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Habari za Msalaba, aliposulubishwa,",
+        "Jinsi walivyomzika akashinda kaburi,",
+        "Kisa chake cha rehema, upendo wake kwangu,",
+        "Aliyetoa maisha, nipokee wokovu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nipe habari za Yesu, kaza moyoni mwangu,",
+        "Kisa chake cha thamani, hunipendeza sana."
+      ]
+    }
+  ],
+  "revision": 1
+}

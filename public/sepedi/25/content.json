@@ -1,0 +1,85 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Ke Neela Tšohle",
+  "title_english": "All To Jesus I Surrender",
+  "hymnal_references": "AH 190 CH 573",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tšohle go Jeso ke neela",
+        "Tšohle tokologong",
+        "Ke mo rate ke motshepe",
+        "Ke be ke mophelele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke a neela……",
+        "Ke a neela………",
+        "Tšohle go wena",
+        "Mpholosi ke a neela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tšohle go Jeso ke neela",
+        "Ke khuname mo fase",
+        "Ke lahla tšohle tša 'fase",
+        "Ntšee Jeso Ntšee"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke a neela……",
+        "Ke a neela………",
+        "Tšohle go wena",
+        "Mpholosi ke a neela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tšohle go Jeso ke neela",
+        "Nišee M'phološi; Ntšee",
+        "A ke ka Moya Mokgethwa",
+        "Ke tsebe gore O waka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke a neela……",
+        "Ke a neela………",
+        "Tšohle go wena",
+        "Mpholosi ke a neela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tšohle go Jeso ke neela",
+        "Ekwa Moya Mokgethwa",
+        "A thabo ya go pholoswa",
+        "Tumišo' ineng la Gwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke a neela……",
+        "Ke a neela………",
+        "Tšohle go wena",
+        "Mpholosi ke a neela"
+      ]
+    }
+  ]
+}

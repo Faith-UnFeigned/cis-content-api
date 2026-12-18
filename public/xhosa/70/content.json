@@ -1,0 +1,83 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "Siyakuma Njani Emgwebeni?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xa uYesu abutha’ izizwe, Zize zime phambi kwaKhe;",
+        "Siyakubonakala njani, Ukwamkela isigwebo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siyakuma njani khona apho, Ngelo langa elikhulu?",
+        "Nasekwahlulweni kwabantu, Ngalo ilang’ elikhulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uza kutsho na u-Msindisi, \"Heke, Mkhonzi olungileyo?\"",
+        "Ingaba ke sothuthumela, ’Ze sigxothwe simke kuYe?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siyakuma njani khona apho, Ngelo langa elikhulu?",
+        "Nasekwahlulweni kwabantu, Ngalo ilang’ elikhulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uyabagcobela bon’ abaKhe, Abo banophawu lwaKhe;",
+        "Uyabanxibisa ngobuhle, xa Sebequbudile kuYe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siyakuma njani khona apho, Ngelo langa elikhulu?",
+        "Nasekwahlulweni kwabantu, Ngalo ilang’ elikhulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Masimlindele u-Msindisi Sineziban’ ezivuthayo;",
+        "X’ umyeni efika ebusuku, Masilunge ’ze simbone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siyakuma njani khona apho, Ngelo langa elikhulu?",
+        "Nasekwahlulweni kwabantu, Ngalo ilang’ elikhulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ngentliziyo ebheka phezulu, Kwanangokunyamezela,",
+        "Xa sesilugqibile uhambo, Sakubon’ ubuso baKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Siyakuma njani khona apho, Ngelo langa elikhulu?",
+        "Nasekwahlulweni kwabantu, Ngalo ilang’ elikhulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

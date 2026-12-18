@@ -1,0 +1,48 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "O Lala E Kha Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O lala e kha Murena,",
+        "Afho hune ha sa lilwe;",
+        "Vhuawelo ha vhudisa,",
+        "A huna tshi thithisaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ene o lala zwavhudi,",
+        "O awela o lindela;",
+        "O tenda a kha di tshila,",
+        "O fulufhela Mukhethwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "lala kha Yesu tshete,",
+        "Zwino u vhuaweloni;",
+        "Mutshidzi a re na Maanda,",
+        "U do mu vusa nga vhuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U tshandani tsha Mudzimu,",
+        "U do vuswa nga Mutshidzi;",
+        "U do li sia livhIda,",
+        "Yesu a tshi do mu vusa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,47 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Vós, Criaturas do Senhor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vós, criaturas do Senhor,",
+        "Oh, elevai a Deus louvor!",
+        "Oh, louvai-O! Aleluia!",
+        "Tu, Sol dourado a refulgir;",
+        "Tu, Lua em prata a reluzir!",
+        "Oh, louvai-O! Oh, louvai-O!",
+        "Aleluia! Aleluia! Aleluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "0 Terra e Céu, a Deus honrai;",
+        "Preito de amor e graças dai!",
+        "Oh, louvai-O! Aleluia!",
+        "Flores, erguei-vos em canção",
+        "Ao grande Deus da criação!",
+        "Oh, louvai-O! Oh, louvai-O!",
+        "Aleluia! Aleluia! Aleluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vós, homens sábios e de bem,",
+        "Dai ao Senhor louvor também!",
+        "Oh, louvai-O! Aleluia!",
+        "Dai glória ao Filho, glória ao Pai,",
+        "E ao Santo Espírito louvai!",
+        "Oh, louvai-O! Oh, louvai-O!",
+        "Aleluia! Aleluia! Aleluia!"
+      ]
+    }
+  ],
+  "revision": 1
+}

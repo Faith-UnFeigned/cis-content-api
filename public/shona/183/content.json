@@ -1,0 +1,65 @@
+{
+  "index": "183",
+  "number": 183,
+  "title": "Batisisa Dakara Ndiuye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chitsidzo chake, Kuwadawiri",
+        "Ona ndouya, Kugashira vangu",
+        "Batisisanyi, njodzi huru",
+        "Musazorareba, Rinda namata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Batisisanyi!, Chitsidzo chake",
+        "Umambo hwake hwopiwa imwi",
+        "Pinda mu’faro, Mutonge neni",
+        "M’chapiwa zviremba, Mira murinde"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tomurindira mwenje \\‘chipfuta",
+        "Anouya sembava pausiku",
+        "Zvino apetyo, Hatizi’ musi",
+        "Miti yootunga, zhizha rapetyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Batisisanyi!, Chitsidzo chake",
+        "Umambo hwake hwopiwa imwi",
+        "Pinda mu’faro, Mutonge neni",
+        "M’chapiwa zviremba, Mira murinde"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tariro iri painzwi rake",
+        "Kuonekwa kwaTenzi wedu",
+        "Chitsidzo ichi, chopinda zvose",
+        "Ona ndinouya, batisisayi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Batisisanyi!, Chitsidzo chake",
+        "Umambo hwake hwopiwa imwi",
+        "Pinda mu’faro, Mutonge neni",
+        "M’chapiwa zviremba, Mira murinde"
+      ]
+    }
+  ],
+  "revision": 1
+}

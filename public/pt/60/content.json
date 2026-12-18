@@ -1,0 +1,38 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Foi por Vocę Também",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Foi por vocę também,",
+        "Foi por vocę também que Jesus Se entregou.",
+        "Vejo os cravos a rasgar Suas măos e pés sem-par!",
+        "Foi por vocę também que Jesus Se entregou!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Foi por vocę também,",
+        "Foi por vocę também que o Mestre agonizou.",
+        "Vejo o sangue de Jesus deslizando sobre a Cruz!",
+        "Foi por vocę também que o Mestre agonizou!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Foi por vocę também,",
+        "Foi por vocę também que Jesus mostrou amor.",
+        "Padeceu sem merecer e sofreu até morrer!",
+        "Foi por vocę também que Jesus mostrou amor!"
+      ]
+    }
+  ],
+  "revision": 1
+}

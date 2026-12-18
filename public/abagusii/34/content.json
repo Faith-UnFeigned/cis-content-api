@@ -1,0 +1,38 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Motoria Twabak'Erieta Riao",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Motoria twabak'erieta riao,",
+        "As'ogotera kw'ogotigana;",
+        "Gatwakorire ogosasima,",
+        "Twatung'ama kogany'omorembe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Toe 'morembe gatokogenda,",
+        "Twachaka twakora ituko naye;",
+        "Rend'emenwa n'enchinkoro chiaito,",
+        "Abwo bagwatoir'as'enyomb'eye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Toe' morembe gator'ens' eye,",
+        "Riog' as 'obororo n'amatemwa;",
+        "Ker'orachik'esegi eere,",
+        "Toe 'moremb' okare na kare."
+      ]
+    }
+  ],
+  "revision": 2
+}

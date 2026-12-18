@@ -1,0 +1,38 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Soou em Meio à Noite Azul",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Soou em meio à noite azul, um hino divinal;",
+        "Jamais com tal beleza assim, ouviu algum mortal.",
+        "Do Céu ao mundo, graça e paz! Excelso dom gentil!",
+        "Dos anjos essa doce voz encheu o céu anil."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Enquanto os anjos inda estão cantando, com prazer,",
+        "Louvor por todo o céu sem fim ao mais sublime Ser,",
+        "Então, suave e meiga voz, descendo como um véu,",
+        "Cantou que já nasceu Jesus e uniu a Terra ao Céu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh! quem nos dera sempre ouvir as vozes divinais!",
+        "Sentir a paz do Céu de luz, país dos imortais!",
+        "Louvar a Cristo, o Rei dos reis, com anjos em canção!",
+        "No lar possamos nós também cantar a salvação!"
+      ]
+    }
+  ],
+  "revision": 1
+}

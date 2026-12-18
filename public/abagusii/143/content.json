@@ -1,0 +1,84 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Nkorangeri' Are Ng'ora",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkorangeri' are ng'ora n'obwanchani,",
+        "Korangeri' aye nainche,",
+        "Aganyete egesieri gi'enkoro,",
+        "'koganyet' aye nainche."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nchwo nka . . . Nchwo nka . . . ,",
+        "Mwarosire moche nka;",
+        "'Sogosorora Yeso okorangeirie,",
+        "Monyabibe nchwo inka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Titotebana, Yeso osoroire,",
+        "Inche amo naye bo;",
+        "Nase ki togochay' obuya bwaye?",
+        "Arure ase tore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nchwo nka . . . Nchwo nka . . . ,",
+        "Mwarosire moche nka;",
+        "'Sogosorora Yeso okorangeirie,",
+        "Monyabibe nchwo inka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O engaki ngoeta ere bwango,",
+        "Ngotoetanie ere;",
+        "'Mosunte n'amakweri ngocha bire,",
+        "Bigotochera twensi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nchwo nka . . . Nchwo nka . . . ,",
+        "Mwarosire moche nka;",
+        "'Sogosorora Yeso okorangeirie,",
+        "Monyabibe nchwo inka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Borengererie obwanchani bwaye,",
+        "Bw'Eira ase tore;",
+        "Nonya twamochire natwabere bo,",
+        "Aye nainche bori."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nchwo nka . . . Nchwo nka . . . ,",
+        "Mwarosire moche nka;",
+        "'Sogosorora Yeso okorangeirie,",
+        "Monyabibe nchwo inka."
+      ]
+    }
+  ],
+  "revision": 2
+}

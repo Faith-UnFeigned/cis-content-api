@@ -1,0 +1,53 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Sefapanong Bophelo Bo Teng.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moo sefapanong bophelo bo teng, Jesu O n’a re ke shebe,",
+        "Menate ea lefats’e ha se letho hobane tse ntle li pele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ho bona...bophelo teng...bo botle...sefapanong...",
+        "Poloko...tokoloho...tse bonoang...sefapanong...."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke hona ke sa tsoa bona Jesu, A nthabele hofetisa",
+        "Ha meleko e mphihlela ke fumana matla teng sefapanong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ho bona...bophelo teng...bo botle...sefapanong...",
+        "Poloko...tokoloho...tse bonoang...sefapanong...."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tla talima kamehla eohle ke bolokile ts’episo,",
+        "Ea ts’epileng matla a Jesu A ke ke a hloloa ke moleki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ho bona...bophelo teng...bo botle...sefapanong...",
+        "Poloko...tokoloho...tse bonoang...sefapanong...."
+      ]
+    }
+  ],
+  "revision": 1
+}

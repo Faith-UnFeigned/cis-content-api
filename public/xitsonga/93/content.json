@@ -1,0 +1,33 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "Siku Lera Ku Wisa",
+  "title_english": "O Day Of Rest And Gladness",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siku Lera Ku Wisa I Siku Ra Ntsako, Ro Ri Susa Mapfalo Ni Ku Xaniseka,",
+        "Ka Wena Muponisi Ha Ku Khinsamela, Dzunisani Hinkwenu Hosi Ya Matilo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Khokholo Ra Hina Wa Hi Sirhelela,",
+        "U Fana Na Wo Ntanga Xikarhi Ka Milambu, U Xihlovo Xa Mati, Kona Emananga,",
+        "U Mfungho Lowa Nkoka Ndlelen Yo Ya Kaya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Siku Ra Ku Tsundzuka Rirhandzu Ra Hosi, I Siku Ro Hleketa No Languta Henhla,",
+        "Ni Ku KUma Tintswalo Hi Siku Ro Wisa, Hi Lava Ku Ya Wisa Kwale Kaya Tilwen."
+      ]
+    }
+  ]
+}

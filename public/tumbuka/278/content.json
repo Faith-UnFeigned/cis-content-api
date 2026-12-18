@@ -1,0 +1,39 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "Ndi Nthowa Yane Cha",
+  "title_english": "Not My Way",
+  "hymnal_references": "CS 661",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi nthowa yane cha nanga yingasuzga,",
+        "Ndirongozgeninge Mndisankhire nthowa,",
+        "Kusankha ndekha cha m'ngandilekerera,",
+        "Mndisankhire Fumu ndendemo makora."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ufumu nkhukhumba winu m'ndipe nthowa,",
+        "Kurata ku'moyo kurazga kwa Imwe,",
+        "Mndisungire nkhombo yak'zula na 'moyo,",
+        "Sankhire wabwezi chuma panji soka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sankhire wabwezi, nthenda panji moyo,",
+        "Musankhire ine chakundenerera,",
+        "Ndiule kusankha chikulu - chichoko,",
+        "Mundirongozgenge, m'ndikwanire Fumu."
+      ]
+    }
+  ]
+}

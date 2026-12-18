@@ -1,0 +1,37 @@
+{
+  "index": "472",
+  "number": 472,
+  "title": "Jesús, mi guía es",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesús, mi guía es,",
+        "mi amigo y protector,",
+        "refugio de todo mal;",
+        "y cuando temor me da,",
+        "yo confío en él.",
+        "Yo confío en él;",
+        "aunque débil soy",
+        "me da su poder y su amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesús, mi Redentor,",
+        "me guardas del temor,",
+        "y llenas mi corazón",
+        "con cantos de salvación;",
+        "confiaré en ti.",
+        "Yo confío en ti;",
+        "aunque débil soy",
+        "me das tu poder y tu amor.",
+        "Yo confío en ti."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "Au réveil, je veux louer...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Au réveil, je veux louer mon Dieu,",
+        "Au réveil, je veux louer mon Dieu,",
+        "Alléluia, Alléluia, Alléluia,",
+        "À genoux, je t'apporte le don de mon cœur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "À midi, je veux chanter Jésus,",
+        "À midi, je veux chanter Jésus,",
+        "Alléluia, Alléluia, Alléluia,",
+        "À genoux, je t'adore, pénètre en mon cœur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Et, le soir, je veux prier l'Esprit,",
+        "Et, le soir, je veux prier l'Esprit,",
+        "Alléluia, Alléluia, Alléluia,",
+        "À genoux, je réclame ton feu dans mon cœur."
+      ]
+    }
+  ],
+  "revision": 1
+}

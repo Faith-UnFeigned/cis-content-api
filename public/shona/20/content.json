@@ -1,0 +1,48 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Muka Moyo Wangu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muka mwoyo wangu muka,",
+        "Fambanyi pamberi,",
+        "Mwari anokudaidzai,",
+        "Kugara narini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Izwi resimba raMwari,",
+        "Rinokudaidzai,",
+        "Anovapa zvipo zvavo,",
+        "Kune vanodisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbovo zhinji dziri pedyo,",
+        "Dzirikunangisa,",
+        "Siya nzira’yo yekare,",
+        "Muende kudenga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muponesi matiisa,",
+        "Munzira kumusha,",
+        "Kuti apo takwirira,",
+        "Tinozokutenda."
+      ]
+    }
+  ],
+  "revision": 1
+}

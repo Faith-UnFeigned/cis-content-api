@@ -1,0 +1,50 @@
+{
+  "index": "328",
+  "number": 328,
+  "title": "NATIONAL ATHEM (Chichewa)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mlungu dalitsani Malawi,",
+        "Mumsunge m’mtendere,",
+        "Khonjetsani adani onse,",
+        "Njala nthenda nsanje,",
+        "Lunzitsani mitima yathu,",
+        "Kuti tisaope,",
+        "Mdalitse mtsogoleri nafe,",
+        "Ndi Mayi Malawi,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Malawi dziko lokongola,",
+        "Lachonde ndi ufulu,",
+        "Nyanja ndi mphepo ya m’mapiri,",
+        "Ndithudi tadala,",
+        "Zigwa, mapiri, nthaka, Dzinthu",
+        "Mphatso zaulere",
+        "Nkhalango, madambo abwino",
+        "Ngokoma Malawi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O’ Ufulu tigwirizane,",
+        "Kukweza Malawi",
+        "Ndi chikondi, khama kumvera,",
+        "Timutumikire",
+        "Pa nkhondo nkana pa mtendere",
+        "Cholinga n’chimodzi",
+        "Mayi, Bambo, tidzipereke",
+        "Pokweza Malawi"
+      ]
+    }
+  ],
+  "revision": 1
+}

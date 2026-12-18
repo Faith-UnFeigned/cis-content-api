@@ -1,0 +1,28 @@
+{
+  "index": "073",
+  "number": 73,
+  "title": "Rei dos Reis",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rei dos reis! Deus, criador do Céu!",
+        "Honra e glória ao Deus infinito em poder!",
+        "Terra e Céu, cantai ao grande Rei!",
+        "Deus criador, Deus redentor, Deus, Rei dos reis!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Adorai, glorificai o nome de Cristo!",
+        "Exaltai, magnificai Jesus, o senhor!",
+        "Terra e Céu, cantai louvor a Deus!",
+        "Ele morreu! Ele venceu! É Rei dos reis!"
+      ]
+    }
+  ],
+  "revision": 1
+}

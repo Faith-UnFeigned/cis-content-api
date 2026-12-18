@@ -1,0 +1,44 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Tata Tosibore Bono",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tata tosibore bono,",
+        "N'ogwanchera okuya",
+        "Toe omogoko oo,",
+        "Torusie ebibe pi",
+        "Toe gwancha, Toe gwancha",
+        "Gatokogend' ens' eye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twagokire rero mono,",
+        "As' amang'ana ao;",
+        "Togwanch' ogochika kwao,",
+        "Natogoke botambe",
+        "Natoteme natoteme",
+        "Kogotokonya aye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gatokogenda ens'eye,",
+        "mbuya togokorere",
+        "Gatogotunya enchera,",
+        "Totokona tatiga",
+        "Obe ang'e, obe ang'e",
+        "Goika Oirane."
+      ]
+    }
+  ],
+  "revision": 2
+}

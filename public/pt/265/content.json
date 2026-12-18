@@ -1,0 +1,65 @@
+{
+  "index": "265",
+  "number": 265,
+  "title": "Eu Creio",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Ti, ó Pai, estendo as mãos;",
+        "Não há, além de Ti,",
+        "Quem me assegure proteção",
+        "No escuro vale aqui."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eu creio, sim, que meu Jesus",
+        "Por mim morreu na cruz;",
+        "Seu sangue ali por mim verteu,",
+        "E abriu-me a porta ao Céu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Com Cristo aqui eu quero estar",
+        "Seguindo Seu querer;",
+        "Em Seu amor desejo andar,",
+        "Sentindo Seu poder."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eu creio, sim, que meu Jesus",
+        "Por mim morreu na cruz;",
+        "Seu sangue ali por mim verteu,",
+        "E abriu-me a porta ao Céu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Ti, Jesus, meu Salvador,",
+        "Eu ergo meu olhar;",
+        "Tu és meu Rei, meu Protetor,",
+        "Sempre hás de me guiar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eu creio, sim, que meu Jesus",
+        "Por mim morreu na cruz;",
+        "Seu sangue ali por mim verteu,",
+        "E abriu-me a porta ao Céu."
+      ]
+    }
+  ],
+  "revision": 1
+}

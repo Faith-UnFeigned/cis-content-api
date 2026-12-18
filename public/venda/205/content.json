@@ -1,0 +1,38 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Musi Yesu A Kha di U Hevhedza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu u ri: Ida mutshinyi, Ida!",
+        "Ri a u rabelela mutshinyi ada!",
+        "namusi i vha Wawe, ada mutshinyi!",
+        "Mudivhe zwino, iwe mutshinyi ’da!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naa u a lemelwa? Mutshinyi Ida!",
+        "Yesu u do u rula, Mutshinyi ’da!",
+        "Yesu ha nga u fhuri, Mutshinyi ada!",
+        "Yesu u a tshidza, Mutshinyi Ida!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U a kwengweledzwa, Mutshinyi Ida!",
+        "Ida u fhatutshedzwe, Mutshinyi ’da!",
+        "Yesu u ri: Ida mutshinyi, Ida!",
+        "Ri a u rabelela mutshinyi ’da!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,32 @@
+{
+  "index": "315",
+  "number": 315,
+  "title": "Hena Mulatucinga?",
+  "title_english": "Will You Meet Us?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mukwesu ulatucinga, Mukwesu ulatu cinga,",
+        "Mukwesu Ulatu cinga mukenani lini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mucizyi ula tucinga, Mucizyi ula tucinga,",
+        "Mucizyi ula tucinga, Mu Kenani lini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inzya tula kucingana, Inzya tula kucingana,",
+        "Inzya tula kucingana, Mu kenani Lini."
+      ]
+    }
+  ]
+}

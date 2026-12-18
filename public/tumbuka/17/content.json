@@ -1,0 +1,65 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Chitemwa Chikutikondweska",
+  "title_english": "Tis Love That Makes Us Happy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tikondwenge m'chitemwa ndilo dango lake,",
+        "Likutisambizga tose, kutemwa wanyithu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chiuta wakutemwa tose,",
+        "tose tii wana wake,",
+        "Tikondwenge m'chitemwa,",
+        "ndilo dango Lake,",
+        "Likutisambizga tose",
+        "kutemwa wanyithu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mcharu muli vitima, nyifwa na matenda,",
+        "Mwakutemwa tiyezgenge kovwira wanyithu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chiuta wakutemwa tose,",
+        "tose tii wana wake,",
+        "Tikondwenge m'chitemwa,",
+        "ndilo dango Lake,",
+        "Likutisambizga tose",
+        "kutemwa wanyithu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakwiza Fumu Yesu, m'uchindami wake,",
+        "Tamkwimba kura kuchanya, vya chitemwa chake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chiuta wakutemwa tose,",
+        "tose tii wana wake,",
+        "Tikondwenge m'chitemwa,",
+        "ndilo dango Lake,",
+        "Likutisambizga tose",
+        "kutemwa wanyithu."
+      ]
+    }
+  ]
+}

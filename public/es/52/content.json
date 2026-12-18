@@ -1,0 +1,48 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Señor Jesús, el día ya se fue",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Señor Jesús, el día ya se fue;",
+        "la noche cierra, oh, conmigo sé;",
+        "al desvalido, por tu compasión",
+        "dale tu amparo y consolación."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Veloz el día nuestro huyendo va,",
+        "su gloria, sus ensueños pasan ya;",
+        "mudanza y muerte veo en redor;",
+        "no mudas tú: conmigo sé, Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tu gracia en todo el día he menester.",
+        "¿Quién otro puede al tentador vencer?",
+        "¿Qué otro amante guía encontraré?",
+        "En sombra o sol, Señor, conmigo sé."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Que vea al fin en mi postrer visión",
+        "de luz la senda que me lleve a Sión,",
+        "do alegre cantaré al triunfar la fe:",
+        "”Jesús conmigo en vida y muerte fue”."
+      ]
+    }
+  ],
+  "revision": 1
+}

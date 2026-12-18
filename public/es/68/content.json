@@ -1,0 +1,80 @@
+{
+  "index": "068",
+  "number": 68,
+  "title": "Todo lo que ha creado Dios",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Todo lo que ha creado Dios",
+        "alce su voz para cantar;",
+        "Aleluya, aleluya.",
+        "Dorado y brillante sol,",
+        "y luna de plateada luz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ligera brisa o vendaval,",
+        "nube que cruza el cielo azul:",
+        "Alabadle, aleluya.",
+        "Rosado y bello amanecer,",
+        "tranquilo y calmo anochecer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rugiente y tempestuoso mar,",
+        "arroyo alegre al correr:",
+        "Alabadle, aleluya.",
+        "Oh, fuego ardiente, abrazador,",
+        "que da calor a nuestro hogar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Todas las cosas, adorad",
+        "con humildad al Creador,",
+        "alabadle, aleluya.",
+        "Todo lo que ha creado Dios",
+        "alabe al soberano Rey."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Jesu U Sepisize",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu na bulezi kuli , fo ku na ni ba ba lapela U tab a ten'",
+        "Mi lu lumela linzwi la Hao Jesu, Jesu ta U lu tohonolofaze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ta U tuse ha lu litezi'",
+        "Jesu ta lu tuse ha lu litezi'"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu no li ten' linako zote, U be ten' ku luna nako ni nako;",
+        "Ta u lu fuyole lwa ku lapela, amuhela litapelo za luna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ta U tuse ha lu litezi'",
+        "Jesu ta lu tuse ha lu litezi'"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu u lukise manzwi a luna, ba ten' mwa mi lapelo ya luna;",
+        "Sepo ya luna i tome ku wena, I kanye i be twaa nzila ya luna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu ta U tuse ha lu litezi'",
+        "Jesu ta lu tuse ha lu litezi'"
+      ]
+    }
+  ],
+  "revision": 1
+}

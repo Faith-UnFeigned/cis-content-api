@@ -1,0 +1,46 @@
+{
+  "index": "454",
+  "number": 454,
+  "title": "Don’t You See My Jesus Coming",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Don’t you see my Jesus coming,",
+        "See Him come in yonder cloud?",
+        "With ten thousand angels round Him,",
+        "How they do my Jesus crowd!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "I am bound for the kingdom,",
+        "Will you go to glory with me?",
+        "Hallelujah! O praise ye the Lord!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Don’t you see the saints ascending,",
+        "Hear them shouting thro’ the air.",
+        "Jesus smiling, trumpets sounding,",
+        "Now His glory they shall share."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "I am bound for the kingdom,",
+        "Will you go to glory with me?",
+        "Hallelujah! O praise ye the Lord!"
+      ]
+    }
+  ],
+  "revision": 1
+}

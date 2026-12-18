@@ -1,0 +1,64 @@
+{
+  "index": "411",
+  "number": 411,
+  "title": "Nkeneye Umukiza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkeney'Umukiza Yesu,",
+        "Nshaka kumwigiraho;",
+        "Nkager'ikirenge mu cye,",
+        "Nca mu nzir'ifunganye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Arankunda, Arankunda,",
+        "Yes'arankunda cyane!",
+        "Yarapfuy'ari jy'azira;",
+        "Ni yo mpamvu mukunda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nzajy'ahw'azantuma hose,",
+        "Nzahora niteguye.",
+        "Sindi muto byatuma ntabasha",
+        "kujy'ahw'antuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Arankunda, Arankunda,",
+        "Yes'arankunda cyane!",
+        "Yarapfuy'ari jy'azira;",
+        "Ni yo mpamvu mukunda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dor'ahagaze ku rugi,",
+        "Kand'arampamagara.",
+        "Ngo musange anyakire,",
+        "Ankiz'ibyaha byanjye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Arankunda, Arankunda,",
+        "Yes'arankunda cyane!",
+        "Yarapfuy'ari jy'azira;",
+        "Ni yo mpamvu mukunda."
+      ]
+    }
+  ]
+}

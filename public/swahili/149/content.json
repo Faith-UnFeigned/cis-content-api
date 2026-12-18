@@ -1,0 +1,59 @@
+{
+  "index": "149",
+  "number": 149,
+  "title": "Kuwa Wake Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuwa wake Yesu, je ni kusudi lako?",
+        "Ungeenda naye, njia nyembamba?",
+        "Unataka aubebe, mzigo wako?",
+        "Awe Mwongozi wako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uwezo wake unakutosha, na damu yake itakusafi,",
+        "Kwa vile ukubali ni bora, afanye mapenzi yake nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unataka kuitika, anapokwita?",
+        "Kupata amani, kwa kumpa vyote?",
+        "Wataka uwezo, usianguke kamwe?",
+        "Awe Mwongozi wako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uwezo wake unakutosha, na damu yake itakusafi,",
+        "Kwa vile ukubali ni bora, afanye mapenzi yake nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wataka raha katika, ufalme wake?",
+        "Ungeshinda kwa majaribu yote?",
+        "Ungefanya kazi yake, vizuri sana?",
+        "Awe Mwongozi wako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uwezo wake unakutosha, na damu yake itakusafi,",
+        "Kwa vile ukubali ni bora, afanye mapenzi yake nawe."
+      ]
+    }
+  ],
+  "revision": 1
+}

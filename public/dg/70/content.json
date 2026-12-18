@@ -1,0 +1,77 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "À toi la gloire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "À toi la gloire,",
+        "Ô ressuscité!",
+        "À toi la victoire",
+        "Pour l'éternité!",
+        "Brillant de lumière,",
+        "L'ange est descendu,",
+        "Il roule la pierre",
+        "Du tombeau vaincu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "À toi la gloire!",
+        "Ô ressuscité!",
+        "À toi la victoire!",
+        "Pour l'éternité!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vois-le paraître :",
+        "C'est lui, c'est Jésus,",
+        "Ton Sauveur, ton Maître!",
+        "Oh! ne doute plus.",
+        "Sois dans l'allégresse,",
+        "Peuple du Seigneur,",
+        "Et redis sans cesse",
+        "Que Christ est vainqueur."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "À toi la gloire!",
+        "Ô ressuscité!",
+        "À toi la victoire!",
+        "Pour l'éternité!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Craindrais-je encore?",
+        "Il vit à jamais,",
+        "Celui que j'adore,",
+        "Le Prince de Paix;",
+        "Il est ma victoire,",
+        "Mon puissant soutien,",
+        "Ma vie et ma gloire :",
+        "Non, je ne crains rien."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "À toi la gloire!",
+        "Ô ressuscité!",
+        "À toi la victoire!",
+        "Pour l'éternité!"
+      ]
+    }
+  ],
+  "revision": 1
+}

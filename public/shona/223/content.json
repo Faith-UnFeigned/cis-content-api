@@ -1,0 +1,83 @@
+{
+  "index": "223",
+  "number": 223,
+  "title": "Ndanzwa Tenzi Wandidana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndanzwa Tenzi wandidana, Neinzwi rakanyorwa;",
+        "Aya manzwi ndinoanzwa, Uya Undi-tewe-re ini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinotora muchinjiko, Ndichimuteera Tenzi;",
+        "Kwese ndinomutevera, Ndinofamba, naye Munzira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kana nzira inedima, Makumbo angu anete,",
+        "Asi mwoyo unofara, Ndichimutevera minzira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinotora muchinjiko, Ndichimuteera Tenzi;",
+        "Kwese ndinomutevera, Ndinofamba, naye Munzira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu munditungamire, Mundipe rujeko rwenyu,",
+        "Mundishingise netsitsi, Ndichimutevera munzira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinotora muchinjiko, Ndichimuteera Tenzi;",
+        "Kwese ndinomutevera, Ndinofamba, naye Munzira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mugwenga nditungamire, Ndipe mana yekudenga,",
+        "Ndinomuda nguva dzese, Ndichimutevera munzira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinotora muchinjiko, Ndichimuteera Tenzi;",
+        "Kwese ndinomutevera, Ndinofamba, naye Munzira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndipinzei mumwoyo menyu, Ndigumbatirenyi Tenzi,",
+        "Netsitsi ndisimudzeyi, Ndichikutevera munzira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndinotora muchinjiko, Ndichimuteera Tenzi;",
+        "Kwese ndinomutevera, Ndinofamba, naye Munzira."
+      ]
+    }
+  ],
+  "revision": 1
+}

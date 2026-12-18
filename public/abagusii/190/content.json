@@ -1,0 +1,50 @@
+{
+  "index": "190",
+  "number": 190,
+  "title": "'Monene Tari Ebi' Ankio",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Monene tari ebi'ankio,",
+        "Ingosaba",
+        "Nyasae ndende timocha,",
+        "Rero rioka",
+        "Nkonye nkore emeremo,",
+        "Na gosaba",
+        "Nkwane na oboitongo,",
+        "Rero Tata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinkor' okogania kwane,",
+        "'Mwango koigwa",
+        "Onkonye inyare koigwa,",
+        "Rero Tata",
+        "Tinkwana ayan' amabe,",
+        "Bwango bwango",
+        "Mbwate ebikoba biane,",
+        "Boire pi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kero kende mb' omokiru,",
+        "kende ngoke",
+        "Nyegene obuya bwao,",
+        "Rero Tata",
+        "Monene tari ebi'ankio",
+        "Ingosaba",
+        "Ndende, Ondae, Onyanche,",
+        "Boire pi."
+      ]
+    }
+  ],
+  "revision": 2
+}

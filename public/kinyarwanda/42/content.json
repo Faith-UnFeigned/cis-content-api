@@ -1,0 +1,64 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Iyo Turi Kumwe N'Inshuti",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iyo turi kumwe n'inshuti,",
+        "Nta kitubabaza,",
+        "Arikw'iyo dutandukanye,",
+        "Tugir'agahinda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mw'ijuru ntituzatana,",
+        "Tuzahahorana.",
+        "Mur'iyo si y'amahoro,",
+        "Ntabwo tuzatana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iyo twibuts'inshuti zacu,",
+        "Turishima cyane.",
+        "Nitumar'imirimo yacu,",
+        "Tuzaban'iteka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mw'ijuru ntituzatana,",
+        "Tuzahahorana.",
+        "Mur'iyo si y'amahoro,",
+        "Ntabwo tuzatana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntabwo tuzasezeranaho,",
+        "Tugeze mw'ijuru;",
+        "Tuzahahoran'ibyishimo,",
+        "Turirimb'iteka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mw'ijuru ntituzatana,",
+        "Tuzahahorana.",
+        "Mur'iyo si y'amahoro,",
+        "Ntabwo tuzatana."
+      ]
+    }
+  ]
+}

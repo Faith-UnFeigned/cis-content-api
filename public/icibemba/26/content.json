@@ -1,0 +1,99 @@
+{
+  "index": "026",
+  "number": 26,
+  "title": "Nge Fintu Ndi",
+  "title_english": "Just As I Am",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nge fintu ndi, ndi wafibi,",
+        "lelo M'lopa wasumine,",
+        "Elyo mwanjita kuli Mwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe Mwana Lesa, naisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nge fintu ndi, ndi impofu,",
+        "Naisa munsambe ine,",
+        "Munsambishe no mulopa,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe Mwana Lesa, naisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nge fintu ndi, Nacushiwe",
+        "namatontonkanyo yabi,",
+        "Yakutwishika no mweso,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe Mwana Lesa, naisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nge fintu ndi, ndimupina,",
+        "Ndefwaya ukuposhiwa;",
+        "Nkasanga fyonse kuli Mwe,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe Mwana Lesa, naisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nge fintu ndi, mulepoka,",
+        "Mulemposha no kunsamba,",
+        "Pantu namucetekela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe Mwana Lesa, naisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Nge fintu ndi, ukutemwa",
+        "kula nkula kuli Imwe,",
+        "Nomba ndiwenu fye Mweka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwe Mwana Lesa, naisa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,35 @@
+{
+  "index": "188",
+  "number": 188,
+  "title": "Mubisyi Uyindilila",
+  "hymnal_references": "CS 238 AH 188 SDAH 295",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndili mubisyi wini Jesu wa ka ndi fwida",
+        "Kuti ndi kaye kwakwe kuti nditafwi limbi;",
+        "Ndili mbuli mutabi ndi wakwe u li wangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Luyando lwakwe Jesu lu la inda ku julu,",
+        "Ndupati kwinda lwizi luyando lu ta mani,",
+        "Luyando lwa ndi jana nketana ku muyanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndili mubisyi wini waba konse kuli&#213;me,",
+        "U lizyi nce ndabula a ku pengesya kwangu,",
+        "Tandiyowi zyanyika undipa buumi lyonse."
+      ]
+    }
+  ]
+}

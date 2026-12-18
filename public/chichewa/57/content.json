@@ -1,0 +1,66 @@
+{
+  "index": "057",
+  "number": 57,
+  "title": "Yemwe Afuna",
+  "title_english": "Whosoever Heareth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yemwe alikumva! fuula mau:",
+        "Tumizani mthenga m’dziko monsemo;",
+        "Lalikani anthu kuli konseko;",
+        "Yemwe afuna adze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omwe afuna, omwe afuna",
+        "Uza za chimwemwe m’dambo ndi m’phiri;",
+        "Atate wokonda aitana’ke",
+        "Omwe afuna adze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yemwe alikudza, asachedwe,",
+        "Pakhomo patseguka, lowa msanga;",
+        "Yesu ndiye njiratu yakuona",
+        "Yemwe afuna adze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omwe afuna, omwe afuna",
+        "Uza za chimwemwe m’dambo ndi m’phiri;",
+        "Atate wokonda aitana’ke",
+        "Omwe afuna adze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yemwe afunitsa za mtendere,",
+        "Yemwe afunitsa adzakhalabe;",
+        "Yemwe afunitsa moyo wosatha:",
+        "Yemwe afuna adze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omwe afuna, omwe afuna",
+        "Uza za chimwemwe m’dambo ndi m’phiri;",
+        "Atate wokonda aitana’ke",
+        "Omwe afuna adze."
+      ]
+    }
+  ],
+  "revision": 1
+}

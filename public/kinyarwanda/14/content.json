@@ -1,0 +1,71 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Wumv'Amatur'Agwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wumv'amatur'agwa, Ukw'ajegera.",
+        "Yose n'aya Yesu, Niwe dutura."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Agwa, agwa, agwa, agwa,",
+        "Amatur'agwa, Yose n'aya Yesu,",
+        "Niwe dutura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ava mu tuganza, Wumv'agumy'agwa!",
+        "N'ituro rya Yesu, Ryo mu twana twe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Agwa, agwa, agwa, agwa,",
+        "Amatur'agwa, Yose n'aya Yesu,",
+        "Niwe dutura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ubu turi bato, Niyo dufite;",
+        "Ubwo tuzakura, Tuzasumbyaho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Agwa, agwa, agwa, agwa,",
+        "Amatur'agwa, Yose n'aya Yesu,",
+        "Niwe dutura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nitugira bike, Tukwihe Mwami.",
+        "Byos'uzabyakira, Utwikirize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Agwa, agwa, agwa, agwa,",
+        "Amatur'agwa, Yose n'aya Yesu,",
+        "Niwe dutura."
+      ]
+    }
+  ]
+}

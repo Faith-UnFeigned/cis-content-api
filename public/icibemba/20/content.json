@@ -1,0 +1,49 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Shibuka Mutima Wandi",
+  "title_english": "Awake My Soul",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Shibuka mutima wandi,",
+        "Wikokola nomba;",
+        "Lintu ukabomba kuno",
+        "Kafwikwa citebo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Shiwi lyakwa Lesa wenu",
+        "Lyamwita ku mulu;",
+        "Akamupela cilambu",
+        "Nge milimo yapwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Makumbi yabunte pe fye,",
+        "Bamumona kuno;",
+        "Laba ifintu panuma,",
+        "Endesha pa ntanshi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwe Katula Watemwikwa",
+        "Mwatutungulula;",
+        "Lintu twafwikwa ubwansho",
+        "Tukamilumbanya."
+      ]
+    }
+  ],
+  "revision": 1
+}

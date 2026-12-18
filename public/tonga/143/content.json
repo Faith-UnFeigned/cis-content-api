@@ -1,0 +1,27 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Mwami Kotu Andaanya",
+  "title_english": "Lord Dismiss",
+  "hymnal_references": "CS 438 AH 22 CH 33 SDAH 64",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami kotu andaanya swe, Kotupa kukomana,",
+        "Atu yandane mu myoyo, Atu zunde mu luse,",
+        "Tukomanye, tukomanye, Notuli mu musinzo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twakulumba twa kuyanda, Kaambo ka majwi ako,",
+        "Bubotu bwa lufutuko bube mu myoyo yesu,",
+        "Tusyomeke tusyomeke, Mu kasimpe tujanwe."
+      ]
+    }
+  ]
+}

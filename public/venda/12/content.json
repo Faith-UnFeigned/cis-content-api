@@ -1,0 +1,68 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Hu Na Tshisima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu na tshisima tshi bvaho, Ha Yesu Murena;",
+        "Vhatshinyi vhe vha tamba vho, Hone malofhani,",
+        "Vhothe vha do bviswa vhutshinyini havho,",
+        "Vhatshinyi vho tanzwiwaho, Hona malofhani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mutshinyi we a vhambwa, A takala u vhona;",
+        "Mune wa tshone tshisima, A mu tanzwa zwivhi,",
+        "Nangwe ndi na zwivhi, Ndi do di tanzwiwa,",
+        "Mune wa tshone tshisima, A mu tanzwa zwivhi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rine rothe ri livhuwa, Ngwana yo ri fela;",
+        "Shango lothe li nga tshidzwa, nga yone zwivhini,",
+        "Malofha a maanda, A u tanzwa vhutshinyi,",
+        "Shango lothe li nga tshidzwa, nga yone zwivhini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tshe nda vhona Iwe Yesu, wo felaho rine;",
+        "Lufuno lwau lu kha nne, U swika lufuni,",
+        "U swika U tshi da, U swika U tshi da,",
+        "Lufuno lwau lu kha nne, U swika lufuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yesu U nndugisele-vho, vhudzulo tadulu;",
+        "Nangwe zwi songo mpfanela, Iwe wo no mpfela,",
+        "Wo mpfulufhedzisa, Na vhutshilo vhuswa,",
+        "Nangwe zwi songo mpfanela, Iwe wo no mpfela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ndi na luimbo lwavhudi, Ndi renda u tshidzwa;",
+        "Nga maanda awe Murena, Ndo tanzwiwa zwivhi,",
+        "Ndi nga we a lovha, A vuwa vhafuni,",
+        "Nga maanda awe Murena, Ndo tanzwiwa zwivhi."
+      ]
+    }
+  ],
+  "revision": 1
+}

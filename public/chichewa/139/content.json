@@ -1,0 +1,48 @@
+{
+  "index": "139",
+  "number": 139,
+  "title": "Tsamwali Ndamkumanayo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsamwali ndamkumanayo, Anandikonda kale;",
+        "Kukonda kwandigwirako, M’kukondamo nditsale.",
+        "Ku mtima kundimangako, Kosamasuka konse,",
+        "Ambuye ndine wanuyo, Ku nthawi nthawi zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsamwali ndamkumanayo, Anandifera yekha;",
+        "Anandipatsa moyowo, Ndatenga ine ndekha;",
+        "Zimene ndili nazozi, Za Yesu, mwini zonse,",
+        "Ndi moyo wanga wonse ndi Wakenso nthawi zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsamwali ndamkumanayo, Ndapeza mphamvu zanga,",
+        "Pakundisunga inemo, Ndiyende m’njira mwanga;",
+        "Zolemera zoti mbe Zindilimbitsa monse,",
+        "Ndalema kuno komweko, Nkupuma nthawi zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tsamwali ndamkumanayo, Wokoma mtima wake,",
+        "Wotsogolera nzeruzo, Zisunga m’njira mwake;",
+        "Kwa Iye wondikondako, Sandichotsamo konse,",
+        "Pa moyo, imfa, nayeyo, Ndilipo nthawi zonse."
+      ]
+    }
+  ],
+  "revision": 1
+}

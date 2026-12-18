@@ -1,0 +1,65 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "Tatuzi Ciindi",
+  "title_english": "We Know Not The Hour",
+  "hymnal_references": "CS 878 AH 400 CH 540 SDAH 604",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tatuzyi ciindi ca kuboola kwa Mwami;",
+        "A zibonisyo zitu tondezya zyonse kuboola kwakwe;",
+        "Nce cisyomyo cibotu, Ta tu cizyi cindi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ula ku &#201;&#201;..Bola, atulibambe,",
+        "Ula ku &#201;&#201;..Bola, colwe, Aleluya,",
+        "Ula ku &#201;&#201;..Bola, Mumakumbi asalala;",
+        "Ta tu cizyi ciindi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kusalala kwa bayanda kufutuka;",
+        "Nkokali kasimpe mwi Bbuku lya Leza;",
+        "Lila tutondezya kusimpila konse;",
+        "Tatu cizyi ciindi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ula ku &#201;&#201;..Bola, atulibambe,",
+        "Ula ku &#201;&#201;..Bola, colwe, Aleluya,",
+        "Ula ku &#201;&#201;..Bola, Mumakumbi asalala;",
+        "Ta tu cizyi ciindi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tula kulinda akupaila &#212;nguwe;",
+        "Tula nyona limwi aka boole,",
+        "Tula kwiimba notu bona zibonisyo.",
+        "Tatu cizyi ciindi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ula ku &#201;&#201;..Bola, atulibambe,",
+        "Ula ku &#201;&#201;..Bola, colwe, Aleluya,",
+        "Ula ku &#201;&#201;..Bola, Mumakumbi asalala;",
+        "Ta tu cizyi ciindi."
+      ]
+    }
+  ]
+}

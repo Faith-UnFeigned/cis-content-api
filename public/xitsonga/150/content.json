@@ -1,0 +1,72 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Va Kwihi Vatshoveri Va Nsimu?",
+  "title_english": "O Where Are The Reapers?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Va Kwihi Vatshoveri Va Nsimu? Ku Hlengeleta Ntshovelo Nsin’wini;",
+        "Va Khoma Tihwevo Ta Ntiyiso, Va Kondza Va Heta Ku Tshovela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Va Kwihi Xana Vatshoveri?",
+        "Ku Pfuneta Ntirhweni Wa Ntshovelo; I Vamani Va Nga Ta Pfuna,",
+        "Wu Suka Nsin’wini Ya Vudyoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Humani Mi Famba Mi Ya Lava, Nhova Yi Funengetile Koron;",
+        "Va Rhambeni Mi Nga Siyi Munhu, Va Hlengeleteni Ku Ya Tilwen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Va Kwihi Xana Vatshoveri?",
+        "Ku Pfuneta Ntirhweni Wa Ntshovelo; I Vamani Va Nga Ta Pfuna,",
+        "Wu Suka Nsin’wini Ya Vudyoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Masimu Ya Vupfile Hinkwako, Misava Yi Yimele Ntshovelo;",
+        "Kambe Vatshoveri I Vatsongo, Koroni Yi Ta Dya Hi Ndzeyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Va Kwihi Xana Vatshoveri?",
+        "Ku Pfuneta Ntirhweni Wa Ntshovelo; I Vamani Va Nga Ta Pfuna,",
+        "Wu Suka Nsin’wini Ya Vudyoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tamelani Tihwevo Ta N’wina, Mi Tshovela Masimu Ya Hosi; Ku Kondza Loko Hosi Yi Fika,",
+        "Mi Ta Nghenisiwa Entsakweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Va Kwihi Xana Vatshoveri?",
+        "Ku Pfuneta Ntirhweni Wa Ntshovelo; I Vamani Va Nga Ta Pfuna,",
+        "Wu Suka Nsin’wini Ya Vudyoho."
+      ]
+    }
+  ]
+}

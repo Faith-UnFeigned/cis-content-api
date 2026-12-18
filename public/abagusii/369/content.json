@@ -1,0 +1,65 @@
+{
+  "index": "369",
+  "number": 369,
+  "title": "Nomwegene Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nomwegene Yeso and' onsi as' ore?;",
+        "Nar' enkoro yao kera rituko?",
+        "Nor' omworokigwa? motemo' orore;",
+        "Nak'Omoika, omonge kegima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bogim' obonge, 'bogim' bonge;",
+        "Erio babe n'obogim' obonge",
+        "'Bogim' obonge, 'bogim' obonge;",
+        "Erio nabe n'obogim' obonge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'S'obwanchani bwaye, orari'erieta,",
+        "Ri'Omotori'omuya, orwete igoro,",
+        "Bachenu sasima ase Ring'ana;",
+        "Rikorw' ogotorek' as' amanyinga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bogim' obonge, 'bogim' bonge;",
+        "Erio babe n'obogim' obonge",
+        "'Bogim' obonge, 'bogim' obonge;",
+        "Erio nabe n'obogim' obonge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inchwo mwegenete, 'gw'okorangeria;",
+        "Bionsi korw' as' Are, naye moe bo,",
+        "Yeso nagwanchere Korach'as'Are;",
+        "Naka'ogosesenigw'okonene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bogim' obonge, 'bogim' bonge;",
+        "Erio babe n'obogim' obonge",
+        "'Bogim' obonge, 'bogim' obonge;",
+        "Erio nabe n'obogim' obonge."
+      ]
+    }
+  ],
+  "revision": 2
+}

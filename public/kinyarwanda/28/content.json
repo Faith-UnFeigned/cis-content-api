@@ -1,0 +1,37 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "Shaka Gutungana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Shaka gutungana, Hagomye benshi;",
+        "Horana na Yesu, Mu rwiherero.",
+        "N'umwitegereza, Uzaba nka we;",
+        "Bose bazamenya, K'umeze nka we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Shaka gutungana, Akuyobore.",
+        "Ty'itond'imbere ye, N'ugir'ibyago,",
+        "Uk'umera kose, Jy'umwiyambaza.",
+        "Jy'uyoboka Yesu, Mwumvire rwose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Shaka gutungana, Tuz'umutima.",
+        "Tekerez'ibyiza, Wihutiraho.",
+        "Jya wumvir'Umwuka, Gwiz'urukundo;",
+        "Uzatunganira, Kuba mw'ijuru."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "index": "240",
+  "number": 240,
+  "title": "Ô Seigneur dans mon cœur",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "Ô Seigneur dans mon cœur je t'écoute,",
+        "Ta parole est une lampe sur ma route."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nous voulons chercher",
+        "Tout ce qui peut te plaire,",
+        "Mais pour le trouver,",
+        "Il nous faut ta lumière."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ô Seigneur dans mon cœur je t'écoute,",
+        "Ta parole est une lampe sur ma route."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tu nous dis d'aimer",
+        "Tous les autres, nos frères,",
+        "Mais pour les aider,",
+        "Il nous faut ta lumière."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ô Seigneur dans mon cœur je t'écoute,",
+        "Ta parole est une lampe sur ma route."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nous voulons chanter",
+        "Notre Dieu, notre Père,",
+        "Mais pour lui parler,",
+        "Il nous faut ta lumière."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ô Seigneur dans mon cœur je t'écoute,",
+        "Ta parole est une lampe sur ma route."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tu aimes écouter",
+        "Tous nos chants, nos prières,",
+        "Mais pour te louer,",
+        "Il nous faut ta lumière."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ô Seigneur dans mon cœur je t'écoute,",
+        "Ta parole est une lampe sur ma route."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Viens pour éclairer",
+        "Notre vie, notre terre,",
+        "Car en vérité,",
+        "Il nous faut ta lumière."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ô Seigneur dans mon cœur je t'écoute,",
+        "Ta parole est une lampe sur ma route."
+      ]
+    }
+  ],
+  "revision": 1
+}

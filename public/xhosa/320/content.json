@@ -1,0 +1,48 @@
+{
+  "index": "320",
+  "number": 320,
+  "title": "Sinesipho Esikhulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sinesipho esikhulu, esisiphiweyo thina;",
+        "Sisiphiwe ngu-Yehova, Esosipho esinaso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sinqabile esosipho Kwabo basizuzileyo;",
+        "Basithanda sona kanye, phezu kwento abanazo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Singamandla esosipho Kwabo basifumeneyo;",
+        "Sibubomi esosipho Kwabo abasemkeleyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Esosipho singu-Yesu, Esisiphiweyo thina;",
+        "Usisipho esikhulu Kwabo abakholiweyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Simbulela u-Yehova Ngesosipho esikhulu;",
+        "Simbulel’ u-Thixo yedwa Ngokusiph’ unyana wakhe."
+      ]
+    }
+  ],
+  "revision": 1
+}

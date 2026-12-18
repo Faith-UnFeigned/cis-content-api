@@ -1,0 +1,88 @@
+{
+  "index": "380",
+  "number": 380,
+  "title": "Laisserons-nous",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Laisserons-nous à notre table",
+        "Un peu d'espace à l'étranger ?",
+        "Trouvera-t-il, quand il viendra,",
+        "Un peu de pain et d'amitié ?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ne laissons pas mourir la terre,",
+        "Ne laissons pas mourir le feu,",
+        "Tendons nos mains vers la lumière,",
+        "Pour accueillir le don de Dieu.",
+        "Pour accueillir le don de Dieu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Laisserons-nous à nos paroles",
+        "Un peu de temps à l'étranger ?",
+        "Trouvera-t-il, quand il viendra,",
+        "Un cœur ouvert pour l'écouter ?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ne laissons pas mourir la terre,",
+        "Ne laissons pas mourir le feu,",
+        "Tendons nos mains vers la lumière,",
+        "Pour accueillir le don de Dieu.",
+        "Pour accueillir le don de Dieu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Laisserons-nous à nos fontaines",
+        "Un peu d’eau vive à l'étranger ?",
+        "Trouvera-t-il, quand il viendra,",
+        "Des hommes libres et assoifés ?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ne laissons pas mourir la terre,",
+        "Ne laissons pas mourir le feu,",
+        "Tendons nos mains vers la lumière,",
+        "Pour accueillir le don de Dieu.",
+        "Pour accueillir le don de Dieu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Laisserons-nous à nos églises",
+        "Un peu d'espace à l'étranger ?",
+        "Trouvera-t-il, quand il viendra,",
+        "Des cœurs de pauvres affamés ?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ne laissons pas mourir la terre,",
+        "Ne laissons pas mourir le feu,",
+        "Tendons nos mains vers la lumière,",
+        "Pour accueillir le don de Dieu.",
+        "Pour accueillir le don de Dieu."
+      ]
+    }
+  ],
+  "revision": 1
+}

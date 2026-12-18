@@ -1,0 +1,84 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "O Ng'ai Abagesi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ong'ai abagesi bakogesa,",
+        "Abant' abegeni korwa ense?",
+        "'Merem' ekorek' as' ekeene,",
+        "Onde tatimoka goika eere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng'ai abagesi bare bache,",
+        "Basang' obonen' enka y'erigesa",
+        "'Ng' oratokonye, kobareta,",
+        "Bant' abegeni korwa ense."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gend' as'ebinchera mobarigie,",
+        "Babe mbange k'abaya mbareo",
+        "Barigie nchera timotig'onde,",
+        "Basangererie kogenda 'goro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng'ai abagesi bare bache,",
+        "Basang' obonen' enka y'erigesa",
+        "'Ng' oratokonye, kobareta,",
+        "Bant' abegeni korwa ense."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rigesa riarabire And'onsi,",
+        "'Nse bono neganyete rigesa",
+        "Bagesi mbake, merem'emenge,",
+        "Abange mbasire rikonyorwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng'ai abagesi bare bache,",
+        "Basang' obonen' enka y'erigesa",
+        "'Ng' oratokonye, kobareta,",
+        "Bant' abegeni korwa ense."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bono nchwo n'emeyio mwanyabanto,",
+        "Mogese embusuro engiya",
+        "Kor' omoki' Omonene nachiche,",
+        "Twegokie ner as' enka yaye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng'ai abagesi bare bache,",
+        "Basang' obonen' enka y'erigesa",
+        "'Ng' oratokonye, kobareta,",
+        "Bant' abegeni korwa ense."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,48 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Jeso Boipelo Jwa Pelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso Boipelo Jwa Pelo:",
+        "Wena noka ya botshelo:",
+        "Boitumelong jwa lefatshe,",
+        "Re boela go Wena gape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wena Senkgwe Se Tshedileng",
+        "Rea eletsa go Go ja;",
+        "Re nwa go Wena Motswedi",
+        "O tlatse mewa ya rona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Go Eletsa Mo Moeeng,",
+        "Gotlhe kwa re latlhelwang teng;",
+        "Go boipelo fa O nyenya,",
+        "Sego fa re Go dumela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jeso O Nne Mo Go Rona;",
+        "O re direle kagiso.",
+        "Leleka fifi ja sebe,",
+        "O bonesetse lefatshe."
+      ]
+    }
+  ],
+  "revision": 1
+}

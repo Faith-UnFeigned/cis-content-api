@@ -1,0 +1,88 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Re Ea Sione",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tlong ba ratang Morena, Thabo ea rona e tsejoe;",
+        "Re bineng hantle hommoho, Re bineng hantle hammoho,",
+        "Re pote terone, Re pote terone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ea teng Sione, E ntle E ntle Sione;",
+        "(T&B)",
+        "Rona re ea Sione, E ntle, E ntle Sione;",
+        "Re ea holimo Sione, Motse motle oa Molimo",
+        "(T&B)",
+        "Re teng Leholimong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba hanang ho bina, Ba sa tsebeng Molimo;",
+        "\\'Me bana ba leholimo, \\'Me bana be leholimo,",
+        "Ba bue ka thabo, Ba bue ka thabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ea teng Sione, E ntle E ntle Sione;",
+        "(T&B)",
+        "Rona re ea Sione, E ntle, E ntle Sione;",
+        "Re ea holimo Sione, Motse motle oa Molimo",
+        "(T&B)",
+        "Re teng Leholimong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thaba ea Sione, E hlahisang botle;",
+        "Re eso fihle holimo, Re eso fihle holimo",
+        "Litseleng tsa gauda, Litseleng tsa gauda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ea teng Sione, E ntle E ntle Sione;",
+        "(T&B)",
+        "Rona re ea Sione, E ntle, E ntle Sione;",
+        "Re ea holimo Sione, Motse motle oa Molimo",
+        "(T&B)",
+        "Re teng Leholimong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A re keng re bine, Meokho e ome;",
+        "Re tsamaea Emmanuele, Re tsamaea Emmanuele,",
+        "Fats’eng a Holimo, Fats’eng a Holimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ea teng Sione, E ntle E ntle Sione;",
+        "(T&B)",
+        "Rona re ea Sione, E ntle, E ntle Sione;",
+        "Re ea holimo Sione, Motse motle oa Molimo",
+        "(T&B)",
+        "Re teng Leholimong."
+      ]
+    }
+  ],
+  "revision": 1
+}

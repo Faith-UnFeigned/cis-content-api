@@ -1,0 +1,48 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Wee Ririkanaga Thabatu (NZK 84)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wee ririkana, thabatũ ya Ngai",
+        "Nĩguo mũthenya mwega, Gũkĩra ĩrĩa ĩngĩ",
+        "ũrehage gĩkeno, O na ũhurũko,",
+        "ũkengi waguo wothe, Nĩ ũnene wa Ngai."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "t2.",
+        "ũtue nĩ Mũtheru, ũmũhoe, Rĩu,",
+        "ũrĩa werire arutwo, Niĩ nĩ niĩ njĩra,",
+        "Na tũngĩrũmĩrĩra, Mũhonokia gũkũ,",
+        "Nĩtũkaheo muoyo, Wa tene na tene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mũthenya mũtheru, Tũũhũthĩre wothe",
+        "Tũkĩinagĩra Jesũ, Mũrata wa andũ othe,",
+        "Mũhonokia mwega ma, Wĩ mwega makĩria,",
+        "ũtũũrage ngoro-inĩ, Ciitũ hingo ciothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "t2.",
+        "ũtue nĩ Mũtheru, ũmũhoe, Rĩu,",
+        "ũrĩa werire arutwo, Niĩ nĩ niĩ njĩra,",
+        "Na tũngĩrũmĩrĩra, Mũhonokia gũkũ,",
+        "Nĩtũkaheo muoyo, Wa tene na tene."
+      ]
+    }
+  ],
+  "revision": 1
+}

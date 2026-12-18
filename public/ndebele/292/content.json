@@ -1,0 +1,65 @@
+{
+  "index": "292",
+  "number": 292,
+  "title": "Izandlana Ezimbili",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "UJesu-ke ngi zoMsebenzela",
+        "Ngolimi-ke ngizoMbonga;",
+        "Indletshana zam’ zizokuzwa,",
+        "Ngizohlabelela ngezwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, siyeza-ke,",
+        "Nxa sise ngabantwana nje",
+        "Nkosi, siyeza-ke",
+        "Sifunde ngaWe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngizohamba endleleni yAkhe,",
+        "Eya ezulwini lAkhe;",
+        "Amehlwana azakufunda,",
+        "Zika Jesu izindaba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, siyeza-ke,",
+        "Nxa sise ngabantwana nje",
+        "Nkosi, siyeza-ke",
+        "Sifunde ngaWe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngizopha uJesu inhliziyo",
+        "Awusindis’ umphefumlo;",
+        "Inhlalwana yam’ ngi Mphe yona,",
+        "Okwami ngokwAkhe kona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, siyeza-ke,",
+        "Nxa sise ngabantwana nje",
+        "Nkosi, siyeza-ke",
+        "Sifunde ngaWe"
+      ]
+    }
+  ],
+  "revision": 1
+}

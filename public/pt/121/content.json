@@ -1,0 +1,50 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Divino Pastor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Divino Pastor, Jesus, meu Senhor,",
+        "Salvaste-me da perdição.",
+        "O mundo deixei, Tua paz eu busquei,",
+        "De Ti recebi perdão.",
+        "Tua luz brilha em meu caminho aqui;",
+        "Eu quero viver sempre perto de Ti",
+        "Teus braços de amor me abres, Senhor,",
+        "De Ti tenho proteção."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Divino Pastor, Jesus, meu Senhor,",
+        "Sofreste amargura por mim;",
+        "Morreste na cruz, ó meu bom Jesus,",
+        "Mostrando-me amor, assim.",
+        "Agora, contrito e sem mais temor,",
+        "Procuro o aprisco do meu Salvador.",
+        "Não mais quero errar, não mais vaguear;",
+        "Contigo estarei, Senhor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Divino Pastor, Jesus, meu Senhor,",
+        "Tua voz amorável ouvi;",
+        "E todo o meu ser, também meu viver,",
+        "Agora eu consagro a Ti.",
+        "Enleva-me Teu insondável amor!",
+        "Quiseste salvar-me, a mim, pecador!",
+        "Mui grato serei, a Ti servirei,",
+        "Meu Deus e meu Redentor."
+      ]
+    }
+  ],
+  "revision": 1
+}

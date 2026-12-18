@@ -1,0 +1,49 @@
+{
+  "index": "097",
+  "number": 97,
+  "title": "Tamva Mau Omwewo",
+  "title_english": "We Have Heard",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tamva mau omwewo, Atitu Yesuyo;",
+        "Mpulumutsi ndiyedi, Yesuyo, Yesuyo;",
+        "Pita m’midzi monsemo, Dziko lonse limvetu,",
+        "Pita iwe konseko, Mveratu Mbuyeyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lalikani nanunso, Yesuyo, Yesuyo;",
+        "Kwa ochima onsewo, Amve za mbuyeyo.",
+        "Lalikani m’zisimo, Ndi m’mapiri monsemo;",
+        "Kuti onse amvetu, Yesuyo, Yesuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yimbadi za Iyeyo, Amvetu anthuwo;",
+        "Kuti Yesu wafadi, Kalelo, kalelo.",
+        "Atikonda ifetu, Natifera indedi.",
+        "Kuchotsera tchimoli, Yesuyo, Yesuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bukitsani maunso, Konseko, konseko.",
+        "Aitana anthuwo, Ponsepo, ponsepo.",
+        "Kodi wina samvatu? Pitako, pitako ’we,",
+        "Angofuna onsewo, Yesuyo, Yesuyo"
+      ]
+    }
+  ],
+  "revision": 1
+}

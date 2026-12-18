@@ -1,0 +1,60 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Ema Bjalo Ka Mogale",
+  "title_english": "Stand Like The Brave",
+  "hymnal_references": "AH 367 CH 576",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M'phološi o re wena Mokreste tsoga",
+        "Ka seširo le tshosa ka eatleng",
+        "Gahlanetša molahletši o se boife",
+        "Tsemelela o lebelele sera mahlong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ema, Ema ka bogale",
+        "Ema o lebelele sera"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ge go le kotse tiisa o se",
+        "Retologe ga go phemelo mokokotlong",
+        "Ge o tlo fenya dira tša gago",
+        "Ema mogale o itlamile letheka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ema, Ema ka bogale",
+        "Ema o lebelele sera"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tšwela pela Morena wa gago o gona",
+        "O go nea mogau le sebete",
+        "Lerato la Morena le bja ka motswedi",
+        "Ka gona ema o lebane le sera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ema, Ema ka bogale",
+        "Ema o lebelele sera"
+      ]
+    }
+  ]
+}

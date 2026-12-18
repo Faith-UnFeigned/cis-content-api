@@ -1,0 +1,63 @@
+{
+  "index": "147",
+  "number": 147,
+  "title": "Vous, créatures du Seigneur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vous, créatures du Seigneur, Alléluia !",
+        "Chantez ensemble à son honneur : Alléluia !",
+        "Louez le nom de l’Éternel, Alléluia !",
+        "Régnant sur terre comme au ciel ! Alléluia !",
+        "Alléluia ! Alléluia ! Alléluia !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Louez le Seigneur dans les cieux, Alléluia !",
+        "Louez-le dans les plus hauts lieux, Alléluia !",
+        "Soleil et lune, feux ardents, Alléluia !",
+        "Et vous, les anges rayonnants ! Alléluia !",
+        "Alléluia ! Alléluia ! Alléluia !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Acclamez-le, vergers et bois, Alléluia !",
+        "Monts et coteaux, tous à la fois, Alléluia !",
+        "Et vous les animaux divers, Alléluia !",
+        "Louez le Dieu de l’univers ! Alléluia !",
+        "Alléluia ! Alléluia ! Alléluia !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Célébrez-le, petits et grands, Alléluia !",
+        "Vous, les enfants et les parents, Alléluia !",
+        "Vous, tous les peuples, d’une voix, Alléluia !",
+        "Bénissez Dieu, le Roi des rois ! Alléluia !",
+        "Alléluia ! Alléluia ! Alléluia !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Dieu trois fois saint, nous te louons, Alléluia !",
+        "Nous te chantons, nous t’adorons, Alléluia !",
+        "Louange au Père, gloire au Fils. Alléluia !",
+        "Et béni soit le Saint-Esprit ! Alléluia !",
+        "Alléluia ! Alléluia ! Alléluia !"
+      ]
+    }
+  ],
+  "revision": 1
+}

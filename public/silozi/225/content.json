@@ -1,0 +1,75 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Mupulusi Wa Ka Pili",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha ni feza musebezi ni ku ya mwa buse,",
+        "Ili muta ni apala ku sa shwa;",
+        "Ni ta mu ziba Mupulusi waka mw abuse, U ta ni lumelisa ka lumenyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta Mu ziba Mulena, mi nit a y'o Mu yema kwa tuko;",
+        "Ni ta Mu ziba Mulena, ka man'iba a mwa mazoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mawe! Ha ki tabo ha nit a Mu bona pata,",
+        "Ni kanya ya meto a Hae a benya;",
+        "Ni ta Mu lumbeka ka muhau ni sishemo,",
+        "Ku ni lukiseza ndu kwa halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta Mu ziba Mulena, mi nit a y'o Mu yema kwa tuko;",
+        "Ni ta Mu ziba Mulena, ka man'iba a mwa mazoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mawe! Ha ni nze ni hupulanga ba ba shwile,",
+        "Inge ki taezano ya fa nuka;",
+        "Mwa mabala a Edeni lu ta yo kopana,",
+        "Kabe ni bona Jesu wa ka pili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta Mu ziba Mulena, mi nit a y'o Mu yema kwa tuko;",
+        "Ni ta Mu ziba Mulena, ka man'iba a mwa mazoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwa minyako ya Munzi ni apezi ze sweu,",
+        "U ta ni isa ko ku sa liliwi;",
+        "Mwa pina ya kamita nit a kena ka tabo;",
+        "Kabe ni bona Jesu wa ka pili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta Mu ziba Mulena, mi nit a y'o Mu yema kwa tuko;",
+        "Ni ta Mu ziba Mulena, ka man'iba a mwa mazoho."
+      ]
+    }
+  ],
+  "revision": 1
+}

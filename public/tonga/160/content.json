@@ -1,0 +1,69 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Kubambila Jesu",
+  "title_english": "Kept For Jesus",
+  "hymnal_references": "CS 598",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, &#210;Kubambilwa Jesu, Mu nguzu zya Leza;",
+        "Kutabisigwa &#212;nyika, Kweenda mbuli Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Kubambilwa Jesu Ime ndili &#210;buyo,&#211;",
+        "Takwe ncejisi, Ndilibuyo tola Moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O, &#210;Kubambilwa Jesu! Ku mu sebenzela;",
+        "I kuyanda kwa Mwami, Sebenzela Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Kubambilwa Jesu Ime ndili &#210;buyo,&#211;",
+        "Takwe ncejisi, Ndilibuyo tola Moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O, &#210;Kubambilwa Jesu, I kuzwa ku nyika;",
+        "I kuli tola ansi, Bubotu bwa moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Kubambilwa Jesu Ime ndili &#210;buyo,&#211;",
+        "Takwe ncejisi, Ndilibuyo tola Moyo wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O, &#210;Kubambilwa Jesu, Kuba wakwe Mwini;",
+        "Iku bawakwe lyoonse, Kuba wakw&#213; alike!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Kubambilwa Jesu Ime ndili &#210;buyo,&#211;",
+        "Takwe ncejisi, Ndilibuyo tola Moyo wangu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Rwiyo Rwangu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu M’nunuri wangu",
+        "Muri rwiyo rwangu",
+        "M’ponesi munyaradzi",
+        "Mumatambudziko"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu m’mununuri wangu, muri rwiyo rwangu",
+        "Handina imwe hama inopinda imwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muri chishangu changu",
+        "Muupenyu hwese",
+        "Kana ndava mudima",
+        "Apo ndinochema"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu m’mununuri wangu, muri rwiyo rwangu",
+        "Handina imwe hama inopinda imwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tenzi ndomusimbira",
+        "Shamwari yeidi",
+        "Ndinomuda kupinda",
+        "Vanhu vese pasi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu m’mununuri wangu, muri rwiyo rwangu",
+        "Handina imwe hama inopinda imwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muri rufaro rwangu",
+        "Mupasi redima",
+        "Ndofara nemwi kwazvo",
+        "Mudangaro renyu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu m’mununuri wangu, muri rwiyo rwangu",
+        "Handina imwe hama inopinda imwi"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Umetuahidi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umetuahidi, kwamba wawili, watatu kwa jina lako",
+        "wakija, Utawabariki, kwa hivi leo twapiga magoti",
+        "nyumbani pako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu uje kwetu, utubariki;",
+        "Yesu uje kwetu, uwe karibu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umekuwa nasi, siku nyingine, tunakuhitaji mpaka mwisho,",
+        "Uje Mkombozi, tupe neema, tusikie Yesu, utubariki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu uje kwetu, utubariki;",
+        "Yesu uje kwetu, uwe karibu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uje utawale sauti zetu, nyimbo nazo sala, uziagize.",
+        "Imani izidi, ikamilike, pendo liwe safi na njia nuru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu uje kwetu, utubariki;",
+        "Yesu uje kwetu, uwe karibu."
+      ]
+    }
+  ],
+  "revision": 1
+}

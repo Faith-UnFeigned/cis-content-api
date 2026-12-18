@@ -1,0 +1,84 @@
+{
+  "index": "301",
+  "number": 301,
+  "title": "Yes'Onyanchire Bori",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yes'onyanchire bori,",
+        "Biblia yantebia;",
+        "'Bana bonsi nabaye;",
+        "'Re nare n'echinguru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes'onyanchire,",
+        "Yes'onyanchire;",
+        "Yes'onyanchire,",
+        "Biblia yantebia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yes'okwet'onyanchire,",
+        "Nansibi'ebibe biane;",
+        "'Nyigorer'ebisieri,",
+        "'Rio nainche nsoe igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes'onyanchire,",
+        "Yes'onyanchire;",
+        "Yes'onyanchire,",
+        "Biblia yantebia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yes'onyanchire mono,",
+        "Nony'ekero ndwarete;",
+        "'Re nandende botambe,",
+        "Nony'ekero nkorara."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes'onyanchire,",
+        "Yes'onyanchire;",
+        "Yes'onyanchire,",
+        "Biblia yantebia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nabe nainche botambe,",
+        "'Se chinchera ngoeta;",
+        "Nainche kondamwanche bo,",
+        "Nang'ir'enka ya igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yes'onyanchire,",
+        "Yes'onyanchire;",
+        "Yes'onyanchire,",
+        "Biblia yantebia."
+      ]
+    }
+  ],
+  "revision": 2
+}

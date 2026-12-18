@@ -1,0 +1,84 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Mophološi O Na Le Nna",
+  "title_english": "I Must Have The Saviour With Me",
+  "hymnal_references": "AH 124 CS 541",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke tlo dula le 'Mphološi",
+        "Ga ke sepele a se gona",
+        "Ke mokwa ge a le go nna",
+        "O ntshwara ka seatla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjale nka se boife",
+        "O nkiša moo a ratago",
+        "Ke tlo yak e sa belaele",
+        "Ke hlwa ke mo latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke tlo dula le 'Mphološi",
+        "Tumelong yeo e fokolago",
+        "O tlo nkhomotša ka mantšu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjale nka se boife",
+        "O nkiša moo a ratago",
+        "Ke tlo yak e sa belaele",
+        "Ke hlwa ke mo latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tlo dula le mphološi",
+        "Leetong la bophelo",
+        "Di fefong le letšatšing",
+        "Le gareng ga dintwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjale nka se boife",
+        "O nkiša moo a ratago",
+        "Ke tlo yak e sa belaele",
+        "Ke hlwa ke mo latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke tlo dula le 'Mphološi",
+        "Ihlo la 'Gwe le mpone",
+        "Ke be ke file Jordane",
+        "Ke tabogele mošola"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bjale nka se boife",
+        "O nkiša moo a ratago",
+        "Ke tlo yak e sa belaele",
+        "Ke hlwa ke mo latela"
+      ]
+    }
+  ]
+}

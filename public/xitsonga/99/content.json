@@ -1,0 +1,40 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Ndzi Languta Xihambanwen",
+  "title_english": "When I Survey The Wonderous",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Languta Xihambanwen, Laha Ku Feleke Hosi,",
+        "Rifuwo Ranga I Swa Hava, A Ri Ndzi Pfuni Hi Nchumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vonan Nhloko Na Mavoko, Nhlomulo Na Ro Rirhandzu,",
+        "Xihlamariso Xa Hosi, Yi Teke Ndhawu Ya Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Ndzi Fanele Hi Rifu, Kambe U Ndzi Kutsurile,",
+        "A Ndzi Na Ku Tikurisa, U Ndzi Fele Xihambanwen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hambi Ndzi Nga Fuwa Ndzhaka, Ya Yo Misava Hinkwayo,",
+        "Rirhandzu Leri Ronghasi, Funengeta Vutomi Byanga."
+      ]
+    }
+  ]
+}

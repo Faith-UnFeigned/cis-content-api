@@ -1,0 +1,65 @@
+{
+  "index": "289",
+  "number": 289,
+  "title": "Nagokire Ng'a Tat'ore Igoro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nagokire ng'a Tat'ore Igoro,",
+        "'Teb'obwanchani bway'as'ebuku;",
+        "'Makumi'amange narorire ime,",
+        "Kobu'onsi Yeso nanyanchete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nagokire Yes'Anyanchete,",
+        "Nanyanchete, nanyanchete;",
+        "Nagokire Yes'Anyanchete,",
+        "Nanyanchete mono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nonya nkomweb'erio natayaya,",
+        "'Nyanchete rioka nonya ngosira;",
+        "Nimotamer'er'oyonyanchete,",
+        "Gankoinyora bun'er'ankwerete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nagokire Yes'Anyanchete,",
+        "Nanyanchete, nanyanchete;",
+        "Nagokire Yes'Anyanchete,",
+        "Nanyanchete mono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Onye kore gotera ndatere,",
+        "'Kero namororir'Omotoria;",
+        "Nakw'oko goika kare na kare,",
+        "\"N'ogokumia ki Yes'Anyanchete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nagokire Yes'Anyanchete,",
+        "Nanyanchete, nanyanchete;",
+        "Nagokire Yes'Anyanchete,",
+        "Nanyanchete mono."
+      ]
+    }
+  ],
+  "revision": 2
+}

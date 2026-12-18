@@ -1,0 +1,60 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Wena All Na Maka",
+  "title_english": "Able To Deliver",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "We-na li na maka E-nga pususha,",
+        "Uku-pokolo-lo Yo wasumina:",
+        "Kufuma mumulilo kubonaushi;",
+        "Yesu apususha uwasumina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kut‘ akupusu-sha ku-poko-lola,",
+        "we we munyi-na nga wasu-mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Busho'li namaka! nga Mpokolola?",
+        "Bushe ku-lya maka yampokolola?",
+        "Njebekeshe cine ngalipa iwe;",
+        "Nga a mpokolola kuli Satana?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kut‘ akupusu-sha ku-poko-lola,",
+        "we we munyi-na nga wasu-mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E-na Ii na maka witutuma fye!",
+        "We bombela Yesu-le kupususha;",
+        "Wi tina Satana, mwikate Yesu,",
+        "Iwe witwishika mu-cetekele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kut‘ akupusu-sha ku-poko-lola,",
+        "we we munyi-na nga wasu-mina."
+      ]
+    }
+  ],
+  "revision": 1
+}

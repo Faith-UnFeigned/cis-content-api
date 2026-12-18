@@ -1,0 +1,76 @@
+{
+  "index": "146",
+  "number": 146,
+  "title": "Lilato Mwa Ndu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ki bunde ha ku na ni lilato mwa ndu;",
+        "Ki tabo ha ku na ni lilato mwa ndu;",
+        "Kozo ni tabo li ten' maneku kaufela;",
+        "Nako ya fela, 'lato ha li li mwa ndu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato la mwandu,",
+        "Nako ya fela, 'lato ha li li mwa ndu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ki tabo mwa ndu 'lato ha li li mwa ten';",
+        "Ha ku na muna, 'lato ha li li mwa ndu;",
+        "Linduba ki ze n'ata, lifasi lib a bunde,",
+        "Bupilo bunde, 'lato ha li li mwa ndu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato la mwandu,",
+        "Nako ya fela, 'lato ha li li mwa ndu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu Wa menya 'lato ha li li mwa ndu;",
+        "Batu ba musa, 'lato ha li li mwa ndu;",
+        "Nukana ya opela, lihalimu la benya,",
+        "Ndate Wa taba, 'lato ha li li mwa ndu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato la mwandu,",
+        "Nako ya fela, 'lato ha li li mwa ndu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu ni eze wa Hao ku be lilato;",
+        "Ni tomohele pilu ku be lilato;",
+        "Aku ni sileleze, ni zwise mwa miliko",
+        "A ku ni fe mbuyoti ku be lilato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato la mwandu,",
+        "Nako ya fela, 'lato ha li li mwa ndu."
+      ]
+    }
+  ],
+  "revision": 1
+}

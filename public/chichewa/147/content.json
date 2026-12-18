@@ -1,0 +1,66 @@
+{
+  "index": "147",
+  "number": 147,
+  "title": "Tate Mundisendeze Mfupi",
+  "title_english": "Draw Me Closer To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tate mundisendeze mfupi,",
+        "Ndifuna Inuyo;",
+        "Mundiyangate mmanja mwanu,",
+        "Ndipume mwanumo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zingwe za chikondicho,",
+        "Mfupi, zikokere ’ne;",
+        "Mfupi, mfupi,",
+        "Ndinu m’mwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu Mundisendeze mfupi,",
+        "Ndisasiye inu;",
+        "Dzanja lanu linditsogoze,",
+        "Ndisasochereyi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zingwe za chikondicho,",
+        "Mfupi, zikokere ’ne;",
+        "Mfupi, mfupi,",
+        "Ndinu m’mwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mzimu mundisendeze mfupi,",
+        "Ndifane ndinuyo;",
+        "Mtima mwangamo munditsuke,",
+        "Ndiyere ine mbu!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zingwe za chikondicho,",
+        "Mfupi, zikokere ’ne;",
+        "Mfupi, mfupi,",
+        "Ndinu m’mwambamo."
+      ]
+    }
+  ],
+  "revision": 1
+}

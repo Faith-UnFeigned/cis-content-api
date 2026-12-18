@@ -1,0 +1,65 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Yesu U A da Hafhu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kha ri lidze-ha phalaphala-vho, Yesu u a da hafhu",
+        "Khwatha mudali vhidzelelani, Yesu u a da hafhu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da hafhu! U a da hafhu! Yesu u a da hafhu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Huwelelani na dzithavhani, Yesu u a da hafhu;",
+        "Ngwana yo no vha tsini vhukuma, Yesu u a da hafhu. 3. Lwanzhe lu ambe nga magabelo, Yesu u a da hafhu;",
+        "Lu thudze khunzikhunzini lu ri, Yesu u a da hafhu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da hafhu! U a da hafhu! Yesu u a da hafhu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U fhihamelwa ha shango hu ri, Yesu u a da hafhu;",
+        "Muya na madumbu zwa bvumela, Yesu u a da hafhu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da hafhu! U a da hafhu! Yesu u a da hafhu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U sinyuwa ha dzitshakha hu ri, Yesu u a da hafhu;",
+        "Ndivho yo no dala lwa u dala, Yesu u a da hafhu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da hafhu! U a da hafhu! Yesu u a da hafhu."
+      ]
+    }
+  ],
+  "revision": 1
+}

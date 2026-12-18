@@ -1,0 +1,66 @@
+{
+  "index": "432",
+  "number": 432,
+  "title": "Como el ciervo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Como el ciervo clama por las aguas,",
+        "mi alma anhela a Dios.",
+        "Solo tú satisfaces mi ansiedad",
+        "llenándome de paz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Solo tú eres mi sostén,",
+        "¿a quién iré sino solo a ti?",
+        "Yo te rindo mi vida entera",
+        "para siempre a ti, Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cristo, tú eres mi amigo y mi",
+        "hermano,",
+        "aunque eres Rey también.",
+        "Yo te amo por sobre todo",
+        "y te alabo, mi Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Solo tú eres mi sostén,",
+        "¿a quién iré sino solo a ti?",
+        "Yo te rindo mi vida entera",
+        "para siempre a ti, Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Más que al oro te anhelo a ti,",
+        "pues solo tú me podrás saciar.",
+        "Solo tú eres mi alegría,",
+        "la razón de mi existir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Solo tú eres mi sostén,",
+        "¿a quién iré sino solo a ti?",
+        "Yo te rindo mi vida entera",
+        "para siempre a ti, Señor."
+      ]
+    }
+  ],
+  "revision": 1
+}

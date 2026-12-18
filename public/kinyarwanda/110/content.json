@@ -1,0 +1,65 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Wumv'Amagambo Y'Umukiza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wumv'amagambo y'Umukiza;",
+        "Niy'aguhesh'ubugingo.",
+        "Wa munyabyaha we,",
+        "menya ko hahirw'abakomez'amategeko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hahirw'abayakomeza yose,",
+        "Nibo bahirwa, barahirwa;",
+        "Hahirw'abayakomeza yose,",
+        "Barahirwa, barahirwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuyumva gusa nta kamaro,",
+        "N'ukutugwabiza rwose;",
+        "Kuyumva dutinya,",
+        "ntibyadukiza,",
+        "Hahirw'abayumvira yose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hahirw'abayakomeza yose,",
+        "Nibo bahirwa, barahirwa;",
+        "Hahirw'abayakomeza yose,",
+        "Barahirwa, barahirwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bazinjiran'umunezero",
+        "mu mudugudu w'Imana,",
+        "Ahatab'ishavu n'umubabaro,",
+        "Beger'igiti cy'ubugingo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hahirw'abayakomeza yose,",
+        "Nibo bahirwa, barahirwa;",
+        "Hahirw'abayakomeza yose,",
+        "Barahirwa, barahirwa."
+      ]
+    }
+  ]
+}

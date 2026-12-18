@@ -1,0 +1,53 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Ku Qalile Ukwahlulela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku qalile uKwahlulwa phezulu, Ko phenyisiswa kunzulu;",
+        "Kuhlolwe okubi nokuhle, iNkosi izokwahlula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokuma si thini na? Si zokuma si thini na?",
+        "Si zokuma si swele Yena, Ozakusimela thina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umsebenzi woqala kwabafayo, Ku landel’ abaphilayo",
+        "Ku zolahlwa abanecala. NoMenzi abamdela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokuma si thini na? Si zokuma si thini na?",
+        "Si zokuma si swele Yena, Ozakusimela thina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O, si zothini sekuhlolisiswa!  Konke okuyinkohliso",
+        "Sekuvela, se ku si lahla, Si ngebe si sadlula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si zokuma si thini na? Si zokuma si thini na?",
+        "Si zokuma si swele Yena, Ozakusimela thina."
+      ]
+    }
+  ],
+  "revision": 1
+}

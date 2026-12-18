@@ -1,0 +1,65 @@
+{
+  "index": "301",
+  "number": 301,
+  "title": "Hu Si Kale Murena U do Vhuya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu si kale Murena U do vhuya,",
+        "U da u dzhia vhothe vha mu funaho,",
+        "Vho faraho milayo ya Mudzimu,",
+        "Vha re na vhutanzi ha Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vhulunga milayo, ni songo hangwa na Savhatha,",
+        "(Na vhutanzi)",
+        "Ni fulufhedzee, Yesu u tsini na u vhuya, Rembuluwani.",
+        "(Kha Mudzimu)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A tshi do vhuya zwi do nga ndi lupenyo,",
+        "A ruma vharunwa na phalaphala,",
+        "Hu do pfala mukosi wa u khura,",
+        "Vho faraho milayo vha re na vhutanzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vhulunga milayo, ni songo hangwa na Savhatha,",
+        "(Na vhutanzi)",
+        "Ni fulufhedzee, Yesu u tsini na u vhuya, Rembuluwani.",
+        "(Kha Mudzimu)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vhafu vho khethwaho vha tshi do vusiwa,",
+        "Vha tshilaho vha do shandukiswa,",
+        "Ndi hone vha tshi do mu tanganedza,",
+        "A tuwa navho a vha isa ha Mudzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vhulunga milayo, ni songo hangwa na Savhatha,",
+        "(Na vhutanzi)",
+        "Ni fulufhedzee, Yesu u tsini na u vhuya, Rembuluwani.",
+        "(Kha Mudzimu)"
+      ]
+    }
+  ],
+  "revision": 1
+}

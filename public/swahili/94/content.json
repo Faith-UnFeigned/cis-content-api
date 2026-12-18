@@ -1,0 +1,53 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Po pote Mashamba Yajaa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Po pote mashamba yajaa, tele nafaka pevu,",
+        "Po pote yang’aa meupe, bondeni na nyandani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwenye mavuno twasihi, upeleke wavuni,",
+        "Wayakusanye mazao, hata kazi yaishe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wapeleke uchaoni, waende na jotoni,",
+        "Hata jua lishukapo, wakusanye ko kote."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwenye mavuno twasihi, upeleke wavuni,",
+        "Wayakusanye mazao, hata kazi yaishe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Enyi wakazi wa bwana, yaleteni mazao,",
+        "Na jioni ingieni, kwake na furaha kuu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwenye mavuno twasihi, upeleke wavuni,",
+        "Wayakusanye mazao, hata kazi yaishe."
+      ]
+    }
+  ],
+  "revision": 1
+}

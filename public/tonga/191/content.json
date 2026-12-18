@@ -1,0 +1,53 @@
+{
+  "index": "191",
+  "number": 191,
+  "title": "Cisininzyo Cibotu",
+  "title_english": "Blessed Assurance",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ngu wangu nda syomenzya, Ndakomana mu bulemu bwakwe,",
+        "Nda futusyingwa ndakaulwa, Amanza akwe abulowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Makani angu lwimbo lwangu, Kulumbaizya Mufutuli;",
+        "Makani angu lwimbo, lwangu, Kulumbaizya Mufutuli;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkulipa kwangu nda komana, Lino ndila bola kukomana;",
+        "Bala seluka ibangele, Baleta luse aluyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Makani angu lwimbo lwangu, Kulumbaizya Mufutuli;",
+        "Makani angu lwimbo, lwangu, Kulumbaizya Mufutuli;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkulipa kwangu ndilyokezye, Mu Mufutuli ndila komana;",
+        "Ndila lindila a ku boola, Uzwide luse a luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Makani angu lwimbo lwangu, Kulumbaizya Mufutuli;",
+        "Makani angu lwimbo, lwangu, Kulumbaizya Mufutuli;"
+      ]
+    }
+  ]
+}

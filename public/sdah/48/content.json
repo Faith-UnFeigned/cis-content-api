@@ -1,0 +1,38 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Softly Now the Light of Day",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Softly now the light of day",
+        "Fades upon our sight away:",
+        "Free from care, from labor free,",
+        "Lord, we would commune with Thee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thou, whose all-pervading eye",
+        "Nought escapes, without, within",
+        "Pardon each infirmity,",
+        "Open fault, and secret sin."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Soon from us the light of day",
+        "Shall forever pass away;",
+        "Then, from sin and sorrow free,",
+        "Take us, Lord, to dwell with Thee."
+      ]
+    }
+  ],
+  "revision": 1
+}

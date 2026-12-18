@@ -1,0 +1,38 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "Jesu U Yemi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bona Jesu U yemi fa pil'a munyako,",
+        "U yemi, U litezi, kuli U to kena;",
+        "Maswabi ki a luna ba ba li lu ba Hae,",
+        "Ki maswabi ku luna, ha lu Mu yemisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mulena Wa kokota, bo U holofezi,",
+        "Ni kuwani ya miutwa, ni mioko kwa pata,",
+        "'Lato le li komosa, ki la tibelo,",
+        "Sibi se si akufa ku kwala munyako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu U sa lukupa ka buikokobezo,",
+        "Ni mi shwezi banake, Mu ni nyandisezan'?",
+        "Mulena lu swabile, lwa kwalula cwale,",
+        "Mupulusi U kene, si lu siyi hape."
+      ]
+    }
+  ],
+  "revision": 1
+}

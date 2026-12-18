@@ -1,0 +1,76 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Khotso E Monate",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ho kena pelong ea ka. (ea ka)",
+        "Thabo le boikhutso (thabo),",
+        "Ke e bina hape-hape khotso ea Molimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotso neo e tsoang holimo,",
+        "Khotso e makatsang,",
+        "Khotso ea Molimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka Jesu khotso e teng (e teng)",
+        "Molato oa ka o lefiloe, (lefiloe)",
+        "Ha ho motheo o sele, oa neo ea lerato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotso neo e tsoang holimo,",
+        "Khotso e makatsang,",
+        "Khotso ea Molimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ke tlotlisitse Jesu (Jesu)",
+        "Ke bona khotso pelong (pelong).",
+        "Ho Eena ke thola leruo, neo ea lerato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotso neo e tsoang holimo,",
+        "Khotso e makatsang,",
+        "Khotso ea Molimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ho Jesu ke lutse khotsong(khotsong),",
+        "Ke lutse haufi le Eena (Eena),",
+        "Ke bona khotso feela lerato la Molimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotso neo e tsoang holimo,",
+        "Khotso e makatsang,",
+        "Khotso ea Molimo"
+      ]
+    }
+  ],
+  "revision": 1
+}

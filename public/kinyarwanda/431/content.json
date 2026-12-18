@@ -1,0 +1,47 @@
+{
+  "index": "431",
+  "number": 431,
+  "title": "Twese Hamwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twese hamwe muze dushyire hamwe;",
+        "Dusang'Umwam'Imana yacu.",
+        "Iyo Mana irakomeye,",
+        "Muze tuyih'icyubahiro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iyo tur'imbere y'Imana yacu,",
+        "Nta bugoryi buturangwaho.",
+        "Twibera mu buturo bwera,",
+        "Kubwo kwizera turakirwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Turi hamwe twambaz'Imana yacu,",
+        "Tukabon'ubwiza bwa Jambo.",
+        "Kubw'Umwuka Wera w'Imana,",
+        "Duhabw'imbarag'ikomeye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dat'utwumve, Data mwiz'udukunda!",
+        "Nyamuna uduteg'amatwi;",
+        "Wumve gusenga kwacu Data,",
+        "Mw'izina rya Yes'uduhire."
+      ]
+    }
+  ]
+}

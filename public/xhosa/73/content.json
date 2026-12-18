@@ -1,0 +1,68 @@
+{
+  "index": "073",
+  "number": 73,
+  "title": "Xa Angenayo u-Kumkani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Simenyeziwe esidlweni, Sindawonye esithebeni;",
+        "Koba njani ekungeneni, Xa i-Nkos’ imi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xa i-Nkosi ingena, Xa i-Nkosi’ imi;",
+        "Koba njani ke kuwe nam, Xa i-Nkos’ imi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Isithsaba samev’ asikho; sesobukhosi kuy’ entloko,",
+        "Bukhulu ubuqaqawuli Xa i-Nkos’ imi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xa i-Nkosi ingena, Xa i-Nkosi’ imi;",
+        "Koba njani ke kuwe nam, Xa i-Nkos’ imi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Njengo kukhazimla kombane, Izinto zonke kamsinyane,",
+        "Zakukhanya nje ngesibane, Xa i-Nkos’ imi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xa i-Nkosi ingena, Xa i-Nkosi’ imi;",
+        "Koba njani ke kuwe nam, Xa i-Nkos’ imi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Siphe Nkosi isisa saKho, Sincede ngobubele baKho,",
+        "Sambese ngokulunga kwaKho, Xa Nkosi umi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xa i-Nkosi ingena, Xa i-Nkosi’ imi;",
+        "Koba njani ke kuwe nam, Xa i-Nkos’ imi?"
+      ]
+    }
+  ],
+  "revision": 1
+}

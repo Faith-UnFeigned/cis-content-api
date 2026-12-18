@@ -1,0 +1,65 @@
+{
+  "index": "199",
+  "number": 199,
+  "title": "Mbiri Ngaiwe Kuna Mwari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbiri kuna Mwari nezva’kaita",
+        "Wakada pasi Wakapa M’rumbwana",
+        "Wakafira izvo zvitema zvedu",
+        "Wazarura m’siwo tipinde tese"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kudzayi M’ponesi, Pasi ngarimunzwe",
+        "Kudzayi M’ponesi, Vanhu ngavafare",
+        "Uyai kuna Baba neMurumbwana",
+        "Mumupenyi mbiri Nezv’Akaita"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O ruponeso rwatenga ropa",
+        "Chitsidzo chaMwari kuvadaviri",
+        "Munyangadzi m’kuru anodaira",
+        "Jesu anosunungura ipapo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kudzayi M’ponesi, Pasi ngarimunzwe",
+        "Kudzayi M’ponesi, Vanhu ngavafare",
+        "Uyai kuna Baba neMurumbwana",
+        "Mumupenyi mbiri Nezv’Akaita"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zvikuru waita wazvidzikisira",
+        "Tofara zvikuru nayeM’rumbwana",
+        "Asi kushama nekufamba kwedu",
+        "Kunokura apo taona Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kudzayi M’ponesi, Pasi ngarimunzwe",
+        "Kudzayi M’ponesi, Vanhu ngavafare",
+        "Uyai kuna Baba neMurumbwana",
+        "Mumupenyi mbiri Nezv’Akaita"
+      ]
+    }
+  ],
+  "revision": 1
+}

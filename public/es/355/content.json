@@ -1,0 +1,65 @@
+{
+  "index": "355",
+  "number": 355,
+  "title": "Yo voy feliz",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aquel en cuyo corazón",
+        "reside el santo amor,",
+        "de gozo siempre la canción",
+        "eleva al Salvador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yo voy feliz con Cristo, el Rey,",
+        "mi Salvador, mi Protector.",
+        "Yo voy feliz con Cristo, el Rey;",
+        "mis cargas Jesús me quitó."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesús me ama, bien lo sé,",
+        "pues oye mi clamor;",
+        "y si lo sigo por la fe",
+        "será mi Redentor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yo voy feliz con Cristo, el Rey,",
+        "mi Salvador, mi Protector.",
+        "Yo voy feliz con Cristo, el Rey;",
+        "mis cargas Jesús me quitó."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "La vida aquí terminará,",
+        "el fin ha de llegar;",
+        "mas la promesa fiel será:",
+        "Jesús me salvará."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yo voy feliz con Cristo, el Rey,",
+        "mi Salvador, mi Protector.",
+        "Yo voy feliz con Cristo, el Rey;",
+        "mis cargas Jesús me quitó."
+      ]
+    }
+  ],
+  "revision": 1
+}

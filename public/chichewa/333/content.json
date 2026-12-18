@@ -1,0 +1,41 @@
+{
+  "index": "333",
+  "number": 333,
+  "title": "Tikagwidwa Ndi Cisoni",
+  "title_english": "We Are Sorrowful",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tikagwidwa ndi cisoni, Ikayendanso misozi,",
+        "Poliriratu abale, Yesu mutimveretu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Munabvala thupi lathu, Munadziwa masauko",
+        "Mnalirira bwenzi lanu, Yesu mutimveretu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mmene imfa yathu idza, Mwenya wathu ukaleka",
+        "Mmene ife timwalira, Yesu mutiveretu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mnamwalira Inu paja, Mwazi wanu munataya,",
+        "Inu munagona m’manda, Yesu mutimveretu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Ni Ta Ku Latelela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni ta ku latelela kakuli wa ni biza,",
+        "Ni ta ka tabo, sepo, ku ni isa kwa hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni latelele, Ni latelele,",
+        "Ni latelele, ko ni isa ten'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Meto ni ha sa boni, mautu ni ha keluha,",
+        "Kapa ha ni fokola, U ya maata ku na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni latelele, Ni latelele,",
+        "Ni latelele, ko ni isa ten'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ni ba mwa maswabi, mi libi li ni teezi,",
+        "Ni ta ba ni bundume, ha ni latelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni latelele, Ni latelele,",
+        "Ni latelele, ko ni isa ten'."
+      ]
+    }
+  ],
+  "revision": 1
+}

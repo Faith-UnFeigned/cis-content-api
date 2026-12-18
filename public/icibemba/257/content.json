@@ -1,0 +1,33 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "Tasunkanishiwa",
+  "title_english": "Unshaken As The Sacred Hills",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twisunkanishiwa tube nge mpili sha mushilo,",
+        "Takaseshiwe nakalya, Uwamusumina"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Te fibumba nangu impili ifinga tusunga;",
+        "Kano mumaboko yakwe, Emo twinga sungwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ubasunge, Bakutemwa mu mitima yabo:",
+        "Abacetekela cine, Ta basule funde."
+      ]
+    }
+  ],
+  "revision": 1
+}

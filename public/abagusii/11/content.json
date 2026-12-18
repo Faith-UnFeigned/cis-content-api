@@ -1,0 +1,59 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Yes 'Omonyaira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yes' omonyaira, nonya nabake",
+        "Bachire gosaba, nobe aroro;",
+        "Twanchire ring'ana togosasime,",
+        "Yeso tosesenie, natokorore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeso tosesenie, nao toraa;",
+        "Inchuo tosesenie, mono botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkwabete na intwe korw'agwo kare,",
+        "Ko ntokoganetie goika oche;",
+        "Inchuo Omoboria, toe obuya,",
+        "Toigwe otwanche, otosesenie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeso tosesenie, nao toraa;",
+        "Inchuo tosesenie, mono botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yeso otokonye, natogotogie,",
+        "Totere as'ore, igw' ogosaba;",
+        "Buna togosaba, erio twegene,",
+        "Erio tosemerie, twanche kobua."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yeso tosesenie, nao toraa;",
+        "Inchuo tosesenie, mono botambe."
+      ]
+    }
+  ],
+  "revision": 2
+}

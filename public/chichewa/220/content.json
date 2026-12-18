@@ -1,0 +1,42 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Kwathu",
+  "title_english": "The Homeland",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndilakalaka kwathu! Dziko laufulu!",
+        "Kwathu kopanda mdima, Kulibe usiku;",
+        "Ndiri kulira kwathu, Mtima suli bwino;",
+        "Kulibe z owawa kwathu, Ndayandikirako;",
+        "Kulibe zowawa kwathu, Ndayandikirako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbuyanga ali kwathu, Angelo abwino;",
+        "Kulibe chimo kwathu, Mayeso kulibe;",
+        "Nyimbozo za kwathuko Ndiri kuzimvatu",
+        "Ndikaganiza za kwathu Ndilira misozi",
+        "Ndikaganiza za kwathu Ndilira misozi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anthu okhala kwathu Andikodolane,",
+        "Kopanda zacisoni Kwa okhala mommo;",
+        "Komomadi kwathuko! Kwa mtendere uko!",
+        "Kristu atifitsa kwathu Mwini wotikonda;",
+        "Kristu atifitsa kwathu Mwini wotikonda."
+      ]
+    }
+  ],
+  "revision": 1
+}

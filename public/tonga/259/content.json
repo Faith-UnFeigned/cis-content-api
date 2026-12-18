@@ -1,0 +1,69 @@
+{
+  "index": "259",
+  "number": 259,
+  "title": "Hena Tuya Kuswaangana",
+  "title_english": "Shall We Meet?",
+  "hymnal_references": "CS 921 AH 431 CH 557",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tula kuswana mulonga, Kuli kuumuna lyonse,",
+        "Kuli kusalala lyonse, Myoyo ilakomana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula ku swangana, Kumulonga wa kujulu,",
+        "Tula kuswana O mulonga, Kuli kuumuna lyonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tula kuswana acito, Lwendo lwesu lwamana,",
+        "Ula tulindila Mwami, Kwitala amulonga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula ku swangana, Kumulonga wa kujulu,",
+        "Tula kuswana O mulonga, Kuli kuumuna lyonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tula kuswana ku munzi, Manda alamwekesya,",
+        "Bwanda bwa munzi mbubotu, Bwakayakwa anguwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula ku swangana, Kumulonga wa kujulu,",
+        "Tula kuswana O mulonga, Kuli kuumuna lyonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tula kuswana a Klistu naya, Kutola bakwe,",
+        "Tukazyibe luse lwakwe, Tukakale anguwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula ku swangana, Kumulonga wa kujulu,",
+        "Tula kuswana O mulonga, Kuli kuumuna lyonse."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Dada Tikwiza Kwinu",
+  "title_english": "Father, We Come To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dada tiri winu, tikwiza kwa imwe,",
+        "Ndimwe nguru yithu tikuromba,",
+        "Kwambura 'mwe Fumu, charu ncha",
+        "Mudima Mtendeske makora Fumu yithu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikwiza kwa Imwe tikuromba,",
+        "MtipuLike sono Fumu yithu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dada mtiponoske kwa murwani uyu,",
+        "Na mkuzingiziwa mtovwirenge,",
+        "Tlije nkhongono imwe mtikhwimiske,",
+        "Na nkhongono zose Fumu yitnu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikwiza kwa Imwe tikuromba,",
+        "MtipuLike sono Fumu yithu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu uchizi winu imwe mutovwire,",
+        "ende m'nthowa yinu Fumu yithu,",
+        "Mtirongozge Fumu mpaka imwe mwize,",
+        "Layamkupumula siya lira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikwiza kwa Imwe tikuromba,",
+        "MtipuLike sono Fumu yithu."
+      ]
+    }
+  ]
+}

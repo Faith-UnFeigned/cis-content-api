@@ -1,0 +1,38 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Ao Coro dos Arcanjos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ao coro dos arcanjos eu uno meu louvor,",
+        "E adoro humildemente o grande Criador.",
+        "Enquanto os passarinhos voando pelo ar",
+        "Entoam seus louvores, eu ergo meu cantar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Se às vezes sou tentado a ouvir a voz do mal,",
+        "Escuto, então, dos anjos, o coro divinal.",
+        "Eu canto em voz mais alta que a voz do tentador,",
+        "E nesse mesmo instante renovo meu vigor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nas horas de tristeza, nas lutas e na dor,",
+        "Nos dias de saudade do eterno lar de amor,",
+        "Eu ouço a natureza, feliz, rejubilar,",
+        "E sinto da harmonia a paz me confortar."
+      ]
+    }
+  ],
+  "revision": 1
+}

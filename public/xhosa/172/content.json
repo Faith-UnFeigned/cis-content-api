@@ -1,0 +1,38 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "Koda Kube Nini?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Koda kube nini, Nkos’, Ubekele kude?",
+        "Sikhulelwa kudinwa Kuba ulibele.",
+        "O, koda kube nini Olothi uzuko",
+        "Olokukhanya kwaKho Lube phezu kwethu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koda kube nini, Nkos’, Umkile kwabaKho?",
+        "Kukade ulibele, Bambalwa kakhulu",
+        "AbaKholwayo kuWe, Bemi belindele,",
+        "Bekuvuyela bona Ukufika kwaKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O, vus’ abantu baKho; Hlabela ngamandla;",
+        "Batsh’ abangcwele bathi,--\"I-Nkos’ ikufuphi!\"",
+        "Mazivuth’ izibane, Sibhinqe kakuhle,",
+        "Bonke bethakazela Ukubona Wena."
+      ]
+    }
+  ],
+  "revision": 1
+}

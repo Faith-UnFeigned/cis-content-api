@@ -1,0 +1,40 @@
+{
+  "index": "342",
+  "number": 342,
+  "title": "Wazithwal’ Izono, Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wazithwal’ izono, Yesu, Zingezono zaKho;",
+        "Walihlaul’ ityala, Yesu, Lingetyala laKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wawungumntu onentsizi, Ungemoni wena;",
+        "Laphalal’ igazi laKho Uyingcwele Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iziphoso zethu zonke Zabalelwa kuWe;",
+        "Nezilandu zethu zonke Zabalelwa kuWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sixolelwa, siphiliswa, Ngezontlungu zaKho;",
+        "Siyahlanjwa ezonweni, Ngelogazi laKho."
+      ]
+    }
+  ],
+  "revision": 1
+}

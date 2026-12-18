@@ -1,0 +1,54 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Maulu Ma Syonto",
+  "title_english": "I Washed My Hands",
+  "hymnal_references": "CS 569 AH 459",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda samba maanza angu, Kabotu nda tuba,",
+        "Nda mupa Jesu kuti; A mu bele kele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maulu Masyonto, A mu cenjele,",
+        "Milimo ya Jesu, A ndiicite."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngambile matwi angu, Akuteelelesye,",
+        "Mulimo wo &#212;nse mubotu, Ma &#212;nza a cite."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maulu Masyonto, A mu cenjele,",
+        "Milimo ya Jesu, A ndiicite."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Meso angu alange, Milimo mibotu,",
+        "Akasye nzila zibi, A ka&#213;mbo ka Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maulu Masyonto, A mu cenjele,",
+        "Milimo ya Jesu, A ndiicite."
+      ]
+    }
+  ]
+}

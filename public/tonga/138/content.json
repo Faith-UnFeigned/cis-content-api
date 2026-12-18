@@ -1,0 +1,69 @@
+{
+  "index": "138",
+  "number": 138,
+  "title": "Kulisungula Kuzwide",
+  "title_english": "Entire Consecration",
+  "hymnal_references": "CS 316",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tola ibuumi bwangu, Kuti bukabe bwako",
+        "Kotola maanza angu muluse ndisandule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndisanzye mubulowa bwako, Kondisalazya nditube bu,",
+        "Ndikupe Mwami buumi bwangu boose, Kukabe kutamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tola maulu angu asebenzale ndiwe,",
+        "Kotola ijwi lyangu, Kuti likuimbile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndisanzye mubulowa bwako, Kondisalazya nditube bu,",
+        "Ndikupe Mwami buumi bwangu boose, Kukabe kutamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tola mulomo wangu uzuzye majwi ako;",
+        "Kotola mali angu nsikwe kusisa cintu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndisanzye mubulowa bwako, Kondisalazya nditube bu,",
+        "Ndikupe Mwami buumi bwangu boose, Kukabe kutamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tola mazubaangu aakukulumbaizya;",
+        "Tola busongo bwangu busebenzele ndiwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndisanzye mubulowa bwako, Kondisalazya nditube bu,",
+        "Ndikupe Mwami buumi bwangu boose, Kukabe kutamani."
+      ]
+    }
+  ]
+}

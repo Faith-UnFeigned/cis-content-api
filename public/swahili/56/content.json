@@ -1,0 +1,76 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Walio Kifoni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Walio kifoni nenda waponye,",
+        "Uwatoe walio shimoni,",
+        "Wanaoanguka uwainue,",
+        "Habari njema uwajulishe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Walio kifoni, waokoeni,",
+        "Mwokozi yuko huwangojea"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wajapokawia anangojea,",
+        "Awasubiri waje tobani,",
+        "Mwokozi hawezi kuwadharau,",
+        "Huwasamehe tangu zamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Walio kifoni, waokoeni,",
+        "Mwokozi yuko huwangojea"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na ndani ya moyo wa mwanadamu,",
+        "Huwamo shida tena huzuni,",
+        "Lakini kwa Yesu kuna rehema,",
+        "Kuwaponya na kuwaokoa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Walio kifoni, waokoeni,",
+        "Mwokozi yuko huwangojea"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Walio kifoni nenda waponye,",
+        "Kazi ni yetu zawadi iko,",
+        "Nguvu kuhubiri Bwana hutoa,",
+        "Kwa subira tuwavute sasa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Walio kifoni, waokoeni,",
+        "Mwokozi yuko huwangojea"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,83 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Che Ha Teng.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha teng motsoalle ’a ts’oanang le Jesu, che le a mong! Che le a mong!",
+        "Ha teng ea ka re phekolong moea, che le a mong! Che le a mong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O tseba mathata a rona O re thusa tsatsing lohle",
+        "Ha ho motsoalle ea ts’oanang le Jesu che ha eo che ha eo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha teng ea phahameng ho mo feta che ha eo che ha eo",
+        "Hape ha  teng ea ikokobelitseng, che ha eo che ha eo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O tseba mathata a rona O re thusa tsatsing lohle",
+        "Ha ho motsoalle ea ts’oanang le Jesu che ha eo che ha eo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha e teng nako eo a seng haufi che ha e teng che ha e teng,",
+        "Ha bo teng siu boo a sa   khothatseng ha bo eo ha bo eo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O tseba mathata a rona O re thusa tsatsing lohle",
+        "Ha ho motsoalle ea ts’oanang le Jesu che ha eo che ha eo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O kil’a lahla mohalaleli che le a mong che le a mong,",
+        "Kapa a lahla moetsalibe che le a mong che le a mong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O tseba mathata a rona O re thusa tsatsing lohle",
+        "Ha ho motsoalle ea ts’oanang le Jesu che ha eo che ha eo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "O kil’a lahla mohalaleli che le a mong che le a mong,",
+        "Kapa a lahla moetsalibe che le a mong che le a mong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O tseba mathata a rona O re thusa tsatsing lohle",
+        "Ha ho motsoalle ea ts’oanang le Jesu che ha eo che ha eo."
+      ]
+    }
+  ],
+  "revision": 1
+}

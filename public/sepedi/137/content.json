@@ -1,0 +1,85 @@
+{
+  "index": "137",
+  "number": 137,
+  "title": "Mphe Jeso",
+  "title_english": "Give Me Jesus",
+  "hymnal_references": "CS 315 AH 104",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tšea lefase mme o mphe Jeso",
+        "Tša lona ga se selo",
+        "Lerato la 'Gwe ga le fele",
+        "Le gona go ya guile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo bja kgaugelo",
+        "Bophara bja lerato",
+        "Botialo bja thekololo",
+        "Tshepišo e sa felego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tšea lefase mme o mphe Jeso",
+        "Khutšo moyeng wa ka",
+        "Ke na le Mophološi wa ka",
+        "Mme ke tlo opela gohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo bja kgaugelo",
+        "Bophara bja lerato",
+        "Botialo bja thekololo",
+        "Tshepišo e sa felego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tšea lefase mme o mphe Jeso",
+        "Ke mmone a myemyela",
+        "Mo leetong la ka lohle",
+        "Sedi le tla ntlabela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo bja kgaugelo",
+        "Bophara bja lerato",
+        "Botialo bja thekololo",
+        "Tshepišo e sa felego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tšea lefase mme o mphe Jeso",
+        "Ke tshepe sefapano",
+        "Ke bone ka mo go hlakilego",
+        "Re lebane le Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo bja kgaugelo",
+        "Bophara bja lerato",
+        "Botialo bja thekololo",
+        "Tshepišo e sa felego"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "Kalubula Isa",
+  "title_english": "Come Great Delivery, Come",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngumfwe Mfumu, umbelelyo luse kalubula isa;",
+        "Mweo wandi ule mufuluka, kalubula isa;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naile kumpili kwa talala,",
+        "kutalyu kufuma kumwesu.",
+        "Shi mbuleni mbikeni mwicinka",
+        "kalubula isa;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nshi kwete cifulo, nelye nganda kalubula isa;",
+        "Mweo lubuto fyaba kuli mwe. kalubula isa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naile kumpili kwa talala,",
+        "kutalyu kufuma kumwesu.",
+        "Shi mbuleni mbikeni mwicinka",
+        "kalubula isa;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nshila yana-sha makasa yandi, Kalubula isa:",
+        "Cimwemwe cobe condekabila, kalubula isa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naile kumpili kwa talala,",
+        "kutalyu kufuma kumwesu.",
+        "Shi mbuleni mbikeni mwicinka",
+        "kalubula isa;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nangu waka-na ukwesha kwandi, kalubula isa;",
+        "Sakamano kupapata kwandi, kalubula isa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naile kumpili kwa talala,",
+        "kutalyu kufuma kumwesu.",
+        "Shi mbuleni mbikeni mwicinka",
+        "kalubula isa;"
+      ]
+    }
+  ],
+  "revision": 1
+}

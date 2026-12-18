@@ -1,0 +1,38 @@
+{
+  "index": "064",
+  "number": 64,
+  "title": "Rus, My Siel, Jou God Is Koning",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rus, my siel, jou God is koning -",
+        "Heerser oor die wêreld wyd.",
+        "Op Sy wenke kom en gaan dit,",
+        "Maar Hy bly in ewigheid."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hier streef elkeen na verand'ring",
+        "En betreur dit keer op keer,",
+        "Hunker steeds na nuwe dinge,",
+        "Wens Hy het die oue weer!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rus, my siel, jou God is koning,",
+        "Wees tevrede met jou lot.",
+        "Kyk hoe alles hier verander",
+        "En verlang alleen na God."
+      ]
+    }
+  ],
+  "revision": 1
+}

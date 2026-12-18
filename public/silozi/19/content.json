@@ -1,0 +1,65 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Bona Munyali",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U itukiselize munyali, ha ta nji?",
+        "U itukiselize munyali, ha ta nji?",
+        "Bona wa taha, bona wa taha,",
+        "Apa la, bona, munyali ki yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "U ta ka pili, ka pili-pili;",
+        "Moya litela munyali h'a ta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu ta mu katanyeza, ha ka ta, ha ka ta;",
+        "Lu ta mu katanyeza, ha ka ta, ha ka ta;",
+        "Luli wa taha, luli Wa taha.",
+        "Lu ta mu katanyeza Ha taha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "U ta ka pili, ka pili-pili;",
+        "Moya litela munyali h'a ta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu bine aleluya, H'a taha, H'a taha;",
+        "Lu bine aleluya, H'a taha, H'a taha,",
+        "Ki yoo Wa taha, ki yoo wa taha,",
+        "Huwen' aleluya, Wa taha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "U ta ka pili, ka pili-pili;",
+        "Moya litela munyali h'a ta."
+      ]
+    }
+  ],
+  "revision": 1
+}

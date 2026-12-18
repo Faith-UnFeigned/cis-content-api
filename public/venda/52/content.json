@@ -1,0 +1,38 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Ida Iwe Tshisima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’da tshisima tsha vhutshilo, ndi a U renda Iwe,",
+        "Ndi lutsinga lwa tshilidzi, lwo fanelaho thendo,",
+        "Mmpfunze u U hulisa-vho, hu vhoneswe Mudzimu,",
+        "Mbilu yanga kha i dale, lufuno na dakalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "nne ndi fulufhela Iwe, U tombo li tshidzaho,",
+        "Ndi fulufhela u tshidzwa, u swikela U tshi da,",
+        "Ndi Yesu we a ndzhenisa, ngomu sambini lawe,",
+        "Dzikhomboni nda di tshidzwa, nga malofha a Yesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi na mulandu muhulu, wa tshilidzi tsha Yesu,",
+        "Mphe-vho u luga hau, ndi vhuyele ha Iwe,",
+        "Ndi na zwivhi zwinzhi Yesu, ndi di lata kha Iwe,",
+        "U i dzhie mbilu yanga, i lavhelese Iwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "index": "264",
+  "number": 264,
+  "title": "Ni Guuka Eguuka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩgũũka egũũka Jesũ witũ, Atũtware mũciĩ,",
+        "Rĩu ngwĩhaarĩria atanooka, Gũtũtwara mũciĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesũ egũũka na araika, Atũtware mũciĩ,",
+        "Rĩu ngwĩhaarĩria atanooka, Gũtũtwara mũciĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesũ ekũiyĩra andũ eega, Amatware mũciĩ,",
+        "Rĩu ngwĩhaarĩria atanooka, Gũtũtwara mũciĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesũ egũũka akinyĩte itu, Atũtware mũciĩ,",
+        "Rĩu ngwĩhaarĩria atanooka, Gũtũtwara mũciĩ."
+      ]
+    }
+  ],
+  "revision": 1
+}

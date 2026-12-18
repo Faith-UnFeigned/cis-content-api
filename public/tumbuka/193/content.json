@@ -1,0 +1,66 @@
+{
+  "index": "193",
+  "number": 193,
+  "title": "Kasi Ungakhala Umoyo Nga Ngwa Yesu",
+  "title_english": "His Way With Thee",
+  "hymnal_references": "CS 58",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kasi ungakhala umoyo nga ngwa Yesu?",
+        "Nakwenda nayo munthowa yifinyi;",
+        "Ungazomera wayeghe katundu wako?",
+        "Mzomere wende nawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhongono zake zinga wa nawe,",
+        "Ndopa zake zingakusutuLa,",
+        "Chitemwa chake chizuLe m'mtima,",
+        "Nkhuweme kuti wendenge nayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kasi ungamzomerezga wakusutule?",
+        "Wakupenge mtende pakumrondezga?",
+        "Wakuthaske, wakufighirire, ungawa?",
+        "Mzomere wende nawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhongono zake zinga wa nawe,",
+        "Ndopa zake zingakusutuLa,",
+        "Chitemwa chake chizuLe m'mtima,",
+        "Nkhuweme kuti wendenge nayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu ufumu wake ungakasanga malo?",
+        "Ungam'manya nadi kuti ndi Fumu?",
+        "Ungateweta mlimo wake nyengo zose?",
+        "Mzomere wende nawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhongono zake zinga wa nawe,",
+        "Ndopa zake zingakusutuLa,",
+        "Chitemwa chake chizuLe m'mtima,",
+        "Nkhuweme kuti wendenge nayo."
+      ]
+    }
+  ]
+}

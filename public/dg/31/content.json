@@ -1,0 +1,44 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Gloire au Seigneur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gloire au Seigneur! Il est venu.",
+        "Ô terre soit en paix!",
+        "Que notre cœur, lui fasse place.",
+        "Nature et cieux, chantez,",
+        "Nature et cieux, chantez,",
+        "Nature et cieux, dansez, chantez."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gloire au Seigneur! Il règne en Roi!",
+        "Mon chant s’élève à lui.",
+        "Vers tes campagnes, collines et plaines,",
+        "Joignez-vous au concert,",
+        "Joignez-vous au concert,",
+        "Joignez-vous tous à ce concert."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Grâce et droiture sont unies",
+        "Pour prendre le relais.",
+        "De sa justice toujours bienfaisante.",
+        "Goûtons tous son amour,",
+        "Goûtons tous son amour,",
+        "Goûtons ensemble son amour."
+      ]
+    }
+  ],
+  "revision": 1
+}

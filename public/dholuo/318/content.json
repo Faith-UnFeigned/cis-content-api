@@ -1,0 +1,59 @@
+{
+  "index": "318",
+  "number": 318,
+  "title": "Yie Mar Kwerewa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yie mar kwerewa pod nitie",
+        "Bang` loyo twech sand kod mach be;",
+        "Chunywa opong` gi mor chutho",
+        "Kawawinjo wachni maber."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yie mar kwerewa yie maber,",
+        "Wanasikie nyaka giko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twech mar kwerewa e mudho",
+        "Ne ok oketho yie margi;",
+        "Dibed maber ni nyithindgi",
+        "Ka gin bende giyie kuome."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yie mar kwerewa yie maber,",
+        "Wanasikie nyaka giko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yie mar kwerewa wanaher",
+        "Osiepe, wasigu bende;",
+        "Kendo wanalandi gi hera",
+        "Kod weche mang`uon mag ngima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yie mar kwerewa yie maber,",
+        "Wanasikie nyaka giko."
+      ]
+    }
+  ],
+  "revision": 2
+}

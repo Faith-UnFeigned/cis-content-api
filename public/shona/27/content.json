@@ -1,0 +1,93 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Mutimutse Zve",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tinokukudza, Imwi Mwari wedu,",
+        "NdiJesu wakauya kufira isu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hareruya! Kudza Mwari,",
+        "Hareruya! Amen;",
+        "Hareruya! Kudza Mwari,",
+        "Mutimutsezve."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinokukudza, Imwi Mwari wedu,",
+        "Wakatipa rujeko, ndi’ye Mudzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hareruya! Kudza Mwari,",
+        "Hareruya! Amen;",
+        "Hareruya! Kudza Mwari,",
+        "Mutimutsezve."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbiri, kukudza, kweNyenye yaMwari,",
+        "Wakatiponesa mune zvitadzozve."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hareruya! Kudza Mwari,",
+        "Hareruya! Amen;",
+        "Hareruya! Kudza Mwari,",
+        "Mutimutsezve."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mbiri, rukudzo, kunemwi wemutsa,",
+        "Wakatitsvaka nokutitungamira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hareruya! Kudza Mwari,",
+        "Hareruya! Amen;",
+        "Hareruya! Kudza Mwari,",
+        "Mutimutsezve."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mutimutsezve, ngerudo izare,",
+        "Moyo yese ipfutwe ngemoto m’tsvene"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hareruya! Kudza Mwari,",
+        "Hareruya! Amen;",
+        "Hareruya! Kudza Mwari,",
+        "Mutimutsezve."
+      ]
+    }
+  ],
+  "revision": 1
+}

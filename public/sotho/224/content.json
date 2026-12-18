@@ -1,0 +1,53 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Phatsima Mohau.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Phatsima moau oa ntate, Tlung ea hae ea leseli,",
+        "’Me rona u re laele, Ho hasa seli bathong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maseli a ke a tuke! A ee hole moo bathong",
+        "Ba ba lelerang lefifing, Ba tle ba bolokehe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lefifi la sebe le teng, Maqhubu a lumaela,",
+        "Mahlo’a ratang a letile, Seli le moo ho lona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maseli a ke a tuke! A ee hole moo bathong",
+        "Ba ba lelerang lefifing, Ba tle ba bolokehe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bonesa lebone la hao, E mong ea lahlehileng,",
+        "Ea lekang ho phopholetsa, A talime, a phele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maseli a ke a tuke! A ee hole moo bathong",
+        "Ba ba lelerang lefifing, Ba tle ba bolokehe"
+      ]
+    }
+  ],
+  "revision": 1
+}

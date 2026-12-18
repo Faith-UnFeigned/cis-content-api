@@ -1,0 +1,65 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Beautiful Valley Of Eden",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Beautiful valley of Eden,",
+        "Sweet is thy noon-tide calm;",
+        "Over the hearts of the weary,",
+        "Breathing thy waves of balm."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Beautiful valley of Eden, Home of the pure and blest",
+        "(the pure and blest)",
+        "How often amid the wild billows;",
+        "I dream of thy rest, sweet rest."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Over the heart of the mourner,",
+        "Shineth the golden day,",
+        "Waiting the songs of the angels,",
+        "Down from the far away."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Beautiful valley of Eden, Home of the pure and blest",
+        "(the pure and blest)",
+        "How often amid the wild billows;",
+        "I dream of thy rest, sweet rest."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "There is the home of my Saviour;",
+        "There with the blood washed throng;",
+        "Over the highlands of glory,",
+        "Rolleth the great new song."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Beautiful valley of Eden, Home of the pure and blest",
+        "(the pure and blest)",
+        "How often amid the wild billows;",
+        "I dream of thy rest, sweet rest."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,59 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Ki Nako Ye Nde Ya Tapelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ki nako ya tapelo, lu ikokobeze,",
+        "Lu atumele Jesu, Mupulusi;",
+        "Ha lu ta ka tumelo, Wa lu sileleza,",
+        "Sisabelo sa luna, baeti mwa lifasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde tapelo, nako ye nde cwan',",
+        "Sisabelo sa luna, baeti mwa lifasi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ki nako ya tapelo, Jesu Ha 'tumela,",
+        "Ka kutwelo butuku kwa bana ba Hae,",
+        "Lu nepele milwalo, ya luna ku yena",
+        "Sisabelo sa luna, baeti mwa lifasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde tapelo, nako ye nde cwan',",
+        "Sisabelo sa luna, baeti mwa lifasi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ki nako ya tapelo, batu ha ba likwa,",
+        "Ba tise miliko ya bona ku Jesu.",
+        "Haiba lu mu sepa, lu ta kululiwa;",
+        "Sisabelo sa luna, baeti mwa lifasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde tapelo, nako ye nde cwan',",
+        "Sisabelo sa luna, baeti mwa lifasi."
+      ]
+    }
+  ],
+  "revision": 1
+}

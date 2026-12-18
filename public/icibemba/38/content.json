@@ -1,0 +1,54 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Mwe Bakwa Lesa",
+  "title_english": "Firmly Stand For God",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwe bakwa Lesa koseni nomba, Nangu amachushyo yafulishya,",
+        "Ali libwe amupela maka, Lintu Ciwa apalama."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaleni pa Libwe, kaleni pa Libwe, Yesu Klistu e Libwe.",
+        "\"Nga twansho bubi ci-ne tukekala, Mubufumu bwa Katula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koseni mu cine cakwa Lesa. Koseni bucetekelo bwenu;",
+        "Ali Libwe amupelo bwansho, Pali bubi pa calo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaleni pa Libwe, kaleni pa Libwe, Yesu Klistu e Libwe.",
+        "\"Nga twansho bubi ci-ne tukekala, Mubufumu bwa Katula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Konkeni cine akafwa imwe, Nangu yalinda nshita itali;",
+        "Cine cikamupela mutende, Mu macusho ya mweo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaleni pa Libwe, kaleni pa Libwe, Yesu Klistu e Libwe.",
+        "\"Nga twansho bubi ci-ne tukekala, Mubufumu bwa Katula."
+      ]
+    }
+  ],
+  "revision": 1
+}

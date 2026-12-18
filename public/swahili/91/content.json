@@ -1,0 +1,48 @@
+{
+  "index": "091",
+  "number": 91,
+  "title": "Kaa Nami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kaa nami, ni usiku tena, usiniache gizani, Bwana,",
+        "Msaada wako haukomi, nili peke yangu, kaa nami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siku zetu hazikawi kwisha, sioni la kunifurahisha,",
+        "Hakuna ambacho hakikomi, usiye na mwisho kaa nami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nina haja nawe kila saa, sina mwingine wa kunifaa,",
+        "Mimi nitaongozwa na nani, ila wewe Bwana kaa nami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sichi neno uwapo karibu, nipata lo lote si taabu,",
+        "Kifo na kaburi haviumi, nitashinda kwako kaa nami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nilalapo nikuone wewe, gizani mote nimulikiwe,",
+        "Nuru za mbinguni hazikomi, siku zangu zote, kaa nami."
+      ]
+    }
+  ],
+  "revision": 1
+}

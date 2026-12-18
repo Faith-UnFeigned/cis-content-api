@@ -1,0 +1,39 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "A Tšatši La Boikhutšo Le Lethabo",
+  "title_english": "O Day Of Rest And Gladness!",
+  "hymnal_references": "CH 463",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A tšatši la boikhutšo, tšatši la lethabo",
+        "Mofedisi wa dillo, Lea halalela ka botse",
+        "Mašaba a godimo, A pele ga terone",
+        "Ba re go halalela, Wena Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sabata ke seširo sa batshwenyegilego",
+        "Tšhem 'e farafarilwego ke noka tse botse",
+        "Sediba se ratwago ke ba nyorilwego",
+        "Ge le go wena, Re bona legae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A tšatši le le botse, Tšatši la lerato",
+        "Ke tšatši la go nagana dilo tša legodimo",
+        "Re humana Tšhegofatšo tšatšing la boikhutšo",
+        "Re hloka go ikhutša kua madulong a mabotse"
+      ]
+    }
+  ]
+}

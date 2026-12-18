@@ -1,0 +1,66 @@
+{
+  "index": "084",
+  "number": 84,
+  "title": "M’manja Mwake",
+  "title_english": "Under His Wings",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M’manja mwakemo ndapulumutsidwa,",
+        "Ngakhale mavuto achuluka,",
+        "Ndikhulupirira ndikudalira,",
+        "Adzandisunga Wondiombola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M’manja mwake, m’manja mwake,",
+        "Adzandichotsamo ndani,",
+        "M’manja mwake ndidzakhalitsa,",
+        "Inde ku nthawi zosatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M’manja mwake chimwemwecho ndapeza,",
+        "Ndibisale ku mayeso onse,",
+        "Mofunda ndithu ndidzakhalitsamo,",
+        "M’manja a Yesu n’dzakhalitsane"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M’manja mwake, m’manja mwake,",
+        "Adzandichotsamo ndani,",
+        "M’manja mwake ndidzakhalitsa,",
+        "Inde ku nthawi zosatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M’manja mwake ndi populumukira,",
+        "M’mene uvutika mtima wanga,",
+        "M’mene abwenzi sangandithangate,",
+        "Ndidzapumulatu m’manja mwake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M’manja mwake, m’manja mwake,",
+        "Adzandichotsamo ndani,",
+        "M’manja mwake ndidzakhalitsa,",
+        "Inde ku nthawi zosatha."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Nkhutari Uli Kukaya?",
+  "title_english": "How Far From Home?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhutari uli kukaya? Nkhafumba mlinda wakati;",
+        "Usiku wamara nadi, nkhumatanda kucha.",
+        "Ungaliranga, wendenge mchipulikano cha Yesu;",
+        "Pakumalizga ulendo wamfika kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndafumba mlinda wa Khristu, pakwimba iye wakati:",
+        "Ndirwenge nkhondo yimarenge luwiro nadi,",
+        "Ungaliranga koreska kurwa nkhondo yimarenge;",
+        "Wose awo wamkutonda wampokera njombe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndafunba charu, dazi na nyanja vikuphara kuti",
+        "Nyengo yaneng'enera 'mwe, Yesu wakwizaso;",
+        "Ungaliranga vimanyikwiro vyake vyawoneka,",
+        "Chilengiwa chose chikulinda kwiza kwake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kwithu nkhufupi 'mwe sono, ndi mazgu ghakusangwiska,",
+        "Ghakufyura masozi gha awo wakulira,",
+        "Ungaliranga tamkukumana ntha tamlekanaso;",
+        "Pakumara suzgo lose m'nyumba ya wadada."
+      ]
+    }
+  ]
+}

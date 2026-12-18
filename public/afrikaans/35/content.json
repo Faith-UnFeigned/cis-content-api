@@ -1,0 +1,48 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Son Van My Siel",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Son van my siel, getroue Heer,",
+        "Daar is geen nag waar U regeer;",
+        "Laat tog geen donker aardse wolk",
+        "U skei, o Here, van U volk."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "As sagte sluimer my omvou,",
+        "Weet ek dat U die wag sal hou;",
+        "Van U getroue sorg bewus,",
+        "Versink my gees in soete rus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bly U by my van vroeg tot laat!",
+        "U is my hulp, my toeverlaat;",
+        "Bly U by my waar ek mag swerf;",
+        "Want sonder U durf ek nie sterf."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O seën my as ek ontwaak",
+        "En sterk my vir die dag se taak -",
+        "Tot in verrukking eens my oog",
+        "U sal aanskou, my Heer, omhoog."
+      ]
+    }
+  ],
+  "revision": 1
+}

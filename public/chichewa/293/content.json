@@ -1,0 +1,48 @@
+{
+  "index": "293",
+  "number": 293,
+  "title": "Agogoda Ndaniyo",
+  "title_english": "Knocking, Knocking",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Agogoda ndaniyo?",
+        "Alindira, Abwino!",
+        "Ndiye mlendo wacifundo,",
+        "Wina palibe mnzace,",
+        "Ine ndiri wozizwadi",
+        "Nditsegulire khomo;",
+        "Nditsegulire khomo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Agogoda pompobe",
+        "Alindira, Abwino!",
+        "Citseko cilimbiranji",
+        "Zitsotso zomelera",
+        "Zomatirira zakuda,",
+        "Zomamatira zonse,",
+        "Zomamatira zonse,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Agogoda catani?",
+        "Alindira Abwino;",
+        "Indetu agogodabe",
+        "Ndi cisoti ca minga",
+        "Mpulumutsi alindabe,",
+        "Kodi sungamlowetse;",
+        "Kodi sungamlowetse?"
+      ]
+    }
+  ],
+  "revision": 1
+}

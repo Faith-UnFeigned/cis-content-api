@@ -1,0 +1,48 @@
+{
+  "index": "062",
+  "number": 62,
+  "title": "Fumu Nkhumtemwani",
+  "title_english": "Myjesus I Love Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu nkhumtemwani na mtima wose.",
+        "Nkhureka vya charu chifukwa chinu,",
+        "Mponoski muweme gomezgo lane,",
+        "Chitemwa nkhumtemwa charuska kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhumtemwani chifukwa mkanditemwa,",
+        "Imwe mkafwira ine pa mphinjika,",
+        "Mukugowokera viheni vyose,",
+        "Chitemwa nkhumtemwa charuska kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndichali na umoyo na panyifwa,",
+        "Ndichindike imwe mponoski wane,",
+        "Pakuzilirika kwane pakufwa,",
+        "Chitemwa nkhumtemwa charuska kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "M'malo gha uchindami na kusangwa,",
+        "Ndamkumchindikani kwa myirayira,",
+        "Ndamkuvwara mphumphu ya kugadima,",
+        "Chitemwa nkhumtemwa charuska kale."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Kukho Umthombo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kukho umthombo wegazi, Ovel’ eNkosini;",
+        "’Boni, abahlanjiweyo Kulo elo gazi,",
+        "Bayahlanjululwa Ezonweni zabo.",
+        "’Boni abahlanjiweyo Bayahlanjululwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Isela elajingayo Lavuy’ ukubona",
+        "Lowo mthombo wokuphila, Ohlamba izono",
+        "Noxa ndinezono Ndingahlanjululwa;",
+        "Lowo mthombo wokuphila, Ohlama izono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wena Mvana eyafayo, Sesibonga wena;",
+        "I-Bandla lingasindiswa NguWe ezonweni;",
+        "Linamandl’ igazi Ukuhlamb’ izono;",
+        "I-Bandla lingasindiswa NguWe ezonweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngokholo ndabon’ umsinga Ovel’ enxebenii;",
+        "Ndathabatheka luthando, ndahlanjwa izono.",
+        "Ndohlala ndivuma ngaWe Ndide ndikubone.",
+        "Ndathabatheka luthando, ndahlanjwa izono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nkosi undilungisele Indawo ekhaya;",
+        "Noxa ndingakufanele, Wena wandifela;",
+        "Undiphil’ umvuzo Kuyimpila entsha;",
+        "Noxa ndingakufanele, Wena wandifela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ndinengoma yokuvuma Ngosindiso lwaKho;",
+        "Xa ndimbona uMsindisi Ndiyakumdumisa.",
+        "Lo mzimba woba ngomnye, Sowenziwe wamtsha,",
+        "Xa ndimbona uMsindisi Ndiyakumdumisa."
+      ]
+    }
+  ],
+  "revision": 1
+}

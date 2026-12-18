@@ -1,0 +1,41 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Monto Yehowa 'Yeyi Dwom!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Monto Yehowa 'yeyi dwom!",
+        "Ayeyi ny'naa wɔ No;",
+        "Nea ɔde dom twe yɛn nna mu,",
+        "Na ɔma yɛn nnwom pa,",
+        "Na ɔma yɛn nnwom pa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ne dom no ama yɛn afa",
+        "Afe fof'ro mu bio;",
+        "Yɛde bɔhyɛ ne nnwom fof'ro",
+        "Ba yɛn Nyame anim,",
+        "Ba yɛn Nyame anim."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyankopɔn, Woayɛ yɛn adɔe",
+        "Ama yɛn nhwɛso pa;",
+        "Yɛnam Wo Ba no so de nea",
+        "Yɛwɔ nyinaa brɛ Wo,",
+        "Yɛwɔ nyinaa brɛ Wo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "U Tshimbila Na Mudzimu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U tshimbila na Mudzimu,",
+        "Zwi sumba mulalo,",
+        "Tshedza tshi sumbaho ndila,",
+        "Iyaho kha Ngwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "’da Muya mukhethwa, Ida,",
+        "U di ri awedza,",
+        "Ndi sanda zwi u tshinyaho,",
+        "Wa vha kule hanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndo di-phina, nga mulalo,",
+        "Ndi zwi ndifhelaho,",
+        "Zwi nea mbilu vhutungu,",
+        "Shango a li zwi pfi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tshifanyiso tsha vhugala,",
+        "Tshi nga vha tshinzani,",
+        "Nthuse ndi tshi late kule,",
+        "Ndi rabela Iwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

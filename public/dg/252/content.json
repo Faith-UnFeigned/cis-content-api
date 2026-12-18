@@ -1,0 +1,41 @@
+{
+  "index": "252",
+  "number": 252,
+  "title": "Que la paix de Dieu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Que la paix de Dieu reste dans vos coeurs,",
+        "Que la paix de Dieu reste dans vos coeurs!",
+        "Que sa force vous anime",
+        "Dans la joie ou dans les pleurs !",
+        "Que la paix de Dieu reste dans vos coeurs!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Que l’amour de Dieu reste dans vos coeurs,",
+        "Que l’amour de Dieu reste dans vos coeurs!",
+        "Que sa force vous anime",
+        "Dans la joie ou dans les pleurs !",
+        "Que l’amour de Dieu reste dans vos coeurs!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Que le Saint-Esprit reste dans vos coeurs,",
+        "Que le Saint-Esprit reste dans vos coeurs!",
+        "Que sa force vous anime",
+        "Dans la joie ou dans les pleurs !",
+        "Que le Saint-Esprit reste dans vos coeurs!"
+      ]
+    }
+  ],
+  "revision": 1
+}

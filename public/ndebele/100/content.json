@@ -1,0 +1,38 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Yeka Isihlobo Sethu uJesu!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yek’ is’hlobo seth’ uJesu! Othwal’ izono zethu,",
+        "Kuhl’ ukusa konke kuYe Ngako ukukhuleka.",
+        "Si yalahla ukuthula, Ngokungamnaki kwethu;",
+        "Ngoba a sikusanga-ke; Konke kuY’ uJehova."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si nenhlupo nezilingo, Kanye nenkathazo na?",
+        "Si ngahlala ngesibindi; Konke si kuse kuYe.",
+        "Sothola ngaph’ isihlobo Esinjengo Jesu na?",
+        "U sithanda esizwela; Nxa si khuleka kuYe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Si yasindwa imithwalo, Sehlulwa zihlupho na?",
+        "uJesu yisiphephelo, Nxa si khuleka kuYe.",
+        "Nom’ iz’hlobo zi kudela; Khuleka eNkosini,",
+        "Yokugon’ ikududuze Ezingalweni zaYo."
+      ]
+    }
+  ],
+  "revision": 1
+}

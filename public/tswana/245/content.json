@@ -1,0 +1,83 @@
+{
+  "index": "245",
+  "number": 245,
+  "title": "Ga Go Ina Lepe Je Lengwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ga G’ina Lepe Je Lengwe Je Le Tshwanang Le Jeso,",
+        "Ke boipelo jwa ba’ngele, Le Mokreste lefatshing."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina ...lentle...Ga go je le tshwanang jwa pelo,",
+        "Leina...lentle...Ke leina la ga Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga Go Je Le Tshwanang Najo; Bofutsaneng Jwa Pelo,",
+        "Ga go je le tshwanang najo Boitumelo jwa pelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina ...lentle...Ga go je le tshwanang jwa pelo,",
+        "Leina...lentle...Ke leina la ga Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E, Ka Jone Ke Tla Mmona, Mogang O Tla Bonala,",
+        "Ka jone A nkamogele, A nkgomotse mo moyeng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina ...lentle...Ga go je le tshwanang jwa pelo,",
+        "Leina...lentle...Ke leina la ga Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fa’ Rata Ke Mo Direle Ka Metlha Tshimong Ya’gwe,",
+        "Foo go gontle fa Jeso A Ntshegofaletsa tsotlhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina ...lentle...Ga go je le tshwanang jwa pelo,",
+        "Leina...lentle...Ke leina la ga Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Fa A Rata Gore Loso Lo Nkame Tsopa Le Swang,",
+        "Foo go gontle fa Jeso e Le boitumelo jwa me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina ...lentle...Ga go je le tshwanang jwa pelo,",
+        "Leina...lentle...Ke leina la ga Jeso."
+      ]
+    }
+  ],
+  "revision": 1
+}

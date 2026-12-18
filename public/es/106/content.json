@@ -1,0 +1,77 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Tuya es la gloria",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tuya es la gloria,",
+        "Cristo vencedor.",
+        "De la muerte invicto",
+        "eres, oh Señor.",
+        "Ángeles brillantes",
+        "vieron tu esplendor,",
+        "cuando derrotaste",
+        "muerte y dolor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuya es la gloria,",
+        "Cristo vencedor.",
+        "De la muerte invicto",
+        "eres, oh Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Resucitado,",
+        "Cristo el Salvador,",
+        "con amor invita,",
+        "quita el temor.",
+        "Cante hoy la iglesia",
+        "cántico triunfal;",
+        "Cristo ha vencido",
+        "al bastión mortal."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuya es la gloria,",
+        "Cristo vencedor.",
+        "De la muerte invicto",
+        "eres, oh Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ya no dudamos,",
+        "Príncipe inmortal:",
+        "solo tú das vida,",
+        "líbranos del mal.",
+        "Danos la victoria",
+        "por tu amor sin par;",
+        "llévanos a salvo",
+        "al eterno hogar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuya es la gloria,",
+        "Cristo vencedor.",
+        "De la muerte invicto",
+        "eres, oh Señor."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,93 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Lizgani Mbata",
+  "title_english": "Lift Up The Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lizgani mbata wose wamanye",
+        "Yesu watizengeso,",
+        "Sekererani mwimbe zisumu,",
+        "Yesu watizengeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakwizaso, wakwizaso,",
+        "Yesu watizengeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pharazganinge m'phiri na m'dambo,",
+        "Yesu watizengeso,",
+        "Wakwiza mu uchindami wake,",
+        "Yesu watizengeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakwizaso, wakwizaso,",
+        "Yesu watizengeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pharazganinge m'zinyanja mose,",
+        "Yesu watizengeso,",
+        "Pharazganingiso pose-pose,",
+        "Yesu watizengeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakwizaso, wakwizaso,",
+        "Yesu watizengeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vindindindi vikunena kuti,",
+        "Yesu watizengeso,",
+        "Mphepo na mayigha vikunena,",
+        "Yesu watizengeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakwizaso, wakwizaso,",
+        "Yesu watizengeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mitundu yakalipa timanye,",
+        "Yesu watizengeso,",
+        "Vinjeru vyandana m'charu chose,",
+        "Yesu watizengeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wakwizaso, wakwizaso,",
+        "Yesu watizengeso."
+      ]
+    }
+  ]
+}

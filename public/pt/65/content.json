@@ -1,0 +1,38 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Oh! Fronte Ensangüentada!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oh! fronte ensangüentada, em sofrimento e dor!",
+        "Cruel coroa fere Tua fronte, ó Salvador!",
+        "A turba escarnece de Tua condição,",
+        "E zomba destas dores, ferindo o coração!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sem luz estão Teus olhos; não brilham mais, assim;",
+        "Por que, Senhor, se apagam? Oh! sim, bem sei : por mim!",
+        "Tão grandes sofrimentos os meus pecados vis",
+        "Causaram ao meu Mestre, que o Sol brilhar não quis."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesus, meu grande Amigo, morreste em meu lugar!",
+        "Em dor desfaleceste, a fim de me salvar!",
+        "Palavras não expressam a minha gratidão",
+        "Por Tua imensa graça, bendita redenção!"
+      ]
+    }
+  ],
+  "revision": 1
+}

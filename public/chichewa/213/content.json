@@ -1,0 +1,69 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Nyimbo Yanga",
+  "title_english": "My Song",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu mombolo wanga, Ndinu nyimbo yanga",
+        "Mpulumutsi wabwino, Ndikamabvutika"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mombolo wanga, Ndiyimbira Inu;",
+        "Palibe bwenzi lina, Ndikondana nalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiyembekezera’nu, Mwa zaka zonsezi,",
+        "Ndikapanikizidwa, Polira misozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mombolo wanga, Ndiyimbira Inu;",
+        "Palibe bwenzi lina, Ndikondana nalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inu nokha Mbuyanga, Bwenzi ndi mtsogozi,",
+        "Ndikondetsa Inutu, Kuposa za dziko"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mombolo wanga, Ndiyimbira Inu;",
+        "Palibe bwenzi lina, Ndikondana nalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Msangalatsi ndi Inu, M’dziko la ucimo,",
+        "Ndikuganizani’nu M’zipata za m’Mwamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mombolo wanga, Ndiyimbira Inu;",
+        "Palibe bwenzi lina, Ndikondana nalo."
+      ]
+    }
+  ],
+  "revision": 1
+}

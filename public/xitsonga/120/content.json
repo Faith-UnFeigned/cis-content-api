@@ -1,0 +1,56 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Tatana Ndzi Ta Ka Wena",
+  "title_english": "Father, I Stretch My Hands To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tatana Ndzi Ta Ka Wena, Mupfuni Hi Wena;",
+        "Loko U Ndzi Fularhela, Nta Ya Kwihi Xana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndza Pfumela Ka Nyimpfana, Ndzi Nyike Matimba;",
+        "Ku Pfumaleni Ka Mina, Wa Ndzi Enerisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Tlakusa Mahlo Yanga Eka Wena Hosi;",
+        "Ndzi Nyike Vutomi Byaku, Ndzi Nga Lovi Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U Nga Ndzi Tshiki Ndzi Lova, Vula Ndzi Ta Hanya;",
+        "Ndzi Ta Wisa Ndzi Rindzela, Moya Wo Kwetsima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndzi Nga Tsaka Hosi Yanga, Loko Ndzi Ku Vona;",
+        "Ndzi Yingisa Rito Raku Na Tintswalo Taku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ndza Pfumela Hakunene, Yesu U Ndzi Fele;",
+        "Ngati Yakwe Yi Halaka, Leswaku Ndzi Pona."
+      ]
+    }
+  ]
+}

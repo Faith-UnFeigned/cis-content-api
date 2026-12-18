@@ -1,0 +1,53 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Uya Ndithanda Nam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xa awayo ugqatyana, ’Thix’ umkathalele;",
+        "Ezithanda-nje intaka, Uya ndithanda nam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Undithanda, undithanda, Uya ndithanda nam;",
+        "Kuba kwa nezincinane, Naz’ uya zithanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uhombisa inyibiba, Abuyi ayiqhole;",
+        "Ethanda intyatyambo-nje, uya ndithanda nam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Undithanda, undithanda, Uya ndithanda nam;",
+        "Kuba kwa nezincinane, Naz’ uya zithanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zenziwa ngu-Thixo zonke, Ngobukhulu bazo;",
+        "Kwa nab’ abantwana bakhe Uba thanda bonke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Undithanda, undithanda, Uya ndithanda nam;",
+        "Kuba kwa nezincinane, Naz’ uya zithanda."
+      ]
+    }
+  ],
+  "revision": 1
+}

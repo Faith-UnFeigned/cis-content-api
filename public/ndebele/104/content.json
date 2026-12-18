@@ -1,0 +1,68 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "Woza Mkhululi Omkhulu Woza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi zwe, Nkosi, ubenomsa kimi Za Mkhululi woza;",
+        "uMoya wami u fisa Wena Za Mkhululi Woza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngizulile kud’ ezintabeni; Zulile kude nekhaya.",
+        "Ma ngi thathwe ngi lethw’ es’ bayeni Za Mkhululi Woza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Asikho isiphephelo sami Za Mkhululi;",
+        "Ngi bheke ngi thole ukukhanya Za Mkhululi Woza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngizulile kud’ ezintabeni; Zulile kude nekhaya.",
+        "Ma ngi thathwe ngi lethw’ es’ bayeni Za Mkhululi Woza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Indlela yam’ i yangikhataza Za Mkhululi, Woza;",
+        "Amehlo’ ami a bheke uthando Za Mkhululi, Woza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngizulile kud’ ezintabeni; Zulile kude nekhaya.",
+        "Ma ngi thathwe ngi lethw’ es’ bayeni Za Mkhululi Woza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U ngalahl’ ukuzisola kwami Za Mkhululi, Woza;",
+        "Lalela ukukhuleka kwami Za Mkhululi, Woza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngizulile kud’ ezintabeni; Zulile kude nekhaya.",
+        "Ma ngi thathwe ngi lethw’ es’ bayeni Za Mkhululi Woza."
+      ]
+    }
+  ],
+  "revision": 1
+}

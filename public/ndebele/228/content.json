@@ -1,0 +1,65 @@
+{
+  "index": "228",
+  "number": 228,
+  "title": "Dumis’ Undumise Umkhululi Wethu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dumis’ uMdumise uMkhululi wethu!",
+        "Huba O, mhlaba! Umemezele;",
+        "NiMbabaze ‘zingelosi, Ubayethe!",
+        "Onegam’ elingcwele kakhulu,",
+        "Uyelusa uJesu ‘zimvu zAkhe.",
+        "Uyazi gona ilanga lonke"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dumisa uMdumise ubuhle bAkhe,",
+        "Dumisa ngehubo lenjabulo!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dumis’ uMdumise uMkhululi wethu;",
+        "Wafela wahluphekel’ izono!",
+        "IDwala lethu, iThemba, neNsindiso!",
+        "Babaza uMbabaze kakhulu,",
+        "Dumis’uJes’ othwal’ izono zethu",
+        "Uthand’ olupulile namandla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dumisa uMdumise ubuhle bAkhe,",
+        "Dumisa ngehubo lenjabulo!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dumis’ uMdumise uMkhululi wethu!",
+        "Amasang’ ezulu ahlokome;",
+        "UJesu uyabusa phakade,",
+        "Mthwesen’ umqhele eyiNkosi yezulu",
+        "Uyez’ uKrestu unqobe umhlaba.",
+        "Ubukhosi namandla kukuYe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dumisa uMdumise ubuhle bAkhe,",
+        "Dumisa ngehubo lenjabulo!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Ndikhokhele O Yehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikhokele, O, Yehova! Ndingumhambi, Nkosi yam;",
+        "Unamandla: Andinawo, Onobuthathaka ndim;",
+        "O, Msindisi! O, Msindisi!",
+        "NguWe olikhaka lam; NguWe olikhaka lam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lowo mthombo Wosindiso Owavulwa ngenxa yam",
+        "Mawuvele umpompoze Uzihlamb’ izono zam.",
+        "O, Msindisi! O, Msindisi!",
+        "NguWe oluncedo lwam; Nguwe oluncedo lwam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndifikile eJordane, Susa izoyiko zam;",
+        "’Zundikhaphe, sendiwela; Yiba unguMncedi wam.",
+        "O, Msindisi! O, Msindisi!",
+        "NguWe olithemba lam; Nguwe olithemba lam."
+      ]
+    }
+  ],
+  "revision": 1
+}

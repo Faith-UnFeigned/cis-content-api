@@ -1,0 +1,68 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Mutibhabhatidzezve",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tibhabhatidze nesimba guru",
+        "Muponesi uyai nerudo rwenyu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tirikukuteta, Mambo Jesuzve",
+        "Ngerudo neMweya, tibhabhatidze"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tirikuchema, hatifanire",
+        "Kubva muchitema mutisambidze"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tirikukuteta, Mambo Jesuzve",
+        "Ngerudo neMweya, tibhabhatidze"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Njiva yaMwari, dzikai kunesu",
+        "Mutikomborere ngemutsa wenyu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tirikukuteta, Mambo Jesuzve",
+        "Ngerudo neMweya, tibhabhatidze"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Inzwanyi izwi rabva kudenga",
+        "Uri mudikanwi, unondifadza"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tirikukuteta, Mambo Jesuzve",
+        "Ngerudo neMweya, tibhabhatidze"
+      ]
+    }
+  ],
+  "revision": 1
+}

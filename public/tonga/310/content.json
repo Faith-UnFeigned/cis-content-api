@@ -1,0 +1,68 @@
+{
+  "index": "310",
+  "number": 310,
+  "title": "Tabakwe Kulila",
+  "title_english": "No Sorrow There",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kunyina Masiku, Kujulu Nkubotu,",
+        "Tatukabombi Tula Kunyona A Luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tabakwe Kulila, Tabakwe Kulila,",
+        "Kujulu Nkoluli Luyando, Tabakwe Kulila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tabakalili Ko, Nkokuli Kuseka,",
+        "Yaku gusigwa Misozi, Tabakwe Kulila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tabakwe Kulila, Tabakwe Kulila,",
+        "Kujulu Nkoluli Luyando, Tabakwe Kulila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kunyina Kubisya, Nkokuli Kukoma,",
+        "Baya Kusama Bubotu Okuya Kujulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tabakwe Kulila, Tabakwe Kulila,",
+        "Kujulu Nkoluli Luyando, Tabakwe Kulila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tabakwe Kufwa ko, Boonse Iba koma,",
+        "Elyo baya kufutuka, Kukabe Kutamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tabakwe Kulila, Tabakwe Kulila,",
+        "Kujulu Nkoluli Luyando, Tabakwe Kulila."
+      ]
+    }
+  ]
+}

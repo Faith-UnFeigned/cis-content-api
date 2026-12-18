@@ -1,0 +1,38 @@
+{
+  "index": "315",
+  "number": 315,
+  "title": "Thethanani Futhi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thethanani kafuthi, Nichwayitisana;",
+        "Nijokise ngamazwi Nise bunyulwini;",
+        "Ningalingwa zihendo, sithsaba sigcinen’",
+        "Khalipha wena mhambi, Wohl’ uzuz’ ibhaso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Noba ngabam, utsh’ u-Yes’, ngomhla lowo mkhulu",
+        "Xa ndihlanganis’ aBam, Ndibakhulula mna;",
+        "Wonicocisa yena Nibe nexabiso,",
+        "Aze aningenise Ezulwini laKhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sogcob’ ebukumkanin’ Bo-Mkhululi wethu,",
+        "Sovuyiswa luthando Olungenambali;",
+        "Sibeth’ ihadi zethu, Ngengom’ ezimnandi,",
+        "Sisithi, haleluya, emaphakadeni."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Zalwani Futhi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Okukhany’ umbusi ebusuku",
+        "Weza ngensindiso, wabuz’ uJesu",
+        "Ngokusobala waphendula wathi",
+        "\"Nga u zalwa futhi!\" (Futhi)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Nga u zalwa futhi!\" (Futhi)",
+        "\"Nga u zalwa futhi!\" (Futhi)",
+        "Ngeqinis’ iqiniso, ngi thi kuwe",
+        "\"Nga u zalwa futhi!\" (Futhi)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nina ‘bantu, qaphelani izwi;",
+        "Liqotho lashiwo yiNkosi ni zve",
+        "Umlayezo kini u veze into -",
+        "\"Nga ni zalwa futhi!\" (Futhi)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Nga u zalwa futhi!\" (Futhi)",
+        "\"Nga u zalwa futhi!\" (Futhi)",
+        "Ngeqinis’ iqiniso, ngi thi kuwe",
+        "\"Nga u zalwa futhi!\" (Futhi)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nin’ enizongen’ ebukhosini,",
+        "Ni hube ingoma esigodlweni;",
+        "Ni zuze ukuphila kwaphakade;",
+        "\"Nga ni zalwa futhi!\" (Futhi)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Nga u zalwa futhi!\" (Futhi)",
+        "\"Nga u zalwa futhi!\" (Futhi)",
+        "Ngeqinis’ iqiniso, ngi thi kuwe",
+        "\"Nga u zalwa futhi!\" (Futhi)"
+      ]
+    }
+  ],
+  "revision": 1
+}

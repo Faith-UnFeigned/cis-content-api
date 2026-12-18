@@ -1,0 +1,48 @@
+{
+  "index": "381",
+  "number": 381,
+  "title": "Zuha, Moyo Wa Ka!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zuha, moyo wa ka, zuha!",
+        "U sunde ka maata;",
+        "Siyano ki tundameno,",
+        "Ku bata bupilo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ki linzwi la mupulusi,",
+        "Li nze li ku biza;",
+        "Ki yena ya fa mupuzo",
+        "Ku wena ya tokwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lipaki ze n-ata-n-ata",
+        "Za ku talimela;",
+        "U siye nzila ya kale.",
+        "Mi u zwele pili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mupulusi ya lateha",
+        "Lu kala siyano;",
+        "Mi ha lu se lu komile",
+        "Lu ta lula kapo."
+      ]
+    }
+  ],
+  "revision": 1
+}

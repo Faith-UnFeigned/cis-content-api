@@ -1,0 +1,50 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Come, Christians, Join to Sing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Come Christians, join to sing,",
+        "Alleluia! Amen!",
+        "Loud praise to Christ our King;",
+        "Alleluia! Amen!",
+        "Let all, with heart and voice,",
+        "Before His throne rejoice;",
+        "Praise is His gracious choice:",
+        "Alleluia! Amen!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Come, lift your hearts on High;",
+        "Alleluia Amen!",
+        "Let Praises fill the sky;",
+        "Alleluia! Amen!",
+        "He is our Guide and Friend;",
+        "To us He’ll condescend",
+        "His love shall never end:",
+        "Alleluia! Amen!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Praise yet our Christ again;",
+        "Alleluia! Amen!",
+        "Life shall not end the strain;",
+        "Alleluia! Amen!",
+        "On heaven’s blissful shore",
+        "His goodness we’ll adore,",
+        "Singing forevermore,",
+        "Alleluia! Amen!"
+      ]
+    }
+  ],
+  "revision": 1
+}

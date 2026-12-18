@@ -1,0 +1,65 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "'Mosalaba Togoetera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Mosalaba togoetera,",
+        "Gochia nka igoro;",
+        "Ntokwobo' emeganda y'ebibe,",
+        "Tat' otorendire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nka, nka, nka,",
+        "Gochia nka igoro,",
+        "Mosalaba togoetera,",
+        "Enka y'obwanchani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mosalaba togoetera,",
+        "Yes' otang'anire;",
+        "Ntomobwatie chimbaratero,",
+        "Nka engeg' engiya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nka, nka, nka,",
+        "Gochia nka igoro,",
+        "Mosalaba togoetera,",
+        "Enka y'obwanchani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mosalaba togoetera,",
+        "'Nchera neba embe;",
+        "Nare' oratorae buya,",
+        "Nka 'Monen' as'ore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nka, nka, nka,",
+        "Gochia nka igoro,",
+        "Mosalaba togoetera,",
+        "Enka y'obwanchani."
+      ]
+    }
+  ],
+  "revision": 2
+}

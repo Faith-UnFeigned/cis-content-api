@@ -1,0 +1,39 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Dambo La Byula",
+  "title_english": "Vale Of Beulah",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndipitira kunsi kwa dambo la cipululu,",
+        "Liri dambo lokongola lochedwa la Byula",
+        "Koma ndapezanso monse momera maluwa,",
+        "Mpulumutsi mwini wace ayenda ndi ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Palibe mthunzi wotsiriza panjira panga,",
+        "Kuunika kwa ulemerero kuwalitsa;",
+        "Am’mwamba andiyimbira nyimbo zokongola,",
+        "Apokolezana bwino kundicingamira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiri kunka ndi nsangala ku mzinda wowala,",
+        "Nsangalazo ziwalitsa njira tsiku ntsiku;",
+        "Ndasendeza zipata za mzinda wakuwala",
+        "Khwalalalo lindifitsa mzinda wa cikondi."
+      ]
+    }
+  ],
+  "revision": 1
+}

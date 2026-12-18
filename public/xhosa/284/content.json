@@ -1,0 +1,59 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Imihla Idlula",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kukhi’intliziy’ enosizi, Nomphefumlo ofayo;",
+        "Singazisa ukonwaba Ixesha lisekhona;",
+        "Singazis’ ukuvuya kolu hambo lunzima;",
+        "Okuhle singakwenza Imihla isavuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imihle . . . ivuma . . . imihla . . . ivuma,",
+        "Okuhle singakwenza imihla isavuma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Makungabikho buvila, Masikhany’ okwemini;",
+        "Izwe lizele intlungu, Nosizi olukhulu.",
+        "Izwe lizel’ inyembezi Nokukhal’ okuninzi;",
+        "Nceda bonk’ abawayo, Imihla isavuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imihle . . . ivuma . . . imihla . . . ivuma,",
+        "Okuhle singakwenza imihla isavuma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uthando lwasemhlabeni Olusibambileyo,",
+        "Masilushiy’ apha phantsi, Imihla isavuma.",
+        "Ngenxa yembewu entle, Esiyihlwayelayo,",
+        "Sohlala sinovuyo, Imihla isavuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imihle . . . ivuma . . . imihla . . . ivuma,",
+        "Okuhle singakwenza imihla isavuma."
+      ]
+    }
+  ],
+  "revision": 1
+}

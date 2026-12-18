@@ -1,0 +1,40 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Ba Lehlohonolo Ba Etsang.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Utloang mantsoe a ’Moloki, Ke mantsoe a bophelo;",
+        "Utloa, hopola Jesu O re “Ba hlohonolo ba etsang”."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba hlohonolo ba etsang taelo, Ba hlohonolo ba hlohonolo.",
+        "Re lefeela ha re utloa melao le lits’episo;",
+        "Ha re sa phethe hohle—hohle ho lehlohonolo ba etsang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bona ba tla kena metseng, ba lokolloe le sebeng;",
+        "Ba hlatsoisitsoe ba tsejoa kahohle ba je tholoana tsa bophelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba hlohonolo ba etsang taelo, Ba hlohonolo ba hlohonolo.",
+        "Re lefeela ha re utloa melao le lits’episo;",
+        "Ha re sa phethe hohle—hohle ho lehlohonolo ba etsang."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,28 @@
+{
+  "index": "306",
+  "number": 306,
+  "title": "Ndo Vhona Dzitshakha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndo vhona dzitshakha, tshakha dzothe dza shango,",
+        "Dzo ima phanda ha Mudzimu,",
+        "Ha vulwa dzibugu dza mishumo ya vhathu,",
+        "Nga muthihi vha sengiswa milandu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iwe u nnyi u sa ofhi Mudzimu,",
+        "Iwe u nnyi u sa ofhi Ragole,",
+        "Ndo vhona dzitshakha, tshakha dzothe dza shango",
+        "Dzo ima phanda ha Mudzimu."
+      ]
+    }
+  ],
+  "revision": 1
+}

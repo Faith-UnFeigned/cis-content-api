@@ -1,0 +1,48 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "Dumisa uMbusi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dumis’ uMbusi, Yen’ oiNgcwele,",
+        "Bonga ngothando lwak’olukhulu;",
+        "Sihlangu sethu Mdala wezinsuku,",
+        "Ohlala ebuhleni obunzulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Landa ngothando, hlabela ngomsa",
+        "‘NgaYe ombethe, ukukhazimla.",
+        "Indlela yAkhe I nokwesabeka;",
+        "Qaphelisisa nxa li dum’ izulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nguban’ ongasho ukondla kwAkhe?",
+        "Ku khany’ obala, ku semoyeni,",
+        "Ku yagelezela ezintabeni;",
+        "Ku yaleth’ imvula emagangeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Si ngabantwana bothuli thina,",
+        "KuWe si themba ngawo amandla;",
+        "Umusa nothando lwAkho kithina,",
+        "Sihlobo, Mvikeli wethu, Somandla."
+      ]
+    }
+  ],
+  "revision": 1
+}

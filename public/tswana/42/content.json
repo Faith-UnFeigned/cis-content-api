@@ -1,0 +1,53 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Boitumelong Re Rakana Le Ditsala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Boitumelong Re Rakana Le Ditsala Mo Fatshing",
+        "Mme go tla mogopolo wa gore re tla kgaogana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ga re ka ke ra kgaogana Gone legodimong,",
+        "Kwa fatshing ja boitumelo, Ga re na kgaogano"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Go Boipelo Tsholofelo Fa Baratwi Ba Tloga,",
+        "Gore bokhutlong rona le bona re tla nna mmogo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ga re ka ke ra kgaogana Gone legodimong,",
+        "Kwa fatshing ja boitumelo, Ga re na kgaogano"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ga Go Taetso E Ka Buiwang Gaeeng Je Lentle Jele,",
+        "Mme re tla opela kopelo Tsa kagiso gone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ga re ka ke ra kgaogana Gone legodimong,",
+        "Kwa fatshing ja boitumelo, Ga re na kgaogano"
+      ]
+    }
+  ],
+  "revision": 1
+}

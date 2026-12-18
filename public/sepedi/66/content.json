@@ -1,0 +1,72 @@
+{
+  "index": "066",
+  "number": 66,
+  "title": "Le Monate Letšatši",
+  "title_english": "O Happy Day!",
+  "hymnal_references": "AH 262 CH 310",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Le monate letšatši la",
+        "go ikgethela Mophološi",
+        "A pelo e e thabileng",
+        "E bolele thabo ya ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monate tšatši le Jeso",
+        "A nhlatswitšeng sebeng",
+        "O nthutile go rapela le",
+        "Go phela ka lethabo",
+        "Le botse tšatši le Jeso",
+        "A nhlatswitšeng sebeng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Go fedile go phethilwe",
+        "Ke wa Morena ke wa ka",
+        "O mpiditše ka latela",
+        "Ka thabela pitšo yeo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monate tšatši le Jeso",
+        "A nhlatswitšeng sebeng",
+        "O nthutile go rapela le",
+        "Go phela ka lethabo",
+        "Le botse tšatši le Jeso",
+        "A nhlatswitšeng sebeng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ikhutše hie pelo ya ka",
+        "Nagana ka dilo tše khwi",
+        "O se tloge, go Morena",
+        "yo' a ruileng tše bohlokwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monate tšatši le Jeso",
+        "A nhlatswitšeng sebeng",
+        "O nthutile go rapela le",
+        "Go phela ka lethabo",
+        "Le botse tšatši le Jeso",
+        "A nhlatswitšeng sebeng"
+      ]
+    }
+  ]
+}

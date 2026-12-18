@@ -1,0 +1,51 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Šoma Bošego Bo Etla",
+  "title_english": "Work For The Night Is Coming",
+  "hymnal_references": "CH 446",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Šoma 'šego bo etla",
+        "Šoma momesong",
+        "Šoma phoka e le ntshe",
+        "Le matšoba thunya",
+        "Šoma le sa hlatloga",
+        "Šoma mosegareng",
+        "Šoma 'šego bo etla",
+        "Mo go sa šongweng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Šoma 'šego bo ella",
+        "Šoma mosegareng",
+        "Tlatša nako mošomong",
+        "Go tla boikhutšo",
+        "Neela metsotso yohle",
+        "Se se ka bolokwang",
+        "Šoma 'šego bo etla",
+        "Mo go sa šongweng:"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Šoma 'šego bo etla",
+        "tšatši le phirima",
+        "Šoma ge le hubala",
+        "šoma le a fofa",
+        "Šoma ge le swiswala",
+        "Bošegogare",
+        "Šoma le mo swiswing",
+        "Nako e fedile"
+      ]
+    }
+  ]
+}

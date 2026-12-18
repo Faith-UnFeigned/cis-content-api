@@ -1,0 +1,49 @@
+{
+  "index": "062",
+  "number": 62,
+  "title": "Jeso Kea Go Rata",
+  "title_english": "My Jesus I Love Thee",
+  "hymnal_references": "AH 244 CH 276",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso kea go rata, kea tseba o wa ka",
+        "Ke lahla tšohle le mekgwa ya sebe",
+        "Morekolodi wa ka o m'phološi",
+        "Ge ke go ratile Jeso ke bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke go rata ka ge wen'o nthatile",
+        "Wa nthekela tshwarelo sefapanong",
+        "Ke go rata ka ge o wele mmetiwa",
+        "Ge ke go ratile Jeso ke bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tlo go rata bophelong le lehung",
+        "Ke tlo tumiša g oka sa phedile",
+        "Le go gotonya ga lehu go nkwetše",
+        "Ge ke go ratile Jeso, ke bale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Di tulo tša kgalalelo le thabo",
+        "Ke tlo go hiompha gona legodimong",
+        "Ke opele ke rvele mphapahlogo",
+        "Ge ke go ratile Jeso ke bale"
+      ]
+    }
+  ]
+}

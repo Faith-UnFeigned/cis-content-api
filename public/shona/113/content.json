@@ -1,0 +1,72 @@
+{
+  "index": "113",
+  "number": 113,
+  "title": "Achidaidza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu arikudanira kumusha, kudana iwe neni,",
+        "Arindira pamusiwo nemwoyo, Rindira iwe neni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya kum’sha, Imi maneta uya.",
+        "(Uya) (Kum’sha)",
+        "Jesu arikumudaidza kwazvo, O munyangadzi uya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Musanonoke achimudaidza Kunyengerera imwi,",
+        "Ngenyiko tisinganzwi mutsa wake, Mutsa kunewe Nemi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya kum’sha, Imi maneta uya.",
+        "(Uya) (Kum’sha)",
+        "Jesu arikumudaidza kwazvo, O munyangadzi uya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nguwa irikukasika kupfu’ra Kupfu’ra iwe neni,",
+        "Bvute, nedima, rufaro zvouya Uya kunewe neni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya kum’sha, Imi maneta uya.",
+        "(Uya) (Kum’sha)",
+        "Jesu arikumudaidza kwazvo, O munyangadzi uya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Funga ngerudo akatitsidzira Tsidzira iwe neni",
+        "Kana takatadza \\‘nosunungura, Osunungura tese."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uya kum’sha, Imi maneta uya.",
+        "(Uya) (Kum’sha)",
+        "Jesu arikumudaidza kwazvo, O munyangadzi uya"
+      ]
+    }
+  ],
+  "revision": 1
+}

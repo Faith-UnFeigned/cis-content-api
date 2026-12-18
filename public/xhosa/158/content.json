@@ -1,0 +1,53 @@
+{
+  "index": "158",
+  "number": 158,
+  "title": "Nxhama, Mini Yovuyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Isivuno sozuko sisondele, I-Nkosi ibiz’ abavuni baYo,",
+        "Kude nakufuphi sihle kakhulu, Wofika umvuni sesimlungele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Soprano: Khaulez’ ufike, Mini yovuyo; Khauleza usigoduse",
+        "Parts: Khawulez’ ufike Mini yovuyo (3) usigoduse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lomso wanaphakade uyafika, Zophela inyembezi wakufika;",
+        "Isono esenze umonakalo Sivuthuza ngomoya onengozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Soprano: Khaulez’ ufike, Mini yovuyo; Khauleza usigoduse",
+        "Parts: Khawulez’ ufike Mini yovuyo (3) usigoduse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Unencasa umsebenzi wothando! Unomsinga ovela ngaphezulu;",
+        "Simenywa luthando, lukwa sithuma; Luphethe isekile yesivuno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Soprano: Khaulez’ ufike, Mini yovuyo; Khauleza usigoduse",
+        "Parts: Khawulez’ ufike Mini yovuyo (3) usigoduse."
+      ]
+    }
+  ],
+  "revision": 1
+}

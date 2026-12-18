@@ -1,0 +1,39 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "Ke Neetše Bophelo Bjaka Ka Wena",
+  "title_english": "I Gave My Life For Thee.",
+  "hymnal_references": "AH 178 CH 230",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke go hwetše wena, Ka tšholla madi",
+        "Gore o phologe, O tsošitšwe lehung",
+        "Ka go abela bophelo, Wena o mphile eng?",
+        "Ka go abela bophelo Wena o mphile eng?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ntlong ya Tate 'seding, Kgalalelo ya ka",
+        "Di šetše swiswing, Batho ba timetšego",
+        "Ke di tlogeletše wena, O ntšhadišeditše eng?",
+        "Ke di tlogeletše wena, O ntšhadišeditše eng?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke hlokofaletše wena, Gofeta hlalošo",
+        "Bohlokong bjo bogolo, Go gontšha lebitleng",
+        "Ke go belegetše tšohle, O mpelegetše eng?",
+        "Ke go belegetše tšohle, O mpelegetše eng?"
+      ]
+    }
+  ]
+}

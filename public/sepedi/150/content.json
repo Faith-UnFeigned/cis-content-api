@@ -1,0 +1,85 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Ba Kae Babuni",
+  "title_english": "Where Are The Reapers",
+  "hymnal_references": "CH 620 AH 360",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ba kae babuni ba bunago",
+        "'Ngata di bohlokwa mašemong",
+        "Tšeang sekele tša nnete le sebete",
+        "Le se tlog go sešo phuthwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba kae babuni? Go tlo tla mang",
+        "Go newa kgalalelo ya bona?",
+        "Ke mang ya tlo re thusa go wala",
+        "dingata go tšwa mašemong?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tšwelang mapatlelong le a nyake",
+        "Mabele a ka ba bjanyeng",
+        "Nyakang mebileng se feteng selo",
+        "Phuthelang tšohle gae Godimong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba kae babuni? Go tlo tla mang",
+        "Go newa kgalalelo ya bona?",
+        "Ke mang ya tlo re thusa go wala",
+        "dingata go tšwa mašemong?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mašemo a butšwa kgole-kgole",
+        "Lefase le letile puno",
+        "Babuni ga ba gona eupša",
+        "Mošomo ke o mogolo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba kae babuni? Go tlo tla mang",
+        "Go newa kgalalelo ya bona?",
+        "Ke mang ya tlo re thusa go wala",
+        "dingata go tšwa mašemong?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tlang le disekele bana ba batho",
+        "Mme le kgoboketše bohle",
+        "Šomang mong-a-puno a be a tle",
+        "Thabang le yena punong ya 'Gwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba kae babuni? Go tlo tla mang",
+        "Go newa kgalalelo ya bona?",
+        "Ke mang ya tlo re thusa go wala",
+        "dingata go tšwa mašemong?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Bana Mhalamhala",
+  "title_english": "Ring The Bells Of Heaven",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bana Mhalamhala, Ntsako Namuntlha, U Vuyile Ku Lahlekeni;",
+        "Vona Tatana Wa N’wi Hlanganisa, No Vukarha La Karheleke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Kwetsima Tintsumi Ta Khankha, Hi Ro Risimu Ra Vahluri, Vunyingi Lebyikulu Ngopfu, Byi Yimbelela “Wa Kwetsima”."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bana Mhalamhala Ntsako Namuntlha, Mutsendzeleki U Vuyile,",
+        "Mbilu Yi Hambanile Ni Vudyoho, U Tswariwe Hi Vuntshwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Kwetsima Tintsumi Ta Khankha, Hi Ro Risimu Ra Vahluri, Vunyingi Lebyikulu Ngopfu, Byi Yimbelela “Wa Kwetsima”."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bana Mhalamhala, Tana Nkhubyeni, A Hi Tlangeleni Ku Hlula,",
+        "Bulani To Nandziha Bya Vulombe, Se U Tswariwe Hi Vuntshwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Kwetsima Tintsumi Ta Khankha, Hi Ro Risimu Ra Vahluri, Vunyingi Lebyikulu Ngopfu, Byi Yimbelela “Wa Kwetsima”."
+      ]
+    }
+  ]
+}

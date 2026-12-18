@@ -1,0 +1,39 @@
+{
+  "index": "039",
+  "number": 39,
+  "title": "Thanthwe Lolimba",
+  "title_english": "My Hope Is Built",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chiyembekezo changatu, Chili mwa Yesu Woyera",
+        "Sindikhulupira wina Koma dzina la Yesuyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndaima pa Khristu Thanthwe, Nthaka yonse ndiyo mchenga,",
+        "Nthaka yonse ndiyo mchenga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pamene Iye adzadza, Ndidzapezeke mwa Iye,",
+        "Ndiri m’chilungamo chake, Wopanda naye chifukwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndaima pa Khristu Thanthwe, Nthaka yonse ndiyo mchenga,",
+        "Nthaka yonse ndiyo mchenga."
+      ]
+    }
+  ],
+  "revision": 1
+}

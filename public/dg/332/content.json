@@ -1,0 +1,74 @@
+{
+  "index": "332",
+  "number": 332,
+  "title": "Comme un souffle fragile",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "Comme un souffle fragile,",
+        "Ta parole se donne;",
+        "Comme un vase d'argile,",
+        "Ton amour nous façonne."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ta parole est murmure,",
+        "Comme un secret d'amour,",
+        "Ta parole est blessure",
+        "Qui nous ouvre le jour."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Comme un souffle fragile,",
+        "Ta parole se donne;",
+        "Comme un vase d'argile,",
+        "Ton amour nous façonne."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ta parole est naissance,",
+        "Comme on sort de prison,",
+        "Ta parole est semence",
+        "Qui promet la moisson."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Comme un souffle fragile,",
+        "Ta parole se donne;",
+        "Comme un vase d'argile,",
+        "Ton amour nous façonne."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ta parole est partage,",
+        "Comme on coupe du pain,",
+        "Ta parole est passage",
+        "Qui nous dit un chemin."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Comme un souffle fragile,",
+        "Ta parole se donne;",
+        "Comme un vase d'argile,",
+        "Ton amour nous façonne."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "E Tla Ba Neng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke nako e kae ’Moloki Re ntse re letile?",
+        "Re khathetse lipelo, Ke ho lieha ha Hau,",
+        "E tla ba teng neng nako, E fetang ea meso,",
+        "Tsatsi la khalalelo \"Ho batho ba Hao\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke nako e kae Morena, U sa re tlohetse,",
+        "O liehile ho tla, Ho lumela bonyane;",
+        "Re bona bahlanka ba Hao ba tebile sebeng,",
+        "Ba seng bakae ba rona ba itukisitseng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U tsose batho ba Hao, U romele pitso;",
+        "Bahalaleli ba re ’\"Moloki o haufi\",",
+        "A re khantseng mabone, Re itlame matheka,",
+        "Bohle ba itukise ho bona Morena."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "322",
+  "number": 322,
+  "title": "Sebeza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A lu sebeze! Lu batanga ba Jesu,",
+        "A lu ye mwa nzila ya Mulena' luna:",
+        "Mi linzwi la Hae lit a lu matafaza;",
+        "Lu eze ka maata lika kamukana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sebeza, ...sebeza ...",
+        "Sebeza, ...sebeza ...",
+        "Lu sepe ... lu tone ...",
+        "Lu sebeze mane A te."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A lu sebeze! Ba ba lapile b ace,",
+        "Ba ba katezi ba iswe kwa siliba;",
+        "Lu ta fumana kanya fa sifapano,",
+        "Ha lu nzi lu li, 'bupilo ha bu lekwi!'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sebeza, ...sebeza ...",
+        "Sebeza, ...sebeza ...",
+        "Lu sepe ... lu tone ...",
+        "Lu sebeze mane A te."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A lu sebeze! Musebezi u teni,",
+        "Mubuso wa lififi u se u tawa;",
+        "Mi libizo la Jehova lit a tuma,",
+        "Ha ku nze ku twi, 'bupilo ha bu lekwi'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sebeza, ...sebeza ...",
+        "Sebeza, ...sebeza ...",
+        "Lu sepe ... lu tone ...",
+        "Lu sebeze mane A te."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A lu sebeze! Mane kwa maungulo,",
+        "Katulo i tata, bakutuli bat a;",
+        "Lu yo ina mwa munzi wa ba ba liuluzwi,",
+        "Lu ta 'na lu li 'bupilo ha bu lekwi'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sebeza, ...sebeza ...",
+        "Sebeza, ...sebeza ...",
+        "Lu sepe ... lu tone ...",
+        "Lu sebeze mane A te."
+      ]
+    }
+  ],
+  "revision": 1
+}

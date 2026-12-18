@@ -1,0 +1,38 @@
+{
+  "index": "340",
+  "number": 340,
+  "title": "Saudade",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Da linda pátria estou mui longe, triste eu estou;",
+        "Eu tenho de Jesus saudade; quando será que vou?!",
+        "Passarinhos, belas flores, fazem-me almejar",
+        "As maravilhas e esplendores do meu celeste lar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cristo me deu fiel promessa, vem me buscar;",
+        "Meu coração está com pressa, eu quero já voar.",
+        "Meus pecados eram muitos, e culpado sou,",
+        "Mas o Seu sangue põe-me limpo, e para a pátria vou."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Qual filho, do seu lar, saudoso, eu quero ir;",
+        "Qual passarinho para o ninho, eu quero ao Céu subir.",
+        "É fiel, a vinda é certa; quando, não o sei,",
+        "Mas Ele me achará alerta; com Ele ao Céu irei!"
+      ]
+    }
+  ],
+  "revision": 1
+}

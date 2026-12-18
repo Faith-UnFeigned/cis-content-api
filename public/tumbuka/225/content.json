@@ -1,0 +1,75 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Wamkhristu Wuka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wamkhristu wuka yalangula Fumu,",
+        "Vwala vya nkhondo na lupanga m'woko,",
+        "Kumana na m'rwani ruta wofi cha!",
+        "Yima ukhwime jiso pa murwani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima khwima, yima khwima,",
+        "yima khwima, Jiso pa murwani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwali ni m'suzgo pwerera umanye,",
+        "Lawiska m'nthazi wangakupweteka,",
+        "warwani mbanandi uti utonde,",
+        "Yima ukhwime jiso pa murwani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima khwima, yima khwima,",
+        "yima khwima, Jiso pa murwani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mlimo wa Fumu uwukolerere,",
+        "Linda, ulimbe, urwe, uthereske,",
+        "Kose warongozge ruta m'chikanga,",
+        "Yima ukhwime jiso pa murwani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima khwima, yima khwima,",
+        "yima khwima, Jiso pa murwani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ungadondanga mrongozgi walipo,",
+        "Wakupa \"chizi na kusanguruska,",
+        "Chitemwa chake nga ndi mronga m'bozwa,",
+        "Yima ukhwime jiso pa murwani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima khwima, yima khwima,",
+        "yima khwima, Jiso pa murwani."
+      ]
+    }
+  ]
+}

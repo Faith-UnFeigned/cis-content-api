@@ -1,0 +1,85 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Se Sengwe Ka Jeso",
+  "title_english": "More About Jesus",
+  "hymnal_references": "AH 109 CH 154",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bogolo ka Jeso ke tsebe",
+        "Bogolo ka mogau ke bontšhe",
+        "Ke kgone poloko ya 'Gwe",
+        "Lerato la yo'a nkhwetšeng:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo ka Jeso",
+        "Bogolo ka Jeso",
+        "Ke bone poloko ya 'Gwe",
+        "Lerato la yo a nkhwetšego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bogolo ka Jeso k'ithute",
+        "Ke tsebe go rata ga 'Gwe",
+        "Ke rutwe ke moya wa 'Gwe",
+        "O montshe dilo tša Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo ka Jeso",
+        "Bogolo ka Jeso",
+        "Ke bone poloko ya 'Gwe",
+        "Lerato la yo a nkhwetšego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bogolo mantšu a Jeso",
+        "Ke bolele le Morena",
+        "Ke theetse ntšu la 'Gwe",
+        "E be polelo tša nnete"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo ka Jeso",
+        "Bogolo ka Jeso",
+        "Ke bone poloko ya 'Gwe",
+        "Lerato la yo a nkhwetšego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bogolo ka tulo sa 'Gwe",
+        "Khumo tumišong ya 'Gwe",
+        "Bogolo ka 'goši bja 'Gwe",
+        "Le ka go tla ga Morena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bogolo ka Jeso",
+        "Bogolo ka Jeso",
+        "Ke bone poloko ya 'Gwe",
+        "Lerato la yo a nkhwetšego"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "O Worship the King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O worship the King, all glorious above,",
+        "O gratefully sing His wonderful love;",
+        "Our shield and defender, the Ancient of days,",
+        "Pavilioned in splendor, and girded with praise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O tell of His might, O sing of His grace,",
+        "Whose robe is the light, whose canopy space;",
+        "His chariots of wrath the deep thunder-clouds form,",
+        "And dark is His path on the wings of the storm."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thy bountiful care, what tongue can recite?",
+        "It breathes in the air, it shines in the light;",
+        "It streams from the hills, it descends to the plain,",
+        "And sweetly distils in the dew and the rain."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Frail children of dust, and feeble as frail,",
+        "In Thee do we trust, nor find Thee to fail;",
+        "Thy mercies, how tender! how firm to the end!",
+        "Our Maker, Defender, Redeemer, and Friend!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,69 @@
+{
+  "index": "149",
+  "number": 149,
+  "title": "Enda Mu Lubuto",
+  "title_english": "Walk In The Light",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E-nda mu lubuto wape-lwa lukutungulule,",
+        "'Mupa-shi kufuma ku mulu, Winga fumye mfifi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E-nda mu lubuto, E-nda mu lubuto,",
+        "E-nda mu lubuto, Mu lubuto ulwa Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Enda mu lubuto lwe landwe, shiwi lya kwa Lesa,",
+        "Lula batungulula bonse, 'Ba cine 'ba Mfumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E-nda mu lubuto, E-nda mu lubuto,",
+        "E-nda mu lubuto, Mu lubuto ulwa Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na-ngu mwabe mfifi ‘mo leya, Enda mu lubuto,",
+        "Mfifi ‘letina ulubuto, Ku kwisa kwa Mfumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E-nda mu lubuto, E-nda mu lubuto,",
+        "E-nda mu lubuto, Mu lubuto ulwa Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "E-nda mu lubuto ulwakwe, Elyo 'kamutemwa.",
+        "Kumu-temwa pano pa ca-lo, Cikacila kulya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E-nda mu lubuto, E-nda mu lubuto,",
+        "E-nda mu lubuto, Mu lubuto ulwa Mfumu."
+      ]
+    }
+  ],
+  "revision": 1
+}

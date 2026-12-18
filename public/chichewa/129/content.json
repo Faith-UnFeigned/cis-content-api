@@ -1,0 +1,60 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Yesu Mnalonjeza",
+  "title_english": "Jesus, Come And Bless Us",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu mnalonjeza, Kuti komwetu",
+        "Asonkhana ’tatu, Muli komweko;",
+        "Tikukhulupira, Tigwadira ’Nu;",
+        "Yesu, mtidalitse, Mkhale nafetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, mtidalitse Popemphera ’fe;",
+        "Yesu, mtidalitse, Mkhale mfupimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mnasonkhana nafe Nthawi zonsezo,",
+        "Tikusowaninso Mpaka mapeto;",
+        "’Dzani, Mpulumutsi, Mtidalitsenso;",
+        "Mutimvere ife, Tikupempha ’Nu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, mtidalitse Popemphera ’fe;",
+        "Yesu, mtidalitse, Mkhale mfupimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu, mtithangate Poyimbira ’Nu,",
+        "Pempho lili lonse Mlilandiretu;",
+        "Chikh’lupiro chathu Mchikulitsenso;",
+        "Mdzaze ’fe chikondi, Ndi ku’nikanso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, mtidalitse Popemphera ’fe;",
+        "Yesu, mtidalitse, Mkhale mfupimo."
+      ]
+    }
+  ],
+  "revision": 1
+}

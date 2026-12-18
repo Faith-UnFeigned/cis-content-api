@@ -1,0 +1,48 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Telna O Yaye Ruoth Jehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Telna O yaye Ruoth Jehova,",
+        "Kuom wuodha e piny marach;",
+        "An anyap to in gi teko",
+        "Juka gi lueti matek",
+        "Kuon mar polo",
+        "Kuon mar polo,",
+        "Pidha nyaka yieng` chutho",
+        "(yieng` chutho)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yaw koro soko mar lerni",
+        "Kama pi ngima wuokie;",
+        "Ket bor Polo maber mogwedhi",
+        "Telna e wuodha duto;",
+        "Ruoth molocho",
+        "Ruoth molocho,",
+        "Bed teko g`okumba (gokumba)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka wuotho e geng aoch Jordan",
+        "Mi mondo luocha olal;",
+        "Ruodh ruodhi makelo ngima",
+        "Kel ngima loka Kanaan;",
+        "Wende ma paki",
+        "Wende ma paki,",
+        "Ana wer nigi pile (wer pile)."
+      ]
+    }
+  ],
+  "revision": 2
+}

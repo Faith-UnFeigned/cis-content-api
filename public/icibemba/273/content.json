@@ -1,0 +1,54 @@
+{
+  "index": "273",
+  "number": 273,
+  "title": "Shintilila Mu Maboko",
+  "title_english": "Lean On His Arms",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Shinti-lila we pali Ye-su, A-kula kwafwa Kula kwafwa;",
+        "Nga wa-cetekela kute-mwa, Uke-mba ulwimbo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shinti-lila, Mucetekele; Shinti-lila. Mu luse lwakwe;",
+        "Shinti-Iila, Mona ku mulu, Ba, muma-boko yakwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Shinti-lila we pali Ye-su, A-kabu-tishe-, Nshila yobe;",
+        "Konka uko alekutwa-la; Umfwe shiwi lyakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shinti-lila, Mucetekele; Shinti-lila. Mu luse lwakwe;",
+        "Shinti-Iila, Mona ku mulu, Ba, muma-boko yakwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Shinti-lila we pali Ye-su, Mu-shile fyonse-, Shile lyonse:",
+        "Aba no kutemwa no lu-se, Ala-mona fyonse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shinti-lila, Mucetekele; Shinti-lila. Mu luse lwakwe;",
+        "Shinti-Iila, Mona ku mulu, Ba, muma-boko yakwe"
+      ]
+    }
+  ],
+  "revision": 1
+}

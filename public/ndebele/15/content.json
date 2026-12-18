@@ -1,0 +1,68 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "UJes’ U Yangithanda!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "UJes’ u yangithanda,  Ku sho uMbhalo wAkhe",
+        "NgabAkhe nabantwana, U ngamandl’ abo bonke"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yangithanda, Yebo, uJesu;",
+        "U yangithanda, Ngitshelwa uMbhalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "uJes’ u yangithanda, NguYe owangifela",
+        "Wafa ngenxa yothando, Izulu walivula"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yangithanda, Yebo, uJesu;",
+        "U yangithanda, Ngitshelwa uMbhalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "uJes’ u yangithanda, Nanxa ngi gula lapha",
+        "Ngi sosizini namhla, UJes’ u yangilinda"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yangithanda, Yebo, uJesu;",
+        "U yangithanda, Ngitshelwa uMbhalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "uJes’ u yangithanda, Wohlal’ eduze nami;",
+        "Phambili u zofika, Angiph’ umqhele nami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yangithanda, Yebo, uJesu;",
+        "U yangithanda, Ngitshelwa uMbhalo"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "Mbuli Jesu",
+  "title_english": "More Like Jesus",
+  "hymnal_references": "CS 286",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Andibe mbuli Jesu, Lyoonse akal &#212;ambebo,",
+        "Kondizuzya kuumuna,",
+        "Ndibambe mbuli nziba, Andibe mbuli Jesu,",
+        "Mulweendo lwangu loonse,",
+        "Ndacetala mumuya, Mufutuli ba andime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuti komvwa kulila ikwa ba cikwaangala",
+        "Ulangisya tuyuni ambebo ulandimvwa;",
+        "Undiyisya kupona akundi lekelela;",
+        "Ndasalala mumoyo Mufutuli ba andime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Andibe mbuli Jesu Lyoonse nendi paila;",
+        "Ndyookezye munsi lyakwe kuli kuumuna kwini",
+        "Nda zyalululwa ime muluyando wandiita,",
+        "Ndavuba mulusyomo, Mufutuli ba andime"
+      ]
+    }
+  ]
+}

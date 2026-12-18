@@ -1,0 +1,59 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Beulah Nyika Yakanaka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiri kufamba munyika, Musina nechiro",
+        "Asi imwi makazadza, Nzira nemaruva",
+        "Nyika iyi yeBeulah, Yakanaka kwazvo",
+        "Nokuti ndinaye Tenzi, Zuva nesikati"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika yakanaka kwazvo, ndinoidisisa",
+        "Nyika iyi yechitsidzo ndiri kuivona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hakuna nebvute rose, Kana nedimazve",
+        "Mbiri yenyu inovepo, Zuva nevusiku",
+        "Nzvimbo dzakanaka, Dzinoimba nengirozi",
+        "Dzino nzvikwa kwese kwese, Dzondifadza ini"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika yakanaka kwazvo, ndinoidisisa",
+        "Nyika iyi yechitsidzo ndiri kuivona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndozofamba murufaro, Kumusha wedenga",
+        "Mwoyo wangu unofara, Zuva nesikati",
+        "Mazambara ekudenga, Ndave petyo navo",
+        "Nekuti nzira iyoyi, Ndeye kumusoro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika yakanaka kwazvo, ndinoidisisa",
+        "Nyika iyi yechitsidzo ndiri kuivona"
+      ]
+    }
+  ],
+  "revision": 1
+}

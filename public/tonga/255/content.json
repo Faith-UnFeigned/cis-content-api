@@ -1,0 +1,40 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Ndakuyanda Jesu",
+  "title_english": "I Need Thee Precious Jesus",
+  "hymnal_references": "CS 620 AH 605 AH 32 SDAH 484",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndilakuyanda Jesu nkambo ndimucete,",
+        "Ndimwenzu uli mu lwendo I lwa ku julu,",
+        "Luyando lwa ba Jesu lundikomanisye,",
+        "Lundisololele mukwenda kwangu konse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndilayanda moyo wa Jesu Undizuzye,",
+        "Undi gusye muma sukusyo a mu kuusa,",
+        "Ndayanda moza wako undiyisye kwako,",
+        "Unditondezye Jesu ndiye ku Ciingano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndilakuyanda Jesu kuti nkakubone,",
+        "Uli a cuuno ca bwami utamani",
+        "Wakatila bulowa kuti ndikomane,",
+        "Kukwiimbila nyimbo zya kuku lumbaizya,",
+        "A &#208; ME &#208; NI."
+      ]
+    }
+  ]
+}

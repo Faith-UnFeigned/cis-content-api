@@ -1,0 +1,65 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "Igw' Eriogi Ri'Omorisia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Igw'eriogi ri'Omorisia,",
+        "Korw'eror' Omosunte ime;",
+        "Korangeria 'ng'ondi 'nsiru,",
+        "Korw'obweri bw'omorisia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chirete, chirete,",
+        "korwa rinani ri'ebibe;",
+        "Chirete, chirete,",
+        "chirete ase Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ng'okomokony'omorisia,",
+        "Korigia 'ng'ondi chinsiru;",
+        "Ng'ogochiirania bweri,",
+        "Chitangwe korw'obokendu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chirete, chirete,",
+        "korwa rinani ri'ebibe;",
+        "Chirete, chirete,",
+        "chirete ase Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Igwa chikwan'eroro ime,",
+        "As'ebitunw'ebitambe;",
+        "'Gw'Omonen'ogotomire,",
+        "'Gend'ondigerie ching'ondi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chirete, chirete,",
+        "korwa rinani ri'ebibe;",
+        "Chirete, chirete,",
+        "chirete ase Yeso."
+      ]
+    }
+  ],
+  "revision": 2
+}

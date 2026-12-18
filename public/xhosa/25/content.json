@@ -1,0 +1,68 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Ndinikela Konke",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Konke Yesu ndinikela,  Ndinikela ngesisa;",
+        "Ndithembela njalo kuwe, Ndiphile nawe apha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyanikela, Ndiyanikela;",
+        "Konke kuye u-Msindisi, ndiyanikela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Konke Yesu ndinikela, Ndiguq’ ezinyaweni",
+        "’Nzuzo yomhlaba ndadela, Thatha Yesu, ndithathe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyanikela, Ndiyanikela;",
+        "Konke kuye u-Msindisi, ndiyanikela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Konke Yesu ndinikela Ndenze ngcwele, Msindisi;",
+        "Ndiphe owaKho u-Moya, Wen’ Ungowam ’ngenene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyanikela, Ndiyanikela;",
+        "Konke kuye u-Msindisi, ndiyanikela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Konke Yesu ndinikela, Ndiv’ umlilo ongcwele;",
+        "Nal’ uvuyo losindiso, Lube kuye uzuko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyanikela, Ndiyanikela;",
+        "Konke kuye u-Msindisi, ndiyanikela."
+      ]
+    }
+  ],
+  "revision": 1
+}

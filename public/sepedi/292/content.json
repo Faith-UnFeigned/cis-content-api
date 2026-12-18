@@ -1,0 +1,66 @@
+{
+  "index": "292",
+  "number": 292,
+  "title": "Diatlanyana Tše Pedi",
+  "title_english": "Two Little Hands",
+  "hymnal_references": "AH 462 CS 251",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Atlana tše pedi go šomela Jeso",
+        "Lelengwana go mo tumiša",
+        "Ditsebjana tša go theetša",
+        "Lentšwana la go opela!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena, re atle",
+        "mešomong bonyenyaneng",
+        "Morena, re atle",
+        "Go ithuta Wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Maottwan 'a mabedi go sepela tsela",
+        "Go ya magodimong godimo",
+        "Mahloan'a mabedi go bala Beibele",
+        "Go ruta 'rato la Jeso!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena, re atle",
+        "mešomong bonyenyaneng",
+        "Morena, re atle",
+        "Go ithuta Wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pelwana go e nea Jeso",
+        "Noyana o tee go o phološa",
+        "Bophelwana bo tee go mo šomela",
+        "Nna fela go ba wa Gagwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena, re atle",
+        "mešomong bonyenyaneng",
+        "Morena, re atle",
+        "Go ithuta Wena"
+      ]
+    }
+  ]
+}

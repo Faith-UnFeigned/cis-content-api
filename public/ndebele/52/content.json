@@ -1,0 +1,38 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Woza Mthombo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Woza, Mthombo wez’ busiso, Wena wokudunyiswa;",
+        "Imifula eyomusa, I fanel’ ukubongwa;",
+        "Ngi fundis’ ukuhlonipha, Umusa wAkho kimi;",
+        "Eyam’ inhiziyo y’ophe, Ngothando lwAkho kimi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mina ngi zozifunela, Ilitshe lokuphepha;",
+        "Ngomsa wAkho ngothembela, Ekufiken’ ekhaya;",
+        "uJesu wangingenisa, Emhlambini owAkhe",
+        "Engozini ngasindiswa, Ngalo igazi lAkhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi necala elikhulu, Ngomusa owangipha;",
+        "Vumel’ ukulunga Krestu, Ku ngi buyise namhla;",
+        "‘Nkosi, ngi ses’ebubini, Ngi thoba phambi kwakho;",
+        "Nansi inhliziyo yami, Beka uphawu lwAkho."
+      ]
+    }
+  ],
+  "revision": 1
+}

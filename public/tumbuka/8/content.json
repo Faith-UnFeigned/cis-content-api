@@ -1,0 +1,65 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Pakuchema Fumu Yane",
+  "title_english": "When The Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pakuchema Fumu yane, pakumara kwa charu,",
+        "Pakwiza zuwa lira lakuwara.",
+        "Para watuwa wose wakukumana na Yesu,",
+        "Ndamkusangwa nayo kwa myirayira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakuchema Fumu yithu ('mwe Fumu)",
+        "Pakuchema Fumu yithu ('mwe Fumu)",
+        "Pakuchema Fumu yithu,",
+        "Tamkusangwa nayo kwa myirayira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "wakufwira mwa Yesu pakufuma mu malaro,",
+        "Tamkumana nawo pa nyengo iyi.",
+        "Pakuwuka kwa watuwa kukumana na Yesu,",
+        "Ndamsekelera nayo myirayira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakuchema Fumu yithu ('mwe Fumu)",
+        "Pakuchema Fumu yithu ('mwe Fumu)",
+        "Pakuchema Fumu yithu,",
+        "Tamkusangwa nayo kwa myirayira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tikoreske kumlimira mlimo mpaka ku nyifwa,",
+        "Tipharazge m'charu chose cha pasi,",
+        "Pakumalizga milimo na umoyo wa m'charu,",
+        "Taya m'mwemwetera pakukumana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pakuchema Fumu yithu ('mwe Fumu)",
+        "Pakuchema Fumu yithu ('mwe Fumu)",
+        "Pakuchema Fumu yithu,",
+        "Tamkusangwa nayo kwa myirayira."
+      ]
+    }
+  ]
+}

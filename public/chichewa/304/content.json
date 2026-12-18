@@ -1,0 +1,41 @@
+{
+  "index": "304",
+  "number": 304,
+  "title": "Atate Wa Kumwambako",
+  "title_english": "Father, Son, And Spirit",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Atate wa kumwambako, Munaombla ife ndi",
+        "Cikondi canu cijaco, Tiyamikira inutu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ambuye Yesu ndinutu, Munabadwira anthu ’fe",
+        "Munatifera tonse fe, Tiyamikira Inutu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mzimu woyera m’timamo, Tiyeretsedwe ndinunso,",
+        "Munatisunga bwinoli, Tiyamikira Inutu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Atate, Mwana, Mzimunso, Ndinu atatu mmodzitu,",
+        "Ocimwa tinipemphhako, Mutikhululukire ’fe."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "185",
+  "number": 185,
+  "title": "U Vha Hone",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ri imba nga shango lavhudi, shango li takadzaho,",
+        "Ri renda vhukhethwa halo, na vhudzulo ho nakaho,",
+        "Na dzindila dza musuku, na mitsheto i penyaho,",
+        "li a mangadza vhukuma, li a takadza ngangoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hafho a hu tshe tshivhi na vhutungu a hu tshe na,",
+        "Afho milingo a iho, hu na dakalo lihulu,",
+        "Zwiambaro ndi zwikhethwa, hu na lufuno luhulu,",
+        "Khatsho tshivhidzo tsha tanzhe, hu do takadza nga Maanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U lugele litadulu, nne ndi do di phina hone,",
+        "Ri do ya shangoni helo, ri na vhuhosi vhuhulu,",
+        "Na vharunwa vhakhethwa, na Yesu nga Ene mune,",
+        "Ri do di vha navho tshothe, misi yothe ngei tadulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

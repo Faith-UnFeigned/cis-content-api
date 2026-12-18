@@ -1,0 +1,39 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Lakith’ Izwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lakith’ izw’ ekhaya, Zwe lenkululeko!",
+        "Le akumnyam’ ekhaya, Alisibekeli",
+        "Ngifis’ ekhaya kithi, Iy’khal’ inhliziyo",
+        "Abukho ub’hlung’ ekhaya, Lapho ngiya khona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eyam’ iNkos’ ekhaya, Nezidalw’ ezinhle!",
+        "Asikh’ ison’ ekhaya, Akhuko ‘isilingo!",
+        "Kuhutshw’ ingoma ekhaya, Ikhal’ endlebeni;",
+        "Uma ngicabang’ ekhaya, Inyembezi zehle;",
+        "Uma ngicabang’ ekhaya, Inyembezi zehle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abakhiley’ ekhaya, Bang’qhwebela kubo,",
+        "La lungekho usizi, Olungen’ ekhaya,",
+        "O, ngezwe lakith’ el’hle!, O ngokuphumula!",
+        "Krestu sibuyis’ ekhaya, Ngothand’ ol’hlengayo."
+      ]
+    }
+  ],
+  "revision": 1
+}

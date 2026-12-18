@@ -1,0 +1,73 @@
+{
+  "index": "179",
+  "number": 179,
+  "title": "Mona Shibwinga",
+  "title_english": "Behold The Bridegroom",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushe wate-yanishisha shibwinga ngaisa?",
+        "Bushe iwe wamuteyanishisha iwe;",
+        "Moneni Aisa isa fwalila umukumanye, shibwinga Aisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mona shibwinga Aisa Aisa! Mona fwalila Aisa Aisa!",
+        "Mona shibwinga Aisa Aisa! Iteyanishishe shibwinga Aisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Butisheni inyaIi shenu shibeke lyaisa;",
+        "Butisheni inyaIi shenu shibeke shibeke;",
+        "Alaisa fye bwangu, Iteya-nyeni! Alaisa fye nombaline"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mona shibwinga Aisa Aisa! Mona fwalila Aisa Aisa!",
+        "Mona shibwinga Aisa Aisa! Iteyanishishe shibwinga Aisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bonse tuka-yo kumusengela 'lyaisa!",
+        "Bonse tuka-yo kumusengela 'lyaisa!",
+        "Cacine akesa akesa! Bonse tukaya kuya kumanya shibwinga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mona shibwinga Aisa Aisa! Mona fwalila Aisa Aisa!",
+        "Mona shibwinga Aisa Aisa! Iteyanishishe shibwinga Aisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tukemba pamofye aleluya ‘lyaisa!",
+        "Tukemba pamofye aleluya ‘lyaisa!",
+        "Mone'na isa isa natwimbe bonse moneni shibwinga isa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mona shibwinga Aisa Aisa! Mona fwalila Aisa Aisa!",
+        "Mona shibwinga Aisa Aisa! Iteyanishishe shibwinga Aisa."
+      ]
+    }
+  ],
+  "revision": 1
+}

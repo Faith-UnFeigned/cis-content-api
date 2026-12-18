@@ -1,0 +1,38 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Jesu Ha Biza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu h'a biza, u te, muezalibi!",
+        "Ha lu ku lapelela, u te , wena!",
+        "Ki nako ye nde, u te, muezalibi!",
+        "Ki nako u mu zibe, muezalibi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na u lwezi hahulu, ta sisinyi!",
+        "Jesu u ta ku tusa, ta sisinyi!",
+        "Jesu h'a pumi, wena, ta sisinyi!",
+        "U ta ku liulula,ta sisinyi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Teeleza, wa ku tokwa, ta sisinyi!",
+        "Ta, u fiwe mbuyoti, ta sisinyi!",
+        "Jesu h'a biza, wena, ta sisinyi!",
+        "H'a lu ku lapelela, ta sisinyi!"
+      ]
+    }
+  ],
+  "revision": 1
+}

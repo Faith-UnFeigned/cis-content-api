@@ -1,0 +1,52 @@
+{
+  "index": "334",
+  "number": 334,
+  "title": "Nimumenyesh'Abantu Bose",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nimumenyesh'abantu bose ko Yes'ari hafi,",
+        "Is'imurikirwe n'umucyo, Maze Yes'agaruke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimusingiz'uwo Mwana w'Intama watambwe,",
+        "Nimwamamaze ko Yes'agiye kwima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Amahanga yasubiranyemo, Muyaburire,",
+        "Is'imurikirwe n'umucyo, Maze Yes'agaruke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimusingiz'uwo Mwana w'Intama watambwe,",
+        "Nimwamamaze ko Yes'agiye kwima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bana b'Imana, Nimuririmbe, Muyih'ikuzo,",
+        "Hahirw'ababa maso, Bukarinda butandukana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimusingiz'uwo Mwana w'Intama watambwe,",
+        "Nimwamamaze ko Yes'agiye kwima."
+      ]
+    }
+  ]
+}

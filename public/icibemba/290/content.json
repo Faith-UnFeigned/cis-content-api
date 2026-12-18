@@ -1,0 +1,54 @@
+{
+  "index": "290",
+  "number": 290,
+  "title": "Bombela Imfumu",
+  "title_english": "Toiling For Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Temwa temwa bombela Imfumu Twafuma bonse ne mitima;",
+        "Kubombela conse atulanga. No busumino tukacita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo-mbela Yesu. Tuleya ifwe tuleimbila.",
+        "Bo-mbela Yesu, Muno mwibala lyakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwanga kwanga tusose ilandwe. Muno calo ku bantu bonse:",
+        "Kristu ulubuto lwakwa Tata, Wene aletupala nomba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo-mbela Yesu. Tuleya ifwe tuleimbila.",
+        "Bo-mbela Yesu, Muno mwibala lyakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fuka fuka konke Mfumu Yesu. Mu fyonse Wene aendele;",
+        "Nkatangilile bambi ku Mfumu. Bamonemo Mwana wa Mpanga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo-mbela Yesu. Tuleya ifwe tuleimbila.",
+        "Bo-mbela Yesu, Muno mwibala lyakwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

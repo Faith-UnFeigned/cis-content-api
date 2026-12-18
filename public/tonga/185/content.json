@@ -1,0 +1,39 @@
+{
+  "index": "185",
+  "number": 185,
+  "title": "Kuba Kooko",
+  "title_english": "To Be There",
+  "hymnal_references": "CS 902 AH 422 CH 199 SDAH 434",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tuamba azileleko, Zya nyika eyo imbotu;",
+        "Nyika ya nkuko nimbotu, Aku kala nkuko konse;",
+        "Tulakanana anzila, Abwanda busalalisya;",
+        "Kula komanisya bobo, Na kwaba kukala nkuko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuamba kwanguluka, Mucibi amu masunko,",
+        "Kuzwa mu masunko manji, Ncibotu buti kubako,",
+        "Tula kanana luyando, Aminjila yabasale,",
+        "Inkamu ya bana Leza, Ncibotu buti kubako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu masunko amu kuusa, Muya wangu kotambula;",
+        "Kufwambaana ndikazyibe, Bubotu bwa kunyik&#213;eyo.",
+        "Tuya kwendenda mu myunda, Mu bulemu bu mwekesya,",
+        "Basale abangele kuya, A Jesu uya kubako."
+      ]
+    }
+  ]
+}

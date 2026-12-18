@@ -1,0 +1,53 @@
+{
+  "index": "147",
+  "number": 147,
+  "title": "Nditsalele Kufuphi Nawe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nditsalele kuwe Bawo wam, Mandiwolwe nguWe;",
+        "Undisongel’ ezingalweni, Ndifun’ ukuphumla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufuphi nawe, Nkosi, Nditsale ndize kuwe;",
+        "Nditsale wena ndize kuwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nditsalele kuWe, Msindisi, Sobe ndikushiye;",
+        "Mandiziv’ iingalo zaKho kum, Sobe ndihilize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufuphi nawe, Nkosi, Nditsale ndize kuwe;",
+        "Nditsale wena ndize kuwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nditsale, Moya oyiNgcwele, Mandifane naWe;",
+        "Ndihlambulule, ndingcwalise, Ndide ndibe ngcwele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kufuphi nawe, Nkosi, Nditsale ndize kuwe;",
+        "Nditsale wena ndize kuwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

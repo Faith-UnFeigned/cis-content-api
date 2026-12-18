@@ -1,0 +1,32 @@
+{
+  "index": "475",
+  "number": 475,
+  "title": "Balm in Gilead",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "There is a balm in Gilead to make the wounded whole;",
+        "There is a balm in Gilead to heal the sinsick soul.",
+        "Sometimes I feel discouraged,",
+        "And think my work’s in vain,",
+        "But then the Holy Spirit",
+        "Revives my soul again."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "There is a balm in Gilead to make the wounded whole;",
+        "There is a balm in Gilead to heal the sinsick soul",
+        "If you cannot preach like Peter,",
+        "If you cannot pray like Paul,",
+        "You can tell the love of Jesus,",
+        "And say He died for all."
+      ]
+    }
+  ],
+  "revision": 1
+}

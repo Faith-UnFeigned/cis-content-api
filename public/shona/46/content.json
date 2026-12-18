@@ -1,0 +1,62 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Mazwi Anoshamisa E Upenyu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imba, imbazve kuneni, Mazwi e upenyu,",
+        "Ngandione kunaka’wo, Mazwi e upenyu",
+        "Mazwi akanaka, anondidzidzisa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazwi aya, akanaka",
+        "Mazwi e upenyu,",
+        "Mazwi aya, akanaka",
+        "Mazwi e upenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kristu anoapa vese, Mazwi e upenyu,",
+        "Inzwanyi imwi vatadzi, Mazwi e upenyu",
+        "Anotipa tese, tinozova vake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazwi aya, akanaka",
+        "Mazwi e upenyu,",
+        "Mazwi aya, akanaka",
+        "Mazwi e upenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Taurazve vhangeri’ro, Mazwi e upenyu,",
+        "Vese vachasunungurwa, Jesu Muponesi,",
+        "Unotichenura, tipinde kumusha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazwi aya, akanaka",
+        "Mazwi e upenyu,",
+        "Mazwi aya, akanaka",
+        "Mazwi e upenyu"
+      ]
+    }
+  ],
+  "revision": 1
+}

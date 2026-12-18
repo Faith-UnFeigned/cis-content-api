@@ -1,0 +1,38 @@
+{
+  "index": "344",
+  "number": 344,
+  "title": "Ndikhangele Ngobubele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikhangele ngobubele, O Nkosi yam!",
+        "Nguwe owabundifele, O Nkosi yam!",
+        "Wehla ezulwini laKho, Wabuncam’ ubomi baKho,",
+        "Ndive usindiso lwaKho, O Nkosi yam!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bendihleli emnyameni, O Nkosi yam!",
+        "Bendisinga ekufeni, O Nkosi yam!",
+        "Zeza izicaka zaKho, Zandivisa izwi laKho,",
+        "Zandityel’ ufefe lwaKho, O Nkosi yam!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mandiluv’ ufefe lwaKho, O Nkosi yam!",
+        "Ndibe lisindiswa laKho, O Nkosi yam!",
+        "Zonk’ izono maziphele, Intliziyo ibe ngcwele:",
+        "Yiva, undithethelele, O Nkosi yam!"
+      ]
+    }
+  ],
+  "revision": 1
+}

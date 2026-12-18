@@ -1,0 +1,68 @@
+{
+  "index": "208",
+  "number": 208,
+  "title": "Ni Tshete, Ni Tshete",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshete, ni tshete, Hu vho pfala ipfi;",
+        "Tshete, thetshelesa u do pfa othe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri nangavhedze, Murena u fhano,",
+        "Ri nangavhedze, U ri ri sendele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tshete, ni tshete, Afha ndi hu khethwa,",
+        "Hu pfadzwaho mafhungo a tshilidzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri nangavhedze, Murena u fhano,",
+        "Ri nangavhedze, U ri ri sendele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tshete, ni tshete, Ri tshi vho rabela,",
+        "Ri thetshela mudifho wa Edeni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri nangavhedze, Murena u fhano,",
+        "Ri nangavhedze, U ri ri sendele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tshete, ni tshete, Ni pfe vhuthu hawe;",
+        "Tshete, ni tshete, Ni lindele Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri nangavhedze, Murena u fhano,",
+        "Ri nangavhedze, U ri ri sendele."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,50 @@
+{
+  "index": "294",
+  "number": 294,
+  "title": "Ntwe N'Abana B'Erwoti",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "`Ntwe n'abana b'Erwoti,",
+        "ya Igoro, ya Igoro",
+        "'Ntwe n'abana b'Erwoti,",
+        "Ter'as'orogendo;",
+        "Yeso omotang'ani",
+        "Atotebia ntoiroka,",
+        "'Mobwatie ang'e ang'e,",
+        "Ter'as'orogendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twatara kogenda nka,",
+        "Nka seito, Nka seito,",
+        "Twatara kogenda nka,",
+        "Ter'as' orogendo;",
+        "Gochi'omochi'otarore,",
+        "'S'obotuko botari,",
+        "Yeso ner'Omobaso,",
+        "Ter'as orogendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twarara n'omogoko,",
+        "'Mogoko, mogoko;",
+        "Twarara n'omogoko,",
+        "Ter'as'orogendo.",
+        "Twatar'as'orogendo,",
+        "n'echinkoro chinchenu,",
+        "Goika toyeror'enka.",
+        "Ter'as'orogendo."
+      ]
+    }
+  ],
+  "revision": 2
+}

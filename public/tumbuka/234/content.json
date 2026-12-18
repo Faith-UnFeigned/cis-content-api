@@ -1,0 +1,85 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Yesu Nyali Ya Charu",
+  "title_english": "Jesus Th Light The World",
+  "hymnal_references": "CS 313",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu ndi nyali m'charu",
+        "wangelo wakuphara;",
+        "Mwe Fumu yababika,",
+        "Yesu nyali ya charu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu kungweruka kwa charu,",
+        "nadi tende muungweru uwu;",
+        "Ungweru muhanya na usiku,",
+        "Yesu nyaLi ya charu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wanthu 'wose wakondwe,",
+        "Yesu nyali ya charu;",
+        "Kuchanyaso wakondwe,",
+        "Yesu nyali ya charu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu kungweruka kwa charu,",
+        "nadi tende muungweru uwu;",
+        "Ungweru muhanya na usiku,",
+        "Yesu nyaLi ya charu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wachindikike nadi,",
+        "Yesu nyali ya charu;",
+        "Yesu Fumu yandanda,",
+        "Yesu nyali ya charu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu kungweruka kwa charu,",
+        "nadi tende muungweru uwu;",
+        "Ungweru muhanya na usiku,",
+        "Yesu nyaLi ya charu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi Fumu ya chimango,",
+        "Yesu nyali ya charu,",
+        "Ungweru wa 'nenesko,",
+        "Yesu nyali ya charu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu kungweruka kwa charu,",
+        "nadi tende muungweru uwu;",
+        "Ungweru muhanya na usiku,",
+        "Yesu nyaLi ya charu."
+      ]
+    }
+  ]
+}

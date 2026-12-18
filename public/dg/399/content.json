@@ -1,0 +1,28 @@
+{
+  "index": "399",
+  "number": 399,
+  "title": "Seigneur, tu es notre joie",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Seigneur, tu es notre joie, notre vie, notre espérance,",
+        "Seigneur, tu es notre joie, nous ne sommes rien sans toi.",
+        "Quand parfois dans notre vie, tout est froid et sans lumière,",
+        "C'est vers toi que nous conduit l'espoir d'être ton ami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Seigneur, tu es notre joie, notre vie, notre espérance,",
+        "Seigneur, tu es notre joie, nous ne sommes rien sans toi.",
+        "Dans ce monde qui a faim, tu nous invites à la table :",
+        "Dans un merveilleux festin, ton corps devient notre pain."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Lunye Ukholo Nomthetho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lunye ukholo nomthetho;",
+        "Hay’ iinkolo ezininzi;",
+        "Lumi phezu kwezwi laKhe,",
+        "Lubonakala ngezenzo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O, Nkosi umthetho waKho",
+        "Siwaphule, Sixolele;",
+        "Lo mthetho ugqibelele",
+        "Siwu hlambela ngezono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Xolela ukona kwethu,",
+        "Usus’ amabal’ amabi;",
+        "Sincede ngenxa kaYesu,",
+        "Sigcine umthetho waKho."
+      ]
+    }
+  ],
+  "revision": 1
+}

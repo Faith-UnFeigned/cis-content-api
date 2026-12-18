@@ -1,0 +1,85 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Kgauswi Le Sefapano",
+  "title_english": "Near The Cross",
+  "hymnal_references": "CH 595",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso mpe sefapanong",
+        "Sedibeng sa Khutšo",
+        "Meetse ao a fodisang",
+        "A tšwa khalefare"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Fapanong, Fapanong",
+        "Ke tumiše gona",
+        "Moya wa ka o ikhutše",
+        "Mošola ga noka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kgauswi sefapanong",
+        "Mogau 'o nkhumane",
+        "Ke mo ke kgantšheditšweng",
+        "Lerato la Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Fapanong, Fapanong",
+        "Ke tumiše gona",
+        "Moya wa ka o ikhutše",
+        "Mošola ga noka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kgauswi sefapanong",
+        "Kwana ya Modimo",
+        "Nthuše 'tšatši ohle",
+        "Ke latele wena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Fapanong, Fapanong",
+        "Ke tumiše gona",
+        "Moya wa ka o ikhutše",
+        "Mošola ga noka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Fapanong ke tlo leta",
+        "Kholofelong tshepong",
+        "Ke tle ke fihle khumong",
+        "Mošola ga noka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Fapanong, Fapanong",
+        "Ke tumiše gona",
+        "Moya wa ka o ikhutše",
+        "Mošola ga noka"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "Hai Mina! Kepha ng’uKrestu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Akungabi yimi, kodwa ng’uKrestu",
+        "Ozobonwa, aziwe, akhonzwe;",
+        "Athandwe kuyo yonke im’cabango",
+        "Ozohlonshwa, aphakanyiswe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akungabi yimi, kodwa ng’uKrestu",
+        "Ozothokozisa osizini;",
+        "Owesula inyembezi zabantu",
+        "Othulisa konke ukwesaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "uKrestu, kuphela uJesu Krestu",
+        "Akufanel’ ukuzibabaza;",
+        "uKrestu kuphela uJesu Krestu",
+        "Ngi ngazibonakalisi mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Akungabi yimi, kodwa ng’uKrestu",
+        "Ogcwalisa ukweswela kwami;",
+        "uKrestu kuphela uJesu Krestu",
+        "Namhlanje kuze kube nanini."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,93 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Tlang Bao Re Ratago Morena",
+  "title_english": "Come We That Love The Lord",
+  "hymnal_references": "CH 640",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tlang bao re ratago",
+        "Morena re thabeng",
+        "Re opele mmogo bohle",
+        "Re opele mmogo bohle",
+        "Re hlomphe bogoši",
+        "Re hlomphe bogoši"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya kua Sione",
+        "O mobotse Sione",
+        "Re ya legodimong",
+        "Motse mobotse wa Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba ganang G'opela",
+        "Ba sa tsebeng Modimo",
+        "Mme bana ba legodimo",
+        "Mme bana ba legodimo",
+        "Ba opele thabong",
+        "Ba opele thabong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya kua Sione",
+        "O mobotse Sione",
+        "Re ya legodimong",
+        "Motse mobotse wa Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thaba ya Sione",
+        "E tšweletša botse",
+        "Sešo re file Godimong",
+        "Sešo re fihle Godimong",
+        "Mebileng ya gauta",
+        "Mebileng ya gauta"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya kua Sione",
+        "O mobotse Sione",
+        "Re ya legodimong",
+        "Motse mobotse wa Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A keng re opele",
+        "Megokgo e ome",
+        "Re sepele Imanuele",
+        "Re sepele Imanuele",
+        "Go ya Legodimong",
+        "Go ya Legodimong:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya kua Sione",
+        "O mobotse Sione",
+        "Re ya legodimong",
+        "Motse mobotse wa Modimo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "index": "216",
+  "number": 216,
+  "title": "Wedwa?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wedwa? Angingedwa um’ uJes’ ekhona,",
+        "Ngijatshuliswa nguYe, ngiyazi ukhona",
+        "Zungu? Qha! uJes’ ukhon’ isihlobo sami,",
+        "Kaguquki kuze kube sekupheleni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qha! Angingedwa, Qha! Angingedwa,",
+        "Khasoze angishiye ngedwa",
+        "Soze ngasala ngedwa, sala ngedwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngiwe? Ngingewe ngis’ es’fubeni sAkhe,",
+        "Ngenelisiwe ukuphumula phakade Lutho?",
+        "Ngeyame kakhulu nginge lutho",
+        "Yona ingalo kaJesu kim’ inosizo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qha! Angingedwa, Qha! Angingedwa,",
+        "Khasoze angishiye ngedwa",
+        "Soze ngasala ngedwa, sala ngedwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yini? Ngilindele ngob’ uthi, ngenzani?",
+        "Ngimangale iNkosi ilibele ngani? Mnandi!",
+        "Kumnandi okungena kushiwo",
+        "Isisekelo seNkos’ esinenjabulo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qha! Angingedwa, Qha! Angingedwa,",
+        "Khasoze angishiye ngedwa",
+        "Soze ngasala ngedwa, sala ngedwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

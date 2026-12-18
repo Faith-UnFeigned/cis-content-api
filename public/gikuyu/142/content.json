@@ -1,0 +1,40 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Jesu Kristo Niegutwita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ Kristo nĩegũtwĩta, Tũũmĩrĩrie moogwati,",
+        "O mũthenya nĩoigaga, ũkaani mũũhikĩre."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hingo ciothe cia ũtoonga, kana cia magerio,",
+        "Nĩendaga tũmwĩhoke, Tũmwendage makĩria"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thĩini wa wĩtĩkio witũ, Tũgĩe na gĩkeno,",
+        "Tondũ Jesũ e hakuhĩ, Gũtũtwara igũrũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwathani Jesũ tũteithie, Tũkwĩhokage kũna,",
+        "Tũtikahootwo nĩũndũ, Twĩ mooko-inĩ maku."
+      ]
+    }
+  ],
+  "revision": 1
+}

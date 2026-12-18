@@ -1,0 +1,57 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Muzeezo Mu Botu",
+  "title_english": "One Sweetly Solemn Thought",
+  "hymnal_references": "CS 882 AH 324 CH 352",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuyeya kubotu, Kulazwa mu moyo,",
+        "Ku munzi kwa fwimpa lino, Kuinda kaindi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi afwafwi a ku munzi",
+        "Ndi afwafwi a ku munzi",
+        "Kuinda kaindi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku fwafwi atata, Nko kuli ciilawo",
+        "A cuuno ca Jesu Mwami, Ku lwizyi lumweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi afwafwi a ku munzi",
+        "Ndi afwafwi a ku munzi",
+        "Kuinda kaindi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda binda mu lweendo, Nkatule mukuli",
+        "Kutula Ciingano cangu, Ndisame munjila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi afwafwi a ku munzi",
+        "Ndi afwafwi a ku munzi",
+        "Kuinda kaindi."
+      ]
+    }
+  ]
+}

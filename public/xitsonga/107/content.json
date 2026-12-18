@@ -1,0 +1,51 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Ndzi Byele Hungu Ra Yesu",
+  "title_english": "Tell Me The Story Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Byele Hungu Ra Yesu,Tsala Mbilwin Yanga, Hungu Ro Saseka Ngopfu,Ku Tlurisa Hinkwawo;",
+        "Tintsumi Ti Yimbelela, Ti Amukela Hosi,",
+        "A Ku Dzuniwe Xikwembu, Ku Rhula Misaveni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Byele Hungu Ra Yesu, Tsala Mbilwini Yanga; Hungu Ro Saseka Ngopfu, Ku Tlurisa Hinkwawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Titsona Ni Swakudya, A Tshamile Mananga, Hikokwalaho Ka Mina, Na Swidyoho Swa Mina,",
+        "Yesu A Hlula Miringo, Maxangu Ni Nhlomulo, A Sola Hi Lavo Tala, A Pfumala Na Kaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Byele Hungu Ra Yesu, Tsala Mbilwini Yanga; Hungu Ro Saseka Ngopfu, Ku Tlurisa Hinkwawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Byele Hi Xihambano, La Vambiweke Kona, A Va Ni Gome Rikulu, Na Ta Sirha Ra Yena;",
+        "Rirhandzu Leri Ronghasi, A Ri Ndzi Funengete, Ri Tshama Ri Ndzi Tsundzuxa, Ku Kutsuriwa Kanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Byele Hungu Ra Yesu, Tsala Mbilwini Yanga; Hungu Ro Saseka Ngopfu, Ku Tlurisa Hinkwawo."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Mwathani Niariukite",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "“Mwathani nĩariũkĩte”, Haleluya!",
+        "Tũine na araika, Haleluya!",
+        "Kũngũĩrai mũno, Haleluya!",
+        "Igũrũ na thĩ ciine, Haleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tũkũũrĩtwo nĩ Jesũ, Haleluya!",
+        "Mbaara akĩmĩhoota, Haleluya!",
+        "Nduma iitũ ĩgĩthira, Haleluya!",
+        "Jesũ ndangĩkua rĩĩngĩ, Haleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ihiga rĩa mbĩĩrĩra, Haleluya!",
+        "Riahiingite o tũhũ, Haleluya!",
+        "Jesũ nĩariũkire, Haleluya!",
+        "Kristo e Paradiso; Haleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mũthamaki e muoyo Haleluya!",
+        "Ruo rũa gĩkuũ rwĩ ha? Haleluya!",
+        "Akuire tũhonoke, Haleluya!",
+        "Gĩkuũ nĩgĩatooririo Haleluya!"
+      ]
+    }
+  ],
+  "revision": 1
+}

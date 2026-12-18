@@ -1,0 +1,65 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Chikoro CheSabata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, Chikoro cheSabata",
+        "Nzvimbo yakanaka",
+        "Moyo urikutondera",
+        "Kupinda m’Sabata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabata… ranaka…,",
+        "Sabata… ranaka…",
+        "Moyo urikutondera,",
+        "Kupinda m’Sabata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pano moyo wakatanga",
+        "ZvaJesu kuziva,",
+        "Nekutsvaka nzira yake",
+        "Ndawana Sabata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabata… ranaka…,",
+        "Sabata… ranaka…",
+        "Moyo urikutondera,",
+        "Kupinda m’Sabata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pano Jesu wakamira,",
+        "Wakandidaidza,",
+        "Kuti ndinomusarudza,",
+        "Muiri Sabata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabata… ranaka…,",
+        "Sabata… ranaka…",
+        "Moyo urikutondera,",
+        "Kupinda m’Sabata"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,66 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "M’sakane Ntchito Ya Mulungu",
+  "title_english": "Ask Not To Be Excused",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Msakane ntchito ya Mulungu wanuyo,",
+        "Mupite komweko Afuna iyeyo.",
+        "Anaitana ’nu, Amaitanabe,",
+        "Mudzakondweradi Pogwira ntchitoyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwerani, Msakane ntchitoyo,",
+        "Bwerani, Kwa Mlungu wanuyo.",
+        "Msakane ntchito ya Mulungu wanuyo,",
+        "Mupite komweko Afuna Iyeyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Msakane ntchitoyo, Imvani leroli;",
+        "Mwakana kalelo, Musakanenso bi!",
+        "Zotuta nzambiri, Achepa ’ntchitowo,",
+        "Mukondekondetu Kukopa anthuwo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwerani, Msakane ntchitoyo,",
+        "Bwerani, Kwa Mlungu wanuyo.",
+        "Msakane ntchito ya Mulungu wanuyo,",
+        "Mupite komweko Afuna Iyeyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Msakane ntchitoyo, Msachedwechedwenso;",
+        "Pakukanidwabe Chikondi chichoka",
+        "Pamene Mzimuyo Aloza njirayo,",
+        "Popempha Yesuyo, Idzani leroli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwerani, Msakane ntchitoyo,",
+        "Bwerani, Kwa Mlungu wanuyo.",
+        "Msakane ntchito ya Mulungu wanuyo,",
+        "Mupite komweko Afuna Iyeyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

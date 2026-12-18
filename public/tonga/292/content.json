@@ -1,0 +1,54 @@
+{
+  "index": "292",
+  "number": 292,
+  "title": "Twanzi Tobile",
+  "title_english": "Two Little Hands",
+  "hymnal_references": "CS 251 AH 462",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nd&#213;a twanza tobile, mulaka, twakumusebenzela Jesu,",
+        "Tutwi tobile twakumvwa zyamba, Kajwi kaku mwimbila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twabola twabola, Tobana bako Mwami,",
+        "Twabola twabola, Tu kuzyibisye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nd&#213;a tutende tobile twakuenda munzila &#212;ya kujulu,",
+        "Twiso tobile twiya mwi Bbuku aluyando lwa Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twabola twabola, Tobana bako Mwami,",
+        "Twabola twabola, Tu kuzyibisye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nd&#213;a moyo omwe kupa Jesu a mubili kundifutula",
+        "Andisebenzye mubumi Kuti ndikale ndili wakwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twabola twabola, Tobana bako Mwami,",
+        "Twabola twabola, Tu kuzyibisye."
+      ]
+    }
+  ]
+}

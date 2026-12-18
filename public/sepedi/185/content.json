@@ -1,0 +1,51 @@
+{
+  "index": "185",
+  "number": 185,
+  "title": "Go Ba Ntshe",
+  "title_english": "To Be There",
+  "hymnal_references": "CH 199",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re bolela ka mmuš'o botse",
+        "Le lefase le botse",
+        "Bo bolelwa botse bja ntshe",
+        "'Mme go tlo ba bjang go ba ntshe",
+        "Mebila ke ya gauta",
+        "E kgabišitšwe ka matlapana",
+        "Dimaka tšeo di sa tsejwego",
+        "Go tlo ba bjang go dula ntshe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re bolela tokologo sebeng",
+        "Bohloking le melekong",
+        "Meloko ka gare le ka ntle",
+        "Go tlo ba bjang go dula ntshe",
+        "Ka ditiro tša lerato",
+        "Le aparo tša bakgethwa",
+        "Phuthego ya maitšibolo",
+        "Go tlo ba bjang go dula ntshe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ditekong le madimabeng",
+        "ntukišetše legodimo",
+        "Kgauswinyana ke tlo kwa",
+        "Ka monate wa gona kua",
+        "Re sepele le mašemong",
+        "A borena bjo bogolo",
+        "Le mangeloi le bakgethwa",
+        "Le Jeso a le ntshe"
+      ]
+    }
+  ]
+}

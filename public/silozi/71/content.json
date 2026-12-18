@@ -1,0 +1,53 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Jesu Ni Bata Ku Ba Wa Hao",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu, ni bata ku ba wa Hao, ni lute, ni lute;",
+        "Ni eze tato ya Hao Ndate, nit use cwale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni be wa (Jesu) Hao tota (Jesu) ki buitamo bwa ka;",
+        "Ni be wa (Jesu) Hao tota (Jesu) ni be wa Hao, Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kana maluwo ki sika nji? U siyo, U siyo,",
+        "Na a lisela ni nge Wena, bufumu bwa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni be wa (Jesu) Hao tota (Jesu) ki buitamo bwa ka;",
+        "Ni be wa (Jesu) Hao tota (Jesu) ni be wa Hao, Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ni tuhela za lifasi, U tahe, U tahe,",
+        "Ni fumana lika ku Wena, U ni tabise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni be wa (Jesu) Hao tota (Jesu) ki buitamo bwa ka;",
+        "Ni be wa (Jesu) Hao tota (Jesu) ni be wa Hao, Mulena."
+      ]
+    }
+  ],
+  "revision": 1
+}

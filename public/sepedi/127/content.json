@@ -1,0 +1,66 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "O 'anthata",
+  "title_english": "He Loves Me Too",
+  "hymnal_references": "CS 252",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Modim 'o bona thakg 'e wa",
+        "Wa e hlokomela",
+        "Ge a rata dinonyane",
+        "Ke'a tseba wa nthata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a nthata, O a nthata",
+        "Kea tseba o a nthata",
+        "Ge a rata tše nyenyane",
+        "Ke'a tseba o a nthata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O kgabiša le matšoba",
+        "O a nea monko",
+        "Mee ge a rata matšoba",
+        "Kea tseba wa nthata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a nthata, O a nthata",
+        "Kea tseba o a nthata",
+        "Ge a rata tše nyenyane",
+        "Ke'a tseba o a nthata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Modimo o di botile",
+        "Tšohle le tše kgolo",
+        "Ga a na go di lebala",
+        "Kea tseba wa nthata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a nthata, O a nthata",
+        "Kea tseba o a nthata",
+        "Ge a rata tše nyenyane",
+        "Ke'a tseba o a nthata"
+      ]
+    }
+  ]
+}

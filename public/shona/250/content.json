@@ -1,0 +1,59 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Musakundwe Nezviyedzo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musakundwe nezvi yedzo zvakaipa",
+        "Kukunda kumwe kunokupa simba",
+        "Kana semurume, Kunda ruchiva",
+        "Unangise Jesu, unobatsirwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kumbira muponesi, kuti akubatsire",
+        "Anoda kubatsira, unozobatsirwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rega shamwari nemanzwi enhando",
+        "Remekedza zita raMwari wako",
+        "Iva nepfungwa kwadzo zve nemutsa",
+        "Unangise Jesu, unobatsirwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kumbira muponesi, kuti akubatsire",
+        "Anoda kubatsira, unozobatsirwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vakurira vanopiwa chiremba",
+        "Tichazokurira nerudairo",
+        "Tinopiwa simba nam’ponesi",
+        "Unangise Jesu, unobatsirwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kumbira muponesi, kuti akubatsire",
+        "Anoda kubatsira, unozobatsirwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

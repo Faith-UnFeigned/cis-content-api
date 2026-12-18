@@ -1,0 +1,39 @@
+{
+  "index": "187",
+  "number": 187,
+  "title": "Koša Ya Rena Ya Karogano",
+  "title_english": "Our Parting Hymn",
+  "hymnal_references": "AH 25 CH 34",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mophološi re tumiša ina la 'Go",
+        "Kopelong ya rena ya kgaogano",
+        "Re šegofatšwe ke wena",
+        "'Ntšu la khutšo re ke re lefiwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re yeng gae re tladitšwe khutšo",
+        "Ge re tsoga le ge re robala",
+        "O phemele sebeng le dihlong",
+        "Ge šetše re tlo tšwa ka ntlong ye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re nee khutšo e sa felego",
+        "O re homotše le manyaming",
+        "Ge o re go rena go fedile",
+        "Re biletše Khutšong Morena"
+      ]
+    }
+  ]
+}

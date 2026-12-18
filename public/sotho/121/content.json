@@ -1,0 +1,68 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Ke Bina Ka Rato La Jesu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke bina ’rato la Jesu Eena ea nthatileng,",
+        "O tlohile  holimo, A tla ho shoa Golgoth"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bina lerato la Hae, Jesu ke tla ’moka,",
+        "O nchoetse ke tla phela, ke tla bina lerato."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pele ke e-s’o ho lle, Jesu O tla ntelela;",
+        "Leha ke es’o rapele O ile a nthapella."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bina lerato la Hae, Jesu ke tla ’moka,",
+        "O nchoetse ke tla phela, ke tla bina lerato."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A boteng ba lerato lefats’e ha le tsebe;",
+        "Ha libe tse kang tsa ka le tsona li ka ba ts’oeu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bina lerato la Hae, Jesu ke tla ’moka,",
+        "O nchoetse ke tla phela, ke tla bina lerato."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha ke na se molemo, O ne A ka nthata joang?",
+        "Morena U nkhapile, nthuse hore ke ’rate."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bina lerato la Hae, Jesu ke tla ’moka,",
+        "O nchoetse ke tla phela, ke tla bina lerato."
+      ]
+    }
+  ],
+  "revision": 1
+}

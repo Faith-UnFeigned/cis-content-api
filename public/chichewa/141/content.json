@@ -1,0 +1,54 @@
+{
+  "index": "141",
+  "number": 141,
+  "title": "Ndikhaletu Wanu",
+  "title_english": "Wholly Thine",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikhaletu wanu, Mbuyanga; Konseko, konseko,",
+        "E, kufuna kwanu ndichite, Mndithandizetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wanutu (Mbuye), wanutu (Mbuye), Ndine wanu, Mbuyanga;",
+        "Wanutu (Mbuye), wanutu (Mbuye), Ndine wanu leroli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chuma ninji ko popandatu Inuyo, Mbuyanga,",
+        "Ndidzasiya zinthu zonsezo, Ndidzatsata ’Nu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wanutu (Mbuye), wanutu (Mbuye), Ndine wanu, Mbuyanga;",
+        "Wanutu (Mbuye), wanutu (Mbuye), Ndine wanu leroli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pofulatira ’ne dzikoli, Mkhaletu nanenso;",
+        "Inu ndinu Chuma changacho; Mnditonthozetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wanutu (Mbuye), wanutu (Mbuye), Ndine wanu, Mbuyanga;",
+        "Wanutu (Mbuye), wanutu (Mbuye), Ndine wanu leroli."
+      ]
+    }
+  ],
+  "revision": 1
+}

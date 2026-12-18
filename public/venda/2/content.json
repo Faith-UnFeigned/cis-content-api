@@ -1,0 +1,68 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Murena U A da",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murena U munangoni, we a hwala tshifhambano;",
+        "Vhothe avho vha u luga, vha do kuvhanganywa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U tsini, na munango, Murena U tsini na munango;",
+        "U a da, U a da o swika munangoni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zwithu zwothe zwi sumbedza, u da ha Yesu hu tsini;",
+        "Ri do vhona madautsha, a duvha lihulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U tsini, na munango, Murena U tsini na munango;",
+        "U a da, U a da o swika munangoni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sedzani zwa shangoni, phusu-phusu a dzi fheli;",
+        "Musi Yesu a tshi vhuya, u do dzi fhelisa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U tsini, na munango, Murena U tsini na munango;",
+        "U a da, U a da o swika munangoni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Henengei shangoni liswa, ri do dzula ri vhakhethwa;",
+        "Hu si tshe na vha no do fa, nga hu sa fheliho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U tsini, na munango, Murena U tsini na munango;",
+        "U a da, U a da o swika munangoni."
+      ]
+    }
+  ],
+  "revision": 1
+}

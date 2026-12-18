@@ -1,0 +1,57 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Majwi A Kufutuka",
+  "title_english": "Sing Them Over Again",
+  "hymnal_references": "CS 74 AH 162 CH 574 SDAH 286",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ko ci ndi imbila kanji majwi a futusya;",
+        "Ko ndi bo nisyisya kanji Majwi afutusya",
+        "Makani mabotu A ndi yiya kakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onse aya mabotu, Majwi a futusya;",
+        "Onse aya mabotu, Majwi a futusya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu wakabapa bonse Majwi a futusya;",
+        "O mubisyi te lelesya Majwi afutusya",
+        "Twa kape gwa buyo kututo la kwakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onse aya mabotu, Majwi a futusya;",
+        "Onse aya mabotu, Majwi a futusya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kobambila bantu bonse Majwi afutusya;",
+        "Ko batola ku kumuna Majwi a futusya",
+        "Mufutuli wesu tu botezye lyoonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onse aya mabotu, Majwi a futusya;",
+        "Onse aya mabotu, Majwi a futusya."
+      ]
+    }
+  ]
+}

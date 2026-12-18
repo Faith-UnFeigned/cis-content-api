@@ -1,0 +1,69 @@
+{
+  "index": "026",
+  "number": 26,
+  "title": "Mbwe Ndi Bele",
+  "title_english": "Just As I Am",
+  "hymnal_references": "CS 145 AH 191 CH 222 SDAH 313",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbwe ndi bele nsi kwe cintu",
+        "Pele bulowa bwa Jesu",
+        "Wa ndi ita ku bola kwako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwana &#212;mbelele nda bola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbwe ndi bele, nsyi lindi pe,",
+        "Ku ndi gusya zinyonyono,",
+        "Bulowa bu la ndi sanzya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwana &#212;mbelele nda bola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbwe ndi bele, nda zunganywa",
+        "Kulengaula bunene,",
+        "A kulwana a kuyowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwana &#212;mbelele nda bola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mbwe ndi bele, luse lwako",
+        "Wa gusya ku sinka &#212;nzila,",
+        "Lino ndi la ku ba wako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwana &#212;mbelele nda bola."
+      ]
+    }
+  ]
+}

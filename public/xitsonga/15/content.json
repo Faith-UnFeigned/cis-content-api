@@ -1,0 +1,68 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Yesu U Ndzi Rhandzile",
+  "title_english": "Jesus Loves Me!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu U Ndzi Rhandzile, Ku Vula Yo Bibele;",
+        "Vatsongwana I Vakwe, Yena La Nga Ni Ntamu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee! Wa Ndzi Rhandza, Yesu Wa Mina;",
+        "Ee! Wa Ndzi Rhandza, Ku Vula Bibele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu U Ndzi Rhandzile, Yena La Ndzi Feleke;",
+        "U Ta Ndzi Hlantswa Swivi, A Ndzi Nghenisa Kaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee! Wa Ndzi Rhandza, Yesu Wa Mina;",
+        "Ee! Wa Ndzi Rhandza, Ku Vula Bibele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu U Ndzi Rhandzile, Eku Vabyeni Kanga;",
+        "Wa Ta A Ndzi Tiyisa, Evulaweni Byanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee! Wa Ndzi Rhandza, Yesu Wa Mina;",
+        "Ee! Wa Ndzi Rhandza, Ku Vula Bibele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu U Ndzi Rhandzile, Hi Khomisana Ndlela;",
+        "Ina Ndza Ta Ka Yena, Ku Ta Hlantswa Hi Yena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee! Wa Ndzi Rhandza, Yesu Wa Mina;",
+        "Ee! Wa Ndzi Rhandza, Ku Vula Bibele."
+      ]
+    }
+  ]
+}

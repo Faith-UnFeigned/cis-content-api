@@ -1,0 +1,103 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Wapaki, Nyasaye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wapaki, Nyasaye,",
+        "In miherowa ngang`!",
+        "Nioro Wuodi mond`",
+        "othonwa e yath."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya! Wanapaki;",
+        "Alleluya! Amin.",
+        "Alleluya! Wanapaki;",
+        "Igwedhwa koro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wapaki, Nyasaye,",
+        "nikech Roho Maler.",
+        "Osefwenyonwa hera",
+        "mar Jawarwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya! Wanapaki;",
+        "Alleluya! Amin.",
+        "Alleluya! Wanapaki;",
+        "Igwedhwa koro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pak duto obed ni",
+        "Nyarombo Nyasaye,",
+        "Ma noting`o kethwa,",
+        "rembe nochwernwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya! Wanapaki;",
+        "Alleluya! Amin.",
+        "Alleluya! Wanapaki;",
+        "Igwedhwa koro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pak duto obed ni,",
+        "Nyasaye, Wuon ng`wono,",
+        "Ma noresowa kendo",
+        "oritowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya! Wanapaki;",
+        "Alleluya! Amin.",
+        "Alleluya! Wanapaki;",
+        "Igwedhwa koro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Chiew chunywa duto,",
+        "pong`wa gi herani;",
+        "Mach moa e polo",
+        "omi chunywa liet."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya! Wanapaki;",
+        "Alleluya! Amin.",
+        "Alleluya! Wanapaki;",
+        "Igwedhwa koro."
+      ]
+    }
+  ],
+  "revision": 2
+}

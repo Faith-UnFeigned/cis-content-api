@@ -1,0 +1,41 @@
+{
+  "index": "271",
+  "number": 271,
+  "title": "Nkana Chimo Nlalikuru",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkana chimo nlikuru, lingakanganulidwe;",
+        "Nkana chino nlikuru, lingakanganulidwe;",
+        "Nkana chimo ngori’ra, ayeretsedwa;",
+        "Nkana chimo nlikuru, Nkana chimo nlikuru,",
+        "Lingakanganulidwe; Lingakanganulidwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imva liu lipempha, \"Bweranso kwa Mlunguyo;\"",
+        "Imva liu lipempha, \"Bweranso kwa Mlunguyo.\"",
+        "Ali ndi nsisi zambiri, ndi cikondico.",
+        "Imva liu lipempha, Imva liu lipempha,",
+        "\"Bweranso kwa Mlunguyo: Bweranso kwa Mlunguyo.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Akukhululukira, sadzakumbukiranso;",
+        "Akukhululukira, sadzakumbukiranso;",
+        "\"Ndiyang’aneni anthuni,\" ati Mbuyeyo",
+        "Akukhululukira, Akukhulukira,",
+        "Sadzakumbukiranso, Sadzakumbukiranso."
+      ]
+    }
+  ],
+  "revision": 1
+}

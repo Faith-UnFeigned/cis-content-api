@@ -1,0 +1,60 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "Jesu Mwembezi Mwini",
+  "title_english": "Lovingly Tenderly Calling",
+  "hymnal_references": "CS 46 AH 182 CH 572",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu mwembezi mwini, Ula kwita bola,",
+        "Muluba luyumu nta, Nkokuli cilawo,",
+        "Bola nocil&#213; anguzu, Bola mukubusyi",
+        "Njila muluba lwakwe, Enda mukasimpe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulaita ndiwe aluyando, We mubisyi kobola kuli&#213;me",
+        "Ula kombelezya ulaita, Jesu mwembezi wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu mwembezi mwini, Wakafwida ndiwe,",
+        "Ulaita kabotu, Mubi bola kwangu,",
+        "Fwamba kozwa mucibi, Bola ula kwita",
+        "Njila muluba lwakwe, Uya kulyookezya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulaita ndiwe aluyando, We mubisyi kobola kuli&#213;me",
+        "Ula kombelezya ulaita, Jesu mwembezi wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuingaila nkubi, Baumpe nkobali,",
+        "Bayanda basoweki, Bayanda kujaya,",
+        "Jesu mwembezi mwini, Ula kwita bola,",
+        "Njila muluba lwakwe, Uya kulyookezya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulaita ndiwe aluyando, We mubisyi kobola kuli&#213;me",
+        "Ula kombelezya ulaita, Jesu mwembezi wangu."
+      ]
+    }
+  ]
+}

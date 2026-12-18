@@ -1,0 +1,76 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Kwanaka Nemoyo Wangu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Apo runyararo runondifadza,",
+        "Kana urombo ndinahwo,",
+        "Kana muzvese, makandidzidzisa,",
+        "Kunaka nemoyo wangu’wo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwanaka . . . nemoyo, . . .",
+        "Kwanaka nemoyo wangu’wo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kana Satani anonditambudza,",
+        "Ndichasimbira kunemwi,",
+        "Jesu anoziva kwangu kushaya,",
+        "Wakandifira’po pamuti"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwanaka . . . nemoyo, . . .",
+        "Kwanaka nemoyo wangu’wo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinofara ngekutondera kuti,",
+        "Zvitema zvangu zvese’zvo,",
+        "Zvapera pamuchinjiko, zvapera,",
+        "Ndatenda nemoyo, Jesu’yo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwanaka . . . nemoyo, . . .",
+        "Kwanaka nemoyo wangu’wo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kurumidzanyi musi wenyu Tenzi,",
+        "Makore achazopetwa,",
+        "Tsuri inorira, Tenzi odzika,",
+        "Zvadaro, nemoyo, kwanaka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwanaka . . . nemoyo, . . .",
+        "Kwanaka nemoyo wangu’wo"
+      ]
+    }
+  ],
+  "revision": 1
+}

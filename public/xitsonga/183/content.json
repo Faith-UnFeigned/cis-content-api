@@ -1,0 +1,53 @@
+{
+  "index": "183",
+  "number": 183,
+  "title": "Xitshembiso Ka Vo Vapfumeri",
+  "title_english": "Sweet Promise Is Given To All",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xitshembhiso Ka Vo Vapfumeri, ‘Vonani Ndza Vuya Ku Teka Vanga’;",
+        "Tiyiselani Hambi Swi Tika, Mi Nga Khudzeheri, Langutelani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Tiyiselani’ Mi Tshembhisiwe, Ku Nyikiwa Wo Mfumo Wa N’wina;",
+        "Hari, Vuhosi Swi Mi Rindzele, Mi Nga Lahli Ntshembho, Ndza Vuya Sweswi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Ta Khongela, Hi Nga Rhuteli, U Ta Fika Bya Khamba Na Vusiku;",
+        "Siku Ro Vuya, A Ri Tiveki; Rona Ri Kusuhi, Tiyiselani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Tiyiselani’ Mi Tshembhisiwe, Ku Nyikiwa Wo Mfumo Wa N’wina;",
+        "Hari, Vuhosi Swi Mi Rindzele, Mi Nga Lahli Ntshembho, Ndza Vuya Sweswi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntshembho Wa Hina Ematsalweni, Yesu U Ta Vuya Ku Kwetsimeni;",
+        "Wu Na Ntiyiso Wo Hetiseka, Ndzi Ta Vuya Sweswi, Tiyiselani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "‘Tiyiselani’ Mi Tshembhisiwe, Ku Nyikiwa Wo Mfumo Wa N’wina;",
+        "Hari, Vuhosi Swi Mi Rindzele, Mi Nga Lahli Ntshembho, Ndza Vuya Sweswi."
+      ]
+    }
+  ]
+}

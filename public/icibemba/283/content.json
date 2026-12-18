@@ -1,0 +1,49 @@
+{
+  "index": "283",
+  "number": 283,
+  "title": "Bushe Ni'we Bushe Ni'ne?",
+  "title_english": "Shall You? Shall I",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "limo 'kengila pa cipata, No-mba fye, no-mba fye:",
+        "No kuba mu lulumbi lulya, Bushe ni'we? Bushe ni'ine?",
+        "Akenda mu misebo ilya, Akalamona ifisuma,",
+        "No kulya filya twaebelwe; Bushe ni 'we? Bushe ni 'ne?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Umo akatulo lupanda, No-mba fye, No-mba fye;",
+        "Bakamufwika icitebo, Bushe ni 'we? Bushe ni 'ne?",
+        "Umo akalamone Mfumu, Macusho ya calo yakapwa,",
+        "Akalasekelela nankwe; Bushe ni 'we? Bushe ni 'ne?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umo akakunta pa cibi, No-mba fye, No-mba fye;",
+        "Akomfwe shiwi, \"Nshikwishibe,' Bushe ni 'we? Bushe ni 'ne?",
+        "Aketa tabakarnwasuke, Pantu icibi cikesalwa,",
+        "Tabakamupele cilambu; Bushe ni 'we? Bushe ni 'ne?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Umo akemba ulwa bwansho, No-mba fye, No-mba fye:",
+        "Kwimba pamo na bapusuka, Bushe ni 'we? Bushe ni 'ne?",
+        "Kuposhanya palya pa cabu, Na batemwikwa ba pa calo,",
+        "Akaba mu lulumbi lwa pe, Bushe ni 'we? Bushe ni 'ne?"
+      ]
+    }
+  ],
+  "revision": 1
+}

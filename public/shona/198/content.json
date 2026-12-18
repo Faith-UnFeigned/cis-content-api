@@ -1,0 +1,80 @@
+{
+  "index": "198",
+  "number": 198,
+  "title": "Hama Yeidi Ndi Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Shamwari kwayo ndi Jesu",
+        "Kana uri mumadambudzo",
+        "Ucharapa mwoyo zve, Uchakupa masimba",
+        "O hama yeidi ndiJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hama yeidi ndiJesu, Hama yeidi ndiJesu",
+        "Anozokusimbisa, Anonzwa wodaidza",
+        "O hama yeidi ndiJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hama yandawana ndiye Jesu!",
+        "Achaunza runyararovo",
+        "Kutsamira kwaari, Handichazotyi chiro",
+        "O hama yeidi ndiJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hama yeidi ndiJesu, Hama yeidi ndiJesu",
+        "Anozokusimbisa, Anonzwa wodaidza",
+        "O hama yeidi ndiJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kana ndifambe muurombo",
+        "Nemuchando chemuJordani",
+        "Handizombotyi chiro, Muponesi aripo",
+        "O hama yeidi ndiJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hama yeidi ndiJesu, Hama yeidi ndiJesu",
+        "Anozokusimbisa, Anonzwa wodaidza",
+        "O hama yeidi ndiJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kana tovungana kumusha,",
+        "Nevadaviri vari mberi",
+        "Tichaimba parwizi, Tichamukudza Tenzi",
+        "O hama yeidi ndiJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hama yeidi ndiJesu, Hama yeidi ndiJesu",
+        "Anozokusimbisa, Anonzwa wodaidza",
+        "O hama yeidi ndiJesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

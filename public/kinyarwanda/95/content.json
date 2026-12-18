@@ -1,0 +1,47 @@
+{
+  "index": "095",
+  "number": 95,
+  "title": "Dukoze Gatandatu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dukoze gatandatu, Tubwirizwa n'Imana.",
+        "None dushak'ihirwe, Mu rusengero rwayo.",
+        "N'umuns'urut'iyindi, Unshuz'ibyo mw'ijuru.",
+        "N'umuns'urut'iyindi, Niw'unshuz'ibyo mw'ijuru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tugusab'umugisha, Mw'izina ry'Umukiza.",
+        "Tugirir'imbabazi, Udutsembehw'ibyaha.",
+        "Ducike ku by'iyi si, Turuhukane nawe.",
+        "Ducike ku by'iyi si, Uruhukire muri twe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twaje kugusingiza, Ngwino dusaban'ubu,",
+        "Tubon'ubwiza bwawe, Mu rusengero rwawe.",
+        "Mwam'uduhe kumenya, Ibyiza byo mw'ijuru.",
+        "Mwam'uduhe kumenya, Uko bizaba mw'ijuru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ubutumwa bugwire, Bukiz'abanyabyaha.",
+        "Imbabazi zihoza, Abagutakambira.",
+        "Duhe kugusingiza, Twez'Isabato nziza.",
+        "Duhe kugusingiza, Tuguman'itek'iteka."
+      ]
+    }
+  ]
+}

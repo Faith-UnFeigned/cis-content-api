@@ -1,0 +1,58 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Twagosabire Chinguru",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twagosabire chinguru,",
+        "Chiria chiare riria kare",
+        "Chiagerete bakerua pi,",
+        "Bakabua emechando."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ng'ai Omoika oria ore,",
+        "'Koret' Abramu oyoo?",
+        "'Kanyete Paul' enkoro,",
+        "'Kaba na nguru chia Igoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Omoik' oria orandetie,",
+        "'Bwanchani chinchera chiao",
+        "'Karabi' amarik' a Isaya,",
+        "N'amatera a Daudi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Buya bwao mbori nguru,",
+        "'Bun' ekero kia Elija",
+        "Mus' akaror' obonene,",
+        "Ayub' akaremereria?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Inyor' amatuko aria,",
+        "Keror' emeremo yao",
+        "Gatwakoeire chinkoro,",
+        "Toiterere omoik' oo."
+      ]
+    }
+  ],
+  "revision": 2
+}

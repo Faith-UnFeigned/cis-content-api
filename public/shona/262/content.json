@@ -1,0 +1,85 @@
+{
+  "index": "262",
+  "number": 262,
+  "title": "Kristu Kana Baraba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndoiteyi naJesu, Ari mberi kwangu?",
+        "Anemhinzwa pam’soro, Ane nguwo tsvuku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvino uyu m’bvunzo, Chinyi mupinduro?",
+        "Ndomurovera Jesu, Ndirege Baraba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndoregera gororo, Munhu anozvida",
+        "Kanakutizve Jesu, Uyo acharambwa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvino uyu m’bvunzo, Chinyi mupinduro?",
+        "Ndomurovera Jesu, Ndirege Baraba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mubvunzo’yu mukuru, Ndopindura sei?",
+        "Mutsa unorindira, Uchiri kubvunda!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvino uyu m’bvunzo, Chinyi mupinduro?",
+        "Ndomurovera Jesu, Ndirege Baraba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndozomira seyiko, Kana ndide pasi?",
+        "Kana nemwi maKristu, Murimuzviedzo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvino uyu m’bvunzo, Chinyi mupinduro?",
+        "Ndomurovera Jesu, Ndirege Baraba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Zvino uyu mubvunzo,  Chinyi mupinduro?",
+        "Ndorovera Baraba, Ndiregere Jesu",
+        "Ndonorovera Baraba Ndichirega Jesu",
+        "Ndonorovera Baraba Ndichirega Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zvino uyu m’bvunzo, Chinyi mupinduro?",
+        "Ndomurovera Jesu, Ndirege Baraba"
+      ]
+    }
+  ],
+  "revision": 1
+}

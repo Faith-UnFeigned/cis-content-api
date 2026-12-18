@@ -1,0 +1,71 @@
+{
+  "index": "196",
+  "number": 196,
+  "title": "Le soir descend",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Le soir descend, le jour prend fin.",
+        "Les ombres de la nuit",
+        "Font un mystérieux dessin,",
+        "Et la clarté s'enfuit.",
+        "Seigneur, dans mon cœur sois reçu",
+        "En hôte bienvenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Reste avec moi, mon doux Sauveur,",
+        "En cette nuit qui vient,",
+        "Et sois encore dans mon cœur",
+        "Demain, dès le matin."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pendant tout le jour qui prend fin,",
+        "Tu m'as accompagné,",
+        "Et tu m'as tenu par la main",
+        "Le long de mon sentier.",
+        "Par ta parole j'ai vécu,",
+        "Car tu m'as soutenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Reste avec moi, mon doux Sauveur,",
+        "En cette nuit qui vient,",
+        "Et sois encore dans mon cœur",
+        "Demain, dès le matin."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Après ce jour qui a pris fin,",
+        "Si tu n'es près de moi",
+        "Je serai seul et plein d'effroi.",
+        "Viens, tiens moi par la main.",
+        "Que par toi je sois secouru,",
+        "Que la peur ne soit plus !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Reste avec moi, mon doux Sauveur,",
+        "En cette nuit qui vient,",
+        "Et sois encore dans mon cœur",
+        "Demain, dès le matin."
+      ]
+    }
+  ],
+  "revision": 1
+}

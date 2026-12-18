@@ -1,0 +1,66 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Re Rwele Dingata",
+  "title_english": "Sowing In The Morning",
+  "hymnal_references": "AH 363 CH 621",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re bjala ka mehla, Peu ya go loka",
+        "Mosong, mosegare, le mantšiboa",
+        "Šetše re emetše, Nako ya go buna",
+        "Re tlo thaba ge re wele dingata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re rwele ngata, Re rwele ngata",
+        "Re tlo thaba ge re rwele dingata",
+        "Re rwele ngata, re rwele ngata",
+        "Re tlo thaba ge re rwele dingata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re bjala letšatšing, Re bjala moriting",
+        "Ga re tšhabe le phoka, ya marega",
+        "Šetše re tlo fetša, Modiro wa rena",
+        "Re tlo thaba ge re wele dingata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re rwele ngata, Re rwele ngata",
+        "Re tlo thaba ge re rwele dingata",
+        "Re rwele ngata, re rwele ngata",
+        "Re tlo thaba ge re rwele dingata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re bjalela Morena, Le ka megokgo",
+        "Le ge ka dinako, Re mahlomoleng",
+        "Ge dillo difedile, Re tlo mmona",
+        "Re tlo thaba ge re rwele dingata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re rwele ngata, Re rwele ngata",
+        "Re tlo thaba ge re rwele dingata",
+        "Re rwele ngata, re rwele ngata",
+        "Re tlo thaba ge re rwele dingata"
+      ]
+    }
+  ]
+}

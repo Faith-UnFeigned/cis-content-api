@@ -1,0 +1,71 @@
+{
+  "index": "073",
+  "number": 73,
+  "title": "Christ est ressuscité",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Christ est ressuscité,",
+        "Qu'en des chants joyeux",
+        "Son triomphe en tous lieux",
+        "Soit exalté!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "À toi la gloire et l'honneur,",
+        "Ô Sauveur, ô puissant Rédempteur!",
+        "De la tombe tu sortis vainqueur,",
+        "Prince de vie et Prince de paix.",
+        "Gloire à toi, gloire à toi,",
+        "Gloire à toi, gloire à jamais!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Christ est ressuscité,",
+        "Cherche en lui toujours,",
+        "Ô peuple racheté,",
+        "Force et secours!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "À toi la gloire et l'honneur,",
+        "Ô Sauveur, ô puissant Rédempteur!",
+        "De la tombe tu sortis vainqueur,",
+        "Prince de vie et Prince de paix.",
+        "Gloire à toi, gloire à toi,",
+        "Gloire à toi, gloire à jamais!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Christ est ressuscité,",
+        "Par lui, nous vivrons",
+        "Et dans l'éternité",
+        "Nous régnerons."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "À toi la gloire et l'honneur,",
+        "Ô Sauveur, ô puissant Rédempteur!",
+        "De la tombe tu sortis vainqueur,",
+        "Prince de vie et Prince de paix.",
+        "Gloire à toi, gloire à toi,",
+        "Gloire à toi, gloire à jamais!"
+      ]
+    }
+  ],
+  "revision": 1
+}

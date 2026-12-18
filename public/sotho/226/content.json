@@ -1,0 +1,38 @@
+{
+  "index": "226",
+  "number": 226,
+  "title": "U Batlile U Lumela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U batlile ho ba tumelong,",
+        "Le ho inkela Eena Kreste,",
+        "Eka motho o re tloha moea tloha,",
+        "Ke tla u bitsa ka nako e ’ngoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U batlile ho ba tumelong,",
+        "Tlo hona joale se furalle,",
+        "Jesu Oa u mema, mangeloi a teng,",
+        "O oa rapelloa a ke u tle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kotulo e se e fetile,",
+        "Ts’enyeho e teng qetellong, se letho,",
+        "Ho batla feela ha ho thuse letho,",
+        "Sello se bohloko ha u lahliloe."
+      ]
+    }
+  ],
+  "revision": 1
+}

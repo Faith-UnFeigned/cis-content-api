@@ -1,0 +1,62 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "O Swanetše Go Tswalwa Leswa",
+  "title_english": "Ye Must Be Born Again.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mmuši o tlile go Jeso bošego,",
+        "Go botšiša ka tsela ya polokego;",
+        "Moruti a araba ka bokgwari,",
+        "'Buša o tswalwe leswa'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buša o tswalwe leswa",
+        "Ruri! Ruri! Ke re go wena",
+        "'Buša o tswalwe leswa'"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bana ba batho le theetšeng lentšu",
+        "Le boletšwego ke Jeso Morena",
+        "Le se ke la dira thomo lefela",
+        "'Bušang le tswalweng leswa'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buša o tswalwe leswa",
+        "Ruri! Ruri! Ke re go wena",
+        "'Buša o tswalwe leswa'"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lena ba le ka tsenang boikhušong",
+        "La opela koša le baphološwa",
+        "Bophelo bo sa felego ke bja lena",
+        "'Bušang le tswalweng leswa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buša o tswalwe leswa",
+        "Ruri! Ruri! Ke re go wena",
+        "'Buša o tswalwe leswa'"
+      ]
+    }
+  ]
+}

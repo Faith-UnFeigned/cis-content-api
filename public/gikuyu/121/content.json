@@ -1,0 +1,40 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Mugaambo Wakwa Ruciini (NZK 121)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mũgambo wakwa rũcinĩ nĩũrĩkayagĩra",
+        "Mwathani wakwa ngĩhooya nĩguo andaathime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngũkũhoya Roho waku nĩguo andoongorie",
+        "Njĩkage ũrĩa njagĩrĩirwo, na ũrĩa wendaga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Arĩa makwĩhokete ma, wee nĩũmarĩithagia",
+        "Tondũ nĩwe mehokete, nĩmahingagĩria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tondũ wa tha ciaku Ngai, nĩngoka harĩ we",
+        "Nĩ ngatũũra ngũinagĩra na ngĩkũhooyaga."
+      ]
+    }
+  ],
+  "revision": 1
+}

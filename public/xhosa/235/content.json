@@ -1,0 +1,40 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Labuya Ilanga Elingcwele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Labuya ilanga elingcwele, U-Yehova walusikelela;",
+        "KwanjengaYe, wathi masiphumle, Silwenze ngcwele, Kubekh’ uxolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Masigcine lo mhla waKhe ngcwele, Sifunde sithobele iNkosi;",
+        "Iyakuva ukucenga kwethu Ingoma nemithandazo yethu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkosi yamazwe onke mamela, Yiva izwe labantwana baKho;",
+        "Mabakhumbul’ amadinga aKho, Thulul’ inceba kubantu baKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Baw’ osezulwini, Themba lethu, mandla aKho likhaka lethu;",
+        "UnguMlindi nomkhokeli wethu. Udumo kuWe ngonaphakade."
+      ]
+    }
+  ],
+  "revision": 1
+}

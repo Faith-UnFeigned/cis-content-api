@@ -1,0 +1,68 @@
+{
+  "index": "183",
+  "number": 183,
+  "title": "I Will Sing of Jesus’ Love",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I will sing of Jesus’ love,",
+        "Sing of Him who first loved me;",
+        "For He left bright worlds above,",
+        "And died on Calvary."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "I will sing of Jesus’ love,",
+        "Endless praise my heart shall give;",
+        "He has died that I might live -",
+        "I will sing His love to me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O the depths of love divine!",
+        "Earth or heaven can never know",
+        "How that sins as dark as mine",
+        "Can be made as white as snow."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "I will sing of Jesus’ love,",
+        "Endless praise my heart shall give;",
+        "He has died that I might live -",
+        "I will sing His love to me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nothing good for Him I’ve done;",
+        "How could He such love bestow?",
+        "Lord, I own my heart is won,",
+        "Help me now my love to show."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "I will sing of Jesus’ love,",
+        "Endless praise my heart shall give;",
+        "He has died that I might live -",
+        "I will sing His love to me."
+      ]
+    }
+  ],
+  "revision": 1
+}

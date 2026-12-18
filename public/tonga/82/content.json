@@ -1,0 +1,39 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "Cifumofumo",
+  "title_english": "Lord In The Morning",
+  "hymnal_references": "CS 776 AH 31 CH 39 SDAH 39",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami icifumofumo",
+        "Ne ndikupaila,",
+        "Nja kulanga kuli ndiwe",
+        "Ne ndi kupaila"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwami kondisololela",
+        "Mu nzila zibotu",
+        "Kondi tondezya inzila",
+        "Zya milimo yangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bantu bayanda izina",
+        "Bakomanisyigwe",
+        "Leza ula kubasisa",
+        "Munsi a ciyubilo."
+      ]
+    }
+  ]
+}

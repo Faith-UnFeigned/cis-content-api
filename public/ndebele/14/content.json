@@ -1,0 +1,72 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Yizwa imali Iwa!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yizw’ imal’ ithelwa, Lalel’ i yawa;",
+        "Ngeka Jesu yonke, Ma iye kuYe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khence! Khence! Khence! Khence!",
+        "Yizwe ithelwa!",
+        "Ngeka Jesu yonke, Ma iye kuYe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khence! Khence njalo; Nank’ umnikelo",
+        "KuYo iNdodana; Wezinganyana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khence! Khence! Khence! Khence!",
+        "Yizwe ithelwa!",
+        "Ngeka Jesu yonke, Ma iye kuYe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Noko si zingane, Si leth’ intwana",
+        "Nxase si khulile; Som’ pha kakhulu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khence! Khence! Khence! Khence!",
+        "Yizwe ithelwa!",
+        "Ngeka Jesu yonke, Ma iye kuYe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nxa si ngenalutho, Somuph’ uthando;",
+        "U yakuthokoza, Emomotheka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khence! Khence! Khence! Khence!",
+        "Yizwe ithelwa!",
+        "Ngeka Jesu yonke, Ma iye kuYe"
+      ]
+    }
+  ],
+  "revision": 1
+}

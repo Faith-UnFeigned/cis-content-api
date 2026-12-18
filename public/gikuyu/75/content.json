@@ -1,0 +1,42 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Ningwenda Kumenya Jesu (NZK 54)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩngwenda kũmenya Jesũ, ngirĩrĩrie kũmũmenya,",
+        "Menye wendani wake, na ũhonokio ũrĩa mũiganu.",
+        "Makĩria makĩria, menyage Jesũ,",
+        "Menye wendani wake na ũhonokio ũrĩa mũiganu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na nĩngwenda nyone Jesũ na ngirĩrĩrie kũmũigua,",
+        "Akĩara Ibuku-inĩ rĩake, eyonithanie kũrĩ niĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩngwenda kũmenya wega; ngirĩrĩrie gũkũũrana,",
+        "ũrĩa we mwene endaga njĩkage ũrĩa ũmũkenagia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nĩngwenda njikare nake, matereta-inĩ makĩria,",
+        "Na ngirĩrĩrie kuonia andũ arĩa angĩ ũhonokio wake."
+      ]
+    }
+  ],
+  "revision": 1
+}

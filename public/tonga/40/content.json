@@ -1,0 +1,60 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Kusyoma A Kutelela",
+  "title_english": "Trust And Obey",
+  "hymnal_references": "CS 495 AH 223 CH 582 SDAH 590",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni tu ya a Leza mu Luyando lwakwe,",
+        "U salazya inzila yesu",
+        "Ni twa mu telela u kala aswebo.",
+        "A ba syoma a ba telela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu telele, mbo kunyina &#212;nzila",
+        "Imbi I komanisya, pele ku telela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tunyina mukuli, tunyina kupenga,",
+        "Kambo Jesu uli aswebo;",
+        "Kunyina kuyowa kunyina misozyi.",
+        "Kuti twa syoma tu telela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu telele, mbo kunyina &#212;nzila",
+        "Imbi I komanisya, pele ku telela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E amu yandane, a tu kale munsi",
+        "Ni tu enda aye munzila,",
+        "Nca amba tu cite, tu tumwe tu ende;",
+        "Mu ta yowi pesi mu syome."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu telele, mbo kunyina &#212;nzila",
+        "Imbi I komanisya, pele ku telela."
+      ]
+    }
+  ]
+}

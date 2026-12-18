@@ -1,0 +1,38 @@
+{
+  "index": "066",
+  "number": 66,
+  "title": "Jesu Mulikani Tota",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu mulikani tota, ku nga libi za luna!",
+        "Bunde bwa ku isa linto, ku yena ka tapelo!",
+        "Lu isinyeza ni kozo, lu inyandisa feela,",
+        "Lu sitwa ku isa linto ku yena ka tapelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kana luna ni miliko? Nji lu na ni manyando?",
+        "Lu sike lwa bilaela, lu a ise ku yena;",
+        "Kana mulikani uteni, ya lu ngisa manyando?",
+        "Lu fitise mifokolo ku yena ka tapelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lwa fokola, lu imezwi, ki mutiyo butuna?",
+        "Jesu ki yena lukwakwa, alu lapele Yena;",
+        "Balikani ba ku nyenya? Lapela ku Mulena,",
+        "U ta ku nga mwa mazoho, a ku lobaze hande."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Tsoga Moya Wa Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsoga Moya Wa Me Dira, O Nne Tlhaga Tirong",
+        "Sianela legodimong, Serwalong se’ sa sweng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Bidiwa Ke Modimo, Ka Ntswe Je Tshedileng;",
+        "Ke One O neelang tuelo, Keletsong ya gago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Leru Ja Basupi Le Teng, Je Le Go Bolokang;",
+        "Lebala kgato e fetileng, Tswela pele tseleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mmoloki O Simolotse Tshiano Ya Rona;",
+        "Re se’ re rwesitswe phenyo, Re rola diako."
+      ]
+    }
+  ],
+  "revision": 1
+}

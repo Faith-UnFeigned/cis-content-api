@@ -1,0 +1,62 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Nda' Omonene Yehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda' Omonene Yehova,",
+        "'Moeti bwens' ey' embe,",
+        "Nd' omworo, Ay' Omonguru,",
+        "mbwate as'okoboko,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Endagera ya Igoro,",
+        "Ondagerie nyigote, (nyigote)",
+        "Ondagerie nyigote."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tubora Ensok' engiya,",
+        "'Sok'Amach' okogwenia,",
+        "Tiga rire ri'omorero,",
+        "Rinda' as'orogendo,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omoboria Omonguru,",
+        "Obe chinguru chiane, (nyigote)",
+        "Obe eng'aya yane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngoik' engegu ya Yordani,",
+        "Osiri' obwoba bwane,",
+        "Ong'etie as'omorindo,",
+        "Ng'ike ng'umbu Kanaani;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amatera y'okobaka,",
+        "Ningoterere Aye, (nyigote)",
+        "Ningoterere Aye, Amen."
+      ]
+    }
+  ],
+  "revision": 2
+}

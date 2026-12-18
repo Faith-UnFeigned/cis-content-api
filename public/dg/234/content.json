@@ -1,0 +1,16 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Alléluia, parole du Seigneur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Alléluia, alléluia, parole du Seigneur !",
+        "Alléluia, alléluia, parole dans nos cœurs !"
+      ]
+    }
+  ],
+  "revision": 1
+}

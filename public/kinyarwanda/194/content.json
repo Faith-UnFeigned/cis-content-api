@@ -1,0 +1,61 @@
+{
+  "index": "194",
+  "number": 194,
+  "title": "I Muhira Hahirwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I muhira hahirwa, Har'urukundo;",
+        "Byose bib'amahoro, Har'urukundo.",
+        "Ntihab'impagarara, N'urutoto n'inkeke;",
+        "Hab'ibyishimo gusa, Har'urukundo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ineza mu rugo,",
+        "Niy'izan'ibyishimo,",
+        "Har'urukundo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ivundi ryanezeza, har'urukundo;",
+        "Ntihaba kirogoya, Har'urukundo,",
+        "Ibiri mu nzu byose byahinduk'inyamibwa,",
+        "Hab'ibyishimo gusa, Har'urukundo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ineza mu rugo,",
+        "Niy'izan'ibyishimo,",
+        "Har'urukundo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yes'akunda kuhaba, Har'urukundo;",
+        "Isi yos'irishima, Har'urukundo.",
+        "Isanzure ry'ijuru, Ryuzur'umucyo waka,",
+        "N'Iman'ikamwenyura, Har'urukundo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ineza mu rugo,",
+        "Niy'izan'ibyishimo,",
+        "Har'urukundo."
+      ]
+    }
+  ]
+}

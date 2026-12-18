@@ -1,0 +1,53 @@
+{
+  "index": "337",
+  "number": 337,
+  "title": "Kunsi Kwa Mababa Akwe",
+  "title_english": "Under His Wings",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mubaba lya Leza ndilakala, Antela kuli luwo lukali;",
+        "Ndiya kumusyomo ulandijata, Wandinununa ndili mwanakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndili kunsi kwa mababa, Nguni uya kundi gusya?",
+        "Ndiya kukala mumababa, Kabotu kutamani"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mumababa &#212;kwe nokuba kupenga, Ndayeya lyonse kulyokezyako;",
+        "Nyika taijisi cakundifutusya, Oko nkundajana kuumuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndili kunsi kwa mababa, Nguni uya kundi gusya?",
+        "Ndiya kukala mumababa, Kabotu kutamani"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mumababa ndila komana, Nkondiya kuyubila kupenga;",
+        "Oko kunyika taijisi cakundifutusya, Oko nkundajana kuumuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndili kunsi kwa mababa, Nguni uya kundi gusya?",
+        "Ndiya kukala mumababa, Kabotu kutamani"
+      ]
+    }
+  ]
+}

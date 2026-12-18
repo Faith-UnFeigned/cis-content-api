@@ -1,0 +1,77 @@
+{
+  "index": "063",
+  "number": 63,
+  "title": "'Masase As' Egetunwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Masase as' egetunwa,",
+        "Masase ar' enyancha,",
+        "Akobara ebirubo,",
+        "As' oborisi' obuya;",
+        "Korende mbor' oborabu,",
+        "Bor' omoy' one ime,",
+        "Omoboria nao ore,",
+        "Oborabu mboreo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amasase amaya mono,",
+        "Ayare omoy' one",
+        "Yeso kare amo nainche,",
+        "Namasase enkoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nintugut' omoichano,",
+        "buna eang' engotu;",
+        "Kwamboyirie omogoko,",
+        "Naichorw' ogotogia;",
+        "Nor' omochie bw' oborabu,",
+        "Agw'aye kwandoseirie",
+        "'Moy' one orengererie,",
+        "Nakobwatirie Yeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amasase amaya mono,",
+        "Ayare omoy' one",
+        "Yeso kare amo nainche,",
+        "Namasase enkoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Omoboria kwangorire,",
+        "Obogima n'obwao;",
+        "Ekemore ki'abwanchani,",
+        "Kemoreke boronge;",
+        "Nor' omochie bw' oborabu,",
+        "Agw' aye kwandoseirie",
+        "'Moy' one orengerereirie,",
+        "Nakobwatirie Yeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amasase amaya mono,",
+        "Ayare omoy' one",
+        "Yeso kare amo nainche,",
+        "Namasase enkoro."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,38 @@
+{
+  "index": "323",
+  "number": 323,
+  "title": "Sebeza Busihu Bwa Ta",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wena, busihu bwa ta, u pakele luli,",
+        "Sebeza kakusasa; ku sa 'nzi puka;",
+        "Sebeza musihali ni manzibuana,",
+        "Wena, busihu bwa ta, ki peto cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wena, busihu bwa ta, h'a zazi li cisa,",
+        "Sebeza musihali, pumulo ya ta;",
+        "Mizuzu kaufela u eze se si ng'wi,",
+        "Wena, busihu bwa ta, ki peto cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wena, busihu bwa ta, lififi la taha,",
+        "Ku sana ni liseli, se ku unsufala;",
+        "Sebeza, la likela, ha li sa boniwa,",
+        "Ha ku sa bonahala, ki peto cwale"
+      ]
+    }
+  ],
+  "revision": 1
+}

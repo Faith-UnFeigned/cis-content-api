@@ -1,0 +1,65 @@
+{
+  "index": "193",
+  "number": 193,
+  "title": "Lufuno Lwa Mutshidzi Kha Inwi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni funa u tshila na Yesu o tshena naa?",
+        "A dzule mihumbuloni yanu naa?",
+        "A ni hwalele mihwalo yanu yothe naa?",
+        "Tenda lufuno lwawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maanda awe a nga ni shandula;",
+        "Malofha awe ndi mbofholowo,",
+        "Lufuno lwawe lu ni dadze,",
+        "Tendani ni lu tanganedze tshothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "No tenda mbolowo, na mu pfa kha zwothe?",
+        "Ni funa mulalo, no nala zwothe?",
+        "Ni funa u tshidzwa ni si tsha vhuya na wa?",
+        "Ita lufuno lwawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maanda awe a nga ni shandula;",
+        "Malofha awe ndi mbofholowo,",
+        "Lufuno lwawe lu ni dadze,",
+        "Tendani ni lu tanganedze tshothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni funa u netuluwa muvhusoni naa?",
+        "Ni divha tshine a ni thusa ngatsho?",
+        "Ni nga mu shumela nga manda anu othe?",
+        "Ita lufuno lwawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maanda awe a nga ni shandula;",
+        "Malofha awe ndi mbofholowo,",
+        "Lufuno lwawe lu ni dadze,",
+        "Tendani ni lu tanganedze tshothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

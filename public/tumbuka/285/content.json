@@ -1,0 +1,53 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Kuli Malo Gha Mutende",
+  "title_english": "There Is A Place Of Quite Rest",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuli malo gha mutende ku mtima wa Fumu,",
+        "Malo ghambula kwananga ku mtima wa Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu m'womboLi withu kufuma kwa Dada,",
+        "Mutiguzire kwinu ku mtima wa Fumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Malo ghakusanguluska ku mtima wa Fumu,",
+        "lamukumana na mtaski ku mtima wa Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu m'womboLi withu kufuma kwa Dada,",
+        "Mutiguzire kwinu ku mtima wa Fumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Malo ghakutisutula ku mtima wa Fumu,",
+        "amkhala m'chimwemwe pera ku mtima wa Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu m'womboLi withu kufuma kwa Dada,",
+        "Mutiguzire kwinu ku mtima wa Fumu."
+      ]
+    }
+  ]
+}

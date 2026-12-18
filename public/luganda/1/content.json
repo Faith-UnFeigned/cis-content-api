@@ -1,0 +1,37 @@
+{
+  "title": "Gw’oli Mutukuvu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gw’oli Mutukuvu, Mukama wa byonna,",
+        "Buli enkya tunakutenderezanga!",
+        "Gw’oli Mutukuvu, wa kisa wa manyi,",
+        "Katond(a) afuga ebintu byonna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gw’oli Mutukuvu, bakutendereza,",
+        "Bamalayika bo bakuyimbira nnyo. Kerubi ne Serafi,",
+        "bakusiinza bonna Ggw(e) eyaliyo, era olibaawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gw’oli Mutukuvu, newankubadde",
+        "Nga tetukulaba n’amaaso (a)g’obuntu,",
+        "Tewali mulala wabula",
+        "Ggwe wekka Otuukiridde mu maanyi gonna."
+      ]
+    }
+  ],
+  "revision": 1,
+  "number": 1,
+  "index": "001"
+}

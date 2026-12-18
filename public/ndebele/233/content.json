@@ -1,0 +1,59 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Ngi Tshel’ Indab’ Endala-ndala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi tshel’ indab’ endala Yokwanga phezulu",
+        "Ka Jesu nobukhosi Ka Jesu nothando,",
+        "Ngi tshel’ indaba kahle Njengasenganeni",
+        "Ngokuba ngikhathele Ngi ngongcolileyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi tshel’ indab’ endala; Ngi tshel’ indab’ endala",
+        "Ngi tshel’ indab’ endala, Ka Jesu nothando"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi tshel’ indab’ unense Ibe ngaphakathi,",
+        "Leyo eyokuhlenga Yelapha isono",
+        "Yiphinda-phinde njalo Ngi shesha ngikholwe ,",
+        "Njengamazol’ okusa Amuka emini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi tshel’ indab’ endala; Ngi tshel’ indab’ endala",
+        "Ngi tshel’ indab’ endala, Ka Jesu nothando"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi tshel’ indaba leyo Uma wethusiwe;",
+        "Inkazimlo yomhlaba Inzima kakhulu.",
+        "Laph’ ubuhle bomhlaba Bu qhamuka kimi,",
+        "Ngi tshel’ indab’ endala Yempilo ngoJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi tshel’ indab’ endala; Ngi tshel’ indab’ endala",
+        "Ngi tshel’ indab’ endala, Ka Jesu nothando"
+      ]
+    }
+  ],
+  "revision": 1
+}

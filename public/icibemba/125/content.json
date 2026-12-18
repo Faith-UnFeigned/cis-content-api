@@ -1,0 +1,60 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Akasuba Pa Lupili",
+  "title_english": "There Is Sunlight In The Heart",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Akasuba pa lupili. Pamo na pa cimana;",
+        "Ulubuto lwa kasuba, Lulapwa lulaleka,",
+        "Lelo lubuto lwa cine. Lwaisulo mutima;",
+        "Pantu umwikala Yesu, Mulabuta fye lyonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulubuto ulwawamisha. Lwamu mutima wandi,",
+        "Cimwemwe ica kwa Yesu, Lubuto ku mutima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naposa bulanda bwandi. Nge nsalu yabipisha,",
+        "Nabumfwika ubuseko, Mutima wandi wanga;",
+        "Na mu mushi wa lulumbi, Untu anteyanisha,",
+        "Mutima wandi ulanga, Nakulamukonka pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulubuto ulwawamisha. Lwamu mutima wandi,",
+        "Cimwemwe ica kwa Yesu, Lubuto ku mutima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mfumu yandi, walinshita, Na fyonse fyandi fyobe;",
+        "Lubuto ulwa kutemwa, Lubuto pali ine.",
+        "Namu mushi wa lulumbi, Untu anteyanisha;",
+        "Mutima wandi ulanga, Nakulamukonka pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulubuto ulwawamisha. Lwamu mutima wandi,",
+        "Cimwemwe ica kwa Yesu, Lubuto ku mutima."
+      ]
+    }
+  ],
+  "revision": 1
+}

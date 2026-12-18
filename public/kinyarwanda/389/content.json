@@ -1,0 +1,61 @@
+{
+  "index": "389",
+  "number": 389,
+  "title": "Gihome Kidukingira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mukristo byuka, Yes'aragushaka.",
+        "Ambar'intwaro zose z'urugamba;",
+        "Hangana n'Umwanz'udafit'ubwoba;",
+        "Rwana; Shikama; Ntutiny'urugamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tyo shikama,",
+        "Ukomere ub'intwari;",
+        "Utsind'Umubisha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rwanira Yesu, Ushyizeh'umwete;",
+        "Kand'ube maso kugez'iherezo;",
+        "Ujy'aho Yes'akuyobora hose.",
+        "Rwana; Shikama; Ntutiny'urugamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tyo shikama,",
+        "Ukomere ub'intwari;",
+        "Utsind'Umubisha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntushidikanye Yesu n'Umugaba.",
+        "Azakurinda; Azagukomeza,",
+        "Kand'akuyoboresh'urukundo rwe.",
+        "Rwana; Shikama; Ntutiny'urugamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tyo shikama,",
+        "Ukomere ub'intwari;",
+        "Utsind'Umubisha."
+      ]
+    }
+  ]
+}

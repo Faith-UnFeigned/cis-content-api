@@ -1,0 +1,38 @@
+{
+  "index": "029",
+  "number": 29,
+  "title": "Etelela Liseli Le Linde",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Liseli le linde etelela mwa lififi,",
+        "Ku lififi, ni kwa hule ni hae, etelela,",
+        "Ni zamaise, ha ni tokwi pono,",
+        "Ya kwahule, kono ya kaufi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kale ne ni sa lapeli kuli; etelela,",
+        "Ne ni iketela nzila ya ka, etelela,",
+        "Ne ni kumusa ni sa sabi,",
+        "Si hupuli myaha ya kwa kale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maat'a Hao a ni tusize, a sa etelela,",
+        "Mwa mabumbu, linuka, mwa macwe, mane bu se,",
+        "Mang'eloi ha ta ni menyeza,",
+        "A o ne ni a latile kale."
+      ]
+    }
+  ],
+  "revision": 1
+}

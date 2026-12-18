@@ -1,0 +1,39 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Muntungulule Yehova",
+  "title_english": "Guide Me O Thou Great Jehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muntungulule Yehova, Ndi mweni muno calo",
+        "Nanaka muli na maka, Mundame mumaboko",
+        "U mukate wa ku mulu, Ndisheni ninkabila,",
+        "Ndisheni ni-nkabila"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Isule-ni i-cishima, Nwemo amenshi ya mweo;",
+        "Muntungulule mu lwendo, Mweba maka yakwansha",
+        "Mwe ba maka Mwe ba maka, Mu-be cishangu candi",
+        "Mube ci-shangu candi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ilyo nkafika Jodani, Umwenso wandi wapwa",
+        "Munga-bushe i-cimana, Munfishe ku Kenani",
+        "Nkamwimbila, nkamwimbila. Nkalamulumbanya pee ..",
+        "Nka-lamu-lumba-nya pee."
+      ]
+    }
+  ],
+  "revision": 1
+}

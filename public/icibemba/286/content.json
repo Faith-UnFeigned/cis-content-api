@@ -1,0 +1,54 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "Nsendeni",
+  "title_english": "Bear Me On",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndebu-fulu-ka bu-shiku, Ilya-balu-bulwa",
+        "Bake-ngila-mu Zi-yoni, Mushi wa mu-shilo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nse-ndeni, nsendeni; Ku Zi--yo-ni.",
+        "Nsende-ni ku mushi wa kutemwa: Mushi wa mu-shilo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Baka-lai-mb' Ale-luyah, 'Bumba lika-lamba",
+        "Nkemba nabo- ulu lwimbo, Ulwa bupu-susho"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nse-ndeni, nsendeni; Ku Zi--yo-ni.",
+        "Nsende-ni ku mushi wa kutemwa: Mushi wa mu-shilo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Seke-leni bwapa-lama, Twale-bufu-luka-;",
+        "Buka-kumu-ne fi-lamba, Bushi-ku bwa kwanga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O nse-ndeni, nsendeni; Ku Zi--yo-ni.",
+        "Nsende-ni ku mushi wa kutemwa: Mushi wa mu-shilo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "366",
+  "number": 366,
+  "title": "Wa Ni Lata Ni 'Na",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu U bona li'ba la wa, mi wa li nopa;",
+        "H'a lata linyunywani, na ziba wa ni lata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ni lata, Wa ni lata, na ziba Wa lata",
+        "H'a lata tukokwani, na ziba Wa ni lata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U kabisa lipalisa, U li fa ni munko",
+        "H'a lata lipalisa, na ziba Wa ni lata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ni lata, Wa ni lata, na ziba Wa lata",
+        "H'a lata tukokwani, na ziba Wa ni lata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A bupa linyunywani, ni lipalisa ze nde,",
+        "Ha na ku ni libala, na ziba Wa ni lata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ni lata, Wa ni lata, na ziba Wa lata",
+        "H'a lata tukokwani, na ziba Wa ni lata."
+      ]
+    }
+  ],
+  "revision": 1
+}

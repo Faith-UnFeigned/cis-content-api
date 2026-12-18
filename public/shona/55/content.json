@@ -1,0 +1,84 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Wasambwa muropa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wanga waenda kuna Jesu here?",
+        "Wasambwa muropa reNyenye?",
+        "Unosimbira mutsa wake here?",
+        "Wasambwa muropa reNyenye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasambwa… muropa…",
+        "Muropa’ro here reNyenye?",
+        "Mwoyo wako wakachena’wo here?",
+        "Wasambwa muropa reNyenye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unofamba naYe mazuva ese?",
+        "Wasambwa muropa reNyenye?",
+        "Unozorora kuna Kristu here?",
+        "Wasambwa muropa reNyenye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasambwa… muropa…",
+        "Muropa’ro here reNyenye?",
+        "Mwoyo wako wakachena’wo here?",
+        "Wasambwa muropa reNyenye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M’kwambo asvika, unochena here?",
+        "Wasambwa muropa reNyenye?",
+        "Wagadzirirwa dzimba dzekudenga?",
+        "Wasambwa muropa reNyenye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasambwa… muropa…",
+        "Muropa’ro here reNyenye?",
+        "Mwoyo wako wakachena’wo here?",
+        "Wasambwa muropa reNyenye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Rasa nguvo iyo inechitema",
+        "Usambwe muropa reNyenye!",
+        "Kune tsime iyo inowerera",
+        "Sambanyi muropa reNyenye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wasambwa… muropa…",
+        "Muropa’ro here reNyenye?",
+        "Mwoyo wako wakachena’wo here?",
+        "Wasambwa muropa reNyenye"
+      ]
+    }
+  ],
+  "revision": 1
+}

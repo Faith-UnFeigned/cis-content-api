@@ -1,0 +1,53 @@
+{
+  "index": "183",
+  "number": 183,
+  "title": "Mazoho Nyana A Mabeli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ni ta mu sebeleza ka ku mu lumba ka lilimi,",
+        "Lizebenyana li utwe mi linzwinyana li opele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lwa taba Mulena ni ha luli banana,",
+        "Lwa taba U to lu luta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mautunyana a zamaya mwa nzila ye ya kwa halimu,",
+        "Metonyana a bala Bibele ku luta batu za Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lwa taba Mulena ni ha luli banana,",
+        "Lwa taba U to lu luta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni fa Jesu moyo ni pilu ya ka kuli li piliswe,",
+        "Ni fa bupilonyana bwaka ni mubili libe za Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lwa taba Mulena ni ha luli banana,",
+        "Lwa taba U to lu luta."
+      ]
+    }
+  ],
+  "revision": 1
+}

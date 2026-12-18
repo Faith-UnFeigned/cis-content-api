@@ -1,0 +1,83 @@
+{
+  "index": "223",
+  "number": 223,
+  "title": "Landela Yonk’ Indlela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndiva uMsindis’ ebiza, Ngelizw’ elithambileyo;",
+        "Liwa ezindlebeni zam, \"Landela mna yonke imihla.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndithabath’ umnqamlezo wam, Msindisi wam ndimlandele;",
+        "Aph’ andikhokela khona, Ndoba naYe yhonke indlela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nok’ indlel’ ibugxwayiba, Noko ndidinwe inyawo,",
+        "Intliziyo idlamkile, Ndilandela yonke indlela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndithabath’ umnqamlezo wam, Msindisi wam ndimlandele;",
+        "Aph’ andikhokela khona, Ndoba naYe yhonke indlela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu solok’ ukhokela, Ukhanyeza phezu kwami,",
+        "Ndakutyhaf’ undomeleza, Ndilandela yonke indlela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndithabath’ umnqamlezo wam, Msindisi wam ndimlandele;",
+        "Aph’ andikhokela khona, Ndoba naYe yhonke indlela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Naxa ndidlul’ emfuleni, Uz’ undondle ngay’ imana;",
+        "Yiba nam ngamaxa onke, Ndilandela yonke indlela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndithabath’ umnqamlezo wam, Msindisi wam ndimlandele;",
+        "Aph’ andikhokela khona, Ndoba naYe yhonke indlela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndigcin’ entliz’ weni yaKho, Ndifihl’ engalweni zaKho;",
+        "Undenzele ubabalo, Ndilandela yonke indlela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndithabath’ umnqamlezo wam, Msindisi wam ndimlandele;",
+        "Aph’ andikhokela khona, Ndoba naYe yhonke indlela."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Isikathi Esimnandi Sokukhuleka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku mnandi ukukhuleka Ku ngi nqanda osizini;",
+        "Ku ngibikela kuBaba Konke ukuswela kwami;",
+        "Ngezikhathi zenhlupheko Ngi vama ukupholiswa;",
+        "Ngi phunyuk’ ekkulingweni Nges’ khathi sokukhuleka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku mnandi ukukhuleka Ku zothwala izcelo;",
+        "KuYe iqiniso lAkhe Li busisa olindayo;",
+        "U thi mangi fune Wena Ngi likholwe izwi lAkho,",
+        "KuWe ngi zoletha konke Nge linde ngokukhuleka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku mnandi ukukhuleka Ingathi ngi ngaduduzwa;",
+        "Ngize ngibone ikhaya Ngi phaphele khona kuYe.",
+        "Kuthu ngumzimba omusha;  Ngenyuke ngi thol’ umvuzo.",
+        "Ngi memeze, Ngi memeze; Sala kahle kukhuleka!"
+      ]
+    }
+  ],
+  "revision": 1
+}

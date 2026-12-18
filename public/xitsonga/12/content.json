@@ -1,0 +1,56 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Ku Na Xihlovo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Na Xihlovo Xa Ngati Xi Huma Hosini, Vadyohi Va Hlantswiwile Kona Engatini;",
+        "Vadyohi Lava Nghenaka Va Hlantswiwa Swivi, Vadyohi Va Hlantswiwile Kona Engatini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mudyohi La Vambiweke U Khomeriwile, Eka N’wina Wa Xihlovo U Kume Tintswalo;",
+        "Na Loko Ndzi Ri Mudyohi Ndzi Ta Basisiwa, Eka N’wini Wa Xihlovo U Kume Tintswalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "We Nyimpfana U Hi Fele Nkhensa Hosi, Vanhu Va Ponisiwile Hi Wena Swidyohwen;",
+        "Ngati Yaku Ya Swi Kota Ku Hlantswa Vudyoho, Vanhu Va Ponisiwile Hi Wena Swidyohwen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku Sukela Nkarhi Lowu U Ndzi Vitaneke, Ndzi Fumiwa Hi Rirhandzu,Rirhandzu Ra Wena;",
+        "Ndzi Ta Tiya Eka Wena, Wena Muponisi, Ndzi Fumiwa Hi Rirhandzu, Rirhandzu Ra Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Hosi Yi Ndzi Lunghisele Endhawu Ekaya, Hambi Swi Nga Ndzi Faneri, Wena U ndzi Fele;",
+        "U Ndzi Lunghisele Ndhawu Kona Kwale Kaya, Hambi Swi Nga Ndzi Faneri Wena U Ndzi Fele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Loko U Ta Hi Vitana Ku Huma Esirheni,",
+        "Hi Ta Nkhensa Hi Tinsimu Hi Dzuna Xikwembu; Loko Xi Hi Kutsurile Tiveni Ra Rifu",
+        "Hi Ta Khensa Hi Tinsimu Hi Dzuna Xikwembu."
+      ]
+    }
+  ]
+}

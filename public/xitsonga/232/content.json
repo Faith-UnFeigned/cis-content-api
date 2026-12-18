@@ -1,0 +1,44 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "A Ndzi Ku Sukeli",
+  "title_english": "I Will Never Leave Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Ndzi Ku Sukeli, Hambi Ku Ri Ku Ku Tshika, Hi Nsovo Wa Vito Ra Mina,",
+        "Teka Switshundzuxo Swanga, Na Loko U Dyohile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Loko Vutomi Byi Tika, Khongela Vito Ranga,",
+        "Mina Ndzi Ta Ku Tiyisa, Xikarhi Ka Miringu, Hi Nsovo Wanga,",
+        "Ndlela Ya Wena Yi Ta Vevuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loko Ku Ta Vangama Ehenhla Na Le Ka Wena,",
+        "Vutomi Byi Nandziha,",
+        "U Nga Khana Hi Wo Ntsako, Ndzi Ta Va Na Wena,",
+        "Ndzi Ku Hlayisa Endleleni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U Nga Tsana Moyeni, U Funengela Munyama,",
+        "Mihloti Yi Hohloka, Na Mbilu Yi Tshovekile,",
+        "Ndzi Ta Ku Thova Timbanga, Ndzi Ta Ku Londzovota."
+      ]
+    }
+  ]
+}

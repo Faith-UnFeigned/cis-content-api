@@ -1,0 +1,84 @@
+{
+  "index": "360",
+  "number": 360,
+  "title": "Tom'Omobaso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tom'omobaso, 'mobas' omuya,",
+        "Omorek'ens'oseri'emechando,",
+        "Abaminto bonsi baganyete;",
+        "Tom'omobas'omuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tom'omobas'omuya,",
+        "Tom'omobas'omuya,",
+        "Tom'omobaso, tom'omobaso;",
+        "Tom'omobas'omuya,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tom'omobaso chinsa chionsi,",
+        "Mbare n'enchera ase ring'ana;",
+        "Simeka chimbusuro chingiya;",
+        "Tom'omobas'omuya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tom'omobas'omuya,",
+        "Tom'omobas'omuya,",
+        "Tom'omobaso, tom'omobaso;",
+        "Tom'omobas'omuya,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tom'omobaso rituko rionsi,",
+        "Ebisio nabisoe ase nde",
+        "Onde Tatoa tatiga Yeso,",
+        "Tom'omobas'omuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tom'omobas'omuya,",
+        "Tom'omobas'omuya,",
+        "Tom'omobaso, tom'omobaso;",
+        "Tom'omobas'omuya,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tom'omobas'emiaka yonsi;",
+        "Goika Yes'airane ase ense,",
+        "Erio twensi natogende Igoro,",
+        "Tom'omobas'omuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tom'omobas'omuya,",
+        "Tom'omobas'omuya,",
+        "Tom'omobaso, tom'omobaso;",
+        "Tom'omobas'omuya,"
+      ]
+    }
+  ],
+  "revision": 2
+}

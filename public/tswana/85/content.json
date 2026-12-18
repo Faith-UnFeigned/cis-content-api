@@ -1,0 +1,38 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Ke Opela Thata Ya Modimo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "K’opela That’a Modimo, E Tlhotseng Dithaba,",
+        "E tsharolotseng lewatle E, le legodimo;",
+        "Ke opela ’tlhale jo bo Tlhomileng letsatsi;",
+        "Le yone kgwedi mo taolong, Naledi dia utlwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "K’opela Molemo Wa ’Gwe, Wa Dijo Mo Fatshing,",
+        "O tlhotse ka foko ja ’Gwe, A re go molemo.",
+        "Morena dikgakgamatso Tsa Gago di gotlhe:",
+        "Fa ke tlhatlhoba lefatshe, Gongwe legodimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsotlhe Tse Di Melang Tlase Dia Go Galaletsa;",
+        "Maru le difefo di teng, Di laolwa ke Wena.",
+        "Le tsone ditshidi di mo Pabalelong ya Go;",
+        "Ga go kwa re ka tshabelang, Modimo O gone."
+      ]
+    }
+  ],
+  "revision": 1
+}

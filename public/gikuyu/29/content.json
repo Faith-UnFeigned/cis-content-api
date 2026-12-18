@@ -1,0 +1,38 @@
+{
+  "index": "029",
+  "number": 29,
+  "title": "Ukaani Andu Aria",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "ũkaani andũ arĩa, twendeete Mwathani,",
+        "Tũkahuunjie ũhoro, na ũhoti wake,",
+        "Tũhuunjĩrie andũ othe, Tũhunjĩrie andũ othe,",
+        "Tũrĩhe thiirĩ wa Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesũ nĩaatigire ũnene igũrũ,",
+        "Agĩũka gũũkũ thĩ, nĩũndũ wa gũtwenda,",
+        "Ooragirũo nĩũndũ witũ, Ooragirũo nĩũndũ witũ,",
+        "Nĩũndũ wa mahĩtia maitũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesũ nĩaariũkire, Akiuma kũrĩ akuũ,",
+        "Akĩhoota gĩkuũ, Agĩgĩtooria biũ,",
+        "Akĩambata gwake igũrũ, Akĩambata gwake igũrũ,",
+        "Jesũ Kristo nĩwe Ngai."
+      ]
+    }
+  ],
+  "revision": 1
+}

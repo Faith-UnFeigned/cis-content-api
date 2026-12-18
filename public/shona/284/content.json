@@ -1,0 +1,59 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Mazuva Opfuura",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kune mwoyo asurukirwa, mazuva opfuura",
+        "Kane mwoyo yakaneta, mazuva opfuura",
+        "Kana tichingafara, tiri murwendo rwedu",
+        "Tiite zvakanaka, mazuva opfuura"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Opfu’ra, opfu’ra, opfu’ra, opfu’ra",
+        "Tiite zvakanaka, mazuva opfu’ra"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hakuchina kutukana, mazuva opfuura",
+        "Reg’ usu hwako hwupenye, mazuva opfuura",
+        "Pasi rineurombo, rizere nekuchema",
+        "Simudza vaputsika, mazuva opfuura"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Opfu’ra, opfu’ra, opfu’ra, opfu’ra",
+        "Tiite zvakanaka, mazuva opfu’ra"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mapfundo ese erudo, mazuva opfuura",
+        "Toasiya mumasure, mazuva opfuura",
+        "Mbeu’dzo tinodya, Dzinovamba kukura",
+        "Dzojekesa mumwoyo, mazuva opfuura"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Opfu’ra, opfu’ra, opfu’ra, opfu’ra",
+        "Tiite zvakanaka, mazuva opfu’ra"
+      ]
+    }
+  ],
+  "revision": 1
+}

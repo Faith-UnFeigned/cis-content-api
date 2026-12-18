@@ -1,0 +1,68 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Yote Namtolea Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yote namtolea Yesu, moyo wangu ni wake,",
+        "Ninavutwa na upendo, kwa hivyo najitoa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yote kwa Yesu, yote kwa Yesu,",
+        "Upendo wako hushinda, Yesu natoa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yote namtolea Yesu, nainamia pake,",
+        "Nimeacha na anasa, kwako Yesu nipokee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yote kwa Yesu, yote kwa Yesu,",
+        "Upendo wako hushinda, Yesu natoa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yote namtolea Yesu, nifanye niwe wako,",
+        "Nipe Roho yako, Bwana, anilinde daima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yote kwa Yesu, yote kwa Yesu,",
+        "Upendo wako hushinda, Yesu natoa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yote namtolea Yesu, nami naona sasa,",
+        "Furaha ya ukombozi, nasifu jina lake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yote kwa Yesu, yote kwa Yesu,",
+        "Upendo wako hushinda, Yesu natoa."
+      ]
+    }
+  ],
+  "revision": 1
+}

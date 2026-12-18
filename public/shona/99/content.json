@@ -1,0 +1,48 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Muchinjiko Unoshamisa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Apo ndinozotondera",
+        "Muchinjiko waM’ponesi",
+        "Zviro zvangu ndinoshora",
+        "Zvese’zvo hazvibatsiri"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ona maropa anobva",
+        "Musoro diti maoko",
+        "Hakuna rudo rumweba",
+        "Neurombo hwakadaro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kana ini ndakashata",
+        "Ndasunungurwa naIye",
+        "Chiro chimwe handichadi",
+        "Asi muchinjiko wake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kuti ndirinazvo zvese",
+        "Zviri chipo chidukuzve",
+        "Urwo rudo rwakadaro",
+        "Runoda upenyu hwese"
+      ]
+    }
+  ],
+  "revision": 1
+}

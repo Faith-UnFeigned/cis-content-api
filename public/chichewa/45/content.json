@@ -1,0 +1,69 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Patseni Bible",
+  "title_english": "Give Me The Bible",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Patseni Bible ndilo ndikufuna, Ndi chotitsogolera njirayo;",
+        "Monga mapiri oonetsa kwathu, Obweza anthu osocherawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Patseni Bible ndilo mau ake, Mau oyera a Mulunguyo,",
+        "Ndilo pangano la chikondi chake, ndi nyali mnjira yonka m’mwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Patseni Bible ndilo ndikufuna, Mmene usweka mtima wangawo;",
+        "Patseni mau a Ambuye Yesu, Mau okondweretsa mmtimanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Patseni Bible ndilo mau ake, Mau oyera a Mulunguyo,",
+        "Ndilo pangano la chikondi chake, ndi nyali mnjira yonka m’mwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Patseni Bible ndilo ndikufuna, Nyali ya kusonyeza njirayo,",
+        "Mmene ndingagwe lindipulumutsa, Lindisonyeza tchimo langalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Patseni Bible ndilo mau ake, Mau oyera a Mulunguyo,",
+        "Ndilo pangano la chikondi chake, ndi nyali mnjira yonka m’mwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Patseni Bible ndilo ndikufuna, Liunikira a mu mdimawo,",
+        "Ndilo chiyembekezo kwa olira, Ndi nyali m’njira yonka m’mwambamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Patseni Bible ndilo mau ake, Mau oyera a Mulunguyo,",
+        "Ndilo pangano la chikondi chake, ndi nyali mnjira yonka m’mwambamo."
+      ]
+    }
+  ],
+  "revision": 1
+}

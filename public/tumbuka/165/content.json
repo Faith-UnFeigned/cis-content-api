@@ -1,0 +1,48 @@
+{
+  "index": "165",
+  "number": 165,
+  "title": "Nkhutemwa Fumu",
+  "title_english": "I Love Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhutemwa, nkhutemwa, nkhutemwa, Fumu,",
+        "Nkutemwa mponoski, nkhutemwa Fumu,",
+        "Nkhumtemwani Fumu namwe mkumanya,",
+        "Milimo yinene nkhumutemwani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndakondwa, ndakondwa nkhanira nadi,",
+        "M'chimwemwe chandanda nkhwima pa phiri,",
+        "Nkhudoka kuchanya kukakhalako,",
+        "Na Yesu, wangelo na wak'wombokwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Yesu mponoski ndatumbikika,",
+        "Chiponosko chane nchimwemwe chane,",
+        "Zina linu m'mtima ndimbe chitemwa,",
+        "Uchizi wa imwe uwe mwa ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi njani nga ndimwe Fumu ya mtende,",
+        "Mkusangwa, mkutemwa mukundovwira,",
+        "Ndimbirenge Fumu mwa nkhongono 'mwe,",
+        "Chimwemwe mu mtima nkhusanguruka."
+      ]
+    }
+  ]
+}

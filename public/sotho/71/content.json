@@ -1,0 +1,59 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Na Ke Ngoliloe Teng?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Leruo la gauda, ho ’na ha se letho,",
+        "Ke batla leholimo, ke kene mohlapeng;",
+        "Bukeng ea Hau ea ’muso, maqhepheng a matle,",
+        "U mpolelle ’Moloki, Na ke ngoliloe teng?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ke ngoliloe, teng bukeng e ts’oeu e ntle,",
+        "Bukeng ea ’muso oa Hau, Na ke ngoliloe teng?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Libe tsa ka li ngata, tje ka lehlabathe;",
+        "Empa mali a ’Moloki ona a ntekane,",
+        "Empa mali a ’moloki on’a ntekane,",
+        "Le ts’episo e ngotsoe, ka hlaku tse khanyang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ke ngoliloe, teng bukeng e ts’oeu e ntle,",
+        "Bukeng ea ’muso oa Hau, Na ke ngoliloe teng?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Motse o motle oane, tulong ea leseli;",
+        "Moo ba halalelitsoeng, ba aparo tse ts’oeu;",
+        "Mo bobe bo sa keneng, ho senya ntho tse ntle",
+        "Tebellong ea mangeloi, na ke ngoliloe teng?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ke ngoliloe, teng bukeng e ts’oeu e ntle,",
+        "Bukeng ea ’muso oa Hau, Na ke ngoliloe teng?"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,55 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Mopi, Morena Oa Ka.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’Mopi Morena oa ka",
+        "Tsa ka ke tsa Hao;",
+        "Ke Uena Mohloli oa ka",
+        "Oa lehlohonolo;",
+        "Ke Uena Mohloli Oa ka",
+        "Oa lehlohonolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke sebopuoa sa Hao,",
+        "Ke phela ho Uena;",
+        "Molimo oa ka,",
+        "Molemo oa Hao o bokoe;",
+        "Molimo oa ka molemo oa Hao",
+        "O bokoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Morena nka U neha eng?",
+        "Tsohle ke tsa Hau,",
+        "Le kopa pelo e lebohang;",
+        "Rato la Hao le kopa pelo,",
+        "E lebohang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nts’usumetse moeeng",
+        "Takatso le lentsoe,",
+        "E be tsa Hao kamehla",
+        "Lentsoe le takatso;",
+        "E be tsa Hao kamehla eohle,",
+        "Mehla—eohle."
+      ]
+    }
+  ],
+  "revision": 1
+}

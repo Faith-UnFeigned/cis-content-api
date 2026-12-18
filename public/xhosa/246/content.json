@@ -1,0 +1,83 @@
+{
+  "index": "246",
+  "number": 246,
+  "title": "Theth’ Izwana NgoYesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Theth’ izwana ngoYesu Umhlobo wenene;",
+        "Xel’ indaba emnandi, Xel’ akwenzele kona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Theth’ izwana ngoYesu, Sinced’ endleleni;",
+        "Izwana ngoYesu, Thetha, vuma, thandaza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Theth’ izwana ngoYesu, ’Zono zixolelwe;",
+        "Ukuze ngofefe Ufike ezulwini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Theth’ izwana ngoYesu, Sinced’ endleleni;",
+        "Izwana ngoYesu, Thetha, vuma, thandaza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Theth’ izwana ngoYesu, Akukho bunzima",
+        "Xa uthi \"Ndiyamthanda Kuba wandifela.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Theth’ izwana ngoYesu, Sinced’ endleleni;",
+        "Izwana ngoYesu, Thetha, vuma, thandaza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Theth’ izwana ngoYesu, Sukuchith’ ixesha;",
+        "Ngokuthula uthi tu, Wovuna okubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Theth’ izwana ngoYesu, Sinced’ endleleni;",
+        "Izwana ngoYesu, Thetha, vuma, thandaza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Theth’ izwana ngoYesu, Wozuza amandla;",
+        "Xa ukholo lufile, Yek’ akomeleze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Theth’ izwana ngoYesu, Sinced’ endleleni;",
+        "Izwana ngoYesu, Thetha, vuma, thandaza."
+      ]
+    }
+  ],
+  "revision": 1
+}

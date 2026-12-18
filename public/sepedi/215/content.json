@@ -1,0 +1,85 @@
+{
+  "index": "215",
+  "number": 215,
+  "title": "Leta Mme O Se Ngongorege",
+  "title_english": "Wait And Murmur Not",
+  "hymnal_references": "CH 616",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Legae le se nang phetogo",
+        "Go se bohloko, manyami",
+        "E ke legae la khutšo",
+        "Ke mang yo'a sa leratego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leta, mme o se ngongorege",
+        "Leta mme o se ngongorege",
+        "Leta... leta... leta",
+        "O se ngongorege"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ge o šitwa ke morwalo",
+        "Wa gago mono lefaseng",
+        "O fišegela legae",
+        "Leta o se ngongorege"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leta, mme o se ngongorege",
+        "Leta mme o se ngongorege",
+        "Leta... leta... leta",
+        "O se ngongorege"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge go le mmitlwa mo tseleng",
+        "Gopola yo'a erwešitšweng",
+        "Ge pelo 'e kwele bohloko",
+        "Yena o go hlomogetše"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leta, mme o se ngongorege",
+        "Leta mme o se ngongorege",
+        "Leta... leta... leta",
+        "O se ngongorege"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Šoma leswiswing, bohlokong",
+        "Tšwela pele kathapelo",
+        "Go tla tšatši la go ikhutša",
+        "Leta o se ngongorege"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leta, mme o se ngongorege",
+        "Leta mme o se ngongorege",
+        "Leta... leta... leta",
+        "O se ngongorege"
+      ]
+    }
+  ]
+}

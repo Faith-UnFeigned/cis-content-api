@@ -1,0 +1,38 @@
+{
+  "index": "287",
+  "number": 287,
+  "title": "Tshifhinga Tsha U Lingwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshifhinga tsha u lingwa mphe Maanda",
+        "Ndi si u hanedze, ndi si kheluwe",
+        "Ndi tshi tima-tima, mpfare nge tshanda",
+        "Ntikedze nga lufuno ndi si we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zwa lifhasi ndi lifhedzi, asi tame",
+        "Lupfumo lwa zwivhi lu disa khombo",
+        "Ndi humbule vhutungu Getsemane",
+        "Na ha tshifhambano ngei Khalivari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musi ndi tshi do delwa nga mathupho",
+        "Na nga matungu fhano lifhasini",
+        "Kha ndi vhone tshanda tshi ntikedzaho",
+        "matunguni ndi londolwe nga Iwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

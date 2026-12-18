@@ -1,0 +1,69 @@
+{
+  "index": "197",
+  "number": 197,
+  "title": "Ta Ku Kasiyi",
+  "title_english": "There'll Be No Dark Valley",
+  "hymnal_references": "CS 854 SDAH 208",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ta ku kasiyi Jesu a bo la, Ta kukasiyi Jesu a bola,",
+        "Ta ku kasiyi Jesu a bola, Ku tola bana bakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku tola bana bakwe, Ku tola bana bakwe;",
+        "Ta ku kasiyi Jesu a bola, Ku tola bana bakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ta tuka pengi Jesu a bola, Ta tukapengi Jesu a bola;",
+        "Ta tu kapengi Jesu a bola, Ku tola bana bakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku tola bana bakwe, Ku tola bana bakwe;",
+        "Ta ku kasiyi Jesu a bola, Ku tola bana bakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ta tuka lili Jesu a bola, Ta tuka lili Jesu a bola;",
+        "Ta tuka lili Jesu a bola, Ku tola bana bakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku tola bana bakwe, Ku tola bana bakwe;",
+        "Ta ku kasiyi Jesu a bola, Ku tola bana bakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tuya kwimbila Jesu a bola, Tuya Kwimbila Jesu a bola;",
+        "Tuya kwimbila Jesu a bola, Ku tola bana bakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku tola bana bakwe, Ku tola bana bakwe;",
+        "Ta ku kasiyi Jesu a bola, Ku tola bana bakwe."
+      ]
+    }
+  ]
+}

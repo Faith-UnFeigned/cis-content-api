@@ -1,0 +1,32 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "Murena Nga Matsheloni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu matsheloni ipfa, u rabela hanga;",
+        "Iwe ndi do u rabela, ndo U lavhelesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkokodze nga muya wau, ndi ndilani yau;",
+        "Hothe u tshimbila yanga, nndededze Murena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vha funaho Iwe Yesu, vha do fushwa vhothe,",
+        "Mudzimu Ene RaMaanda, U hangwela vhothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

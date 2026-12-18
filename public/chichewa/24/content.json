@@ -1,0 +1,84 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Ndifuna Yesuyo",
+  "title_english": "I Need Thee Every Hour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndifuna Yesuyo, Ambuyanga,",
+        "M’mtendere ndinkemo, Mwa Iyeyu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndifuna Inu, Yesu, Nthawiyi ndifuna,",
+        "Kwa Yesuyo, Mbuyanga, Ndifunako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndifuna Yesuyo, Movutamu,",
+        "Ndipulumukemo Mwa Iyeyu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndifuna Inu, Yesu, Nthawiyi ndifuna,",
+        "Kwa Yesuyo, Mbuyanga, Ndifunako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndifuna Yesuyo, Mokondwa ndi",
+        "Mowawa, adzemo Ndi moyodi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndifuna Inu, Yesu, Nthawiyi ndifuna,",
+        "Kwa Yesuyo, Mbuyanga, Ndifunako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndifuna yesuyo, Ndichite ’ne",
+        "Zofuna zakezo, Ndidzazebe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndifuna Inu, Yesu, Nthawiyi ndifuna,",
+        "Kwa Yesuyo, Mbuyanga, Ndifunako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndifuna Yesuyo Woyeratu,",
+        "Ndikhale wakeyo, Wa Iyeyu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndifuna Inu, Yesu, Nthawiyi ndifuna,",
+        "Kwa Yesuyo, Mbuyanga, Ndifunako."
+      ]
+    }
+  ],
+  "revision": 1
+}

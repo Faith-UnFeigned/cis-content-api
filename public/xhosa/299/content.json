@@ -1,0 +1,68 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Masichwayite!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Masichwayit’ iintliziyo, Singakhe sikhalaze;",
+        "U-Bawo onobubele usikhathalele ke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chwayitani Onk’ amaxa, Onk’ amaxa, Kukhanya macal’ onke!",
+        "Imfanelo yethu Iyemnandi, Masigcobe njalo ke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngobubel’ usikhokela; Xa singahlaselwayo,",
+        "Ukho eluncedo lwethu, Olungasoze luwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chwayitani Onk’ amaxa, Onk’ amaxa, Kukhanya macal’ onke!",
+        "Imfanelo yethu Iyemnandi, Masigcobe njalo ke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Xa sityeshel’ imfanelo, Sifikelwa zintlungu,",
+        "Sisityekelwe sithunzi, Ibemb’ ingoma yethu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chwayitani Onk’ amaxa, Onk’ amaxa, Kukhanya macal’ onke!",
+        "Imfanelo yethu Iyemnandi, Masigcobe njalo ke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bayavuy’ abalungile, bahamba ngokonwaba;",
+        "Masikuv’ ukucetyiswa, Sithand’ ukulungisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chwayitani Onk’ amaxa, Onk’ amaxa, Kukhanya macal’ onke!",
+        "Imfanelo yethu Iyemnandi, Masigcobe njalo ke."
+      ]
+    }
+  ],
+  "revision": 1
+}

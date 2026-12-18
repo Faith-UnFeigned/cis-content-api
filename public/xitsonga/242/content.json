@@ -1,0 +1,40 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Ku Kateke Vun’we",
+  "title_english": "Blest Be The Tie",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Kateke Vun’we, Rirhandzwen Ra Kreste,",
+        "Bya Vana Va Hosi, Tani Hi Kwale Tilweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xiluvelwen Xaku, Mikhongelo Ya Ta,",
+        "Ku Na Nchavo, Ntshembho, Na Yona MIkhongelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Ta Rhwarisana, Mpingu Na Maxangu,",
+        "Hi Ku Twelana, Swin’we No Khongotelana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Loko Hi Hambana, Timbilu Ta Vava,",
+        "Hi Ta Tsundzukana, Ku Kondza Hi Ta Vonana."
+      ]
+    }
+  ]
+}

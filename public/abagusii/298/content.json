@@ -1,0 +1,84 @@
+{
+  "index": "298",
+  "number": 298,
+  "title": "Riogi Rie Chibesa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Riogi rie chibesa,",
+        "'Kero chikogwa;",
+        "Ker'eyem'as'are,",
+        "Yes'achiire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Igwa, Igwa, Igwa,",
+        "Igwa, Buna chikogwa;",
+        "Ker'eyem'as'are,",
+        "Yes'achiire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chikogwa Korwa'as'",
+        "Amaboko' a bana;",
+        "'Keegw'ase Yeso,",
+        "korw'as' abana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Igwa, Igwa, Igwa,",
+        "Igwa, Buna chikogwa;",
+        "Ker'eyem'as'are,",
+        "Yes'achiire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bono tor'abake,",
+        "Twaret'ebike,",
+        "'Kero twakinire,",
+        "Toret'ebinge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Igwa, Igwa, Igwa,",
+        "Igwa, Buna chikogwa;",
+        "Ker'eyem'as'are,",
+        "Yes'achiire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Totari na besa,",
+        "Tomo' obwanchani,",
+        "Nabiir'ebi'ebike,",
+        "As'Omogoko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Igwa, Igwa, Igwa,",
+        "Igwa, Buna chikogwa;",
+        "Ker'eyem'as'are,",
+        "Yes'achiire."
+      ]
+    }
+  ],
+  "revision": 2
+}

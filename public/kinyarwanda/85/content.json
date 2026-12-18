@@ -1,0 +1,49 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Nsingiz'Imana Rurema",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nsingiz'Imana Rurema,",
+        "Yaremy'imisozi;",
+        "Yadendej'inyanja zose,",
+        "Yahanits'ijuru;",
+        "Nsingiz'iyahay'izuba,",
+        "Kumurika mu munsi.",
+        "Ih'ukwezi kubonesha,",
+        "N'inyenyer'umucyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nsingiz'ibambe ry'Umwami,",
+        "Wujuj'is'imyaka;",
+        "Yaremeshej'ijambo rye,",
+        "Ibizima byose.",
+        "Mwami mbon'ibitangaza,",
+        "Byaw'aho ndeba hose,",
+        "Hano hasi no hejuru,",
+        "Ntabwo bihinyuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nta kiriho na gitoya,",
+        "Kitakwerekana.",
+        "Imvura n'izuba biba,",
+        "Kw'itegeko ryawe.",
+        "Uh'ibizima kubaho,",
+        "Kand'ubitunga byose.",
+        "Ntaho twahungir'Imana,",
+        "Kuko ntahw'itaba."
+      ]
+    }
+  ]
+}

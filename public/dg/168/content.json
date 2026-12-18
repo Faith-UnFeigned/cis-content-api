@@ -1,0 +1,48 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "Je chanterai l’Éternel",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Je chanterai l’Éternel tant que je vivrai,",
+        "Je chanterai l’Éternel.",
+        "Je célébrerai mon Dieu tant que j’existerai,",
+        "Je célébrerai mon Dieu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Je chanterai l’Éternel tant que je vivrai,",
+        "Je chanterai l’Éternel.",
+        "Je célébrerai mon Dieu tant que j’existerai,",
+        "Je célébrerai mon Dieu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Que mes paroles",
+        "Lui soient agréables,",
+        "Lui soient agréables.",
+        "Je veux me réjouir en l’Éternel."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Je chanterai l’Éternel tant que je vivrai,",
+        "Je chanterai l’Éternel.",
+        "Je célébrerai mon Dieu tant que j’existerai,",
+        "Je célébrerai mon Dieu."
+      ]
+    }
+  ],
+  "revision": 1
+}

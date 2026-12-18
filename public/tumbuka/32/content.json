@@ -1,0 +1,84 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Fumu Ndi Jarawe Lithu",
+  "title_english": "The Lord's Our Rock",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu ndi jarawe lithu ndiyo",
+        "Chiphokwero chithu",
+        "Wakutithaska mu vyose,",
+        "Ndiyo chiphokwero chithu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi Jarawe Lakukhola ndimfwini",
+        "M'dazi La kocha;",
+        "Ndi mrongozgi pa ulendo,",
+        "Ndiyo chiphokwero chithu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa nyengo yakwenda m'chisi,",
+        "Ndiyo chiphokwero chithu;",
+        "Ise ntha topenge kanthu,",
+        "Ndiyo chiphokwero chithu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi Jarawe Lakukhola ndimfwini",
+        "M'dazi La kocha;",
+        "Ndi mrongozgi pa ulendo,",
+        "Ndiyo chiphokwero chithu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nanga chiwowota chize,",
+        "Ndiyo chiphokwero chithu;",
+        "Mwa Chiuta tikondwenge,",
+        "Ndiyo chiphokwero chithu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi Jarawe Lakukhola ndimfwini",
+        "M'dazi La kocha;",
+        "Ndi mrongozgi pa ulendo,",
+        "Ndiyo chiphokwero chithu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jarawe na mfwiri withu,",
+        "Ndimwe chiphokwero chithu",
+        "Muwenge movwiri withu,",
+        "Ndimwe chiphokwero chithi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi Jarawe Lakukhola ndimfwini",
+        "M'dazi La kocha;",
+        "Ndi mrongozgi pa ulendo,",
+        "Ndiyo chiphokwero chithu"
+      ]
+    }
+  ]
+}

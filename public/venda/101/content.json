@@ -1,0 +1,68 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Yesu U A Vhidza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "1.Yesu u ri Idani hayani, U vhidza inwi namusi;",
+        "U si lambe musi wa u tshidzwa, U landulela mini?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ya vhidza, Inwi zwino",
+        "Yesu U khou ni vhudza nga khumbelo khulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na vho netaho u a vha vhidza, U a vha vhidza namusi;",
+        "Ida kha Ene, U fhatutshedzwe, nga Ene Yesu zwino."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ya vhidza, Inwi zwino",
+        "Yesu U khou ni vhudza nga khumbelo khulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ida-ha zwino o u lindela, O lindela iwe zwino;",
+        "’da na zwivhi u di tukufhadze, U songo hangwa, Ida."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ya vhidza, Inwi zwino",
+        "Yesu U khou ni vhudza nga khumbelo khulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U tshi mu toda u ya u thusa, U ya thusa, ada namusi;",
+        "Vhane vha tenda vha do takala, tavhanya u a vhidza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ya vhidza, Inwi zwino",
+        "Yesu U khou ni vhudza nga khumbelo khulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "Mangwanani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi muchanzwa ndoimba,",
+        "Zve pamangwanani,",
+        "Ndinonamata kunemwi,",
+        "Ndinochema imwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinoda Mweya Mutsvene,",
+        "Unditungamire,",
+        "Itanyi nzira ichene,",
+        "Kuneni munzira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Avo vanhu varikuda,",
+        "Vachapiwa tuso,",
+        "Mwari anova chengeta, ,",
+        "Nemutsa nenhowo"
+      ]
+    }
+  ],
+  "revision": 1
+}

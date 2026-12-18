@@ -1,0 +1,49 @@
+{
+  "index": "298",
+  "number": 298,
+  "title": "Te Fya Ine, Fya Imwe",
+  "title_english": "None Of Self And All Of Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuilumbanya mu cabi-pa kwali muli ine,",
+        "Nalemwasuka Yesu a-ti, awe fyonse fyandi,",
+        "Fyonse fi awe fyandi; Tapali fintu fyobe;",
+        "Efyo mwaswike Ye-su, Te fyobe fyonse fyandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Alinsangile 'ne Ye-su Namumwene pa muti.",
+        "Mutima wandi wati-le, Awe 'fi fyonse fyobe;",
+        "Watile umutima, Watile umutima;",
+        "Mutima wandi wati-le, Awe 'fi fyonse fyobe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Luse lwakwe lulapo-sha, No kutwafwa nshiku pe,",
+        "Lulenenga kuti na-nde, 'Ne ncepe Yesu akule;",
+        "Kanjitwale fye panshi; Yesu abe pa mulu,",
+        "Lulenenga kuti na-nde, Yesu abe pa mulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uluse ulwa kwa Ye-su, Lwacila myulu yonse,",
+        "Luse lobe nalunga-fwa, Takuli cili candi;",
+        "Takuli cili candi, Nomba fyonse fye fyobe",
+        "Luse lobe nalunga-fwa. Fyonse i-fyandi fyobe."
+      ]
+    }
+  ],
+  "revision": 1
+}

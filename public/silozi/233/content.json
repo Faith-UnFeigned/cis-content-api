@@ -1,0 +1,59 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Musindi O Munde",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni fita mwa musindi , o bali u kuzize;",
+        "Mi ni fumana nzila ye tezi lipalisa,",
+        "Mo kuna ni musindi o munde wa lihalimu;",
+        "Kazazi ni zamaya ni Jesu Mulikani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musindi wa halimu, u wa butokwa ku na;",
+        "Kakuli ni bona naha yende ya sepiso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha kuna muluti, o ka unsufaza nzila,",
+        "Kakuli kanya ya mwa ten' ki ya kamita.",
+        "Mi lipina ze opelwa ki ba lihalimu,",
+        "Li utwahala mwa musindi o katulusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musindi wa halimu, u wa butokwa ku na;",
+        "Kakuli ni bona naha yende ya sepiso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni zamaya ni tabezi munzi wa liseli;",
+        "Ni tabe mazazi kamukana a nz'a kanya,",
+        "Ni atumela minyako ya munzi wa Jesu,",
+        "Kakuli nzila ye i kambamela halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musindi wa halimu, u wa butokwa ku na;",
+        "Kakuli ni bona naha yende ya sepiso."
+      ]
+    }
+  ],
+  "revision": 1
+}

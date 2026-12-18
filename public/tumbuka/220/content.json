@@ -1,0 +1,42 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Kukwithu",
+  "title_english": "The Homeland",
+  "hymnal_references": "CH 639",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kukwithu 'mwe kukwithu charu cha wanangwa,",
+        "Chisi nacho kulije kweni mhanya pera,",
+        "Nkhudoka kuya kwithu mtima ukuwawa,",
+        "Vyakuwinyaso kulije 'mwe kwaneng enera,",
+        "Vyakuwinyaso kulije 'mwe kwaneng'enera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fumu yiri kukwithu pamo na wangelo,",
+        "Uheniso kulije na viyezgo wuwo,",
+        "M'makutu nkhupulika sumu za kukwithu,",
+        "Fakughanaghana kwithu nkhulira masozi,",
+        "Pakughanaghana kwithu nkhulira masozi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Awo wakukhalamo wakundicheuzga,",
+        "Nyifwa ndipo chitima ntha viriko kura,",
+        "ula kura, Mwe imwe 'mwe kukwithu ndampumula kura,",
+        "Fumu mtitolere kwithu muchitemwa chinu,",
+        "Fumu mtitolere kwithu muchitemwa chinu."
+      ]
+    }
+  ]
+}

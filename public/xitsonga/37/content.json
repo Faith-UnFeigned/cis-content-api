@@ -1,0 +1,48 @@
+{
+  "index": "037",
+  "number": 37,
+  "title": "Kusuhi Na Wena, Hosi Yanga",
+  "title_english": "Nearer, My God To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kusuhi Na Wena, Hosi Yanga Hambi Nhlomulweni, Ne Maxangwini",
+        "Ndzi Ta Yimbelela, Kusuhi Na Hosi Kusuhi Na Wena, Hosi Yanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndzi Mutsendzeleki, Ri Perile",
+        "Ku Phume Hinkwaswo, Ndzi Twa Gome Milorhweni Yanga, Ndzi Ta Tshinelela Kusuhi Na Wena, Ndzi Ta Rhula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Pfulele Ndlela, Yo Ya Tilwen, La U Ndzi Rhumaka, Hi Tintswalo",
+        "Tintsumi Ta Vita, Ti Ri Ndzi Tiyisa, Kusuhi Na Wena, Ndzi Ta Hlula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndzi Lava Ku Khensa Nsovo Waku, Maxangwin Yanga, Rendzwen Ranga",
+        "Na Kwele eBethele, Loko Ndzi Etlerile Kusuhi Na Wena, Ndzi Ta Tsaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Loko Ndzi Tlakuka, Empfhukeni, N’weti Na Ro Dyambu, Ndzi Swi Siya",
+        "Ndzi Ta Yimbelela, Kusuhi Na Hosi, Kusuhi Na Wena, Ndzi Ta Wisa"
+      ]
+    }
+  ]
+}

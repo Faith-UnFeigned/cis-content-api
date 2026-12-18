@@ -1,0 +1,40 @@
+{
+  "index": "435",
+  "number": 435,
+  "title": "Sans fin...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sans fin, Seigneur, Dieu, notre Père, sans fin, Seigneur, nous te louons.",
+        "La terre exulte d'allégresse, béni sois-tu, Dieu des vivants."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "L'oiseau reçoit sa nourriture, la fleur se pare de beauté.",
+        "Tu aimes toute créature, tu sais le prix de nos années."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tu es, Seigneur, notre lumière, toi seul nous sauves de la mort.",
+        "Ton fils offert à tous les peuples est pour chacun le pain vivant."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Heureux les hommes qui t'adorent, le monde ouvert à ton amour !",
+        "L'Esprit déjà te nomme Père ; un jour, Seigneur, nous te verrons."
+      ]
+    }
+  ],
+  "revision": 1
+}

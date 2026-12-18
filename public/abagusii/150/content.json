@@ -1,0 +1,84 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Omogwenia Ore Ang'e",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Omogwenia ore ang'e,",
+        "Yes' omonyamabera",
+        "Agosasokia chinkoro,",
+        "Igw' eriogi ria Yeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ter' abamalaika,",
+        "Erieta riogwatora;",
+        "Ogotera okuya,",
+        "Rieta riaye Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Obonene as' Engondi,",
+        "Namwegenire Yeso",
+        "Bono nanchir' Omotoria,",
+        "Nanchir' erieta riaye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ter' abamalaika,",
+        "Erieta riogwatora;",
+        "Ogotera okuya,",
+        "Rieta riaye Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Riet' erio riseri' obwoba,",
+        "Rieta rinde tiriyo",
+        "Naki nkogokigwa koigwa,",
+        "Erieta riaye Yeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ter' abamalaika,",
+        "Erieta riogwatora;",
+        "Ogotera okuya,",
+        "Rieta riaye Yeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gakoretana egutwa,",
+        "Egutwa y'obogima",
+        "Toikaranse amo nere,",
+        "Togan' okoborigwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ter' abamalaika,",
+        "Erieta riogwatora;",
+        "Ogotera okuya,",
+        "Rieta riaye Yeso."
+      ]
+    }
+  ],
+  "revision": 2
+}

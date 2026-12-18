@@ -1,0 +1,39 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Mzimu Ndi Mtsogoziyo",
+  "title_english": "Holy Spirit, Faithful Guide",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mzimu ndi mtsogoziyo M’njira ya Chikhristuyo,",
+        "Mtitsogoze ndinutu, Pa ulendo wathuwu.",
+        "Miyoyo ikondweratu, Pomva mau akewo;",
+        "Pakunena Mzimuyo, “Osochera, bwerani.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bwenzi lathu ndinutu, Mkhale mfupi nafetu,",
+        "Msatisiye tokhafe, Pakuyenda m’mdimamu.",
+        "Pakuomba mphepozo, Timaopa m’mtimamo",
+        "Tsono timva mauwo, “Osochera, bwerani.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mnene nchito yathatu, Mmene tidikira ’Nu,",
+        "Pakukhumba m’mwambamo, Tsono tipempherabe.",
+        "Nthawi ya mavutowo Tikhulupirira ’Nu,",
+        "Tsono timva mauwo, “Osochera, bwerani.”"
+      ]
+    }
+  ],
+  "revision": 1
+}

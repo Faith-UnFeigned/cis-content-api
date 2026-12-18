@@ -1,0 +1,62 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Lead Me, Saviour.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Saviour, lead me lest I stray,",
+        "Gently lead me all the way;",
+        "I am safe when by thy side,",
+        "I would in thy love abide."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lead me, lead me, Saviour, lead me, lest I stray;",
+        "Gently down the stream of time,",
+        "Lead me Saviour, all the way."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thou the refuge of my soul,",
+        "When life’s stormy billows roll;",
+        "I am safe when thou art nigh,",
+        "All my hopes on thee rely."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lead me, lead me, Saviour, lead me, lest I stray;",
+        "Gently down the stream of time,",
+        "Lead me Saviour, all the way."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Saviour, lead me till at last,",
+        "When the storm of life is past;",
+        "I shall reach the land of day,",
+        "Where all tears are wiped away."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lead me, lead me, Saviour, lead me, lest I stray;",
+        "Gently down the stream of time,",
+        "Lead me Saviour, all the way."
+      ]
+    }
+  ],
+  "revision": 1
+}

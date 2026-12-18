@@ -1,0 +1,48 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "Seseni' Obwanchani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Seseni' obwanchani",
+        "Bwe chinkoro chiato",
+        "'Bomo bwe chinkoro chiato,",
+        "Bonga bwa Igoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Obosio bwa Tata,",
+        "Tosabe n'omoyo;",
+        "Ogosemeria kwegeria,",
+        "Bib' omoy'oyomo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sanger' emechando,",
+        "Noborito bwonsi;",
+        "Botambe tororerane,",
+        "Amabera rioka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gatogotigana,",
+        "Natwechande mono;",
+        "Korende ntobwatanigwe,",
+        "Tokoumerana"
+      ]
+    }
+  ],
+  "revision": 2
+}

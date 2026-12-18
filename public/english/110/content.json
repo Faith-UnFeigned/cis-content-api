@@ -1,0 +1,65 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Blessed Are They That Do.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hear the words our Saviour hath spoken,",
+        "Words of life, unfailing and true;",
+        "Careless one, prayer-less one, hear and remember,",
+        "Jesus says, “Blessed are they That do.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Blessed are they that do His commandments,",
+        "Blessed are they, blessed are they;",
+        "Blessed are they that do His commandments,",
+        "Blessed, blessed, blessed are they."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "All in vain we hear his commandments,",
+        "All in vain his promises too;",
+        "Hearing them, fearing them, never can save us, Blessed,",
+        "O blessed are they that Do"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Blessed are they that do His commandments,",
+        "Blessed are they, blessed are they;",
+        "Blessed are they that do His commandments,",
+        "Blessed, blessed, blessed are they."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "They with joy may enter the city,",
+        "Free from sin, from sorrow and strife,",
+        "Sanctified, glorified, now and forever,",
+        "They may have right to the tree of life."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Blessed are they that do His commandments,",
+        "Blessed are they, blessed are they;",
+        "Blessed are they that do His commandments,",
+        "Blessed, blessed, blessed are they."
+      ]
+    }
+  ],
+  "revision": 1
+}

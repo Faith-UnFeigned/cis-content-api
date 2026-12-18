@@ -1,0 +1,59 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Jeso’ Rile Kwa Babedi Bararo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso’ Rile Kwa Babedi Bararo,",
+        "Ba Go phuthegetseng, O tla dira teng",
+        "Janong r’a dumela, Re mo thapelong;",
+        "Jeso segofatsa; O itshenole."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso segofatsa Fa re le fano;",
+        "Jeso segofatsa, O nne gaufi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jeso O Ntse O Kopana Le Rona,",
+        "Tla O nne le rona Ka bosakhutleng;",
+        "Tla Wena Mmoloki, Bonatsa tswaro;",
+        "Utlwa, segofatsa Fa re rapela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso segofatsa Fa re le fano;",
+        "Jeso segofatsa, O nne gaufi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jeso O Re Rute Pako Tsa Gago;",
+        "E re fa re lopa Wena re utlwa,",
+        "Re tiise tumelong, Le tsholofelong,",
+        "Re itsheke ’ratong Lesedi tseleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso segofatsa Fa re le fano;",
+        "Jeso segofatsa, O nne gaufi"
+      ]
+    }
+  ],
+  "revision": 1
+}

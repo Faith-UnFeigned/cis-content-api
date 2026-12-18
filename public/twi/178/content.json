@@ -1,0 +1,65 @@
+{
+  "index": "178",
+  "number": 178,
+  "title": "Woyii Kristo a Wɔahy'ra No",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Woyii Kristo a wɔahy'ra No",
+        "Fii adasa aniso,",
+        "ɔnam owu, yaw ne 'w'rɛhowm'",
+        "Ate twamtam nom' mmienu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O monhwɛ, yaw Nipa no ni!",
+        "O monhwɛ, N'anim pɔtee,",
+        "Hwɛ Nkonimdifo kɛse no,",
+        "Wate twamtam nom' mmienu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yiw, ɔne Agya Nyankopɔn",
+        "Wɔ hɔ, ɔredi ma wo;",
+        "ɔne Nea wɔdɔ No pa'ra,",
+        "Wate twamtam nom' mmienu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O monhwɛ, yaw Nipa no ni!",
+        "O monhwɛ, N'anim pɔtee,",
+        "Hwɛ Nkonimdifo kɛse no,",
+        "Wate twamtam nom' mmienu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abɔfo Kronkron koto No,",
+        "Adasamma tontom No;",
+        "'Fisɛ ɔne nkonimdifo,",
+        "Wate twamtam nom' mmienu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O monhwɛ, yaw Nipa no ni!",
+        "O monhwɛ, N'anim pɔtee,",
+        "Hwɛ Nkonimdifo kɛse no,",
+        "Wate twamtam nom' mmienu."
+      ]
+    }
+  ],
+  "revision": 1
+}

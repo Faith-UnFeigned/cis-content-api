@@ -1,0 +1,75 @@
+{
+  "index": "333",
+  "number": 333,
+  "title": "Aunque en esta vida",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aunque en esta vida fáltenme",
+        "riquezas,",
+        "sé que allá en la gloria tengo mi",
+        "mansión.",
+        "Alma tan perdida entre las pobrezas,",
+        "de mí Jesucristo tuvo compasión."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar",
+        "bello hogar más allá del sol.",
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar,",
+        "bello hogar más allá del sol."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Así por el mundo yo voy",
+        "caminando,",
+        "pruebas me rodean y hay tentación",
+        "Pero Jesucristo, que me está",
+        "probando,",
+        "llevarame salvo hasta su mansión."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar",
+        "bello hogar más allá del sol.",
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar,",
+        "bello hogar más allá del sol."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cristo a cada raza del linaje humano",
+        "puede impartirle plena salvación.",
+        "Y una bella casa hecha por su mano",
+        "fue a prepararle a la santa Sion."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar",
+        "bello hogar más allá del sol.",
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar,",
+        "bello hogar más allá del sol."
+      ]
+    }
+  ],
+  "revision": 1
+}

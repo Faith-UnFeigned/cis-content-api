@@ -1,0 +1,56 @@
+{
+  "index": "585",
+  "number": 585,
+  "title": "De rodillas partimos hoy el pan",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "De rodillas partimos hoy el pan;",
+        "de rodillas partimos hoy el pan."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Y contritos aquí,",
+        "nos postramos ante ti;",
+        "Señor, escucha nuestra voz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "De la copa bebemos hoy, Señor;",
+        "de la copa bebemos hoy, Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Y contritos aquí,",
+        "nos postramos ante ti;",
+        "Señor, escucha nuestra voz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Te alabamos con gozo, oh Señor;",
+        "te alabamos con gozo, oh Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Y contritos aquí,",
+        "nos postramos ante ti;",
+        "Señor, escucha nuestra voz."
+      ]
+    }
+  ],
+  "revision": 1
+}

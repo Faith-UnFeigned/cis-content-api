@@ -1,0 +1,68 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Tinsimu To Nandziha",
+  "title_english": "Our King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tinsimu To Nandziha, Hi Siku Ra Ntsako;",
+        "To Dzuna Mukutsuri, Vutomi Ni Ndlela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yimban. . . .Risim. . . .Ra Muponisi (Yesu)",
+        "Khensan. . . .Nsovo. . . .Wa Yena Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Tile Misaveni, U Rhandzile Vana;",
+        "Sweswi U Le Tilweni, Wa Ha Va Rhandzile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yimban. . . .Risim. . . .Ra Muponisi (Yesu)",
+        "Khensan. . . .Nsovo. . . .Wa Yena Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Rhandza Ku Dzunisa, Ku Yingisa Hungu;",
+        "Ra Le Egaleliya, Ra Ye Muhanyisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yimban. . . .Risim. . . .Ra Muponisi (Yesu)",
+        "Khensan. . . .Nsovo. . . .Wa Yena Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Khensani, Muponisi, Khinsamelan Yena;",
+        "Leswaku A Hi Pfuna, Ku Hanyeka Yena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yimban. . . .Risim. . . .Ra Muponisi (Yesu)",
+        "Khensan. . . .Nsovo. . . .Wa Yena Hosi."
+      ]
+    }
+  ]
+}

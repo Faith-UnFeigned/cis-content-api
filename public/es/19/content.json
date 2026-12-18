@@ -1,0 +1,44 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Padre nuestro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Padre nuestro, Padre nuestro",
+        "te alabamos porque eres",
+        "nuestro Padre.",
+        "Elevamos nuestras mentes",
+        "como signo de tu amor.",
+        "Padre nuestro, Padre nuestro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesucristo, Jesucristo,",
+        "gracias por tu muerte",
+        "cruenta en el Calvario.",
+        "Elevamos nuestras voces",
+        "como signo de tu amor",
+        "Jesucristo, Jesucristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Santo Espíritu, Santo Espíritu;",
+        "Llena nuestros corazones",
+        "plenamente.",
+        "Consagramos nuestras vidas",
+        "como signo de amor.",
+        "Santo Espíritu, Santo Espíritu."
+      ]
+    }
+  ],
+  "revision": 1
+}

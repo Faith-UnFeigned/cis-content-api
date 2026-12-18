@@ -1,0 +1,64 @@
+{
+  "index": "236",
+  "number": 236,
+  "title": "Vuka Moy’ Uhlabelele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vuka, moya wam’ uthobe Udumis’ uMhlengi wakho,",
+        "Uthi mangi hlabelele O, yek’ isisa sesihle!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U nesisa, u nesisa, O yek’ isisa sesihle!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wa ngi bona ngonakele Wang’thanda nanxa kunjalo,",
+        "Wang’ sindisa ngi dukile Yek’ ubukhulu besisa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U nesisa, u nesisa Yek’ ubukhulu besisa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Noba izitha zandile Noba umhlab’ ulwa nami,",
+        "U yahol’ umoya wami Yek’ amandl’ esisa sAkhe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U nesisa, u nesisa Yek’ amandl’ esisa sAkhe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Izinhlupo zi njengefu, Seziduma njengezulu,",
+        "Njalo um’ eduze kwami Yek’ ubuhle bomsa wAkhe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U nesisa, u nesisa Yek’ ubuhle bomsa wAkhe"
+      ]
+    }
+  ],
+  "revision": 1
+}

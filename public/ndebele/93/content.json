@@ -1,0 +1,38 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "Usuku Lokuphumula Nolwenjabulo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Usuku lokuphumla, nalo lwenjabulo,",
+        "Lu susa izinhlungu, lu xosh’ inhlupheko.",
+        "Ba ya dumisa ngalo nabasezulwini;",
+        "Ba ya hlabela bathi, \"Ngcwele! Ngcwele! Nkosi!\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "iSabatha yinqaba yabahluphekile,",
+        "Insimu egeleza amanzi amahle;",
+        "Li njengomthomb’ othandwa yib’ abomileyo,",
+        "iPhisg’ esibonela izwe elizayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usuku olumnandi, khona ebantwini,",
+        "Usuku ku catshangwe, ku bhekw’ ezulwini.",
+        "Si thol’ umus’ omusha, ngalo lolusuku;",
+        "Si zophumula ngalo, si fika phezulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

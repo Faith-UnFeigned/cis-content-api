@@ -1,0 +1,68 @@
+{
+  "index": "137",
+  "number": 137,
+  "title": "Ngi Phe uJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thath’ izwe u ngiph’ uJesu Ubuhle balo yize;",
+        "Uthando lweNkosi lumi, Yilo njalo phakade."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yek’ ukudepha komusa, Nobubanzi bothando!",
+        "Yek’ ubuhle bokuhlengwa, ‘Sfungo saphakade."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thath’ izwe u ngiph’ uJesu Isiduduzo sami;",
+        "Ngalusiwe nguMsindisi Ngi yohuba kukubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yek’ ukudepha komusa, Nobubanzi bothando!",
+        "Yek’ ubuhle bokuhlengwa, ‘Sfungo saphakade."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thath’ izwe u ngiph’ uJesu Ngi mbon’ emomotheka;",
+        "Khuthi ohambweni lwami Ngi qinise kukhanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yek’ ukudepha komusa, Nobubanzi bothando!",
+        "Yek’ ubuhle bokuhlengwa, ‘Sfungo saphakade."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Thath’ izwe u ngiph’ uJesu Ng’thembel’ es’phambanweni;",
+        "Ngize ngi bone obala Si bhekana noJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yek’ ukudepha komusa, Nobubanzi bothando!",
+        "Yek’ ubuhle bokuhlengwa, ‘Sfungo saphakade."
+      ]
+    }
+  ],
+  "revision": 1
+}

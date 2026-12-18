@@ -1,0 +1,50 @@
+{
+  "index": "276",
+  "number": 276,
+  "title": "Con nuestras mentes",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Con nuestras mentes, oh Señor,",
+        "queremos dar loor.",
+        "Ven, Santo Espíritu de amor,",
+        "verdad impártenos.",
+        "Que al buscar tu voluntad,",
+        "que en tu Palabra está,",
+        "podamos escuchar, oh Dios,",
+        "Tu clara y dulce voz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Con nuestros cuerpos, oh Señor,",
+        "queremos dar loor.",
+        "Un templo somos para ti,",
+        "do siempre anhelas vivir.",
+        "Nos entregamos ante aquel",
+        "que en una cruz murió.",
+        "Nos consagramos a servir",
+        "a nuestro Creador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Con nuestro corazón, Señor,",
+        "queremos dar loor.",
+        "Mantennos puros para ver",
+        "tus sendas por la fe.",
+        "Nos inclinamos ante ti,",
+        "te damos nuestro ser.",
+        "Con mente, cuerpo y corazón",
+        "queremos obedecer."
+      ]
+    }
+  ],
+  "revision": 1
+}

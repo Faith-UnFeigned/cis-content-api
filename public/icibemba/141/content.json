@@ -1,0 +1,64 @@
+{
+  "index": "141",
+  "number": 141,
+  "title": "Nabo Wenu",
+  "title_english": "Wholly Thine",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ine mbe wenu Mupusushi,",
+        "Mfundisha we Mfumu;",
+        "Ine ncite kufwaya kwenu,",
+        "Ngafweni Mfumu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbe wenu (Mfumu). Mbe wenu (Mfumu).",
+        "Uku kulaya kwandi Mbe wenu (Mfumu).",
+        "Mbe wenu (Mfumu),",
+        "Wenu nomba mwe Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cuma ca calo cili cafye, Ukwabu-la Imwe;",
+        "Pe shina Lyenu ndefisula, Mwe cuma candi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbe wenu (Mfumu). Mbe wenu (Mfumu).",
+        "Uku kulaya kwandi Mbe wenu (Mfumu).",
+        "Mbe wenu (Mfumu),",
+        "Wenu nomba mwe Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Naposa fyoonse fya mu calo,",
+        "Mpalame ku Mfumu",
+        "Nasansamuke lyo mulipo",
+        "Mbe wenu Mfumu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbe wenu (Mfumu). Mbe wenu (Mfumu).",
+        "Uku kulaya kwandi Mbe wenu (Mfumu).",
+        "Mbe wenu (Mfumu),",
+        "Wenu nomba mwe Mfumu."
+      ]
+    }
+  ],
+  "revision": 1
+}

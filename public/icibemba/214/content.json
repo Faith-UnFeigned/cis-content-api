@@ -1,0 +1,69 @@
+{
+  "index": "214",
+  "number": 214,
+  "title": "Bushe Yesu Kuti Ansunga?",
+  "title_english": "Does Jesus Care?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushe Yesu kuti ansunga, Ilyo ndi mu macusho?",
+        "'Lyo nafininwa ne fya mu calo, Fyalenge nshilo kulepa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ala-nsunga, Ninji-shiba, Tatemwa ilyo ncula,",
+        "Inshiku nasho shanasha, Mupusushi wandi alansunga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bushe Yesu kuti ansunga, Nge nshila yafitisha?",
+        "Kasuba kawa, yaise mfifi, Bushe kuti aba pepe?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ala-nsunga, Ninji-shiba, Tatemwa ilyo ncula,",
+        "Inshiku nasho shanasha, Mupusushi wandi alansunga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bushe Yesu kuti ansunga, Nga nawa mumatunko?",
+        "Ilyo na cula, nshili no bwafwo, Nalila bushiku bonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ala-nsunga, Ninji-shiba, Tatemwa ilyo ncula,",
+        "Inshiku nasho shanasha, Mupusushi wandi alansunga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bushe Yesu kuti ansunga, Nga nasha 'ba mu calo?",
+        "Nangu mutima wandi wa cula, Bushe tekuti amone?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ala-nsunga, Ninji-shiba, Tatemwa ilyo ncula,",
+        "Inshiku nasho shanasha, Mupusushi wandi alansunga."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,64 @@
+{
+  "index": "177",
+  "number": 177,
+  "title": "Mutini Wo Kwetsima",
+  "title_english": "In The Land Of Fadeless Day",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mutini Wo Kwetsima, Dyambu A Ri Peli;",
+        "A Wu Nge Herisiwi, A Ku Na Vusiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Yi Ta Herisa, Mihloti, Rifu, Nchavo; Malembe Ama Hlayiwi, A Ku Na Vusiku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinyangwa Ta Perele, Ti Kumeka Kona,",
+        "Tindlela Le Ta Nsuku, A Ku Na Vusiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Yi Ta Herisa, Mihloti, Rifu, Nchavo; Malembe Ama Hlayiwi, A Ku Na Vusiku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Ku Pfariwi Nyangwa, Mutini Wo Xonga;",
+        "Ni Nambu Wa Vutomi, Wu Khuluka Kona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Yi Ta Herisa, Mihloti, Rifu, Nchavo; Malembe Ama Hlayiwi, A Ku Na Vusiku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dyambu A Ri Na Nkoka, Mutini Wo Xonga;",
+        "Yesu I Rivoningo, A Ku Na Vusiku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hosi Yi Ta Herisa, Mihloti, Rifu, Nchavo; Malembe Ama Hlayiwi, A Ku Na Vusiku."
+      ]
+    }
+  ]
+}

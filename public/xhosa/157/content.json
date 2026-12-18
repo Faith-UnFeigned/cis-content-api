@@ -1,0 +1,53 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Ixesha Lokuvuna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lowo uhamba elila, Ethwaliswe imbewu,",
+        "Engaze aphel’ amandla, Uyenzelwa inceba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bona oko kukhazimla! Kokuphuma kwembewu;",
+        "Nang’ amasimi emhlophe, Lixesha lokuvuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngay’ imibethe yezulu, Ikhazimla imitha;",
+        "Kophum’ iziqham’ ezihle, Zinikwa ng’ Oyingcwele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bona oko kukhazimla! Kokuphuma kwembewu;",
+        "Nang’ amasimi emhlophe, Lixesha lokuvuna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hlwayel’ ungaze udinwe, Ungoyikiswa lutho;",
+        "Ingakhangeleka njani, Wovuya sisivuno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bona oko kukhazimla! Kokuphuma kwembewu;",
+        "Nang’ amasimi emhlophe, Lixesha lokuvuna."
+      ]
+    }
+  ],
+  "revision": 1
+}

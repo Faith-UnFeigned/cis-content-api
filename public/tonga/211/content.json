@@ -1,0 +1,69 @@
+{
+  "index": "211",
+  "number": 211,
+  "title": "Zileleko Zinji",
+  "title_english": "Showers Of Blessing",
+  "hymnal_references": "CS 207 AH 153 CH 652 SDAH 195",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kula kuba zileleko nci syomyo ca luyando,",
+        "Ziindi Zibotu zi boola kuzwa ku Mufutuli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izileleko, Tulomba zileleko;",
+        "Mu luse tukomanisye, Twalomba zileleko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kula kuba zileleko, Zyaku tu bukulusya,",
+        "Muma lundu mumisena, Ulapa zileleko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izileleko, Tulomba zileleko;",
+        "Mu luse tukomanisye, Twalomba zileleko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kula kuba zileleko, Kotu tilila Mwami;",
+        "Kotugwasya kotuyumya; Bola zuzya jwi lyako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izileleko, Tulomba zileleko;",
+        "Mu luse tukomanisye, Twalomba zileleko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kula kuba zileleko, Kufwambana twa pegwa,",
+        "Kuli Leza twalisisya, Kwa Jesu tula ita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Izileleko, Tulomba zileleko;",
+        "Mu luse tukomanisye, Twalomba zileleko."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "index": "207",
+  "number": 207,
+  "title": "Alinjelela",
+  "title_english": "Seals My Pardon",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Namu-mwene pa lu-panda, Mulo-pa 'le-suma",
+        "Ando-leke-sha no luse-, Pepi no lu-panda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nshaka-labe kulo-lesha, Kufi-ka no kufwa-.",
+        "Ali kwati ale-njeba-, Fya mfwa 'lyo ndo-lesha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kundo-lesha kwa ci-bili, Ati, Nawe-lelwa-.",
+        "Mulo-pa ci-lambu cobe-, Kuti 'be no mweo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bubi bwandi bwale-ngele, Kuti Iwe ufya-,",
+        "lwe wafu-lisho luse, Wanje-lelo bubi."
+      ]
+    }
+  ],
+  "revision": 1
+}

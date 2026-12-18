@@ -1,0 +1,53 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Ugihanda Na Maithori",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "ũngĩhanda na maithori ũhande na wendo mũingĩ,",
+        "Ndũkanoge, ndũgakome, Nĩũgũikũrũkĩrio tha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta rora wone mĩgũnda, cia Ngai nĩiroma",
+        "No agethi meha rĩu magetha nĩmakinyu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ireera nĩrĩikũrũku Mĩrũri nĩĩmũrĩkĩte,",
+        "Maciaro nĩũkuona meho Hingũria maitho wega."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta rora wone mĩgũnda, cia Ngai nĩiroma",
+        "No agethi meha rĩu magetha nĩmakinyu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Handa na tiga kũnoga Nina guoya wa ngoro,",
+        "Ruta wĩra o ta Nyama Na ndũngĩaga magetha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta rora wone mĩgũnda, cia Ngai nĩiroma",
+        "No agethi meha rĩu magetha nĩmakinyu."
+      ]
+    }
+  ],
+  "revision": 1
+}

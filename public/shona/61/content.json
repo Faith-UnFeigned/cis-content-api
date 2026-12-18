@@ -1,0 +1,80 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Zvimwe ZvaJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hunde ndinooda kunzwazve",
+        "NdiJesu nerudo rwake",
+        "Neruponeso rwemutsa",
+        "RwaIye wakandifira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E, Zvimwe zvaJesu, E, zvimwe zvaJesu",
+        "Zvimwe’zvo zvekuponeswa,",
+        "NaIye wakandifira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zvimwe ndinooda kufunda",
+        "Zverudo rwake rwomweya",
+        "Mudzimu unoera’o",
+        "Mundidzidzise zvese’zvo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E, Zvimwe zvaJesu, E, zvimwe zvaJesu",
+        "Zvimwe’zvo zvekuponeswa,",
+        "NaIye wakandifira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zvimwe zva Jesu mundipe",
+        "Inzwi rake muBhaibheri",
+        "Anotaura kuneni",
+        "Ndinomuteererazve"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E, Zvimwe zvaJesu, E, zvimwe zvaJesu",
+        "Zvimwe’zvo zvekuponeswa,",
+        "NaIye wakandifira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zvimwe zva Jesu ndiMambo",
+        "Achatonga pachigaro",
+        "Zvimwezve umambo hwenyu",
+        "Hunde, uyai Tenzi Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E, Zvimwe zvaJesu, E, zvimwe zvaJesu",
+        "Zvimwe’zvo zvekuponeswa,",
+        "NaIye wakandifira"
+      ]
+    }
+  ],
+  "revision": 1
+}

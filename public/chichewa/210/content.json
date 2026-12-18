@@ -1,0 +1,99 @@
+{
+  "index": "210",
+  "number": 210,
+  "title": "Mombolo Wozizwitsa",
+  "title_english": "What A Wonderful Savour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khristu nsembe ya ocimwa, Mombolo wozizwitsa!",
+        "Taomboledwa ndi mwazi, Mombolo wozizwitsa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mombolo wozizwitsa ndiye Yesu wanga!",
+        "Mombolo wozizwitsa Ndi Yesu Mbuye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nditama mwazi wacewo, Mombolo wozizitswa!",
+        "Wandifitsa kwa Mulungu, Mombolo wozizwitsa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mombolo wozizwitsa ndiye Yesu wanga!",
+        "Mombolo wozizwitsa Ndi Yesu Mbuye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wanditsuka chimo lonse, Mombolo wozizwitsa!",
+        "Mfumu ndiye m’kati mwanga, Mombolo wozizwitsa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mombolo wozizwitsa ndiye Yesu wanga!",
+        "Mombolo wozizwitsa Ndi Yesu Mbuye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndiri naye m’njira monse, Mombolo wozizwitsa!",
+        "An’sunga tsiku ndi tsiku, Mombolo wozizwitsa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mombolo wozizwitsa ndiye Yesu wanga!",
+        "Mombolo wozizwitsa Ndi Yesu Mbuye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Andipatsa cigonjetso, Mombolo wozizwitsa!",
+        "Ndi m’mayeso cipambano, Mombolo wozizwitsa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mombolo wozizwitsa ndiye Yesu wanga!",
+        "Mombolo wozizwitsa Ndi Yesu Mbuye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ndampatsa Mtima wonsewu, Mombolo wozizweitsa!",
+        "Dziko silingathandize; Mombolo wozizwitsa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mombolo wozizwitsa ndiye Yesu wanga!",
+        "Mombolo wozizwitsa Ndi Yesu Mbuye."
+      ]
+    }
+  ],
+  "revision": 1
+}

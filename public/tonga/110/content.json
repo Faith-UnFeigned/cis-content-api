@@ -1,0 +1,54 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Balelekwa Ibacita",
+  "title_english": "Blessed Are They That Do",
+  "hymnal_references": "CS 55",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Koteelela majwi a Jesu, Imajwi a kufutuka",
+        "Iwe o talumbi, yeya teelela, Balalelekwa ibacita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bala &#212;colwe babamba milawo, Bala &#212;colwe, bala &#212;colwe.",
+        "Bala &#212;colwe babamba milawo, Bala &#212;colwe, bala &#212;colwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Milawo titwaiteelela, A zisyomyo zyakwe zyoonse,",
+        "Kumvwa aku yoowa taku futuli, Balalelekwa ibacita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bala &#212;colwe babamba milawo, Bala &#212;colwe, bala &#212;colwe.",
+        "Bala &#212;colwe babamba milawo, Bala &#212;colwe, bala &#212;colwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Baya kunjizigwa mumunzi, Banununwe mukubisya,",
+        "Baya kusanzigwa kutamani, Baya kupegwa ibuumi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bala &#212;colwe babamba milawo, Bala &#212;colwe, bala &#212;colwe.",
+        "Bala &#212;colwe babamba milawo, Bala &#212;colwe, bala &#212;colwe."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Otelona!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Otelona! Amor chutho,",
+        "To Yesu e motelona;",
+        "Gima datim kama antie,",
+        "To En Owuon otelona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Otelona! Otelona!",
+        "Ee, En Owuon otelona,",
+        "Adwaro luwe nyaka chieng`,",
+        "Adier to En motelona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka chunya lit, ka chunya yom,",
+        "Ka yamo nego ji e piny;",
+        "Masira dak oketha ngang`!",
+        "Yesu Owuon otelona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Otelona! Otelona!",
+        "Ee, En Owuon otelona,",
+        "Adwaro luwe nyaka chieng`,",
+        "Adier to En motelona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hapi oroma nyaka chieng`,",
+        "Itieko nyisa yo maber;",
+        "To kata yo obet mabor,",
+        "Yesu Iwuon itelona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Otelona! Otelona!",
+        "Ee, En Owuon otelona,",
+        "Adwaro luwe nyaka chieng`,",
+        "Adier to En motelona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jachien odwaro wuondowa,",
+        "Jopiny giweya kenda ka;",
+        "To ng`at maber moloyogi,",
+        "Yesu owuon otelona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Otelona! Otelona!",
+        "Ee, En Owuon otelona,",
+        "Adwaro luwe nyaka chieng`,",
+        "Adier to En motelona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ka tichna gik e pinywa ka,",
+        "Abiro chopo e polo;",
+        "Ka tho obiro ok aluor,",
+        "Yesu Owuon otelona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Otelona! Otelona!",
+        "Ee, En Owuon otelona,",
+        "Adwaro luwe nyaka chieng`,",
+        "Adier to En motelona."
+      ]
+    }
+  ],
+  "revision": 2
+}

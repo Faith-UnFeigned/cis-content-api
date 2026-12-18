@@ -1,0 +1,69 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Omba Lipenga",
+  "title_english": "Watchman, Blow The Gospel Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mlonda lalika uthenga, Chenjeza anthu onse,",
+        "Iye wakumva adzetu, Nakhale nawo moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omba Lipenga mlonda’we, Anthu onse amvetu,",
+        "Lalika  atero Mlungu! Onse amasulidwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lalika m’mapiri monse, M’nkhalango ndi m’madambo;",
+        "Lalikiranso mzinyanja, Ndi nyimbo yokondwera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omba Lipenga mlonda’we, Anthu onse amvetu,",
+        "Lalika  atero Mlungu! Onse amasulidwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lalikira ponse ponse, kumene kuli mdima;",
+        "Amve kuti zonse zapsa, Atate alindira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omba Lipenga mlonda’we, Anthu onse amvetu,",
+        "Lalika  atero Mlungu! Onse amasulidwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lalikira kwa othodwa, Akufuna mpumulo;",
+        "Yesu ali kuitana, Idzani kwa inetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Omba Lipenga mlonda’we, Anthu onse amvetu,",
+        "Lalika  atero Mlungu! Onse amasulidwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

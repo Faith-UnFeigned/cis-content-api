@@ -1,0 +1,85 @@
+{
+  "index": "211",
+  "number": 211,
+  "title": "Re Tlo Nelwa Ke Masoto",
+  "title_english": "Showers Of Blessing",
+  "hymnal_references": "CH 652",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re tlo nelwa ke mašoto",
+        "Tshepišo tša lerato",
+        "Dinako tša tapologo",
+        "Tše tšwang go Mophološi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go na mašoto",
+        "Mašoto re a hloka",
+        "Re welwa ke tšhegofatšo",
+        "Re kgopela mašoto"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re tlo nelwa ke mašoto",
+        "A tlo re tsošološa",
+        "Dithabeng le dikoting",
+        "Go duma pula e ntši"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go na mašoto",
+        "Mašoto re a hloka",
+        "Re welwa ke tšhegofatšo",
+        "Re kgopela mašoto"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re tlo nelwa ke mašoto",
+        "A re wele lehono",
+        "Bjale re fe tapologo",
+        "Tla bjale hlompha mantšu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go na mašoto",
+        "Mašoto re a hloka",
+        "Re welwa ke tšhegofatšo",
+        "Re kgopela mašoto"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Re tlo nelwa ke mašoto",
+        "A re wele lehono",
+        "Ge re 'ipolela Modimong",
+        "Re bitša le go Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go na mašoto",
+        "Mašoto re a hloka",
+        "Re welwa ke tšhegofatšo",
+        "Re kgopela mašoto"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Yesu N'Urutare Rwacu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu n'urutare rwacu,",
+        "N'ubwugamo bw'umugaru;",
+        "Niw'udukiz'amakuba,",
+        "N'ubwugamo bw'umugaru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rutare rwisungwa n'abantu!",
+        "Gicucu cy'uburuhukiro!",
+        "Muyobozi mwiz'utayobya!",
+        "Ubwugamo bw'umugaru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ankiz'amakub'iteka,",
+        "N'ubwugamo bw'umugaru.",
+        "Ntacyo ntinya turi kumwe,",
+        "N'ubwugamo bw'umugaru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rutare rwisungwa n'abantu!",
+        "Gicucu cy'uburuhukiro!",
+        "Muyobozi mwiz'utayobya!",
+        "Ubwugamo bw'umugaru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imivu n'isum'itera,",
+        "N'ubwugamo bw'umugaru.",
+        "N'Umukiza wacu mwiza,",
+        "N'ubwugamo bw'umugaru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rutare rwisungwa n'abantu!",
+        "Gicucu cy'uburuhukiro!",
+        "Muyobozi mwiz'utayobya!",
+        "Ubwugamo bw'umugaru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Rutare rwiza rushimwa!",
+        "Ubwugamo bw'umugaru!",
+        "Jy'utuvuna mu makuba!",
+        "Ubwugamo bw'umugaru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rutare rwisungwa n'abantu!",
+        "Gicucu cy'uburuhukiro!",
+        "Muyobozi mwiz'utayobya!",
+        "Ubwugamo bw'umugaru."
+      ]
+    }
+  ]
+}

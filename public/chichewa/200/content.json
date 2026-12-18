@@ -1,0 +1,39 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Ndinu Wakuyera!",
+  "title_english": "Holy, Holy, Holy!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinu wakuyera! Wa mphamvu zonse,",
+        "Nthawi ya m’mamawa tiyimba nyimboyi;",
+        "Mlengi wachifundo tikuyamikani,",
+        "Ee, Mlungu m’modzi mwa Atatuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinu wakuyera! Onse pa dziko",
+        "Akuyimbirani nakupempherani;",
+        "Akumwamba omwe nagwadira Inu,",
+        "Wa chikhalire ndi wosafai."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinu wakuyera! Ife ochimwa,",
+        "Ulemero wanu sitimaona bi!",
+        "Mwayeradi nokha, wina saoneka;",
+        "Wangwiro m’mphamvu ndi m’kuyeramo."
+      ]
+    }
+  ],
+  "revision": 1
+}

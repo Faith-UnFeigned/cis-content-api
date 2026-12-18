@@ -1,0 +1,59 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Temwa kutusekesha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Temwa kutusekesha, Yawamisha nshila;",
+        "Itwafwa ifwe kutemwa Bambi inshiku pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Atemwa, ifwe twana twakwe;",
+        "Atemwa tukonka Yesu;",
+        "Temwa kutusekesha, Yawamisha nshila;",
+        "Itwafwa ifwe kutemwa bambi inshiku pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bucushi bwafulisha, Imfwa ne yabubi;",
+        "No kutemwa tukaesha Ukwafwa bambi pe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Atemwa, ifwe twana twakwe;",
+        "Atemwa tukonka Yesu;",
+        "Temwa kutusekesha, Yawamisha nshila;",
+        "Itwafwa ifwe kutemwa bambi inshiku pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lintu umweo wapwa, Lesa aletwita,",
+        "Lwimbo lwesu nshiku shonse Kutemwa kwa Yesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Atemwa, ifwe twana twakwe;",
+        "Atemwa tukonka Yesu;",
+        "Temwa kutusekesha, Yawamisha nshila;",
+        "Itwafwa ifwe kutemwa bambi inshiku pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

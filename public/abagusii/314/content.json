@@ -1,0 +1,84 @@
+{
+  "index": "314",
+  "number": 314,
+  "title": "Ntor'as' Orogendo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntor' as' orogendo,",
+        "Kogenda igoro,",
+        "'Bomenyo bw'abaya,",
+        "Mogoko botambe,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Timori kogenda?",
+        "Timori kogenda?",
+        "Minto nchwo togendenka",
+        "seito igoro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ase ense eria,",
+        "Mbareo 'bachenu,",
+        "Tibari gwechanda,",
+        "Gose gochandeka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Timori kogenda?",
+        "Timori kogenda?",
+        "Minto nchwo togendenka",
+        "seito igoro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Bisieri chindwaki,",
+        "Bikomekameka,",
+        "Mwateba timori,",
+        "Kogenda igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Timori kogenda?",
+        "Timori kogenda?",
+        "Minto nchwo togendenka",
+        "seito igoro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nainw'abatayayi,",
+        "Igoro neyaino,",
+        "Mwateba timori,",
+        "Kogenda igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Timori kogenda?",
+        "Timori kogenda?",
+        "Minto nchwo togendenka",
+        "seito igoro"
+      ]
+    }
+  ],
+  "revision": 2
+}

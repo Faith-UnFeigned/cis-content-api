@@ -1,0 +1,65 @@
+{
+  "index": "400",
+  "number": 400,
+  "title": "Quero Ter Jesus Comigo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Quero ter Jesus comigo,",
+        "Quero a sós com Ele andar.",
+        "Quero ver Seu lindo rosto,",
+        "Em Seus braços descansar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tendo fé no Salvador,",
+        "Descansando em Seu amor,",
+        "Seguirei no meu caminho,",
+        "Sem tristeza, sem temor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Quero ter Jesus comigo;",
+        "Frágil sou em minha fé.",
+        "Sua voz me dá conforto",
+        "Quando me vacila o pé."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tendo fé no Salvador,",
+        "Descansando em Seu amor,",
+        "Seguirei no meu caminho,",
+        "Sem tristeza, sem temor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Quero ter Jesus comigo,",
+        "Sempre aqui em meu viver,",
+        "No lazer e no trabalho,",
+        "No pesar e no prazer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tendo fé no Salvador,",
+        "Descansando em Seu amor,",
+        "Seguirei no meu caminho,",
+        "Sem tristeza, sem temor."
+      ]
+    }
+  ],
+  "revision": 1
+}

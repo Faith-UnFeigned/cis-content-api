@@ -1,0 +1,67 @@
+{
+  "index": "179",
+  "number": 179,
+  "title": "Bonang Monyadi",
+  "title_english": "Behold The Bridegroom",
+  "hymnal_references": "CS 868",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na o itukišeditše monyadi, Ge a etla?",
+        "Na o itukišeditše monyadi ge a etla?",
+        "Bonang o etla, Bonang o etla",
+        "Aparang gobane monyadi o etla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonang mnyadi o etla, O etla",
+        "Bonang myadi o etla, O etla",
+        "Bonang mnyadi o etla, O etla",
+        "Aparang gobane monyadi o etla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tšhubang mabone a lena Ge a etla",
+        "Ge a etla, Tšhubang mabone",
+        "A lena Ge a etla, Ge a etla",
+        "O tla ka pela, Ka pela-pela",
+        "Moya leta ge monyadi a etla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonang mnyadi o etla, O etla",
+        "Bonang myadi o etla, O etla",
+        "Bonang mnyadi o etla, O etla",
+        "Aparang gobane monyadi o etla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re tlo mo gahlanetša, Ge a etla, Ge a etla",
+        "Re tlo mo gahlanetša, Ge a etla, Ge a etla",
+        "Re tlo opela haleluya, Ge a etla Ge a etla",
+        "Re tlo opela haleluya, Ge a etla Ge a etla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonang mnyadi o etla, O etla",
+        "Bonang myadi o etla, O etla",
+        "Bonang mnyadi o etla, O etla",
+        "Aparang gobane monyadi o etla"
+      ]
+    }
+  ]
+}

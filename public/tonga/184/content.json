@@ -1,0 +1,39 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "Kukomana Kunyika",
+  "title_english": "Joy To The World",
+  "hymnal_references": "CS 895 AH 403 CH 189 SDAH 125",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Atukomane wa boola Atumutambule;",
+        "Tumubambile cilawo Alumbwe mulengi,",
+        "Alumbwe mulengi Alumbwe mulengi,",
+        "Azilegwa zimulumbe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Komana uyakulela Tumulumbaizye;",
+        "Myunda amabwe Naalumba alumba Mwami,",
+        "Alalumbaizya Alalumbizya,",
+        "Alalumbaizya Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uyakulela aluse mikowa izyibe;",
+        "Mubulemu busalala lubonwe luyando,",
+        "Lubonwe luyando lubonwe luyando,",
+        "Lubonwe luyando lwakwe."
+      ]
+    }
+  ]
+}

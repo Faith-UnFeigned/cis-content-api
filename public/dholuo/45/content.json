@@ -1,0 +1,71 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Ndalo Mamor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndalo mamor,",
+        "ka nahulo kak` ageni, In Jawarna;",
+        "Chunya opong` gi mor chutho,",
+        "Ok dak anyal mung`o wachni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mor maduong` ndalono,",
+        "Ka Yesu noluoko kethna;",
+        "Opuonja ritora galam,",
+        "Otelona e ngimana.",
+        "Mor maduong` ndalono",
+        "ka Yesu noluoko kethna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wasetimo winjruok kode,",
+        "An ng`ate chuth to En Ruodha;",
+        "An koro aluwo bang`e,",
+        "Amor nyiso ji kuom Jawar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mor maduong` ndalono,",
+        "Ka Yesu noluoko kethna;",
+        "Opuonja ritora galam,",
+        "Otelona e ngimana.",
+        "Mor maduong` ndalono",
+        "ka Yesu noluoko kethna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chunya koro oyudo kuwe",
+        "kapadora kuom Jakonya;",
+        "To kik aweye kendo ngang`,",
+        "Asiki kode nyaka chieng`."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mor maduong` ndalono,",
+        "Ka Yesu noluoko kethna;",
+        "Opuonja ritora galam,",
+        "Otelona e ngimana.",
+        "Mor maduong` ndalono",
+        "ka Yesu noluoko kethna."
+      ]
+    }
+  ],
+  "revision": 2
+}

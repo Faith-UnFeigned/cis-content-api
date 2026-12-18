@@ -1,0 +1,26 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Que la grâce de Jésus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Que la grâce de Jésus et l'amour de Dieu le Père,",
+        "Et la communion du Saint-Esprit qui vit en nous,",
+        "Que la grâce de Jésus et l'amour de Dieu le Père,",
+        "Et la communion du Saint-Esprit en nous."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Demeure pour toujours avec nous tous, amen !",
+        "Demeure pour toujours avec nous tous, amen !"
+      ]
+    }
+  ],
+  "revision": 1
+}

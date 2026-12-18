@@ -1,0 +1,40 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Futhi Labuya Ilanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Labuya ilanga elingcwele uJehova waphumula ngalo,",
+        "Walibusisa khona kuqala Ngako wathi libe sikhumbuzo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lel’ ilanga ke, si liqaphele Intando yAkhe ibe ngeyethu,",
+        "Nxa sifundile ukuMlalela Uyokuzwa ukukhonza kwethu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkosi yamazwe onke lalela Yizwa izwi labantwana bAkho,",
+        "Iz’thembiso zAkho zikhumbule Uthele kubona umsa wAkho"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bab’ osezulwini, Themba lethu Umyalo wAkho sihlangu njalo,",
+        "U ng’ uMlindi neSinini sethu Udumo ngolwAkho njalo njalo"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Ninkoganeti' Omonene!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ninkoganeti' Omonene!",
+        "Igo inde n'ebibe;",
+        "Mbwate okoboko ndae,",
+        "Erio nyare korora."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Botambe, botambe,",
+        "Ninkoganeti' Omonene!",
+        "Botambe, botambe,",
+        "Omotoria ondende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbekere oboitongo,",
+        "Ebibe biambuire;",
+        "Nyoroki' oboreu bwane,",
+        "Ing'a chinguru chiao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Botambe, botambe,",
+        "Ninkoganeti' Omonene!",
+        "Botambe, botambe,",
+        "Omotoria ondende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tinkoiroka as'ore,",
+        "aye nondae buya;",
+        "Tara na inch' Omotoria,",
+        "Nay' obogima bwane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Botambe, botambe,",
+        "Ninkoganeti' Omonene!",
+        "Botambe, botambe,",
+        "Omotoria ondende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kende gionsi nagechicha,",
+        "'Mogoko n'obororo;",
+        "Omoyo nobe as'ore,",
+        "Naye orantimokie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Botambe, botambe,",
+        "Ninkoganeti' Omonene!",
+        "Botambe, botambe,",
+        "Omotoria ondende."
+      ]
+    }
+  ],
+  "revision": 2
+}

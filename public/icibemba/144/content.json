@@ -1,0 +1,85 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Mpimpila Ukuya Ku Mulu",
+  "title_english": "Higher Ground",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpimpilo kuya ku mulu,",
+        "Ndanina inshiku shonse;",
+        "Ndalomba ilyo nde enda,",
+        "Ntila Mfumu nje ku mulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mfumu njimya njiminine.",
+        "Busumino bwa ku mulu;",
+        "Icifulo cacile ci,",
+        "Mfumu ndefwaya ku mulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nshifwayo kwikala muno,",
+        "Mwaba macusho no mwenso;",
+        "Nangu bambi balefwaya,",
+        "Ine ndefwaya ku mulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mfumu njimya njiminine.",
+        "Busumino bwa ku mulu;",
+        "Icifulo cacile ci,",
+        "Mfumu ndefwaya ku mulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mfwayo kwikala ku mulu,",
+        "Nangu Satana ‘lencusha;",
+        "No busumino ndeumfwa",
+        "nyimbo sha bashila kulya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mfumu njimya njiminine.",
+        "Busumino bwa ku mulu;",
+        "Icifulo cacile ci,",
+        "Mfumu ndefwaya ku mulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndefwayo kuya ku mulu,",
+        "Ukuyaba no lulumbi;",
+        "Nanomba ncili ndepepa.",
+        "Muntungulule ku mulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mfumu njimya njiminine.",
+        "Busumino bwa ku mulu;",
+        "Icifulo cacile ci,",
+        "Mfumu ndefwaya ku mulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Morena O Se A Le Monyako",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morena O teng monyako, Ea neng ’jere sefapano,",
+        "Joale bao ba lokileng, Ba bokelloa bohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monyako... monyako; Morena O teng monyako;",
+        "O ea tla... O ea tla O se A le monyako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Liponts’o ka lemo tsohle, Li re O se A le mona;",
+        "Re tla bona haufinyane, Ea teng mehleng eohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monyako... monyako; Morena O teng monyako;",
+        "O ea tla... O ea tla O se A le monyako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hlokomelang tsa lefats’eng, Mats’oenyeho ha a fele;",
+        "Mopholosi O tla fihla, Mothetsi a fele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monyako... monyako; Morena O teng monyako;",
+        "O ea tla... O ea tla O se A le monyako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mane lefats’eng le lecha, Re tla lula re le bacha;",
+        "Ba neng ba shoa ha ba sa shoa, Le ka ho sa feleng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monyako... monyako; Morena O teng monyako;",
+        "O ea tla... O ea tla O se A le monyako."
+      ]
+    }
+  ],
+  "revision": 1
+}

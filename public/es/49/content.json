@@ -1,0 +1,48 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Cristo, ya la noche cierra",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cristo, ya la noche cierra;",
+        "al turbado da solaz;",
+        "nuestro error te confesamos;",
+        "da reposo, calma y paz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cuando el enemigo asalte",
+        "y ande en torno destrucción,",
+        "que tus ángeles, oh Padre,",
+        "den amparo y protección."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aunque lóbrega la noche,",
+        "siempre vernos tú podrás;",
+        "vigilante, sin cansarte,",
+        "a tu pueblo guardarás."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Si la muerte nos alcanza",
+        "en el lecho nuestro aquí,",
+        "que Jesús en su gran día",
+        "nos despierte en gloria allí."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,32 @@
+{
+  "index": "265",
+  "number": 265,
+  "title": "Ningeekira Thuumbi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nĩngekĩra thũmbĩ igũrũ kwa Baba,igũrũ kwa Baba,igũrũ kwa Baba",
+        "Nĩngekĩra thũmbĩ igũrũ kwa Baba, gwĩ gĩkeno gĩkeno kĩingĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngahũra kĩnanda igũrũ kwa Baba, igũrũ kwa Baba, igũrũ kwa Baba",
+        "Ngahũra kĩnanada igũrũ kwa Baba, gwĩ gĩkeno kĩingĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩngekĩra kanjũ,igũrũ kwa Baba,igũrũ kwa Baba,igũrũ kwa Baba",
+        "Nĩngekĩra kanjũ igũrũ kwa Baba gwĩ gĩkeno kĩingĩ"
+      ]
+    }
+  ],
+  "revision": 1
+}

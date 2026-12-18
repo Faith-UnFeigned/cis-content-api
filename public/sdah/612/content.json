@@ -1,0 +1,104 @@
+{
+  "index": "612",
+  "number": 612,
+  "title": "Onward, Christian Soldiers!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Onward, Christian soldiers!",
+        "Marching as to war,",
+        "With the cross of Jesus",
+        "Going on before.",
+        "Christ the royal Master,",
+        "Leads against the foe;",
+        "Forward into battle,",
+        "See, His banners go!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Onward, Christian soldiers!",
+        "Marching as to war,",
+        "With the cross of Jesus",
+        "Going on before."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Like a mighty army",
+        "Moves the church of God;",
+        "Christians, we are treading",
+        "Where the saints have trod;",
+        "We are not divided,",
+        "All one body we,",
+        "One in hope and doctrine,",
+        "One in charity."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Onward, Christian soldiers!",
+        "Marching as to war,",
+        "With the cross of Jesus",
+        "Going on before."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Crowns and thrones have perished,",
+        "Kingdoms rise and wane,",
+        "But the church of Jesus",
+        "Constant will remain.",
+        "Gates of hell can never",
+        "’Gainst that church prevail;",
+        "We have Christ’s own promise,",
+        "That can never fail."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Onward, Christian soldiers!",
+        "Marching as to war,",
+        "With the cross of Jesus",
+        "Going on before."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Onward, then, ye people!",
+        "Join our happy throng,",
+        "Blend with ours your voices",
+        "In the triumph song;",
+        "Glory, praise, and honour",
+        "Unto Christ the King,",
+        "This through countless ages",
+        "Men and angels sing."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Onward, Christian soldiers!",
+        "Marching as to war,",
+        "With the cross of Jesus",
+        "Going on before."
+      ]
+    }
+  ],
+  "revision": 1
+}

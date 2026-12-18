@@ -1,0 +1,59 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Ukuza ne-Zithungu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siya hlwayela imbewu yokulunga,",
+        "Kusasa, emini naxa limkayo;",
+        "Silindele elo xesha lokuvuna,",
+        "Siya kuvuya sithwel’ izithungu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sithwel’ inyanda, sithwel’ inyanda,",
+        "Siya kuvuya sithwel’ izithungu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siya hlwayela ngaw’ onke amalanga,",
+        "Asoyiki nkungu yase busika;",
+        "Sakugqiba ngexesha ukusebenza,",
+        "Siya kuvuya sithwl’ izithungu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sithwel’ inyanda, sithwel’ inyanda,",
+        "Siya kuvuya sithwel’ izithungu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sihlwayelela i-Nkosi ngokunzima,",
+        "Koko asoyiki bunzima thina;",
+        "Sesiphezile ukukhala, sombona,",
+        "Siya kuvuya sithwel’ izithungu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sithwel’ inyanda, sithwel’ inyanda,",
+        "Siya kuvuya sithwel’ izithungu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,114 @@
+{
+  "index": "204",
+  "number": 204,
+  "title": "Boya! Molelere, Boya!",
+  "title_english": "Welcome! Wanderer, Welcome!",
+  "hymnal_references": "CS 3",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lefaseng le šele, Moo o ilego ntshe",
+        "Ekwa lentšu le re Morwa wa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boya motimedi, Tla keno gae",
+        "Kgale o timetše, Tla gae, Tla gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Faseng la ditlala, O idibala",
+        "Tla lethabong, Morwa wa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boya motimedi, Tla keno gae",
+        "Kgale o timetše, Tla gae, Tla gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tlogela mahodu, Le maswabi",
+        "Go babjwa pelong, Morwa wa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boya motimedi, Tla keno gae",
+        "Kgale o timetše, Tla gae, Tla gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bona go sa butšwe, O sa le wa ka",
+        "Ke sa go hloka, Morea wa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boya motimedi, Tla keno gae",
+        "Kgale o timetše, Tla gae, Tla gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "O hlahlathile kgole, A o sa tlo tloga?",
+        "Etla o tshwaretšwe, Morea wa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boya motimedi, Tla keno gae",
+        "Kgale o timetše, Tla gae, Tla gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Dijo di lokišitšwe Ga se o lebalwe",
+        "Bodulo bo sa le gona, Morewa wa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boya motimedi, Tla keno gae",
+        "Kgale o timetše, Tla gae, Tla gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Ga o na bagwera, Le tshepo",
+        "Ke na le lerato, Morwa wa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boya motimedi, Tla keno gae",
+        "Kgale o timetše, Tla gae, Tla gae"
+      ]
+    }
+  ]
+}

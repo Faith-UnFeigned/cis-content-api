@@ -1,0 +1,93 @@
+{
+  "index": "246",
+  "number": 246,
+  "title": "Amba Ipfi Nga Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amba ipfi nga Yesu, thama ya vhukuma,",
+        "Takadza mbilu yau nga zwe a u itela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amba fhungo nga Yesu,",
+        "li dededze vhaeni,",
+        "Ipfi lithihi fhedzi,",
+        "Imba rabela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Amba ipfi nga Yesu, zwivhi zwi hangwelwe,",
+        "kondelela nga tshilidzi, u ye hayani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amba fhungo nga Yesu,",
+        "li dededze vhaeni,",
+        "Ipfi lithihi fhedzi,",
+        "Imba rabela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amba ipfi nga Yesu, zwi nga si lemele,",
+        "U ri ndi a mu funesa Mutshidzi wanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amba fhungo nga Yesu,",
+        "li dededze vhaeni,",
+        "Ipfi lithihi fhedzi,",
+        "Imba rabela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Amba ipfi nga Yesu, si tshinye tshifhinga,",
+        "Wa sa ita mushumo zwi disa matungu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amba fhungo nga Yesu,",
+        "li dededze vhaeni,",
+        "Ipfi lithihi fhedzi,",
+        "Imba rabela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Amba ipfi nga Yesu, si dzime lutendo,",
+        "kondelela u ima u mu fulufhedze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amba fhungo nga Yesu,",
+        "li dededze vhaeni,",
+        "Ipfi lithihi fhedzi,",
+        "Imba rabela."
+      ]
+    }
+  ],
+  "revision": 1
+}

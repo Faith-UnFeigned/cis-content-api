@@ -1,0 +1,35 @@
+{
+  "index": "254",
+  "number": 254,
+  "title": "Mchindike Yehova",
+  "title_english": "Praise Ye Jehova's",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mchindike Yehova mkwezge zina lake timuwope,",
+        "Kuchanya kwa lyo chitemwa chikuru,",
+        "Charu chose chikuthemba lyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lipenga lilire lakutonda nkhondo kose kose,",
+        "Pawe viding'indi na wazeze wuwo,",
+        "Vimbe pose pose kumtamika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakwimba mukwezge kungani zinthambo zikolane,",
+        "Wakutipa mvuchi, mvuchi wakuzala,",
+        "Na wanangwa wake tikuwonga"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "index": "329",
+  "number": 329,
+  "title": "Nkhukondwa Kuti Chiuta Dada",
+  "title_english": "lam So Gled That Our Father",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhukondwa kuti Chiuta Dada,",
+        "Mazgu ghakuti wakunditemwa,",
+        "Viweme nkhuwazga m'mazgu ghake,",
+        "Chakuruska, Yesu wakun'temwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhukondwa nadi kuti Yesu,",
+        "Wakun'temwa wakun temwa,",
+        "Nkhukondwa nadi kuti Yesu,",
+        "Wakun temwa nadi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nanga ndim'luwe na kum'chimbira,",
+        "Wakunditemwa kose ndingaya,",
+        "Ndichimbirire m'mawoko ghake,",
+        "Pakukumbuka wakunditemwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhukondwa nadi kuti Yesu,",
+        "Wakun'temwa wakun temwa,",
+        "Nkhukondwa nadi kuti Yesu,",
+        "Wakun temwa nadi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uvwe sumu yimoza ndingimba,",
+        "Pakum'wona Fumu m'uchindami,",
+        "Ndamkwimba sumu kwa myirayira,",
+        "Ntchakuzizwiska wakunditemwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhukondwa nadi kuti Yesu,",
+        "Wakun'temwa wakun temwa,",
+        "Nkhukondwa nadi kuti Yesu,",
+        "Wakun temwa nadi."
+      ]
+    }
+  ]
+}

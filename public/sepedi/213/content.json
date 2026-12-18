@@ -1,0 +1,85 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Koša Ya Ka",
+  "title_english": "My Song.",
+  "hymnal_references": "AH 257 CH 613",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso Morekolodi",
+        "O kopelo ya ka",
+        "M'phološi monkhomotši",
+        "Ke le mahlomoleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Morekolodi",
+        "Ke opela wena",
+        "Ga ke na le mogwera",
+        "Ya swanang le wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O kholofelo ya ka",
+        "Ka mengwaga yohle",
+        "Ge leswiswi le mpipa",
+        "Keledi di rotha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Morekolodi",
+        "Ke opela wena",
+        "Ga ke na le mogwera",
+        "Ya swanang le wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tshepile M'phološi",
+        "Mogwer'a 'potego",
+        "Gobane ke'a go rata",
+        "Go feta tšohle 'faseng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Morekolodi",
+        "Ke opela wena",
+        "Ga ke na le mogwera",
+        "Ya swanang le wena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke wena thabo la ka",
+        "'Faseng le la sebe",
+        "O tlo ba thabo la ka",
+        "Le kwa legodimong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Morekolodi",
+        "Ke opela wena",
+        "Ga ke na le mogwera",
+        "Ya swanang le wena"
+      ]
+    }
+  ]
+}

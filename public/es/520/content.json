@@ -1,0 +1,67 @@
+{
+  "index": "520",
+  "number": 520,
+  "title": "¡Adelante! manda el Señor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cristo, nuestro Jefe, nos lleva a la lid;",
+        "nunca perderemos si él nos dice: Id.",
+        "Aun su justa causa se suele ignorar,",
+        "mas yo fiel lo he de seguir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Adelante! Manda el Señor.",
+        "¡Adelante! Vamos sin temor.",
+        "¡Adelante! Canta ya la grey;",
+        "la victoria es cierta con el Rey."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nuestro estandarte luce por doquier;",
+        "con poder y gloria siempre se ha de",
+        "ver.",
+        "Cristo nuestro Jefe al mundo ya",
+        "venció",
+        "y yo fiel lo he de seguir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Adelante! Manda el Señor.",
+        "¡Adelante! Vamos sin temor.",
+        "¡Adelante! Canta ya la grey;",
+        "la victoria es cierta con el Rey."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "La furiosa lucha larga no será,",
+        "y a los vencedores nos congregará,",
+        "donde entonaremos cántico triunfal;",
+        "fieles lo hemos de seguir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Adelante! Manda el Señor.",
+        "¡Adelante! Vamos sin temor.",
+        "¡Adelante! Canta ya la grey;",
+        "la victoria es cierta con el Rey."
+      ]
+    }
+  ],
+  "revision": 1
+}

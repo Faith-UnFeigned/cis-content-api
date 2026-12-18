@@ -1,0 +1,53 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Maotonyana A Hlokomele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke hlapile liatla, Hantle hoseng hona;",
+        "’Me ka li nea Jesu, Ho mo sebeletsa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A maotonyana, A hlokomele,",
+        "Le leng le le leng; Le be ho Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke joetsitse tsebe, Tsa ka ho mo mamela;",
+        "Ketsong e bonolo, Ea liatlanyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A maotonyana, A hlokomele,",
+        "Le leng le le leng; Le be ho Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mahlo a ka a bona, Ketsong le papaling;",
+        "A thibeloe le kotsing, Ka thato ea Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A maotonyana, A hlokomele,",
+        "Le leng le le leng; Le be ho Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

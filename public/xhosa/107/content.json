@@ -1,0 +1,59 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Ndibalisele Ngo-Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndibalisele ngo-Yesu, Bhal’ entliziyweni yam,",
+        "Ibal’ elinexabiso, Elona linencasa;",
+        "Yathin’ intsholo ye-ngelos’ mini wazalwa yena,-",
+        "Dumo ku-Thix’, enyangweni, Uvuyo kulomhlaba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndibalisele Ngo-Yesu, Bhal’ entliziyweni yam,",
+        "Ibal’ elinexabiso, Elona linencasa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wazila yedwa entlango, Xela ngayo lomihla.",
+        "Entlango apho wehendwa, wapheta ngokoyisa;",
+        "Xel’ iminyak’ esebenza, Iminyaka yosizi,",
+        "Wadelwa, wabandezelwa, Wagxothwa elusizini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndibalisele Ngo-Yesu, Bhal’ entliziyweni yam,",
+        "Ibal’ elinexabiso, Elona linencasa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khautsho ngokumxhom’ emthini, Encwina enentlungu;",
+        "Hi ngengcwaba waba kulo, Hi wabuya waphila;",
+        "Uthando kuyo lombali, Lundibengezelela,",
+        "Hlala noko ndililayo, Uthando lwandithenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndibalisele Ngo-Yesu, Bhal’ entliziyweni yam,",
+        "Ibal’ elinexabiso, Elona linencasa."
+      ]
+    }
+  ],
+  "revision": 1
+}

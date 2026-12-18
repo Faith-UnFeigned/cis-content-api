@@ -1,0 +1,68 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Mungu Awe Nanyi Daima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mungu awe nanyi daima, hata twonane ya pili,",
+        "Awachunge kwa fadhili, Mungu awe nanyi daima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hata twonane juu, hata twonane tena kwake,",
+        "Hata twonane juu, Mungu awe nanyi daima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mungu awe nanyi daima, awafunike mabawa,",
+        "Awalishe, awakuze, Mungu awe nanyi daima,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hata twonane juu, hata twonane tena kwake,",
+        "Hata twonane juu, Mungu awe nanyi daima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mungu awe nanyi daima, kila wakati wa shida,",
+        "Awalinde hifadhini, Mungu awe nanyi daima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hata twonane juu, hata twonane tena kwake,",
+        "Hata twonane juu, Mungu awe nanyi daima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mungu awe nanyi daima, awabariki na pendo,",
+        "Ambalo halina mwisho, Mungu awe nanyi daima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hata twonane juu, hata twonane tena kwake,",
+        "Hata twonane juu, Mungu awe nanyi daima."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "302",
+  "number": 302,
+  "title": "O Herder Trou, Wil U My Lei",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Herder trou, wil U my lei,",
+        "Waar stille waters saggies vloei,",
+        "Na groene velde bring U my,",
+        "Laat ook in my U liefde bloei."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En as die vyand om my skree,",
+        "Bedek U my teen elke skrik;",
+        "U sal my in U skaduwee",
+        "Met goddelike rus verkwik."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "En as die dag ten einde spoed,",
+        "Dan roep U my om t'rug te keer:",
+        "Ek hoor U stem wat my begroet,",
+        "En haas my na die kudde weer."
+      ]
+    }
+  ],
+  "revision": 1
+}

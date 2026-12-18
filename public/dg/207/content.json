@@ -1,0 +1,38 @@
+{
+  "index": "207",
+  "number": 207,
+  "title": "Louez l'Éternel en tous lieux",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Louez l'Éternel en tous lieux,",
+        "Lui qui créa le firmament;",
+        "Louez, louez-le constamment,",
+        "Louez-le jusque dans les cieux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unissez aux plus belles voix",
+        "Et la trompette et le hautbois,",
+        "Faites résonner tour à tour",
+        "Et la musette et le tambour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Que l'univers chante à son tour",
+        "Le Dieu puissant, le Dieu d'amour.",
+        "Vous les élus, vous les humains,",
+        "En son honneur, chantez sans fin."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "To Pakuru Ruoth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "To pakuru Ruoth me polo malo;",
+        "Weruru maber: ohero adier;",
+        "En lwanda mageno, Makonyo duto;",
+        "Mosiko mochwere, mipako chutho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "To paruru piny, en hono maduong`,",
+        "Gi nam, kodi yien, gi gode kod lum;",
+        "Wawuoro ngang` rieko maloso kama;",
+        "wapako Nyasachwa manyisowa ma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gik moko me piny onyisowa ma,",
+        "Nyasachwa oduong`, oler adiera;",
+        "Oherowa duto gotieno gokinyi;",
+        "Omiyowa ngima, orito mang`won."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jo malaika gipako mamor,",
+        "Jatelo maduong` mohero jopiny;",
+        "To wan jo mireso wadende maber,",
+        "Wapaki adiera kama nyaka chieng`."
+      ]
+    }
+  ],
+  "revision": 2
+}

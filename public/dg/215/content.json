@@ -1,0 +1,38 @@
+{
+  "index": "215",
+  "number": 215,
+  "title": "Tendre Père",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tendre Père, j'aime te contempler.",
+        "Tendre Père, j'aime te contempler.",
+        "Je t'offre ma vie, je chante ta gloire.",
+        "Tendre Père, j'aime te contempler."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fils de Dieu, j'aime exalter ton nom.",
+        "Fils de Dieu, j'aime exalter ton nom.",
+        "Tu m'aimes, tu m'aides, tu combles ma vie.",
+        "Fils de Dieu, j'aime exalter ton nom."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Saint-Esprit, tu éclaires ma vie.",
+        "Saint-Esprit, tu éclaires ma vie.",
+        "Tu diriges mes pas, tu restes près de moi.",
+        "Saint-Esprit, tu éclaires ma vie."
+      ]
+    }
+  ],
+  "revision": 1
+}

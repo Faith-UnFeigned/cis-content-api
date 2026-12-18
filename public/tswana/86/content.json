@@ -1,0 +1,48 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "Obamelang Kgosi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Obamelang Kgosi Ya Godimo,",
+        "Lo opelele rato lwa Gagwe;",
+        "Ke thebe ya rona le Mofemedi",
+        "Yo’ apereng kgalalelo le pako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bolelang Thata Le Tshwaro Ya ’Gwe,",
+        "Yo’ apereng lesedi, loapi;",
+        "Kara tsa bogale jwa ’Gwe, ke maru,",
+        "Tsela ya ’Gwe e lefifi sefefong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pabalelo Ya Gago E Tona",
+        "E ka bolelwa e mang? E phatsima",
+        "Leseding, Dithabeng le mo mabaleng,",
+        "Mme e botshe mo monyong, le mo puleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bana Ba Lorole Ba Ba Bokoa,",
+        "Re ikanya Wena, O ya kgona;",
+        "Tshwaro ya Gago ke ya bosakhutleng;",
+        "Mmopi Oa rona le Morekolodi."
+      ]
+    }
+  ],
+  "revision": 1
+}

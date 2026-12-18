@@ -1,0 +1,40 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Bwana Asubuhi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bwana asubuhi kucha, nitakuinua,",
+        "Sauti yangu kuomba, nipate baraka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nakuomba roho yako, niongozwe nayo,",
+        "Nifanye yanipasayo, na mapenzi yako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wanaokutegemea, u Mlinzi wao,",
+        "Matumaini wanayo, utayatimiza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na kwa wingi wa fadhili, nyumbani mwako juu,",
+        "Nitaingia na wimbo, pale kusujudu."
+      ]
+    }
+  ],
+  "revision": 1
+}

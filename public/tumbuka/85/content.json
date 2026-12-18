@@ -1,0 +1,48 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Ndimbenge Nkhongono Zake",
+  "title_english": "I Sing The Mighty Power",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndimbe nkhongono za Fumu,",
+        "Wakalenga charu,",
+        "Nyanja na mironga yose,",
+        "Na kuchanya wuwo,",
+        "Ndimbenge vinjeru ivyo,",
+        "Vikalenga dazi,",
+        "Mwezi kuwala usiku,",
+        "Na nyenyezi wuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhwimba za uwemi wake,",
+        "Wakutipa kurya,",
+        "Wakayowoya na mazgu,",
+        "vyose vyachitika,",
+        "Fumu mukavikhazika,",
+        "mwa minthondwe nadi,",
+        "Vinthu vya m'charu cha pasi,",
+        "Na vya mchanya vyose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbuto na maluwa ghose",
+        "vikumvumbulanl,",
+        "Mawingu na vimphupulu vikupulikira,",
+        "Vya moyo vyose ndimwe mukuvipwelerera,",
+        "Ndichimbilirenkhu ine?",
+        "Kwa Imwe ndipera."
+      ]
+    }
+  ]
+}

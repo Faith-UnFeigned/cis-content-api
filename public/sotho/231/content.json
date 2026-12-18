@@ -1,0 +1,83 @@
+{
+  "index": "231",
+  "number": 231,
+  "title": "Lumella Jesu A Kene Pelong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha u tennoe ke moroalo ’libe; Lumella Jesu ka pelong",
+        "Ha u lakatsa ho phela bocha Lumella Jesu ka pelong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale se belaele, joale se mo lahle,",
+        "Joale u bule pelo, lumella Jesu A kene"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha u llela hoba le ho hloeka, Lumella Jesu ka pelong,",
+        "Mehloli pelong e hlatsoang e teng, Lumella Jesu A kene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale se belaele, joale se mo lahle,",
+        "Joale u bule pelo, lumella Jesu A kene"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ho le sefefo se seholo, Lumella Jesu ka pelong,",
+        "Ha ho le teng hoo sa hlatsoisisoang; Lumella Jesu A kene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale se belaele, joale se mo lahle,",
+        "Joale u bule pelo, lumella Jesu A kene"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha metsoallle e sa ts’epahale, Lumella Jesu ka pelong;",
+        "Bona hore Jesu O tla ba joang, Lumella Jesu A keng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale se belaele, joale se mo lahle,",
+        "Joale u bule pelo, lumella Jesu A kene"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ha u bina le bahalaleli, Lumella Jesu ka pelong;",
+        "Ha A kena tulong ea phomolo, Lumella Jesu A kene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale ha ho pelaelo; joale ha ke mo lahle,",
+        "Joale ke butse pelo, ’me Jesu A kene ka teng."
+      ]
+    }
+  ],
+  "revision": 1
+}

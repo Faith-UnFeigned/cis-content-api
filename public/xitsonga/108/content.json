@@ -1,0 +1,50 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "Yesu Ndzisi Lonene",
+  "title_english": "Jesus The Loving Shepherd",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu Ndzisi Lonene, Wa Ku Vita Sweswi, Ku Ta Ntlhambini Wakwe, Ku Hlayisekeni; Tana U Ri Lonkulu, Hambi U Ri Muntshwa,",
+        "Nghena Ntlhambini Wa Yesu, Nghena Ntiyisweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Wa Vitana Hi Rirhandzu, Mutsendzeleki Vuya Ekaya; Yesu U Ku Yimerile Sweswi, I Murisi Lonene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu Ndzisi Lonene, U Hi Kutsurile, Sweswi Wa Huwelela, La Tsendzelekaka;",
+        "Misava Yi Na Khombo, Wa Ku Khongotela, Nghena Ku Hlayisekeni, Nghena Ku Wiseni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Wa Vitana Hi Rirhandzu, Mutsendzeleki Vuya Ekaya; Yesu U Ku Yimerile Sweswi, I Murisi Lonene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Timhisi Ti Humile, Ku Hlota Tinyimpfu, Leti Tsendzelekaka, Ti Lava Ku Ti Dya;",
+        "Yesu Ndzisi Lonene, Wa Ku Vita Sweswi, Tana Ntlhambini Wa Yena, U Kuma Ku Wisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Wa Vitana Hi Rirhandzu, Mutsendzeleki Vuya Ekaya; Yesu U Ku Yimerile Sweswi, I Murisi Lonene."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "index": "149",
+  "number": 149,
+  "title": "À toi soit la gloire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "À toi soit la gloire,",
+        "Grand Dieu Créateur !",
+        "Que tout genou ploie",
+        "Devant ta grandeur.",
+        "Que tout homme exalte",
+        "Ton nom glorieux ;",
+        "Que toute la terre",
+        "T’adore en tout lieu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "À toi soit la gloire,",
+        "Jésus mon Sauveur !",
+        "Don expiatoire,",
+        "Vrai libérateur.",
+        "Que chacun bénisse",
+        "Ton sang précieux.",
+        "Est-il sur la terre",
+        "Nom plus merveilleux !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "À toi soit la gloire,",
+        "Saint-Esprit de Dieu !",
+        "Transforme mon être",
+        "En temple des cieux.",
+        "Mon cœur te réclame,",
+        "Ô consolateur,",
+        "Inonde mon âme,",
+        "Source de bonheur."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "407",
+  "number": 407,
+  "title": "Muy cerca de mi Redentor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hay un lugar do quiero estar",
+        "muy cerca de mi Redentor;",
+        "allí podré yo descansar",
+        "al fiel amparo de su amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muy cerca de mi Redentor",
+        "seguro asilo encontraré;",
+        "me guardará del tentador,",
+        "y ya de nada temeré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Quitarme el mundo no podrá",
+        "la paz que halló mi corazón;",
+        "Jesús amante me dará",
+        "la más segura protección."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muy cerca de mi Redentor",
+        "seguro asilo encontraré;",
+        "me guardará del tentador,",
+        "y ya de nada temeré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni dudas ni temor tendré",
+        "estando cerca de Jesús;",
+        "rodeado siempre me veré",
+        "con los fulgores de su luz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muy cerca de mi Redentor",
+        "seguro asilo encontraré;",
+        "me guardará del tentador,",
+        "y ya de nada temeré."
+      ]
+    }
+  ],
+  "revision": 1
+}

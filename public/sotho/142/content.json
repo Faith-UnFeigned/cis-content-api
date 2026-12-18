@@ -1,0 +1,38 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Ho Monate Joang.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Le monate joang tsatsi,",
+        "Lee le halalelang;",
+        "Ha re lahla tsa lefats’e,",
+        "Re sheba Molimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A mantsoe a khotso, a monate",
+        "A tsoang ho Eena,",
+        "A tsosang ea inyatsang;",
+        "Ho ea leholimong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "’Me ha ho tlosoa libe,",
+        "Le ho li furalla;",
+        "Eena ea u bonang pelong,",
+        "O romela mohau."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "062",
+  "number": 62,
+  "title": "Napenda Kitabu Chake",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Napenda kitabu chake, kilichotoka mbinguni,",
+        "Barua kwangu ya Bwana, ujumbe wake wa pendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Humo ndani ya kitabu, sura ya Yesu naona,",
+        "Karatasi zimekuwa, nyayo zake za kiongozi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Neno lake tamu sana, kama asali naona,",
+        "Natamani kulionja, ni mkate wa uzima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mapenzi yake mwumbaji, yanafunuliwa humo,",
+        "Hazina kuu ya hekima, utajiri wa ajabu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mwangaza wa ulimwengu, angaza humo moyoni,",
+        "Uwe mwandamizi pote, taa ya hatua zangu."
+      ]
+    }
+  ],
+  "revision": 1
+}

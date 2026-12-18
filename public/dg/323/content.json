@@ -1,0 +1,64 @@
+{
+  "index": "323",
+  "number": 323,
+  "title": "Ah ! donne à mon âme",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ah ! donne à mon âme",
+        "Plus de sainteté,",
+        "Plus d'ardente flamme,",
+        "De sérénité,",
+        "Plus de confiance,",
+        "Pour rester debout,",
+        "Plus de patience,",
+        "Pur supporter tout !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fais que je contemple",
+        "Sans cesse l'Agneau,",
+        "Son vivant exemple,",
+        "Sa croix, son tombeau,",
+        "Sa grâce fidèle,",
+        "Son immense amour,",
+        "Sa gloire éternelle,",
+        "Son prochain retour !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jésus, à mes",
+        "Tu veux compatir;",
+        "De toutes tes armes",
+        "Viens me revêtir.",
+        "Par plus de prière,",
+        "De zèle et de foi,",
+        "Que dans la lumière",
+        "Je marche avec toi !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Donne à ton service",
+        "Un cœur plus joyeux,",
+        "Prompt au sacrifice,",
+        "Toujours sous tes yeux,",
+        "Qui chante et qui tremble,",
+        "Humble en sa ferveur,",
+        "Un cœur qui ressemble",
+        "Au tien, mon sauveur."
+      ]
+    }
+  ],
+  "revision": 1
+}

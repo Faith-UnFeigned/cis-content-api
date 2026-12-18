@@ -1,0 +1,49 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Yamana Imwi Imvwiki",
+  "title_english": "Another Six Days' Work",
+  "hymnal_references": "CS 430 AH 384 CH 456",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ya mana imwi imvwiki,",
+        "Ya talika I nSabata",
+        "Moyo wangu ko lyokezya.",
+        "Mbuzuba busetekene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ko bola, ko lumba Leza",
+        "Wa ka tupa ku lyokezya;",
+        "Sunu mbuzuba bubotu",
+        "Kuli mazuba a inda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sunu atuyeeye Leza",
+        "A tu lumba izye Mwami",
+        "Elyo tu la ku swilila",
+        "Kulyo kezya kwini kwini"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "No tujisi kuumuna,",
+        "Ngu mwende lezyi mupati,",
+        "U latu sinizya kuti",
+        "Muvuni uli mu moyo"
+      ]
+    }
+  ]
+}

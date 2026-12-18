@@ -1,0 +1,53 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Na Ho Tla Ba Teng Linaleli?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke hopola kajeno fats’e le letle, ke tla fihla teng ka phirima;",
+        "Ka mohau oa ’Moloki ke tla ba haufi na ke tla roala linaleli?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na linaleli li tla ba teng moqhakeng ha letatsi le tla likela...",
+        "Ha ke tsoha tulong eo e khutsitseng na ke tla roala linaleli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka matla ’Morena ke leke ho etsa ke buse le meea timelong,",
+        "Ke tle ke roale naleli tse phatsimang letsatsing leo A tla rokoang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na linaleli li tla ba teng moqhakeng ha letatsi le tla likela...",
+        "Ha ke tsoha tulong eo e khutsitseng na ke tla roala linaleli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thabo e tla ba kakang mohlang ke ’monang ke bea liperela maotong.",
+        "Ho tla ba monate moo motseng oa gauda ha ke tla roala linaleli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na linaleli li tla ba teng moqhakeng ha letatsi le tla likela...",
+        "Ha ke tsoha tulong eo e khutsitseng na ke tla roala linaleli."
+      ]
+    }
+  ],
+  "revision": 1
+}

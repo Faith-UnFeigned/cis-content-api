@@ -1,0 +1,38 @@
+{
+  "index": "338",
+  "number": 338,
+  "title": "Moya Oyi-Ngcwele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moya oyi-Ngcwele, Yiza phezu kwethu.",
+        "Zusikhanyisele Intliziyo zethu.",
+        "Siyawalahleka Singakhatshwa nguwe.",
+        "Nanku sesibheka Ngentliziyo kuwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moya oyi-Ngcwele, Yiza phezu kwethu.",
+        "Mausityhilele u-Mkhululi wethu.",
+        "Mausikhokele Enyaweni zaKho.",
+        "Mausingqinele Uxolelo lwaKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moya oyi-Ngcwele, Yiza phezu kwethu.",
+        "Zusingcwalisele Intliziyo zethu,",
+        "Nguwe umthembisi Ngokwase-Nkosini.",
+        "Nguwe umvuyisi Ngokwasezulwini."
+      ]
+    }
+  ],
+  "revision": 1
+}

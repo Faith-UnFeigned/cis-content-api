@@ -1,0 +1,68 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Ninao Wimbo Mzuri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ninao wimbo mzuri, tangu kuamini,",
+        "Wa Mkombozi mfalme, tangu kuamini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tangu kuamini, jina lake ‘tasifu,",
+        "Tangu kuamini, nitalisifu jina lake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kristo anitosha kweli, tangu kuamini,",
+        "Mapenzi yake napenda, tangu kuamini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tangu kuamini, jina lake ‘tasifu,",
+        "Tangu kuamini, nitalisifu jina lake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nina ushuhuda sawa, tangu kuamini,",
+        "Unalofukuza shaka, tangu kuamini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tangu kuamini, jina lake ‘tasifu,",
+        "Tangu kuamini, nitalisifu jina lake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ninalo kao tayari, tangu kuamini;",
+        "Nililorithi kwa Yesu, tangu kuamini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tangu kuamini, jina lake ‘tasifu,",
+        "Tangu kuamini, nitalisifu jina lake."
+      ]
+    }
+  ],
+  "revision": 1
+}

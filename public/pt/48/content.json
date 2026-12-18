@@ -1,0 +1,59 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Ó, Vinde, Adoremos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chegai-vos, ó crentes, vinde jubilosos",
+        "Sigamos a estrela do céu de Belém!",
+        "Eis que é nascido Cristo, Rei da glória!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó, vinde, adoremos!",
+        "Ó, vinde, adoremos!",
+        "Ó, vinde, adoremos o Rei Salvador!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ó coros celestes, plenos de harmonia,",
+        "Uni-vos aos povos, cantai com fervor!",
+        "Ó, dai hosanas, glória nas alturas!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó, vinde, adoremos!",
+        "Ó, vinde, adoremos!",
+        "Ó, vinde, adoremos o Rei Salvador!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Com altos louvores, glória a Deus rendemos,",
+        "Por Cristo que ao mundo desceu lá do além!",
+        "Oh! para sempre temos Deus conosco!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó, vinde, adoremos!",
+        "Ó, vinde, adoremos!",
+        "Ó, vinde, adoremos o Rei Salvador!"
+      ]
+    }
+  ],
+  "revision": 1
+}

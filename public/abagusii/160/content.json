@@ -1,0 +1,92 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Ner Ensoko Y'amanyinga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ner'ensoko y'amanyinga,",
+        "Aya Imanweli;",
+        "'Banyabibe bay'esibie,",
+        "Bacheneke bori;",
+        "Bacheneke bori,",
+        "Bacheneke, bori;",
+        "'Banyabibe bayesibie,",
+        "Bacheneke bori."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Omoibi ore gokwa",
+        "'Karora ensoko;",
+        "Nainche nimbe omobe bo,",
+        "Ninsibigw' ebibe,",
+        "Ninsibigw'ebibe,",
+        "Ninsibigw' ebibe;",
+        "Nainche nimbe omobe bo,",
+        "Ninsibigw' ebibe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ay' Emanwa manyingao",
+        "Takoera nguru;",
+        "Goik'ekanisa enchore,",
+        "Yaborigwe bori,",
+        "Yaborigwe bori,",
+        "Yaborigwe bori,",
+        "Goik'ekanisa enchore,",
+        "Yaborigwe bori."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'S' okwegena nkayarora,",
+        "Manying' agoiteka,",
+        "'Bwanchani n'eganga yane,",
+        "Rioka goik' ogokwa;",
+        "Rioka goik' ogokwa,",
+        "Rioka goik' ogokwa;",
+        "'Bwanchani n'eganga yane,",
+        "Rioka goik' ogokwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Omonene negenire,",
+        "kwang'eire inche,",
+        "Ekeegwa kiagorirwe,",
+        "Ase amanyinga!",
+        "Ase Amanyinga!",
+        "Ase Amanyinga!",
+        "Ekeegwa kiagorirwe,",
+        "Ase Amanyinga!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ase ogoter' ogwansu,",
+        "Ntere nguru Chiao;",
+        "Ker'oromem' or' orobe,",
+        "Rwaborigwe bori",
+        "Rwaborigwe bori,",
+        "Rwaborigwe bori;",
+        "Ker'oromem' or' orobe,",
+        "Rwaborigwe bori."
+      ]
+    }
+  ],
+  "revision": 2
+}

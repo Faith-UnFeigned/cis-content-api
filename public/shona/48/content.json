@@ -1,0 +1,65 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Tichafara",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tichafara basa rapera,",
+        "Tounganidzwa kumusha,",
+        "Apo taunza misumbu,",
+        "KuJerusarema idzva"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rufaro, rufaro idi,",
+        "Rufaro rusingaperi,",
+        "Rufaro runouya musi,",
+        "Toungana kumusha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Toimba nziyo dzakanaka,",
+        "Nemoyo yedu yotenda,",
+        "Kristu Mambo, tomukudza",
+        "KuJerusarema idzva"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rufaro, rufaro idi,",
+        "Rufaro rusingaperi,",
+        "Rufaro runouya musi,",
+        "Toungana kumusha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rufaro runotirindira,",
+        "Nedzimba zhinji dzavakwa,",
+        "Jesu Iye wagadzira,",
+        "KuJerusarema idzva"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rufaro, rufaro idi,",
+        "Rufaro rusingaperi,",
+        "Rufaro runouya musi,",
+        "Toungana kumusha"
+      ]
+    }
+  ],
+  "revision": 1
+}

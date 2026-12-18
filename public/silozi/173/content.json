@@ -1,0 +1,83 @@
+{
+  "index": "173",
+  "number": 173,
+  "title": "Lu Zuse Hape",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lwa lumba, Ndate, ka ku lu fa mwana,",
+        "Jesu ya shwile A ya kwa halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! U lumbiwe, Aleluya: Amen!",
+        "Aleluya! U lumbiwe, lu zuse hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lwa lumba, Ndate, ka baka la Moya,",
+        "O lu bonisize Mulena Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! U lumbiwe, Aleluya: Amen!",
+        "Aleluya! U lumbiwe, lu zuse hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kanya , ku lumbwa, li be ku ngunyana,",
+        "Ya n'a shimbile milatu ya luna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! U lumbiwe, Aleluya: Amen!",
+        "Aleluya! U lumbiwe, lu zuse hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kanya, ku lumbwa, li be ku Mulimu,",
+        "Ya s'a lu kutiselize mwa nzila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! U lumbiwe, Aleluya: Amen!",
+        "Aleluya! U lumbiwe, lu zuse hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Lu zuze hape, u lu fe lilato;",
+        "U tumbule mulilo mwa pilu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! U lumbiwe, Aleluya: Amen!",
+        "Aleluya! U lumbiwe, lu zuse hape."
+      ]
+    }
+  ],
+  "revision": 1
+}

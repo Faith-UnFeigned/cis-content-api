@@ -1,0 +1,76 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Ndi Tshene Sa Mahada",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murena kha ndi vhe o fhelelaho;",
+        "Ndi tama uri U dzule na nne;",
+        "U bvise yothe midzimu i sili;",
+        "U ntanzwe-vho ndi tshene sa Mahada."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sa Mahada, sa Mahada-vho!",
+        "ntanzwe-vho ndi tshene sa Mahada."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu ntsedze U ngeyo tadulu;",
+        "Nthuse ndi vhe tshithavhelo Tshau;",
+        "Ndi a dinekedza tshothe-tshothe-vho;",
+        "ntanzwe-vho ndi tshene sa Mahada."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sa Mahada, sa Mahada-vho!",
+        "ntanzwe-vho ndi tshene sa Mahada."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu ndi a di nyadza ndi humbela;",
+        "Ndo gwadama nayoni dza Murena;",
+        "Zwino ndi di nekedza  tshothe-tshothe-vho;",
+        "ntanzwe-vho ndi tshene sa Mahada."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sa Mahada, sa Mahada-vho!",
+        "ntanzwe-vho ndi tshene sa Mahada."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu ndo U lindela nga vhulenda;",
+        "Ida U ntsikele mbilu ntswa;",
+        "Ngauri a funaho a U mu hani;",
+        "ntanzwe-vho ndi tshene sa Mahada."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sa Mahada, sa Mahada-vho!",
+        "ntanzwe-vho ndi tshene sa Mahada."
+      ]
+    }
+  ],
+  "revision": 1
+}

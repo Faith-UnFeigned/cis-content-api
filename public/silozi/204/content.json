@@ -1,0 +1,68 @@
+{
+  "index": "204",
+  "number": 204,
+  "title": "Mulena Ki Licwe La Luna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ki licwe la luna, ki sisabelo se sinde;",
+        "Lwa silelezwa kamita, ki sisabelo se sinde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki licwe, li na ni maata, muluti fa mushabati,",
+        "Ki ndambo ya bazamai, ki sisabelo se sinde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ki muluti ka lizazi, ki sisabelo se sinde;",
+        "Mi busihu wa lu lisa, ki sisabelo se sinde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki licwe, li na ni maata, muluti fa mushabati,",
+        "Ki ndambo ya bazamai, ki sisabelo se sinde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku na ni lin'ungwa hape, ki sisabelo se sinde;",
+        "Ku Jesu ya lu pulusa, ki sisabelo se sinde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki licwe, li na ni maata, muluti fa mushabati,",
+        "Ki ndambo ya bazamai, ki sisabelo se sinde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O licwe le li kenile, ki sisabelo se sinde;",
+        "Mutusi, ina kaufi, ki sisabelo se sinde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki licwe, li na ni maata, muluti fa mushabati,",
+        "Ki ndambo ya bazamai, ki sisabelo se sinde."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,86 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Tšatši Le A Phirima",
+  "title_english": "Day Is Dying In The West",
+  "hymnal_references": "AH 41 CH 51",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tšatši le a phirima",
+        "Boikhuto bja godimo",
+        "Rapela ge bošego bjo",
+        "Bonesa mabone legodimong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a halalela Morena Modimo!",
+        "Legodimo le lefase",
+        "Di tumiša wena",
+        "Ramaatla ohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena wa bophelo",
+        "Le wa lefase lohle",
+        "Rena ba go nyakago",
+        "Re phuthe 'ratong",
+        "E ba kgauswi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a halalela Morena Modimo!",
+        "Legodimo le lefase",
+        "Di tumiša wena",
+        "Ramaatla ohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tšatši le'a phirima",
+        "Re tee 'ratong la Gago",
+        "Kgalalelong le mogaung",
+        "Tša lešira la 'Go re rotoge"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a halalela Morena Modimo!",
+        "Legodimo le lefase",
+        "Di tumiša wena",
+        "Ramaatla ohle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge dinaledi, 'tšatši",
+        "bošego, di nyamile",
+        "Moren'a mangeloi re utullele",
+        "Moso re bone Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O a halalela Morena Modimo!",
+        "Legodimo le lefase",
+        "Di tumiša wena",
+        "Ramaatla ohle"
+      ]
+    }
+  ]
+}

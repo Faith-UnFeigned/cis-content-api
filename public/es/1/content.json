@@ -1,0 +1,38 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Cantad alegres al Señor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cantad alegres al Señor,",
+        "mortales todos por doquier;",
+        "servidle siempre con fervor,",
+        "obedecedle con placer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Con gratitud canción alzad",
+        "al Hacedor que el ser os dio;",
+        "al Dios excelso venerad,",
+        "que como Padre nos amó."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Su pueblo somos: salvará",
+        "a los que busquen al Señor;",
+        "ninguno de ellos dejará;",
+        "él los ampara con su amor."
+      ]
+    }
+  ],
+  "revision": 1
+}

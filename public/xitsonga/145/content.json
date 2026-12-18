@@ -1,0 +1,50 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Yana U Nga Ali",
+  "title_english": "Ask Not To Be Excused",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yana U Nga Ali, Ntirho I Wukulu, Lunghisa U Famba, Hosi Yaku Rhuma;",
+        "Xirhambo Xinene, Xi Tile Ka Wena, Swi Tsakisa Ngopfu, Ku Tirhela Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tanani (Sweswi) Mi Tirhela Hosi, Tanani (Sweswi) Mi Nga Aleri Hosi; Tanani Mi Nga Ali, Nhlamulo Ya Tilo: “Mi Ndzi Landzurile, Tilo Ra Mi Ala”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yana U Nga Ali, Hosi Ya Vitana, I Khale U Ala, U Nga Yi Honisi;",
+        "Nsimu Yi Vupfile, Tana U Tshovela, Tana U Tiphina, Hi Ntirho Wa Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tanani (Sweswi) Mi Tirhela Hosi, Tanani (Sweswi) Mi Nga Aleri Hosi; Tanani Mi Nga Ali, Nhlamulo Ya Tilo: “Mi Ndzi Landzurile, Tilo Ra Mi Ala”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yana U Nga Ali, Baleka Khombo, Amukela Hosi, Ka Ha Ri Na Nkarhi;",
+        "Nsovo Wa Ku Rhamba, Wu Ku Komba Tilo, Yesu Muyimeri, Wa Ku Rivalela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tanani (Sweswi) Mi Tirhela Hosi, Tanani (Sweswi) Mi Nga Aleri Hosi; Tanani Mi Nga Ali, Nhlamulo Ya Tilo: “Mi Ndzi Landzurile, Tilo Ra Mi Ala”"
+      ]
+    }
+  ]
+}

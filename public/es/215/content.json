@@ -1,0 +1,62 @@
+{
+  "index": "215",
+  "number": 215,
+  "title": "Con voz benigna te llama Jesús",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Con voz benigna te llama Jesús:",
+        "invitación de puro amor.",
+        "¿Por qué le dejas en vano llamar?",
+        "¿Sordo serás, pecador?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Llámate hoy, llámate hoy,",
+        "hoy ven a Cristo y dile:",
+        "\"Mi alma te doy\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A los cansados invita Jesús;",
+        "él ve su afán, siente el dolor.",
+        "Tráele tu carga; te la quitará,",
+        "te sostendrá tu Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Llámate hoy, llámate hoy,",
+        "hoy ven a Cristo y dile:",
+        "\"Mi alma te doy\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Siempre aguardándote mira Jesús.",
+        "¡Tanto esperar, con tanto amor!",
+        "¡Ven, oh cargado, trayendo a sus pies",
+        "tu tentación, tu dolor!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Llámate hoy, llámate hoy,",
+        "hoy ven a Cristo y dile:",
+        "\"Mi alma te doy\"."
+      ]
+    }
+  ],
+  "revision": 1
+}

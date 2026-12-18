@@ -1,0 +1,68 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "Uya Mununuri Uya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinzwe Tenzi muwe nemutsa neni; Mununuri Uyai",
+        "Mweya wangu unodisa Imwi; Mununuri Uyai"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndapumhuka kure kumakomo; Ndapumhuka kure nemusha,",
+        "Onditorei ndipinzei mudanga Mununuri Uyai"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Handinaba nzwimbo yekurara Mununuri Uyai,",
+        "Nditarisai Ndawane Upenyu: Mununuri Uyai."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndapumhuka kure kumakomo; Ndapumhuka kure nemusha,",
+        "Onditorei ndipinzei mudanga Mununuri Uyai"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nzira yangu inondi tambudza, Mununuri Uyai",
+        "Ndakatarisira rudo rwenyu, Mununuri Uyai."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndapumhuka kure kumakomo; Ndapumhuka kure nemusha,",
+        "Onditorei ndipinzei mudanga Mununuri Uyai"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Musarase kuzwishora kwangu, Mununuri Uyai.",
+        "Mundi nzwe mukunamata kwangu, Mununuri Uyai."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndapumhuka kure kumakomo; Ndapumhuka kure nemusha,",
+        "Onditorei ndipinzei mudanga Mununuri Uyai"
+      ]
+    }
+  ],
+  "revision": 1
+}

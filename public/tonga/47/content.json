@@ -1,0 +1,69 @@
+{
+  "index": "047",
+  "number": 47,
+  "title": "Inkomwe Ya Jordani",
+  "title_english": "On Jordan's Stormy Banks",
+  "hymnal_references": "CS 905 AH 419 CH 553 SDAH 620",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A inkomwe ya Jordani, Ndalanga kwitala,",
+        "Kunyik &#212;eyo ya kenani Nce cilawo cangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tonse tula ku lyokezya oko Ku nyika eyo isalala",
+        "Tula kwimba lwimbo lwa Mosi a Jesu Mukenani ku tamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu mabanda aya oonse A salala ngwa,",
+        "Jesu ndizuba lya nyika, Wa mwaya mudima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tonse tula ku lyokezya oko Ku nyika eyo isalala",
+        "Tula kwimba lwimbo lwa Mosi a Jesu Mukenani ku tamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndila kusika okuli Kukomana lyoonse",
+        "Kubona busyu bwa Taata Mu bu lelo bwakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tonse tula ku lyokezya oko Ku nyika eyo isalala",
+        "Tula kwimba lwimbo lwa Mosi a Jesu Mukenani ku tamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muya wangu kukomana To yandi munyika",
+        "Utayowi mankusyita U yakula nduka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tonse tula ku lyokezya oko Ku nyika eyo isalala",
+        "Tula kwimba lwimbo lwa Mosi a Jesu Mukenani ku tamani."
+      ]
+    }
+  ]
+}

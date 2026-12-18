@@ -1,0 +1,50 @@
+{
+  "index": "097",
+  "number": 97,
+  "title": "La trompette a retenti",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "La trompette a retenti",
+        "Écoutez, écoutez,",
+        "Du ciel résonne ce cri :",
+        "Le Seigneur revient!",
+        "Oh! Toi qui sommeilles",
+        "Écoutez, écoutez,",
+        "Viens et te réveille:",
+        "Le Seigneur revient!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Entendez-vous le clairon?",
+        "Écoutez, écoutez,",
+        "L'Épouse en connaît le son :",
+        "Jésus vient bientôt!",
+        "Et, dans l'allégresse,",
+        "Écoutez, écoutez,",
+        "Son coeur dit sans cesse :",
+        "Jésus vient bientôt!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "La trompette retentit",
+        "Écoutez, écoutez,",
+        "Levez-vous, il est minuit,",
+        "Voici, l'Époux vient!",
+        "Au banquet de fête,",
+        "Écoutez, écoutez,",
+        "Que chacun s'apprête :",
+        "Voici, l'Époux vient!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,62 @@
+{
+  "index": "318",
+  "number": 318,
+  "title": "Pizo Ya Lilato",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulisi  ya lilato, Wa ku biza cwale,",
+        "U tahe mwa sakana, ku na ni pumulo,",
+        "U te ka maata a sinna, Ta, u li yo munca,",
+        "Kena sakana ya kozo, kena nzila ya niti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato, ka bunolo, Wa biza,",
+        "'wena mulatehi, taha ku na'",
+        "Ki ona mwa yemi ka lilato, Jesu mulisi wa ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mulisi ya lilato, u ku shwezi wena;",
+        "U biza ka bunolo, mulatehi ta' kun a,",
+        "Akufa kozi i teni, ku biza mulisi,",
+        "Kena sakana ya kozo, mwa pumulo sakata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato, ka bunolo, Wa biza,",
+        "'wena mulatehi, taha ku na'",
+        "Ki ona mwa yemi ka lilato, Jesu mulisi wa ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tiyeho ki timelo, lila ki ze n'ata,",
+        "Libata ba latehi, kuli ba timezwe.",
+        "Mulisi ya lilato Wa kubiza cwale,",
+        "Mwa sakana ya puluko, mwa pumulo sakata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato, ka bunolo, Wa biza,",
+        "'wena mulatehi, taha ku na'",
+        "Ki ona mwa yemi ka lilato, Jesu mulisi wa ka."
+      ]
+    }
+  ],
+  "revision": 1
+}

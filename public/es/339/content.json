@@ -1,0 +1,77 @@
+{
+  "index": "339",
+  "number": 339,
+  "title": "A veces oigo un himno",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A veces oigo un himno",
+        "cual yo jamás oí:",
+        "es cántico divino,",
+        "igual no conocí;",
+        "es santa melodía",
+        "que expresa tierno amor;",
+        "es célica armonía",
+        "que exalta al Creador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, música divina!",
+        "¡Oh, canto del Edén!",
+        "Es eco de la bella,",
+        "feliz Jerusalén."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "¡Qué dulce paz yo gozo",
+        "oyendo un canto tal!",
+        "El mundo tenebroso",
+        "olvido y todo mal.",
+        "Más dulce que las voces",
+        "del viento y del mar",
+        "es el cantar que llega",
+        "del trono celestial."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, música divina!",
+        "¡Oh, canto del Edén!",
+        "Es eco de la bella,",
+        "feliz Jerusalén."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "El cántico sublime",
+        "cual sueño llega a mí;",
+        "paréceme su ritmo",
+        "cual brisas del jardín.",
+        "¡Dichoso pensamiento!:",
+        "Salvado yo seré,",
+        "y con los redimidos",
+        "el himno entonaré."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, música divina!",
+        "¡Oh, canto del Edén!",
+        "Es eco de la bella,",
+        "feliz Jerusalén."
+      ]
+    }
+  ],
+  "revision": 1
+}

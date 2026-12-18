@@ -1,0 +1,59 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Ukhanyo Entliziyweni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuya khanya encotsheni, Kuya khanya elwandle,",
+        "Ilele imith’ ebomvu engceni yesihlambo;",
+        "Kanti olona lukhanyo Luzalis’ intliziyo;",
+        "Kuba aph’ aKhon’ u-Kristu, Kukho ukhanyiselo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukukhanya! Kukhany’ okuhle!  Ukukhany’ entliz’weni!",
+        "Yes’ encuma tu usizi, Ukukhany’ entliz’weni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndilushiy’ olwam usizi, Ngokwengubo endala,",
+        "Undambese ngokugcoba, Ndizele yindumiso;",
+        "Nakwelo khaya lozuko Undizuzele lona,",
+        "Ndinyusa ngentliziyo yam, ulandel’ umoya wam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukukhanya! Kukhany’ okuhle!  Ukukhany’ entliz’weni!",
+        "Yes’ encuma tu usizi, Ukukhany’ entliz’weni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndithengwe ngum-Sindisi wam, Konk’ okwam kuko kwaKhe;",
+        "Isiban’ osilumeke Masizukise wena;",
+        "Nasekhayeni lozuko Ondizuzele lona,",
+        "Ndinyusa ngentliziyo yam Ulandel’ umoya wam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ukukhanya! Kukhany’ okuhle!  Ukukhany’ entliz’weni!",
+        "Yes’ encuma tu usizi, Ukukhany’ entliz’weni."
+      ]
+    }
+  ],
+  "revision": 1
+}

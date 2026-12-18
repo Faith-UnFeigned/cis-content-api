@@ -1,0 +1,72 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Soze Ngasindiswa Ngokukhala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Soze ngasindiswa, Ngokukhal’ iz’nyembezi",
+        "Kunge luqed’ uvalo, Kungesuse isono",
+        "‘Kukhal’ akusizi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wangifela uJesu!, Emthini wahlupheka",
+        "Ngase ngikhululeka, Ng’sindiswe ngoJesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngeke ngisindiswe Nayi senzo esihle",
+        "Imicabang’ emihle, Phinde ingenze musha",
+        "Umsebenzi yize"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wangifela uJesu!, Emthini wahlupheka",
+        "Ngase ngikhululeka, Ng’sindiswe ngoJesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khona ukulinda, Akulutho, ngizofa",
+        "Ngiw’ umsa endlebeni, Mangilinda, ngizofa",
+        "Ngoba akusizi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wangifela uJesu!, Emthini wahlupheka",
+        "Ngase ngikhululeka, Ng’sindiswe ngoJesu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngenkolo kuKrestu ngizosindiswa kuYe",
+        "Ngithemb’ isenzo sAkhe, Mangiy’",
+        "ezingalweni; Ngisinde ngenkolo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wangifela uJesu!, Emthini wahlupheka",
+        "Ngase ngikhululeka, Ng’sindiswe ngoJesu!"
+      ]
+    }
+  ],
+  "revision": 1
+}

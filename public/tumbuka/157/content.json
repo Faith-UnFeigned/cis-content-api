@@ -1,0 +1,65 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Wakwenda Mukutengera",
+  "title_english": "Harvest Time",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wakwenda mukutengera na",
+        "mbuto za chitemwa",
+        "Kuvuka nesi tulo",
+        "cha wampokera lusungu,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hena mbuto zikumera,",
+        "za biriira nadi,",
+        "Hena m minda mbuto",
+        "zacha vuna yiri pafupi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vura yirokwerengepo",
+        "zuwa lwalirengepo,",
+        "Vipambi viwe viweme",
+        "mu nkhongono za Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hena mbuto zikumera,",
+        "za biriira nadi,",
+        "Hena m minda mbuto",
+        "zacha vuna yiri pafupi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mija mbuto kuvuka cha,",
+        "ungawanga na wofi,",
+        "Vya m'nthazi ntha ungamanya,",
+        "wamvuna mukukondwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hena mbuto zikumera,",
+        "za biriira nadi,",
+        "Hena m minda mbuto",
+        "zacha vuna yiri pafupi."
+      ]
+    }
+  ]
+}

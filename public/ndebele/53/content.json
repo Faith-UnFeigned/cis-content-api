@@ -1,0 +1,38 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Moya oNgcwele, Mholi oThembekayo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wena Moy’ oiNgcwele, Seku kad’ u lindile,",
+        "Ngesandla ma ngi holwe,  Mina mhambi ehlane;",
+        "Okhathele a bonge Izwi loduduzayo;",
+        "Nyenyeza, \"Mhambi woza, Ngokuqondis’ ekhaya\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mhlobo Wen’ osizayo, U yathand’ ozamayo,",
+        "U ngasishiyi lapha, Kakhulu si yesaba,",
+        "Nxa izulu liduma, NgakuWe, ngokweyama;",
+        "Nyenyeza, \"Mhambi woza, Ngokuqondis’ ekhaya\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkosi yethu enkulu, Si qondise phezulu,",
+        "Ngokukhuleka kwethu, Noma amabiz’ ethu;",
+        "A khon’ ezulwini na? Izwi li yaphendula:",
+        "\"Mhambi, mhambi, woza la, Ngokuqondis’ ekhaya\""
+      ]
+    }
+  ],
+  "revision": 1
+}

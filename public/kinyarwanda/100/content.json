@@ -1,0 +1,49 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Nta Nshuti Nziza Nka Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nta nshuti nziza nka Yesu,",
+        "Atsemb'ibyaha byacu.",
+        "N'amahirwe kumwizera,",
+        "Kukw'atwuzuza na Se.",
+        "Iyo tubabaye rwose,",
+        "Dufit'ishavu ryinshi,",
+        "Adusohoza ku Mana,",
+        "Yumv'amaganya yacu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nitugir'ibyago byinshi,",
+        "Tugatotezwa cyane,",
+        "Byoye kuduter'ubwoba,",
+        "Tumwiringire rwose;",
+        "Nta wundi wabidukiza,",
+        "Abiduhemuraho.",
+        "Yes'az'intege nke zacu,",
+        "Jya wisung'Uwiteka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nitugir'ishavu ryinshi,",
+        "Tukababara rwose,",
+        "Yesu niw'uturokora;",
+        "Komez'umwizigire.",
+        "Nibakugira ruvumwa,",
+        "Wisung'Umwami Yesu.",
+        "Ntazagir'ubw'aguhana,",
+        "Jy'uhor'umwizigiye."
+      ]
+    }
+  ]
+}

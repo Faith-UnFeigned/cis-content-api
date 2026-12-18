@@ -1,0 +1,60 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Itinti Libotu",
+  "title_english": "We'll Tarry By The Living Waters",
+  "hymnal_references": "CS 206",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tu la ku lyokezya a menda, Itinti libotu;",
+        "Jesu u la tu lindila ko, Tu la ku komana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku lyokezya a menda,",
+        "Tu la ku linda a menda,",
+        "Tu la lyokezya a menda",
+        "A itinti libotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twa bomba musinzo mulamfu, Nkubotu  ku kala,",
+        "A menda a la ambaula, Ku tinti li seka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku lyokezya a menda,",
+        "Tu la ku linda a menda,",
+        "Tu la lyokezya a menda",
+        "A itinti libotu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bola kuli Jesu, nga menda, U la ku ku vuna;",
+        "Bola, sola luyando lwakwe, Ko nywa u ta myonti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tu la ku lyokezya a menda,",
+        "Tu la ku linda a menda,",
+        "Tu la lyokezya a menda",
+        "A itinti libotu."
+      ]
+    }
+  ]
+}

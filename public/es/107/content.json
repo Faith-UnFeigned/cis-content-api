@@ -1,0 +1,84 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Canto el gran amor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Canto el gran amor de Aquel",
+        "que primero a mí me amó,",
+        "pues dejó la gloria allá",
+        "y en el Gólgota murió."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió",
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Antes que llorara yo,",
+        "ya por mí lloraba él;",
+        "y antes que supiera orar,",
+        "él por mí gustó la hiel."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió",
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Este mundo nunca vio",
+        "tan profundo y santo amor,",
+        "que del mal me rescató",
+        "aliviando mi dolor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió",
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nada bueno se halla en mí.",
+        "¿Cómo puedes tanto amar?",
+        "Yo, Señor, me rindo a ti;",
+        "hazme, pues, mi amor mostrar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió",
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "Kwi Na Kiraathimo (NZK 47)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwĩ na kĩraathimo, Tuohanio nĩ wendo,",
+        "Wendo wake Jesũ nĩguo ũtuohanagia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rekei tũhooe, Mbeere ya Ithe witũ,",
+        "Guoya witũ, na mathĩĩna Jesũ no ũndũ ũmwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩtũgwatanĩire, Mĩnyamaaro yothe,",
+        "Kaingĩ kaingĩ nĩtũitaga Maithori ma kĩeha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tũgĩtigana Nĩtũiguaga kĩeha,",
+        "No nĩtũkoonana rĩĩngĩ Igũrũ matu-inĩ."
+      ]
+    }
+  ],
+  "revision": 1
+}

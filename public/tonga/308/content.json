@@ -1,0 +1,48 @@
+{
+  "index": "308",
+  "number": 308,
+  "title": "Boola Lufutuko",
+  "title_english": "Come Salvation",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Basa Kamuboola kuno uyimbe Inyimbo,",
+        "Sunu Tulaimbila Leza Wesu,",
+        "Kamubola Kuno Nomataata A bacizyi",
+        "Kwipobwe Libotu Lya Mwami Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boola Lufutuko, Boola Lufutuko,",
+        "Koteelela Kulila Kwesu Akulyeetezya,",
+        "Sunu Tulaimbila Leza Wesu",
+        "Koteelela Kulila Kwesu Mazuba onse,",
+        "Kwipobwe Libotu Lya Mwami Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hena Wamumvwa Jesu Kalila A Ciingano,",
+        "Wakafwa Kambo Kazibi Zyesu,",
+        "Hena Wamumvwa Jesu Kalila A Ciingano,",
+        "Leza Taata Wandisiila Nzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boola Lufutuko, Boola Lufutuko,",
+        "Koteelela Kulila Kwesu Akulyeetezya,",
+        "Sunu Tulaimbila Leza Wesu",
+        "Koteelela Kulila Kwesu Mazuba onse,",
+        "Kwipobwe Libotu Lya Mwami Jesu."
+      ]
+    }
+  ]
+}

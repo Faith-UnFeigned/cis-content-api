@@ -1,0 +1,35 @@
+{
+  "index": "202",
+  "number": 202,
+  "title": "Qhuba Mina",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi Jesu ngiqhube Phakathi kwamalingo,",
+        "Aduma yonk’ indawo Wena Dwala ngifihle,",
+        "Is’qondiso esAkho Nkosi Jesu, ngiqhube."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Njengengan’ ithuliswa Ungathulis’ ulwandle.",
+        "Amanz’ ayalalela Uma uthi, Thulani!",
+        "Wena, Mbusi wolwandle Nkosi Jesu, ngiqhube"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nxa ngondela ogwini Namaza egubhuza,",
+        "Esitha ukuphumula Nxa ngincik’ es’fubeni",
+        "Mangizwe uthi kimi, Ungesabi qhubeka"
+      ]
+    }
+  ],
+  "revision": 1
+}

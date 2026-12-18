@@ -1,0 +1,84 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Mogambi Ngoch'are Bwango",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Mogambi ngoch'are bwango,",
+        "'Ri'okweret' abanyabibe,",
+        "Nache kwoyia abachenu,",
+        "Abaire Igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoch'Are, ngoch'Are,",
+        "Ogocha kwaye ng'ang'e kore;",
+        "O! Nachiche, O! Nachiche,",
+        "Nachiche gototoria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twaror'ebimanyererio,",
+        "Bikworoki' ogocha kwaye;",
+        "Matuko bwango naere,",
+        "Natogende Igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoch'Are, ngoch'Are,",
+        "Ogocha kwaye ng'ang'e kore;",
+        "O! Nachiche, O! Nachiche,",
+        "Nachiche gototoria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amatuk' onsi nesegi,",
+        "Titori n' ogotimoka;",
+        "Goik' Omotoria asirie,",
+        "'Bibe n'amakweri."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoch'Are, ngoch'Are,",
+        "Ogocha kwaye ng'ang'e kore;",
+        "O! Nachiche, O! Nachiche,",
+        "Nachiche gototoria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ens'eyio ya Igoro nenyia,",
+        "Toraikaranse botambe;",
+        "Toboyigwe Ogotakwa,",
+        "Tomenye botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngoch'Are, ngoch'Are,",
+        "Ogocha kwaye ng'ang'e kore;",
+        "O! Nachiche, O! Nachiche,",
+        "Nachiche gototoria."
+      ]
+    }
+  ],
+  "revision": 2
+}

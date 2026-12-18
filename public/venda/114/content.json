@@ -1,0 +1,68 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Munango Wo Vulelwa nne",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu na khoro yo vulwaho, yo vulelwa vhatshinyi,",
+        "Wo thoma tshifhambanoni, ndi lufuno lwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshilidzi tshi sa fheliho, khoro yo vulelwa nne naa?",
+        "nne naa? nne naa? Yo vulelwa nne naa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Heyo khoro yo vulelwa, vha funaho vhutshilo,",
+        "Vhothe vhathu na vhatsinda, na magogo a shango."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshilidzi tshi sa fheliho, khoro yo vulelwa nne naa?",
+        "nne naa? nne naa? Yo vulelwa nne naa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ibvani kha zwivhi zwothe, zwino hu tshe ho vulwa,",
+        "Khare kheyo i lweleni, ndi tsumbo ya lufuno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshilidzi tshi sa fheliho, khoro yo vulelwa nne naa?",
+        "nne naa? nne naa? Yo vulelwa nne naa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Seli lula lwa mulambo, ro lata zwifhambano,",
+        "Ro newa khare ya tshedza, ri do takadzwa ngayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshilidzi tshi sa fheliho, khoro yo vulelwa nne naa?",
+        "nne naa? nne naa? Yo vulelwa nne naa?"
+      ]
+    }
+  ],
+  "revision": 1
+}

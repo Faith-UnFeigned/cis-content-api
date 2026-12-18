@@ -1,0 +1,69 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Zimwi Zya Jesu",
+  "title_english": "More About Jesus",
+  "hymnal_references": "CS 525 AH 109 SDAH 245",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndayandisya kumvwa alimwi; Luse aluyando lwakwe,",
+        "A kumwi wambile bamwi, Luyando waka ndifwida."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alimwi a Jesu, Alimwi a Jesu,",
+        "Alimwi a kufutuka, Luyando wa ka ndifwida"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A kumwi ndila kuiya, Ndizyibe ku setekanya,",
+        "Leza Mwami kondiyisya, Ku muzyiba Jesu wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alimwi a Jesu, Alimwi a Jesu,",
+        "Alimwi a kufutuka, Luyando wa ka ndifwida"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu mujwi twa muzyiba, Twa zuminana angu we;",
+        "Ndatelela ijwi lyako, Ndambile bamwi anguwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alimwi a Jesu, Alimwi a Jesu,",
+        "Alimwi a kufutuka, Luyando wa ka ndifwida"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A kumwi a Jesu Mwami, A cuuno ca bwami cakwe,",
+        "Kambauka kaambo kakwe, A kuboola kwa bulelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alimwi a Jesu, Alimwi a Jesu,",
+        "Alimwi a kufutuka, Luyando wa ka ndifwida"
+      ]
+    }
+  ]
+}

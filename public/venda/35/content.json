@@ -1,0 +1,53 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Vhukonani Vhu Ngafha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hu na vhukonani kha Murena, ri imiswa zwandani zwawe,",
+        "Dziphathutshedzo dzone ndi khulu, ndo di-tika zwandani zwawe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fara...Khwatha, shavhela khae u tshile,",
+        "Fara...Khwatha, Ima khae Yesu u kunde"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zwo naka ngoho u vha mudali, ndo di-tika zwandani zwawe,",
+        "Hu na tshedza tshi vhonetshelaho, mudali a vhone Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fara...Khwatha, shavhela khae u tshile,",
+        "Fara...Khwatha, Ima khae Yesu u kunde"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi nga ofhani? Ndi nga ofhani? Zwino ndi khou tsireledzwa,",
+        "Naho ndi nga fashwa nga milingo, ndi do dzula zwandani zwawe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fara...Khwatha, shavhela khae u tshile,",
+        "Fara...Khwatha, Ima khae Yesu u kunde"
+      ]
+    }
+  ],
+  "revision": 1
+}

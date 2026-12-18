@@ -1,0 +1,53 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Loko Hi Ta Kariwa",
+  "title_english": "Weighed And Wanting",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Loko Hi Ta Kariwa, Muavanyisi A Hi Hlela;",
+        "Hi Ta Fana Na Nsuku, Kumbe Hi Fana Na Mungu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Kariwile Hi Hosi, Yo! Ha Vevuka;",
+        "U Avanyise Hi Nawu, Yo! Ha Vevuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xana Ha Amukelwa, Eku Avanyisiweni?",
+        "Hi Ahlulelwa Rifu, Hikuva Hi Na Milandzu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Kariwile Hi Hosi, Yo! Ha Vevuka;",
+        "U Avanyise Hi Nawu, Yo! Ha Vevuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkarhi Wa Ha Ri Kona, Twana Moya Wo Kwetsima;",
+        "Hosi Yi Nga Si Vula: “Se Mi Cukumetiwike”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Kariwile Hi Hosi, Yo! Ha Vevuka;",
+        "U Avanyise Hi Nawu, Yo! Ha Vevuka."
+      ]
+    }
+  ]
+}

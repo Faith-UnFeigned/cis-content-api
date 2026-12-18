@@ -1,0 +1,81 @@
+{
+  "index": "211",
+  "number": 211,
+  "title": "Madalitso Ngati Mvula",
+  "title_english": "There Shall Be Showers Of Blessing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "\"Madalitso ngati mbvumbi;’ Pangano la cikondi;",
+        "Nyengo yakupata mphamvu, Yocokera Kumwamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tipempha Inu Mvula ya madalitso;",
+        "Nsisi zitigwre ife, Tipempha madalitso.",
+        "(Alto, Tenor and Bass):",
+        "Mvula tipempha Inu, Mvula ya madalitso,",
+        "Nsisi zitigwre ife, Tipempha madalitso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "\"Madalitso ngati mbumbi; \"Titsitsimutseniso\"",
+        "M’mapiri ndi m’madambonso, Mvula ya citsitsimutso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tipempha Inu Mvula ya madalitso;",
+        "Nsisi zitigwre ife, Tipempha madalitso.",
+        "(Alto, Tenor and Bass):",
+        "Mvula tipempha Inu, Mvula ya madalitso,",
+        "Nsisi zitigwre ife, Tipempha madalitso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "\"Madalitso ngati Mbvumbi;\" Tipotsenitu Mbuye;",
+        "Mtitsitsimutse tsopano, Tiope Mau anu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tipempha Inu Mvula ya madalitso;",
+        "Nsisi zitigwre ife, Tipempha madalitso.",
+        "(Alto, Tenor and Bass):",
+        "Mvula tipempha Inu, Mvula ya madalitso,",
+        "Nsisi zitigwre ife, Tipempha madalitso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "\"Madalitso ngati mbvumbi;\" Mbumbiwo ugwe lero,",
+        "Tilandireninso Mbuye, Yesu musatitaye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tipempha Inu Mvula ya madalitso;",
+        "Nsisi zitigwre ife, Tipempha madalitso.",
+        "(Alto, Tenor and Bass):",
+        "Mvula tipempha Inu, Mvula ya madalitso,",
+        "Nsisi zitigwre ife, Tipempha madalitso."
+      ]
+    }
+  ],
+  "revision": 1
+}

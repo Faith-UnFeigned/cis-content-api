@@ -1,0 +1,59 @@
+{
+  "index": "156",
+  "number": 156,
+  "title": "Lizazi La Taha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lizazi la ta ha ki le li tuna,",
+        "Lizazi la ta ha kwa pili,",
+        "Muta baezalibi ni ba kreste ba ketwa,",
+        "U itukiselize lona?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U lukile? U lukile? U lukela mwa katulo, nji?",
+        "U lukile? U lukile? mwa katulo, nji?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lizazi la ta ha ki le li benya,",
+        "Lizazi la ta ha kwa pili,",
+        "Kono ki le linde ku ba ba lata Mulena,",
+        "U itukiselize lona?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U lukile? U lukile? U lukela mwa katulo, nji?",
+        "U lukile? U lukile? mwa katulo, nji?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lizazi la ta ha ki la maswabi,",
+        "Lizazi la ta ha kwa pili,",
+        "Muta baezalibi a ta utwa, 'A ku zwe fa',",
+        "U itukiselize lona?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U lukile? U lukile? U lukela mwa katulo, nji?",
+        "U lukile? U lukile? mwa katulo, nji?"
+      ]
+    }
+  ],
+  "revision": 1
+}

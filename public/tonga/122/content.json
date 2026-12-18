@@ -1,0 +1,36 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Kucili Afwaafwi",
+  "title_english": "Nearer Still Nearer",
+  "hymnal_references": "CS 202 AH 313 CH 390 SDAH 301",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ncili afwafwi munsi kwako, Kondikwela Mufutuli wangu,",
+        "Ndivumbe ngubo yako Mwami, Ndisise mu cuyubilo cako.",
+        "Ndisise nu ciyubilo cako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ncili afwaafwi ndi mucete, Nsejisi ca kupa Jesu wangu,",
+        "Pele imoyo wangu mubi, Kondisanzya mubulowa bwako;",
+        "Kondisanzya mubulowa bwako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ncili afwaafwi ndibe wako, Zinyonyono zyangu ndazisiya,",
+        "Kuli sumpula koonse nkubi, Kondipa Jesu wakandifwida,",
+        "Kondipa Jesu wakandifwida."
+      ]
+    }
+  ]
+}

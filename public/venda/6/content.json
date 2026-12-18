@@ -1,0 +1,83 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Sedzesani Vhakhethwa.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sedzesani talifhani, vhonani-ha dzitsumbedzo;",
+        "Penyisani-ha dzimbone, ngauri Yesu U a da."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da! Yesu U a da! U a da! U da nga thendo!",
+        "U a da u vhusa vhothe, U a da, Ee, U a da"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fulufhedziso la Yesu; Tshilidzi tshi sa fheliho;",
+        "Malofha a re kha nguvho, a sumba mushumo watsho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da! Yesu U a da! U a da! U da nga thendo!",
+        "U a da u vhusa vhothe, U a da, Ee, U a da"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mivhuso yo balangana, ipfani thikho dzi tshi wa;",
+        "Vha vhudzeni zwa tshilidzi, phala-phala i do lila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da! Yesu U a da! U a da! U da nga thendo!",
+        "U a da u vhusa vhothe, U a da, Ee, U a da"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mashango ha na mulalo, u da ha Yesu hu tsini;",
+        "Hu vho do fhedzwa lifhasi, musi Yesu a tshi vhuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da! Yesu U a da! U a da! U da nga thendo!",
+        "U a da u vhusa vhothe, U a da, Ee, U a da"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Vhavhi ,pfani ni a vhidzwa, Khotsi U tshe O lindela;",
+        "tavhanyani hu do valwa, a sathu u ri: \"Ho valwa.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da! Yesu U a da! U a da! U da nga thendo!",
+        "U a da u vhusa vhothe, U a da, Ee, U a da"
+      ]
+    }
+  ],
+  "revision": 1
+}

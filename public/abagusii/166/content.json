@@ -1,0 +1,80 @@
+{
+  "index": "166",
+  "number": 166,
+  "title": "'Motori' Agantebia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Motori' agantebia:",
+        "'Nguru chiao chinke,",
+        "Renda na gosaba,",
+        "Nko' ebinto bionsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Agaakana, esira yonsi",
+        "Ebibe bigansiria,",
+        "Er' akabisibia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Monene nanyora",
+        "'Nguru chiao chioka;",
+        "Chionchor' omobe",
+        "'re n'enkor'enkong'u."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Agaakana, esira yonsi",
+        "Ebibe bigansiria,",
+        "Er' akabisibia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Timbwati ekiya,",
+        "Ndanyorer' obuya,",
+        "Nsibie ngobo yane,",
+        "S' amanying' eng'ondi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Agaakana, esira yonsi",
+        "Ebibe bigansiria,",
+        "Er' akabisibia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Bosio bw'ekerogo,",
+        "Nintenene buya,",
+        "Ebiegwa biane",
+        "Nimbek' ase Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Agaakana, esira yonsi",
+        "Ebibe bigansiria,",
+        "Er' akabisibia."
+      ]
+    }
+  ],
+  "revision": 2
+}

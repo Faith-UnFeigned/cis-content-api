@@ -1,0 +1,60 @@
+{
+  "index": "481",
+  "number": 481,
+  "title": "Voy al cielo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús;",
+        "pues él abrió ya amplio camino,",
+        "al expirar sobre amarga cruz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Duelo, muerte, amarga pena,",
+        "nunca, nunca más se encontrarán",
+        "allá;",
+        "preciosa vida, de gozo llena,",
+        "el alma mía disfrutará."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "¡Tierra santa, hermosa y pura!",
+        "entraré en ti, salvado por Jesús;",
+        "y gozaré siempre la ventura,",
+        "iluminado con santa luz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús."
+      ]
+    }
+  ],
+  "revision": 1
+}

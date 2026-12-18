@@ -1,0 +1,59 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Mukana Wakanaka We Eden",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyika yakanaka Eden",
+        "Kwakateramira",
+        "Mumwoyo yevakaneta",
+        "Munoiswa simba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika yakanaka Eden, Musha wevatswene",
+        "Ndinofamba mumaruva, Ndorota nezororo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mumwoyo me anochema",
+        "Zuva rinopenya",
+        "Ngirosi dzoimba nzwiyo",
+        "Kubva kure kure"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika yakanaka Eden, Musha wevatswene",
+        "Ndinofamba mumaruva, Ndorota nezororo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiwo musha waM’ponesi",
+        "Nechita chasambwa",
+        "Pamapomhoyo embiri",
+        "Vanoimba rwiyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika yakanaka Eden, Musha wevatswene",
+        "Ndinofamba mumaruva, Ndorota nezororo"
+      ]
+    }
+  ],
+  "revision": 1
+}

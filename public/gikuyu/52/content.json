@@ -1,0 +1,35 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Muhonokia, Ndoongoria",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mũhonokia, ndoongoria, Ndĩ thĩ ĩna magerio;",
+        "Nĩndigĩrĩirio njĩra, Nĩ ndĩihũ o na irĩma;",
+        "Jesũ nĩ we njĩra, Mũhonokia ndoongoria!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kaana nĩ karĩraga,Nyina agagakiria;",
+        "O Nawe Mũhonokia Nĩũkiragia irĩra;",
+        "Kiria magerio makwa, Mũhonokia ndoongoria!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rĩrĩa ngaatua gũkinya, Ndiihu nene irurume,",
+        "Njiga kĩhuurũko, o gĩthũri-inĩ gĩaku,",
+        "Reke ngaigua ũkĩnjĩĩra, Ningũgũtoongoria rĩu."
+      ]
+    }
+  ],
+  "revision": 1
+}

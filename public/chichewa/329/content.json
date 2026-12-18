@@ -1,0 +1,54 @@
+{
+  "index": "329",
+  "number": 329,
+  "title": "Ndikonda Kuti Atate",
+  "title_english": "I Am So Glad That Our Father",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndikondwa kuti Atate wathu, Atidziwitsa cikondi cace,",
+        "Pakuwerenga m’kalata mwace, Yesu, amati akonda ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikondwerera kuti YEsu Akonda ’ne, akonda ’ne.",
+        "Ndikondwerera kuti Yesu Akonda inenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkana ndingamuiwale Iye, Ndikusocera kutaritari,",
+        "Andikondabe masiku onse Ndikabwereranso kwa Iyeyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikondwerera kuti YEsu Akonda ’ne, akonda ’ne.",
+        "Ndikondwerera kuti Yesu Akonda inenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakudzamona Ambuyangayo M’ulemerero wa kumwambako",
+        "Ndzayimba kosalekeza konse, Ndikondwa Yesu akonda ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikondwerera kuti YEsu Akonda ’ne, akonda ’ne.",
+        "Ndikondwerera kuti Yesu Akonda inenso."
+      ]
+    }
+  ],
+  "revision": 1
+}

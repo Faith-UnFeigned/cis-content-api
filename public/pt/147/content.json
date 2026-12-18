@@ -1,0 +1,39 @@
+{
+  "index": "147",
+  "number": 147,
+  "title": "Nós O Veremos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nós O veremos retornando em glória;",
+        "Contemplaremos o Rei Salvador.",
+        "Com muitos anjos nós O louvaremos,",
+        "Cantando em coro, Hosana! Amém!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nós O veremos na manhã gloriosa;",
+        "Contemplaremos o Seu resplendor.",
+        "Entoaremos hinos de vitória,",
+        "Cantando em coro, Hosana! Amém!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nós O veremos em radiante brilho;",
+        "Nosso louvor alçaremos ao Céu",
+        "Com santos anjos O exaltaremos,",
+        "Cantando em coro, Hosana! Amém!",
+        "Hosana! Amém!"
+      ]
+    }
+  ],
+  "revision": 1
+}

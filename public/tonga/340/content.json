@@ -1,0 +1,43 @@
+{
+  "index": "340",
+  "number": 340,
+  "title": "Imbisya Lwiimbo Lwa Lumamba",
+  "title_english": "Sound The Battle Cry",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ko imbisya lwiimbo lwa lumamba,",
+        "Bweza mulawo wa Mwami,",
+        "Mubweze makano Mutayoowi,",
+        "A mu syome ijwi lya Mwami.",
+        "CIINDULILO:",
+        "Amu yumuke basilumamba",
+        "Muli bambe ka mwambilana,",
+        "Muye kumbele muye buimba,",
+        "Jesu ula mosololela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tulaya kulwana sinkondoma,",
+        "Tulielede kukoma,",
+        "Intobo zyesu zila salala,",
+        "Iswe twa lwanina kasimpe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwami wa boonse kotuleleka,",
+        "Tugwasye aluse lwako,",
+        "Lwamana lumamba notwakoma,",
+        "Tuka same musyini kwako."
+      ]
+    }
+  ]
+}

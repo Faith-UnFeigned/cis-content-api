@@ -1,0 +1,84 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Twatasha Mwe Lesa",
+  "title_english": "We Praise Thee O God",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twatasha mwe Le-sa ku Mwana wenu,",
+        "Ye-su afwile ukutula ifwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Aleluya! Aleluya! Ameni;",
+        "Aleluya! Aleluya! Mutwimye limbi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twatasha Lesa ku Mupashi wenu,",
+        "A-tulangile Mupusushi wesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Aleluya! Aleluya! Ameni;",
+        "Aleluya! Aleluya! Mutwimye limbi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lulumbi lonse kwa Lesa mukulu,",
+        "A-tushitile nomba tuli bakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Aleluya! Aleluya! Ameni;",
+        "Aleluya! Aleluya! Mutwimye limbi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lulumbi lonse ku Mwana wa Mpanga.",
+        "A-sendele fya bipa fyesu fyonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Aleluya! Aleluya! Ameni;",
+        "Aleluya! Aleluya! Mutwimye limbi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mutwimye nokwi-sula fye kutemwa,",
+        "Ko-sesha mitima yesu kuli iMwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Aleluya! Aleluya! Ameni;",
+        "Aleluya! Aleluya! Mutwimye limbi."
+      ]
+    }
+  ],
+  "revision": 1
+}

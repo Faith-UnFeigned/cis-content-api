@@ -1,0 +1,38 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "Away in a Manger",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Away in a manger, no crib for a bed,",
+        "The little Lord Jesus laid down His sweet head.",
+        "The stars in the bright sky looked down where He lay,",
+        "The little Lord Jesus asleep on the hay."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "The cattle are lowing, the baby awakes,",
+        "But little Lord Jesus no crying He makes.",
+        "I love Thee, Lord Jesus! look down from the sky,",
+        "And stay by my side till the morning is nigh."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Be near me, Lord Jesus; I ask Thee to stay",
+        "Close by me forever, and love me, I pray.",
+        "Bless all the dear children in Thy tender care,",
+        "And fit us for heaven, to live with Thee there."
+      ]
+    }
+  ],
+  "revision": 1
+}

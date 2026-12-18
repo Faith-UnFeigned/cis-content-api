@@ -1,0 +1,32 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Nduuriri Niciinamirire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndũũrĩrĩ nĩciinamĩrĩre, Gĩtĩ-inĩ kĩa Jehova,",
+        "Nĩwe ũheanaga muoyo, Nowe ũheanaga muoyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nĩmakaigua mĩgaambo iitũ, kũu igũrũ twacemania,",
+        "Ngiri nyingĩ igakũgooca, ciũnganĩte mbere yaku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uuge waku wĩ kũũndũ guothe, wendo waku ndũgaathira,",
+        "ũhoro wa ma nĩũgũtũũra, ũrũmĩte ota rũaro."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,74 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Alleluia! Ruoth Nochier",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nonindo ei liel,",
+        "Yesu Jakonya;",
+        "Korito chieng` mar chier,",
+        "Yesu Ruodha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En to nowuok ae liel",
+        "Ka nobuko loyo tho adier,",
+        "En mochier kotieko",
+        "mudho chutho ka,",
+        "To obet tinende kod Malaika;",
+        "To nochier, En nochier,",
+        "Alleluia! Ruoth nochier."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "To ne girito liel,",
+        "Yesu Jakonya;",
+        "Kayiem ne girite,",
+        "Yesu Ruodha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En to nowuok ae liel",
+        "Ka nobuko loyo tho adier,",
+        "En mochier kotieko",
+        "mudho chutho ka,",
+        "To obet tinende kod Malaika;",
+        "To nochier, En nochier,",
+        "Alleluia! Ruoth nochier."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tho ok noloyo En,",
+        "Yesu Jakonya;",
+        "Nogolo twech duto,",
+        "Yesu Ruodha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En to nowuok ae liel",
+        "Ka nobuko loyo tho adier,",
+        "En mochier kotieko",
+        "mudho chutho ka,",
+        "To obet tinende kod Malaika;",
+        "To nochier, En nochier,",
+        "Alleluia! Ruoth nochier."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,59 @@
+{
+  "index": "274",
+  "number": 274,
+  "title": "Ni Bulelele Likande",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni bulelele likande la kalekale,",
+        "Ka za Jesu mwa kanya ni lilato la Hae,",
+        "Bulela kuna ka musa ike ku mwana,",
+        "Na fokola, ni katezi, ni silafezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bulelele taba, ni bulelele taba",
+        "Ni bulelele ka za lilato la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bulela ka bunolo ni ka kutwisiso,",
+        "Ni si fosi ya til'o puluswa ki Jesu",
+        "Kutela taba, ni sike nalibala",
+        "Kanako ka mukana, i te ni mutuse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bulelele taba, ni bulelele taba",
+        "Ni bulelele ka za lilato la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni bulelele taba ni sa sabi kuli;",
+        "Ni ka swana ni latehelwa ki lifasi,",
+        "Bunde bwa lifasi, bu koma moya wa ka,",
+        "Ni bulelele hape, Jesu Wa folisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bulelele taba, ni bulelele taba",
+        "Ni bulelele ka za lilato la Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Zename Njalo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zename njal’ iz’nhliziyo, Kunga ngen’ ukusola",
+        "Lok’ uyasinak’ uBaba Es’thanda enomusa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazename njalo njalo, Sizungezwe kukhanya",
+        "Inobuhl’ indlela yemfanelo Sename njalo njalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siholwa isandla sAkhe, Isono asilutho",
+        "Uthembis’ ukusisiza Singaphuth’ isi’ thembiso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazename njalo njalo, Sizungezwe kukhanya",
+        "Inobuhl’ indlela yemfanelo Sename njalo njalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uma siyek’ umsebenzi Sizw’ ub’ hlungu bokona",
+        "Siya mbozwa-mbo ithunzi! Licime ukwethaba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazename njalo njalo, Sizungezwe kukhanya",
+        "Inobuhl’ indlela yemfanelo Sename njalo njalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yek’ injabulo yomsulwa! Ndlela yakh’ imhlophe",
+        "Masithath’ iseluleko, Zond’ ok’bi, thand’ okuhle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazename njalo njalo, Sizungezwe kukhanya",
+        "Inobuhl’ indlela yemfanelo Sename njalo njalo"
+      ]
+    }
+  ],
+  "revision": 1
+}

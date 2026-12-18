@@ -1,0 +1,38 @@
+{
+  "index": "226",
+  "number": 226,
+  "title": "Batlile Go Kgonwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Batlile Go Kgonwa Tumelong,",
+        "Batlile g’amogela Kreste",
+        "Kete mongwe o re, \"Tloga moya, ya koo,",
+        "Ke tla Go bitsa ke bonye nako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Batlile Go Kgonwa, Tla Janong;",
+        "Batlile, O se retologe,",
+        "Jes’Wa go laletsa, Bangele ba fa,",
+        "Oa rapelelwa, A ko O tle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Batlile, Thobo E Fetile;",
+        "Batlile, mme go tla tshenyego.",
+        "Batlile go ’fenya, Batlile, thetelo.",
+        "Telo e botlhoko, Ke latlhilwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

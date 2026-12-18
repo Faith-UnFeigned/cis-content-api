@@ -1,0 +1,44 @@
+{
+  "index": "321",
+  "number": 321,
+  "title": "Ntang'ane Omotoria",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntang'ane Omotoria,",
+        "'Merinda y'obogima;",
+        "Neruma bosio bwane,",
+        "'Bitare nabintuba,",
+        "Bimbise Korw'as'ore,",
+        "Ntang'ane Omotoria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nokirie emerindo,",
+        "Buna ng'ina Omwana;",
+        "'Merindo nekoigwere,",
+        "Korayetebie \"Kira,\"",
+        "Omogambi bw'enyancha,",
+        "Ntang'ane Omotoria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngoika ang'e n'engegu,",
+        "'s'emerind' ekoruma;",
+        "'sende n'omotimoko,",
+        "Ko nyeegeget' as'ore,",
+        "Ninkoigwe Kogontebia,",
+        "\"Toiroka ninkorae.\""
+      ]
+    }
+  ],
+  "revision": 2
+}

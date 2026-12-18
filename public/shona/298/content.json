@@ -1,0 +1,48 @@
+{
+  "index": "298",
+  "number": 298,
+  "title": "Handichina Nechangu, Zvese Ngezvenyu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inguva inorwadza, Zvakadini yeurombo",
+        "Apo ndati kuna Jesu, Zvese zvese ndezvangu",
+        "Hapana nechenyuba, Zvese zvese ndezvangu",
+        "Apo ndati kuna Jesu, Hapana nechenyuba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Asi’ ye akandiwana, Ndakam’vona pamuti",
+        "Nemwoyo wangu ukati, Zvino zvimwe ndezvangu",
+        "Nezvimwevo ndezvako, Zvino zvimwe ndezvangu",
+        "Nemwoyo wangu ukati, Nezvimwe ndezvako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Misi yose mutsa wake, Unondibatsira, wondipfavisa",
+        "Ndichiti zvangu zvova zvishoma,  Zvako zvova zvizhinji",
+        "Zvangu zvava zvishoma, Wondipfavisa ndichiti",
+        "Zvako zvava zvizhinji"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Rudo rwenyu rwakakwira, Nekudzama kupinda",
+        "Nyanza nedenga zvino-ka, Handichina nechangu",
+        "Zvese zvazova zvenyu, Handichina nechangu",
+        "Zvese zvazova zvenyu, Tenzi rudo rwakurira"
+      ]
+    }
+  ],
+  "revision": 1
+}

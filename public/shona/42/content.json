@@ -1,0 +1,65 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Hatichati Kwasaranyi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pasi pano nevashamwari,",
+        "Tinozoonana,",
+        "Asi zvimwe tine urombo,",
+        "Apo tapatsana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hatichati, ”Kwasaranyi”",
+        "Kumusha waMwari",
+        "Kunyika’yo yerufaro",
+        "Hakuna kwasaranyi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinofara nekusimbira,",
+        "Apo tapatsana,",
+        "Kuti apo Jesu auya,",
+        "Zvetichaonana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hatichati, ”Kwasaranyi”",
+        "Kumusha waMwari",
+        "Kunyika’yo yerufaro",
+        "Hakuna kwasaranyi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kupatsana hakutaurwi,",
+        "Kumusha wedu’yo,",
+        "Asi tichaimba nziyozve,",
+        "Rufaro nerudo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hatichati, ”Kwasaranyi”",
+        "Kumusha waMwari",
+        "Kunyika’yo yerufaro",
+        "Hakuna kwasaranyi"
+      ]
+    }
+  ],
+  "revision": 1
+}

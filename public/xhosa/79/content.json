@@ -1,0 +1,53 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Ukubizwa Kwa Bavuni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amasimi alindile, Amhlophe ngamazimba;",
+        "Nakude siwabonile, Nase khaya anjalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi yokuvuna yiva, NguWe qha onganceda;",
+        "Bathume abokuvuna, Ihlobo liyadlula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bathume kwasekuseni, Namalanga bangemi;",
+        "Nokuba kuse mnyameni, Mabavun’ entsimini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi yokuvuna yiva, NguWe qha onganceda;",
+        "Bathume abokuvuna, Ihlobo liyadlula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wen’ uthunywayo yi-Nkosi Vuna ungaKhohlisi;",
+        "’Moya wakhe ngu-Mphathisi Koyayo ku-Msindisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi yokuvuna yiva, NguWe qha onganceda;",
+        "Bathume abokuvuna, Ihlobo liyadlula."
+      ]
+    }
+  ],
+  "revision": 1
+}

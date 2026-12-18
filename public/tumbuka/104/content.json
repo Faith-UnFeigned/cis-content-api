@@ -1,0 +1,84 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "Mndipulike",
+  "title_english": "Come, Great Deliverer, Come",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mndipulike, muwe na lusungu,",
+        "Mwe mutaski mwize,",
+        "Mzimu wane ukunweka nadi,",
+        "Mwe mutaski mwize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NdapuLukira pa mapiri zi!",
+        "Kutali na Fumu yane",
+        "Mundovwire na kundiwezgaso,",
+        "'Mwe mutaski mwize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Malo ghakubisama kulije,",
+        "Mwe mutaski mwize,",
+        "Mdima wiza, mungweruske ine,",
+        "\"Mwe mutaski mwize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NdapuLukira pa mapiri zi!",
+        "Kutali na Fumu yane",
+        "Mundovwire na kundiwezgaso,",
+        "'Mwe mutaski mwize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhwenda ndekha, malundi ngazio,",
+        "Mwe mutaski mwize",
+        "Maso ghane nkhwinula kwa imwe,",
+        "Mwe mutaski mwizze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NdapuLukira pa mapiri zi!",
+        "Kutali na Fumu yane",
+        "Mundovwire na kundiwezgaso,",
+        "'Mwe mutaski mwize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwe pulikani kutampha kwane,",
+        "Mwe mutaski mwize",
+        "Ndapera nadi m'ndipokerere,",
+        "Mwe mutaski mwize."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NdapuLukira pa mapiri zi!",
+        "Kutali na Fumu yane",
+        "Mundovwire na kundiwezgaso,",
+        "'Mwe mutaski mwize."
+      ]
+    }
+  ]
+}

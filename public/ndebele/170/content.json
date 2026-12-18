@@ -1,0 +1,56 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "UMenzi noMbusi Wami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Menzi, Mbusi wami",
+        "Ngi ya phila ngaWe",
+        "Ukupha kwAkho ngumthombo",
+        "Wez’ busiso zami",
+        "Ukupha kwAkho ngumthombo",
+        "Wez’ busiso zami"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mina s’dalwa sAkho",
+        "Ngi yaphila ngaWe",
+        "Nkos’ izibusiso zAkho",
+        "Zi dlul’ ukubonga",
+        "Nkos’ izibusiso zAkho",
+        "Zi dlul’ ukubonga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkosi ngi ngenzani?",
+        "Konke ku ngokwAkho",
+        "Uthando lwAkho mal’ bongwe",
+        "O, kuncan’ okwami!",
+        "Uthando lwAkho mal’ bongwe",
+        "O, kuncan’ okwami!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vus’ umoya wami",
+        "Ngmandla omusa",
+        "Izwi nesifiso sami",
+        "Izwi nesifiso sami",
+        "Makube okwAkho",
+        "Makube okwAkho"
+      ]
+    }
+  ],
+  "revision": 1
+}

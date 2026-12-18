@@ -1,0 +1,47 @@
+{
+  "index": "169",
+  "number": 169,
+  "title": "Wa Muragwa We!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wa muragwa we, mbese k'uhunikira?",
+        "K'ucogoy'ugiye kugerayo?",
+        "Kanguka bwangu, shak'intwaro zawe;",
+        "Wizarira, dore byatinze rwose!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Amahanga yose yasubiranyemo;",
+        "Bose baradagadwa bihebye.",
+        "Umv'ukw'amagar'ahindira hose;",
+        "Wa muragwa we, wigumya gutinda!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntugwabizwe n'iby'iyi si biguhenda;",
+        "Reb'ubwiza bwabyo burashira.",
+        "C'ingoy'Umwanzi yakubohesheje;",
+        "Wa muragwa we, zicikeho bwangu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nyamuneka, ntugir'imitim'ibiri;",
+        "Ba mas'Umwam'atagutungura;",
+        "Dor'umucy'utangiye gutangaza;",
+        "Muragwa we, vuz'impundu, wishime!"
+      ]
+    }
+  ]
+}

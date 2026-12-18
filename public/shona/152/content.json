@@ -1,0 +1,65 @@
+{
+  "index": "152",
+  "number": 152,
+  "title": "Taura Kumweya Wangu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Taura neni Jesu, neinzwi remutsa",
+        "Taura zvakanaka, hausari wega",
+        "Zarura mwoyo wangu, unzwe inzwi renyu",
+        "Mweya wangu um’kudze, nekumufarira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Taura nekupfawa’ro inzwi rerudo",
+        "Uchazoba mukundi unossununguka",
+        "Tenzi tauranyi zve, inzwi rekupfava",
+        "Chindiudzanyi kuti hausi wega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Taura nevana vako, uvatungamire",
+        "Vazadze nerufaro, vadzidze kurinda",
+        "Kuti nekuzvipira, tiwe vana vako",
+        "Umambo ngausvike tizoona Tenzi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Taura nekupfawa’ro inzwi rerudo",
+        "Uchazoba mukundi unossununguka",
+        "Tenzi tauranyi zve, inzwi rekupfava",
+        "Chindiudzanyi kuti hausi wega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tauranyi sekare, ndionise nzira",
+        "Ndiite basa rangu, ndiite mutemo",
+        "Ndiite ndim’kudze nekumupa mbiri",
+        "Ndichabvuma kutumwa ndimuremekedze"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Taura nekupfawa’ro inzwi rerudo",
+        "Uchazoba mukundi unossununguka",
+        "Tenzi tauranyi zve, inzwi rekupfava",
+        "Chindiudzanyi kuti hausi wega"
+      ]
+    }
+  ],
+  "revision": 1
+}

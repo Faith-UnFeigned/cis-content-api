@@ -1,0 +1,77 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Weche Mag Mirima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Weche mag mirima mondo",
+        "Kik pusre a e dhowa;",
+        "Paro maber mond` ogeng`gi",
+        "Ka pok giwuok e dhowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Heroreuru,\" Ruodhwa owacho;",
+        "Nyithindo winjuru chik mar Wuoro;",
+        "(Heroreuru, herreuru,",
+        "Winjuru chik mar Wuoro;),",
+        "\"Heroreuru,\" Ruodhwa owacho;",
+        "Nyithindo, winjuru chikne,",
+        "(Herreuru, herreuru,",
+        "Winjuru chikne.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wach marach jawuok mapiyo,",
+        "To gin gik maduwo chuny;",
+        "Gi maketho osiep kindwa,",
+        "To weche mag mirima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Heroreuru,\" Ruodhwa owacho;",
+        "Nyithindo winjuru chik mar Wuoro;",
+        "(Heroreuru, herreuru,",
+        "Winjuru chik mar Wuoro;),",
+        "\"Heroreuru,\" Ruodhwa owacho;",
+        "Nyithindo, winjuru chikne,",
+        "(Herreuru, herreuru,",
+        "Winjuru chikne.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hera ler kendo olong`o,",
+        "Kik wayie ketho osiep;",
+        "Nikech wach marach mwapuso;",
+        "Ber mondo warit dhowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Heroreuru,\" Ruodhwa owacho;",
+        "Nyithindo winjuru chik mar Wuoro;",
+        "(Heroreuru, herreuru,",
+        "Winjuru chik mar Wuoro;),",
+        "\"Heroreuru,\" Ruodhwa owacho;",
+        "Nyithindo, winjuru chikne,",
+        "(Herreuru, herreuru,",
+        "Winjuru chikne.)"
+      ]
+    }
+  ],
+  "revision": 2
+}

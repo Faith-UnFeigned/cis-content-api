@@ -1,0 +1,48 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Nyame, Dā a Wode Mae No Asa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyame, dā a Wode mae no asa,",
+        "Sum nam Wo tumi so reba;",
+        "Yɛtoo yɛn anɔpa dwom maa Wo,",
+        "W'ayeyi tew yɛn home ho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yɛda W'ase sɛ W'asafo nnae",
+        "B're a 'sase rebɛn hann yi;",
+        "ɔhwɛ ne ho yie wiase nyinaam',",
+        "ɔnhome awia ne 'nadwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Asase ne supɔw biara so,",
+        "Adekyee ma da fof'ro ba;",
+        "Mpaebɔ nne renyɛ komm da biara;",
+        "Na 'yeyi nso to rentwa Da."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Wura, ma ɛnyɛ sa, W'ahenni",
+        "Rengu sɛ asase so de,",
+        "Na ebegyina na anyin' daa,",
+        "Kosi sɛ Wo de ny'naa bebom."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Mwaathani Ningwendete Ma (NZK 48)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwathani  nĩngwendete ma, kũrĩ ikeno ciothe,",
+        "Tondũ nĩũhete thayũ, Ngoro-inĩ yakwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngumo ndĩrĩ yahunjio biũ, Ya wendani waku.",
+        "Ngumo ndĩri yahunjio biũ, Ya thakame yaku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngũigua wĩ hakuhĩ naniĩ, gũkĩra andũ a thĩ ĩno,",
+        "Rĩciiria rĩega no rĩaku, Rĩkĩrĩte rũĩmbo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngumo ndĩrĩ yahunjio biũ, Ya wendani waku.",
+        "Ngumo ndĩri yahunjio biũ, Ya thakame yaku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "ũnjĩkĩrĩte gĩkeno ndingĩaga gũkena",
+        "Guca nĩ ũndũ ũnyendete, ndingĩigua gĩkeno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngumo ndĩrĩ yahunjio biũ, Ya wendani waku.",
+        "Ngumo ndĩri yahunjio biũ, Ya thakame yaku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gũkahana atĩa Mwathani, Twatũũrania nawe,",
+        "Na tũtwaranage nawe, We Mwathani wakwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngumo ndĩrĩ yahunjio biũ, Ya wendani waku.",
+        "Ngumo ndĩri yahunjio biũ, Ya thakame yaku."
+      ]
+    }
+  ],
+  "revision": 1
+}

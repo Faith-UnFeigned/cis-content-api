@@ -1,0 +1,40 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Jehova Wa Kuu Betheli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jehova wa kũu Betheli, Nĩaateithirie andũ,",
+        "Ithuĩ nĩatũteithagia na maũndũ mothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rĩu tũgĩthiĩ rũgeendo, Nĩtũhooe Jesũ,",
+        "Ateithagie twaana twitũ, Rĩu ningĩ tene na tene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Njĩra ĩrĩa ĩriingi, Ngai nĩarĩtuonia,",
+        "Nĩgeetha tũtikagie na Mathaangania."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nĩ wega ũtũtoongorie, Rũgeendo-inĩ rũũrũ,",
+        "Na thuutha ũgatũtũũria thaayũ-inĩ waku Ngai."
+      ]
+    }
+  ],
+  "revision": 1
+}

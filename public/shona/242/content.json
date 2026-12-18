@@ -1,0 +1,40 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Rakakomborerwa Pfundo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngarikomborerwe, Pfundo-ro rerudo!",
+        "Rweukama hwe uKristu, sehwekumusoro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pamberi pababa, To’nza minamato",
+        "Nedonzo, nezvidiso, zvedu zvese ngezvimwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tino’kowerana mitoro nenhamo!,",
+        "Tinonzwirana urombo mukutambudzika"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kuti tapatsana, Tinonzwa urombo",
+        "Kut’tine rusimbiro! Tichazo kumbana"
+      ]
+    }
+  ],
+  "revision": 1
+}

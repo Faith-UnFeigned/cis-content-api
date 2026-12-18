@@ -1,0 +1,38 @@
+{
+  "index": "302",
+  "number": 302,
+  "title": "Minha Oração",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mais força me inspira, mais ódio ao mal,",
+        "Mais calma nas lutas, mais alto ideal;",
+        "Mais fé no meu Mestre, mais dedicação,",
+        "Mais gozo em servi-Lo, mais consagração."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mais justo me faze, mais sábio, Senhor;",
+        "Mais firme na Causa, com zelo e fervor;",
+        "Mais reto na vida, mais triste ao pecar;",
+        "Um filho submisso, mais pronto em amar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mais puro me faze, mais santo em Jesus;",
+        "Mais de Sua graça, mais perto da cruz;",
+        "Mais rica esperança, mais fé e poder,",
+        "Pra sempre servir-Te e Te obedecer."
+      ]
+    }
+  ],
+  "revision": 1
+}

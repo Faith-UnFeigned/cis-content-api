@@ -1,0 +1,40 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Munzi Uli Kule Sena?",
+  "title_english": "How Far From Home?",
+  "hymnal_references": "CS 845 AH 414 CH 665 SDAH 439",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munzi uli kule sena? Nda ka mu buzya mulindi,",
+        "Wa ka amba: &#210;Masiku a yeya ku mana;",
+        "Leka ku lila, fwambana;",
+        "Cisyomyo ci la ku kweenzya",
+        "Limwi u ka sike Ku &#212;nyika ya kusalala.&#211;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nda ka buzya syilumamba, Wa ka imba lwimbo olu;",
+        "&#210;Ndalwanisya abukano, Ndila koma koonse;",
+        "Utalili bikilila, Limwi mulimo wamana.",
+        "Tuli zyi tu la ku pegwa colwe, no twa koma.&#211;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munzi wesu tuli kule, Kuyeya kubotu oku!",
+        "Kulakomanisya mwenzu Mumusinzo wakwe;",
+        "Utalili, tu la ku Swangana kutamani, kwakwe,",
+        "Kupenga kwa mana tu li Mu munzi wa Tata"
+      ]
+    }
+  ]
+}

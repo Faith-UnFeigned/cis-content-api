@@ -1,0 +1,78 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Rigesa Ri'ense Riabeire Ang'e",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rigesa ri'ense riabereire ang'e,",
+        "Omonene narigeti' abagesi;",
+        "Bagese endagera yomire pi,",
+        "Omonene ayegache kagocha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Angoa . . . bwango . . .",
+        "(Angoa abagesi, Angoa.",
+        "Ira rigesa kiage, are nka)",
+        "Angoa . . . bwango . . .",
+        "Angoa . . . bwango . . .",
+        "(Angoa abagesi, Angoa,",
+        "Reta igesa nka).",
+        "Toire nka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rituko erio rigiya botambe,",
+        "Ngocha rire bwango,",
+        "bwango kegima;",
+        "Ebibe biasiareire rigesa nchuo,",
+        "Ayerera gesa ribaga ndire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Angoa . . . bwango . . .",
+        "(Angoa abagesi, Angoa.",
+        "Ira rigesa kiage, are nka)",
+        "Angoa . . . bwango . . .",
+        "Angoa . . . bwango . . .",
+        "(Angoa abagesi, Angoa,",
+        "Reta igesa nka).",
+        "Toire nka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Togese tore n'obwanchani mono,",
+        "Ogokonywa nkorue aaria igoro;",
+        "'Bwanchani bwatorangeirie togese,",
+        "Rigesa nditoganyete togende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Angoa . . . bwango . . .",
+        "(Angoa abagesi, Angoa.",
+        "Ira rigesa kiage, are nka)",
+        "Angoa . . . bwango . . .",
+        "Angoa . . . bwango . . .",
+        "(Angoa abagesi, Angoa,",
+        "Reta igesa nka).",
+        "Toire nka."
+      ]
+    }
+  ],
+  "revision": 2
+}

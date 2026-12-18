@@ -1,0 +1,84 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "A Cristo doy mi canto",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Cristo doy mi canto:",
+        "él salva el alma mía,",
+        "me libra del quebranto",
+        "y con amor me guía."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia.",
+        "Es hoy mi anhelo santo",
+        "mirar, Jesús, tu gloria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jamás dolor ni agravios",
+        "enlutarán mi mente;",
+        "refréscanse mis labios",
+        "con aguas de su fuente."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia.",
+        "Es hoy mi anhelo santo",
+        "mirar, Jesús, tu gloria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Su amor me ha bendecido",
+        "y alegra el alma mía;",
+        "su nombre es en mi oído",
+        "dulcísima armonía."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia.",
+        "Es hoy mi anhelo santo",
+        "mirar, Jesús, tu gloria."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Me gozo en alabarle;",
+        "y cuando deje el suelo,",
+        "por siempre he de exaltarle",
+        "con ángeles del cielo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia.",
+        "Es hoy mi anhelo santo",
+        "mirar, Jesús, tu gloria."
+      ]
+    }
+  ],
+  "revision": 1
+}

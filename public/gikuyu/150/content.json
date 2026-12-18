@@ -1,0 +1,59 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Mwathani Jesu Ngwenda Gutherio (NZK 114)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwathani Jesũ ngwenda gũtherio biũ,",
+        "Ngwenda ngoro yakwa ituike yaku,",
+        "Waraganie ithũngũri cia meehia,",
+        "ũũthaambie riu nduike mũtheru biũ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mũtheru biũ, nduike mũtheru",
+        "Wathaambia ningũtuika mũtheru biũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwathani Jesũ nduiria o ro riu",
+        "Tũma nduike kigoongona ki muoyo,",
+        "Ndeheana ngoro, ningi ndi wothe;",
+        "ũthambie riu nduike mũtheru biu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mũtheru biũ, nduike mũtheru",
+        "Wathaambia ningũtuika mũtheru biũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwoguo  Mwathani ndakũhooya mũno,",
+        "Nduritie ndu magũrũ-ini maku,",
+        "Ndũingataga andũ mooka kũri Wee,",
+        "ũthaambie riu nduike mũtheru biũ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mũtheru biũ, nduike mũtheru",
+        "Wathaambia ningũtuika mũtheru biũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

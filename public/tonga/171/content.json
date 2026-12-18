@@ -1,0 +1,45 @@
+{
+  "index": "171",
+  "number": 171,
+  "title": "Nciindi Nzi",
+  "title_english": "What Of The Night?",
+  "hymnal_references": "CS 705 AH 418 CH 184",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Olinda luba lwa Zioni, Kotwa&#213;mbila nci&#213;ndi nzi?",
+        "Sena Intanda ilazwa, Kulafwamba &#212;na kuca?",
+        "Sena mula kubona kusalala? Sena mula kubona kusalala?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sena twainda &#212;mbakani, Yonse mukwenda kwesu?",
+        "Tula kumana musinzo, Sena twabona nyika?",
+        "Sena twabona bulelo bwa Jesu, Sena twabona bulelo bwa Jesu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Izuba lila fwambaana, Atu baambile bonse;",
+        "Twabona Intanda yazwa, Ila salala kuya,",
+        "Nobasale muimbe ula boola Nobasale muimbe ula boola"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Twacijana citondezyo, Nyika yaba afwaafwi;",
+        "Swebo tufwambana kwenda, Inkomwe yali bonya,",
+        "Majwi enu aimbe kukomana, Majwi enu aimbe kukomana."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "index": "134",
+  "number": 134,
+  "title": "Lerato Le Makatsang La Jesu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Litulong tse phahamileng, Moea oa ka o rorisa,",
+        "Ke mang ea ka bolelang ka lerato leo le makatsang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rato lena le makatsang, rato lena la Jesu;",
+        "’Rato lena  le makatsang, rato lena la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le na le khotso bosiu, le khanya le mo lefifing,",
+        "Ke sehlare se folisang, lona ’rato lena la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rato lena le makatsang, rato lena la Jesu;",
+        "’Rato lena  le makatsang, rato lena la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke ts’oarelo ts’epo ho ’na ke thuso ho ’na ha ke oa.",
+        "Bophelong le lefung tsohle ke ’rato lena la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rato lena le makatsang, rato lena la Jesu;",
+        "’Rato lena  le makatsang, rato lena la Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "U-Yehova Ngu-Malusi Wam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U-Yehova nguye u-Malusi wam, Ndidla emarhiweni aluhlaza,",
+        "Yen’ uyawuseza umphefumlo wam, Undibuyisela kuye ngenceba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naxa ndihamb’ ethunzini lokufa, Wena undigcina andoyiki nto;",
+        "Iya ndikhusela intonga yaKho, Ndinom-Thuthuzeli andoyiki ngoz’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Undowabisa ndise mbandezelwen’, Indebe yam iphuphuma uvuyo;",
+        "Uyithambisa nge-ol’ intloko yam; O, ndingaba ndisaswele ntonina?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Thixo wam, inceba nesisa zaKho, Mazindikhaphele phezulu kuwe;",
+        "Ndihambe nam ngendlela yabadala, Ndisinge kobo bukumkani baKho."
+      ]
+    }
+  ],
+  "revision": 1
+}

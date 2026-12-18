@@ -1,0 +1,65 @@
+{
+  "index": "302",
+  "number": 302,
+  "title": "Mulungu Wa Kumwamba",
+  "title_english": "(Upon Dedicating a Church)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulungu wa kumwamba, tabwera kunoku,",
+        "Ndi Mtima wokondwera kulowa m’nyumbayi",
+        "Cifukwa ca zabwino mwacitazi",
+        "Titokuyamikirani leroli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inde tikuyamikani, Atate, leroli,",
+        "Mwatimangira ’fe kuno kacisi wanuyu!",
+        "Ndi ulemerero wanu mudzadze m’mnyumbayi;",
+        "Muyeretse, mudalitse, munomu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tikondwa tonse kukuthokozani ’Nu",
+        "Poyamba kupemphera ndi kuyimbiramu",
+        "Mom’muno nsiku zonse mukhale nafetu",
+        "Monga nd angelo anu m’mwambamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inde tikuyamikani, Atate, leroli,",
+        "Mwatimangira ’fe kuno kacisi wanuyu!",
+        "Ndi ulemerero wanu mudzadze m’mnyumbayi;",
+        "Muyeretse, mudalitse, munomu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ikhale ngati nyali, yowala m’nyumbayi,",
+        "Yakutsogoza onse opunthwa m’mdima bii,",
+        "Akunja ndi Akhristu mwapulumutse ndi kuunika koturuka munomu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inde tikuyamikani, Atate, leroli,",
+        "Mwatimangira ’fe kuno kacisi wanuyu!",
+        "Ndi ulemerero wanu mudzadze m’mnyumbayi;",
+        "Muyeretse, mudalitse, munomu"
+      ]
+    }
+  ],
+  "revision": 1
+}

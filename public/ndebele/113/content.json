@@ -1,0 +1,68 @@
+{
+  "index": "113",
+  "number": 113,
+  "title": "Ebiza!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "uJesu u si bizela ekhaya U biza wena nami,",
+        "U yalinda inhliziyo mvulele, U linda mina nami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buy’ ekhaya, Wena odiniweyo U yakuncengisis’",
+        "uJesu ethi O, moni buy’ ekhaya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni ngali ukunxusa kwoMsindisi Unxusa nina nami,",
+        "I sekhona indawo, ni ngaphuzi U yancenga ngomusa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buy’ ekhaya, Wena odiniweyo U yakuncengisis’",
+        "uJesu ethi O, moni buy’ ekhaya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wozani isikhathi si yadlula Nemizuzu kaloku,",
+        "Ithunzi lokufa kwethu li yeza Yamkeleni uJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buy’ ekhaya, Wena odiniweyo U yakuncengisis’",
+        "uJesu ethi O, moni buy’ ekhaya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Cabangani ngomusa ka Jehova Othembisile bonke",
+        "Noko sonile wosithethelela Si thethelelwe konke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buy’ ekhaya, Wena odiniweyo U yakuncengisis’",
+        "uJesu ethi O, moni buy’ ekhaya!"
+      ]
+    }
+  ],
+  "revision": 1
+}

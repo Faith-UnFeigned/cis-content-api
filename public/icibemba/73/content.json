@@ -1,0 +1,99 @@
+{
+  "index": "073",
+  "number": 73,
+  "title": "Twitwa Ku Cimuno",
+  "title_english": "Called To The Feast",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twitwa ku cimuno ca Mfumu, Nangu tuli pamo nga bakwe,",
+        "Tukacita nshi munyina Lintu ikesa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu ikesa mwandi, Lintu ikesa;",
+        "Tukacitanshi munyina Lintu ikesa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lintu Yesu Mfumu akesa, Akesa mu Lulumbi lwakwe;",
+        "Tukacitanshi munyina Lintu ikesa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu ikesa mwandi, Lintu ikesa;",
+        "Tukacitanshi munyina Lintu ikesa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fintu fyamunkama fyakale ifi fyonse fikamoneka;",
+        "Mitima yesu kamoneka Lintu ikesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu ikesa mwandi, Lintu ikesa;",
+        "Tukacitanshi munyina Lintu ikesa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na bonse bafwikwa mushilo Bakamusekelesha cine;",
+        "We munyinane tukaba nshi Lintu ikesa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu ikesa mwandi, Lintu ikesa;",
+        "Tukacitanshi munyina Lintu ikesa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Bulanda icibi ku babi, Lintu Mfumu Yesu ikesa;",
+        "Ikesa kubapela bonse, Filambu fyabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu ikesa mwandi, Lintu ikesa;",
+        "Tukacitanshi munyina Lintu ikesa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Mwe Lesa mutupe cikuku, Kuwamishe mitima yesu;",
+        "Elyo tekuti tumutine, Lintu mukesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lintu ikesa mwandi, Lintu ikesa;",
+        "Tukacitanshi munyina Lintu ikesa?"
+      ]
+    }
+  ],
+  "revision": 1
+}

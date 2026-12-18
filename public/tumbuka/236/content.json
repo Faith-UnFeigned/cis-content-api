@@ -1,0 +1,92 @@
+{
+  "index": "236",
+  "number": 236,
+  "title": "Wuka, Moyo Wane, Kondwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wuka, moyo wane,",
+        "kondwa umwimbirenge Mponoski,",
+        "Ndimwimbirenge zisumu",
+        "lusungu lwake ndukuru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NgwaLusungu, ngwaLusungu",
+        "Lusungu Iwake ndukuru!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakandiwona ndazgewa",
+        "wakanditemwa ndipera,",
+        "Wakandiwezgako 'mwe",
+        "mu lusungu lwake lukuru"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NgwaLusungu, ngwaLusungu",
+        "Lusungu Iwake ndukuru!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Warwani mbanandinandi",
+        "nanga charu chingasuska,",
+        "Iyo wakun'sungirira",
+        "lusungu lwake ndukuru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NgwaLusungu, ngwaLusungu",
+        "Lusungu Iwake ndukuru!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Suzgo nga bingu likuru",
+        "liungane na kugunda,",
+        "Wakwima pafupi nane",
+        "lusungu lwake nduweme."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NgwaLusungu, ngwaLusungu",
+        "Lusungu Iwake ndukuru!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mweneko charu pakwiza",
+        "kwizakawatola wake,",
+        "Ndamkwimba padazi ilo",
+        "lusungu Iwake kwandandal"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "NgwaLusungu, ngwaLusungu",
+        "Lusungu Iwake ndukuru!"
+      ]
+    }
+  ]
+}

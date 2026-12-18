@@ -1,0 +1,53 @@
+{
+  "index": "171",
+  "number": 171,
+  "title": "Imeanzishwa Hukumu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imeanzishwa hukumu mbinguni, tutasimamaje pale,",
+        "Apimapo Mungu Hakimu, kila wazo na tendo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tutasimamaje sote katika siku kuu ile?",
+        "Dhambi zetu zitafutika, ama zitatuangusha?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wametangulia wafu kupimwa, kitambo ndipo wahai,",
+        "Watapokea neno la mwisho, vitabuni mwa Mungu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tutasimamaje sote katika siku kuu ile?",
+        "Dhambi zetu zitafutika, ama zitatuangusha?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tutasimamaje usiku ule, siri zetu kila moja,",
+        "Zafunuliwa toka vitabu, Yesu atusaidie!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tutasimamaje sote katika siku kuu ile?",
+        "Dhambi zetu zitafutika, ama zitatuangusha?"
+      ]
+    }
+  ],
+  "revision": 1
+}

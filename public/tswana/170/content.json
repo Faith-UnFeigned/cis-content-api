@@ -1,0 +1,44 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Mmopi Kgosi Ya Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mmopi, Kgosi Ya Me, Tsa Me Ke Tsa Gago;",
+        "Ke Wena Motswedi wa me Wa masego otlhe;",
+        "Ke Wena motswedi wa me Wa masego otlhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bopiwa Sa Gago, Ke Tshela Go Wena;",
+        "Modimo wa me, molemo Wa gago o bakwe;",
+        "Modimo wa me molemo Wa Gago o bakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Morena Nka Go Fang, Ka Tsotlhe Ke Tsa ’Go?",
+        "Rato lwa Gago lo lopa Pelo e lebogang;",
+        "Rato lwa Gago lo lopa Pelo e lebogang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nnonotsha Mo Moyeng Ka Tshwaro Ya Gago;",
+        "Foko ja me le keletso Le metlha tsa Gago;",
+        "Foko ja me le keletso Le metlha tsa Gago"
+      ]
+    }
+  ],
+  "revision": 1
+}

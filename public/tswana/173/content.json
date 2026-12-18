@@ -1,0 +1,53 @@
+{
+  "index": "173",
+  "number": 173,
+  "title": "A Tumelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Tumelo E Sa Feleng, Le Bontsing Jwa Baba",
+        "E, e sa senyweng (senyweng) ke lehuma le bohustana,",
+        "’Fuma le ’hutsana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E E Sa Ngongoregeleng Thobane Ya Petso",
+        "Mme nakong (nakong) ya botlhoko e Ikanye Modimo-",
+        "Ikanye Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tumelo E E Phatsimang Fa Diteko Di Tla;",
+        "Mme mo kotsing ga go (na) poifo, Ga go pelaelo-",
+        "Ga go pelaelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Theregiso Tsa Lefatshe Ga Di E Tshikinye;",
+        "Ga e nwetswe (nwetswe) ke boleo Le tsietso tsa jone. Le",
+        "tsietso tsa jone."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Morena Mpha Tumelo E, Foo Le Ke Tlelwa Ke’ng,",
+        "Gone fano (fano) ke tla utlwa Boipelo jwa kwa gae-",
+        "Boipelo jwa kwa gae."
+      ]
+    }
+  ],
+  "revision": 1
+}

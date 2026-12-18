@@ -1,0 +1,41 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Leza Mugwasyi Wesu",
+  "title_english": "O God Our Help",
+  "hymnal_references": "CS 725 AH 58 CH 81 SDAH 103",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Leza wesu watugwasya tulakupaila,",
+        "Ndiwe ciyubilo cesu munzi utamani,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cimvule ca cuno cako Civumba basale,",
+        "Janza lyako Leza wesu litukwabilile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wakalenga nyika yonse wabika zilundu,",
+        "Wakaliko, Uciliko, Leza utamani"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Misel&#213;eyi mumes&#213;ako cintu cili buyo,",
+        "Mbuli cindi camasiku litana zwa zuba."
+      ]
+    }
+  ]
+}

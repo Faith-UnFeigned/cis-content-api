@@ -1,0 +1,59 @@
+{
+  "index": "216",
+  "number": 216,
+  "title": "Ndekha Cha",
+  "title_english": "Never Alone",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndekha cha ntha ndiri ndekha Yesu ngwane,",
+        "Wakundisanguluska wali pafupi nthe,",
+        "Ka ulje m'bwezi? Ndiri nayo Yesu;",
+        "Ine nkhusinthasintha kweni lyo chara."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntha ndiri ndekha ntha ndiri ndekha,",
+        "Wakapangana nane ntha tiwandisidenge ndekha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuvuka? Ndivukirechi Yesu ngwane,",
+        "Ndayegama pa lyo ndipo nkhupumula,",
+        "Wakuzgewa ine ndanyekezga nadi,",
+        "Pa woko lake Yesu phe wakundipwerera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntha ndiri ndekha ntha ndiri ndekha,",
+        "Wakapangana nane ntha tiwandisidenge ndekha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kulindizga? Inya, ine nkhulindizga,",
+        "Kasi yikuchedwerachi Fumu kwizaso,",
+        "we ukukondwa? Inya 'mwe nkhukondwa,",
+        "Nkhukondwa na lufura lwane ndiyo Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntha ndiri ndekha ntha ndiri ndekha,",
+        "Wakapangana nane ntha tiwandisidenge ndekha."
+      ]
+    }
+  ]
+}

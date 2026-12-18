@@ -1,0 +1,84 @@
+{
+  "index": "073",
+  "number": 73,
+  "title": "Anjile Mwami",
+  "title_english": "Called To The Feast",
+  "hymnal_references": "CS 43 AH 395 CH 537",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twaitwa kwi pobwe lya Mwami, Tu kale ali bantu bakwe",
+        "Ku la kubabuti ku li &#212;swe A njile Mwami?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Njile Mwami, musa, Anjile Mwami!",
+        "Tu la kuba buti tonse A njile Mwami?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I misyini akali mamvwa, O ba bwami, wa ka tu fwida,",
+        "Nkwaya ku tu tondezya colwe Na njile Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Njile Mwami, musa, Anjile Mwami!",
+        "Tu la kuba buti tonse A njile Mwami?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U la ku komana na bona Ba vumbidwe ngubo zya bwinga,",
+        "Ku la bota, twa koma tonse A njile Mwami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Njile Mwami, musa, Anjile Mwami!",
+        "Tu la kuba buti tonse A njile Mwami?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku a ndanyiwa ku ta mani Ba uninwa bala kulila,",
+        "Cindi ca ku pengesya eco, Na njile Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Njile Mwami, musa, Anjile Mwami!",
+        "Tu la kuba buti tonse A njile Mwami?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mwami, tupe luzyalo lwako, Ku ku nyonena, nitu linda",
+        "Kuti tu ta ku yowi Jesu Na njile Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Njile Mwami, musa, Anjile Mwami!",
+        "Tu la kuba buti tonse A njile Mwami?"
+      ]
+    }
+  ]
+}

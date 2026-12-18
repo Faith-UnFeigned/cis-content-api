@@ -1,0 +1,53 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Tukaba No Kwanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lintu imilimo ikapwa, Elyo tukaba no kwanga;",
+        "Lintu baleta mipasa ku musumba wa Lesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukaba no kwanga kulya, Tukaba nokwanga pefye",
+        "Pantu inshita yapalama kuli bonse kutusha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inyimbo tukemba shawama, Tukatasha ne mitima,",
+        "Kulumbanye Mfumu yesu Mu musumba pe na pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukaba no kwanga kulya, Tukaba nokwanga pefye",
+        "Pantu inshita yapalama kuli bonse kutusha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "lcawama catusekesha, Masano yafula kulya;",
+        "Aya citilwe naYesu Mu musumba wa Lesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukaba no kwanga kulya, Tukaba nokwanga pefye",
+        "Pantu inshita yapalama kuli bonse kutusha"
+      ]
+    }
+  ],
+  "revision": 1
+}

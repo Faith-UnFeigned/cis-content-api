@@ -1,0 +1,46 @@
+{
+  "index": "402",
+  "number": 402,
+  "title": "Mfat'Ikiganza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mu gihe ndi hafi kubur'ibyiringiro;",
+        "Mu gihe ntentebutse;",
+        "Yesu ndakwinginze,",
+        "Wumve gutaka kwanjye;",
+        "Mfat'ikiganza, Maz'ungez'iwacu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami mwiza cyane, Umfate unkomeze.",
+        "Ndarushye, Ndihebye, Nta ntege.",
+        "Mu mwijim'ukaze, Umfate unkomeze;",
+        "Mfat'ikiganza, Maz'ungez'iwacu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu gihe mbundikiwe n'umwijima mwinshi,",
+        "W'ibyago n'amakuba,",
+        "Umpe kwambuk'inyanja y'ibigeragezo.",
+        "Mfat'ikiganza, Maz'ungez'iwacu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami mwiza cyane, Umfate unkomeze.",
+        "Ndarushye, Ndihebye, Nta ntege.",
+        "Mu mwijim'ukaze, Umfate unkomeze;",
+        "Mfat'ikiganza, Maz'ungez'iwacu."
+      ]
+    }
+  ]
+}

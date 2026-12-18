@@ -1,0 +1,69 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Mwe Lesa Wesu Mulubatisho",
+  "title_english": "Baptize Us A New",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwe Lesa wesu mu lubatisho,",
+        "Na maka ya mulu Lesa palama"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twapapata nomba Katula wesu",
+        "Kutemwa no M'pashi mulubatisho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ifintu fyesu e fyafye fyeka,",
+        "Tusambe ufumye ububi bwesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twapapata nomba Katula wesu",
+        "Kutemwa no M'pashi mulubatisho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "We Mupusushi tupalwe nomba,",
+        "Twalomba mapalo, palama ifwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twapapata nomba Katula wesu",
+        "Kutemwa no M'pashi mulubatisho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mumfwe ishiwi, ishiwi lyakwe",
+        "Ube watemwikwa nasekelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twapapata nomba Katula wesu",
+        "Kutemwa no M'pashi mulubatisho."
+      ]
+    }
+  ],
+  "revision": 1
+}

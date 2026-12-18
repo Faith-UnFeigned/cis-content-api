@@ -1,0 +1,64 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Bly By My Heer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bly by my, Heer,",
+        "Terwyl die donker nag",
+        "Al digter word,",
+        "En hou oor my die wag;",
+        "As niemand anders",
+        "Meer by my wil bly,",
+        "Wees my, o troue helper,",
+        "Dan naby."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ten einde spoed",
+        "My korte lewensdag,",
+        "Sy glans en vreug",
+        "Verskemer reeds tot nag;",
+        "Verand'ring en bederf",
+        "Is rondom my,",
+        "O Heer, wat nooit verander,",
+        "Bly by my."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U bystand het ek",
+        "Nodig, elke uur,",
+        "En U beskerming",
+        "In beproewingsvuur,",
+        "Want U alleen kan",
+        "My versterk en lei;",
+        "In storm en kalmte,",
+        "Heer, o bly by my!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Met U vrees ek",
+        "Geen vyand in die stryd;",
+        "Pyn baar geen angs",
+        "En smart geen bitterheid;",
+        "Dood en die graf",
+        "Hou vrees nog skrik vir my;",
+        "Ek seëvier as U",
+        "Net by my bly!"
+      ]
+    }
+  ],
+  "revision": 1
+}

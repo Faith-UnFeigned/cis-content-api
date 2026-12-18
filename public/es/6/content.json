@@ -1,0 +1,27 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "¡Hosanna!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "¡Hosanna! ¡Hosanna! ¡Hosanna!",
+        "En cielo y tierra, es del Señor",
+        "la gloria y potestad,",
+        "y nos circunda con su amor",
+        "por la eternidad.",
+        "Alzad, pues, himnos de loor,",
+        "que es grato a nuestro Dios;",
+        "a él rindamos todo honor",
+        "ahora y siempre, amén.",
+        "¡A Dios rindamos todo honor,",
+        "todo honor, todo honor!",
+        "¡A Dios rindamos todo honor,",
+        "ahora y siempre! Amén."
+      ]
+    }
+  ],
+  "revision": 1
+}

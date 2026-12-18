@@ -1,0 +1,25 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Muta Jesu A Biza Baketwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muta Jesu A biza baketwa kai ni kai,",
+        "Ni ku ba isa kwa Hae, ku tab a bunde cwan'!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta yo bonana mwa kanya ya Hae,",
+        "(Ten' lu ta yo bonana Ten' mwa kanya ya Hae,",
+        "Ku ta ba bunde ku bonana mwa kanya.",
+        "(Ten' mwa kanya ya Hae, ku bonana mwa kanya)."
+      ]
+    }
+  ],
+  "revision": 1
+}

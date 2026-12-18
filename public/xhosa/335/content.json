@@ -1,0 +1,40 @@
+{
+  "index": "335",
+  "number": 335,
+  "title": "Bawo Ngobubele BaKho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bawo, ngobubele baKho, Bona umphefumlo wam;",
+        "Ndiyalila phambi kwaKho, Susa zonk’ izono zam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndikho ebusweni baKho, ’Zungalahli izwi lam;",
+        "Ndiphe uxolelo lwaKho, Susa zonk’ izono zam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkosi yam, andikaneli, Yiva ukubiza kwam;",
+        "Wen’ ungendibandezeli; Susa zonk’ izono zam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkosi, Bawo, ndingcolile, Hlanza intliziyo yam;",
+        "Ngezizono ndidanile, Susa zonk’ izono zam."
+      ]
+    }
+  ],
+  "revision": 1
+}

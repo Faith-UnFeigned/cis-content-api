@@ -1,0 +1,62 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Boikhopotso Ba Galelia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Maeba a llang, a huhutsang.",
+        "A thabisang mantsiboea,",
+        "A lupa ho hong hole,",
+        "Ho mpusetsang Gallilea"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chrous",
+        "Galilea, Galilea, Mo Jesu a ratileng,",
+        "Galilea Galilea, tlo, u mpinele hape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lipaleseng, le botaleng,",
+        "Moo linonyana li binang,",
+        "Li iphafang ka lithoko,",
+        "Lithoko li bolela tsa Galilea"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chrous",
+        "Galilea, Galilea, Mo Jesu a ratileng,",
+        "Galilea Galilea, tlo, u mpinele hape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ke bala pale tsa Hae,",
+        "Ea tsamaileng Oatleng leo;",
+        "Oho ke lakatsa hangata hakakang.",
+        "Ho latela Galilea."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chrous",
+        "Galilea, Galilea, Mo Jesu a ratileng,",
+        "Galilea Galilea, tlo, u mpinele hape"
+      ]
+    }
+  ],
+  "revision": 1
+}

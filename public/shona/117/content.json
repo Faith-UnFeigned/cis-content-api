@@ -1,0 +1,68 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "Ndirikuuya Tenzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndanzwa izwi renyu, Randidana Tenzi;",
+        "Ndigeze neropa renyu, RepaKalvari,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndouya Tenzi! Uya kunemwi;",
+        "Ndigezei neropa, RepaKalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Handina masimba, Munondisimbisa;",
+        "Mondigezisa ndichene, Ndichene sechero,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndouya Tenzi! Uya kunemwi;",
+        "Ndigezei neropa, RepaKalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu ondidaidza, kune runyararo,",
+        "Kurudo nerusimbiro, rwepasi nedenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndouya Tenzi! Uya kunemwi;",
+        "Ndigezei neropa, RepaKalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Rukudzo muropa, Kudzai tsitsi dzake,",
+        "Kudzai Chipo cha Tenzi, Arisimba Redu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndouya Tenzi! Uya kunemwi;",
+        "Ndigezei neropa, RepaKalvari."
+      ]
+    }
+  ],
+  "revision": 1
+}

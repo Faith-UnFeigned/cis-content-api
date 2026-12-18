@@ -1,0 +1,64 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Yingisani Mali",
+  "title_english": "Hear The Pennies Dropping",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yingisani Mali, Ya Minyikelo;",
+        "Hi Ya Nyika Hosi, Yi Ya Ka Yona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngece, Ngece, Ngece, Ngece, Xibyeni Xakwe; I Ya Hosi Yesu, Yi Ya Ka Yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngece, Ngece, Ngece, I Minyikelo;",
+        "I Nyiko Ya Yesu, Yi Pfa Ka Vana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngece, Ngece, Ngece, Ngece, Xibyeni Xakwe; I Ya Hosi Yesu, Yi Ya Ka Yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hambi Hi Ri Vana, Hi Ha Swintsongo;",
+        "Loko Hi Kurile, Hi Ta Ha Ngopfu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngece, Ngece, Ngece, Ngece, Xibyeni Xakwe; I Ya Hosi Yesu, Yi Ya Ka Yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Loko Hi Hava, Hi Ha Rirhandzu;",
+        "Swi Ta N’wi Tsakisa; Hosi Ya Hina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngece, Ngece, Ngece, Ngece, Xibyeni Xakwe; I Ya Hosi Yesu, Yi Ya Ka Yena."
+      ]
+    }
+  ]
+}

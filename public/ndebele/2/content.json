@@ -1,0 +1,68 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Emnyango Impela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inkos’ ifikil’ emnyango, Eyathwal’ isiphambano;",
+        "Manjeabalungileyo, Ba zobutwayiYo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Emnyango... Emnyango...  Inkosiifikil’ emnyango;",
+        "Iyeza… yon’ iyeza… I sifikileemnyango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iz’bonisoyonk’ im’nyaka, Zithi: sewukhonalapha;",
+        "Si zobonamasinyane, Ohleziphakade"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Emnyango... Emnyango...  Inkosiifikil’ emnyango;",
+        "Iyeza… yon’ iyeza… I sifikileemnyango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Qaphelaniemhlabeni, Inhluphekoazipheli;",
+        "Ku zofikauMsindisi, AfeuMkhohlisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Emnyango... Emnyango...  Inkosiifikil’ emnyango;",
+        "Iyeza… yon’ iyeza… I sifikileemnyango."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Khonaezwenielisha, Si zohlalasingabasha;",
+        "Abafayobangabhubhi, Kubenaphakade."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Emnyango... Emnyango...  Inkosiifikil’ emnyango;",
+        "Iyeza… yon’ iyeza… I sifikileemnyango."
+      ]
+    }
+  ],
+  "revision": 1
+}

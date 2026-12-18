@@ -1,0 +1,38 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Después, Señor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Después, Señor, de haber tenido aquí",
+        "de tu Palabra la bendita luz,",
+        "a nuestro hogar condúcenos y allí",
+        "de todos cuida, buen Pastor, Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En nuestras almas grabe con poder",
+        "tu fiel Palabra cada exhortación;",
+        "y que tu ley, pudiendo comprender,",
+        "contigo estemos en mayor unión."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Al terminar, Señor, mi vida aquí,",
+        "mis ojos pueda sin temor cerrar,",
+        "y en mi glorioso despertar que en ti",
+        "de paz eterna pueda disfrutar."
+      ]
+    }
+  ],
+  "revision": 1
+}

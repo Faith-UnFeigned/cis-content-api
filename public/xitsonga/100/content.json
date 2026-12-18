@@ -1,0 +1,37 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Hi Na Munghana I Yesu",
+  "title_english": "What A Friend We Have In Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Na Munghana I Yesu, Ku Rhwala Swivi Swerhu,",
+        "Hi Nga Swi Yisa Hinkwaswo, Hi Xona Xikhongelo;",
+        "Ha Lahlekela Hi Ntsako, Hi Tidlaya Hi Mpingu,",
+        "Hi Tshika Ku Wu Rhulela, Ka Yena Hosi Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xana Nala Wa Hi Ringa, Hi Miringo Ya Yena,",
+        "A Nga Hi Heti Matimba, Hi Nga Khongela Hosi;",
+        "U Kwihi Xana Munghana, Wo Fana Na Xikwembu; Yesu Wa Hi Tivisisa, A Hi Byeleni Yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Na Ndzwalo Lowo Tika Wa Swidyoho Swa Hina,",
+        "Muponisi I Khokholo, Khongela Yena Hosi;",
+        "A Wa Ha Ri Na Vanghana? Tivisa Yona Hosi,",
+        "Yona Yi Ta Ku Angarha, U Ta Kuma Ku Wisa."
+      ]
+    }
+  ]
+}

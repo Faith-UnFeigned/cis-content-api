@@ -1,0 +1,38 @@
+{
+  "index": "530",
+  "number": 530,
+  "title": "O Sábado Chegou",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lento e calmo foge o dia, já a tarde se apagou;",
+        "Oh, que paz e que alegria, pois o sábado chegou!",
+        "És bem-vindo, és bem-vindo, santo dia do Senhor!",
+        "És bem-vindo, és bem-vindo, santo dia do Senhor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Esta hora de bonança lembra o Deus que nos criou,",
+        "Pois o dia de lembrança, nosso Pai santificou.",
+        "És bem-vindo, és bem-vindo, memorial da criação!",
+        "És bem-vindo, és bem-vindo, memorial da criação!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Esta hora de harmonia lembra o Deus que nos salvou,",
+        "Cristo lá na tumba fria, neste dia descansou.",
+        "És bem-vindo, és bem-vindo, memorial da redenção!",
+        "És bem-vindo, és bem-vindo, memorial da redenção!"
+      ]
+    }
+  ],
+  "revision": 1
+}

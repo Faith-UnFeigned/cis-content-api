@@ -1,0 +1,40 @@
+{
+  "index": "189",
+  "number": 189,
+  "title": "A Hi Na Kaya Misaven",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Hi Na Kaya Misaven, Hi Vahundzi La Misaven,",
+        "Moya Wa Hina Wa Tsaka, Hi Lava Kaya Ra Ntsako, Hi Lava Kaya Ra Ntsako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A Hi Na Kaya Misaveni, Hi Lava Kaya Lerintshwa, Kona Kaya Ka Xikwembu,",
+        "Xivandleni Xo Kwetsime, Hi Laha Ku Nga Heriki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku Tsakeni Ne Ku Rhulen, Va Wisa Vatsendzeleki,",
+        "Na Sweswi Ndza Swi Navela, Ku Ya Kona Ndzi Ya Wisa, Ku Ya Kona Ndzi Ya Wisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kambe Rhula Moya Wanga, Xikwembu Xona Xa Tiva,",
+        "Leswi Faneleke Mina, Loko Nkarhi Wu Fikile,",
+        "Xi Ta Ndzi Nyika Ku Wisa."
+      ]
+    }
+  ]
+}

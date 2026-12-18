@@ -1,0 +1,47 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Abatuye Mw'Isi Mwese",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Abatuye mw'isi mwese,",
+        "Muririmbir'Uhoraho,",
+        "Mumukorere mwishima,",
+        "Mwogez'icyubahiro cye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mumenye kw'ari we Mana,",
+        "Kukw'ariwe waturemye,",
+        "Twese tur'umukumbi we,",
+        "Turagiwe n'Uhoraho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muze mwese mu rugo rwe,",
+        "Muze mwese mumushima,",
+        "Muhanik'amajwi yanyu,",
+        "Kukw aribyo bikwiriye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwabaza muti: ni kuki?",
+        "Nuk'Uhoraho ari mwiza,",
+        "N'impuhwe ze zikaramba,",
+        "Nta n'ubwo zizashiraho."
+      ]
+    }
+  ]
+}

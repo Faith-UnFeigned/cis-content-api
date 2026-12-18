@@ -1,0 +1,66 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Kuleni Palibwe",
+  "title_english": "Building On The Rock",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fwe tu-le kula. Pe bwe lyesu,",
+        "Libwe lya bumi ni Ye-su;",
+        "Emo tukoba fya bu-kali,",
+        "Ilyo kukabo bubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuleni ... Palibwe .. ,",
+        "Kuleni ... palibwe,",
+        "Tukule pa mwalala wakosa,",
+        "Palibwe ni-Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bamo bakula pamisenga.",
+        "Pakutemwishe fya ca-lo;",
+        "Na pa mabimbi ya macusho,",
+        "Pakutemwishe calo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuleni ... Palibwe .. ,",
+        "Kuleni ... palibwe,",
+        "Tukule pa mwalala wakosa,",
+        "Palibwe ni-Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O! we kula palya pe na pe,",
+        "Ilya kosesha lya ci-ne;",
+        "Lyena likeka-lilila pe,",
+        "E bupususho bwesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuleni ... Palibwe .. ,",
+        "Kuleni ... palibwe,",
+        "Tukule pa mwalala wakosa,",
+        "Palibwe ni-Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "462",
+  "number": 462,
+  "title": "Ô toi qui donnes...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ô toi qui donnes la vie,",
+        "À tes pieds je veux m'asseoir,",
+        "Comme s'asseyait Marie",
+        "À l'heure douce du soir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mon être entier te réclame;",
+        "Tout n'est que faiblesse en moi,",
+        "Viens te pencher sur mon âme,",
+        "Elle a tant besoin de toi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maître, à tes pieds je m'incline,",
+        "Je t'appartiens sans retour,",
+        "Verse en moi ta paix divine,",
+        "Répands en moi ton amour."
+      ]
+    }
+  ],
+  "revision": 1
+}

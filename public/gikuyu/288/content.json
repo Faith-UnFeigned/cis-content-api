@@ -1,0 +1,59 @@
+{
+  "index": "288",
+  "number": 288,
+  "title": "Tubeca Tuutu Muhiuhe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tũbeeca tũũtũ mũũhiũhe, Mũkinyie ũhoro mwega,",
+        "Mwĩre twaana twa kũraaya, Jesũ nĩatwendeete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tũbeeca tũũtũ mũhiũhe,",
+        "Mwĩre twana twa kũraaya,",
+        "Atĩ “Jesũ nowe wa ma”",
+        "Nĩatwendeete tuothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tũbeeca tũũtũ mũhiũhe, Muonanie ũrĩa tũiguĩte,",
+        "Mũteithie twaana kũmenya, ũrĩa tũrutagwo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tũbeeca tũũtũ mũhiũhe,",
+        "Mwĩre twana twa kũraaya,",
+        "Atĩ “Jesũ nowe wa ma”",
+        "Nĩatwendeete tuothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tũbeeca tũũtũ mũhiuhe, Na nĩmũkuongerereka,",
+        "Ambĩrĩriai rũgeendo, Mwatũmwo na wendo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tũbeeca tũũtũ mũhiũhe,",
+        "Mwĩre twana twa kũraaya,",
+        "Atĩ “Jesũ nowe wa ma”",
+        "Nĩatwendeete tuothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

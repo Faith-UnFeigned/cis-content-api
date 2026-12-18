@@ -1,0 +1,48 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Ha Ni Bona Sifapano Se Si Makaza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha ni bona sifapano;",
+        "Fo ku ne ku shwezi Jesu;",
+        "Maluwo a ka ki mbango;",
+        "Ni buipi bwa ka cwalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bona, manyando ni 'lato;",
+        "Lizwa kwa toho mautu;",
+        "Lilato le li makaza!",
+        "Nji mushukwe wa miutwa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ki foo he, na ya nyenyisa,",
+        "Ni fumani ku swalelwa;",
+        "Mi ni si ikuhumusi,",
+        "Haisi ka sifapano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni ha ni busa lifasi;",
+        "Yeo ki mpo ye nyinyani,",
+        "Lilato le li makaza,",
+        "Li tokwa bupilo bwa ka."
+      ]
+    }
+  ],
+  "revision": 1
+}

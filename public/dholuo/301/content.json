@@ -1,0 +1,84 @@
+{
+  "index": "301",
+  "number": 301,
+  "title": "Yesu `hera, Ang`eyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu `hera, ang`eyo",
+        "to Biblos owachona;",
+        "An nyathine, En mang`won,",
+        "Kendo En ogwedho an."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee, Yesu `hera",
+        "Ee, Yesu `hera,",
+        "Ee Yesu `hera,",
+        "Biblos Owachona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu `hera, ma notho",
+        "mond` adonji e polo;",
+        "Enowena kethona,",
+        "kendo miya chuny maler."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee, Yesu `hera",
+        "Ee, Yesu `hera,",
+        "Ee Yesu `hera,",
+        "Biblos Owachona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu `hera, ong`eyo",
+        "kakuyo kata katuo;",
+        "En Jakonya pile ka,",
+        "orita ndalo duto."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee, Yesu `hera",
+        "Ee, Yesu `hera,",
+        "Ee Yesu `hera,",
+        "Biblos Owachona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu `hera, En koda",
+        "ndalo duto e piny ka;",
+        "Ka ahere nyak` obi,",
+        "chieng` notera dalane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee, Yesu `hera",
+        "Ee, Yesu `hera,",
+        "Ee Yesu `hera,",
+        "Biblos Owachona"
+      ]
+    }
+  ],
+  "revision": 2
+}

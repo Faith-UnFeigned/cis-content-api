@@ -1,0 +1,84 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Ruoth Maler, Adwari Pile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ruoth maler, adwari pile!",
+        "An ayom, an ng`a marach;",
+        "Mak lueta kitaya pile,",
+        "Tekona nayud kuomi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa duto, saa duto,",
+        "Ruoth maler adwari pile;",
+        "Saa duto, saa duto,",
+        "Ruodha, rita saa duto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chuny mamuol mondo imiya;",
+        "Richo osekethoa;",
+        "Puonja mondo ang`e yomna,",
+        "An akwayi tekoni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa duto, saa duto,",
+        "Ruoth maler adwari pile;",
+        "Saa duto, saa duto,",
+        "Ruodha, rita saa duto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ok naluor kitaya pile;",
+        "To kenda nagora piny;",
+        "Wuothi koda, yaye Jakonya,",
+        "In lerna, In ngimana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa duto, saa duto,",
+        "Ruoth maler adwari pile;",
+        "Saa duto, saa duto,",
+        "Ruodha, rita saa duto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kata gi manade biro,",
+        "Kata mor, kata kuyo;",
+        "Chunya pod otwere kuomi,",
+        "In Jakonya saa duto."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saa duto, saa duto,",
+        "Ruoth maler adwari pile;",
+        "Saa duto, saa duto,",
+        "Ruodha, rita saa duto."
+      ]
+    }
+  ],
+  "revision": 2
+}

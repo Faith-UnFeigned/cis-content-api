@@ -1,0 +1,68 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Tabibu Mkuu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tabibu mkuu huyu, Yesu mwenye huruma,",
+        "Atuletaye faraja, Yesu Mwokozi wetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imbeni malaika, sifa za Bwana wetu,",
+        "Jina la pekee kwetu, ni la Yesu Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwana Kondoo msifuni, msifuni Mwokozi;",
+        "Hatia zote na dhambi, huziondoa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imbeni malaika, sifa za Bwana wetu,",
+        "Jina la pekee kwetu, ni la Yesu Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hakuna jina jingine, linalofaa sifa,",
+        "Au kutufurahisha, isipokuwa lake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imbeni malaika, sifa za Bwana wetu,",
+        "Jina la pekee kwetu, ni la Yesu Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Naye atakapokuja, na utukufu wake,",
+        "Tutafurahi milele, kukaa kwake Bwana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imbeni malaika, sifa za Bwana wetu,",
+        "Jina la pekee kwetu, ni la Yesu Bwana."
+      ]
+    }
+  ],
+  "revision": 1
+}

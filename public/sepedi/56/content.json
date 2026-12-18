@@ -1,0 +1,84 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Ke Lelerile Morena",
+  "title_english": "I've Wandered Far Away",
+  "hymnal_references": "CH 560",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke lelerile Morena, Bjale ke etla",
+        "Ke sepetše tsel'a sebe, Jeso ke etla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke etla, ke eta; Ke tšwa tahlegong",
+        "Moulele atla tša go, Jeso nkamogele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke sentše nywaga e botse, Bjale ke etla",
+        "Ke tla ke Ila ka manyami, Jeso ke etla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke etla, ke eta; Ke tšwa tahlegong",
+        "Moulele atla tša go, Jeso nkamogele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke lapišitšwe ke sebe, Bjale ke etla",
+        "Ke tshepile 'rato la 'Go, Jeso ke etla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke etla, ke eta; Ke tšwa tahlegong",
+        "Moulele atla tša go, Jeso nkamogele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kgopelo le tshepo yaka, Ke go tla gae",
+        "Go ba Morena a nkhwetše, Jeso ke etla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke etla, ke eta; Ke tšwa tahlegong",
+        "Moulele atla tša go, Jeso nkamogele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ke hloka madi a Gagwe, Bjale ke etla",
+        "Ntlapiše ke be mosweu, Jeso ke etla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke etla, ke eta; Ke tšwa tahlegong",
+        "Moulele atla tša go, Jeso nkamogele"
+      ]
+    }
+  ]
+}

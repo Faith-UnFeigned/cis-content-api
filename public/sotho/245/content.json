@@ -1,0 +1,83 @@
+{
+  "index": "245",
+  "number": 245,
+  "title": "Ha Ho Lebitso Le Leng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha ho teng lebitso le leng le ts’oanang e la Jesu,",
+        "Ke thabo ea mangeloi le mokreste lefats’eng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bitso. . . le letle. . . haho teng le ekang lona,",
+        "Bitso. . . le letle . . . haho teng le ekang lona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ho teng le kang la Jesu ha pelo e soabile,",
+        "Ha ho teng le kang la Jesu ha pelo e thabile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bitso. . . le letle. . . haho teng le ekang lona,",
+        "Bitso. . . le letle . . . haho teng le ekang lona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke na le ts’epo ho ’Mona, mohlang a hlaha khanyeng,",
+        "Ke Mo shebe ka ts’epo A nkhotsofatse le moeeng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bitso. . . le letle. . . haho teng le ekang lona,",
+        "Bitso. . . le letle . . . haho teng le ekang lona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O batla hore ke etse, kamehla ts’imong ea Hae,",
+        "Ho hotle joale ha Jesu A ntlhohonolofatsa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bitso. . . le letle. . . haho teng le ekang lona,",
+        "Bitso. . . le letle . . . haho teng le ekang lona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ha A rata hore lefu le ame ’mele oo shoang;",
+        "Ho hotle joale ha Jesu, E le Eena ts’epo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bitso. . . le letle. . . haho teng le ekang lona,",
+        "Bitso. . . le letle . . . haho teng le ekang lona."
+      ]
+    }
+  ],
+  "revision": 1
+}

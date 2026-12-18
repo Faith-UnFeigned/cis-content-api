@@ -1,0 +1,53 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Ciira Niwambiriirio Iguru",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ciira nĩwambĩrĩirio Iguru; tukaaruugama atĩa he Ngai?",
+        "Ngai nĩagatutuira ciira, kuringana na ciĩko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukaaruugama atĩa ithuothe, muthenya ucio munene,",
+        "Meehia maitu nĩmakeherio, kana nĩmagaatuguithia?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ciira wambĩrĩirio na andu arĩa akuu, Gucookerwo arĩa me muoyo,",
+        "No matuĩro makoonekana, Mabuku-inĩ ya Ngai."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukaaruugama atĩa ithuothe, muthenya ucio munene,",
+        "Meehia maitu nĩmakeherio, kana nĩmagaatuguithia?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tukaruugama atĩa muthenya ucio, Hitho ciitu, mundu o mundu,",
+        "Ikĩonekana mbuku-inĩ? Jesu tuciirĩrĩre."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukaaruugama atĩa ithuothe, muthenya ucio munene,",
+        "Meehia maitu nĩmakeherio, kana nĩmagaatuguithia?"
+      ]
+    }
+  ],
+  "revision": 1
+}

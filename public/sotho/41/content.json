@@ -1,0 +1,80 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "Molimo O Be Le Lona Bohle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Molim’o be le lona bohle;",
+        "O ts’ehetse le eletsoe,",
+        "Mohlapeng O le boloke;",
+        "Re be le hona ho kopana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla kopanang...re kopaneng,",
+        "Re kopaneng maotong a Jesu;",
+        "Re tla kopanang...re kopaneng,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Molim’o be le lona bohle;",
+        "Tlas’a mapheo le patoe",
+        "Le fepjoe manna kamehla,",
+        "Re be le hona ho kopana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla kopanang...re kopaneng,",
+        "Re kopaneng maotong a Jesu;",
+        "Re tla kopanang...re kopaneng,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Molim’o be le lona bohle;",
+        "Tsietsing O le phemele,",
+        "O le bee liatleng tsa Hae,",
+        "Re be le hona ho kopana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla kopanang...re kopaneng,",
+        "Re kopaneng maotong a Jesu;",
+        "Re tla kopanang...re kopaneng,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Molim’o be le lona bohle;",
+        "Leratong le phahamisoe,",
+        "’Me o le qobele lefu;",
+        "Re be le hona ho kopana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla kopanang...re kopaneng,",
+        "Re kopaneng maotong a Jesu;",
+        "Re tla kopanang...re kopaneng,"
+      ]
+    }
+  ],
+  "revision": 1
+}

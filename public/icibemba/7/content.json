@@ -1,0 +1,54 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Aleisa Aleisa",
+  "title_english": "When He Cometh",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aleisa, aleisa Kusenda a-bakwe,",
+        "Abo bonse ababuta Abatemwikwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nge ntanda kubeka Mu- ci tebo cakwe,",
+        "Bakabeka ku mulu Abantu bakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akasenda, akasenda Kung’anda yakwe,",
+        "Abo bonse bamumfwila Abatemwikwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nge ntanda kubeka Mu- ci tebo cakwe,",
+        "Bakabeka ku mulu Abantu bakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bana bonse, bana bonse Bamutemwa Yesu,",
+        "E'fisamo ifyawama Abatemwikwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nge ntanda kubeka Mu- ci tebo cakwe,",
+        "Bakabeka ku mulu Abantu bakwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

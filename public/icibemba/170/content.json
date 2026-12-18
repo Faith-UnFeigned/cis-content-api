@@ -1,0 +1,45 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Mfumu Na Kabumba",
+  "title_english": "My Maker And My King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfumu nakabumba, E-ko mfumya fyonse;",
+        "Ukupa kobe cishima ko mfumya mapalo;",
+        "Ukupa kobe cishima ko mfu-mya mapalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi cibumbwa cobe, E-konsango mweo;",
+        "Mfumu nendafilwa kutasha mapalo yobe:",
+        "Mfumu nendafilwa kutasha ma-palo yobe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cinshi ninga kupa, Mfu-mu fyonse fyobe;",
+        "Ukutemwa kobe kuli ifwe kutashiwe;",
+        "Ukutemwa kobe kuli ifwe kutashiwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Icukuku cobe ci-nkosho mutima;",
+        "Leke shiwi no bufwayo fibe fyobe pefye.",
+        "Leke shiwi no bufwayo fibe fyobe pefye."
+      ]
+    }
+  ],
+  "revision": 1
+}

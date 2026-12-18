@@ -1,0 +1,38 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Etelela Mulena Wa Kamita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Etelela Mulena se 'li ku funduka,",
+        "Ha nze lu koma cwalo, lu ka'na mwa keleke,",
+        "Ha lu sa itukisa, lu tuswa ki muhau,",
+        "Mulen'a luna lu taba mukosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Etelela Mulena sibi si feliswe,",
+        "Ku kene, ku shobote munati wa, 'AMEN',",
+        "Ha ki ka liswaniso kapa ka milupa,",
+        "Ki ka likezo ze nde, muso ha u ka ta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Etelela Mulena, lu ku latelele,",
+        "Mulena hauba ten' lu fumana tabo,",
+        "Mi sifapano sa Hao, sa lu kanyiseza,",
+        "Mushukwe u litezi, etelela Ndate."
+      ]
+    }
+  ],
+  "revision": 1
+}

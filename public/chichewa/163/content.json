@@ -1,0 +1,49 @@
+{
+  "index": "163",
+  "number": 163,
+  "title": "’Mvani Yesu Aitana",
+  "title_english": "Here Am I, Send Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "’Mvani Yesu aitana, Ndani angagwiretu?",
+        "Mindayo yayera kale, Ndani akakunkhemo?",
+        "Momvekadi aitana, Mphotho ’dzalandira ’we.",
+        "Ndani angayankhe msanga, Ndine Mbuye, tumeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkana sungapite mtali Ku maiko enawo,",
+        "Ungapeze anthu ena Apafupi ndi iwe.",
+        "Ngati sungalalikire Monga ngati Paulo,",
+        "Unganene za chikondi Cha Ambuye wakoyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngati sungakhale mlonda Wochenjeza anthuwo;",
+        "Kuwauza anthu njira Yonka nayo mmwambamo;",
+        "Pakupempherera ena, Ungagwire ntchitoyo.",
+        "Ungachite ngati Huri Pothangata Moseyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mmene anthu alikufa, Mbuye aitanabe;",
+        "Wina asamamve nuti, Singachite kanthui.",
+        "Gwira ntchito wakupatsa, Nuigwire msangatu;",
+        "Ndi kuyankha poitana, Ndine Mbuye, tumeni."
+      ]
+    }
+  ],
+  "revision": 1
+}

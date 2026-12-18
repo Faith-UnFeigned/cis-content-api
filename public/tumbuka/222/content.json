@@ -1,0 +1,58 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Mu Mawoko Gha Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mu mawoko gha Yesu nkhuyegamiramo,",
+        "Wakundidikiska 'ne na chitemwa chake,",
+        "Pulikizga wangelo kumwimbira sumu,",
+        "M'malo gha uchindami ku nyanja yituwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mumawoko gha Yesu nkhuyegamiramo",
+        "Wakundidikiska 'ne na chitemwa chake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mumawoko gha Yesu mulije kwenjerwa,",
+        "Mulijeso viyezgo na kwananga wuwo,",
+        "KUljeso chitima, nkhayiko na wofi,",
+        "Muljeso masuzgo mulije masozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mumawoko gha Yesu nkhuyegamiramo",
+        "Wakundidikiska 'ne na chitemwa chake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhubisam mwa Yesu wakandifwira 'ne,",
+        "Nakhala pa jalawe ndimugomezgeng",
+        "Vailindenge mkufwasa mpaka kungweruke,",
+        "paka ndiwone mlenji ukwiza kusirya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mumawoko gha Yesu nkhuyegamiramo",
+        "Wakundidikiska 'ne na chitemwa chake."
+      ]
+    }
+  ]
+}

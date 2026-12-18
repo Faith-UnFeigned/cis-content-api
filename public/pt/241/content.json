@@ -1,0 +1,84 @@
+{
+  "index": "241",
+  "number": 241,
+  "title": "Cantarei de Jesus Cristo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cantarei de Jesus Cristo,",
+        "Que na cruz por mim morreu;",
+        "O desprezo suportando,",
+        "Salvação me concedeu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantarei que Jesus Cristo",
+        "Com amor me resgatou!",
+        "Ele sobre a cruz foi morto;",
+        "Meus pecados perdoou."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cantarei de Jesus Cristo,",
+        "Sua graça exaltarei;",
+        "Encontrou-me muito aflito,",
+        "E descanso nEle achei."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantarei que Jesus Cristo",
+        "Com amor me resgatou!",
+        "Ele sobre a cruz foi morto;",
+        "Meus pecados perdoou."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cantarei de Jesus Cristo,",
+        "E de como me encontrou,",
+        "E do mundo e do pecado",
+        "Com amor, me libertou."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantarei que Jesus Cristo",
+        "Com amor me resgatou!",
+        "Ele sobre a cruz foi morto;",
+        "Meus pecados perdoou."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Cantarei no Céu, a Cristo,",
+        "Bendirei Seu grande amor;",
+        "Com fervor, eternamente,",
+        "Ao meu Rei darei louvor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cantarei que Jesus Cristo",
+        "Com amor me resgatou!",
+        "Ele sobre a cruz foi morto;",
+        "Meus pecados perdoou."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,52 @@
+{
+  "index": "189",
+  "number": 189,
+  "title": "Ha Re Na Bolulo Mona",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha re na bolulo mona,",
+        "Re bafeti moo lefats’eng;",
+        "Moea rona O ea thaba,",
+        "Re nahana motse oo tlang.",
+        "Re nahana motse oo tlang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha re na bolulo mona,",
+        "Re batla motse o ts’iretseng;",
+        "Sione ee ho Morena",
+        "E benya ka ho sa feleng.",
+        "E benya ka ho sa feleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tulo e ntle e khutsitseng,",
+        "Ho phomotsa batsamai;",
+        "E se eka nka fofa",
+        "Ke fihle ’na ke phomole.",
+        "Ke fihle ’na ke phomole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Khutsa moea oa ka khutsa,",
+        "Nako e ntle ke ea Molimo;",
+        "Ha ke etsa thato ea Hae,",
+        "O ntokisetsa phomolo.",
+        "O ntokisetsa phomolo."
+      ]
+    }
+  ],
+  "revision": 1
+}

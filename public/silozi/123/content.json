@@ -1,0 +1,48 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Ku Sa Siyezi Lilimo Nyana Feela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ki lilimonyana, nakonyana feela;",
+        "Mi lu ta kopana mo ni ba ba lobezi;",
+        "Ni kondise moyo, ni itukiseze,",
+        "U ni tapise mwa mali, zwisa libi za ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni ha ku kapaela fa nuka ya macwe,",
+        "Lu ka ba ko ku kuzize, ku sina mandinda;",
+        "Ni kondise moyo, ni itukiseze,",
+        "U ni tapise mwa mali, zwisa libi za ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuna ni manyando, ni ku ba ni ndiulu;",
+        "Mi sebezi ni ku lila li ta felisiwa;",
+        "Ni kondise moyo, ni itukiseze,",
+        "U ni tapise mwa mali, zwisa libi za ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ki mizuzu feela mi wa taha hape;",
+        "Ya shwezi ku lu pulusa, lu buse ni yena;",
+        "Ni kondise moyo, ni itukiseze,",
+        "U ni tapise mwa mali, zwisa libi za ka."
+      ]
+    }
+  ],
+  "revision": 1
+}

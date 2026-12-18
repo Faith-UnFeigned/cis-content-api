@@ -1,0 +1,43 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Nyemerera Ngendane Nawe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyemerera ngendane nawe,",
+        "Mana, Nk'ukw'Enoki yagenje.",
+        "Nyoboresh'ukuboko kwawe,",
+        "Unyerekez'ah'ushaka hose.",
+        "Nubw'inzir'itagaragara,",
+        "Nkomeze njyane nawe, Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ntabwo nahangara kugenda,",
+        "Ntari kumwe nawe, Mukiza;",
+        "Nagoswe n'abanz'igihumbi;",
+        "Dor'imitegw'intaye hagati.",
+        "Burije rwose, ntihabona,",
+        "Nkomeze njyane nawe, Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ninguma mu maboko yawe,",
+        "Sinzaba ncyitaye ku by'isi;",
+        "Nta kindi nziratana rwose,",
+        "Keretse wa musaraba wawe,",
+        "Ngez'ubwo nzager'i Siyoni,",
+        "Nkomeze njyane nawe, Mwami."
+      ]
+    }
+  ]
+}

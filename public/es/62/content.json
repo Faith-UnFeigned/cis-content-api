@@ -1,0 +1,35 @@
+{
+  "index": "062",
+  "number": 62,
+  "title": "Santo, santo, santo, santo es el Señor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Santo, santo, santo,",
+        "santo es el Señor.",
+        "Santo, santo, santo,",
+        "santo es nuestro Dios.",
+        "Todopoderoso",
+        "siempre reinará",
+        "Su dominio eterno",
+        "nunca pasará."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Santo, santo, santo,",
+        "santo es el Señor.",
+        "Santo, santo, santo,",
+        "santo es nuestro Dios.",
+        "Digno de gloria,",
+        "honra y poder.",
+        "Su grandiosa obra brilla por doquier."
+      ]
+    }
+  ],
+  "revision": 1
+}

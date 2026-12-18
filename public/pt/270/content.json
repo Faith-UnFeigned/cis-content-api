@@ -1,0 +1,38 @@
+{
+  "index": "270",
+  "number": 270,
+  "title": "A Fé em Deus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A fé em Deus contém poder",
+        "Que faz tombar muralha.",
+        "É força que nos faz vencer",
+        "Do mal a atroz batalha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A fé em Deus já fez heróis",
+        "Em tempos maus da história.",
+        "Brilharam, sim, e como sóis",
+        "Serão na eterna glória."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vivendo, assim, com fé em Deus,",
+        "Iremos ver a alva.",
+        "Tenhamos fé nos braços Seus,",
+        "Pois só Jesus nos salva."
+      ]
+    }
+  ],
+  "revision": 1
+}

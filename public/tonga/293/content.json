@@ -1,0 +1,63 @@
+{
+  "index": "293",
+  "number": 293,
+  "title": "Nko Nko",
+  "title_english": "Knocking, Knocking",
+  "hymnal_references": "CS 35",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkonko, nkonko, Nguni uyo? Linda, linda",
+        "O kwabota, Ngu silweendo mweenzu wa bwami",
+        "Mweenzu utaninga nonwa, Mweenzu ukankamanisya,",
+        "Mujulile anjile, Mujulile anjile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lelo cibi naciko-sa Nseku shakosha ici-bi",
+        "Mishimba naifula, Cibi cakakatila,",
+        "Nacikano kwisuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkonko, nkonko, Uciimvwi, Linda, linda,",
+        "Ndila jula O mulyango taujuki,",
+        "Nkaambo nsaku yavulisya, Tuyanda twajatilila,",
+        "Cilyango cagagamina, Cakaka kujaluka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lelo cibi naciko-sa Nseku shakosha ici-bi",
+        "Mishimba naifula, Cibi cakakatila,",
+        "Nacikano kwisuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkonko, nkonko, Ncinzi ico, Linda linda,",
+        "Ndilabola, nguwena ucikonkomona,",
+        "Musyini wamamvwa wasama,Meso akwe alaaluse,",
+        "Lwa Muvuni ulindila, Jula moyo anjile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lelo cibi naciko-sa Nseku shakosha ici-bi",
+        "Mishimba naifula, Cibi cakakatila,",
+        "Nacikano kwisuka."
+      ]
+    }
+  ]
+}

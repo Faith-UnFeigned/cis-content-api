@@ -1,0 +1,62 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "Toagach' Egetare Ke Moyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Toagach' Egetare Ke moyo,",
+        "Yes' Egetare kiemiaka;",
+        "Toremererie okogoswa,",
+        "Omwaga gokogusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natoagache As' egetare",
+        "Toagach' egetar' egekong'u",
+        "'Se Krist' Egetare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Bande baagach' amaroba,",
+        "Korora kw'enibo y'ense",
+        "Aband' emerindo y'ebibe,",
+        "'Megok' ogotogigwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natoagache As' egetare",
+        "Toagach' egetar' egekong'u",
+        "'Se Krist' Egetare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Agach' egetar' ekeene,",
+        "'Boroso botasareke;",
+        "'Gosemeria kare na kare,",
+        "Ogotoreka gwaito."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natoagache As' egetare",
+        "Toagach' egetar' egekong'u",
+        "'Se Krist' Egetare."
+      ]
+    }
+  ],
+  "revision": 2
+}

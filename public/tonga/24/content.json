@@ -1,0 +1,84 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Nda Kuyanda Ciindi Coonse",
+  "title_english": "I Need Thee Every Hour",
+  "hymnal_references": "CS 609 AH 222 CH 258 SDAH 483",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda kuyanda Jesu iwe Mwami wangu,",
+        "Izwi lyako lila ndipa kuumuna,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndayanda we ndayanda, Ciind&#213; eci ndayanda",
+        "Kondileleka Mwami! Nda boola kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndakuyanda Jesu Kokala ambebo;",
+        "Ku sunkwa kula ku ba ku ubauba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndayanda we ndayanda, Ciind&#213; eci ndayanda",
+        "Kondileleka Mwami! Nda boola kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndakuyanda Jesu A mukukomana",
+        "Bola ku fwambaana Ainguzu Zyako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndayanda we ndayanda, Ciind&#213; eci ndayanda",
+        "Kondileleka Mwami! Nda boola kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nda kuyanda Jesu Webo nditondezya,",
+        "A kulaililwa kube kwa kasimpe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndayanda we ndayanda, Ciind&#213; eci ndayanda",
+        "Kondileleka Mwami! Nda boola kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nda kuyanda Jesu &#212;We Usetekene;",
+        "Uncite mbe wako, Mbe Ulelekedwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndayanda we ndayanda, Ciind&#213; eci ndayanda",
+        "Kondileleka Mwami! Nda boola kwako."
+      ]
+    }
+  ]
+}

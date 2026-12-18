@@ -1,0 +1,76 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "Mphumula Bakhatheleyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khon’ekhaya labangcwele, Bophumul’ abeNkosi",
+        "Bophumul’ abosizi, Bophumul’ abosizi",
+        "Waya khona uMsindisi Ukufez’ ufiso lwam’",
+        "Ngophumula nam’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngaphesheya kweJordani, Ensimini yasEden’",
+        "Ngasemthini wokuphila, Ngophumula nam"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ungilungisele indlu, Eya kuma phakade",
+        "Ngoba ngiyohlala njalo, Kulelozwe elihle",
+        "Wophumul’ okhathele, Wophumul’ okhathele",
+        "Wophumul’ okhathele, Ngophumula nam’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngaphesheya kweJordani, Ensimini yasEden’",
+        "Ngasemthini wokuphila, Ngophumula nam"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ubuhlungu bungengene, Nosizi luyoxoshwa",
+        "Kepha ngoba naw’ umqhele Wokuphila laphaya!",
+        "Zophumul’ intandane, Zophumul’ intandane",
+        "Zophumul’ intandane, Ngophumula nam’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngaphesheya kweJordani, Ensimini yasEden’",
+        "Ngasemthini wokuphila, Ngophumula nam"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zindl’ amafa obukhosi, Hubani ngoku nqoba",
+        "Amasango ayovulwa Seningen’ ezulwini",
+        "Bophumul’ abanqobi, Bophumul’ abanqobi",
+        "Bophumul’ abanqobi, Ngophumula nam’?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngaphesheya kweJordani, Ensimini yasEden’",
+        "Ngasemthini wokuphila, Ngophumula nam"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,58 @@
+{
+  "index": "029",
+  "number": 29,
+  "title": "Sala Le Nna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sala Le Nna: Tsatsi Lea Phirima;",
+        "Go ya ntshofala; Morena sala:",
+        "Fa go se bathusi le kgomotso,",
+        "Thuso ya batlhoki, sala le nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Botshelo Bo Feta Ka Bonako;",
+        "Thamo le tlotlo tsa ’fatshe jeno;",
+        "Tsotlhe dia feta di ya nyelela,",
+        "Wena Yo sa feteng sala le nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ga Ke Kope Foko Je Le Fetang,",
+        "Mme jaak’ O ntse le barutwa Jeso,",
+        "Kgomotso ka bopelotelele,",
+        "Tla mme O se ete sala le nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke Go Batla Ka Dinako Tsotlhe,",
+        "Tshwaro ya ’Go ’ka fenya Satane.",
+        "Ke mang yo’ tla nkgogang jaaka Wena?",
+        "Botlhokung, kgatlhegong, sala le nna"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Fa O Le Teng Ke Tlelwa Ke Thata;",
+        "Le khutsafalo ga e botlhoko;",
+        "Ga ke tshabe loso le lebitla;",
+        "Kea di Fenya fa O sala le nna."
+      ]
+    }
+  ],
+  "revision": 1
+}

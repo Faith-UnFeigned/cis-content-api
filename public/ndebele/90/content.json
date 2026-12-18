@@ -1,0 +1,48 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Omunye Umsebenzi Wezinsuku Eziyisithupha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku phelil’ ukusebenza,",
+        "iSabatha li yaqala;",
+        "Si zothaba, Moya woza",
+        "Ngalol’ usuk’ oluNgcwele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zanini si bong’ iNkosi,",
+        "Ngokuphumla kwethu sonke;",
+        "Si zophiwa iz’busiso,",
+        "Namhla ku nemihla yonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "‘Ngath’ imicabango yethu,",
+        "I ngabong’ osithandayo;",
+        "Size si thole kuKrestu,",
+        "Lowo Moy’ oCwebileyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ukuthul’ enhliziyweni,",
+        "Kunethemba lephezulu.",
+        "Elimiyo eBandleni;",
+        "Kuphele zonke inhlungu."
+      ]
+    }
+  ],
+  "revision": 1
+}

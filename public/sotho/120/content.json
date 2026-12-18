@@ -1,0 +1,65 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Ke Lumela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntate ke tlisa ho Uena;",
+        "Ha ho ea ka nthusang;",
+        "Ha U ka ntahla, Ua ntlohela,",
+        "Na ke tla ea ho-kae?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale ke na le tumelo,",
+        "Hore Jesu O nchoetse;",
+        "O ts’olotse Mali a Hae,",
+        "Ho ntokolla sebeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke lumela ho Mor’a Hao,",
+        "Nke ke utloe matl’a Hao,",
+        "U ntokolle litakatsong,",
+        "Nakong ee ts’oanelang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale ke na le tumelo,",
+        "Hore Jesu O nchoetse;",
+        "O ts’olotse Mali a Hae,",
+        "Ho ntokolla sebeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mong—tumelo, ho Uena,",
+        "Ke lelatsa mahlo;",
+        "Ke amohele mpho eo,",
+        "Moea oa ka o phele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Joale ke na le tumelo,",
+        "Hore Jesu O nchoetse;",
+        "O ts’olotse Mali a Hae,",
+        "Ho ntokolla sebeng."
+      ]
+    }
+  ],
+  "revision": 1
+}

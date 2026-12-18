@@ -1,0 +1,93 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Jesus Is Coming Again",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lift up the trumpet, and loud let it ring;",
+        "Jesus is coming again!",
+        "Cheer up ye pilgrims, be joyful and sing;",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Coming again, coming again,",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Echo it, hilltops proclaim it, ye plains;",
+        "Jesus is coming again!",
+        "Coming in glory, the Lamb that was slain;",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Coming again, coming again,",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sound it, old ocean, in each mighty wave;",
+        "Jesus is coming again!",
+        "Break on the sands of the shores that ye lave;",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Coming again, coming again,",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Heavings of earth, tell the vast, wond’ring throng;",
+        "Jesus is coming again!",
+        "Tempests and whirlwinds, the anthem prolong;",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Coming again, coming again,",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nations are angry, by this we do know;",
+        "Jesus is coming again!",
+        "Knowledge increases, men run to and fro;",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Coming again, coming again,",
+        "Jesus is coming again!"
+      ]
+    }
+  ],
+  "revision": 1
+}

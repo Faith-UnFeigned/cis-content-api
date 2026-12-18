@@ -1,0 +1,68 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Inzwai Mapeni’wo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inzwai mapeni’wo, Arikuiswa",
+        "Ese ndeaJesu, Unogashira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gwendere, Gwendere, Gwendere, Gwendere Ari kuiswa;",
+        "Ese ndeaJesu, Unogashira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Arikuiswa’mo, Kubva m’tuwoko;",
+        "Tinounza chipo Kuna Jesu’wo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gwendere, Gwendere, Gwendere, Gwendere Ari kuiswa;",
+        "Ese ndeaJesu, Unogashira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tirivo vaduku, Tine mapeni;",
+        "Zvetava vakuru, Tokupa zhinji"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gwendere, Gwendere, Gwendere, Gwendere Ari kuiswa;",
+        "Ese ndeaJesu, Unogashira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kana tisina’ba, Tomupa rudo;",
+        "Zveunozoruda, Afare narwo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gwendere, Gwendere, Gwendere, Gwendere Ari kuiswa;",
+        "Ese ndeaJesu, Unogashira"
+      ]
+    }
+  ],
+  "revision": 1
+}

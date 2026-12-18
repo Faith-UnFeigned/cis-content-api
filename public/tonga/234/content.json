@@ -1,0 +1,77 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Jesu Mumuni Wa Nyika",
+  "title_english": "Jesus The Light Of The World",
+  "hymnal_references": "CS 313",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bala imba bangele, Jesu mumuni wesu;",
+        "Mwami wa zyalwa sunu mu muni wa nyika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula enda mu kusalala,",
+        "Bola tu njile mu luse lwakwe,",
+        "Tupe kusalala kwako lyonse,",
+        "Mu muni wa nyika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Atu komane tonse, Jesu mu muni wesu;",
+        "Waka tufwida tonse, Mu muni wa nyika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula enda mu kusalala,",
+        "Bola tu njile mu luse lwakwe,",
+        "Tupe kusalala kwako lyonse,",
+        "Mu muni wa nyika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Klistu tu mu lemeke, Jesu mu muni wesu;",
+        "Mwami uta kanani, Mumuni wa nyika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula enda mu kusalala,",
+        "Bola tu njile mu luse lwakwe,",
+        "Tupe kusalala kwako lyonse,",
+        "Mu muni wa nyika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wazyalwa Mufutuli, Jesu mu muni wesu;",
+        "Zuba lya bululami, Mu muni wa nyika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tula enda mu kusalala,",
+        "Bola tu njile mu luse lwakwe,",
+        "Tupe kusalala kwako lyonse,",
+        "Mu muni wa nyika."
+      ]
+    }
+  ]
+}

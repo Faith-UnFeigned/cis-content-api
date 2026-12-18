@@ -1,0 +1,68 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Baphi Abavuni!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xelani, baphina abavuni, Bokubuth’ izithung’ emasimin’?",
+        "Bepheth’ i-sekile zenyaniso, Bangaphumli bade bawufeze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baph’ abavuni? O ngubani owoza koluzuko lwesivuno?",
+        "O, masincede singenise Indyeb’ eziphum’ emhlabeni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Phumani nikhangel’ ezindlelen’; Cokisan’ ukufuna inkozo;",
+        "Singasingani nikhangelise, Nikhethisise nizis’ ekhaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baph’ abavuni? O ngubani owoza koluzuko lwesivuno?",
+        "O, masincede singenise Indyeb’ eziphum’ emhlabeni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Onke amasimi avuthiwe, Lonke ilizwe selilungile;",
+        "Umsebenzi wona ungomkhulu, Awufuni ukulityaziswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baph’ abavuni? O ngubani owoza koluzuko lwesivuno?",
+        "O, masincede singenise Indyeb’ eziphum’ emhlabeni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yizani-ke ne-sekile zenu, Niyibuthe lendyebo inkulu;",
+        "Sebenzani ide ifik’ i-Nkos’ Ze nivuye kunye nay’ ekhaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baph’ abavuni? O ngubani owoza koluzuko lwesivuno?",
+        "O, masincede singenise Indyeb’ eziphum’ emhlabeni"
+      ]
+    }
+  ],
+  "revision": 1
+}

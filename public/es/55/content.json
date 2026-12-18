@@ -1,0 +1,65 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Grande, Señor es tu misericordia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Grande, Señor, es tu misericordia;",
+        "nunca termina, ni cambia jamás.",
+        "Tu compasión y bondad no se agotan;",
+        "tal como has sido, por siempre serás."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tú eres fiel, Señor, eternamente fiel;",
+        "cada mañana renuevas tu amor.",
+        "Nada me falta, pues todo provees,",
+        "¡grande, Señor, es tu fidelidad!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "El firmamento, el sol y la luna,",
+        "las estaciones con su esplendor;",
+        "todos demuestran tu misericordia,",
+        "y testifican de tu gran amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tú eres fiel, Señor, eternamente fiel;",
+        "cada mañana renuevas tu amor.",
+        "Nada me falta, pues todo provees,",
+        "¡grande, Señor, es tu fidelidad!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tú me perdonas, me das paz y gozo;",
+        "con tu presencia me guías aquí.",
+        "Fuerza, esperanza y más bendiciones",
+        "siempre derramas, Señor, sobre mí."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tú eres fiel, Señor, eternamente fiel;",
+        "cada mañana renuevas tu amor.",
+        "Nada me falta, pues todo provees,",
+        "¡grande, Señor, es tu fidelidad!"
+      ]
+    }
+  ],
+  "revision": 1
+}

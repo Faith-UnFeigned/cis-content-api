@@ -1,0 +1,71 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Yɛn Aw'rade Dɔfo Dom",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yɛn Aw'rade dɔfo dom nwanwa,",
+        "ɔdom a ɛb'ro yɛn bɔne so,",
+        "A wohwie guu Kalbre bepɔ so",
+        "'Hɔ na wohwiee 'Guammaa mogya gui."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Dom, 'dom (anwanwa dom)",
+        "'S'ro 'dom ('dom a ɛnsa)",
+        "'Dom a ɛde bɔn' kyɛ, tew yɛn mu;",
+        "'Dom, 'dom (anwanwa dom)",
+        "'S'ro 'dom ('dom a ɛnsa)",
+        "'Dom a ɛb'ro bɔne nyinaa so."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bɔne ne abasamtu te sɛ",
+        "'S'rɔkye de ɔy'ra huna kra no;",
+        "ɔdom kɛse, nea enni kabea",
+        "Kyerɛ yɛn guankɔbea 'sɛnnua no."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Dom, 'dom (anwanwa dom)",
+        "'S'ro 'dom ('dom a ɛnsa)",
+        "'Dom a ɛde bɔn' kyɛ, tew yɛn mu;",
+        "'Dom, 'dom (anwanwa dom)",
+        "'S'ro 'dom ('dom a ɛnsa)",
+        "'Dom a ɛb'ro bɔne nyinaa so."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "ɔdom nwanwa a enni kabea,",
+        "Wɔde ma nea ɔgye di no kwa!",
+        "Mo a morep're ahu N'anim,",
+        "So mobɛgye Ne dom no seesei?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Dom, 'dom (anwanwa dom)",
+        "'S'ro 'dom ('dom a ɛnsa)",
+        "'Dom a ɛde bɔn' kyɛ, tew yɛn mu;",
+        "'Dom, 'dom (anwanwa dom)",
+        "'S'ro 'dom ('dom a ɛnsa)",
+        "'Dom a ɛb'ro bɔne nyinaa so."
+      ]
+    }
+  ],
+  "revision": 1
+}

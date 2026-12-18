@@ -1,0 +1,60 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Inganda Ya Kupaila",
+  "title_english": "Sweet Sabbath School",
+  "hymnal_references": "CS 608",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inganda ya kupaila, I la inda onse,",
+        "Manda a bami munyika, Inganda imbotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nsabata&#201;&#201;&#201; imbotu&#201;&#201;..",
+        "Nsabata&#201;&#201;&#201; ya Leza&#201;&#201;..",
+        "Moyo ula iyandisya",
+        "Nsabata ya Leza"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kusanguna muli ndiwe, Ndakajana Jesu;",
+        "Muli ndiwe ndaka jana Munzi we nsabata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nsabata&#201;&#201;&#201; imbotu&#201;&#201;..",
+        "Nsabata&#201;&#201;&#201; ya Leza&#201;&#201;..",
+        "Moyo ula iyandisya",
+        "Nsabata ya Leza"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mpa ka li mvwi Jesu wangu, wandi ita kwakwe",
+        "Kumutambula mu Moyo, mu ng&#213;anda ya leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nsabata&#201;&#201;&#201; imbotu&#201;&#201;..",
+        "Nsabata&#201;&#201;&#201; ya Leza&#201;&#201;..",
+        "Moyo ula iyandisya",
+        "Nsabata ya Leza"
+      ]
+    }
+  ]
+}

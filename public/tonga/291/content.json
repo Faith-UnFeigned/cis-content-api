@@ -1,0 +1,54 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "Weelede Mwana Mbelele",
+  "title_english": "Worthy, Worthy Is The Lamb",
+  "hymnal_references": "CS 328 CH 168 AH 145 SDAH 246",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bona mwana mbelele, Oyu Mwana mbelele;",
+        "Jesu Mwana mbelele, Wakayaswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twimbe haleluya, Twimbe baleluya,",
+        "Twimbe haleluya, Ku-mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tupe bulelo bwako, Tugusye Zinyonyono;",
+        "Tube bwami bubotu, Mwana Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twimbe haleluya, Twimbe baleluya,",
+        "Twimbe haleluya, Ku-mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuti muziindi zyonse, Tulumbaizye Mwami;",
+        "Limwi tuka mubone, Ku Zioni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twimbe haleluya, Twimbe baleluya,",
+        "Twimbe haleluya, Ku-mwami."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "Sabata Nla Kupuma",
+  "title_english": "O Day Of Rest And Gladness",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sabata nla kupuma, Ndi la chimwemwecho,",
+        "Ndi tsiku lotonthoza, Lokometsetsatu;",
+        "Akulu ndi ang’ono, Tigwade tonsefe,",
+        "Tiyimbe kwa Woyera Wa nthawi zonsezo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sabata lili ngati Chotchinjiriza ’fe,",
+        "Ndi monga ngati munda Wotupa mdambomo;",
+        "Litsitsimutsa m’yoyo Ya akutopawo,",
+        "Popuma pa Sabata Tiona mwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi tsiku lakusinkha, Ndi la chikondicho,",
+        "Lakuyanjana nazo Za mwambamwambamo;",
+        "Tipeze zakukoma Zoposa zinazo,",
+        "Tifuna kupumula Kosatha mwambamo."
+      ]
+    }
+  ],
+  "revision": 1
+}

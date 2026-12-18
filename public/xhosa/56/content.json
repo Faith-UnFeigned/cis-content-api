@@ -1,0 +1,83 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Nkosi, Ndiyeza Ekhaya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndibhadule kude, Thixo, Sendibuyela;",
+        "Ndidiniwe zizono zam, Nkosi, ndiyeza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyeza ekhaya, Sendidiniwe;",
+        "Vul’ ingalo zothando, Nkosi, ndiyeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndonakalise kakhulu, Sendiguquka,",
+        "Ngenyembezi ezikrakra, Nkosi, Ndamkele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyeza ekhaya, Sendidiniwe;",
+        "Vul’ ingalo zothando, Nkosi, ndiyeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndidiniwe kaphambuka, ndiyabuyela;",
+        "Ndithemba uthando lwaKho, Ndiphe ufefe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyeza ekhaya, Sendidiniwe;",
+        "Vul’ ingalo zothando, Nkosi, ndiyeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndinesicelo esinye, Ndiphe uYesu;",
+        "Wandifela ’ze ndiphile, Nkosi ndiyeza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyeza ekhaya, Sendidiniwe;",
+        "Vul’ ingalo zothando, Nkosi, ndiyeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndihlambise namhla, Nkosi; Ndiyeza kuWe;",
+        "Ndibe mhlophe njengekhephu; Nkosi, Ndiyeza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyeza ekhaya, Sendidiniwe;",
+        "Vul’ ingalo zothando, Nkosi, ndiyeza."
+      ]
+    }
+  ],
+  "revision": 1
+}

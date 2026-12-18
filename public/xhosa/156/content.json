@@ -1,0 +1,59 @@
+{
+  "index": "156",
+  "number": 156,
+  "title": "Amazwi Omsindo Akafuneki",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Awufuneki umsindo, Ngokufuman’ uthethe;",
+        "Intliziyo mayihluze Ngaphambi kokuthetha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Manithandane,\"  Utsh’ um-Sindisi,",
+        "Bantwana, thobelani u-Yihlo;",
+        "\"Manithandane\" Utsh’ um-Sindisi,",
+        "Bantwana, Mveni Yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uthando lunobunyulu, Bungcwele ubuhlobo,",
+        "Ukuze bonakaliswe Lilizwi lobudenge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Manithandane,\"  Utsh’ um-Sindisi,",
+        "Bantwana, thobelani u-Yihlo;",
+        "\"Manithandane\" Utsh’ um-Sindisi,",
+        "Bantwana, Mveni Yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umsind’ ufane wenziwe, Nengcinga engendawo--",
+        "Ubuhlobo buyaphulwa Nangezwi l’nye lomsindo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Manithandane,\"  Utsh’ um-Sindisi,",
+        "Bantwana, thobelani u-Yihlo;",
+        "\"Manithandane\" Utsh’ um-Sindisi,",
+        "Bantwana, Mveni Yena."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,63 @@
+{
+  "index": "246",
+  "number": 246,
+  "title": "Guammaa No Fata Ampa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Guammaa no fata ampa,",
+        "'Guammaa no fata ampa;",
+        "ɔfata, 'Guammaa no a Wokum no."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Nuonyam, haleluya!",
+        "KamfoN' haleluya!",
+        "'Nuonyam, haleluya!",
+        "Nka 'Guammaan'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Agyankwa, W'ahenni mm'ra,",
+        "Di bɔne tumi so nim;",
+        "Fa Wo mfe apem no bra,",
+        "Kronkronni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Nuonyam, haleluya!",
+        "KamfoN' haleluya!",
+        "'Nuonyam, haleluya!",
+        "Nka 'Guammaan'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Saa na yɛbɛte Wo nka,",
+        "Adɔ Wo, asom Wo daa,",
+        "Kosi sɛ yebehu Wo, Wɔ Sion."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Nuonyam, haleluya!",
+        "KamfoN' haleluya!",
+        "'Nuonyam, haleluya!",
+        "Nka 'Guammaan'."
+      ]
+    }
+  ],
+  "revision": 1
+}

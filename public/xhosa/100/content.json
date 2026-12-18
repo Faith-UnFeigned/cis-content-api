@@ -1,0 +1,38 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "U-Yesu Ungomhlobo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sinomhlobo weth’ u-Yesu othwal’ izono zethu,",
+        "Kulungil’ ukusa konke kuye ngokuthandaza;",
+        "Silahlekelwa luxolo olungakananina,",
+        "Kuba konke asikusi ku-Yesu ngomthandazo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sinazo imbandezelo, zilingo, nenkathazo?",
+        "Masingaze sidaniswe, masithandaze kuYe;",
+        "Singamfumana umhlobo phina onje ngo-Yesu?",
+        "Uyasazi thina sonke maxa sithandazayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Siyasindwa-na ngumthwalo, sibulawa zindzingo?",
+        "U-Msindisi oxabiso, siya thandaza kuYe;",
+        "Ziyakulahl’ izihlobo? Yise lonto e-Nkosin’,",
+        "Iya kukuthuthuzela ufuman’ ukunqaba."
+      ]
+    }
+  ],
+  "revision": 1
+}

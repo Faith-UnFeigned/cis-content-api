@@ -1,0 +1,68 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Ingoma Yam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, Yesu Msindisi wam, Wen’ uyingoma yam;",
+        "Ungu-Mthuthuzeli wam, Ebuhlungwini bam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Yesu Mkhululi wam, Ndiyacula ngaWe;",
+        "Asikho isihlobo Esifana naWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O, Yesu, ithemba lam, Ngeminyaka yonke;",
+        "Nakuwo amathunzi Wen’ uyingoma yam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Yesu Mkhululi wam, Ndiyacula ngaWe;",
+        "Asikho isihlobo Esifana naWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndikholwa nguWe, Yesu, Wena Mkhokeli wam;",
+        "Ukwa sisithandwa sam, Emhlabeni wonke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Yesu Mkhululi wam, Ndiyacula ngaWe;",
+        "Asikho isihlobo Esifana naWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ingoma nemvuyiso Emhlabeni apha;",
+        "Ingoma nemvuyiso, Ezulwini laKho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Yesu Mkhululi wam, Ndiyacula ngaWe;",
+        "Asikho isihlobo Esifana naWe."
+      ]
+    }
+  ],
+  "revision": 1
+}

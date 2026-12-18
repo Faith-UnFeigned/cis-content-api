@@ -1,0 +1,31 @@
+{
+  "index": "217",
+  "number": 217,
+  "title": "Omba Sana Asubuhi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Omba sana asubuhi, omba sana mchana,",
+        "Omba sana na jioni, Bwana hutusikia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mungu hujibu maombi, asubuhi na mchana,",
+        "Hata hutungojea tena, wakati wa jioni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na tuimbe asubuhi, tena saa za mchana."
+      ]
+    }
+  ],
+  "revision": 1
+}

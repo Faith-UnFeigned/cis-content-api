@@ -1,0 +1,39 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Mau A Yesu",
+  "title_english": "The Voice Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinamva Yesu akuti, Idza udzapume;",
+        "Wolema’we ndi zoipa, Tsamira pa Ine.",
+        "Ndinadza kwa Yesu momwe Ndinali wolema;",
+        "Mwa Iye ndinapumula, Nandikondweretsa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinamva Yesu akuti, Ndipatsa kolere",
+        "Madzi a moyo wosatha, Idza udzamwetu",
+        "Ndinadza kwa Yesu ndi ’mwa Mu mtsinje wamoyo;",
+        "Ndipo ndinatsitsimuka, Ndikhala mwa Iye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinamva Yesu akuti, Ndine kuunika;",
+        "Yang’anitsitsa kwa ine, Ndipo udzakondwa.",
+        "Ndinayang’ana kwa Yesu, Mwa Iye ndiwala;",
+        "Ndidzayendabe m’ku’nika, Mpaka kumwambako."
+      ]
+    }
+  ],
+  "revision": 1
+}

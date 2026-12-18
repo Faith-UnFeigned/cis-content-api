@@ -1,0 +1,44 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Liewe Jesus, Op U Woord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Liewe Jesus op U woord",
+        "Het ons in U naam vergader;",
+        "Heer, ontsluit die hemelpoort,",
+        "Skenk ons toegang tot die Vader;",
+        "Wek ons harte deur U lering",
+        "Tot aanbidding en verering."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Al ons kennis is gehul",
+        "In die newels van die sonde,",
+        "Tot U gees ons lewe vul",
+        "Met U waarheid, ongeskonde.",
+        "Heer, verbreek al onse boeie",
+        "En werk self in ons die goeie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Openbaar uself, o Heer,",
+        "Ons is van U lig afhanklik.",
+        "Maak ons vir U woord en leer",
+        "Deur U heil'ge gees ontvanklik.",
+        "Luister na U volk se rede",
+        "Hoor ons lofsang en gebede."
+      ]
+    }
+  ],
+  "revision": 1
+}

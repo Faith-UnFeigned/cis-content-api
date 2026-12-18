@@ -1,0 +1,47 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Angelo Ayimba Kumwamba",
+  "title_english": "Sing The Bells Of Heaven",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mabelo kumwamba! Kuli cimwemwe,",
+        "Akatembenuka wocimwa;",
+        "Tate amucingamira kunjira,",
+        "Mwana wotopa wosocera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Angelo ayimba kumwamba;",
+        "Ulemu, ulemu m’mingoli,",
+        "Opulumukawo abvekedwa mbu,",
+        "Ayimbira molemekeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mabelo kumwamba! Kuli cimwe",
+        "Wotayika wabvomeredwa;",
+        "Wocimwayo wabwezedwa ku chimo,",
+        "Wabadwanso ngati walero."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Angelo ayimba kumwamba;",
+        "Ulemu, ulemu m’mingoli,",
+        "Opulumukawo abvekedwa mbu,",
+        "Ayimbira molemekeza."
+      ]
+    }
+  ],
+  "revision": 1
+}

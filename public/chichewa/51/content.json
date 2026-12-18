@@ -1,0 +1,76 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Mutibatizenso",
+  "title_english": "Baptize Us New",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mutibatize ndi mphamvu yanu,",
+        "Mutitsitsimutse mwa nsoni zanu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikupemphani Mbuye wathu Yesu,",
+        "Mutibatizetu ndi mzimu wanu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Osayenera ndi ochimwa’fe",
+        "Mutitsuke ife m’zoipa zathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikupemphani Mbuye wathu Yesu,",
+        "Mutibatizetu ndi mzimu wanu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tifuna nkhunda ya m’mwamba idze",
+        "Idzatidalitse mwa nsoni zanu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikupemphani Mbuye wathu Yesu,",
+        "Mutibatizetu ndi mzimu wanu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Imvani mau ochoka m’mwamba,",
+        "Ndiwe mwana wanga wokondedwayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikupemphani Mbuye wathu Yesu,",
+        "Mutibatizetu ndi mzimu wanu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tigwadira Inu Mwana wa nkhosa,",
+        "Tikupembedzani kosatha, Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "199",
+  "number": 199,
+  "title": "Dzunisani Xikwembu, Tata Wa Hina",
+  "title_english": "To God Be The Glory",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzunisani Xikwembu, Tata Wa Hina, Xi Nyike Misava N’wana Wa Xona,",
+        "La Feleke Swidyoho Swa Hikwerhu, A Hi Pfulela Nyangwa Ya Vutomi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzunisani, Dzunisan, Hinkwako Misaven, Dzunisan, Dzunisan, Tsakani Matiko, Tanani Ka Hosi, Hi Yesu N’wana,",
+        "Hi Dzunisa Hosi, Mintirhwen Yakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Kutsuriwile Hi Ngati Ya Yesu, Xitshembhiso Ka Lava Pfumelaka,",
+        "U Nga Va Mudyohi, Pfumela Ntsena, Wa Rivaleriwa Nkarhi Wolowo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzunisani, Dzunisan, Hinkwako Misaven, Dzunisan, Dzunisan, Tsakani Matiko, Tanani Ka Hosi, Hi Yesu N’wana,",
+        "Hi Dzunisa Hosi, Mintirhwen Yakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U Endle Singita A Hi Dyondzisa,",
+        "I Ntsako Wu Kulu Ka Yesu N’wana, Swi Ta Va Swinene No Hlamarisa, Loko Hi Ta Famba Na Yesu Kaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzunisani, Dzunisan, Hinkwako Misaven, Dzunisan, Dzunisan, Tsakani Matiko, Tanani Ka Hosi, Hi Yesu N’wana,",
+        "Hi Dzunisa Hosi, Mintirhwen Yakwe."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "Inshita Tatwishibe",
+  "title_english": "We Know Not The Hour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfumwi leisa; Inshita tatwishibe;",
+        "Malangililo yaleti Alaisa,",
+        "Lintwa kabwela, Bulayo bu bwacine,",
+        "Nshita ta-twishibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa (Akesa), Pempuleni teyanyeni;",
+        "Akesa (Akesa), Haleluya! Haleluya!",
+        "'Kesa mu makumbi, Mululumbi lwakwa Wishi.",
+        "Nshita ta twishibe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kulyu lubuto kuli balya bamano;",
+        "Mwi buku lyakwe emo fili fishinka;",
+        "Ifile sonta kuli bulya bushiku,",
+        "Nshita ta-twishibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa (Akesa), Pempuleni teyanyeni;",
+        "Akesa (Akesa), Haleluya! Haleluya!",
+        "'Kesa mu makumbi, Mululumbi lwakwa Wishi.",
+        "Nshita ta twishibe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kulalolela, Nenyali shileyaka,",
+        "Twakulabomba, Twakula mulolela",
+        ", Kwanga nokwimba, Bonse balya bamano,",
+        "Nshita ta-twishibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akesa (Akesa), Pempuleni teyanyeni;",
+        "Akesa (Akesa), Haleluya! Haleluya!",
+        "'Kesa mu makumbi, Mululumbi lwakwa Wishi.",
+        "Nshita ta twishibe."
+      ]
+    }
+  ],
+  "revision": 1
+}

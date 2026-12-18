@@ -1,0 +1,59 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Nguva Yekupupura",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Anofamba achichema",
+        "Ane mbeu dzerudo",
+        "Asingarari pabasa",
+        "Anozopiwa tsitsi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chichenjera iwe m’rimi, Mapfunde akuibva",
+        "Kwakusvika kupupura,  Minda yese yaibva"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dova rinobva kudenga",
+        "Ropenyiswa nezuva",
+        "Uchazopiwa michero",
+        "Nemabasa matswene"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chichenjera iwe m’rimi, Mapfunde akuibva",
+        "Kwakusvika kupupura,  Minda yese yaibva"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dyara chete usanete",
+        "Ubate usingatyi",
+        "Shinga usingatsamwiswi",
+        "Uchakohwa rufaro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chichenjera iwe m’rimi, Mapfunde akuibva",
+        "Kwakusvika kupupura,  Minda yese yaibva"
+      ]
+    }
+  ],
+  "revision": 1
+}

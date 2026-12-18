@@ -1,0 +1,44 @@
+{
+  "index": "211",
+  "number": 211,
+  "title": "Mulena U Ta Lifasi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulena u ta lifasi, mu mu amuhele!",
+        "Mu mu lukiseze pilu, halimu li lumbe,",
+        "Halimu li lumbe , ni lifasi li lumbeke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mulena U to lu busa, batu ba opele,",
+        "Masimu, mezi ni macwe li bulela tumbo,",
+        "Li bulela tumbo, li tumisa milumbeko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sibi, maswabi, za fela, seto ito fela,",
+        "U to fana li mbuyoti, sikuto si fele,",
+        "Sikuto si fele, sikuto si felelele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U tuha busa 'fasi, batu bat a paka,",
+        "Ku zibwe lilato la Hae, ni ku luka kwa Hae,",
+        "Ku zibwe lilato la Hae, lilato le li makaza."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,33 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Tsiku Lokoma Leroli",
+  "title_english": "How Sweet!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsiku lokoma leroli, Loposa enawo;",
+        "La kuganiza zinthu za Mulungu wathuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inde, kukoma kumvatu Za mau akewo,",
+        "Otembenuza mtimawo Kuloza mmwambamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngati sititha tchimolo, Kusiya tokha ’fe,",
+        "Ambuye wathu, Yesuyo, Adzalichotsatu."
+      ]
+    }
+  ],
+  "revision": 1
+}

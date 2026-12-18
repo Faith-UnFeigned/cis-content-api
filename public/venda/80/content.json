@@ -1,0 +1,84 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Shumani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Shumani inwi vhalanda vha Yehova,",
+        "Ri tevhele ndila ya Murena washu;",
+        "Ri do wana-vho Maanda nga fhungo lawe,",
+        "Ri ite nga Maanda kha mushumo wawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shumani Khwathani,",
+        "Shumani Khwathani,",
+        "Lindani no khwatha,",
+        "Murena u a da zwino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Shumani-ha, vha re na ndala ni vha fhe,",
+        "Vhadiseni tshisimani tsha vhutshilo,",
+        "Ri tshi renda tshone tshifhambano tshawe,",
+        "Ra mbo ri ’Ro wana u tshidzwa nga fhedzi.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shumani Khwathani,",
+        "Shumani Khwathani,",
+        "Lindani no khwatha,",
+        "Murena u a da zwino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Shumani nothe mushumo ndi muhulu;",
+        "Ngauri muvhuso wa swiswi u do wa,",
+        "Na dzina la Yehova li do divhiwa;",
+        "Vha do ri ’Ro wana u tshidzwa nga fhedzi.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shumani Khwathani,",
+        "Shumani Khwathani,",
+        "Lindani no khwatha,",
+        "Murena u a da zwino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Shumani Murena a vhuye a swike,",
+        "U do rumela vharunwa vha u kana;",
+        "Ri do dzula na vhakhethwa ri hayani,",
+        "Ra imba ’Ro wana u tshidzwa nga fhedzi.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shumani Khwathani,",
+        "Shumani Khwathani,",
+        "Lindani no khwatha,",
+        "Murena u a da zwino."
+      ]
+    }
+  ],
+  "revision": 1
+}

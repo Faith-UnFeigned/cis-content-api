@@ -1,0 +1,84 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Vhakani Vha Ngafhi?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vha ngafhi vhathu vha no do kana?",
+        "Vha de vha kuvhanganye khulane,",
+        "Nga segere dzi re yone ngoho,",
+        "Vha ite mushumo vha sa neti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi nnyi a no do da u kana?",
+        "Na u kuvhanganya one mavhele,",
+        "A de a thuse u vhuisa.",
+        "Mavhele a bvaho tsimuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imani magondoni ni sedze,",
+        "Sedzani thoro dzo salaho.",
+        "Vhukati ha tshene ri sedzese,",
+        "Ni a nange ni dise hayani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi nnyi a no do da u kana?",
+        "Na u kuvhanganya one mavhele,",
+        "A de a thuse u vhuisa.",
+        "Mavhele a bvaho tsimuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mavhele o no vhibva tsimuni,",
+        "Shango lothe lo lindela khano.",
+        "Vhashumi vho tahela nga Maanda,",
+        "Idani mushumo ndi muhulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi nnyi a no do da u kana?",
+        "Na u kuvhanganya one mavhele,",
+        "A de a thuse u vhuisa.",
+        "Mavhele a bvaho tsimuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Idani-ha na segere dzothe,",
+        "Ni kuvhanganye mavhele othe.",
+        "Khwathani, Murena a tshi vhuya",
+        "Ni do takala nae hayani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi nnyi a no do da u kana?",
+        "Na u kuvhanganya one mavhele,",
+        "A de a thuse u vhuisa.",
+        "Mavhele a bvaho tsimuni."
+      ]
+    }
+  ],
+  "revision": 1
+}

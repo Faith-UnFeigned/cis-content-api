@@ -1,0 +1,69 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Nda Musungulila Koonse",
+  "title_english": "All To Jesus I Surrender",
+  "hymnal_references": "CS 51 AH 190 CH 573 SDAH 309",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda musu ngulila konse, Nda mupa Jesu wangu,",
+        "Ndi la ku mu syoma lyonse Ndi la kala a Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda Ku sungula nkwe ndali jisi,",
+        "Jesu wangu nda ku sunguliila konse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nda musu ngulila konse, Ndi la muvunta mina",
+        "Ku komana kwa munyika Nda mu le kela Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda Ku sungula nkwe ndali jisi,",
+        "Jesu wangu nda ku sunguliila konse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda musunguli la konse, Ndi cite ndibe wako,",
+        "Ndi tilile muya wako Kuti ndi ku zyi bi sye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda Ku sungula nkwe ndali jisi,",
+        "Jesu wangu nda ku sunguliila konse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nda mu sungulila konse, Lino nda mutelela;",
+        "Wa ka ndi pa kufutuka, A colwe cibe cakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nda Ku sungula nkwe ndali jisi,",
+        "Jesu wangu nda ku sunguliila konse."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "index": "091",
+  "number": 91,
+  "title": "Nguva Yakanaka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murindire nhasi, nguva yapfupika,",
+        "Rinda musatadze, maKristu namata,",
+        "Nyama yanyorova, mhandu inesimba,",
+        "Rinda unamate, Jesu uchauya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ri… ndira, O na…mata,",
+        "Rindira masikati nemudima,",
+        "MaKristu rindira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muka mukurara, rega kupokana,",
+        "Chipo chirichako, zorora kudenga,",
+        "Rindira maKristu, Jesu warindira,",
+        "Dakara dikita rabuda pahuma"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ri… ndira, O na…mata,",
+        "Rindira masikati nemudima ,",
+        "MaKristu rindira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Daira Jesu’wo, iripedyo mhandu,",
+        "Sungisa mapfumo, achauya Jesu,",
+        "Nguva ichiripo musanonokezve,",
+        "Rindira maKristu, rindira namata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ri… ndira, O na…mata,",
+        "Rindira masikati nemudima ,",
+        "MaKristu rindira"
+      ]
+    }
+  ],
+  "revision": 1
+}

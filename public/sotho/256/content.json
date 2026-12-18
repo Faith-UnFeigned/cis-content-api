@@ -1,0 +1,40 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Molimo Thuso Ea Rona",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Molimo thuso ea rona, Ts’episo kamehla;",
+        "Ts’ireletso le sefefong, Hae la bosafeleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moriting oa terone, Ho bahalaleli,",
+        "Tsoho la Hau le lekane, Thebe ea sebele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lithaba li e so tsoaloe, Fats’e le e so bopjoe,",
+        "Ho tloha bosafeleng, U nts’u le Molimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sekete sa mengoaha, Eka phirima;",
+        "Se ka ba joaloka meso, Pele ho letsatsi."
+      ]
+    }
+  ],
+  "revision": 1
+}

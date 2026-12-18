@@ -1,0 +1,44 @@
+{
+  "index": "302",
+  "number": 302,
+  "title": "Fais de moi...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fais de moi un instrument,",
+        "un instrument d'adoration,",
+        "J'élève mes mains en ton nom.",
+        "Fais de moi un instrument,",
+        "un instrument d'adoration,",
+        "J'élève mes mains en ton nom."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fais de nous une symphonie,",
+        "une symphonie d'adoration,",
+        "J'élève mes mains en ton nom.",
+        "Fais de nous une symphonie,",
+        "une symphonie d'adoration,",
+        "J'élève mes mains en ton nom."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Je te chanterai toujours",
+        "un chant d'amour d'adoration,",
+        "J'élève mes mains en ton nom.",
+        "Je te chanterai toujours",
+        "un chant d'amour d'adoration,",
+        "J'élève mes mains en ton nom."
+      ]
+    }
+  ],
+  "revision": 1
+}

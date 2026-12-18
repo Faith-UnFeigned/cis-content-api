@@ -1,0 +1,99 @@
+{
+  "index": "210",
+  "number": 210,
+  "title": "Yesu Wa Kupapa",
+  "title_english": "What A Wonderful Saviour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kristu e watufwilile Yesu Wakupapisha",
+        "Twashitilwe no mutengo Yesu Wakupapisha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Wakupapisha Mupusushi wandi;",
+        "Yesu Wakupapisha e Mfumu yandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ansambile no mulopa Yesu Wakupapisha;",
+        "Ambweseshe kuli Lesa Yesu Wakupapisha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Wakupapisha Mupusushi wandi;",
+        "Yesu Wakupapisha e Mfumu yandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abutisho mweo wandi Yesu Wakupapisha;",
+        "Akulateka muli 'ne Yesu Wakupapisha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Wakupapisha Mupusushi wandi;",
+        "Yesu Wakupapisha e Mfumu yandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Alenda pepi na ine Yesu Wakupapisha;",
+        "No kunsunge nshiku shonse Yesu Wakupapisha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Wakupapisha Mupusushi wandi;",
+        "Yesu Wakupapisha e Mfumu yandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ampela maka yakwansha Wakupapisha Yesu,",
+        "Ndeyansha na mu kweshiwa Wakupapisha Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Wakupapisha Mupusushi wandi;",
+        "Yesu Wakupapisha e Mfumu yandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Namupo mutima wandi Wakupapisha Yesu;",
+        "Nasula fyonse fya calo Wakupapisha Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Wakupapisha Mupusushi wandi;",
+        "Yesu Wakupapisha e Mfumu yandi."
+      ]
+    }
+  ],
+  "revision": 1
+}

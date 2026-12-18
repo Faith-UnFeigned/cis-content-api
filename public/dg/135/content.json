@@ -1,0 +1,32 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Laisse-moi désormais",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Laisse-moi désormais,",
+        "Seigneur, aller en paix,",
+        "Car selon ta promesse",
+        "Enfin mes yeux ont vu",
+        "Resplendir le salut",
+        "Que j’attendais sans cesse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "C’est lui qu’en l’univers",
+        "Tant de peuples divers",
+        "Vont recevoir et croire.",
+        "En lui brille ton nom,",
+        "Lumière des nations,",
+        "Et d’Israël la gloire."
+      ]
+    }
+  ],
+  "revision": 1
+}

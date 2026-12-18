@@ -1,0 +1,60 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Tate Re Tla Go Wena",
+  "title_english": "Father We Come To Thee",
+  "hymnal_references": "CH 599",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tate re tla go wena, Ke wena thušo",
+        "O re šireleditše, Rea go tshepa",
+        "Fase lea ntshofala ge wena o sego",
+        "E ba mohomotši tat'a bohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tate re tla go wena, Se re lahle",
+        "Re tla re fokola, Re kwe hle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re phološe bobeng, Bjameleko yohle",
+        "O be mohomotši, Tseleng",
+        "Fase lea ntshofala ge wena o sego",
+        "E ba mohomotši tat'a bohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tate re tla go wena, Se re lahle",
+        "Re tla re fokola, Re kwe hle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Refe kgaugelo, Bea 'tsogo la Gago",
+        "Tloša nao tša rena sebeng sohle",
+        "O re etele, Bophelong bjono",
+        "Re tlo dula nago kgalalelong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tate re tla go wena, Se re lahle",
+        "Re tla re fokola, Re kwe hle"
+      ]
+    }
+  ]
+}

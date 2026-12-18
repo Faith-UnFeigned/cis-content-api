@@ -1,0 +1,69 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Wandi Ulila Konse",
+  "title_english": "Jesus Paid It All",
+  "hymnal_references": "CS 107 AH 119 CH 527 SDAH 184",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndamvwa Jesu wamba, Tojisi inguzu;",
+        "Mwana kopaila, Ndila kupa konse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ndi ulila, Konse nku kwakwe;",
+        "Kubi kwa kandibisya, Waka ndisalazya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwami ndila bona kuti nguzu zya ko,",
+        "Zigusya cinsenda, Zila bombya moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ndi ulila, Konse nku kwakwe;",
+        "Kubi kwa kandibisya, Waka ndisalazya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbo nta jisi cintu, Cakuula luyando;",
+        "Ndila kuli sanzya, Mu bulowa bwakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ndi ulila, Konse nku kwakwe;",
+        "Kubi kwa kandibisya, Waka ndisalazya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kumbele kwa Mwami, Nendi ya kuima;",
+        "Konse nko ndasala, Kula kuba kwakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ndi ulila, Konse nku kwakwe;",
+        "Kubi kwa kandibisya, Waka ndisalazya."
+      ]
+    }
+  ]
+}

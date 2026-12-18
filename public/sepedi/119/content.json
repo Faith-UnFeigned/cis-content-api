@@ -1,0 +1,89 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Sediba Se Hlatswang",
+  "title_english": "The Cleansing Wave",
+  "hymnal_references": "AH 375 CH 598",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke bona 'diba sa madi",
+        "Se se tseneletšeng",
+        "Jeso Moren' wa phološa",
+        "O šupa hlakoreng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sediba ke se se ntlhatšwang",
+        "Bjale ke tsena go hlapa",
+        "Retang Morena wa ntlhatšwa",
+        "O wa ntlhatšwa",
+        "E wa ntlhatšwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke bona bopo le leswa",
+        "Ke kwa madi 'a šuša",
+        "A re tshenyego e a hwa",
+        "Gona mo sedibeng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sediba ke se se ntlhatšwang",
+        "Bjale ke tsena go hlapa",
+        "Retang Morena wa ntlhatšwa",
+        "O wa ntlhatšwa",
+        "E wa ntlhatšwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke rotogela leseding",
+        "La kua godimo",
+        "Ka pelo e hlwekilego",
+        "Jeso o dutše ntshe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sediba ke se se ntlhatšwang",
+        "Bjale ke tsena go hlapa",
+        "Retang Morena wa ntlhatšwa",
+        "O wa ntlhatšwa",
+        "E wa ntlhatšwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Go a makatša lefaseng",
+        "Go kwa madi 'a tšwileng",
+        "Mme ke tseba Jeso fela",
+        "Yo a mpapoletšweng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sediba ke se se ntlhatšwang",
+        "Bjale ke tsena go hlapa",
+        "Retang Morena wa ntlhatšwa",
+        "O wa ntlhatšwa",
+        "E wa ntlhatšwa"
+      ]
+    }
+  ]
+}

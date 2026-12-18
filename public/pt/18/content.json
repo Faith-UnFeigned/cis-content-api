@@ -1,0 +1,38 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Santo! Santo! Santo!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Santo! Santo! Santo! Deus onipotente!",
+        "Cedo de manhã cantaremos Teu louvor.",
+        "Santo! Santo! Santo! Deus Jeová triúno!",
+        "És Deus excelso, nosso Criador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Santo! Santo! Santo! Nós, os pecadores,",
+        "Não podemos ver Tu a glória sem tremor.",
+        "Tu somente és santo, justo e compassivo,",
+        "Puro e perfeito, nosso Redentor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Santo! Santo! Santo! Deus onipotente!",
+        "Tua criação manifesta o Teu amor.",
+        "Antes de criares todo o Céu e a Terra,",
+        "Eras e sempre hás de ser, Senhor."
+      ]
+    }
+  ],
+  "revision": 1
+}

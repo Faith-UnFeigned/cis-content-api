@@ -1,0 +1,48 @@
+{
+  "index": "029",
+  "number": 29,
+  "title": "Yesu Nakupenda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu nakupenda u mali yangu,",
+        "Anasa za dhambi sitaki kwangu,",
+        "Na Mwokozi aliyeniokoa,",
+        "Sasa nakupenda kuzidi pia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moyo umejaa mapenzi tele,",
+        "Kwa vile ulivyonipenda mbele,",
+        "Uhai wako ukanitolea",
+        "Sasa nakupenda kuzidi pia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ulipoangikwa msalabani,",
+        "Tusamehewe tulio dhambini,",
+        "Taji ya miiba uliyoivaa,",
+        "Sasa nakupenda kuzidi pia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mawanda mazuri na masikani,",
+        "Niyatazamapo huko mbinguni,",
+        "‘Tasema na taji nitakayovaa,",
+        "Sasa nakupenda kuzidi pia."
+      ]
+    }
+  ],
+  "revision": 1
+}

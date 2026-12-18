@@ -1,0 +1,44 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "O Gladsome Light",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Gladsome light,",
+        "Of God the Father’s face,",
+        "The eternal splendor wearing;",
+        "Celestial, holy, blest,",
+        "Our Saviour, Jesus Christ,",
+        "Joyful in Thine appearing."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Now e’ver day fadeth quite,",
+        "We see the ev’ning light,",
+        "Our wonted hymn outpouring;",
+        "Father of might unknown,",
+        "Thee His incarnate Son,",
+        "And Holy Spirit adoring."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "To Thee of right belongs",
+        "All praise of holy songs,",
+        "O Son of God, life giver;",
+        "Thee, therefore, O most high,",
+        "The world doth glorify",
+        "And shall exalt forever."
+      ]
+    }
+  ],
+  "revision": 1
+}

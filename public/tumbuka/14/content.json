@@ -1,0 +1,76 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Pulika Ndarama",
+  "title_english": "Hear The Pennies Dropping",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pulika ndarama tikuziponya!",
+        "Tikuzipereka zose kwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwingwi! Ngwingwi!",
+        "Ngwingwi! Ngwingwi!",
+        "Tikuziponya! Tikuzipereka",
+        "Zose kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tose tipereke ndarama zithu;",
+        "Kuti wanji wapulike za Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwingwi! Ngwingwi!",
+        "Ngwingwi! Ngwingwi!",
+        "Tikuziponya! Tikuzipereka",
+        "Zose kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pa kuzipereka tikusungizga,",
+        "Chiuta withu wawezgerengepo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwingwi! Ngwingwi!",
+        "Ngwingwi! Ngwingwi!",
+        "Tikuziponya! Tikuzipereka",
+        "Zose kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chomene Yesu wakukhumba ise;",
+        "Kuti tipereke mitima yithu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwingwi! Ngwingwi!",
+        "Ngwingwi! Ngwingwi!",
+        "Tikuziponya! Tikuzipereka",
+        "Zose kwa Yesu."
+      ]
+    }
+  ]
+}

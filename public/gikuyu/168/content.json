@@ -1,0 +1,38 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "Ti Itheru Twi Muraata (NZK 130)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ti itherũ twĩ mũrata,ũtahana arĩa angĩĩ",
+        "Jesũ nĩrĩo rĩtwa rĩake,nowe mũtũhoeri.",
+        "Kaĩ ũhoro ũcio naguo,nĩguo wa magegania",
+        "Atĩ tũngĩhoya Ngai,Ndangĩrega kũigua."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rĩu tũtĩraga nĩkĩĩ,kũmwarĩria kaingĩ ma",
+        "Nĩtũrĩkanĩre nake,tondũ nĩguo endaga",
+        "Ona tũngematha guothe,tuona ũngĩ ta ũyũ",
+        "Aca tũtikona ũngĩ, ũngĩtũigua ta Jesũ"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O mũthenya tuona ndeto,cia mũtino kana kĩĩ",
+        "Tũngemakio nĩ ũrirũ, githĩ to tũmwĩre we",
+        "Arata aitũ arĩa ange, rĩmwe matũmenaga",
+        "No Jesũ ndangetĩkĩra,gũtũte nginya tene."
+      ]
+    }
+  ],
+  "revision": 1
+}

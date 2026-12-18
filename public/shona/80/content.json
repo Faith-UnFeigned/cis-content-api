@@ -1,0 +1,84 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Ngatibate Basa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngatibate basa varanda vaMwari,",
+        "Ngatitevere nzira yaJesu Tenzi,",
+        "Neinzwi rake’ro tinosimbiswazve,",
+        "Ngatite nemasimba basa rake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichiri… kubata…",
+        "Tichiri kubata,",
+        "Ngatisi… mbirire…",
+        "Dakara tenzi auya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngatibate basa kugutsa vanoda,",
+        "Kune tsime yedi unza vakaneta,",
+        "Tinoshumaira, Jesu vatifira,",
+        "Pamchinjiko wake wakatiponesa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichiri… kubata…",
+        "Tichiri kubata,",
+        "Ngatisi… mbirire…",
+        "Dakara tenzi auya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngatibate basa riripo revese,",
+        "Umambo hwedima hwuchazoputswa’di",
+        "Nezita raJehova rinozokudzwa,",
+        "Kuti soko revhangeri rinokura"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichiri… kubata…",
+        "Tichiri kubata,",
+        "Ngatisi… mbirire…",
+        "Dakara tenzi auya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngatibate basa kuti rizopera,",
+        "Vacheki vachadzika kundopupura",
+        "Ndizvo tichagara naJesu kumusha,",
+        "Tichaimba narini, Tazoponeswa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tichiri… kubata…",
+        "Tichiri kubata,",
+        "Ngatisi… mbirire…",
+        "Dakara tenzi auya"
+      ]
+    }
+  ],
+  "revision": 1
+}

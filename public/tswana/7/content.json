@@ -1,0 +1,53 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Mogang O Tlang",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mogang O Tlang, Mogang O Tlang, Go Dira Majwana,",
+        "A Gagwe a a tlhokegang, Baratwi ba ’Gwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jaka naledi mosong, Serwalong sa Gagwe",
+        "Batla phatsima bontleng, Serwalong sa ’Gwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Tla Phutha, O Tla Phutha, Majwana A Gagwe",
+        "Baitshepi botlhe marang, Baratwi ba ’Gwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jaka naledi mosong, Serwalong sa Gagwe",
+        "Batla phatsima bontleng, Serwalong sa ’Gwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le Banyana, E Banyana Ba Ba Ratang Jeso,",
+        "Ke majwana a tlhokegang Baratwi ba ’Gwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jaka naledi mosong, Serwalong sa Gagwe",
+        "Batla phatsima bontleng, Serwalong sa ’Gwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,49 @@
+{
+  "index": "217",
+  "number": 217,
+  "title": "Cimwi Ca Jesu",
+  "title_english": "Something For Jesus",
+  "hymnal_references": "CS 614 AH 242 CH 283",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Luyando lwa Mwami, Ndowaka ndipa;",
+        "Nda musungulila nkwe ndi jisi;",
+        "Nja kulumbaizya Mufutuli wangu,",
+        "Mulumbo ndaleta onse wako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A cuuno ca luse uci kombelela,",
+        "Nda langa kuli &#212;we Mwami Jesu,",
+        "Ndi gwasye O Mwami njumune Ciingano;",
+        "Ndiya ku mwiimbila a luyando."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndipa moyo wini usyomeka,",
+        "Kuti ndipe wako ciindi coonse;",
+        "Ndi nyone anguzu, Ndigwasye batete,",
+        "A kuyandaula ba soweki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Koonse nkwe ndi jisi, nja kumupa,",
+        "Mucindi ceelede, Mwami wangu;",
+        "Kuti nda mubona Mufutuli wangu;",
+        "Ndiya kukomana kutamani."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "O Tla Ema A Tiile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O tla ema a tiile, Joaloka lithaba;",
+        "Aphomole ka lefika, Ea ts’epang Jehova."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ho no se tse ka bolokang, Salema ea motle,",
+        "Ka matsoho a sa feleng, Ho bahalaleli"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Etsa molemo, Morena, Ho ba U ts’epileng,",
+        "Ba ituletseng linneteng, Molaong oa ’nete."
+      ]
+    }
+  ],
+  "revision": 1
+}

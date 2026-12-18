@@ -1,0 +1,66 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Kakanyo E Tee E Botse",
+  "title_english": "One Sweetly Solemn Thought",
+  "hymnal_references": "CH 352",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go tla kakanyo",
+        "Go nna e botse",
+        "Ke kgauswi le gae lehono",
+        "Go feta pele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgauswi gae",
+        "Legae la ka",
+        "Kgauswi gae lehono",
+        "Go feta pele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kgauswi ntlong ya Tate",
+        "Dintlong tše dintši",
+        "Kgauswi moo Jeso a bušago",
+        "Lewatleng le botse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgauswi gae",
+        "Legae la ka",
+        "Kgauswi gae lehono",
+        "Go feta pele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke kgauswi go ya gae",
+        "Ke rola merwalo",
+        "Sefapano sa maima",
+        "Ke rwala mphapahlogo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgauswi gae",
+        "Legae la ka",
+        "Kgauswi gae lehono",
+        "Go feta pele"
+      ]
+    }
+  ]
+}

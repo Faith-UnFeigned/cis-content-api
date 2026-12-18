@@ -1,0 +1,38 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Jubilosos Te Adoramos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jubilosos te adoramos, Deus da glória, Deus do amor.",
+        "Nosso coração transborda em louvor a Ti, Senhor.",
+        "Rompe as nuvens da tristeza, do pecado e do temor.",
+        "Doador da eterna graça, enche-nos de Teu amor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tua obras anunciam Teu poder e resplendor.",
+        "Céus e Terra cantam hinos em louvor a Ti, Senhor.",
+        "Vales, montes e campinas, lindos prados, verde mar,",
+        "Aves, fontes cristalinas, todos querem te adorar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aleluia, aleluia, a Jesus o Redentor!",
+        "Aleluia eternamente em louvor a Ti, Senhor",
+        "Ao Consolador dai glória, pois conforto e vida traz.",
+        "Aleluia ao Pai eterno, Deus da graça, Deus da paz!"
+      ]
+    }
+  ],
+  "revision": 1
+}

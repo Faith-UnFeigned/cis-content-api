@@ -1,0 +1,59 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "Wakwenera Ndi Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wakwenera ndi Yesu,",
+        "wakwenera ndi Yesu,",
+        "Wakwenera ndi Yesu, wakafwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntchindi HaLeLuya!",
+        "Mwimbe HaLeLuya!",
+        "Ntchindi Haleluya! kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ufumu winu wize",
+        "mumazge zakwananga,",
+        "Myaka chikwi yifike mwa'tuwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntchindi HaLeLuya!",
+        "Mwimbe HaLeLuya!",
+        "Ntchindi Haleluya! kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntheura nyengo",
+        "zose timtemwe,",
+        "timchindike,",
+        "Ku lupiri Ziyoni tim'wone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntchindi HaLeLuya!",
+        "Mwimbe HaLeLuya!",
+        "Ntchindi Haleluya! kwa Yesu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Themba Uthobele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xa sihamba neNkos’, Sinelizwi laYo,",
+        "Ikhanyisel’ indlela yethu, Senz’ intando yaYo,",
+        "Ihlala nathi ke, Kwa nabo bonk’ abavumayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thobelani nize nonwatyiswe,",
+        "Thembelani kuYesu, Nize nimthobele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Akukho bumnyama, Akukho namafu,",
+        "Xa sihamba naW’endleleni; Akukho loyiko,",
+        "Akukho nyembezi, Xa sithemba sikuthobele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thobelani nize nonwatyiswe,",
+        "Thembelani kuYesu, Nize nimthobele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umthwalo awukho, Alukho nosizi,",
+        "Usithwalela imithwalo; Akukho lahleko,",
+        "Akukho bunzima, Xa sithemba sikuthobela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thobelani nize nonwatyiswe,",
+        "Thembelani kuYesu, Nize nimthobele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Asinakulwazi Uthand’ olungaka,",
+        "’De sinikele konke kuYe; Kuba olo thando,",
+        "Kwanayo imfobe, Oyenzela abamthembayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thobelani nize nonwatyiswe,",
+        "Thembelani kuYesu, Nize nimthobele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Sohlala noYesu, sinobudlelane,",
+        "Sihamba sincokola naYe; Xa simsebenzela,",
+        "Akukho loyiko, Kuba simthemba simthobela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thobelani nize nonwatyiswe,",
+        "Thembelani kuYesu, Nize nimthobele."
+      ]
+    }
+  ],
+  "revision": 1
+}

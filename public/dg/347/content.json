@@ -1,0 +1,40 @@
+{
+  "index": "347",
+  "number": 347,
+  "title": "Dieu fait de nous...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dieu fait de nous en Jésus-Christ des hommes libres.",
+        "Tout vient de lui, tout est pour lui : qu'il nous délivre !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Peuple choisi pour témoigner de l'Évangile,",
+        "Laisse ta vie se ranimer aux sources vives !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Peuple choisi pour exister dans la prière,",
+        "Prends en tes mains le monde entier et sa misère !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Peuple choisi pour l'unité de tous tes frères,",
+        "Ouvre tes bras et reconnais les dons du Père !"
+      ]
+    }
+  ],
+  "revision": 1
+}

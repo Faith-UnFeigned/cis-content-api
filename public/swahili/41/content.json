@@ -1,0 +1,38 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "Roho Mtakatifu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Roho Mtakatifu, kiongozi amini,",
+        "Utushike mkono, tulio wasafiri,",
+        "Utupe kusikia, sauti ya upole,",
+        "“Msafiri fuata, naongoza nyumbani.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wewe ndiwe rafiki, msaada karibu,",
+        "‘Situache shakani, Na tukiwa gizani,",
+        "Utupe kusikia, sauti ya upole,",
+        "“Msafiri fuata, naongoza nyumbani.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Siku zetu za kazi, zikiwa zimekwisha,",
+        "Wala hatuna tamaa, ila mbingu na sala,",
+        "Utupe kusikia, sauti ya upole,",
+        "“Msafiri fuata, naongoza nyumbani.”"
+      ]
+    }
+  ],
+  "revision": 1
+}

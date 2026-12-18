@@ -1,0 +1,38 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "C’est en Sion",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "C’est en Sion qu’il règne, le Dieu de l’univers.",
+        "Autour de lui, nous, ses enfants, chantons-le de concert.",
+        "Nos cœurs, nos voix s’unissent pour le glorifier.",
+        "Dans sa maison, tous sont venus l’aimer, le rencontrer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "C’est en Sion qu’il règne, le Dieu des continents.",
+        "Il a créé les hauts sommets et les grands océans.",
+        "Il est le Dieu unique. À qui le comparer?",
+        "Car sa bonté n’a pas de fin : il veut tous nous sauver."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "C’est en Sion qu’il règne, le temps lui appartient.",
+        "Portons-lui donc en son saint lieu l’honneur qui lui revient.",
+        "Que dans son sanctuaire chacun tombe à genoux.",
+        "Il tient dans sa main nos destins : il est Seigneur de tous."
+      ]
+    }
+  ],
+  "revision": 1
+}

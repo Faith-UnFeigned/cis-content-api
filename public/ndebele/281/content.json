@@ -1,0 +1,53 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "Kwavela Inkanyezi Eb’suku",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwavel’ inkanyez’ ebusuku, Yakhanyiswa nguNkulunkulu",
+        "Im’sebe yahola izazi; Zaqondiswa kuMsindisi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusa khanya, kusa khanya, Inkanyezi ezintabeni!",
+        "Kusa khanya, kusa khanya Insindiso eNkosini"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zazi ngeM’bhalo iqiniso, Lenkanyezi ekhanyisayo;",
+        "Zalindel’ uk’khanya khashana, Oku nguKrestu indonsa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusa khanya, kusa khanya, Inkanyezi ezintabeni!",
+        "Kusa khanya, kusa khanya Insindiso eNkosini"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Solandel’ uk’khanya kwendulo, Loko kukhanya okwashiwo;",
+        "Solandela siy’ ezulwini, Sifike ‘kuphumuleni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kusa khanya, kusa khanya, Inkanyezi ezintabeni!",
+        "Kusa khanya, kusa khanya Insindiso eNkosini"
+      ]
+    }
+  ],
+  "revision": 1
+}

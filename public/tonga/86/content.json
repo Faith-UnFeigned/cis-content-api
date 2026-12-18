@@ -1,0 +1,41 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "A Mukombe Mwami",
+  "title_english": "O Worship The King",
+  "hymnal_references": "CS 335 AH 51 CH 75 SDAH 83",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Mukombe Mwami wa kujulu, A muimbe luyando lwa Leza;",
+        "Ntobo yesu a Mugwa syi a Conde Mupati, Ukankamanisya , Nguwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A muimbe nyonse luse lwakwe, Utupa muzenge a kumweka;",
+        "Uzuma muma kumbi a mujulu, Ulenda mumundima a muluwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bana batete a bateteete, Twasyoma muli ndimwe o Mwami",
+        "Mutubambe a luse lwenu buyo, Mulengi a Mugwa syi a Muvuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Luyando lwenu lutaambiki Lwaboneka &#212;muluwo, muzuba;",
+        "Luleenda &#212;malundu a &#212;mabanda; Lwaboneka mu mume a mu mvula"
+      ]
+    }
+  ]
+}

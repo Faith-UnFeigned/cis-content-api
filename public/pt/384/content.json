@@ -1,0 +1,65 @@
+{
+  "index": "384",
+  "number": 384,
+  "title": "Jesus me Guia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesus me guia, que prazer!",
+        "Que paz me vem ao coração!",
+        "Em todo transe em que estiver",
+        "Me guia sempre a Sua mão."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesus me guia, que prazer!",
+        "É Sua mão que me conduz.",
+        "Em cada passo me é mister",
+        "Que me dirija meu Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Às vezes, quando em aflição,",
+        "Em meio de perigo e dor,",
+        "Por água mansa ou bravo mar",
+        "Me guia a mão do meu Senhor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesus me guia, que prazer!",
+        "É Sua mão que me conduz.",
+        "Em cada passo me é mister",
+        "Que me dirija meu Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ajuda-me a não murmurar",
+        "Qualquer que seja a condição;",
+        "markdowne vou, pois guiarás",
+        "Com Tua mui bondosa mão."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesus me guia, que prazer!",
+        "É Sua mão que me conduz.",
+        "Em cada passo me é mister",
+        "Que me dirija meu Jesus."
+      ]
+    }
+  ],
+  "revision": 1
+}

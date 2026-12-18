@@ -1,0 +1,50 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Neem My Gevange Heer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Neem my gevange, Heer,",
+        "Dan word ek waarlik vry;",
+        "As U vir my die swaard hanteer,",
+        "Sal ek oorwinning kry.",
+        "Ek sink weg in die slyk",
+        "As ek alleen wil staan;",
+        "Maar as ek voor U krag beswyk",
+        "Dan gord ek sterkte aan."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "My hart is swak en broos,",
+        "Verraderlik soos wind;",
+        "In alles is dit rigtingloos",
+        "Tot dit 'n meester vind.",
+        "Daar kan geen vryheid wees",
+        "Voor ek in slawerny",
+        "U liefde dien, en onbevrees",
+        "U meesterskap bely."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "My wil is sonder krag",
+        "Tot ek myself onttroon;",
+        "Net na U wil in alles smag",
+        "En U as koning kroon.",
+        "Dan word ek nie verlei,",
+        "As sterk versoekings woed,",
+        "Want aan U boesem sag gevly,",
+        "Sal U my lewe voed."
+      ]
+    }
+  ],
+  "revision": 1
+}

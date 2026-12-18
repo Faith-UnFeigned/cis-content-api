@@ -1,0 +1,93 @@
+{
+  "index": "238",
+  "number": 238,
+  "title": "Gouru Bu, Goyeuru Matek",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gouru bu, goyeuru matek:",
+        "Yesu obiro kendo!",
+        "Jiwuru chunyu, jowuoth, weruru;",
+        "Yesu obiro kendo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu biro, biro kendo;",
+        "Yesu obiro kendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Landuru wachno e gode gi pap:",
+        "Yesu obiro kendo!",
+        "Nobi gi duong`, Nyarombo ma notho;",
+        "Yesu obiro kendo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu biro, biro kendo;",
+        "Yesu obiro kendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Landuru wachni e pinje duto:",
+        "Yesu obiro kendo!",
+        "Dho wedhe duto mond` owinj wachni:",
+        "Yesu obiro kendo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu biro, biro kendo;",
+        "Yesu obiro kendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Timbe mag piny nyiso ji duto wach;",
+        "Yesu obiro kendo!",
+        "Yembe- gapaka medo lando wach;",
+        "Yesu obiro kendo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu biro, biro kendo;",
+        "Yesu obiro kendo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mirimb jopiny miyowa yango wach;",
+        "Yesu obiro kendo!",
+        "Kwonde piny duto rieko medore;",
+        "Yesu obiro kendo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu biro, biro kendo;",
+        "Yesu obiro kendo."
+      ]
+    }
+  ],
+  "revision": 2
+}

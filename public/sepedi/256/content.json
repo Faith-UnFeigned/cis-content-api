@@ -1,0 +1,49 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Modimo Thušo Ya Rena",
+  "title_english": "O God, Our Help",
+  "hymnal_references": "CH 81 AH 58",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Modimo thušo ya rena",
+        "Tshepo ka mehla",
+        "Tshireletšo le sefefong",
+        "Gae la bosafelego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moriting wa terone",
+        "Go na le bakgethwa",
+        "Tsogo la 'Go le lekane",
+        "phemelo ya sebetša"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dithaba di sešo tša ba gona",
+        "'Fase le sešo la bopšwa",
+        "Go floga bosafelego",
+        "O dutše o le Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sekete sa mengwaga",
+        "Eke ke phirimo",
+        "Se ka ba bjalo ka meso",
+        "Pele go letšatši"
+      ]
+    }
+  ]
+}

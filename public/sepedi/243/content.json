@@ -1,0 +1,61 @@
+{
+  "index": "243",
+  "number": 243,
+  "title": "Tsoga Moya Wa Ka",
+  "title_english": "Praise My Soul, Arise",
+  "hymnal_references": "CS 123",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsoga moya wa ka",
+        "Tloga mo poifong ya 'Go",
+        "Tefelo ya madi e",
+        "Šetše ntefeletše",
+        "Monkemedi o teroneng",
+        "Monkemed o teroneng",
+        "Ina la ka atleng tša 'Gwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O phele 'godimong",
+        "Go tlo nkgopelala",
+        "Ka rato la Gagwe",
+        "ka madi a Gagwe",
+        "Ao a tšhologetšego bohle",
+        "Ao a tšhologetšego bohle",
+        "A gaša terone ya mogau"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mabadi a mahlano",
+        "A kwa khalfari",
+        "A nkišetša thapelo",
+        "A mpolelela ka kudu",
+        "Mme a re mo tshwarele hle",
+        "Mme a re Mo swarele hle",
+        "Se mo tlogelele go hwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tate o kwa",
+        "Mo tšwa wa Gagwe",
+        "A ka se fularele",
+        "Morwa wa Gagwe",
+        "O arabela mo mading",
+        "O arabela mo mading",
+        "A re ke tšwetšwe ke Modimo"
+      ]
+    }
+  ]
+}

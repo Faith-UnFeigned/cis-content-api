@@ -1,0 +1,56 @@
+{
+  "index": "290",
+  "number": 290,
+  "title": "Tinofara Kubatira Tenzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tinofara kubatira Tenzi, Tinobvuma kumubatira",
+        "Basa iro Tenzi anotipa, Tinoita nekutendeka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tomubatira, toenda mberi",
+        "Tine rufaro, Tomubatira",
+        "Pano mumunda wake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tinofara kuparadza shoko, Nerudo kune vanhu pasi",
+        "Jesu arikupenya kwaBaba, Anotipa zvikomborero"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tomubatira, toenda mberi",
+        "Tine rufaro, Tomubatira",
+        "Pano mumunda wake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nekupfava totevera Tenzi, Tinofamba nekuperera",
+        "Topangidza vamwe kuna Tenzi, Nevanyangadzi kugwayana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tomubatira, toenda mberi",
+        "Tine rufaro, Tomubatira",
+        "Pano mumunda wake"
+      ]
+    }
+  ],
+  "revision": 1
+}

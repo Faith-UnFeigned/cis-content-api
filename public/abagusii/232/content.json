@@ -1,0 +1,38 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Nay' Enchera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nay'enchera togotaniera",
+        "korw' amakweri;",
+        "Noyokorigia Tat'",
+        "amorigie goeta as'ore."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nay'ekeene ng'ana",
+        "yao eru' obongaini;",
+        "Naye okoru' obonga'ini",
+        "nagochen' enkoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nay' Encher', Ekeene,",
+        "'bogima many' enchera;",
+        "Torend' ekeene naki'",
+        "omogoko botambe."
+      ]
+    }
+  ],
+  "revision": 2
+}

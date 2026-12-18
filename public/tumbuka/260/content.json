@@ -1,0 +1,65 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Dambo La Byula",
+  "title_english": "Vale Of Beulah",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndapitira kusika kwa dambo la m'mapopa,",
+        "\"Mwe ndi dambo lakutowa zina lake Byula",
+        "Ndipo ndasangaso mose mwamera maluwa,",
+        "Muponoski lyo mwene wakwenda na ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dambo ByuLa, dambo ByuLa,",
+        "ndakunditowera,",
+        "Charu cha phangano",
+        "nkhuchiwonera pataLi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Palije mfwiri wakujandizga nthowa yane,",
+        "Ungweru wauchindami ndiwo ukuwala;",
+        "Kuchanya wakundimbira sumu zakunczga,",
+        "Wakukowerana makora kund pokerera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dambo ByuLa, dambo ByuLa,",
+        "ndakunditowera,",
+        "Charu cha phangano",
+        "nkhuchiwonera pataLi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "NKhurutako na chimwemwe ku msumba utuwa,",
+        "Chimwemwe chikungweruska nthowa nyengo zose,",
+        "Ndamujula vipata vya msumba wakuwala,",
+        "WSKambo uwo wam'ndifiska m'msumba wa chitemwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dambo ByuLa, dambo ByuLa,",
+        "ndakunditowera,",
+        "Charu cha phangano",
+        "nkhuchiwonera pataLi."
+      ]
+    }
+  ]
+}

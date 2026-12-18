@@ -1,0 +1,103 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Nyasae Karache Kogambia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyasae karache kogambia,",
+        "Ebisaku bi'ense eye;",
+        "Gatwarangerigw' ekin' ekio,",
+        "Nkogamba ki toragambwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nabobek' obori bwaye kiage,",
+        "N'omoiruro nayotugute;",
+        "Naki torab' as' ekin' ekio,",
+        "Rituko ri' okobokigwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Toigwe Yeso ogorotebia,",
+        "\"Mbuya mon'omosomb' one\";",
+        "Gose toserigwe kegima,",
+        "N'abanto ababe bonsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nabobek' obori bwaye kiage,",
+        "N'omoiruro nayotugute;",
+        "Naki torab' as' ekin' ekio,",
+        "Rituko ri' okobokigwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Gok' eker'aror' abaye,",
+        "Babwat' ekemanyererio;",
+        "Babeke chianga chindabu,",
+        "Batenene ang'e nere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nabobek' obori bwaye kiage,",
+        "N'omoiruro nayotugute;",
+        "Naki torab' as' ekin' ekio,",
+        "Rituko ri' okobokigwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tosabe rigoro twaganya,",
+        "chitaya chiaito chiogete,",
+        "Ker'omonywomi akorangeria,",
+        "Ntobe ang'e kogenda nka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nabobek' obori bwaye kiage,",
+        "N'omoiruro nayotugute;",
+        "Naki torab' as' ekin' ekio,",
+        "Rituko ri' okobokigwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Natomenye na gosemeria,",
+        "'S' okogany' engaki eyio",
+        "Ker' orogendo rwaerire,",
+        "Toikarans' as' obonene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nabobek' obori bwaye kiage,",
+        "N'omoiruro nayotugute;",
+        "Naki torab' as' ekin' ekio,",
+        "Rituko ri' okobokigwa?"
+      ]
+    }
+  ],
+  "revision": 2
+}

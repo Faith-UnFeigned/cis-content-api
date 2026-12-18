@@ -1,0 +1,84 @@
+{
+  "index": "064",
+  "number": 64,
+  "title": "Muudze Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Unoneta mwoyo wako here?",
+        "Muudze Jesu, Muudze Jesu",
+        "Unosuwa neurombo here?",
+        "Muudze Jesu ega"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muudze Jesu, Muudze Jesu",
+        "Shamwari yazikanwa",
+        "Hakuchina umwe wakadaro",
+        "Muudze Jesu ega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Masodziarikudonha here?",
+        "Muudze Jesu, Muudze Jesu",
+        "Mune zvitema zvaigwa here?",
+        "Muudze Jesu ega"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muudze Jesu, Muudze Jesu",
+        "Shamwari yazikanwa",
+        "Hakuchina umwe wakadaro",
+        "Muudze Jesu ega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Murikutya dambudzo’ro here?",
+        "Muudze Jesu, Muudze Jesu",
+        "Iye uchakubatsira iwe",
+        "Muudze Jesu ega"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muudze Jesu, Muudze Jesu",
+        "Shamwari yazikanwa",
+        "Hakuchina umwe wakadaro",
+        "Muudze Jesu ega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Watya rufu runouya here?",
+        "Muudze Jesu, Muudze Jesu",
+        "Unodisa umambo hwaJesu",
+        "Muudze Jesu ega"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muudze Jesu, Muudze Jesu",
+        "Shamwari yazikanwa",
+        "Hakuchina umwe wakadaro",
+        "Muudze Jesu ega"
+      ]
+    }
+  ],
+  "revision": 1
+}

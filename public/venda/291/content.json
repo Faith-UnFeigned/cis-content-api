@@ -1,0 +1,65 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "Zwo Fanela Ngwana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zwo fanelaho Ngwana",
+        "Ndi u rendwa nga misi",
+        "Zwo fanelaho Ngwana",
+        "Ye ya fa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda haleluya,",
+        "Thendo haleluya",
+        "Renda haleluya",
+        "Murena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muvhuso wau u de",
+        "U do fhelisa zwivhi",
+        "disa muvhuso wau",
+        "Mukhethwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda haleluya,",
+        "Thendo haleluya",
+        "Renda haleluya",
+        "Murena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nga ri mu shumele-vho",
+        "Nga lufuno ri rende",
+        "Ri tshi swika Tsioni",
+        "Ri vhone"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Renda haleluya,",
+        "Thendo haleluya",
+        "Renda haleluya",
+        "Murena"
+      ]
+    }
+  ],
+  "revision": 1
+}

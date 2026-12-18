@@ -1,0 +1,84 @@
+{
+  "index": "245",
+  "number": 245,
+  "title": "Palibe Dzina Lina",
+  "title_english": "No Other Name",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzina lokhalo la Yesu, Ndilo dzina lokoma;",
+        "Likondwetsa ’ngelo m’mwamba, Ndi Akhristu tonsefe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina, dzina, Palibe longa la Yesu,",
+        "Dzina, dzina, Palibe longa la Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dzina lokha ndi la Yesu, Pamene ndibvutika;",
+        "Dzina lokha ndi la Yesu pamene ndikondwera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina, dzina, Palibe longa la Yesu,",
+        "Dzina, dzina, Palibe longa la Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndikufuna kudzamwona, Podza mu’lemerero,",
+        "Ndidzamve Wacita bwino, Ndidzakondwererako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina, dzina, Palibe longa la Yesu,",
+        "Dzina, dzina, Palibe longa la Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngat’ afuna ngwire ntchito, M’munda wace wa mpesa,",
+        "Kuli bwino Yesu yekha, ’Dalitse ntchito zanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina, dzina, Palibe longa la Yesu,",
+        "Dzina, dzina, Palibe longa la Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ngat’afuna kuti ndife, Akhudze thupi langa,",
+        "Kukhale bwino ndi Yesu, Ndikhulupira mwa’ye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina, dzina, Palibe longa la Yesu,",
+        "Dzina, dzina, Palibe longa la Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

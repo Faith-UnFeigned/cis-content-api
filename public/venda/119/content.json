@@ -1,0 +1,68 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Gabelo li tanzwaho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kheli gabelo litswuku, lo tsa lo atama;",
+        "Yesu u a tshidza vhothe, U sumba nthoni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lutsinga kholu lwa u tamba, zwino ndi a tamba hafhu;",
+        "Kha hu rendwe ene Yesu, ndo tanzwiwa, ee o ntanzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi wana u sikwa huswa, hone malofhani;",
+        "Zwivhi zwothe zwi do fhela, zwa fa nga Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lutsinga kholu lwa u tamba, zwino ndi a tamba hafhu;",
+        "Kha hu rendwe ene Yesu, ndo tanzwiwa, ee o ntanzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi tshimbila ndi tshedzani, ndi tshi ya tadulu;",
+        "Nguvho dzanga dzo tanzwiwa, nga Yesu Murena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lutsinga kholu lwa u tamba, zwino ndi a tamba hafhu;",
+        "Kha hu rendwe ene Yesu, ndo tanzwiwa, ee o ntanzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi tshimangadzo tsha Yesu, tsha u rengwa hanga;",
+        "Ndi Yesu a zwi divhaho, zwa u tshidzwa hanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lutsinga kholu lwa u tamba, zwino ndi a tamba hafhu;",
+        "Kha hu rendwe ene Yesu, ndo tanzwiwa, ee o ntanzwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

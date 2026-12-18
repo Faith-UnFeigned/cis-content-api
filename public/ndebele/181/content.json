@@ -1,0 +1,59 @@
+{
+  "index": "181",
+  "number": 181,
+  "title": "Ekulindeni Nasekuqapheleni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Is’khathi a saziwa sona, Ayobuya ngaso lapha;",
+        "Kumbe kuyakuba ‘ntambama, Kumb’ ebusuku impela:",
+        "Kumb’ ekuthatheni kokusa, Mani qaphele, ni lunge;",
+        "Zi ngabocima izibani, Ma si mlinde, si mqaphele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda qaphela, Linda qaphela,",
+        "Linda qaphela, Si qaphela Wena Nkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngomsa wAkhe ngi yakhumbula, Intengo a s’thenge ngaYo.",
+        "Wa shiy’ izindlu zobukhosi, Weza lapha emhlabeni;",
+        "Ngi yazi kuhle eNkosini, Uma thina esifele,",
+        "Izosifumanisa sonke Si lindele, si qaphele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda qaphela, Linda qaphela,",
+        "Linda qaphela, Si qaphela Wena Nkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O! Jesu Wena, Mhlengi wami, U yalaz’ ithemba lami;",
+        "Eliyakubona ngamehlo, Nxa se ngi kuzw’ u ‘thi, Woza.",
+        "Abanye, bona ba ngesaba Nxa u qhamuka, Mahluli,",
+        "Qa, mina ngi thol’ isihlobo Ngi zolinda, ngi qaphele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Linda qaphela, Linda qaphela,",
+        "Linda qaphela, Si qaphela Wena Nkosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

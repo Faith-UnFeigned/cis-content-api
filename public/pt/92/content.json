@@ -1,0 +1,38 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "Eu Te Amo, Meu Mestre",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eu Te amo, meu Mestre, meu bom Salvador;",
+        "Năo posso em palavras contar este amor.",
+        "Eu Te amo deveras, pra sempre direi;",
+        "E pelos meus atos o confirmarei."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Que grande ventura, que glória, meu Deus,",
+        "Saber que em breve eu vou para os Céus!",
+        "De longe diviso as glórias do além;",
+        "Oh, como eu almejo fruí-las também!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Teu nome eu exalto, ó Rei de Salém,",
+        "Pois sempre Teus filhos nos braços susténs.",
+        "Eu quero louvar-Te, cantar Teu amor.",
+        "Eu Te amo, meu Mestre, meu bom Salvador."
+      ]
+    }
+  ],
+  "revision": 1
+}

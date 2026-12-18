@@ -1,0 +1,77 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Ciindi Cilelekedwe Ca Kupaila",
+  "title_english": "Blessed Hour Of Prayer",
+  "hymnal_references": "CS 270 AH 265 CH 324 SDAH 501",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cindi ca kupaila, Myoyo nili nyansya",
+        "Twa bungana kwa Jesu, Mwenzuma mwini",
+        "Na twabula lusyomo, Ula kutu bamba",
+        "Mucelo usilika, Bonse ba katede."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I Ku paila, Iku paila, Mucelo usilika,",
+        "Ndayanda kuba kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cindi ca ku paila, Nabola afwafwi;",
+        "Mufutuli a luse kumvwa banakwe;",
+        "Tula bika mapenzi, Ku maulu akwe,",
+        "Mucelo usilika, bonse ba katede."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I Ku paila, Iku paila, Mucelo usilika,",
+        "Ndayanda kuba kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cindi ca ku paila, Bonse iba sunkwa;",
+        "Ni ba leta mapenzi ku Mufutuli,",
+        "A moyo I wa luse, Ula gusya kusa,",
+        "Mucelo usilika, bonse ba katede."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I Ku paila, Iku paila, Mucelo usilika,",
+        "Ndayanda kuba kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Cindi ca ku paila,Twa syoma twa kondwa;",
+        "Kuti izileleko ula ku tupa,",
+        "Muku syoma ku zwide, Twazwa mu mapenzi;",
+        "Mucelo usilika, Ndayanda kuba kwako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I Ku paila, Iku paila, Mucelo usilika,",
+        "Ndayanda kuba kwako."
+      ]
+    }
+  ]
+}

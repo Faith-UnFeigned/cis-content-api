@@ -1,0 +1,74 @@
+{
+  "index": "041",
+  "number": 41,
+  "title": "Un enfant est né",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Un enfant est né",
+        "Qui n’a pas même un toit.",
+        "Un enfant est né,",
+        "Sans tapage et sans bruit.",
+        "Tout au bout de la nuit,",
+        "Un enfant est né :",
+        "La fleur de notre joie!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Un enfant est né,",
+        "Bergers, réveillez vos bêtes.",
+        "Un enfant est né,",
+        "Bergers, venez à la fête."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Un enfant est né,",
+        "Une étoile en ses yeux.",
+        "Un enfant est né,",
+        "Il n’a pas de berceau :",
+        "L’étable est son château.",
+        "Un enfant est né :",
+        "Le fils de notre Dieu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Un enfant est né,",
+        "Bergers, réveillez vos bêtes.",
+        "Un enfant est né,",
+        "Bergers, venez à la fête."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Un enfant est né,",
+        "Dieu habite avec nous.",
+        "Un enfant est né,",
+        "Dieu a pris froid et faim.",
+        "Pour nous tendre la main,",
+        "Un enfant est né :",
+        "Un pauvre sans le sou."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Un enfant est né,",
+        "Bergers, réveillez vos bêtes.",
+        "Un enfant est né,",
+        "Bergers, venez à la fête."
+      ]
+    }
+  ],
+  "revision": 1
+}

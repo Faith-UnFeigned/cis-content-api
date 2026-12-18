@@ -1,0 +1,53 @@
+{
+  "index": "193",
+  "number": 193,
+  "title": "Indlela yAkhe Nawe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U thand’ ukuphil’ uJesu u msulwa na? U ngahamba naYe engcingweni na?",
+        "Kamb’ u ngamnika yonk’ imthwalo athwale na? Vumel’ intando yAkhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amandl’ Akhe angakuphendula, Igazi lAkhe li ngak’ khulula",
+        "Uthando lwAkhe lu gcwale kuwe; U thand’ u vumel’ intando yAkhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U vum’ akukhulule, wenz’ aku shoyo na? U thand’ ukuthul’ u dele konke na?",
+        "U fun’ akusindise ungab’ u sawa na? Vumel’ intando yAkhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amandl’ Akhe angakuphendula, Igazi lAkhe li ngak’ khulula",
+        "Uthando lwAkhe lu gcwale kuwe; U thand’ u vumel’ intando yAkhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U thand’ ukuphumul’ embusweni wAkhe na? Wazini akusiza ngayo wena?",
+        "U ngamsebenzela ngako konk’ onako na? Vumel’ intando yAkhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amandl’ Akhe angakuphendula, Igazi lAkhe li ngak’ khulula",
+        "Uthando lwAkhe lu gcwale kuwe; U thand’ u vumel’ intando yAkhe."
+      ]
+    }
+  ],
+  "revision": 1
+}

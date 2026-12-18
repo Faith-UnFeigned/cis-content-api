@@ -1,0 +1,93 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Tikum'wongani Fumu",
+  "title_english": "We Praise Thee, O God",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tikum'wongani, Fumu ya uchizi,",
+        "M'katuma mponoski kufwira ise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya timchindike,",
+        "Haleluya Amen,",
+        "Haleluya timsopenge,",
+        "Chiuta withu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tikuwongaso Chiuta wa mphavu,",
+        "Chifukwa cha Mzimu winu mutuwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya timchindike,",
+        "Haleluya Amen,",
+        "Haleluya timsopenge,",
+        "Chiuta withu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tim'chindikenge, mwana wa mberere;",
+        "Uyo wakafwira kutiwombola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya timchindike,",
+        "Haleluya Amen,",
+        "Haleluya timsopenge,",
+        "Chiuta withu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tikum 'wongani, Fumu ya uchizi,",
+        "Mwe mukatigula na ndopa zinu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya timchindike,",
+        "Haleluya Amen,",
+        "Haleluya timsopenge,",
+        "Chiuta withu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Tipamphuskeni mu chitemwa chinu,",
+        "Mtibuske na moto wa Mzimu winu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya timchindike,",
+        "Haleluya Amen,",
+        "Haleluya timsopenge,",
+        "Chiuta withu."
+      ]
+    }
+  ]
+}

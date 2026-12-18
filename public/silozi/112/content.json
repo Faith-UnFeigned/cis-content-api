@@ -1,0 +1,40 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Ku Lumbwe Kutwano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku lumbwe kutwano ya batu ba Jesu,",
+        "Kopano ya mihupulo, 'nge ya kwa halimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fa pila lubona lwa itapelela,",
+        "Ka mihupulo ye swana ni mwa pilaelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu fane butata ni milwalo cwalo,",
+        "Mi ka linako ze n'ata lwa itilelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha lu kauhana, ku lu fa maswabi,",
+        "Kono ka pilu ilin'wi, lu ka yo kopana."
+      ]
+    }
+  ],
+  "revision": 1
+}

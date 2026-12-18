@@ -1,0 +1,65 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Balekel’ Is’lingo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Balekel’ isilingo, unyamalale;",
+        "Kunqoba kosiza uzuz’ omunye.",
+        "Zam’ uye phambili, yeka ulunya.",
+        "Hlal’ ubhek’ uJesu, woku phephisa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlala ucel’ uJesu,",
+        "Akugcine ngamandla.",
+        "Yen’ uyelekelela;",
+        "Woku phephisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Shiy’ ukonakala, lahl’ ukwethuka;",
+        "Ungaphaphi ngeze kukaJehova.",
+        "Cabang’ ukhuthale, yiba nomusa.",
+        "Hlal’ ubhek’ uJesu, wokuphephisa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlala ucel’ uJesu,",
+        "Akugcine ngamandla.",
+        "Yen’ uyelekelela;",
+        "Woku phephisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yena onqobile, uzakuvuzwa",
+        "Sonqoba ngenkolo, noma sisawa",
+        "uMsindisi wethu wosiph’ amandla,",
+        "Hlal’ ubhek’ uJesu, wokuphephisa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlala ucel’ uJesu,",
+        "Akugcine ngamandla.",
+        "Yen’ uyelekelela;",
+        "Woku phephisa."
+      ]
+    }
+  ],
+  "revision": 1
+}

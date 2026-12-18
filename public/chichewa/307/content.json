@@ -1,0 +1,41 @@
+{
+  "index": "307",
+  "number": 307,
+  "title": "Munthu Wa Zisoniyo",
+  "title_english": "Man Of Sorrows",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munthu wa zisoniyo, Timcha dzina lacelo,",
+        "Mpulumutsi dzinanso, Aleluya, Ndinu Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anapeputsidwako, Nandifera m’mtandamo",
+        "Anandiombolayo, Aleluya, ndinu Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anapacikidwatu, Natha nchito yace myu!",
+        "Anakwera mmwamba du! Aleluya, ndinu Yesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Adzabwera Iyenso, Kudzatenga acewo",
+        "Nyimbo tidzayimbanso, Aleluya, Ndinu Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

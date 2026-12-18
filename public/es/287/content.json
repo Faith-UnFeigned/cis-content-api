@@ -1,0 +1,65 @@
+{
+  "index": "287",
+  "number": 287,
+  "title": "Rey de mi vida",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rey de mi vida tú eres hoy;",
+        "en ti me gloriaré;",
+        "yo por tu cruz salvado soy:",
+        "no te olvidaré."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Después de tu Getsemaní,",
+        "subiste a la cruz más cruel;",
+        "todo sufrió tu amor por mí:",
+        "yo quiero serte fiel."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mas vi la luz amanecer",
+        "de la eternidad;",
+        "te vi, Señor, aparecer",
+        "con inmortalidad."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Después de tu Getsemaní,",
+        "subiste a la cruz más cruel;",
+        "todo sufrió tu amor por mí:",
+        "yo quiero serte fiel."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rey de mi vida, Rey de luz,",
+        "en ti me gloriaré;",
+        "por mí moriste en la cruz:",
+        "no te olvidaré."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Después de tu Getsemaní,",
+        "subiste a la cruz más cruel;",
+        "todo sufrió tu amor por mí:",
+        "yo quiero serte fiel."
+      ]
+    }
+  ],
+  "revision": 1
+}

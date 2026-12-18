@@ -1,0 +1,66 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Nasamba Ndupi Shandi",
+  "title_english": "I Washed My Hands",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nasamba ndupi shandi,",
+        "Bwino bwino tutu;",
+        "Nashiashima Yesu",
+        "Kumubombela pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imwe tumakasa,",
+        "Mulentwala kwi,",
+        "Fyonse muli Yesu,",
+        "Nkaya cita fye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndemweba imwe matwi",
+        "Mumfwe amashiwi,",
+        "Umulimo usuma",
+        "Ndupi shilecita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imwe tumakasa,",
+        "Mulentwala kwi,",
+        "Fyonse muli Yesu,",
+        "Nkaya cita fye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na mensa tulemona",
+        "Imilimo yonse,",
+        "Yanjishibisho bubi",
+        "Lelo ne nshiku pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imwe tumakasa,",
+        "Mulentwala kwi,",
+        "Fyonse muli Yesu,",
+        "Nkaya cita fye."
+      ]
+    }
+  ],
+  "revision": 1
+}

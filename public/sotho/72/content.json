@@ -1,0 +1,53 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Kahlolo E Beiloe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kahlolo e teng khoro li butsoe; Re tla ema joang tsatsing leo,",
+        "Ho ahloloa bobe le botle; Moahloli ha tla ahlola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla ema joang tsatsing leo, Re tla ema joang tsatsing leo;",
+        "Na ekaba re tla fumanoa Re haelloa kapa re hlatsoitsoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kahlolo ea tla qala ka bafu, Ba phelang ba tla latela;",
+        "Kahlolo ea Hae e tla ema, Teng khorong tsona tsa Molimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla ema joang tsatsing leo, Re tla ema joang tsatsing leo;",
+        "Na ekaba re tla fumanoa Re haelloa kapa re hlatsoitsoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re tla ema joang ho batlisisoeng, Libe tsa rona ba li senoloa,",
+        "Melato e ahlotsoe hohle—hohle; Ho se teng boikarabelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tla ema joang tsatsing leo, Re tla ema joang tsatsing leo;",
+        "Na ekaba re tla fumanoa Re haelloa kapa re hlatsoitsoe."
+      ]
+    }
+  ],
+  "revision": 1
+}

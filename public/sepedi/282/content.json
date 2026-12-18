@@ -1,0 +1,51 @@
+{
+  "index": "282",
+  "number": 282,
+  "title": "Harepa Tše Masome A Dikete",
+  "title_english": "Ten Thousand Harps",
+  "hymnal_references": "CS 342",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekwang mantšu a bontšintši",
+        "A tumiša godimong",
+        "Go lethabo Jeso o buša gona",
+        "Modimo wa lerato",
+        "Bona o dutše teroneng",
+        "Jeso o buša lefase",
+        "Haleluya, Haleluya",
+        "Haleluya, Amen"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kgoši ya kgalalelo",
+        "O buše ka bosafelego",
+        "Ga go se ka kgaoganyago",
+        "Ba Gago 'ratong la 'Go",
+        "Ke bao e lego lethabo",
+        "Go bona sefahlogo sa Gago",
+        "Haleluya, Haleluya",
+        "Haleluya, Amen"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Phakisa o tle M'phološi",
+        "Letšatši la kgalalelo",
+        "Ga go ešo goelelwa gore",
+        "Lefase le a feta",
+        "Re tlo opela re re",
+        "Kgalalelo go Kgoši'",
+        "Haleluya, Haleluya",
+        "Haleluya, Amen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "I Will Never Leave Thee.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I will never, never leave thee,",
+        "I will never thee forsake;",
+        "I will guide, and save, and keep thee,",
+        "For my name and mercy’s sake;",
+        "Fear no evil, Fear no evil,",
+        "Only all my counsel take."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "When the storm is raging round thee,",
+        "Call on me in humble prayer;",
+        "I will fold my arms around thee,",
+        "Guard thee with the tend’rest care;",
+        "In the trial, In the trial,",
+        "I will make thy pathway clear."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "When the storm is raging round thee,",
+        "Call on me in humble prayer;",
+        "I will fold my arms around thee,",
+        "Guard thee with the tend’rest care;",
+        "In the trial, In the trial,",
+        "I will make thy pathway clear."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "When thy soul is dark and clouded,",
+        "Filled with doubt, and grief and care;",
+        "Through the mists by which ‘tis shrouded,",
+        "I will make the light appear,",
+        "And the banner, and the banner,",
+        "Of my love I will appear"
+      ]
+    }
+  ],
+  "revision": 1
+}

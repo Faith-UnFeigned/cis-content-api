@@ -1,0 +1,41 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "Kweenda Afwaafwi",
+  "title_english": "O For A Closer Walk!",
+  "hymnal_references": "CS 160 AH 310 CH 383 SDAH 315",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuenda munsi a Leza, Mububambe bwa julu;",
+        "Kusalala ku mweke munzila ya Ciingano."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kopiluka osalala, Otupa ku lyokezya;",
+        "Nsiyandi zibi zyaka ndipa kusiya ndiwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndakali wakukomana Ndici ziyeya zyoonse;",
+        "Zyandi siila kucisa, Nyika tindi ponyi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nenda zyiba cikozyano, Eco ncendiyandisya;",
+        "Ndigwasye cizwe ku cuno cako ndikukombe."
+      ]
+    }
+  ]
+}

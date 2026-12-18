@@ -1,0 +1,38 @@
+{
+  "index": "187",
+  "number": 187,
+  "title": "Luimbo Lwa U Onesana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Muphulusi ri a imba hafhu,",
+        "Phisalema dza u onesana,",
+        "Ro lavhelesa u shudufhadzwa,",
+        "Kha ri fhiwe ipfi la mulalo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ri vhuye ri tuwe nga mulalo,",
+        "Ri tshi vuwa naho ri tshi lala,",
+        "Linda milomo na mbilu dzashu",
+        "Musi ri tshi bva kha ino nndu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri fhe-vho mulalo vhutshiloni,",
+        "U ri fhumudze na zwililoni,",
+        "Musi u tshi vho do ri zwo fhela,",
+        "Khotsi ri vhidze ri do awela."
+      ]
+    }
+  ],
+  "revision": 1
+}

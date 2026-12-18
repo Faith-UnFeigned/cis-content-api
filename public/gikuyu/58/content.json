@@ -1,0 +1,38 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "We Roho Mutheru Ma (NZK 41)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "We Roho Mũtheru ma, We mũtongoria wa ma,",
+        "ũtũnyite moko riu rũgendo-ini rũrũ.",
+        "Tũigue mũgambo waku, Mũgambo mũhoreri,",
+        "“Mũgendi ũka hari nii,  ningũgũkinyia mũcii.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "We nowe murata ki, uteithio wa  hakuhi",
+        "Nina nganja na guoya, Hindi iria twi nduma-inĩ,",
+        "Tũigue mũgambo waku, Mũgambo mũhoreri,",
+        "“Mũgendi ũka hari nii,  ningũgũkinyia mũcii.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wira witu wathira, Tũninirwo minoga,",
+        "Twiriragirie igũrũ, Na ngatho na mahoya,",
+        "Tũigue mũgambo waku, Mũgambo mũhoreri,",
+        "“Mũgendi ũka hari nii,  ningũgũkinyia mũcii.”"
+      ]
+    }
+  ],
+  "revision": 1
+}

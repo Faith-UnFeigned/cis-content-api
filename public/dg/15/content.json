@@ -1,0 +1,44 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Gloire! Gloire! Gloire!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gloire! Gloire! Gloire!",
+        "Dieu dans son temple,",
+        "Exerce son règne sur terre et dans les cieux.",
+        "Gloire! Gloire! Gloire!",
+        "L’univers contemple",
+        "Sa majesté qui remplit le saint lieu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gloire! Gloire! Gloire!",
+        "Les coeurs des anges,",
+        "En chants alternés, disent : « Saint est l’Éternel ».",
+        "Gloire! Gloire! Gloire!",
+        "Digne de louange",
+        "Est le grand Dieu adoré dans le ciel."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gloire! Gloire! Gloire!",
+        "Partout sur terre,",
+        "Les hommes aussi célèbrent le Créateur.",
+        "Gloire! Gloire! Gloire!",
+        "Au Dieu trinitaire :",
+        "Au Père et Fils et Saint-Esprit l’honneur."
+      ]
+    }
+  ],
+  "revision": 1
+}

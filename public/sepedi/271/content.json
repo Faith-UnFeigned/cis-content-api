@@ -1,0 +1,57 @@
+{
+  "index": "271",
+  "number": 271,
+  "title": "Le Ge Šetše E Le Tše Dikhubedu.",
+  "title_english": "Tho' Your Sins Be As Scarlet",
+  "hymnal_references": "CS 79",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Le ge di kaba khubedu",
+        "Di tlo ba tšhweu - tšhweu",
+        "Le ge di kaba khubedu",
+        "Di tlo ba tšhweu, tšhweu",
+        "Le ge di kaba bja ka letsoku",
+        "Di tlo šweufala",
+        "Le ge di ka hibila",
+        "Le ge di ka hibila",
+        "Di tlo ba bjaka lehlwa",
+        "Di tlo ba bja ka lehlwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ekwa lentšu le go kgopelago",
+        "Boela go Modimo!",
+        "Ekwa lentšu le go kgopelago",
+        "Boela go Modimo!",
+        "O pelo hlomogi ka kudu",
+        "Gomme o lerato",
+        "Ekwa lentšu le go kgopelago",
+        "Boela go Modimo!",
+        "Ekwa lentšu le go kgopelago",
+        "Boela go Modimo!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O swarela phošo tša Gago",
+        "Gomme o tlo di lebala",
+        "O swarela phošo tša Gago",
+        "Gomme o tlo di lebala",
+        "Lebelelang go Nna batho bohle",
+        "Go bolela Modimo",
+        "O swarela diphošo tša Go",
+        "Gomme o llo di lebala",
+        "O swarela diphošo tša Go",
+        "Gomme o tlo di lebala"
+      ]
+    }
+  ]
+}

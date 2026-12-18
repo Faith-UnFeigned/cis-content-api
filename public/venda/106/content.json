@@ -1,0 +1,53 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Ri Fhate Kha Tombo li Tshilaho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ri fhata kha tombo li tshilaho, Yesu tombo la kale,",
+        "Ndi hone ri tshi do khuda, Mudzinginyo na milingo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do fhata-ha, Ri do fhata-ha,",
+        "Ri do fhata kha Kristo tombo lo khwathaho la Maanda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "vhanwe vha fhata mutavhani, na kha lupfumo lwa shango,",
+        "vhanwe vho di tika zwivhini, kha dakalo la shango."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do fhata-ha, Ri do fhata-ha,",
+        "Ri do fhata kha Kristo tombo lo khwathaho la Maanda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fhata kha tombo la u khwatha, kha murango wo khwathaho,",
+        "Ene fulufhelo la kale, la u tshidzwa ha vhathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do fhata-ha, Ri do fhata-ha,",
+        "Ri do fhata kha Kristo tombo lo khwathaho la Maanda"
+      ]
+    }
+  ],
+  "revision": 1
+}

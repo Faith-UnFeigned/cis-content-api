@@ -1,0 +1,93 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "Zororo Ravakaneta",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kune musha wevatsvene, Vozorora munyika",
+        "Uko muponesi wangu, Akandigadzirira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune zororo ikoko, kunezororo ikoko",
+        "Kune zororo ikoko, ravakaneta",
+        "Pamhendero yeJordani, Nemumunda weEdeni",
+        "Panomuti weupenyu kunezororo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Andigadzirira imba, Inogara narini",
+        "Kwandichazogara hangu, Kunyika iyo itsva"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune zororo ikoko, kunezororo ikoko",
+        "Kune zororo ikoko, ravakaneta",
+        "Pamhendero yeJordani, Nemumunda weEdeni",
+        "Panomuti weupenyu kunezororo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hakuzovi nekurwara, Hakunazve urombo",
+        "Asi ndicha pfekedzwazve, Chiremba cheupenyu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune zororo ikoko, kunezororo ikoko",
+        "Kune zororo ikoko, ravakaneta",
+        "Pamhendero yeJordani, Nemumunda weEdeni",
+        "Panomuti weupenyu kunezororo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hakuzovi norufu zve, Rumborera ruchabva,",
+        "Vaponeswa vachafara kuna Jesu ouya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune zororo ikoko, kunezororo ikoko",
+        "Kune zororo ikoko, ravakaneta",
+        "Pamhendero yeJordani, Nemumunda weEdeni",
+        "Panomuti weupenyu kunezororo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Imbayi vadyi venhaka, Farai muchienda",
+        "Muchazozarurirwazve, Mazambara eZioni"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kune zororo ikoko, kunezororo ikoko",
+        "Kune zororo ikoko, ravakaneta",
+        "Pamhendero yeJordani, Nemumunda weEdeni",
+        "Panomuti weupenyu kunezororo"
+      ]
+    }
+  ],
+  "revision": 1
+}

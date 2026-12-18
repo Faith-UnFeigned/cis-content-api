@@ -1,0 +1,59 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Lebelang Le Rapele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lebela nako ha eo,U lebele kajeno,",
+        "Lebela u se hlolehe,Rapela Mokreste;",
+        "Lebela nama ea tseta,’me sera ke see matla,",
+        "U lebele monyali,Leha a ka lieha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lebela u rapele,Lebela rapela,rapela;",
+        "Lebela lefifing le mots’ehare Mokreste lebela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U leleke le boroko, Tlosa le pelaelo;",
+        "U ts’episitsoe moputso, phomolong holimo,",
+        "Lebela ’me u rapele, Eena ’Moloki oa hao,",
+        "O u utloetse bohloko, A ba a rotha mali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lebela u rapele,Lebela rapela,rapela;",
+        "Lebela lefifing le mots’ehare Mokreste lebela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U ts’epe Jesu fela, U hlokomele sera;",
+        "U nke lihlomo tsa hao, lebela morena;",
+        "Letsatsi ha le chabile, U se ke ua lieha,",
+        "Hona nakong eona eo, U lebele mokreste."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lebela u rapele,Lebela rapela,rapela;",
+        "Lebela lefifing le mots’ehare Mokreste lebela."
+      ]
+    }
+  ],
+  "revision": 1
+}

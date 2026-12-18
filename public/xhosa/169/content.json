@@ -1,0 +1,58 @@
+{
+  "index": "169",
+  "number": 169,
+  "title": "Ndlalifa Yombuso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndlalifa yombuso mus’ ukulala,",
+        "Kufuphi nekhay’ ulalelani?",
+        "Vuka, phaphama, hloma izikhali;",
+        "Khalipha, ixesha liyadlula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndlalifa yombuso sukulibala;",
+        "Umvuzo waKho ukhon’ ekhaya,",
+        "Vuka, lungisa iNkosi iyeza,",
+        "Khauleza, hlangabeza iNkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Izizwe zomhlaba ziyahlokoma,",
+        "Ziyathuthumela kukoyika;",
+        "Mamela iinqwelo ziyazongoma;",
+        "Ndlalifa, musa ukulibala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ungalandeli izinto zomhlaba,",
+        "Phawul’ uzuko lwazo luyadaka;",
+        "Ziqhawul’ imbophelelo zotshaba;",
+        "Ndlalifa, zinikel’ umva zonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ncin’ iliso uphakamis’ intloko;",
+        "Lindela uzuko lukaYesu;",
+        "Bona! Kukufuphi sekufikile;",
+        "Ndlalifa, gcoba, nize nicule."
+      ]
+    }
+  ],
+  "revision": 1
+}

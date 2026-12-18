@@ -1,0 +1,84 @@
+{
+  "index": "044",
+  "number": 44,
+  "title": "Kutanga Muponesi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Apo basa rapera, ndinoenda kumusha,",
+        "Uko kufa kunopfeka kusafa,",
+        "Ndicham’ziva M’ponesi apo achazouya,",
+        "Iye anondigashira mumusha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndicham’ziva ndicham’ziva,",
+        "Apo tichazomira naye,",
+        "Ndicham’ziva ndicham’ziva,",
+        "Ne marwadzo mumaoko ake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndichazofara kwazvo kuona usu hwake,",
+        "Nekupenya kwemaziso ake’wo,",
+        "Moyo wangu kum’kudza nge rudo’rwo nemutsa",
+        "Anondigadzira musha kum’soro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndicham’ziva ndicham’ziva,",
+        "Apo tichazomira naye,",
+        "Ndicham’ziva ndicham’ziva,",
+        "Ne marwadzo mumaoko ake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinotondera avo vadikanwi vakafa,",
+        "Kuti ngerufu tapatsana navo,",
+        "Apo Jesu auya navo tichasangana,",
+        "Asi ndichatanga kuona Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndicham’ziva ndicham’ziva,",
+        "Apo tichazomira naye,",
+        "Ndicham’ziva ndicham’ziva,",
+        "Ne marwadzo mumaoko ake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Achanditungamira kupinda mazambara,",
+        "Apo tisingazovi neurombo,",
+        "Ndichaimba nevese rwiyo’rwo rwekufara",
+        "Asi ndichatanga kuona Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndicham’ziva ndicham’ziva,",
+        "Apo tichazomira naye,",
+        "Ndicham’ziva ndicham’ziva,",
+        "Ne marwadzo mumaoko ake"
+      ]
+    }
+  ],
+  "revision": 1
+}

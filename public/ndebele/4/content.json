@@ -1,0 +1,68 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "U Yeza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imnand’ indab’ endlebeniyesihambi, Esazulakudenekhaya!",
+        "Ku seduzeabuyengodum’ uMhlengi; Masiny’ uMbus’ u fike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza, u yeza, masinyane, U yez’ emhlabenilapha;",
+        "Izihambizonazifumanise IkhayaloMsindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bonke labo abakade ba ngcwatshwayo, Ba zovuka ekupheleni.",
+        "Ye nabasolwandle olujulileyo; Ukuphila bokufumana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza, u yeza, masinyane, U yez’ emhlabenilapha;",
+        "Izihambizonazifumanise IkhayaloMsindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwelisha ilizwe si zohlanganiswa;   Si hub’ ingoma yobukhosi",
+        "Nabavela eNyakatho ba zokuza,  Ba khonz’ iNkosi yamakhosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza, u yeza, masinyane, U yez’ emhlabenilapha;",
+        "Izihambizonazifumanise IkhayaloMsindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Haleluya, amen! Haleluya futhi; Ngokwethembeka sobakhona.",
+        "Lindani, thembani, kube isikhathi; Umqhele sesowufumana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yeza, u yeza, masinyane, U yez’ emhlabenilapha;",
+        "Izihambizonazifumanise IkhayaloMsindisi."
+      ]
+    }
+  ],
+  "revision": 1
+}

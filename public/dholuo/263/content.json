@@ -1,0 +1,65 @@
+{
+  "index": "263",
+  "number": 263,
+  "title": "Ji Noyud Mor Ka Tich Orumo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ji noyud mor ka tich orumo,",
+        "ka jo keyo biro gi cham",
+        "Ma gikelo ni Ruoth maduong`,",
+        "E Jerusalem Manyien."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mor, mor, mor nobedi maduong`,",
+        "Mor, mor, ma ok enorum;",
+        "Mor, mor, Ndalono chiegini",
+        "Ma tich biro rumoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wanawer wende mamit chieng`no,",
+        "wanayud mor ngang` e chunywa,",
+        "Kwadendo Ruodhwa nyaka chieng`",
+        "E Jerusalem Manyien."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mor, mor, mor nobedi maduong`,",
+        "Mor, mor, ma ok enorum;",
+        "Mor, mor, Ndalono chiegini",
+        "Ma tich biro rumoe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jo keyo noyudi mor maduong`,",
+        "kod kwonde bet ma nyaka chieng`,",
+        "Yesu Ruoth oseloso",
+        "E Jerusalem Manyien."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mor, mor, mor nobedi maduong`,",
+        "Mor, mor, ma ok enorum;",
+        "Mor, mor, Ndalono chiegini",
+        "Ma tich biro rumoe."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,65 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Deus é nosso Pai Amado",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jamais teu coraçăo se turbe,",
+        "Nem nele haja algum temor;",
+        "Pois Deus, do Céu, de ti bem cuida;",
+        "Oh, confia em teu Senhor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Deus é nosso Pai amado,",
+        "Que das aves zela bem;",
+        "Dá ao lírio tanta glória !",
+        "Sim, te atenderá também."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O fardo pode ser pesado,",
+        "Grande a cruz a conduzir;",
+        "Levando a Cristo teu cuidado,",
+        "Vais com Ele o repartir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Deus é nosso Pai amado,",
+        "Que das aves zela bem;",
+        "Dá ao lírio tanta glória !",
+        "Sim, te atenderá também."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "No céu, se negras nuvens pairam,",
+        "Dando a ti perturbaçăo,",
+        "Oh, busca em Cristo novo alento;",
+        "NEle há consolaçăo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Deus é nosso Pai amado,",
+        "Que das aves zela bem;",
+        "Dá ao lírio tanta glória !",
+        "Sim, te atenderá também."
+      ]
+    }
+  ],
+  "revision": 1
+}

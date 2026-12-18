@@ -1,0 +1,38 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Louvemos o Rei",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Louvemos o Rei, glorioso Senhor",
+        "Oh, vamos cantar de Seu infindo amor!",
+        "Escudo seguro é Seu grande poder,",
+        "E sempre Seus filhos está a defender."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Falemos de Deus, da graça sem-par,",
+        "Do grande Senhor do Céu, da Terra e mar,",
+        "Que forma a chuva, o vento e a luz.",
+        "A forte tormenta o Seu poder traduz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cantemos do Seu cuidado por nós,",
+        "E demos ao Pai louvor em alta voz,",
+        "Louvemos, louvemos ao bom Criador,",
+        "Amigo sincero, fiel e Redentor."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,44 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Nditungamire O Jehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nditungamire Jehova",
+        "Ndiri mfambi munyika",
+        "Munesimba, handinaba",
+        "Ndinokumbira imwi",
+        "O Mponesi!, O Mponesi!",
+        "Ndimwi munotigutsa   Ndimwi munotigutsa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iro tsime reupenyu",
+        "Rizarurireny’ ini",
+        "Munditungamirirenyi",
+        "Negore renyu dzvene",
+        "O, M’ponesi!, O M’ponesi!",
+        "Chiwayi simba rangu  Chiwayi simba rangu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuti ndaswika Jor’dani",
+        "Bvisayi kutya kwangu",
+        "Muzondiperekedzenyi,",
+        "Mundisvitse Kenani",
+        "O, M’ponesi!, O M’ponesi!",
+        "Ndinozomukudzayi Ndinozo mukudzayi"
+      ]
+    }
+  ],
+  "revision": 1
+}

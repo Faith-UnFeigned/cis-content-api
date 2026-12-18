@@ -1,0 +1,53 @@
+{
+  "index": "334",
+  "number": 334,
+  "title": "Apo Ine Nkhusuzgika",
+  "title_english": "When The Storms Of Life",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Apo ine nkhusuzgika na zakwananga zane,",
+        "Nditirute kwa Chiuta wati wandovwirenge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Watindipokererenge Lyó ndiyo Dada wa ine,",
+        "Wakatuma Mwana Wake kwizakafwira ine"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Usange wazengezgani ntha wakutemwa ine,",
+        "Ndigomezge mwa Chiuta lyo ntha wandikane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Watindipokererenge Lyó ndiyo Dada wa ine,",
+        "Wakatuma Mwana Wake kwizakafwira ine"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndine myeni m'charu ichi ine kwithu nkhuchanya,",
+        "Apo Yesu wizirenge ndizamuruta nayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Watindipokererenge Lyó ndiyo Dada wa ine,",
+        "Wakatuma Mwana Wake kwizakafwira ine"
+      ]
+    }
+  ]
+}

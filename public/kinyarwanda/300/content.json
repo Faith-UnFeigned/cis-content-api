@@ -1,0 +1,47 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "Umwami Arakomanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umwam'arakomanga,",
+        "Ashaka kubana nawe,",
+        "Mbeg'ibyishimo kubana nawe?",
+        "Kingurira uwo Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Witinya kumusanga!",
+        "Araguh'ibyiringiro,",
+        "N'ibyishimo mu mutima wawe.",
+        "Ese ntubona umucyo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kumwakira n'ibyiza,",
+        "N'ukubabarirwa nawe,",
+        "N'ijuru Imana iguhaye,",
+        "Araguha amahoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ahagaze ku rugi,",
+        "Ashak'umutima wawe.",
+        "Mbeg'ibyishimo umwakiriye,",
+        "Akakubera Umwami."
+      ]
+    }
+  ]
+}

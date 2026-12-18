@@ -1,0 +1,68 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Tsini Na Tshifhambano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsini na tshifhambano, hu re na mulambo,",
+        "U bva ngei khalivari, u a tshidza vhothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngei tshifhambanoni, kha hu vhe na thendo,",
+        "Ndi hune muya wanga wa awela hone."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsini na tshifhambano, ndo wana tshilidzi,",
+        "naledzi ndi ya mutsho, ya mbo vhonetshela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngei tshifhambanoni, kha hu vhe na thendo,",
+        "Ndi hune muya wanga wa awela hone."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsini na tshifhambano, Ngwana ya Mudzimu,",
+        "Ndi tshi vho do dzumbana, nga murunzi wayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngei tshifhambanoni, kha hu vhe na thendo,",
+        "Ndi hune muya wanga wa awela hone."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tsini na tshifhambano, fulufhelo langa,",
+        "Ndi vhuye ndi swike-vho, seli ha mulambo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngei tshifhambanoni, kha hu vhe na thendo,",
+        "Ndi hune muya wanga wa awela hone."
+      ]
+    }
+  ],
+  "revision": 1
+}

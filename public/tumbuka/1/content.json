@@ -1,0 +1,84 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Iwe Mlinda Lizga Mbata",
+  "title_english": "Watchmen, Blow The Gospel Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iwe mlinda lizga mbata",
+        "chenjezga wanthu wose,",
+        "Uyo wapulika wize,",
+        "wawenge na umoyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We mlinda lizga mbata,",
+        "wose wapulikiske;",
+        "Pharazga yikuti",
+        "Fumu wose wasutulike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pharazga mose m'mapiri,",
+        "munguyi, na m'vinkhwawu;",
+        "Pharazgaso mu zinyanja,",
+        "mazgu gha chiponosko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We mlinda lizga mbata,",
+        "wose wapulikiske;",
+        "Pharazga yikuti",
+        "Fumu wose wasutulike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pharazganga kose-kose",
+        "na uko kuli chisi;",
+        "Wamanye nyengo yamara",
+        "Fumu yikulindizga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We mlinda lizga mbata,",
+        "wose wapulikiske;",
+        "Pharazga yikuti",
+        "Fumu wose wasutulike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "M'pharazge kuwakuvuka,",
+        "wakunwekera mtende;",
+        "Yesu wakuchema tose,",
+        "wakuti zani kwa 'ne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We mlinda lizga mbata,",
+        "wose wapulikiske;",
+        "Pharazga yikuti",
+        "Fumu wose wasutulike."
+      ]
+    }
+  ]
+}

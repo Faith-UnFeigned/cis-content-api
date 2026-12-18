@@ -1,0 +1,65 @@
+{
+  "index": "229",
+  "number": 229,
+  "title": "Omotoria  Ntang'ane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Omotoria ntang'ane,",
+        "Ase chinchera chionsi,",
+        "Nde buya kond' as'ore,",
+        "Mb' as' obwanchani bwao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndae, ndae,",
+        "Omotoria tinsira;",
+        "Ndae amatuk' onsi,",
+        "Ndae chinchera chionsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naye obotamero,",
+        "'Kero emechand' ere,",
+        "Nde buya kore ang'e,",
+        "Nsemeretie as'ore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndae, ndae,",
+        "Omotoria tinsira;",
+        "Ndae amatuk' onsi,",
+        "Ndae chinchera chionsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndae goik' omoerio,",
+        "'Mechando yaerire,",
+        "\"Ngik' as' ense botaire,",
+        "Marig'aratinyigwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndae, ndae,",
+        "Omotoria tinsira;",
+        "Ndae amatuk' onsi,",
+        "Ndae chinchera chionsi."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,70 @@
+{
+  "index": "322",
+  "number": 322,
+  "title": "Voici mon cœur",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "Voici mon cœur, je viens vers toi, Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jésus, je suis devant ta croix,",
+        "J'y vois tout ton amour pour moi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Voici mon cœur, je viens vers toi, Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tu as pardonné jusqu'au bout,",
+        "Pour toi je me mets à genoux."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Voici mon cœur, je viens vers toi, Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jésus, tu es ressuscité,",
+        "Ta joie, tu veux nous la donner."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Voici mon cœur, je viens vers toi, Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Oui, j'ai reconnu ton amour,",
+        "Pour toi je chanterai toujours."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Voici mon cœur, je viens vers toi, Seigneur."
+      ]
+    }
+  ],
+  "revision": 1
+}

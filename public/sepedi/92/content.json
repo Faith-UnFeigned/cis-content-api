@@ -1,0 +1,60 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "O Se Lebale Sabata",
+  "title_english": "Don't Forget The Sabbath",
+  "hymnal_references": "CH 653",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Le se lebale Sabata ya Modimo",
+        "Ke yona e botse go feta 'tšatši ohle",
+        "Le a re khutsisa mesomong ya rena",
+        "Le re tlišetša khutšo e tšwang legodimong:"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le amogele le tšatši la Sabata",
+        "Le amogele le tšatši la Sabata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le halaletse o mo rapele lehono",
+        "O rile 'Kenna tsela ya bophelo'",
+        "Mme ge re mo latela M'phološi wa rena",
+        "O tlo re nweša meetse a bophelo yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le amogele le tšatši la Sabata",
+        "Le amogele le tšatši la Sabata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka tšatši le lekgethwa, Thabelang thoriso",
+        "Re tlo leboga Jeso, mogwera wa bana",
+        "Ke 'Mphološi wa rato O tletše mogau",
+        "Tshepišo ya bohlokwa, E pelong tša bohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le amogele le tšatši la Sabata",
+        "Le amogele le tšatši la Sabata"
+      ]
+    }
+  ]
+}

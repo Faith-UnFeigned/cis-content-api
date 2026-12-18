@@ -1,0 +1,40 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Etlela Ka Hosi Yesu",
+  "title_english": "Asleep In Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Etlela Ka Hosi Yesu, La Ku Pfumalaka Gome, Hikuva Nsovo Wa Yena,",
+        "I Wa Masiku Hinkwawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Etlela Ka Hosi Yesu,",
+        "Hi Tshemba Ka Ku Rindzela, Rimpfumelo Ni Ku Tshemba Swi Ku Endla Wo Kateka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Etlela, Wisa Ka Yesu, Yena La Nga Ta Ku Pfuxa,",
+        "Hi Matimba Ya Vukosi, Ku Komba Vukosi Byakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkarhi Wona Wu Kusuhi, Mhalamhala Yi Ta Yimba,",
+        "Masirha Ma Ta Pfuleka, Ku Ku Nghenisa Vuton’wini"
+      ]
+    }
+  ]
+}

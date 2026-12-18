@@ -1,0 +1,53 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "Yakafanira Nyenye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yakafanira nyenye,  Yakafanira nyenye;",
+        "Yakafanira nyenye, Yabaiwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbiri, Hariruya, Kudza Hariruya!",
+        "Mbiri, Hariruya! Kunyenye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tenzi unza umambo! Huzopedza chitema;",
+        "Unzai makore churu, Moyera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbiri, Hariruya, Kudza Hariruya!",
+        "Mbiri, Hariruya! Kunyenye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nguva dzese tinonzwa, Tim’de Timusandire",
+        "Tinosvika Zioni, Tim’one"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbiri, Hariruya, Kudza Hariruya!",
+        "Mbiri, Hariruya! Kunyenye."
+      ]
+    }
+  ],
+  "revision": 1
+}

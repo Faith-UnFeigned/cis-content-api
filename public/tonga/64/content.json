@@ -1,0 +1,73 @@
+{
+  "index": "064",
+  "number": 64,
+  "title": "Mwambile Jesu",
+  "title_english": "Are You Weary?",
+  "hymnal_references": "CS 515",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wakatazingwa mu moyo sena? Mwambile Jesu,",
+        "Mwaambile Jesu",
+        "Wakatazyingwa mumoyo sena? Mwaambile Je&#213;s alike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwaambile Jesu, Mwaambile Jesu, Mweenzuma ngo twazyiba",
+        "Tokwe mwenzinyoko mbuli Jesu, Mwaambile Jesu alike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ulalilamisozi no penga, Mwaambile Jesu,",
+        "Mwaambile Jesu",
+        "Usisi lanzi Cibi mumoyo, Mwaambile Jesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwaambile Jesu, Mwaambile Jesu, Mweenzuma ngo twazyiba",
+        "Tokwe mwenzinyoko mbuli Jesu, Mwaambile Jesu alike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ulayoowa kupenga mumoyo, Mwaambile Jesu",
+        "Mwaambile Jesu",
+        "Ulayoowa kuzyiba ciboola, Mwaambile Je&#213;alike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwaambile Jesu, Mwaambile Jesu, Mweenzuma ngo twazyiba",
+        "Tokwe mwenzinyoko mbuli Jesu, Mwaambile Jesu alike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ula penzegwa noyeeya lufu, Mwaambile Jesu",
+        "Mwaambile Jesu",
+        "Ulalila bulelo bu boola Mwaambile Jes&#213; alike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwaambile Jesu, Mwaambile Jesu, Mweenzuma ngo twazyiba",
+        "Tokwe mwenzinyoko mbuli Jesu, Mwaambile Jesu alike."
+      ]
+    }
+  ]
+}

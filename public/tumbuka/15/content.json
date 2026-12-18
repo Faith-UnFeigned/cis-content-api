@@ -1,0 +1,68 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Yesu Wakunditemwa",
+  "title_english": "Jesus Loves Me!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu wakunditemwa mazgu ghandiphalira,",
+        "Twana tuchoko nthwake, ndi mulara watose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E! wakutemwa! wakunditemwa,",
+        "E! wakutemwa mazgu ghakuphara."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu wakandifwira, wakajura kuchanya,",
+        "Wandisuke uheni, nkhanjireko kuchanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E! wakutemwa! wakunditemwa,",
+        "E! wakutemwa mazgu ghakuphara."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu wakunditemwa na m'maurwani ghane,",
+        "Na mkusuzgika kwane, Yesu m'ndovwire ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E! wakutemwa! wakunditemwa,",
+        "E! wakutemwa mazgu ghakuphara."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu wakulongozga, wali pafupi nane,",
+        "Wizamukunditora kuya nane kuchanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E! wakutemwa! wakunditemwa,",
+        "E! wakutemwa mazgu ghakuphara."
+      ]
+    }
+  ]
+}

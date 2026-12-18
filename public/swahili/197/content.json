@@ -1,0 +1,68 @@
+{
+  "index": "197",
+  "number": 197,
+  "title": "Anipenda ni Kweli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Anipenda ni kweli, Mungu anena hili,",
+        "Sisi wake watoto, kutulinda si zito."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mwokozi, ananipenda,",
+        "Kweli hupenda, Mungu amesema."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwa kupenda akafa, niokoke na kifo,",
+        "Atazisafi taka, sana ataniweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mwokozi, ananipenda,",
+        "Kweli hupenda, Mungu amesema."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anipenda kabisa, niuguapo sasa,",
+        "Anitunza mbinguni, niliyelala chini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mwokozi, ananipenda,",
+        "Kweli hupenda, Mungu amesema."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kunipenda haachi, tu sote hapa chini,",
+        "Baada ya mashaka, kwake tanipeleka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu Mwokozi, ananipenda,",
+        "Kweli hupenda, Mungu amesema."
+      ]
+    }
+  ],
+  "revision": 1
+}

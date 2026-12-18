@@ -1,0 +1,38 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "Letsatsi La Phomolo Le Thabo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Letsatsi la phomolo, Letsatsi la thabo,",
+        "Mofelisi oa lillo, Ea khanyang ka botle;",
+        "Mats’oele a holimo, A pel’a terone,",
+        "A bina khalalello, Ho Uena Molimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U seliba see koellang, Komellong ea naha,",
+        "U ts’upiso ea tsela, E isang holimo;",
+        "Letsatsi la hlaboso, E tsoang ho rateng,",
+        "Ka lona re tsohela, Tsohle tse phahameng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke letsatsi le letle, Tsatsi la lerato;",
+        "Ke tsatsi la ho ithuta, Lintho tsa holimo,",
+        "Ke la lehlohonolo, Tsatsi la phomolo,",
+        "Re batla ho phomola, Tulong, ea-ne ee ntle."
+      ]
+    }
+  ],
+  "revision": 1
+}

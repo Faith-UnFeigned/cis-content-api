@@ -1,0 +1,76 @@
+{
+  "index": "190",
+  "number": 190,
+  "title": "Ibizo Eliyigugu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thath’ ibizo lika Jesu, We mntwana, wezinhlungu,",
+        "Yebo li yathokozisa, Ngako Yamkela lona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ibizo, O, luhle!",
+        "Gugu lasezulwini",
+        "Ibizo, O, lihle!",
+        "Injabul’ emhlabeni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thath’ ibizo lika Jesu, Li yasithokozisa,",
+        "Nxa u hanqwa izilingo Themba ku lelibizo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ibizo, O, luhle!",
+        "Gugu lasezulwini",
+        "Ibizo, O, lihle!",
+        "Injabul’ emhlabeni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O, ibizo lika Jesu! Li yasithokozisa,",
+        "Nxa esesamkela thina Si mhlabelele Yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ibizo, O, luhle!",
+        "Gugu lasezulwini",
+        "Ibizo, O, lihle!",
+        "Injabul’ emhlabeni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Si guqa ngebizo lAkhe, Si we phambili kwAkhe,",
+        "Ey’ iNkosi enomqhele, S’omdumisa phakade"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ibizo, O, luhle!",
+        "Gugu lasezulwini",
+        "Ibizo, O, lihle!",
+        "Injabul’ emhlabeni"
+      ]
+    }
+  ],
+  "revision": 1
+}

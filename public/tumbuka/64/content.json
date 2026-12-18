@@ -1,0 +1,84 @@
+{
+  "index": "064",
+  "number": 64,
+  "title": "Mphalire Yesu Fumu",
+  "title_english": "Are You Weary?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kasi ukusuzgika mu mtima?",
+        "Mphalire Yesu, mphalire Yesu,",
+        "Kasi ukukhala mu vitima?",
+        "Mphalire Yesu pera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphalire Yesu,",
+        "Mphalire Yesu ndiyo m bwezi muweme.",
+        "Ulije m bwezi kuruska Yesu?",
+        "Mphalire Yesu pera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kasi ukulira mwachitima?",
+        "Mphalire Yesu mphalire Yesu,",
+        "Kasi wabisirizga kwananga?",
+        "Mphalire Yesu pera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphalire Yesu,",
+        "Mphalire Yesu ndiyo m bwezi muweme.",
+        "Ulije m bwezi kuruska Yesu?",
+        "Mphalire Yesu pera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kasi ukopa mu mtima wako?",
+        "Mphalire Yesu, mphalire Yesu,",
+        "Kasi ukwenjerwa m mtima wako?",
+        "Mphalire Yesu pera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphalire Yesu,",
+        "Mphalire Yesu ndiyo m bwezi muweme.",
+        "Ulije m bwezi kuruska Yesu?",
+        "Mphalire Yesu pera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kasi ukopa nyifwa ya sono?",
+        "Mphalire Yesu, mphalire Yesu,",
+        "Kasi ukulira kuti wize?",
+        "Mphalire Yesu pera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphalire Yesu,",
+        "Mphalire Yesu ndiyo m bwezi muweme.",
+        "Ulije m bwezi kuruska Yesu?",
+        "Mphalire Yesu pera."
+      ]
+    }
+  ]
+}

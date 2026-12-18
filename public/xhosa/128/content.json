@@ -1,0 +1,76 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Yure Yomthandazo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nge-yure yomthandazo, Sithob’ intliziyo,",
+        "Sihlangana ku-Yesu, Umhlobo wethu;",
+        "Size kuye ngokholo, Az’ asikhusele,",
+        "Aphuml’ odiniweyo! Ath’ ukuba mnandi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yure yomthandazo, Esikelelweyo,",
+        "Aphuml’ odiniweyo! Ath’ukuba mnandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nge-yure yomthandazo, Ukufuphi nathi,",
+        "Ezele yimfesane ebantwaneni;",
+        "Uthi masiwaphose Amaxhala kuYe;",
+        "Aphuml’ odiniweyo! Ath’ ukuba mnandi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yure yomthandazo, Esikelelweyo,",
+        "Aphuml’ odiniweyo! Ath’ukuba mnandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nge-yure yomthandazo, Xa olingiweyo",
+        "Aya kum-Sindisi Omthanda kakhulu,",
+        "Wothi onovelwano Agxoth’ amaxhala;",
+        "Aphuml’ odiniweyo! Ath’ ukuba mnandi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yure yomthandazo, Esikelelweyo,",
+        "Aphuml’ odiniweyo! Ath’ukuba mnandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nge-yure yomthandazo, Simkholelwa Yena,",
+        "Wosixhasa ngazo zonk’ intsikelelo;",
+        "Sizele lelithemba, Soba msulw’ exhalen’;",
+        "Aphuml’ odiniweyo! Ath’ ukuba mnandi!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yure yomthandazo, Esikelelweyo,",
+        "Aphuml’ odiniweyo! Ath’ukuba mnandi."
+      ]
+    }
+  ],
+  "revision": 1
+}

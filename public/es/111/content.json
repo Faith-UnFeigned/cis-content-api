@@ -1,0 +1,65 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Como Jesús no hay otro amigo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Como Jesús no hay otro amigo,",
+        "ni uno hay, ni uno hay;",
+        "que lleve nuestro dolor consigo,",
+        "ni uno hay, ni uno hay."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nuestras luchas conoce todas;",
+        "nos guiará hasta el mismo fin.",
+        "Como Jesús no hay otro amigo;",
+        "ni uno hay, ni uno hay."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "No hay amigo tan noble y digno,",
+        "ni uno hay, ni uno hay;",
+        "que es a la vez justo y benigno,",
+        "ni uno hay, ni uno hay."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nuestras luchas conoce todas;",
+        "nos guiará hasta el mismo fin.",
+        "Como Jesús no hay otro amigo;",
+        "ni uno hay, ni uno hay."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "¿Hay santo que haya desamparado?",
+        "Ni uno hay, ni uno hay.",
+        "¿O pecador que haya rechazado?",
+        "Ni uno hay, ni uno hay."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nuestras luchas conoce todas;",
+        "nos guiará hasta el mismo fin.",
+        "Como Jesús no hay otro amigo;",
+        "ni uno hay, ni uno hay."
+      ]
+    }
+  ],
+  "revision": 1
+}

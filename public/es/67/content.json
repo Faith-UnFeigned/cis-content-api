@@ -1,0 +1,64 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "¡Señor, yo te conozco!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "¡Señor, yo te conozco!",
+        "La noche azul, serena,",
+        "me dice desde lejos:",
+        "\"Tu Dios se esconde allí\".",
+        "Pero la noche oscura,",
+        "la de nublados llena,",
+        "me dice más pujante:",
+        "\"Tu Dios se acerca a ti”."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Te acercas, sí; conozco",
+        "las orlas de tu manto",
+        "en esa ardiente nube",
+        "con que ceñido estás;",
+        "el resplandor conozco",
+        "de tu semblante santo",
+        "cuando al cruzar el éter,",
+        "relampagueando vas."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Conozco de tus pasos",
+        "las invisibles huellas",
+        "del repentino trueno",
+        "en el crujiente son;",
+        "las chispas de tu carro",
+        "conozco en las centellas,",
+        "tu aliento en el rugido",
+        "del rápido aquilón."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "¡Señor!, yo te conozco;",
+        "mi corazón te adora;",
+        "mi espíritu de hinojos",
+        "ante tus pies está;",
+        "pero mi lengua calla,",
+        "porque mi mente ignora",
+        "los cánticos que llegan",
+        "al grande Jehová."
+      ]
+    }
+  ],
+  "revision": 1
+}

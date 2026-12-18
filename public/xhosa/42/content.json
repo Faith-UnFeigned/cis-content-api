@@ -1,0 +1,53 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Asisoze Sahlukane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Xa sihlangana nezihlobo Kukho ukuvuya;",
+        "Kusinik’ usizi kakhulu Xa se zizakumka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akwahlukwana phezulu, Babonana njalo;",
+        "Kulo mhlaba mhle wovuyo ’Soze kwahlukwane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siya kuvuya xa sibona Abakuthi apha;",
+        "Koko sisa khalela lona Izwe lokuvuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akwahlukwana phezulu, Babonana njalo;",
+        "Kulo mhlaba mhle wovuyo ’Soze kwahlukwane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amazwi athi \"Sala kuhle\" Akathethwa khona;",
+        "Koko ingoma ezingcwele Ziya vunywa khona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akwahlukwana phezulu, Babonana njalo;",
+        "Kulo mhlaba mhle wovuyo ’Soze kwahlukwane."
+      ]
+    }
+  ],
+  "revision": 1
+}

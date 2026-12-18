@@ -1,0 +1,35 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Ukuhamba noNkulunkulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O! vuma ngi hambe, Nkosi: NjengoEnok’ wayehamba;",
+        "Ngi thathe ngesandla sAkho U khulume mnandi nami;",
+        "Noma ngi ngabon’ indlela Kodwa ngi zohamba naWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anginako ukuhamba, Kudum’ izulu, nes’phepho.",
+        "Uhlupho lu yangithiya, Izitha zi yangilinga;",
+        "Kuzo lezi ‘zinhlupheko: ‘Nkosi, vuma ng’hambe naWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nxa u thath’ isandla sami, Ngi zohamba ngokwethaba.",
+        "Ngesibindi endleleni, Ngi zothwal’ isisphambano;",
+        "Ngize ngi bon’ amasango; O! ‘Nkosi, mang’ hambe naWe."
+      ]
+    }
+  ],
+  "revision": 1
+}

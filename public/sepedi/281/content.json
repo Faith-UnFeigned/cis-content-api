@@ -1,0 +1,60 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "Naledi E Botse",
+  "title_english": "A Beautiful Star",
+  "hymnal_references": "CS 242",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naledi e botse ya tšwa bošego",
+        "Legodimong e ya phadima ka 'sedi",
+        "Ya goga banna ba bohlale",
+        "Go humana malao a M'phološi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E sa phadima, e sa phadima",
+        "Naledi e botse nageng le thabeng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba tsebišitšwe ke lentšu la nnete",
+        "Ke nako gore naled 'e phadime",
+        "Ba latela sedi leo le lego gohle",
+        "E lego Kreste naledi ya meso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E sa phadima, e sa phadima",
+        "Naledi e botse nageng le thabeng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re latela bjalo ka bona",
+        "Lesedi la lefase lohle",
+        "Re tlo latela seding la 'Gwe",
+        "Go ya gae legodimong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E sa phadima, e sa phadima",
+        "Naledi e botse nageng le thabeng"
+      ]
+    }
+  ]
+}

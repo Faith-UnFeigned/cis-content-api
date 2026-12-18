@@ -1,0 +1,66 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Molapong O Mobotse Wa Edene",
+  "title_english": "Beautiful Valley Of Eden",
+  "hymnal_references": "CH 550",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Molapo o botse wa Edene",
+        "Monate khutšong",
+        "Dipelong tše nyamilego",
+        "Ekwa monko o bose"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Molapo o botse wa Edene",
+        "Legae la bakgethwa",
+        "Gantši ge ke tlalelwa",
+        "Ke lora khutšo ya Gago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pelong ya yo a llago",
+        "Go phadima letšatši",
+        "La koša ya magneloi",
+        "Ao a opelago kgole"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Molapo o botse wa Edene",
+        "Legae la bakgethwa",
+        "Gantši ge ke tlalelwa",
+        "Ke lora khutšo ya Gago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Legae le gona la M'phološi",
+        "La sehlopha se sekgethwa",
+        "Lefaseng la kgalalelo",
+        "Go koša tše mpšha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Molapo o botse wa Edene",
+        "Legae la bakgethwa",
+        "Gantši ge ke tlalelwa",
+        "Ke lora khutšo ya Gago"
+      ]
+    }
+  ]
+}

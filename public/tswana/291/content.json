@@ -1,0 +1,53 @@
+{
+  "index": "291",
+  "number": 291,
+  "title": "E Ya Tshwanela Kwana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E Ya Tshwanela Kwana, E Ya Tshwanela Kwana;",
+        "Ea tshwanela Kwana, e Tlhabilweng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlotlo haleluya! Mmakeng haleluja!",
+        "Tlotlo haleluya! Go Kwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "’Gosi Jwa ’Go A Bo Tle! Nyeletsa Thata’ Sebe;",
+        "Lere boikhutso jwa ’Go, Moitshepi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlotlo haleluya! Mmakeng haleluja!",
+        "Tlotlo haleluya! Go Kwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re M’ikutlwe Ka Metlha, Re Mo Rate, Re Mmake,",
+        "Gore re bone kwana kwa Sione."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlotlo haleluya! Mmakeng haleluja!",
+        "Tlotlo haleluya! Go Kwana."
+      ]
+    }
+  ],
+  "revision": 1
+}

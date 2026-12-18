@@ -1,0 +1,38 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Welcome, Welcome, Day Of Rest.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Welcome, welcome, day of rest,",
+        "To the world in kindness given;",
+        "Welcome to this humble breast,",
+        "As the beaming light from heaven."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Day of calm and sweet repose,",
+        "Gently now thy moments run;",
+        "Balm to sooth our cares and woes,",
+        "Till our labor here is done."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Holy day that most we prize,",
+        "Day of solemn praise and prayer;",
+        "Day to make the simple wise,",
+        "O, how great thy blessings are!"
+      ]
+    }
+  ],
+  "revision": 1
+}

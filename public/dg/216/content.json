@@ -1,0 +1,30 @@
+{
+  "index": "216",
+  "number": 216,
+  "title": "Viens dans mon cœur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Viens dans mon cœur,",
+        "Viens dans mon cœur,",
+        "Oui, viens dans mon cœur, ô Jésus.",
+        "Viens aujourd'hui et pour toujours.",
+        "Oui, viens dans mon cœur, ô Jésus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Reste en mon cœur,",
+        "Reste en mon cœur,",
+        "Oui, reste en mon cœur, ô Jésus.",
+        "Reste aujourd'hui et pour toujours.",
+        "Oui, reste en mon cœur, ô Jésus."
+      ]
+    }
+  ],
+  "revision": 1
+}

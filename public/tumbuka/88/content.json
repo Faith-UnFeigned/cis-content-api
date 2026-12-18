@@ -1,0 +1,78 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "M'ngandizerezganga Fumu",
+  "title_english": "Pass Me Not!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M'ngandizerezganga Fumu,",
+        "Nkhumurombani, Pakutumbika",
+        "Wanyane m'tumbike na'ne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fumu Yesu, mundipuLike,",
+        "Pakuchema wanthu winu",
+        "Mngandiekanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa mpando winu wa wezi,",
+        "Ndipumuzgike,",
+        "Mu malundi ghinu,",
+        "Fumu mndovwire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fumu Yesu, mundipuLike,",
+        "Pakuchema wanthu winu",
+        "Mngandiekanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakugomezga mwa imwe ndamkumwonani,",
+        "Mundichizge mu muzimu,",
+        "M'ndithaske Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fumu Yesu, mundipuLike,",
+        "Pakuchema wanthu winu",
+        "Mngandiekanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mbwiwi yane ndimwe Yesu,",
+        "Gomezgo lane, Ndimwe",
+        "Mwekha m'charu",
+        "Chose nanga nkhuchanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fumu Yesu, mundipuLike,",
+        "Pakuchema wanthu winu",
+        "Mngandiekanga"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Ndza Ku Rhandza Wena Hosi",
+  "title_english": "I Know I Love Thee Better, Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndza Ku Rhandza Wena Hosi, Ku Tlula Misava;",
+        "U Ndzi Nyikile Ku Rhula, Loku Nga Heriki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hungu A Ri Si Vuriwa(Ra Yesu) Rirhandzu Ronghasi;",
+        "Ra Ngati Leyo Basisa (Ya Yesu), A Ri Si Vuriwa (Ka Vanhu)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Tshama U Ri Kusuhi, Ku Tlurisa Ntshungu;",
+        "Ndzi Hleketa Wena Ntsena, Ku Tlula Tinsimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hungu A Ri Si Vuriwa(Ra Yesu) Rirhandzu Ronghasi;",
+        "Ra Ngati Leyo Basisa (Ya Yesu), A Ri Si Vuriwa (Ka Vanhu)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U Ndzi Nyikile Ku Tsaka, Ndzi Tshama Hi Ntsako;",
+        "Xihundla Xi Le Rirhandziwin, Xa Ku Susa Gome."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hungu A Ri Si Vuriwa(Ra Yesu) Rirhandzu Ronghasi;",
+        "Ra Ngati Leyo Basisa (Ya Yesu), A Ri Si Vuriwa (Ka Vanhu)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U Muponisi Wa Mina, Hi Nkarhi Hinkwawo; Na Riendzo Misaveni,",
+        "Ri Khuluka Ntsako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hungu A Ri Si Vuriwa(Ra Yesu) Rirhandzu Ronghasi;",
+        "Ra Ngati Leyo Basisa (Ya Yesu), A Ri Si Vuriwa (Ka Vanhu)."
+      ]
+    }
+  ]
+}

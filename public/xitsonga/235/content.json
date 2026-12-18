@@ -1,0 +1,40 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Ku Fikile Siku Lera Ku Wisa",
+  "title_english": "Again The Day Returns",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Fikile Siku Lera Ku Wisa, Eku Heleni Ko Tumbuluxa,",
+        "Xa Hi Rhamba Ku Wisa Ha Rona, Hi Ta Kuma Nkateko Na Ku Rhula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ri Hlawulekile Rona Siku, Yingisani Ku Rhandza Ka Xona,",
+        "Xi Ta Mi Twa Loko Mi Kombela, Hi Mikhongelo, Tinsimu To Dzunisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hosi Ya Matilo Rhiya Ndleve, Yingisa Vana, Va KOmbe Nsovo,",
+        "Hetisa Ku Tshembhisa Ka Wena, Va Pfuxelele Hi Nsovo Wa Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hi Veke Ntshembho Ka We Tatana, U Xitlhangu Hi Matimba Yaku,",
+        "Nakulorhi, Muponisi Wanga, Kwetsima Hilaha Ku Nga Heriki."
+      ]
+    }
+  ]
+}

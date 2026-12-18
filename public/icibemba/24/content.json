@@ -1,0 +1,84 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Ndemukabila Pe",
+  "title_english": "I Need Thee Every Hour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndemukabila pe. Mfumu ya luse;",
+        "Tapali upela mutende nga Imwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndemukabila Mfumu, nshita shonse kuno;",
+        "Mumpale ine Yesu Naisa nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndemukabila pe, Kaleni Mupepi,",
+        "Satana 'kafilwa nga muli mupepi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndemukabila Mfumu, nshita shonse kuno;",
+        "Mumpale ine Yesu Naisa nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndemukabila pe. Bulanda ne nseko;",
+        "Nangu tamwikale, Mweo wandi wafwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndemukabila Mfumu, nshita shonse kuno;",
+        "Mumpale ine Yesu Naisa nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndemukabila pe. Mumfundishe lelo:",
+        "Ubufwayo bwenu, Muwamye mutima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndemukabila Mfumu, nshita shonse kuno;",
+        "Mumpale ine Yesu Naisa nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndemukabila pe, Lesa wamushilo;",
+        "Muncite wacine. Mwe mfumu yandi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndemukabila Mfumu, nshita shonse kuno;",
+        "Mumpale ine Yesu Naisa nomba."
+      ]
+    }
+  ],
+  "revision": 1
+}

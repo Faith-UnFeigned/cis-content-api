@@ -1,0 +1,38 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "Ekuseni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi, ekuseni yizwa",
+        "Okwam’ ukuncenga;",
+        "Ni zakukhuleka kuWe,",
+        "Ngi khangela kuWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi donse ngoMoya wAkho,",
+        "Endleleni yAkho;",
+        "Ukuhamba kwami konke",
+        "Ku qondise kahle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abathanda wena Jesu",
+        "Ye, bazokholiswa!",
+        "uJehova wobahanqa",
+        "Ngesihlangu somsa."
+      ]
+    }
+  ],
+  "revision": 1
+}

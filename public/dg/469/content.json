@@ -1,0 +1,80 @@
+{
+  "index": "469",
+  "number": 469,
+  "title": "Quel repos céleste",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Quel repos céleste,",
+        "Jésus, d'être à Toi !",
+        "À Toi pour la mort et la vie,",
+        "Dans les jours mauvais",
+        "De chanter avec foi :",
+        "Tout est bien, ma paix est infinie !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Quel repos, quel repos, quel repos, quel céleste repos!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Quel repos céleste,",
+        "Mon fardeau n'est plus !",
+        "Libre par le sang du calvaire,",
+        "Tous mes ennemis,",
+        "Jésus les a vaincus,",
+        "Gloire et louange à Dieu, notre Père!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Quel repos, quel repos, quel repos, quel céleste repos!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Quel repos céleste!",
+        "Tu conduis mes pas,",
+        "Tu me combles de tes richesses,",
+        "Dans ton grand amour,",
+        "Chaque jour tu sauras",
+        "Déployer envers moi tes tendresses."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Quel repos, quel repos, quel repos, quel céleste repos!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Quel repos céleste,",
+        "Quand enfin, Seigneur,",
+        "Auprès de Toi j'aurais ma place,",
+        "Après les travaux,",
+        "Les combats, la douleur,",
+        "À jamais je pourrais voir ta face."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Quel repos, quel repos, quel repos, quel céleste repos!"
+      ]
+    }
+  ],
+  "revision": 1
+}

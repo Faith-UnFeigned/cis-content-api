@@ -1,0 +1,68 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "'Karar' As 'Embera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Karar' as' embera,",
+        "Yes' Omotoria;",
+        "Kaganya Koboka,",
+        "'Monen' one."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaboka korw' embera,",
+        "Nobobui as' omobisa",
+        "Akabok' akabua omosunte",
+        "Amenyete n'abachenu kogamba",
+        "Kaboka, kaboka, Alleluy' akaboka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bakarend' embera,",
+        "Yes' Omotoria;",
+        "Bakarenda bosa,",
+        "Monen' one."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaboka korw' embera,",
+        "Nobobui as' omobisa",
+        "Akabok' akabua omosunte",
+        "Amenyete n'abachenu kogamba",
+        "Kaboka, kaboka, Alleluy' akaboka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tabuetwe nogokwa,",
+        "Yes' Omotoria;",
+        "Kabu' ebisibo,",
+        "Monen' one."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kaboka korw' embera,",
+        "Nobobui as' omobisa",
+        "Akabok' akabua omosunte",
+        "Amenyete n'abachenu kogamba",
+        "Kaboka, kaboka, Alleluy' akaboka."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,69 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Bbwe Eli Ngu Mwami Wesu",
+  "title_english": "The Lord's Our Rock",
+  "hymnal_references": "CS 505 AH 211 CH 585 SDAH 528",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bbwe eli ngu Mwami wesu Tuya ku yubila mumo",
+        "Na kuba ku katazyigwa Nko cili conde ciyumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nciyumu Conde Ca nguzu, Cimvule cindi nikupya",
+        "Mwendezyi wa ba endenda Nko cili conde ciyumu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cisitilizyo syikati Tuya ku yubila mumo",
+        "Muntu takwe kutu yosya Nko cili conde ciyumu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nciyumu Conde Ca nguzu, Cimvule cindi nikupya",
+        "Mwendezyi wa ba endenda Nko cili conde ciyumu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mapenzi navula buti, Tuya ku yubila mumo",
+        "Tula jana muli Leza, Nkocil &#212;I conde ciyumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nciyumu Conde Ca nguzu, Cimvule cindi nikupya",
+        "Mwendezyi wa ba endenda Nko cili conde ciyumu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Citijilo eci ndi Bbwe Tuya ku yubila mumo",
+        "Koba ndiwe utugwasya Nko cili conde ciyumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nciyumu Conde Ca nguzu, Cimvule cindi nikupya",
+        "Mwendezyi wa ba endenda Nko cili conde ciyumu"
+      ]
+    }
+  ]
+}

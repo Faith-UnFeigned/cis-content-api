@@ -1,0 +1,62 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Mulefy Alwa Libili",
+  "title_english": "Ye Must Be Born Again",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chilolo aishi-le kuli Yesu,",
+        "Kumwipusha ifya lupusukilo,",
+        "Mfumu nayo yamwaswike bwino,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Mufya-lwe libili.\"",
+        "\"Mufya-lwe libili. Mufya-lwe libili,",
+        "Ndemweba ine ifya cine cine, mufyalwe libili.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwe bana baba-ntu kutikeni,",
+        "Mashiwi ayafuma kuli Yesu,",
+        "Mwiya mona yamashiwi nga yafye,",
+        "\"Mufya-lwe libili.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Mufya-lwe libili.\"",
+        "\"Mufya-lwe libili. Mufya-lwe libili,",
+        "Ndemweba ine ifya cine cine, mufyalwe libili.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwe bakwingila-mo mubutusho,",
+        "Nokwimbo lwimbo ulwabapusuka,",
+        "Nga mulefwaya ukusango mweo,",
+        "\"Mufya-lwe libili.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Mufya-lwe libili.\"",
+        "\"Mufya-lwe libili. Mufya-lwe libili,",
+        "Ndemweba ine ifya cine cine, mufyalwe libili.\""
+      ]
+    }
+  ],
+  "revision": 1
+}

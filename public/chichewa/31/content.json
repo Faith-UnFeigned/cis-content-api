@@ -1,0 +1,49 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Mombolo Wanga, Dzuwatu.",
+  "title_english": "Sun Of My Soul",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mombolo wanga, dzuwatu,",
+        "La mtima wanga ndinudi,",
+        "Palibe mdima ngatitu",
+        "Mukawalira inedi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muchotse zonse zoti bii,",
+        "Zobisa nkhope yanuyo;",
+        "Mudzadzetu mtimangawo,",
+        "Ndi kuunika kwanuko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Madzulo ano mkhaletu,",
+        "Pafupi ndine Yesudi",
+        "Ndisanagone tuloto,",
+        "Ndilingalira Inudi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kapena wina leroli,",
+        "Wasocherera m’njirayi,",
+        "Ya Inu, Mbuye, mbwezetu,",
+        "Mumpulumutse iyedi."
+      ]
+    }
+  ],
+  "revision": 1
+}

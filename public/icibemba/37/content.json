@@ -1,0 +1,84 @@
+{
+  "index": "037",
+  "number": 37,
+  "title": "Lesa Mfumu Y Andi",
+  "title_english": "Nearer, My God To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lesa Mfumu yandi kampalame,",
+        "Nangu kulupanda naninikwa;",
+        "Elyo, lwimbo lwandi nkamupalamina"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkamupalamina Lesa wandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nangu ngo mweni fye naililwa,",
+        "Bushiku bwafita, ine neka;",
+        "Lelo mufiloto nkamupalamina,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkamupalamina Lesa wandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu nshila ya cine ndefwaisha,",
+        "Fyonse wantumina ifya luse;",
+        "Bangeli bangafwa kumupalamina,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkamupalamina Lesa wandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Elyo, nashibuka, nkamutasha,",
+        "Nangu mubulanda nkamutota;",
+        "Elyo mu machusho nkamupalamina"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkamupalamina Lesa wandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Elyo, Imfwa yapwa nkaya kwesu,",
+        "Munshila ku mulu nkemba cine;",
+        "Ulwimbo lwakale lwakupalamina,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkamupalamina Lesa wandi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,63 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Hosi I N’wini Wa Hina",
+  "title_english": "The Lord Is Our Rock",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hosi I N’wini Wa Hina Yeso Khokholo Ra Hina,",
+        "U Susa Na Wona Nchavo, Yeso Khokholo Ra Hina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khokholo Lera Matimba, Xisirhelelo Vudyohwen Mufambisi Ku Ya Ekaya, Yeso Khokholo Ra Hina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wa Hi Lwela Eka Nala, Yesu Khokholo Ra Hina, A Ku Na Xo Hi Tshukisa, Yeso Khokholo Ra Hina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khokholo Lera Matimba, Xisirhelelo Vudyohwen Mufambisi Ku Ya Ekaya, Yeso Khokholo Ra Hina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hambi A Hlundzuka Nala, Yesu Khokholo Ra Hina,",
+        "Hi Kuma Ku Hlayiseka Yesu Khokholo Ra Hina"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khokholo Lera Matimba, Xisirhelelo Vudyohwen Mufambisi Ku Ya Ekaya, Yeso Khokholo Ra Hina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu Hi Ye Mukutsuri, Yesu Khokholo Ra Hina,",
+        "Hi Wena Mupfuni Werhu, Yesu Khokholo Ra Hina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khokholo Lera Matimba, Xisirhelelo Vudyohwen Mufambisi Ku Ya Ekaya, Yeso Khokholo Ra Hina."
+      ]
+    }
+  ]
+}

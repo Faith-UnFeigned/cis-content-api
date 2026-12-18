@@ -1,0 +1,68 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Ngi Kutanda Ngcono Nkosi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi kuthanda ngcono, Nkosi, Kunomhlaba wonke;",
+        "Loku ungiph’ ukuthula Kungechithwe lutho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akukashiwo kwenele, Ngothand’ olunjeya!",
+        "Akukashiwo kwenele, Ngegazi leliya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngiyazi useduzane Kunawo lomhlaba.",
+        "Kuhl’ ukucabanga, naWe, Kunay’iph’ ingoma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akukashiwo kwenele, Ngothand’ olunjeya!",
+        "Akukashiwo kwenele, Ngegazi leliya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wen’ ungijabulisise Ma ngi thab’ impela.",
+        "Ngaphandle kothando lwAkho Mina ngi yadana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akukashiwo kwenele, Ngothand’ olunjeya!",
+        "Akukashiwo kwenele, Ngegazi leliya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Msindisi wam’ oligugu, Ng’oba njani kuWe!",
+        "Uma lendlela iyinhle; Nxa ngi hamba naWe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akukashiwo kwenele, Ngothand’ olunjeya!",
+        "Akukashiwo kwenele, Ngegazi leliya!"
+      ]
+    }
+  ],
+  "revision": 1
+}

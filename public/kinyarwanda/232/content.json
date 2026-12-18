@@ -1,0 +1,76 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Urukundo Rw'Umukiza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ubu mpagaz'imbere ya Yesu w'i Nazareti,",
+        "Ntangazwa n'ukw'ankunda",
+        "kandi nandujwe n'ibyaha!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Urukundo rw'Umukiza",
+        "Nzahora nduririmba,",
+        "Urukundo Yes'ankunda,",
+        "Ruhebuj'ibintu byose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ari mu gashyamb'asenga, Nijye yagiriraga,",
+        "Bya byuya by'amaraso yabibize kukw'ankunda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Urukundo rw'Umukiza",
+        "Nzahora nduririmba,",
+        "Urukundo Yes'ankunda,",
+        "Ruhebuj'ibintu byose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maz'abamarayika baza kumuhumuriza,",
+        "Kuko yar'ababajwe n'imibabaro y'abantu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Urukundo rw'Umukiza",
+        "Nzahora nduririmba,",
+        "Urukundo Yes'ankunda,",
+        "Ruhebuj'ibintu byose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tuzamureb'iteka abazaba bacunguwe,",
+        "Duhore turirimba urukundo yadukunze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Urukundo rw'Umukiza",
+        "Nzahora nduririmba,",
+        "Urukundo Yes'ankunda,",
+        "Ruhebuj'ibintu byose."
+      ]
+    }
+  ]
+}

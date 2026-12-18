@@ -1,0 +1,48 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "All Praise to Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "All praise to Thee, my God this night,",
+        "For all the blessings of the light!",
+        "Keep me, O keep me, King of kings,",
+        "Beneath Thine own almighty wings."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Forgive me, Lord, for Thy dear Son,",
+        "The ill that I this day have done,",
+        "That with the world, myself, and Thee,",
+        "I, ere I sleep, at peace may be."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O may my soul on Thee repose;",
+        "And with sweet sleep mine eyelids close,",
+        "Sleep, that may me more vigorous make",
+        "To serve my God when I awake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Praise God, from whom all blessings flow;",
+        "Praise Him, all creatures here below;",
+        "Praise Him above, ye heavenly host;",
+        "Praise Father, Son, and Holy Ghost."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,77 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Yesu, Isesingo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu isesingo,",
+        "kata ji manok",
+        "chokore e nyingi,",
+        "inibed kodgi;",
+        "Wan wageno wachni,",
+        "ka walemo ka;",
+        "Yesu, bi igwedhwa,",
+        "fwenyrinwa koro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, bi igwedhwa,",
+        "ka waling` kae;",
+        "Yesu, bi igwedhwa,",
+        "bed butwa pile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nisebedo kodwa",
+        "ndalo mokadho;",
+        "To wadwari kodwa",
+        "nyaka piny ogik;",
+        "Binwa, yaye Jawarwa,",
+        "nyiswa ng`wononi;",
+        "Winjwa kendo yienwa,",
+        "gwedhwa kwalemo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, bi igwedhwa,",
+        "ka waling` kae;",
+        "Yesu, bi igwedhwa,",
+        "bed butwa pile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu, konywa mondo",
+        "wapaki maber;",
+        "Bedi Kuom alamwa",
+        "ma walami go.",
+        "Mond` itegnwa yiewa,",
+        "kijiwo chunywa;",
+        "Pong` chunywa gi hera,",
+        "menynwa wang` yorwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, bi igwedhwa,",
+        "ka waling` kae;",
+        "Yesu, bi igwedhwa,",
+        "bed butwa pile."
+      ]
+    }
+  ],
+  "revision": 2
+}

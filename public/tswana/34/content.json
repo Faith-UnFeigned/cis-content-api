@@ -1,0 +1,76 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Fa Kagiso E Le Mo Tseleng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fa Kagiso E Le Mo Tseleng Ya Me,",
+        "Fa bohutsana bo le teng",
+        "Lefa go nna jang, O nthutile, go re,",
+        "Ke re \"Go sego moeng wa me.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go sego Mo moeng,",
+        "Go sego, go sego mo moeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fa Satane A Ntshwenya, Go Tla Diteko,",
+        "Ke nne le mogopolo o,",
+        "Gore Jeso o nkutlwela botlhoko,",
+        "O ntshololetse madi a ’Gwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go sego Mo moeng,",
+        "Go sego, go sego mo moeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka Boleo Ke Tletse Boitumelo:",
+        "Boleo jwa me ka bojotlhe",
+        "Bo kokothetswe mokgorong wa Gagwe;",
+        "Baka Morena moya wa me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go sego Mo moeng,",
+        "Go sego, go sego mo moeng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jeso Akofisa Pono’a Tumelo,",
+        "Le ya go tlos’wa ga maru",
+        "’Naka lo lele Morena’ fologe,",
+        "Le gone go sego mo moeng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Go sego Mo moeng,",
+        "Go sego, go sego mo moeng."
+      ]
+    }
+  ],
+  "revision": 1
+}

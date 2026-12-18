@@ -1,0 +1,38 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "Zwi do Guma Lini?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zwi do guma lini, U do swika lini naa?",
+        "Mbilu yo netiswa nga u lenga hau-vho.",
+        "Naa li do swika lini duvha la madzanga?",
+        "Vhurena hau vhu tshi vhonala kha vhau."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zwi do guma lini naa? U do vhuya lini?",
+        "Vha tendaho vho vhuya vha fhungudzea-vho.",
+        "Vhunzhi ha vhathu vho no di wela zwivhini,",
+        "A vha gathi vha funaho u swika hau."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O vusa vho lalaho, Ruma ipfi, vusa.",
+        "Vhakhethwa kha vha ri: ’Murena o sendela!’",
+        "Kha dzi duge dzimbone, Ri ime ro khwatha.",
+        "Vhothe vha takalele dakalo lihulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

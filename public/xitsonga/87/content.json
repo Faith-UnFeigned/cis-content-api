@@ -1,0 +1,50 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Hi Ta Eka Wena, Aku Na Un’wana",
+  "title_english": "Father, We Come To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Ta Eka Wena A Kuna Un’wana, Hi Wena Khokholo Ha Khongela,",
+        "Loko U ri Kule Misava Xinyami, U Hi Khongotela We Tatana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Eka Wena Hi Yingise, Hi Vanhu Va Hava Ha Khongela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Ponise Hosi Ka Vona Valala, Hi Tshemba Ka Wena We Tatana, Hi Tsanile Ngopfu Hi Tiyise Hosi,",
+        "Matimba Ya Huma Eka Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Eka Wena Hi Yingise, Hi Vanhu Va Hava Ha Khongela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Funghe Tatana Hi Tintswalo Taku, Hi Suse Ndleleni Ya Vudyoho,",
+        "Hi Kombise Ndlela Ku Fika Makumu, Hi Tshama Na Wena Ku Kwetsimen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Ta Eka Wena Hi Yingise, Hi Vanhu Va Hava Ha Khongela."
+      ]
+    }
+  ]
+}

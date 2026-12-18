@@ -1,0 +1,62 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Hi Khuvule Hi Vuntshwa",
+  "title_english": "Baptize Us Anew",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Khuvulw Hi Vuntshwa Namuntlha, Hi Pfuxelele Hi Ntamu Wa Nsovo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha Ku Kombela Wena Hosi Yesu, Hi Moya Na Ro Rirhandzu Hi Khuvule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Tele Swivi Hi Rila Ntsena,",
+        "Hi Hlantswe U Hi Basisa Swidyohwen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha Ku Kombela Wena Hosi Yesu, Hi Moya Na Ro Rirhandzu Hi Khuvule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Xika Ka Hina Moya Wa Tilo, Minkateko Ya Wena A Yi Xike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha Ku Kombela Wena Hosi Yesu, Hi Moya Na Ro Rirhandzu Hi Khuvule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Twanani Rito Ro Huma Tilwen, ‘U Murhandziwa La Ndzi Tsakisaka’",
+        "Ha Ku Dzunisa We U Hi Feleke, Hi Khinsamela Wena Amen Ka Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha Ku Kombela Wena Hosi Yesu, Hi Moya Na Ro Rirhandzu Hi Khuvule."
+      ]
+    }
+  ]
+}

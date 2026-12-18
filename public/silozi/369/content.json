@@ -1,0 +1,53 @@
+{
+  "index": "369",
+  "number": 369,
+  "title": "Ya Swanela Ngunyana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ya swanela Ngunyana, Ya swanela Ngunyana",
+        "Ya swanela Ngunyana, Ne 'shwile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kanya haleluya; tumbo haleluya,",
+        "Kanya haleluya, Ngunyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mulena muso ute, feza maata a sibi,",
+        "Jesu akufa ku ta, Ngunyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kanya haleluya; tumbo haleluya,",
+        "Kanya haleluya, Ngunyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu mu utwe kamita, a latwe, a lumbekwe,",
+        "Mane lu fite Sione, Ngunyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kanya haleluya; tumbo haleluya,",
+        "Kanya haleluya, Ngunyana."
+      ]
+    }
+  ],
+  "revision": 1
+}

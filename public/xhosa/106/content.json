@@ -1,0 +1,65 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Yakha Phezu Kwe-Liwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Phezu kwe-Liwa sakha khona,",
+        "Yesu Liwa Laphakade;",
+        "Sothi ngoko singoyiki nto,",
+        "Ngexa lokuvuthuza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Phezu . . . kwe-Liwa; Phezu . . . kwe-Liwa;",
+        "(Phezu kwe-Liwa; kwelilukhuni; Phezu kwe-Liwa; kwelilukhuni)",
+        "Phezu kwe-Liwa; Kwelilukhuni,",
+        "KuYes’ onamandla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bambi bakhel’ entlabathini,",
+        "Bejonge ebutyebini;",
+        "Bambi bakhel’ embambanweni,",
+        "Yodumo lweziyolo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Phezu . . . kwe-Liwa; Phezu . . . kwe-Liwa;",
+        "(Phezu kwe-Liwa; kwelilukhuni; Phezu kwe-Liwa; kwelilukhuni)",
+        "Phezu kwe-Liwa; Kwelilukhuni,",
+        "KuYes’ onamandla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yakhel’ e-Liweni lenene,",
+        "Lisiseko siqinile;",
+        "’Thamba laso lelaphakade,",
+        "Lokusindiswa kwethu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Phezu . . . kwe-Liwa; Phezu . . . kwe-Liwa;",
+        "(Phezu kwe-Liwa; kwelilukhuni; Phezu kwe-Liwa; kwelilukhuni)",
+        "Phezu kwe-Liwa; Kwelilukhuni,",
+        "KuYes’ onamandla."
+      ]
+    }
+  ],
+  "revision": 1
+}

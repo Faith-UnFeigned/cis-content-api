@@ -1,0 +1,53 @@
+{
+  "index": "049",
+  "number": 49,
+  "title": "Monahano O Monate",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ho tla monahano, ho ’na O monate;",
+        "Ke haufi le hae kajeno ho feta pele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haufi hae, lehae la ka;",
+        "Haufi hae kajeno ho feta pele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Haufi tlung ea Ntate, meahong e mengata.",
+        "Haufi moo Jesu a busang leoatleng le letle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haufi hae, lehae la ka;",
+        "Haufi hae kajeno ho feta pele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke haufi ho ea hae, Ke role moroalo,",
+        "Sefapano sa khathatso, ke roale moqhaka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haufi hae, lehae la ka;",
+        "Haufi hae kajeno ho feta pele."
+      ]
+    }
+  ],
+  "revision": 1
+}

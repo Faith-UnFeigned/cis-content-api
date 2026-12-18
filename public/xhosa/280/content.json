@@ -1,0 +1,68 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Iingoma Ezimnandi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iingoma ezimnandi Ngeli lang’ elihle;",
+        "Sibonga uMsindisi, U-Bomi neNdlela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonga! Bonga uKumkani wethu;",
+        "Bonga! Bonga! Duma eNkosini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wayethand’ abantwana Eses’ emhlabeni;",
+        "Naxa asezulwini, Usithanda njalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonga! Bonga uKumkani wethu;",
+        "Bonga! Bonga! Duma eNkosini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sithand’ ukumdumisa, Siv’ indaba ngaYe;",
+        "Ngobomi bukaYesu EseseGalili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonga! Bonga uKumkani wethu;",
+        "Bonga! Bonga! Duma eNkosini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkosi yethu engcwele Siwa phambi kwaKho;",
+        "Sicela usincede Siphilele wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonga! Bonga uKumkani wethu;",
+        "Bonga! Bonga! Duma eNkosini."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,37 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Ur'Uwera Wera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ur'Uwera wera, Man'ikomeye!",
+        "Mu gitondo tujye tukuririmbira.",
+        "Nubw'ukomey'ute, Ugir'imbabazi;",
+        "Ingoma yawe ntizahanguka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ur'Uwera wera, Abera bose,",
+        "Baguhimbazanya n'abamarayika!",
+        "Ibyaremwe byose bikuramye,",
+        "Mwami, Wahozeho, Kand'uzahoraho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ur'Uwera wera, Ubwiza bwawe,",
+        "N'ubwo butarebwa n'inkozi z'ibibi,",
+        "Uhor'ur'Uwera, Nta wundi mwahwana,",
+        "Kugira neza, No gutungana."
+      ]
+    }
+  ]
+}

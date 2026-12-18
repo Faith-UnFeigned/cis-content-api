@@ -1,0 +1,40 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Awake, My Soul",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Awake my soul! Stretch every nerve, and press with vigor on;",
+        "A heavenly race demands thy zeal, and an immortal crown."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tis God’s all animating voice, That calls thee from on high;",
+        "`Tis he whose hand presents the prize, to thine aspiring eye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A cloud of witnesses around, hold thee in full survey;",
+        "Forget the steps already trod, and onward urge thy way."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Blest saviour, introduced by the, our race have we begun;",
+        "And, crown with victory, at thy feet, we’ll lay our trophies down"
+      ]
+    }
+  ],
+  "revision": 1
+}

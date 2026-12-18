@@ -1,0 +1,58 @@
+{
+  "index": "173",
+  "number": 173,
+  "title": "O Kuwa Nerudairo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ruda’ro rusingadzoki",
+        "Kana pane mhandu",
+        "Rusingabvundiswi",
+        "Mukushaya nenhamo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rudairo rusingachemi",
+        "Kana runganetswe",
+        "Asi nguva yokutambura",
+        "Rodana Mwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Rudairo runopenya",
+        "Kana mudambudzo",
+        "Kana munjodzi",
+        "Haruzotyi, nekupokana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Rusingatyiswi nepasi",
+        "Kana nekushorwa",
+        "Rusingazombonyudzwi",
+        "Munyanza yechitema"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndipeny’urwu rudairo",
+        "Kana ko-uyeyi",
+        "Ndicharaira rufaro",
+        "Rusingaperi"
+      ]
+    }
+  ],
+  "revision": 1
+}

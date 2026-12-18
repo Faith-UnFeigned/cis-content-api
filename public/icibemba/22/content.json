@@ -1,0 +1,65 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Mfumu Naumfwa Mapalo",
+  "title_english": "Lord, I Hear",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfumu naumfwa mapalo, Mwapela bantu benu;",
+        "Ayaba kubakosesha, Paleni ine nomba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Paleni na ine, Paleni ine nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wincila ine Katula nangu ine ndimubi;",
+        "lmwe Lesa mukalamba mumpele luse lwenu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Paleni na ine, Paleni ine nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mpulumushi nacitile shamulengo bulanda;",
+        "Fya calo fyambifya ine, Mumbelele kuli ifi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Paleni na ine, Paleni ine nomba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwe Mupashi mwincilila, Nangu ine nanaka:",
+        "Munjebe luse lwa Yesu ukumpela mutende"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Paleni na ine, Paleni ine nomba."
+      ]
+    }
+  ],
+  "revision": 1
+}

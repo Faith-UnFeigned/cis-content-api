@@ -1,0 +1,76 @@
+{
+  "index": "194",
+  "number": 194,
+  "title": "Tikologo Yotlhe Ntle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tikologo Yotlhe Ntle, Fa Rato Lo Teng;",
+        "Go boipelo modumo, Fa rato lo teng.",
+        "Go nna kagiso, nala, Boitumelo ntlheng tsotlhe,",
+        "Nako e tsama’a sentlhe, Fa rato lo teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lorato mo gae;",
+        "Nako e tsama’e sentle, Fa rato lo teng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Go Boipelo Mo Lwapeng, Fa Rato Lo Teng;",
+        "Ga go kilo mo gae, Fa rato, lo teng;",
+        "Re tsama’a mo dithunyeng, Fatshe tshimo e’ botshe,",
+        "’Tshelo boitumelo Fa rato lo Teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lorato mo gae;",
+        "Nako e tsama’e sentle, Fa rato lo teng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Legodimo Lea Nyenya, Fa Rato Lo Teng;",
+        "Fatshe le tletse rato, Fa rato lo teng.",
+        "Nokana ya opela, loapi lwa galalela,",
+        "Go yo nyenyang godimo,’Fa rato lo teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lorato mo gae;",
+        "Nako e tsama’e sentle, Fa rato lo teng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jeso Ntira Wa Gago, Foo Rato Lo Gae,",
+        "’Tlhabelo sa ’Go sa me, Foo rato lo gae,",
+        "Ke tla ’khutsa polokong, Ke sa boga boleo,",
+        "Ka tshegofatso ya ’Go, Fa rato lo teng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lorato mo gae;",
+        "Nako e tsama’e sentle, Fa rato lo teng."
+      ]
+    }
+  ],
+  "revision": 1
+}

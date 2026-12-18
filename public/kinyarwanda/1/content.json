@@ -1,0 +1,83 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Murinzi We, Vuz'Impanda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murinzi, jy'uvuz'impanda,",
+        "Uhan'umuntu wese;",
+        "Ng'uzumv'izo nkuru nziza,",
+        "Yihan'akiz'ibyaha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Murinzi we vuz'impanda!",
+        "Yivuze cyane hose (hose),",
+        "Menyesha bos'ubutumwa,",
+        "Imbohe zibohorwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yivugirize mu mpinga,",
+        "Mw'ishyamba mu gisiza;",
+        "Ndetse no mu nyanja hose,",
+        "Bameny'ako gakiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Murinzi we vuz'impanda!",
+        "Yivuze cyane hose (hose),",
+        "Menyesha bos'ubutumwa,",
+        "Imbohe zibohorwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yivugirize mu nzira,",
+        "Mu rwiherero hose.",
+        "Dat'arabategereje,",
+        "Ntacy'ataringanije."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Murinzi we vuz'impanda!",
+        "Yivuze cyane hose (hose),",
+        "Menyesha bos'ubutumwa,",
+        "Imbohe zibohorwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uyivugiriz'indembe,",
+        "Nazo zikizw'ibyaha.",
+        "Yes'arabatumir'ati:",
+        "Nimuze mbaboneze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Murinzi we vuz'impanda!",
+        "Yivuze cyane hose (hose),",
+        "Menyesha bos'ubutumwa,",
+        "Imbohe zibohorwe."
+      ]
+    }
+  ]
+}

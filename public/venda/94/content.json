@@ -1,0 +1,65 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Ndi Tshikolo Tsha Savhatha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "1.Ndi tshikolo tsha Savhatha,",
+        "Tshi takadza mbilu",
+        "Mbilu yanga i elelwa,",
+        "duvha la Savhatha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Savhatha, ya-vhudi,",
+        "Savhatha, ya-vhudi",
+        "Mbilu yanga i elelwa,",
+        "duvha la Savhatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Afha ndo thoma u vhona,",
+        "Ndila ya vhutshilo",
+        "Huno nda sedza zwa-vhudi,",
+        "Nda wana hayani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Savhatha, ya-vhudi,",
+        "Savhatha, ya-vhudi",
+        "Mbilu yanga i elelwa,",
+        "duvha la Savhatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu a mbo ima hone,",
+        "A mbidza na nne-vho",
+        "Uri ndi de ndi mu khethe,",
+        "Na Savhatha yawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Savhatha, ya-vhudi,",
+        "Savhatha, ya-vhudi",
+        "Mbilu yanga i elelwa,",
+        "duvha la Savhatha."
+      ]
+    }
+  ],
+  "revision": 1
+}

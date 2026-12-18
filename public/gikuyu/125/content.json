@@ -1,0 +1,53 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Kuundu Guothe Miguunda-ini (NZK 94)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kũũndũ  guothe mĩgũnda-inĩ ĩiyurĩte magetha",
+        "Mĩkuru-inĩ na cianda-inĩ magetha no gũkenga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwene magetha nĩ wega ũkĩrehe agethi",
+        "Monganie magetha maku nĩguo wĩra ũthire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mamatware kwĩ rũci-inĩ o na riũa rĩarĩte",
+        "O kinya riũa rĩthũe makĩũngania magetha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwene magetha nĩ wega ũkĩrehe agethi",
+        "Monganie magetha maku nĩguo wĩra ũthire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inyuĩ agethi a Mwathani rehei magetha rĩu,",
+        "Ningĩ hwaĩ-inĩ mũtonye gwake mũkenete ma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwene magetha nĩ wega ũkĩrehe agethi",
+        "Monganie magetha maku nĩguo wĩra ũthire."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,84 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "Bionsi Namoeire Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bionsi namoeire Yeso,",
+        "'Moyo bwonsi narure;",
+        "Mwanche amatuko onsi,",
+        "Meny'asare botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bionsi as'ore,",
+        "Bionsi as'ore,",
+        "Bionsi as'ore,",
+        "'Motoria, Narure bono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bionsi namoeire Yeso,",
+        "Natung'amir' as'ore,",
+        "Nyetig' emegoko y'ense,",
+        "Yeso ng'ire as'ore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bionsi as'ore,",
+        "Bionsi as'ore,",
+        "Bionsi as'ore,",
+        "'Motoria, Narure bono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bionsi namoeire Yeso,",
+        "Nimb' oyoo botambe;",
+        "Tiga nyigwe ay'Omoika,",
+        "Manye Aye noyone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bionsi as'ore,",
+        "Bionsi as'ore,",
+        "Bionsi as'ore,",
+        "'Motoria, Narure bono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bionsi namoeire Yeso,",
+        "Bono namororire,",
+        "'Mogoko bw'ogotorigwa,",
+        "Ntogie Erieta riao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bionsi as'ore,",
+        "Bionsi as'ore,",
+        "Bionsi as'ore,",
+        "'Motoria, Narure bono."
+      ]
+    }
+  ],
+  "revision": 2
+}

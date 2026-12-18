@@ -1,0 +1,50 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Baba Siza KuWe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Baba siza kuWe Akakho omunye; U yinqaba yethu, Themba lethu.",
+        "Umhlaba umnyama, nxa ungekho Wena; Yiba ng’uMduduzi, Baba wethu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baba siza keWe, Si nga lahlwa Asinaw’ amandla, Nkosi si zwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si sindise thina Kuzo zonk’ izitha; Yiba nguMduduzi Endleleni.",
+        "Thina si yesaba, Si qinise Baba; Ngengalo yamandla, Si sindise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baba siza keWe, Si nga lahlwa Asinaw’ amandla, Nkosi si zwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Si phe umsa wAkho, Bek’ upau lwAkho; Sus’ inyawo zethu Esonweni.",
+        "Woza u si khipe Kuzo izinhlupho; Ze si finylele Ezulwini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baba siza keWe, Si nga lahlwa Asinaw’ amandla, Nkosi si zwe"
+      ]
+    }
+  ],
+  "revision": 1
+}

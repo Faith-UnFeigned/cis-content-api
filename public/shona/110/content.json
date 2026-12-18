@@ -1,0 +1,53 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Wakakomborerwa Awo Wanoita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inzwa mazwi aMuponesi Ndiwo mazwi eupenyu.",
+        "Inzwa utondere Jesu akati, \"Vakomborerwa vaiti.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vakakomborerwa vakarurama, komborerwa, komborerwa,",
+        "Vakakomborerwa vano’ta  m’temo komborerwa, komborerwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hakutibatsiri kunzwa kwedu mitemo nezvitsidzo;",
+        "Kuzvinzwa, kuzviita hakuponesi; Vakomborerwa vanoita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vakakomborerwa vakarurama, komborerwa, komborerwa,",
+        "Vakakomborerwa vano’ta  m’temo komborerwa, komborerwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vanozopinda mumusha vakasunungurwa zviitema",
+        "Vasukwa, nembiri, zvino narini, Vanodya muti veupenyu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vakakomborerwa vakarurama, komborerwa, komborerwa,",
+        "Vakakomborerwa vano’ta  m’temo komborerwa, komborerwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Mbuku Ya Ngai",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbuku ya Ngai ĩtwĩra atĩa?",
+        "Wĩyũrie naniĩ ndĩyũrie;",
+        "Tũhĩtithĩtio nĩ tũnua twa andũ",
+        "Mbuku theru yugete atĩa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuku ya Ngai yugĩte atĩa?",
+        "Mbuku ya Ngai mĩthomage;",
+        "Igua maathani,mathaani ikũmi",
+        "Weterere Jesũ Kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "No andũ  anyinyi marũmbũyagia",
+        "Maathani macio ikũmi;",
+        "Rĩa kana nĩ ite ona rĩa kerĩ",
+        "Makagayania rĩa ikũmi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuku ya Ngai yugĩte atĩa?",
+        "Mbuku ya Ngai mĩthomage;",
+        "Igua maathani,mathaani ikũmi",
+        "Weterere Jesũ Kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Niatĩa mũkoiga mwathani acoka",
+        "Inyui mũgarũranagia;",
+        "Mũkamwĩra atĩa mũtigakane",
+        "Mwĩcũraniei o rĩu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbuku ya Ngai yugĩte atĩa?",
+        "Mbuku ya Ngai mĩthomage;",
+        "Igua maathani,mathaani ikũmi",
+        "Weterere Jesũ Kristo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,103 @@
+{
+  "index": "063",
+  "number": 63,
+  "title": "Maropa AJesu Ega",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndoyera senyi mwoyo?",
+        "Maropa aJesu ega,",
+        "Ndinochena ngenyi’wo?",
+        "Maropa aJesu ega."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, akanakisa,",
+        "Anondichenesa",
+        "Basi ndinoziva,",
+        "Maropa aJesu ega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinosunungurwa ndi,",
+        "Maropa aJesu ega.",
+        "Ndinoawona basi,",
+        "Maropa aJesu ega"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, akanakisa,",
+        "Anondichenesa",
+        "Basi ndinoziva,",
+        "Maropa aJesu ega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hakuna chimwe chiro,",
+        "Maropa aJesu ega.",
+        "Kuregera zvitadzo,",
+        "Maropa aJesu ega."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, akanakisa,",
+        "Anondichenesa",
+        "Basi ndinoziva,",
+        "Maropa aJesu ega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndorusimbiro rwangu,",
+        "Maropa aJesu ega.",
+        "Nekururama kwangu,",
+        "Maropa aJesu ega"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, akanakisa,",
+        "Anondichenesa",
+        "Basi ndinoziva,",
+        "Maropa aJesu ega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mbiri, Mbiri ndoimba,",
+        "Maropa aJesu ega.",
+        "Rukudzo ndinounza,",
+        "Maropa aJesu ega."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, akanakisa,",
+        "Anondichenesa",
+        "Basi ndinoziva,",
+        "Maropa aJesu ega"
+      ]
+    }
+  ],
+  "revision": 1
+}

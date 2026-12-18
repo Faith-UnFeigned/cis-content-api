@@ -1,0 +1,68 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Ri tangana Mulamboni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ri tangana mulamboni, hu na tshedza tshavhudi;",
+        "Madi awo ndi avhudi, a bva kha khulunoni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri tangana mulamboni, kha wavhudi kha wavhudi tshothe",
+        "Ro tangana na vhakhethwa, khulunoni ya Mudzimu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsini na uyo mulambo, ri do lumelisana;",
+        "Ri tshi renda Mudzimu, ro di takala nga misi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri tangana mulamboni, kha wavhudi kha wavhudi tshothe",
+        "Ro tangana na vhakhethwa, khulunoni ya Mudzimu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulamboni u penyaho, hu rulwaho mihwalo;",
+        "Ro no tshidzwa nga tshilidzi, ra tanganedza khare"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri tangana mulamboni, kha wavhudi kha wavhudi tshothe",
+        "Ro tangana na vhakhethwa, khulunoni ya Mudzimu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mulamboni u penyaho, mathupho o no fhela;",
+        "Mbilu dzashu dzo takala, nga vhulenda vhuhulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri tangana mulamboni, kha wavhudi kha wavhudi tshothe",
+        "Ro tangana na vhakhethwa, khulunoni ya Mudzimu"
+      ]
+    }
+  ],
+  "revision": 1
+}

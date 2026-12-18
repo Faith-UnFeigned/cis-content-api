@@ -1,0 +1,39 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Ijwi Lya Jesu",
+  "title_english": "The Voice Of Jesus",
+  "hymnal_references": "CS 359 AH 171 CH 226 SDAH 465",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndamvwa Jesu ulaita &#210;Bola kuli ndime&#211;;",
+        "Ulyookezye okatede yama kuli Jesu;",
+        "Ndaka bola kuli Jesu, Mukupenga mukusa,",
+        "Ndakajana kulyookezya, Akukomanisya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndamvwa Jesu ulaita nditambule buumi,",
+        "Menda abuumi ulapa, Konywa ufutuke,",
+        "Nda bola kuli Jesu, Ndanywa menda &#212;bumi,",
+        "Nyota yamana ndapona, Lino ndaba wakwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndamvwa Jesu ulaita, &#210;Ndime kusalala,&#211;",
+        "Langa ndime ndimumuni, Ukafutusigwe,",
+        "Ndaka langa kuli Jesu, Ndajana kumweka,",
+        "Mukumweka ndiya kwenda, Limwi ndikasike."
+      ]
+    }
+  ]
+}

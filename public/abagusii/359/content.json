@@ -1,0 +1,65 @@
+{
+  "index": "359",
+  "number": 359,
+  "title": "Natotere Bono Buya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Natare bono buya,",
+        "Ogotera ok'obuya,",
+        "Yeso Obuete ebibe,",
+        "Otokorire boronge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Okobua, ebinto bionsi,",
+        "Tera ig'abanto bonsi,",
+        "Yeso Obuete ebibe,",
+        "Otokorire boronge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nonya twanyor'as'ens'eye,",
+        "'Mechando n'ogotemwa,",
+        "Ring'an'eri narisane,",
+        "Otokorire boronge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Okobua, ebinto bionsi,",
+        "Tera ig'abanto bonsi,",
+        "Yeso Obuete ebibe,",
+        "Otokorire boronge."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na Ka Yeso andangeirie,",
+        "Kogenda Igor'as'are,",
+        "Nin'ter'ogoter'okoyia,",
+        "Otokorire boronge."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Okobua, ebinto bionsi,",
+        "Tera ig'abanto bonsi,",
+        "Yeso Obuete ebibe,",
+        "Otokorire boronge."
+      ]
+    }
+  ],
+  "revision": 2
+}

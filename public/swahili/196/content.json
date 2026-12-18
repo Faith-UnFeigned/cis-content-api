@@ -1,0 +1,53 @@
+{
+  "index": "196",
+  "number": 196,
+  "title": "Kitambo Bwana Yuaja",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kitambo Bwana yuaja, atafute kote",
+        "Vito vya thamani kubwa, mali yake kuu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kama nyota tajini, vitang’aa sana,",
+        "Vito vizuri kweli, vyenye thamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Karibu atakusanya, vito kwa ufalme,",
+        "Vizuri vinavyong’aa, mali yake kuu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kama nyota tajini, vitang’aa sana,",
+        "Vito vizuri kweli, vyenye thamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Watoto wote wadogo, wampendao Yesu,",
+        "Ndiyo vito ving’aavyo, mali yake kuu,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kama nyota tajini, vitang’aa sana,",
+        "Vito vizuri kweli, vyenye thamani."
+      ]
+    }
+  ],
+  "revision": 1
+}

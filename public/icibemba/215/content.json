@@ -1,0 +1,65 @@
+{
+  "index": "215",
+  "number": 215,
+  "title": "Lolela Wilailishanya",
+  "title_english": "Wait And Murmur Not",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku mushu 'ko tabaluka, macusho yonse takwaba;",
+        "E mushi uwawamisha, Eko 'fwe tukayatusha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lole-la wilailishanya, Lole-la wilailishanya; Shilo-lela wilailishanya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nangu cisendo cafina. Mona cafuma ku mulu;",
+        "Wafuluka kuba kulya, Lolela wi ilishanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lole-la wilailishanya, Lole-la wilailishanya; Shilo-lela wilailishanya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munshila nga mwabe myunga, Ibukisha uwaifwele;",
+        "Ngo mutima wanashiwa, Ibukisho wa mushilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lole-la wilailishanya, Lole-la wilailishanya; Shilo-lela wilailishanya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nangu cule cabipisha, wilabako ukupepa;",
+        "Bushiku nabupalama, Lolela wi ilishanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lole-la wilailishanya, Lole-la wilailishanya; Shilo-lela wilailishanya"
+      ]
+    }
+  ],
+  "revision": 1
+}

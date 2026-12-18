@@ -1,0 +1,68 @@
+{
+  "index": "199",
+  "number": 199,
+  "title": "Mulen'a Luna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pina zende za tabo, kacenu la tabo,",
+        "Lu li binela Jesu, bupilo ni nzila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bina, bina, 'pina za Mulena,",
+        "Bina, bina, kanya ya Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ne a lata banana, ha na li fafasi,",
+        "Ni ha li kwa halimu, u sa nza lu lata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bina, bina, 'pina za Mulena,",
+        "Bina, bina, kanya ya Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu lata ku opela, ni ku a mbolelwa,",
+        "Za Hae ha na sa inzi kwa, kwa Galilea."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bina, bina, 'pina za Mulena,",
+        "Bina, bina, kanya ya Mulena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mupulusi ya latwa, lwa ku kubamela,",
+        "Lwa kupa U lu tuse lu pilele Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bina, bina, 'pina za Mulena,",
+        "Bina, bina, kanya ya Mulena."
+      ]
+    }
+  ],
+  "revision": 1
+}

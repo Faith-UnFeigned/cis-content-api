@@ -1,0 +1,78 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Ge Ba Bitšwa Godimo",
+  "title_english": "When The Roll Is Called Up Yonder",
+  "hymnal_references": "CS 865",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ge phalafala e lela le nako e fedile",
+        "Go fihla nako yeo e sa feleng",
+        "Ba bakgethilwego lefaseng ba tlo phuthana",
+        "Ba bitšwa godimong ke tlo ba gona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Šetše ba....bitšwa",
+        "'Godi.....mong",
+        "Šetše ba..... bitšwa",
+        "'Godi.... mong",
+        "Šetše ba.....bitšwa",
+        "'Godi.... mong",
+        "Ba bitšwa",
+        "'Godimong ke tlo ba gona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka nako e botse mo bahu ba tlo tsošwang bohle",
+        "Ba tlo ba le bopo le leswa bohle",
+        "Ba bakgethilwego šetše ba phuthegela Gae",
+        "Ba bitšwa godimong ke tlo ba gona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Šetše ba....bitšwa",
+        "'Godi.....mong",
+        "Šetše ba..... bitšwa",
+        "'Godi.... mong",
+        "Šetše ba.....bitšwa",
+        "'Godi.....mong",
+        "Ba bitšwa",
+        "'Godimong ke tlo ba gona"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A re šomeleng Morena go fihlela phirimong",
+        "Ka rato la Gagwe a re boleleng",
+        "Ge re hwa go tlo fela modiro wa rena mokhwi",
+        "Ba bitšwa 'Godimong ke tlo ba gona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Šetše ba....bitšwa",
+        "'Godi.....mong",
+        "Šetše ba..... bitšwa",
+        "'Godi.... mong",
+        "Šetše ba.....bitšwa",
+        "'Godi.....mong",
+        "Ba bitšwa",
+        "'Godimong ke tlo ba gona"
+      ]
+    }
+  ]
+}

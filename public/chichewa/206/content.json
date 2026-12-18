@@ -1,0 +1,39 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "Ndinakuferatu, Wacitanji ’",
+  "title_english": "I Gave My Life For Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinakufera ’we, ndakhetsa mwaziwo",
+        "Kupulumutsa ’we kucoka mwimfayo",
+        "Ndapatsa moyo wangawo, wapatsa inenji?",
+        "Wapatsa moyo wangawo, wapatsa inenji?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndasiya mwambamo, ulemererowo,",
+        "Ndinadza m’dzikomu mwa mdima wokhawo.",
+        "Ndasiya zonse zabwino, wasiya c’ani ’we?",
+        "Ndasiya zonse zabwino, was iya c’ani ’we?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinazunzidwa ’ne, kosanenekatu,",
+        "Ndasautsine ’ne, populumutsa ’we.",
+        "Ndinapirira zonsezi, wapiliranji ’we?",
+        "Ndinapilira zonsezi, wapiliranji ’we?"
+      ]
+    }
+  ],
+  "revision": 1
+}

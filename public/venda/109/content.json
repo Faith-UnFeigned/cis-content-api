@@ -1,0 +1,53 @@
+{
+  "index": "109",
+  "number": 109,
+  "title": "Wo Kalwa Wa Leluwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murena o hatula zwo livhanaho na rine,",
+        "Ri do vha musuku naa, kana ri do vha manyelo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do elwa nga Murena, ni khou leluwa;",
+        "Ri do elwa nga Mulayo, ha vhonwa ndeme."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ri do pfa mavhuya na? ’Mulanda wavhudi-vhudi!’",
+        "Kana u vho do latwa; Nge wa vha a leluwaho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do elwa nga Murena, ni khou leluwa;",
+        "Ri do elwa nga Mulayo, ha vhonwa ndeme."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muya u a ri vhidza, tshilidzi tshi tshe hone-vho;",
+        "Khamusi hu do valwa, ho nwalwa ’Na latwa tshothe.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do elwa nga Murena, ni khou leluwa;",
+        "Ri do elwa nga Mulayo, ha vhonwa ndeme."
+      ]
+    }
+  ],
+  "revision": 1
+}

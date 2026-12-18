@@ -1,0 +1,48 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Ntchito Ya Pa Mlungu Yatha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntchito ya pa mlungu yatha,",
+        "Sabata lina layamba;",
+        "Moyo wangawe pumula,",
+        "Mlungu wadalitsa lero."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Idza yamika Ambuye,",
+        "Yemwe apatsa mpumulo;",
+        "Timadalitsidwa lero,",
+        "Koposa masiku ena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mayamiko athu m’mwamba,",
+        "Akweratu monga nsembe;",
+        "Kuti Khristu atipatse",
+        "Dalitso m’mitima yathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mpumulowu uli ngati",
+        "Fanizo la wakumwamba,",
+        "Komwe mpingo udzapuma,",
+        "Zitatha zowawa zonse."
+      ]
+    }
+  ],
+  "revision": 1
+}

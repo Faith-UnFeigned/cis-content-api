@@ -1,0 +1,65 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Palije Mubwezi Nga Yesu",
+  "title_english": "No, Not One",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Palije mubwezi nga ndi Yesu,",
+        "palije, palije,",
+        "Palije ng'anga yingatichizga,",
+        "palije, palije."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu wakutimanya suzgo,",
+        "Watirongozgenge kose,",
+        "Palije mubwezi nga ndi Yesu,",
+        "Palje, palje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Palije m'bwezi mtu a nga ndiyo,",
+        "palije, palije,",
+        "Palije wakuzika nga ndiyo,",
+        "palije, palije."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu wakutimanya suzgo,",
+        "Watirongozgenge kose,",
+        "Palije mubwezi nga ndi Yesu,",
+        "Palje, palje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Palije nyengo wakutisida,",
+        "palije, palije,",
+        "Nanga chisi chingatizingizga,",
+        "palije, palije."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu wakutimanya suzgo,",
+        "Watirongozgenge kose,",
+        "Palije mubwezi nga ndi Yesu,",
+        "Palje, palje."
+      ]
+    }
+  ]
+}

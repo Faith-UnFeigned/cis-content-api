@@ -1,0 +1,59 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Kondi Sololela Mufutuli: Lead Me, Saviour",
+  "title_english": "Lead Me, Saviour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami ndisololela, Konditondezya nzila;",
+        "(Mwami &#201; ndisololela, Nditondezya nzila)",
+        "Ndi kale munsi kwako, Nkaambo nsijisi nguzu",
+        "(Ndikale &#201; munsi kwako, Nkaambo nsijisi nguzu)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami Taata &#208; Nditondezya nzila imbotu",
+        "Muzindi zya mapenzi, Mufutuli nditole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "We uli ciyubilo, Nendili mumasunko,",
+        "(Mwami &#201; ndisololele, Nditondezya inzila)",
+        "Ndikale munsi kwako, Nkaambo ndiwe Muvuni,",
+        "(Ndikale munsi kwako, Nkaambo ndiwe Muvuni)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami Taata &#208; Nditondezya nzila imbotu",
+        "Muzindi zya mapenzi, Mufutuli nditole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwami nditole kwako, Ndilube zya munyika,",
+        "(Mwami &#201; Ndisololela, Nditondezya inzila)",
+        "Nkasike ku nyik&#213;eyo, Kutakwe ikulila,",
+        "(Ndi &#201;be ku nyik&#213;eyo, Ku..ta&#201;kwe ikulila)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwami Taata &#208; Nditondezya nzila imbotu",
+        "Muzindi zya mapenzi, Mufutuli nditole."
+      ]
+    }
+  ]
+}

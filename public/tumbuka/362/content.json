@@ -1,0 +1,47 @@
+{
+  "index": "362",
+  "number": 362,
+  "title": "Sumu Ya Mtundu Withu",
+  "title_english": "The National Anthem",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chiuta mtumbike Malawi",
+        "Mumupe mutende",
+        "Muthereske warwani wose",
+        "Njala, nthenda, sanje.",
+        "Gumanyani mitima yathu",
+        "Chofyo tiwavyeso",
+        "Mtumbike mlongozgi na tose",
+        "Na mama Malawi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Malawi charu chakutowa",
+        "Nyata na wanangwa",
+        "Nyanja mphepo za mumapiri",
+        "Tawamwabi ndise",
+        "Mmadambo nyata ya vundira",
+        "Nguyi na madambo ghawe me Kutowa Malawi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wanangwa muyaya pamoza",
+        "Tizenge Malawi",
+        "Kutemwana mwamphu na nchindi",
+        "Timutewetere",
+        "MnyengO ya nkhondo nesi mtende",
+        "Chikhomo chimoza Mama, dada,",
+        "mwe tijipate Mkukuzga Malawi."
+      ]
+    }
+  ]
+}

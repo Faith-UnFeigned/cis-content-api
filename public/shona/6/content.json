@@ -1,0 +1,84 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Jesu Arikuuya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rindanyi’mwi vanoyera,",
+        "Zvioneso zvaonekwa,",
+        "Mwenje yenyu batidzanyi,",
+        "Munochingamidza Tenzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wonanyi, anouya;",
+        "Jesu Mambo anouya,",
+        "Anouya kuzotonga,",
+        "Wonanyi, anouya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wonanyi chitsidzo chake,",
+        "Chekuti musunungurwe",
+        "Nguwo chena nezviremba,",
+        "Kasikanyi kutaura."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wonanyi, anouya;",
+        "Jesu Mambo anouya,",
+        "Anouya kuzotonga,",
+        "Wonanyi, anouya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Atigadzirira nzvimbo,",
+        "Muumambo hwake iyo;",
+        "Tauranyizve zvemutsa,",
+        "Tsuri isati yaridzwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wonanyi, anouya;",
+        "Jesu Mambo anouya,",
+        "Anouya kuzotonga,",
+        "Wonanyi, anouya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vanyangadzi uyai zvino,",
+        "Kristu anotinunura;",
+        "Kasika ichipo nguva,",
+        "Kristu anoda kuuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wonanyi, anouya;",
+        "Jesu Mambo anouya,",
+        "Anouya kuzotonga,",
+        "Wonanyi, anouya."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Bata Basa, Husiku Hunouya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Usiku hunouya, bata basa renyu,",
+        "Bata richipo zuva, bata usiku,",
+        "Bata pamangwanani, bata masikati,",
+        "Usiku hunouya, rinopera’di"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Usiku hunouya, bata basa renyu,",
+        "Iyo muchazorora, ngatibate’di,",
+        "Zvino iripo nguva, bata nemasimba,",
+        "Usiku unouya, basa rapera"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usiku hunouya, bata basa renyu,",
+        "Denga’ro rakatsvuka, repamanheru,",
+        "Bata, irikupera, nguva’yo yebasa, ,",
+        "Usiku hunouya, basa rapera"
+      ]
+    }
+  ],
+  "revision": 1
+}

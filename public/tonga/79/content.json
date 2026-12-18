@@ -1,0 +1,54 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Kuyanda Basimilimo",
+  "title_english": "Far And Near The Fields",
+  "hymnal_references": "CS 547 AH 338 CH 448 SDAH 358",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A myuunda yatuba bu konse, A kulya konse kwapya",
+        "A fwafwi akule kule, Nyika yonse ansano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twa kulomba lino Mwami, Tuma basimilimo;",
+        "Bazi kute bule nyika, Ciindi citana mana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Batume cifumo fumo, A bamwi isyikati,",
+        "Nakuba kuti lyabbila, Babeleke mulimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twa kulomba lino Mwami, Tuma basimilimo;",
+        "Bazi kute bule nyika, Ciindi citana mana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pesi inywe mubeleke, Mubeleke ca muya,",
+        "Mulimo muya kumana, Tuya ku komanisya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twa kulomba lino Mwami, Tuma basimilimo;",
+        "Bazi kute bule nyika, Ciindi citana mana."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Kabili Ubushiku Bwafika",
+  "title_english": "Again The Day Returns",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushiku bwa muushilo bwafika,",
+        "Bwalipaliilwee kubutendeko;",
+        "Fwe bana bakwe tatu bombamo,",
+        "Mubushiku bwakwa Jehova."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Natusunge bushiku bwashila;",
+        "Tuusambilile bufwayo bwakwe;",
+        "Aleumfwa kuu pepa kwa cine;",
+        "Muma pepo pamo namunyimbo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mfumu yesu umfwo kwita kwesu,",
+        "Uumfwa ukwiitaa kwa bana bobe,",
+        "Bulayo bwenu be nge mpili,",
+        "Tupeni ci-kuku fwe baluba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tata muli mwee twacetekela,",
+        "Muumaka Yee nuu twacetekela.",
+        "Wakulaba ciibusa kasunga",
+        "Lulumbi lu-be nenu pe nape."
+      ]
+    }
+  ],
+  "revision": 1
+}

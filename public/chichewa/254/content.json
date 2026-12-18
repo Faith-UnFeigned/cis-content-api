@@ -1,0 +1,35 @@
+{
+  "index": "254",
+  "number": 254,
+  "title": "Dzina La Yehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzina la Yehova, Liyamikidwetu, tilopa;",
+        "Kumwamba-mwambako, Cikondi coposa,",
+        "Konseko kumveka Mphamvu yace."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lipenga limveke Lacigonjetsoco, konse konse;",
+        "Mngoli ukhalepo; Alimba abwino;",
+        "Amveke ponsepo, omtamanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Poyimba mokweza, Kungani zingwezo, zotengana!",
+        "Atipatsa mpweya; Mpweya wodzazatu,",
+        "Ufulu wacewo, Tiyamike."
+      ]
+    }
+  ],
+  "revision": 1
+}

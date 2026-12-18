@@ -1,0 +1,68 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "Oa Ntsamaisa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oa ntsamaisa ho hotle, O nthomella mats’eliso,",
+        "Se ke se etsang hohle hae, Tsoho la hae lea nkhula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! O! Eena ka sebele O ntataisa ka letsoho,",
+        "Ke eena Jesu ea nkhulang, Ke tla mo sala morao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ke etsa le lefifing Kapa botleng ba Edene,",
+        "Botle, metsing le lifefong, Ke ntse ke huloa ke ntate."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! O! Eena ka sebele O ntataisa ka letsoho,",
+        "Ke eena Jesu ea nkhulang, Ke tla mo sala morao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Morena nka ts’oara atla sa hao ke sa belaele,",
+        "Ke thabile tseleng ea ka, Ha ke huloa ke Molimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! O! Eena ka sebele O ntataisa ka letsoho,",
+        "Ke eena Jesu ea nkhulang, Ke tla mo sala morao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mosebetsi o felile, Hlolo ke neoa ka mohau,",
+        "Ha nka ke ka ts’aba lefu, Ke Molimo O nts’elisang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! O! Eena ka sebele O ntataisa ka letsoho,",
+        "Ke eena Jesu ea nkhulang, Ke tla mo sala morao."
+      ]
+    }
+  ],
+  "revision": 1
+}

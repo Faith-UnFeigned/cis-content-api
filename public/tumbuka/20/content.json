@@ -1,0 +1,48 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Mzimu Wane",
+  "title_english": "Awake, My Soul",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mzimu wane 'we wukanga,",
+        "Chimbira luwiro",
+        "Mphumphu yiriko",
+        "Iyo yikulindizga iwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mazgu gha Fumu, Chiuta,",
+        "Ghakukuchenya we,",
+        "Njombe wati wakupenge,",
+        "Para ukukhumba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "wakaboni wakuchanya",
+        "Wakukulawiska, Luwako",
+        "Vyose vyakale,",
+        "Lawiska panthazi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mponoski mutirongozge",
+        "Tambe majuwani,",
+        "Para tatonda,",
+        "Tamthula Katundu kwa Imwe."
+      ]
+    }
+  ]
+}

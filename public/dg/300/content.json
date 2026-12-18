@@ -1,0 +1,84 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "C'est mon joyeux service",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "C'est mon joyeux service",
+        "D'offrir à Jésus-Christ,",
+        "En vivant sacrifice,",
+        "Mon corps et mon esprit."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Accepte mon offrande,",
+        "Bien-aimé Fils de Dieu,",
+        "Et que sur moi descende",
+        "La flamme du saint lieu !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "J'abandonne ma vie,",
+        "Sans regret ni frayeur,",
+        "À ta grâce infinie,",
+        "Ô mon libérateur !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Accepte mon offrande,",
+        "Bien-aimé Fils de Dieu,",
+        "Et que sur moi descende",
+        "La flamme du saint lieu !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Qu'un feu nouveau s'allume",
+        "Par ton amour en moi",
+        "Et dans mon cœur consume",
+        "Ce qui n'est pas à toi !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Accepte mon offrande,",
+        "Bien-aimé Fils de Dieu,",
+        "Et que sur moi descende",
+        "La flamme du saint lieu !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Viens, Jésus, sois mon maître,",
+        "Car tu m'as racheté.",
+        "À toi seul je veux être",
+        "Et pour l'éternité."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Accepte mon offrande,",
+        "Bien-aimé Fils de Dieu,",
+        "Et que sur moi descende",
+        "La flamme du saint lieu !"
+      ]
+    }
+  ],
+  "revision": 1
+}

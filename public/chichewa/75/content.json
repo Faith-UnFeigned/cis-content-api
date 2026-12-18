@@ -1,0 +1,53 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "A! Mbusa Wanga Ndimvatu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A! Mbusa wanga ndimvatu, Uko ku chipululuko,",
+        "Zilira nkhosa zaketu, Zili kutali mkholamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwezatu, bwezatu, Bweza zonse moopsamo;",
+        "Bwezatu, bwezatu, Bweza zakezo kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndani afuna kunkako, Kukazipeza nkhosazo?",
+        "Ndani adzathandizayo, Kuti zifunde m’kholamo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwezatu, bwezatu, Bweza zonse moopsamo;",
+        "Bwezatu, bwezatu, Bweza zakezo kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Etu! zilira konseko, Zili ku phiri ko’psako,",
+        "Imva, anena Mwiniyo, “Kweye, upeze Nkhosazo.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwezatu, bwezatu, Bweza zonse moopsamo;",
+        "Bwezatu, bwezatu, Bweza zakezo kwa Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

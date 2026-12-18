@@ -1,0 +1,44 @@
+{
+  "index": "047",
+  "number": 47,
+  "title": "Ha Ni Na Ku Ku Siya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha ni na ku ku tuhela, ha ni na ku ku siya,",
+        "Ni ta ku nga mwa mazoho, ka 'baka la sishemo,",
+        "U sike wa saba bubi, u nge kelezo ya ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha u telwa ki ling'ungwa, ni bize mwa tapelo,",
+        "Ni ta ku nga mwa mazoho, ka tokomelo ye nde,",
+        "Mwa miliko, mwa miliko, ni ta lukisa nzila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwa halimu ha ku kanya, ni ku to ku benyisa,",
+        "Tabo ye cwale ka nuka, lika ha li tabisa,",
+        "Ni ta zamaya ni wena, ni ku ku ba balela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha u telwa ki lififi, u tezi matomola,",
+        "Ni ku ba mo ku tibani, ni ta bonisa kanya,",
+        "Mi ni ka nanula tebe, ye ya lilato la ka."
+      ]
+    }
+  ],
+  "revision": 1
+}

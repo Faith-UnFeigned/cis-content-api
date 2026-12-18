@@ -1,0 +1,85 @@
+{
+  "index": "259",
+  "number": 259,
+  "title": "Re Tlo Kopana Mosola",
+  "title_english": "Shall We Meet",
+  "hymnal_references": "CH 557",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re tlo kopana ka mošola",
+        "Moo go sego difefo na?",
+        "Kgalalelong e sa felego",
+        "Moo go sego mahloko?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na re tlo kopana gona",
+        "Re tlo kopana mošola?",
+        "Na re tlo kopana gona",
+        "Moo go senago difefo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re tlo kopana lebopong",
+        "Re fetile difefong",
+        "Re tiiše Boitshwarelong",
+        "Lebopong la legodimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na re tlo kopana gona",
+        "Re tlo kopana mošola?",
+        "Na re tlo kopana gona",
+        "Moo go senago difefo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re tlo kopana motseng",
+        "Meagong e phadimago",
+        "Merakong ya Jaspera",
+        "A! e agetšwego rena?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na re tlo kopana gona",
+        "Re tlo kopana mošola?",
+        "Na re tlo kopana gona",
+        "Moo go senago difefo?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Re kopane le M'phološi",
+        "Ge a tlo tšea ba 'Gwe",
+        "A re tlo tseba kgaugelo",
+        "Re dule teroneng ya 'Gwe?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na re tlo kopana gona",
+        "Re tlo kopana mošola?",
+        "Na re tlo kopana gona",
+        "Moo go senago difefo?"
+      ]
+    }
+  ]
+}

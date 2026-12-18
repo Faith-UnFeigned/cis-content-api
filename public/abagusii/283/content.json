@@ -1,0 +1,68 @@
+{
+  "index": "283",
+  "number": 283,
+  "title": "Otobatise, As' Omoik'Oo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Otobatise, As'Omoik'oo;",
+        "As'obwanchani tobeke chinguru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twagosabire Yes'Omotori'oito;",
+        "'S'Omoika n'obwanchani tobatise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twarer'as'ore, Ntw'abanyabibe;",
+        "Tosibie, tochene korw'as'ebibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twagosabire Yes'Omotori'oito;",
+        "'S'Omoika n'obwanchani tobatise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iruma ria Igoro, Ika korwa Igoro;",
+        "Twasab'ebisio, 'S'amabera nchw'ang'e."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twagosabire Yes'Omotori'oito;",
+        "'S'Omoika n'obwanchani tobatise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Igwa eriogi, Riarwete lgoro;",
+        "Ay'Omwanchw'one, Ngokiri'as'ore."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Natokobake, Eng'ondi yaitetwe;",
+        "Natogosasime, Amen, Amen."
+      ]
+    }
+  ],
+  "revision": 2
+}

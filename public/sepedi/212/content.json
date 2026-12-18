@@ -1,0 +1,85 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Khutšo E Monate",
+  "title_english": "Sweet Peace",
+  "hymnal_references": "AH 253 CH 609",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go tsena pelong ya ka (ya ka)",
+        "Lethabo le boikhutšo (khutšo)",
+        "Ke e opela gape-gape",
+        "Khutšo ya Modimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khutšo neo e",
+        "Tšwago godimo",
+        "Khutšo e makatšago",
+        "Khutšo ya Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka Jeso khutšo e gona (e gona)",
+        "Molato wa ka o lefilwe (lefilwe)",
+        "Ga go motheo o šele",
+        "wa neo ya lerato"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khutšo neo e",
+        "Tšwago godimo",
+        "Khutšo e makatšago",
+        "Khutšo ya Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge ke beile dihlora go Jeso (Jeso)",
+        "Ke hwetše khutšo pelong (pelong)",
+        "Go yena ke humane lehumo",
+        "Khutšo e monate"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khutšo neo e",
+        "Tšwago godimo",
+        "Khutšo e makatšago",
+        "Khutšo ya Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Go Jeso ke dutše khutšong (khutšong)",
+        "Ke dutše kgauswi Le Yena (Yena)",
+        "Ke bona khutšo fela",
+        "Lerato la Modimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khutšo neo e",
+        "Tšwago godimo",
+        "Khutšo e makatšago",
+        "Khutšo ya Modimo"
+      ]
+    }
+  ]
+}

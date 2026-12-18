@@ -1,0 +1,54 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Ulandiyanda",
+  "title_english": "He Loves Me Too",
+  "hymnal_references": "CS 252 AH 456",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Leza ulanga Tuntinga twaka lengwa &#212;nguwe,",
+        "Kuti kayanda tuyuni ula ndiyandisya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulanyanda, Ulanyanda, Ulandiyandisya,",
+        "Kuti kayanda tusyonto Ulandiyandisya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ula botezya tuluba, Tununke kabotu,",
+        "Kuti kayanda Tuluba, Ulandiyandisya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulanyanda, Ulanyanda, Ulandiyandisya,",
+        "Kuti kayanda tusyonto Ulandiyandisya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Leza walenga Tuyuni, Ako &#212;nse kuliwo,",
+        "Takwe kutuluba twakwe, Ulatuyandisya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ulanyanda, Ulanyanda, Ulandiyandisya,",
+        "Kuti kayanda tusyonto Ulandiyandisya."
+      ]
+    }
+  ]
+}

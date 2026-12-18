@@ -1,0 +1,69 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Lintu Nkamona Icinso",
+  "title_english": "Face To Face",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lintu nkamona ici-nso Ca kwa Yesu Katula,",
+        "Nkasekela pakala-mba Kumona Mupusushi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkamona icinso cakwe ‘ko kumulu kumwakwe;",
+        "Nkamumona mululumbi Yesu Kristu Katula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nomba nshimumona bwino Pamulandu wa bubi,",
+        "Lelo munshita yapa-lwa Mpulumushi shikapwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkamona icinso cakwe ‘ko kumulu kumwakwe;",
+        "Nkamumona mululumbi Yesu Kristu Katula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tukasekela ici-bi Lintu 'Mfumu ikesa;",
+        "Ububi bonse buka-pwa, Fyamfifi fyamoneka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkamona icinso cakwe ‘ko kumulu kumwakwe;",
+        "Nkamumona mululumbi Yesu Kristu Katula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lintu nkamumona Ye-su, No kumwishiba cine;",
+        "Lintu nkamona Katu-la Elyo nkasekela pe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkamona icinso cakwe ‘ko kumulu kumwakwe;",
+        "Nkamumona mululumbi Yesu Kristu Katula."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,50 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Jesu Hlohonolofatsa.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu U itse ha ho phutheliloe, Bobeli, boraro Uena U ba teng.",
+        "Re lumela lentsoe re khumamile, Jesu tlo U re hlohonolofatse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu tlo hlohonolofatse bohle, Jesu hlohonolofatsa U be haufi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu U no ’le teng le nakong tsohle, Empa re ea U rata ka ho sa eng kae,",
+        "Tlo hle U hlohonolofatse,Utloa U re amohele ha re rapela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu tlo hlohonolofatse bohle, Jesu hlohonolofatsa U be haufi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu U lokise mantsoe a rona, U be teng le merapelong ea rona;",
+        "Ts’epo ea rona e lule ho Uena, E khanye e be ts’oeu tsela ea rona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu tlo hlohonolofatse bohle, Jesu hlohonolofatsa U be haufi."
+      ]
+    }
+  ],
+  "revision": 1
+}

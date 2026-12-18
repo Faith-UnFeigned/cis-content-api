@@ -1,0 +1,64 @@
+{
+  "index": "332",
+  "number": 332,
+  "title": "Nzabon'Umwami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nzabon'Umwami wanjy'",
+        "aririmbirwa n'abamarayika",
+        "Tuzabana naw'iteka ryose",
+        "mu gihugu cy'ibyiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuzahorana ibihe byose,",
+        "Yankirije i Kalvari",
+        "Amaherezo nzabon'Umwami",
+        "wanyitangiye kera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mur'icyo gihugu cyiza nta",
+        "joro rizabay'ukundi.",
+        "Nzabana n'Umwami",
+        "wancunguje amaraso y'akiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuzahorana ibihe byose,",
+        "Yankirije i Kalvari",
+        "Amaherezo nzabon'Umwami",
+        "wanyitangiye kera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nzabana n'Umwami wanjye",
+        "nkunda nzamureba mu maso,",
+        "Nzamuririmbira mushimira",
+        "ubuntu yangiriye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuzahorana ibihe byose,",
+        "Yankirije i Kalvari",
+        "Amaherezo nzabon'Umwami",
+        "wanyitangiye kera."
+      ]
+    }
+  ]
+}

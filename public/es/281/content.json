@@ -1,0 +1,38 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "He decidido seguir a Cristo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "He decidido seguir a Cristo,",
+        "he decidido seguir a Cristo,",
+        "he decidido seguir a Cristo.",
+        "No vuelvo atrás, no vuelvo atrás."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si otros vuelven, yo sigo a Cristo,",
+        "si otros vuelven, yo sigo a Cristo,",
+        "si otros vuelven, yo sigo a Cristo.",
+        "No vuelvo atrás, no vuelvo atrás."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "La cruz delante y el mundo atrás,",
+        "la cruz delante y el mundo atrás,",
+        "la cruz delante y el mundo atrás.",
+        "No vuelvo atrás, no vuelvo atrás."
+      ]
+    }
+  ],
+  "revision": 1
+}

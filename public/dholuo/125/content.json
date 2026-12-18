@@ -1,0 +1,48 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "E Ndaloni Maler Mar Ruoth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E ndaloni maler mar Ruoth",
+        "Chunywa oyudo mor,",
+        "Kwaweyo paro gik mag piny,",
+        "Kwaparo wach Nyasaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En kinde maber mar lemo,",
+        "Owenwa richowa;",
+        "Wating`o dwondwa kwawacho,",
+        "\"Wuonwa manie polo.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wamor kwawinjo weche kuwe",
+        "moanwa ka Nyasaye,",
+        "Wamedo padore kuome,",
+        "Kwachiko yor polo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ka golo richo e chunywa,",
+        "Otamowa nyalo,",
+        "Nyasaye ong`eyo dwarowa,",
+        "En to okonyowa."
+      ]
+    }
+  ],
+  "revision": 2
+}

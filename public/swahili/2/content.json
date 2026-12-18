@@ -1,0 +1,83 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Twamsifu Mungu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twamsifu Mungu, Mwana wa upendo,",
+        "Aliyetufia na kupaa juu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! usifiwe, Aleluya! Amin;",
+        "Aleluya! usifiwe, utubariki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twamsifu Mungu, Roho Mtukufu,",
+        "Akatufunulia Mwokozi wetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! usifiwe, Aleluya! Amin;",
+        "Aleluya! usifiwe, utubariki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twamsifu Mwana, aliyetufia,",
+        "Ametukomboa na kutuongoza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! usifiwe, Aleluya! Amin;",
+        "Aleluya! usifiwe, utubariki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Twamsifu Mungu, wa neema yote,",
+        "Aliyetwaa dhambi akazifuta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! usifiwe, Aleluya! Amin;",
+        "Aleluya! usifiwe, utubariki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Tuamshe tena, tujaze na pendo,",
+        "Moyoni uwashe moto wa Roho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! usifiwe, Aleluya! Amin;",
+        "Aleluya! usifiwe, utubariki."
+      ]
+    }
+  ],
+  "revision": 1
+}

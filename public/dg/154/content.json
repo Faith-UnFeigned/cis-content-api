@@ -1,0 +1,28 @@
+{
+  "index": "154",
+  "number": 154,
+  "title": "Magnifique est le Seigneur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Magnifique est le Seigneur,",
+        "Car il s’est tourné vers moi.",
+        "Sa louange est en mon cœur :",
+        "Alléluia, alléluia !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Que puissance, gloire, honneur",
+        "Soient à Dieu en qui je crois ;",
+        "Il est mon libérateur,",
+        "Alléluia, alléluia !"
+      ]
+    }
+  ],
+  "revision": 1
+}

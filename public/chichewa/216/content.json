@@ -1,0 +1,60 @@
+{
+  "index": "216",
+  "number": 216,
+  "title": "Sindiri Ndekha",
+  "title_english": "Never Alone",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndekha? Bi, sindiri ndekha Yesu ngwanga;",
+        "Amandisangalatsa; ali pafupipa,",
+        "Ulibe bwenzi ko, Ndiri naye Yesu;",
+        "Ndimasinthasinthadi, Iye sasinthatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sindiri ndekha, sindiri ndekha;",
+        "Anapangana nane kuti sadzandisiya ndekha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kutopa? Nditoperenji, Yesu ngwanga;",
+        "Ndatsamira pa Iye, Ndiri kupumula,",
+        "Wosowawe; Inde ndatsamira zedi,",
+        "Pa dzanja lace Yesu phe Andisamalira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sindiri ndekha, sindiri ndekha;",
+        "Anapangana nane kuti sadzandisiya ndekha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kulindira? Inde, kulindira;",
+        "Kaya acedweranji Ambuye kubwera,",
+        "Ndiye ukukondwa? Inde, kukondwadi;",
+        "Ndikondwa ndi maziko ndiye Ambuyanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sindiri ndekha, sindiri ndekha;",
+        "Anapangana nane kuti sadzandisiya ndekha."
+      ]
+    }
+  ],
+  "revision": 1
+}

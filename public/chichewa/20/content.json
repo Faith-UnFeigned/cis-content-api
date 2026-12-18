@@ -1,0 +1,41 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Moyo Wanga Dzuka",
+  "title_english": "Awake, My Soul!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moyo wanga dzuka, limba Thamanga ndi mphamvu;",
+        "Korona wosatha ali, Kulindira iwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mau a Mulungu wako, Akuitana’we;",
+        "Dzanja lake likufupa, Ngati ufunitsa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mtambo wa mboni wozinga, Uyang’anira’we;",
+        "Iwala zonse za m’mbuyo, Pitabe m’tsogolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mpulumutsi tikokeni, Tiyambe liwiro;",
+        "Tidze pa mapazi anu, Kutula katundu."
+      ]
+    }
+  ],
+  "revision": 1
+}

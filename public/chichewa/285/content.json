@@ -1,0 +1,46 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Alipo Malo Opuma",
+  "title_english": "Near To The Heart Of God",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "O! Yesu Mpulumutsi, Mtima wa Mulungu,",
+        "Tisungeni pompano, Mfupi ndi Mulungu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Alipo malo okoma, Mfupi ndi Mulungu,",
+        "Pakukomana ndi Mbuye Mfupi ndi Mulungu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! Yesu Mpulumutsi, Mtima wa Mulungu,",
+        "Tisungeni pompano, Mfupi ndi Mulungu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Alipo malo okwana, Mfupi ndi Mulungu;",
+        "Chimwemwe ndi mtenderewo, Mfupi ndi Mulungu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! Yesu Mpulumutsi, Mtima wa Mulungu,",
+        "Tisungeni pompano, Mfupi ndi Mulungu."
+      ]
+    }
+  ],
+  "revision": 1
+}

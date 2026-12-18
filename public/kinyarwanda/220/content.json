@@ -1,0 +1,84 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Mbese Yesu Ajy'Anyitaho?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbese Yesu ajy'anyitaho,",
+        "Mu byago no mu mahoro,",
+        "Mu mibabaro no mu miruho,",
+        "No mu rugendo rurushya?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anyitaho, Arandinda,",
+        "Mu mibabaro yanjye,",
+        "Mu bihe merewe nabi,",
+        "Umukiza wanjy'anyitaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbese Yesu ajy'anyitaho,",
+        "Iyo ngenda mu mwijima,",
+        "N'iy'umwijima w'akag'ungose,",
+        "Mbese Yes'amba bugufi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anyitaho, Arandinda,",
+        "Mu mibabaro yanjye,",
+        "Mu bihe merewe nabi,",
+        "Umukiza wanjy'anyitaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbese Yesu ajy'anyitaho,",
+        "Iyo nguye mu bishuko,",
+        "Iyo mbabaye,",
+        "N'iyo mbogoza,",
+        "Mbese Yes'arantabara?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anyitaho, Arandinda,",
+        "Mu mibabaro yanjye,",
+        "Mu bihe merewe nabi,",
+        "Umukiza wanjy'anyitaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mbese Yesu ajy'anyitaho,",
+        "Iyo nsezeye ku nshuti,",
+        "Iyo mbabazwa, Simpumurizwe,",
+        "Mbese Yes'ab'abireba?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anyitaho, Arandinda,",
+        "Mu mibabaro yanjye,",
+        "Mu bihe merewe nabi,",
+        "Umukiza wanjy'anyitaho."
+      ]
+    }
+  ]
+}

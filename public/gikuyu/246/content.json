@@ -1,0 +1,38 @@
+{
+  "index": "246",
+  "number": 246,
+  "title": "Huuruka Wega",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Huurũka wega, Koma ũguo endete,",
+        "Ndahĩtagia, Nĩakũmenyerere wega,",
+        "Toro mwega Ndũcoka kuona ũũru",
+        "Maithori nĩ makĩ Ngai endete, Koma wega"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wĩra waku rĩu O na kũgetha gwaku",
+        "Nĩwarĩkia ndũcoka kũrĩra rĩngĩ,",
+        "Ndũrĩ na thũ Ndũcoka kuona thĩna,",
+        "Koma wega ndũcoka kunoga, koma wega."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hurũka wega, Rĩu tũtikũgeithia,",
+        "Kinya oige, Tũgacemania igũrũ",
+        "Tũkũgeithie, na tũtigakua rĩngĩ,",
+        "Twacemania Maithori tũtikona, koma wega."
+      ]
+    }
+  ],
+  "revision": 1
+}

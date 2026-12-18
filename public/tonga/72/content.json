@@ -1,0 +1,54 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Kwatalika Kubetekwa",
+  "title_english": "The Judgement Has Set",
+  "hymnal_references": "CH 482 AH 378 SDAH 416",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kubetekwa kwata lika ku julu kula jalulwa ma bbuku",
+        "Kubetekwe twambo twa bantu Tulembedwe mu ma bbuku akwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuya kwima buti sena, Tuya kwima buti sena",
+        "Tuya kwima kumbele lyakwe Mwami naya ku tubeteka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kubetekwe twaambo twa ba kafwa Kucilile twa baci pona",
+        "Uzosowa boonse babisyi bonse bataka muteelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuya kwima buti sena, Tuya kwima buti sena",
+        "Tuya kwima kumbele lyakwe Mwami naya ku tubeteka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Otuzo tyani naya kubola, Kuzo beteka twambo twesu,",
+        "Na &#212;tu Jane tuli mukubi Mwami taka tupi musyini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tuya kwima buti sena, Tuya kwima buti sena",
+        "Tuya kwima kumbele lyakwe Mwami naya ku tubeteka."
+      ]
+    }
+  ]
+}

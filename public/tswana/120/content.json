@@ -1,0 +1,53 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Rara Ke Leba Go Wena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rara Ke Leba Go Wena; Ga K’itse Nngwe Thuso;",
+        "Fa Wena O nteseletsa, Ao ke tla ya kwa kae?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Janong ke na le tumelo, Gore Jeso’ ntshwetse,",
+        "A tsholola madi a Gwe Go nkgolola sebing."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Dumela Morwa Gago, O Nltutiwise Thata:",
+        "Mme O nkgolole dithatong Gone nakong eno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Janong ke na le tumelo, Gore Jeso’ ntshwetse,",
+        "A tsholola madi a Gwe Go nkgolola sebing."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mung-a Tumelo Go Wena, Ke Leba K’eletsa;",
+        "Janong ke bone mpho eo, Fa e se yo nka swa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Janong ke na le tumelo, Gore Jeso’ ntshwetse,",
+        "A tsholola madi a Gwe Go nkgolola sebing."
+      ]
+    }
+  ],
+  "revision": 1
+}

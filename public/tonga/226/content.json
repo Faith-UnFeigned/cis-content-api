@@ -1,0 +1,39 @@
+{
+  "index": "226",
+  "number": 226,
+  "title": "Afwaafwi Ku Zumina",
+  "title_english": "Almost Persuaded",
+  "hymnal_references": "CS 89 AH 183 CH 228",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndati zumine, Mufutuli;",
+        "Ndati zumine Klistu Mwami",
+        "Koya muya unka, Ndalimvwa ndakaka,",
+        "Bumwi ibuzuba, Nja ku kwita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndati zumine kucilila,",
+        "Ndati zumine, kuya kwakwe,",
+        "Jesu ula ita, Bangele nkobali;",
+        "Mipailo yabo, Ila kwita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndati zumine, Mamanino;",
+        "Ndati zumine, Ndafwa lino,",
+        "&#212;Mbali taigwasyi, &#212;mbali ila&#213;lufu,",
+        "Nkuusa akulila, Nda soweka."
+      ]
+    }
+  ]
+}

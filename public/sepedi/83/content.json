@@ -1,0 +1,72 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Go Opela Ka Maleme",
+  "title_english": "O For A Thousand Tongues",
+  "hymnal_references": "CH 155",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go opela ka maleme",
+        "Go retwe Jehova",
+        "Kgalalelo ya Modimo",
+        "Go retwe Jehova"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le'a halalela",
+        "Le'a halalela",
+        "leina la Mophološi",
+        "Le'a halalela",
+        "Lea halalela",
+        "leina la Mophološi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jeso ke mo.... phološi",
+        "Go retwe 'ina la Jeso",
+        "Ke koša go molahlegi",
+        "Go retwe 'ina la Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le'a halalela",
+        "Le'a halalela",
+        "leina la Mophološi",
+        "Le'a halalela",
+        "Lea halalela",
+        "leina la Mophološi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O kgaola maatl'a sebe",
+        "Go retwe ina la Jeso",
+        "Re hlapa mading a Gagwe",
+        "go retwe ina la Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le'a halalela",
+        "Le'a halalela",
+        "leina la Mophološi",
+        "Le'a halalela",
+        "Lea halalela",
+        "leina la Mophološi"
+      ]
+    }
+  ]
+}

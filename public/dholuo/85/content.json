@@ -1,0 +1,80 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Tiuru, Tiuru",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tiuru, tiuru, wan jotich mag Nyasaye;",
+        "Waluuru yorno ma Ruoth ochikowa.",
+        "Weche duto ma luetewa oseyudo,",
+        "Watimgi gi teko duto te ma wan go."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gi kinda! (Gi kinda! Gi kinda!)",
+        "Gi kinda! Kwalemo (kendo) kwarito (pile),",
+        "Nyaka chieng`no ma Ruoth biro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tiuru, tiuru, kuchiwo chiemb ngima,",
+        "Gi pi ngima ni jo ma riyo oloyo;",
+        "Msalaba gi bendechwa mond` orieny ni ji,",
+        "Kwayalonigi ng`wono mar Ruoth Nyasachwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gi kinda! (Gi kinda! Gi kinda!)",
+        "Gi kinda! Kwalemo (kendo) kwarito (pile),",
+        "Nyaka chieng`no ma Ruoth biro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tiuru, tiuri, wan duto watiyo,",
+        "Mondo pinyruodh mudho koro orum chutho;",
+        "To pinyruoth mar Kristo omedre kendo rieny.",
+        "Kwagoyo erokamano ni gweth mare."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gi kinda! (Gi kinda! Gi kinda!)",
+        "Gi kinda! Kwalemo (kendo) kwarito (pile),",
+        "Nyaka chieng`no ma Ruoth biro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tiuru, tiuri, kuom teko mar Ruodhwa;",
+        "Eka chieng` giko wanayud osimb ngima.",
+        "Jo maler ginirieny kaka chieng` godiechieng`,",
+        "Waweruru kwapako ng`wono mar Ruodhwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gi kinda! (Gi kinda! Gi kinda!)",
+        "Gi kinda! Kwalemo (kendo) kwarito (pile),",
+        "Nyaka chieng`no ma Ruoth biro."
+      ]
+    }
+  ],
+  "revision": 2
+}

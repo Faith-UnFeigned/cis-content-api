@@ -1,0 +1,49 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "Mutote Mfumu",
+  "title_english": "O Worship The King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mutote Mfumu pelo muchinshi,",
+        "No kwimba lelo kutemwa kwakwe;",
+        "Kabumba kachinga no Mupusushi,",
+        "Alumbaniwe kuno na ku mulu,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bunte namaka ku Mfumu yesu,",
+        "Mingila yakwe yalibutisha;",
+        "Fipupu ne nkuba fyacitwa nankwe,",
+        "Lesa mukalamba ni Lesa wesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kusunga kwakwe kwalikulisha;",
+        "Apelo mwela, lubuto pamo;",
+        "Amenshi tulenwa yapelwa nankwe;",
+        "Imfula, kusepa, mapalo yakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni'Mwe wa maka, Ni Mwe kutemwa;",
+        "Pa fintu fyonse tulemutota;",
+        "Bangeli mu mulu batota imwe;",
+        "Imitima yesu tupela nomba."
+      ]
+    }
+  ],
+  "revision": 1
+}

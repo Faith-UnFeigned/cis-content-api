@@ -1,0 +1,50 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Ntsako Wa Nhlangano",
+  "title_english": "With Friends On Earth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntsako Wa Nhlangano,",
+        "Na Vanghana Swa Nkarhinyana, Kambe Timbilu Ta Vava, Loko Se Hi Hambana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Etilweni A Ku Hambaniwi, Hambaniwi Tikweni Ra Wona Ntsako, A Ku Hambaniwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ntshembo Wu Kona, Hambi Varhandziwa Va Hi Siya,",
+        "Loko Hinkwaswo Swi Herile, Hi Ta Va Na Vona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Etilweni A Ku Hambaniwi, Hambaniwi Tikweni Ra Wona Ntsako, A Ku Hambaniwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kona A Ka Ha Sarisiwi, Vona Varhandziwa,",
+        "Kambe Ku Ta Twakala, Tinsimu Ta Ntsako Ntsena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Etilweni A Ku Hambaniwi, Hambaniwi Tikweni Ra Wona Ntsako, A Ku Hambaniwi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "Nke Ke Tshwane Le Jeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nke Ke Tshwane Le Jeso, Mmoloki A Nne Le Nna;",
+        "Ntlatsa kagiso, rato; Ntira bopelonomi;",
+        "Nke ke tshwane le Jeso, Fa ke le mo lefatshing;",
+        "Ke humanege moyeng, Mmoloki A nne go nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "F’a Utlwa Mahukubu; Fa Leitlho Ja Gagwe",
+        "Le bona dinonyane Ruri O tla nkutlwa nna,",
+        "O tla nthuta go tshela, Bomatleng A intshwarele,",
+        "Ke nne itsheke pelong, Mmoloki A nne go nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nke Ke Tshwane Le Jeso, Ke Rapele Ka Metlha;",
+        "Ke ikhutse go Ene, Metsing a a didimetseng;",
+        "Ke tsetswe tshegofatsong, Ka lorato lwa Gagwe,",
+        "Ke humile tumelo, Mmoloki A nne go nna."
+      ]
+    }
+  ],
+  "revision": 1
+}

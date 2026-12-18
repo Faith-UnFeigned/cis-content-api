@@ -1,0 +1,68 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Loko Ndzi Nga Famba Eku Rhuleni",
+  "title_english": "When Peace Like A River",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Loko Ndzi Nga Famba Eku Rhuleni, Na Kona Emakhombyeni,",
+        "Hosi Ndzi Dyondzise Ku Vula Ndzi Ku ‘Hi Swona Rhula Moya Wanga’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Swona, Emoyen,",
+        "Hi Swona Rhula Moya Wanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hambi Nala A Nga Ta A Ndzi Ringa, Yesu I Mulweri Wanga,",
+        "Hikuva U Tive Ku Tsana Kanga, Hi Loko A Ta A Ndzi Fela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Swona, Emoyen,",
+        "Hi Swona Rhula Moya Wanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hambi Na Ro Khombo Ra Swivi Swanga, Swivi Swanga Hi Xitalo,",
+        "Swi Hayekiwe Exihambanweni, A Hi Dzuniseni Xikwembu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Swona, Emoyen,",
+        "Hi Swona Rhula Moya Wanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A Ri Hatlise Siku Raku Hosi, Ku Ta Herisa Munyama,",
+        "Loko Mhalamhala Yi Ta Chayiwa, Ndzi He Ku Rhula Moyen Wanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Swona, Emoyen,",
+        "Hi Swona Rhula Moya Wanga."
+      ]
+    }
+  ]
+}

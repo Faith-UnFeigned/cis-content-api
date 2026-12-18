@@ -1,0 +1,56 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Mpinele ’Ona Hape",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U mpinele ’ona Hape, mantsoe a bophelo,",
+        "Ke bone botle ba ’’ona, Mantsoe a bophelo,",
+        "Ke mantsoe a botle, A nthutang tumelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke mantsoe a matle ruri, a makatsang ruri,",
+        "Ke mantsoe a matle ruri, a makatsang ruri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu oa neha bohle, Mantsoe a bophelo,",
+        "Baetsalibe mamelang, Mantsoe a bophelo,",
+        "A fumanoa feela, A isa ho Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke mantsoe a matle ruri, a makatsang ruri,",
+        "Ke mantsoe a matle ruri, a makatsang ruri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ua bolele ho bohle, Mantsoe a bophelo,",
+        "A tlisa khotso ho bohle, mantsoe a bophelo,",
+        "Jesu ke ’Moloki, Eena re hloekisang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke mantsoe a matle ruri, a makatsang ruri,",
+        "Ke mantsoe a matle ruri, a makatsang ruri."
+      ]
+    }
+  ],
+  "revision": 1
+}

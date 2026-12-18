@@ -1,0 +1,51 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Ke Ya Go Hloka Jeso",
+  "title_english": "I Need Thee, Precious Jesus",
+  "hymnal_references": "AH 320 CH 605",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke ya go hloka Jeso",
+        "Ke le modidi",
+        "Moeti le mofeti",
+        "Ga ke na tša lefase",
+        "Ke hloka rato la 'Go",
+        "Go nkhomotša tseleng",
+        "Tiiša kgato tša ka",
+        "Go ba maatla a ka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke hloka pelo 'a Jeso",
+        "Go kwa ke tlalelwa",
+        "Bolela teko 'a ka",
+        "Go nthuša bohlokong",
+        "Ke hloka kgaugelo 'a 'Go",
+        "Go ba thušo ya ka",
+        "Go mpontšha tša Jeso",
+        "Go ntšhupa konyana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke ya go hloka Jeso",
+        "Mme ke tlo go bona",
+        "O le kgalalelong",
+        "O dutše teroneng",
+        "Ke na le baphološwa",
+        "Ke tle ke thabele",
+        "Go opela tumišo tša 'Go",
+        "Go bona Morena, Amen"
+      ]
+    }
+  ]
+}

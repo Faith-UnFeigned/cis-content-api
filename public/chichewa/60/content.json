@@ -1,0 +1,41 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Yesu Chimwemwe Chathu",
+  "title_english": "Jesus, Thou Joy Of Loving Hearts",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu chimwemwe chathucho, Chitsime ndinu cha moyo.",
+        "Ku’nika kwa ’nthu onsewo, Tibwera kwanu Mbuyathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Polawa mkate wa moyo Tilakalaka kudyanso.",
+        "Pakumwa madzi a moyo Tikwanitsidwa ndi Inu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mtima ufuna Inuyo Kumene mtitumizako",
+        "Tidzakondwera ngatitu Tigwira Inu kolimba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu, mukhale nafetu; Musangalatse ifenso.",
+        "Muchotse mdima wa tchimo, Muwale mdziko lonseli."
+      ]
+    }
+  ],
+  "revision": 1
+}

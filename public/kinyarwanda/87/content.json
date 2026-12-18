@@ -1,0 +1,58 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Data Tuj'Ah'Uri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Data tuj'ah'uri, Ko tudafit'undi,",
+        "Ni wow'udukiza, Niko kuza.",
+        "Niba tutabana, Is'irimw'ishavu.",
+        "Uduhumurize, Data mwiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Data tuj'ah'uri, Ntutubuze.",
+        "Niw'uzi gukiza, Twumvir'ubu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dukiz'ababisha, Dukize n'ibyago,",
+        "Dutuz'imitima, Mu makuba.",
+        "Ntitugir'intege, Twuzuz'imbaraga,",
+        "Dutiz'amaboko, Ngo tuneshe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Data tuj'ah'uri, Ntutubuze.",
+        "Niw'uzi gukiza, Twumvir'ubu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twuzuz'imbabazi, Tur'abawe rwose,",
+        "Tuyobor'iteka, Twang'ibyaha.",
+        "Tugumane Mwami, Kand'ubwo tuzapfa,",
+        "Ntuzatwibagirwe, Tuzabane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Data tuj'ah'uri, Ntutubuze.",
+        "Niw'uzi gukiza, Twumvir'ubu."
+      ]
+    }
+  ]
+}

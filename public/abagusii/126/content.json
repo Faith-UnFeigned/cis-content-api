@@ -1,0 +1,48 @@
+{
+  "index": "126",
+  "number": 126,
+  "title": "'Meremo Yaerire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Meremo yaerire,",
+        "'Sabato y'Omonene,",
+        "Twasoa ogotimoka,",
+        "n'Omorembe chinkoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Namany' as'okwegena,",
+        "'Sabat' as'obotongi,",
+        "N'ogwancha kway'Omotoria,",
+        "N'omochengo chinkoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Korigereria ng'umbu,",
+        "As'amais' atarore,",
+        "'Buya bwaye bw'ogokumia,",
+        "Sabato chinkoro ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Togosoa ens'enyia,",
+        "'S'obuya bwonsi bore,",
+        "'S'Esabato etaere,",
+        "Tomenye goika kare."
+      ]
+    }
+  ],
+  "revision": 2
+}

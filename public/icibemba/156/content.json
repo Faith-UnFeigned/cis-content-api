@@ -1,0 +1,60 @@
+{
+  "index": "156",
+  "number": 156,
+  "title": "Amashiwi Yabukali",
+  "title_english": "Angry Words Let Them Never",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amashiwi yabukali, Yeba mutunwa twenu,",
+        "Eyabifya umutima Nokukowesha milomo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Temwaneni\" -- efyasose Mfumu,",
+        "Bana umfwileni funde lyakwe,",
+        "\"Temwaneni\" -- efyasose Mfumu.",
+        "Bana umfwileni funde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Citemwiko calibuta, Kabili camushilo.",
+        "Lekeni mwiconaula. Namashiwi yashawama."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Temwaneni\" -- efyasose Mfumu,",
+        "Bana umfwileni funde lyakwe,",
+        "\"Temwaneni\" -- efyasose Mfumu.",
+        "Bana umfwileni funde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amashiwi yabukali, Yasoswa mulubilo,",
+        "Eyabifya umutima, Yonaula bucibusa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Temwaneni\" -- efyasose Mfumu,",
+        "Bana umfwileni funde lyakwe,",
+        "\"Temwaneni\" -- efyasose Mfumu.",
+        "Bana umfwileni funde."
+      ]
+    }
+  ],
+  "revision": 1
+}

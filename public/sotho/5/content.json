@@ -1,0 +1,48 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Na Hae Ho Sa Le Hole?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na hae ho sa le hole na? Ke botsitse molebeli,",
+        "A re bosiu bo ea fela; ’Me ho fihla meso,",
+        "Joale u se hlole u lla; Empa tsamaea akofa,",
+        "U tla fihla matsatsing ao, A se nang ho fela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke botsitse bo lebotho, Pina ea lebotho e re;",
+        "“Re tla loana ka sebete, Ka lerumo feela.”",
+        "Joale o se hlole u lla, U mpe u mamelle ntoeng;",
+        "U tla fumana moputso, Ha u se u hlotse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke botsitse lintho tsohle; Li re ka lentsoe le le leng:",
+        "“Nako e se e tla feta, Lehae le hlahe.”",
+        "Joale u se ke ua lla, Liponts’o li ntse li ata,",
+        "Tsohle li se li korotla, Li batla phomolo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hae ha ho sa le hole, Oho!khothala moeti;",
+        "Motsamai hlakola meokho, Tseleng ee pholileng,",
+        "Joale u se ke ua lla, Re tla kopana kapele;",
+        "Litlhopeho li felile, Motseng oo khutsitseng."
+      ]
+    }
+  ],
+  "revision": 1
+}

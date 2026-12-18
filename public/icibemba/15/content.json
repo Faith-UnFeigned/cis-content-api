@@ -1,0 +1,69 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Yesu Antemwa Ine",
+  "title_english": "Jesus Loves Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu antemwa ine! Ilandwe lyanjebele;",
+        "Bana bonse ebakwe, Yesu atutemwisha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu antemwa, Antemwa ine;",
+        "Yesu antemwa, Ndimwana wakwe pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu antemwa ine, Amfwilile ne mubi;",
+        "Nomba alenjita 'ne Ukum'temwa pe na pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu antemwa, Antemwa ine;",
+        "Yesu antemwa, Ndimwana wakwe pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu antemwa ine, Lintu ndi no bulanda;",
+        "Atontonkanya ine kuti mbe mwana wakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu antemwa, Antemwa ine;",
+        "Yesu antemwa, Ndimwana wakwe pe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu antemwa ine, Akekala mupepi;",
+        "Ine nga nam'temwisha, Akansenda ku mwakwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu antemwa, Antemwa ine;",
+        "Yesu antemwa, Ndimwana wakwe pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,66 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Re Tlo Ikhutša Sedibeng",
+  "title_english": "Will Tarry By The Living Waters.",
+  "hymnal_references": "AH 149 CS 206",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re tlo ikhutša sedibeng",
+        "Metsing a itshekileng",
+        "Gona Jeso o re letile",
+        "Go re amogela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tlo ikhutša sedibeng",
+        "Re ikhutše sedibeng",
+        "Re ikhutše sedibeng",
+        "Meetsing a itshekileng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ge re lapile mo leetong",
+        "re tlo dula khutšong",
+        "Pele ga 'diba sa bophelo",
+        "motsweding wa 'phelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tlo ikhutša sedibeng",
+        "Re ikhutše sedibeng",
+        "Re ikhutše sedibeng",
+        "Meetsing a itshekileng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tla go Jeso Kreste o tilšwe",
+        "O kgone go ema",
+        "Ke yena meetsi a bophelo",
+        "Enwa o se nyorwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re tlo ikhutša sedibeng",
+        "Re ikhutše sedibeng",
+        "Re ikhutše sedibeng",
+        "Meetsing a itshekileng"
+      ]
+    }
+  ]
+}

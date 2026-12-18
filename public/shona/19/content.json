@@ -1,0 +1,32 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Iwa Kumurindi Wako",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwoyo wangu rinda, Mhandu dziri zhinji",
+        "Dzinoda kubvisa imwi, Munzira yaMwari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rinda, munamate, Musatize hondo,",
+        "Itanyi mazuva ese, Jesu ari petyo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Reganyi kufunga, Kuti makurira,",
+        "Dakara Jesu auye, Kuzotitambira"
+      ]
+    }
+  ],
+  "revision": 1
+}

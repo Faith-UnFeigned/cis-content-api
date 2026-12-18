@@ -1,0 +1,59 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Balisa Indaba Endala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Balis’ indab’ endala Ngezasezulwini,",
+        "Ngozuko lukaYesu, Njengothando lwaKhe.",
+        "Balisa ngokulula Njengakwabancinci,",
+        "Kuba sendidiniwe Andinaluncedo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Balis’ indab’ endala, Balis’ indab’ endala;",
+        "NgoYesu nobukhosi, Kwanothando lwaKhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Balisa ngokuzola Ngelizwe lembeko;",
+        "Khumbula ndingumoni, ’Yesu wandifela;",
+        "Yiphindaphinde njalo, Iz’ indonwabise;",
+        "Ngexesha lenkathazo, Undithuthuzele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Balis’ indab’ endala, Balis’ indab’ endala;",
+        "NgoYesu nobukhosi, Kwanothando lwaKhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Phinda indab’ endala Xa undoyikela",
+        "Kubuhle behlabathi, Nokushiy’ indlela;",
+        "Xa nditsalwa zizono, Nditshon’ ebubini,",
+        "Yithi ngokucengayo, \"’Yes’ ukukhulule.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Balis’ indab’ endala, Balis’ indab’ endala;",
+        "NgoYesu nobukhosi, Kwanothando lwaKhe."
+      ]
+    }
+  ],
+  "revision": 1
+}

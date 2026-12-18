@@ -1,0 +1,48 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "Mulena U Zuhile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulena U zuhile Haleluya;",
+        "Batu, mang'eloi ba li Haleluya;",
+        "Pahamisen' tulo Haleluya,",
+        "Libupiwa li bine Haleluya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu wa pila hape Haleluya;",
+        "Lifu maat'a hao a kai, Haleluya,",
+        "Na shwezi ku pulusa, Haleluya,",
+        "Libita u inzi kai, Haleluya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Lato li bonisizwe Haleluya;",
+        "U lwanile, U tuzi, Haleluya,",
+        "U tuzi maat'a lifu, Haleluya,",
+        "U kwaluzi minyako, Haleluya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kreste Wa etelela, Haleluya;",
+        "Lu latelezi Jesu, Haleluya,",
+        "Lu ta zuha 'nge Yena, Haleluya,",
+        "Lu ta zuha, lu fufe, Haleluya."
+      ]
+    }
+  ],
+  "revision": 1
+}

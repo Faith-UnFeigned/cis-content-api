@@ -1,0 +1,34 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Ngoro Yakwa No Ihote",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngoro yakwa no ĩhote, gũcokeria Ngai ngatho,",
+        "No rũĩmbo ngũruta nakũ rũa kũinĩra wendo wa Jesũ.",
+        "Nĩngegete, Nĩngegete, nĩ ũndũ wa wendo wake,",
+        "Nĩngegete, Nĩngegete, nĩ wendo wa Mũkũũri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gwĩ gĩkeno, kwagĩa thayũ, kwagĩa ũũru, kwagĩa nduma,",
+        "Ruo rũagĩa, o na wonje kĩhonia no wendo wa Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kũrekerũo mehia makwa, ndagwa, ndĩ muoyo, na ndakua,",
+        "Ndirĩ na mwĩhoko hangĩ o thengia no wendo wa Jesũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

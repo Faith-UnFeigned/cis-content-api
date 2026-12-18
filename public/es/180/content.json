@@ -1,0 +1,39 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "Sí, lo veremos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sí, lo veremos cuando venga en gloria.",
+        "Sí, lo veremos al Rey y Señor.",
+        "Ángeles y hombres le darán la gloria",
+        "alzando voces, hosannas cantarán."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sí, lo veremos la mañana hermosa.",
+        "Sí, lo veremos en todo esplendor.",
+        "Huestes triunfantes de los redimidos",
+        "entonaremos hosannas a Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sí, lo veremos en aquel gran día.",
+        "Sí, lo veremos en su majestad.",
+        "Todos unidos le tributaremos",
+        "nuestra alabanza: ¡Hosanna al Señor!",
+        "¡Hosanna al Señor!"
+      ]
+    }
+  ],
+  "revision": 1
+}

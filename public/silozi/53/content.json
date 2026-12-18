@@ -1,0 +1,48 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "I Sibi Na Kono Kreste",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "I si bi na kono kreste a nosi,",
+        "Ya ta bonwa, A zibwe, A latwe;",
+        "I si bi na ku lumbwe feela kreste,",
+        "Mwa likezo ni mwa muhupulo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I si bi na, kreste A omba-ombe,",
+        "U takula mioko ye buba;",
+        "U imulula mulwalo wa sibi;",
+        "I si bi na, kreste A zwise sabo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kreste feela, A loliswe, A bokwe;",
+        "Kreste feela, Isin' buipi;",
+        "Kreste feela, i si ku ikulisa;",
+        "Kreste feela, ku sa fumanwi na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "I si bi na, I be kreste ya ni fa;",
+        "Ze ni tokwa, maata, ni bupilo;",
+        "Kreste feela, mubili moyo, moya;",
+        "Kreste feela, kamita ni mita."
+      ]
+    }
+  ],
+  "revision": 1
+}

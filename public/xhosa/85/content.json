@@ -1,0 +1,38 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Ndivuma Amandla ka-Thixo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vuma amandla ka-Thixo Adala intaba,",
+        "Nolwandle walwaneka ke, Nesibhakabhaka;",
+        "Ndihlabela ubulumko Obenza ilanga,",
+        "Nenyanga yas’ ebusuku, kunye nenkwenkwezi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hlabela ngofefe kuYe Osipha ukudla;",
+        "Wadala ngelizwi laKhe Konke emhlabeni;",
+        "Sibon’ imimangaliso Macaleni onke,",
+        "Khona apha emhlabeni, Nase zulwini le."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Onke amabali apha Ayangqina ngaYe;",
+        "Amafu nomoya kunye Ahlonel’ uMenzi;",
+        "’Zidalwa ziphila ngaYe, Uya ziphaphela;",
+        "Singabalekela phina? i-Nkosi ikhona."
+      ]
+    }
+  ],
+  "revision": 1
+}

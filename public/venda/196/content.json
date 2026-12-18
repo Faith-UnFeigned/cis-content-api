@@ -1,0 +1,68 @@
+{
+  "index": "196",
+  "number": 196,
+  "title": "Maanda Malofhani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U a tenda u tanzwiwa vhuvhi? Nga Maanda a re malofhani;",
+        "U a funa u kunda vhuvhi naa? Hu na Maanda malofhani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hu na Maanda a mangadzaho; Malofhani! A Ngwana!",
+        "Hu na Maanda a mangadzaho; Malofhani! a Murena!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U a funa u litsha vivho naa? Nga Maanda a re malofhani;",
+        "U do bviswa zwothe zwivhi zwau, Hu na Maanda malofhani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hu na Maanda a mangadzaho; Malofhani! A Ngwana!",
+        "Hu na Maanda a mangadzaho; Malofhani! a Murena!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U funa u tshena sa Mahada? Nga Maanda a re malofhani;",
+        "’Da u tambe tshisima ndi Yesu, Hu na Maanda malofhani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hu na Maanda a mangadzaho; Malofhani! A Ngwana!",
+        "Hu na Maanda a mangadzaho; Malofhani! a Murena!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U a funa u shumela Yesu? Nga Maanda a re malofhani;",
+        "U a livhuwa maduvha othe, Hu na Maanda malofhani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hu na Maanda a mangadzaho; Malofhani! A Ngwana!",
+        "Hu na Maanda a mangadzaho; Malofhani! a Murena!"
+      ]
+    }
+  ],
+  "revision": 1
+}

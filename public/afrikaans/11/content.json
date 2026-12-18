@@ -1,0 +1,47 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Kom, O Almagtige Heer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kom, o almagtige Heer",
+        "Help ons U naam te eer;",
+        "Laat ons U prys.",
+        "Vader so glorieryk,",
+        "Laat nou U almag blyk;",
+        "Stig onder ons U ryk,",
+        "Skepper alwys."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kom, heil'ge trooster, kom,",
+        "Spreek en getuig alom",
+        "In hierdie uur;",
+        "Daal in ons harte neer,",
+        "Wil U in ons regeer,",
+        "Verlaat ons nimmermeer,",
+        "O bron van krag!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ver strek U magsgebied;",
+        "Laat nou U wil geskied",
+        "Waar mense woon;",
+        "Laat ons U majesteit",
+        "Aanskou in heerlikheid,",
+        "En tot in ewigheid",
+        "U eer betoon."
+      ]
+    }
+  ],
+  "revision": 1
+}

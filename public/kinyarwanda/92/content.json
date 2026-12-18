@@ -1,0 +1,64 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "Wibuk'Isabato",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wibuk'Isabato, Umwami yahiriye.",
+        "N'umus'urut'iyindi, N'umuns'unezeza.",
+        "Turuhukamw'imirimo, Tubwirwamw iby'ijuru.",
+        "Niwo mucy'umurika, Uva ku Mwam'Imana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Utuzanir'amahoro,",
+        "Sabato nziza rwose.",
+        "Utuzanir'amahoro,",
+        "Sabato nziza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jya wez'Isabato, Maz'uramy'uwo Mwami,",
+        "Wabwiy'intumwa z'ati: Ndi nyir'ubugingo.",
+        "Niba twicisha bugufi, Dukorer'Umukiza,",
+        "Tuzajyanwa kw'isoko, Y'amazi y'ubugingo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Utuzanir'amahoro,",
+        "Sabato nziza rwose.",
+        "Utuzanir'amahoro,",
+        "Sabato nziza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twishime, twezwemo, Turirimbire Yesu,",
+        "Inshuti yacu nziza, Tumutekereze.",
+        "Mukiza mwiz'udukunda, Isezerano ryawe,",
+        "Ng'uzaba muri twebwe, Niryo ritunezeza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Utuzanir'amahoro,",
+        "Sabato nziza rwose.",
+        "Utuzanir'amahoro,",
+        "Sabato nziza."
+      ]
+    }
+  ]
+}

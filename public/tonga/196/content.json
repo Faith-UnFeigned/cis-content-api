@@ -1,0 +1,69 @@
+{
+  "index": "196",
+  "number": 196,
+  "title": "Kuli Nguzu Mu Bulowa",
+  "title_english": "There Is Power In The Blood",
+  "hymnal_references": "CS 27 SDAH 294",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sena u yanda kusowa kubi Bulowa bwakwe bula &#212;nguzu;",
+        "U la ku yanda ku koma kubi Muli nguzu mu bulowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muli nguzu nguzu zipati, Mu bulowa bwakwe",
+        "Muli nguzu nguzu zipati mu bulowa bwa Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sena u yanda ku angulululwa Bulowa bwakwe bula &#212;nguzu;",
+        "Bola ku tinti lya Kalivali muli nguzu mu bulowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muli nguzu nguzu zipati, Mu bulowa bwakwe",
+        "Muli nguzu nguzu zipati mu bulowa bwa Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sena uyanda kusalazigwa Bulowa bwakwe bula &#212;nguzu;",
+        "Mabala onse ala gusigwa muli nguzu mu bulowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muli nguzu nguzu zipati, Mu bulowa bwakwe",
+        "Muli nguzu nguzu zipati mu bulowa bwa Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U yanda ku mu nyonena Jesu Bulowa bwakwe bula &#212;nguzu;",
+        "U yanda ku lumbaizya lyonse muli nguzu mu bulowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Muli nguzu nguzu zipati, Mu bulowa bwakwe",
+        "Muli nguzu nguzu zipati mu bulowa bwa Jesu."
+      ]
+    }
+  ]
+}

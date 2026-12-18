@@ -1,0 +1,53 @@
+{
+  "index": "325",
+  "number": 325,
+  "title": "Sepiso Ya Niti",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ka niti-niti Jesu wa ka, a ki munati za halimu,",
+        "Cwale ni na ni mucalifa, ni pepilwe since ka mali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi;",
+        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Buineelo bo bu sepeha, ni yona tabo ka ku tala,",
+        "Mang'eloi a zwa halimu, ku tisa taba ya lilato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi;",
+        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Buineelo bo bu sepeha, ni ku Mupulusi na taba,",
+        "Ni talime kwa lihalimu, mi ni tale ku luka kwa Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi;",
+        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi."
+      ]
+    }
+  ],
+  "revision": 1
+}

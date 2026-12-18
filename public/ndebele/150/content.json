@@ -1,0 +1,68 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Baphi Abavuni Na?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Baph’ abavuni a bazobutha  Inyand’ ezivel’ emasimini?",
+        "Thathan’ amasikel’ eqiniso, Sebenzan’ u z’ uphel’ umsebenzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baph’ abavuni? Uph’ ozayo? Ba zosiz’ ukuleth’ ukudl’ ekhaya;",
+        "Uph’ ozosiza ukubutha Inyand’ ezivel’ ensimini?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hamban’ emendweni, ni bafune; A ngakhon’ amabel’ okhuleni.",
+        "Ni fun’ emendweni nemenweni,  Ni buthel’ ekhaya ezulwini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baph’ abavuni? Uph’ ozayo? Ba zosiz’ ukuleth’ ukudl’ ekhaya;",
+        "Uph’ ozosiza ukubutha Inyand’ ezivel’ ensimini?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amasim’ a vuthiwe kashana, Izwe se li lindel’ ukuvunwa;",
+        "Abavuni bancane kakhulu! Uma kwephuzwa ku ngonakala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baph’ abavuni? Uph’ ozayo? Ba zosiz’ ukuleth’ ukudl’ ekhaya;",
+        "Uph’ ozosiza ukubutha Inyand’ ezivel’ ensimini?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lethani bantu, amasikeka; Ni buthele ndawony’ amabele,",
+        "Ni sebenz’ iz’ i fike iNkosi; Nothaba naYo ngabalahleki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baph’ abavuni? Uph’ ozayo? Ba zosiz’ ukuleth’ ukudl’ ekhaya;",
+        "Uph’ ozosiza ukubutha Inyand’ ezivel’ ensimini?"
+      ]
+    }
+  ],
+  "revision": 1
+}

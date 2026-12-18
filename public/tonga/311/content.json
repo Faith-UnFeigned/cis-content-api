@@ -1,0 +1,53 @@
+{
+  "index": "311",
+  "number": 311,
+  "title": "Buzuba Bwaku Komana",
+  "title_english": "Happy Day",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eci Cisyomyo Cibotu, Ndaboola Mbambile Boonse",
+        "Fwambana Kuboola Mwami, Leta Ku komana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buzuba Bwa kuseka, Buzuba Bwa Kuseka",
+        "Fwambana Kuboola Mwami, Leta Kukomana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bafwide Bala Kubuka, Toonse Tula Kuya kwakwe,",
+        "Satani ula Kwangwa Muno kwa Ciindi Cilamfu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buzuba Bwa kuseka, Buzuba Bwa Kuseka",
+        "Fwambana Kuboola Mwami, Leta Kukomana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munzi Uya Kuseluka, Babi Baya ku Busyigwa,",
+        "Boonse Baya Kubetekwa, Uya Kubaumpa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Buzuba Bwa kuseka, Buzuba Bwa Kuseka",
+        "Fwambana Kuboola Mwami, Leta Kukomana."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Leta Maila",
+  "title_english": "Sowing In The Morning",
+  "hymnal_references": "CS 583 AH 363 CH 621",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kosyanga cifumo imbuto ya luse",
+        "Syanga isyikati a kumazuba;",
+        "Linda cindi ca kutebula kupati,",
+        "A ku seka, tu la leta  maila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leta maila, leta maila, A ku seka, tu la leta maila,",
+        "Leta maila, leta maila, A ku seka, tu la leta maila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Syanga ni li salala a ni li siya,",
+        "Uta yowi makumbi a impeyo",
+        "Twa mana ku tebula tu la ku seka,",
+        "A ku seka, tu la leta maila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leta maila, leta maila, A ku seka, tu la leta maila,",
+        "Leta maila, leta maila, A ku seka, tu la leta maila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A ku lila u ka mu syangile mwami,",
+        "Antela moyo u la ku pengasya;",
+        "Twa mana ku lila ula ku tu tamba,",
+        "A ku seka, tu la leta maila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leta maila, leta maila, A ku seka, tu la leta maila,",
+        "Leta maila, leta maila, A ku seka, tu la leta maila."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Wadada Nkhujipereka",
+  "title_english": "I Do Believe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wadada nkhujipereka wovwiri ndilije,",
+        "Para mwandilegherezga nditi ndirute nkhu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhugomezga nadi sono Yesu mkandifwira,",
+        "Mukathiska ndopa zinu kundithaska ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhugomezga mwana winu mrongore nkhongono,",
+        "Makhumbiro ghane ghose mundigowokere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhugomezga nadi sono Yesu mkandifwira,",
+        "Mukathiska ndopa zinu kundithaska ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwene chigomezgo ndimwe ndilawiske kwinu,",
+        "M'ndipe chawanangwa ichi muzire ndingafwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhugomezga nadi sono Yesu mkandifwira,",
+        "Mukathiska ndopa zinu kundithaska ine."
+      ]
+    }
+  ]
+}

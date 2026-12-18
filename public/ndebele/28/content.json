@@ -1,0 +1,48 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "Yiba Nesineke Uze U Be Ngcwele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yiba nesineke, sokukhuluma",
+        "NaYe uMkhululi, kuY’ u ngeyama",
+        "Yiba nobuhlobo nokululama",
+        "U-kuqondis’ izoni kuY’ iMvana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yiba nesineke emsebenzini",
+        "Esokukhuleka laph’ elizweni",
+        "Nxa ku hlal’ uJesu enhiziyweni",
+        "Wozuz’ ukuthula laph’ emhlabeni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yiba nesineke sokusondela",
+        "KuYe uMsindisi, u zolandela",
+        "Ekujabuleni wokuholela",
+        "Nanxa ekhuluma u bolalela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yiba nesineke, thula u thi du!",
+        "Yen’ u yakuthela ngokwaphezulu",
+        "uMoy’ oiNgcwele u ng’uFakazi",
+        "Ka Jes’ uMsindisi, nguYen’ uMsizi"
+      ]
+    }
+  ],
+  "revision": 1
+}

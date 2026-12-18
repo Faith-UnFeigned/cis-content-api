@@ -1,0 +1,69 @@
+{
+  "index": "325",
+  "number": 325,
+  "title": "Pakupempha Ife Pano",
+  "title_english": "While We Pray",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pakupempha ife pano, pakwitana \"Tateyo,",
+        "Podziwitsa m’tima mwanga, bwratu kwa Mbuyeyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Idzatu, idzatu, kwa Mbuyathu Yesudi,",
+        "Idzatu, idzatu, iwe bwera leroli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unacimwacimwa ndithu, wasocera mtarimo,",
+        "Unacedweranji kudza pa kulinda Yesuyo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Idzatu, idzatu, kwa Mbuyathu Yesudi,",
+        "Idzatu, idzatu, iwe bwera leroli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M’dziko lino pansi pano sukapeza kanth;umo",
+        "Kokkwanitsa Mtima wako, bweratu kwa Mbuyeyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Idzatu, idzatu, kwa Mbuyathu Yesudi,",
+        "Idzatu, idzatu, iwe bwera leroli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bvumbulutsa zonse zako zobisika m’mtimamo,",
+        "Ayeretsa moyo wako nao mwazi wacewo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Idzatu, idzatu, kwa Mbuyathu Yesudi,",
+        "Idzatu, idzatu, iwe bwera leroli."
+      ]
+    }
+  ],
+  "revision": 1
+}

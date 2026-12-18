@@ -1,0 +1,38 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "Wenzeni Wena?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndanikela ngobam Ubom ngenxa yaKho,",
+        "’Kuze wena ube Ngosindisiweyo.",
+        "Ndanikela ubomi bam, Undinike ntoni?",
+        "Ndanikela ubomi bam, Undinike ntoni?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Indlw’ ekhazimlayo KaBaw’ ophezulu,",
+        "Ndayishiya ngenxa Yolo sizi lwaKho.",
+        "Ndakushiya, Ndakushiya Konke ngenxa yaKho;",
+        "Ndakushiya, ngenxa yaKho, Wen’ ushiye ntoni?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndabandezeleka Ngokugqith’ emgceni,",
+        "Ukukhulula Kwisandla sokufa.",
+        "Ndakuthwala, ndakuthwala Konke ngenxa yaKho;",
+        "Ndakuthwala ngenxa yaKho Wen’ uthwala?"
+      ]
+    }
+  ],
+  "revision": 1
+}

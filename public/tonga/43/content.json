@@ -1,0 +1,49 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Ba La Ona Kuli Jesu",
+  "title_english": "Asleep In Jesus",
+  "hymnal_references": "CS 846 AH 477 CH 489",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ba la ona kuli Jesu!",
+        "Ba buka ta ba lili mo;",
+        "Ba la lyokezya kabotu,",
+        "Kunyina o ci ba penzya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkubotu kona ku Mwami,",
+        "A ba ona, ba la colwe!",
+        "Bala unka a kusyoma,",
+        "Basyoma colwe ca Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku ona kwa kuumuna,",
+        "Ba la ku buka a colwe,",
+        "B&#213;ona, ta ba kwe ku yowa,",
+        "Na ya ku ba busya Mwami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O B&#213;ona, ba la ku buka,",
+        "Ya lila impeta yakwe,",
+        "Ba la ku zwa Muntolongo,",
+        "Ta ba kwe ku fwa alimwi."
+      ]
+    }
+  ]
+}

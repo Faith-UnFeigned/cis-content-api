@@ -1,0 +1,40 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Mali Yako Sasa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mali yako sasa, Bwana, tunatoa,",
+        "Hatuna yaliyo yetu, yote ni vipaji."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sisi watumishi, twaungama deni,",
+        "Tungeirudisha kwake, iliyo ya Bwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Utusaidie, upendo kujua,",
+        "Kwa ajili yao wote, walio gizani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Neno tumaini, na kutegemea,",
+        "Kwamba lote tufanyalo, tulifanye kwako."
+      ]
+    }
+  ],
+  "revision": 1
+}

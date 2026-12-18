@@ -1,0 +1,38 @@
+{
+  "index": "587",
+  "number": 587,
+  "title": "Te dedicamos, oh Señor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Te dedicamos, oh Señor,",
+        "hoy esta casa de oración.",
+        "Con gratitud y devoción",
+        "la consagramos a tu honor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Que tu presencia siempre aquí",
+        "sea un refugio al mortal.",
+        "Escucha toda oración",
+        "y acepta nuestra adoración."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oh, Padre, ven a bendecir",
+        "este lugar y a tu grey.",
+        "Que en este templo siempre esté",
+        "tu Santo Espíritu hasta el fin."
+      ]
+    }
+  ],
+  "revision": 1
+}

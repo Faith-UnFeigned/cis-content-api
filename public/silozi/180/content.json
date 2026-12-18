@@ -1,0 +1,41 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "Mang'eloi A Opela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mang'eloi a opela, ku lumbekwe Mulena;",
+        "Kozo i te fa fasi, ku be ni ku tisano,",
+        "Tabo, licaba, yemen', mu kopanele tulo,",
+        "Mina mang'eloi mu li, Jesu U sa pepilwe,",
+        "Mina mang'eloi mu li, Jesu U sa pepilwe,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu kreste Ya latwa Mulena Wa kamita;",
+        "A bewa mwa sikungu, mang'eloi a opela;",
+        "Kozo i te fa fasi ku omba-omba mutu,",
+        "Jesu U tilo yaha, Mulimu U ku luna,",
+        "Jesu U tilo yaha, Mulimu U ku luna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lumba N abi Ya kozo! Lizazi la ku luka;",
+        "Ya fa batu bupilo, Y a kona ku folisa,",
+        "A siya kanya ya Hae, ku to pulusa mutu,",
+        "Ku to nanula batu, bate ba pepwe sinca,",
+        "Ku to nanula batu, bate ba pepwe sinca."
+      ]
+    }
+  ],
+  "revision": 1
+}

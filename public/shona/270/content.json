@@ -1,0 +1,48 @@
+{
+  "index": "270",
+  "number": 270,
+  "title": "Mununuri Wedu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mununuri wedu anotioneka tose",
+        "Mutungamiri nemunyaradzi wedu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mweni anotipa mweya, nekunaka kwose",
+        "Kuti aone mwoyo wekuzorora"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inzvi rake tinorinzwa, mumanheru ose",
+        "Rinonyaradza nekuonesa denga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zvese zvimiro tinazvo nekuriro dzese",
+        "Nepfungwa dzese dzinoyera ndedzake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Netsitsi dzake dzione, kunyorova kwedu",
+        "Garaivo nesu tifanane nemwi"
+      ]
+    }
+  ],
+  "revision": 1
+}

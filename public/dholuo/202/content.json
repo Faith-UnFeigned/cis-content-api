@@ -1,0 +1,71 @@
+{
+  "index": "202",
+  "number": 202,
+  "title": "Weruru Weche Mag Nyasaye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Weruru weche mag Nyasaye,",
+        "weche mamit mag ngima;",
+        "Som giuru pile pile,",
+        "weche mamit maber.",
+        "To gipuonjowa niya,",
+        "ni mondo wagen Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Weche mamit miwinjogi,",
+        "weche mamit mag ngima.",
+        "weche mamit miwinjogi,",
+        "weche mamit maber."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu miyo ji duto te,",
+        "weche mamit mag ngima.",
+        "Ji moketho winjuruwa,",
+        "weche mamit maber,",
+        "Yesu miyogi nono,",
+        "ji mondo yiegi kende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Weche mamit miwinjogi,",
+        "weche mamit mag ngima.",
+        "weche mamit miwinjogi,",
+        "weche mamit maber."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "To kik wamung` ni ji me piny,",
+        "weche mamit mag ngima;",
+        "To gin weche makonyogi,",
+        "weche mamit maber.",
+        "Yesu Ruoth ma Jawarji,",
+        "nopwodh chunygi gi wachne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Weche mamit miwinjogi,",
+        "weche mamit mag ngima.",
+        "weche mamit miwinjogi,",
+        "weche mamit maber."
+      ]
+    }
+  ],
+  "revision": 2
+}

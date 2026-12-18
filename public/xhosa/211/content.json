@@ -1,0 +1,72 @@
+{
+  "index": "211",
+  "number": 211,
+  "title": "Imvula Yentsikelelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imvula yentsikelelo, Is’ thembiso sothando;",
+        "Amathuba okuphumza Avela eNkosini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iintsikelelo, Sifun’ iintsikelelo;",
+        "(Iintsikelelo zaKho, Sifun’ iintsikelelo)",
+        "Silangazelel’ imvula Yentsikelelo zaKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imvula yentsikelelo, Sizuz’ imvuselelo;",
+        "Kuphela kweso siseko Isipho seNkosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iintsikelelo, Sifun’ iintsikelelo;",
+        "(Iintsikelelo zaKho, Sifun’ iintsikelelo)",
+        "Silangazelel’ imvula Yentsikelelo zaKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imvula yentsikelelo, Mazize kuthi, Nkosi;",
+        "Siph’ amathub’ okuphumza, Zalis’ ilizwe laKho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iintsikelelo, Sifun’ iintsikelelo;",
+        "(Iintsikelelo zaKho, Sifun’ iintsikelelo)",
+        "Silangazelel’ imvula Yentsikelelo zaKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Imvula yentsikelelo, Mazize kuthi namhla;",
+        "Ngoku sivuma izono, Sesibiza u-Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iintsikelelo, Sifun’ iintsikelelo;",
+        "(Iintsikelelo zaKho, Sifun’ iintsikelelo)",
+        "Silangazelel’ imvula Yentsikelelo zaKho."
+      ]
+    }
+  ],
+  "revision": 1
+}

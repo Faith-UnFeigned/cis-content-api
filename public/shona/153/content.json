@@ -1,0 +1,39 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Kwanhasi Basi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi handinamatiri zvamangwana",
+        "Mundibvise muchitema nhasi chete",
+        "Ndisazotaura inzwi renhandoba",
+        "Namayi muromo wangu, nhasi basi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndisewenze ndinamate kwazo Tenzi",
+        "Ndiwe nemutsa mumanzwi nemubasa",
+        "Ndisimbisenyi, kuita inzwi renyu",
+        "Ndide kuzvipira ini, nhasi basi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kanazve nhasi upenyu hungapere",
+        "O ngandisimbiswe ini nemwi Tenzi",
+        "Saka, handinamatiri zvamangwana",
+        "Ndibatenyi, ndichengete, Tenzi nhasi,",
+        "Amen"
+      ]
+    }
+  ],
+  "revision": 1
+}

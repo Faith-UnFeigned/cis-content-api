@@ -1,0 +1,49 @@
+{
+  "index": "195",
+  "number": 195,
+  "title": "Kgabo Ya Mollo",
+  "title_english": "O For That Flame",
+  "hymnal_references": "AH 149 CH 210",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A kgabo'a moll'o phedileng",
+        "E phadimetše bakgethwa",
+        "Ya ba lebiša godimong",
+        "Khutšong ya go hloka kotse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena o kae moya",
+        "O swailego Abrahama",
+        "O sokolotšego pelo",
+        "ya Paulose mo tahlegong?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kgaugelo ya 'Go e kae?",
+        "Yeo Elija a e kweleng?",
+        "Le gona mehleng ya Moše",
+        "Goba bjaka Jobo tekong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gopola mehleng ya kgale",
+        "Mpšafatša mogau wa 'Go",
+        "Mme ge re leba go wena",
+        "Re tšhollele moya wa 'Go"
+      ]
+    }
+  ]
+}

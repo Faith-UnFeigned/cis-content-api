@@ -1,0 +1,38 @@
+{
+  "index": "541",
+  "number": 541,
+  "title": "Lord, Speak to Me",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lord, speak to me, that I may speak",
+        "In living echoes of Thy tone;",
+        "As Thou hast sought, so let me seek",
+        "Thy erring children lost and lone."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O lead me, Lord, that I may lead",
+        "The wandering and the wavering feet;",
+        "O feed me, Lord, that I may feed",
+        "Thy hungering ones with manna sweet."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O strengthen me, that while I stand",
+        "Firm on the Rock, and strong in Thee,",
+        "I may stretch out a loving hand",
+        "To wrestlers with the troubled sea."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "igw' Omogano Bw'ogokumia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Igw' omogano bw' ogokumia,",
+        "Twamenyet' abasiru",
+        "Yes' agaika n'obonene,",
+        "Gatorusi' egesibo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng' otorusiri' omosunte?",
+        "(Nere Yeso obambetwe)",
+        "'Nki akorete? (Agankwera)",
+        "Ng'ai akare? 'goro gotosabera",
+        "(Egene Igoro gotosabera.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Taiyo orenge gototoria,",
+        "nonya namalaika",
+        "'Kabambwa agachayw' akangwa,",
+        "'Yomo ase Nyasae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng' otorusiri' omosunte?",
+        "(Nere Yeso obambetwe)",
+        "'Nki akorete? (Agankwera)",
+        "Ng'ai akare? 'goro gotosabera",
+        "(Egene Igoro gotosabera.)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbwerue ase Omotori'oyo?",
+        "Mbwanche bwekany 'as'are?",
+        "Naye noror' obuya bwaye,",
+        "Nagotori' ere bono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ng' otorusiri' omosunte?",
+        "(Nere Yeso obambetwe)",
+        "'Nki akorete? (Agankwera)",
+        "Ng'ai akare? 'goro gotosabera",
+        "(Egene Igoro gotosabera.)"
+      ]
+    }
+  ],
+  "revision": 2
+}

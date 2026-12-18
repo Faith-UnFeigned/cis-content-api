@@ -1,0 +1,83 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "Re Tla Ema Joang Kahlolong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha Jesu a bokella lichaba, Pel’a Hae ho bonahala,",
+        "Re tla ema joang pe’la kahlolo, Tsatsing le leholo la tsoho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla bokella koro seotlong, Empa ’moko o tla qhaloa;",
+        "Re tla ema joang pel’a kahlolo? Tsatsing le leholo la tsoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na re tla utloa ’Moloki ha a re: “Mohlanka ea bileng khabane”,",
+        "Kapa re tletse ts’abo le tepello, Re falalitsoe teroneng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla bokella koro seotlong, Empa ’moko o tla qhaloa;",
+        "Re tla ema joang pel’a kahlolo? Tsatsing le leholo la tsoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O tla bososela ha a ba bona; A bona lets’oao la Hae,",
+        "A ba apesa ka botle ba khanya, Ba khumama maotong a Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla bokella koro seotlong, Empa ’moko o tla qhaloa;",
+        "Re tla ema joang pel’a kahlolo? Tsatsing le leholo la tsoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A re falimeheng re be chalimong, Mabone a uke haholo;",
+        "Ha monyali a memela bohaling, Re be re itukisitse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla bokella koro seotlong, Empa ’moko o tla qhaloa;",
+        "Re tla ema joang pel’a kahlolo? Tsatsing le leholo la tsoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Lipelo li lebile leholimong, Ka mamello re emetse;",
+        "Ha ts’iu tsa bojaki li felile, Re tla itihela maotong a Hae"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tla bokella koro seotlong, Empa ’moko o tla qhaloa;",
+        "Re tla ema joang pel’a kahlolo? Tsatsing le leholo la tsoho."
+      ]
+    }
+  ],
+  "revision": 1
+}

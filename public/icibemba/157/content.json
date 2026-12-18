@@ -1,0 +1,54 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Ulya Uya Ilyo Alila",
+  "title_english": "Harvest Time",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ulya uya ilya lila, Nokutanda imbuto-o,",
+        "Ukwabula ukunaka, Akabelelwo luse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shilolesha! We mulimi, Imbuto nomba shapya;",
+        "Mona amabala yapya yapembwa Ukusepwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kalabalika kasuba, Ne mfula ilaloka-a,",
+        "Ifitwalo filakula namaka yakumulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shilolesha! We mulimi, Imbuto nomba shapya;",
+        "Mona amabala yapya yapembwa Ukusepwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tande mbuto wilanaka, witina winashiwa-a,",
+        "Nangu kube amacusho, Ukaba mubuseko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shilolesha! We mulimi, Imbuto nomba shapya;",
+        "Mona amabala yapya yapembwa Ukusepwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

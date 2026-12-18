@@ -1,0 +1,68 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "U Yangihola",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "uJesu u yangihola, NgawAkh’ amazwi omusa",
+        "Kuko konk’ engikwenzayo, uJesu u yangihola"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yangihola uJesu, Ngesandla sAkhe impela",
+        "Ngi zakumlandela mina, uJesu u yangihola"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Noma ku mnyama kuthe tsu! Nakuzo izikhukula",
+        "Mina angesabi lutho, uJesu u yangihola"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yangihola uJesu, Ngesandla sAkhe impela",
+        "Ngi zakumlandela mina, uJesu u yangihola"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Angisoli, angikhali, ‘Nkosi, ngi zoqinisela",
+        "Kuko konke ngiyathaba, uJesu u yangihola"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yangihola uJesu, Ngesandla sAkhe impela",
+        "Ngi zakumlandela mina, uJesu u yangihola"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nxas’ uphelil’ umsebenzi, NgoJesu se ngi nqobile",
+        "Angiyikwesab’ ukufa, Nas, eJordan’ wongihola"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yangihola uJesu, Ngesandla sAkhe impela",
+        "Ngi zakumlandela mina, uJesu u yangihola"
+      ]
+    }
+  ],
+  "revision": 1
+}

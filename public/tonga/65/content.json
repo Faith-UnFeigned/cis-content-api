@@ -1,0 +1,69 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Nkubotu Ku Syoma Jesu",
+  "title_english": "Tis So Sweet To Trust",
+  "hymnal_references": "CS 519 AH 201 CH 588 SDAH 524",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkubotu ku syoma Jesu, Ku kondwa ijwi lyakwe;",
+        "Kusyoma cisyomyo cakwe, Ku lomya majwi akwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, nda mu syoma, Nda ka mu sola kanji;",
+        "Jesu, Jesu, Jesu wangu, Ndi pa luse ku syoma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkubotu ku syoma Jesu, A ku syoma bulowa;",
+        "Nda yanda kusalazigwa bulowa bu futusya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, nda mu syoma, Nda ka mu sola kanji;",
+        "Jesu, Jesu, Jesu wangu, Ndi pa luse ku syoma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkubotu ku syoma Jesu, A ku leka ku bisya;",
+        "Ku tambula kufutuka, A kuumuna kwakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, nda mu syoma, Nda ka mu sola kanji;",
+        "Jesu, Jesu, Jesu wangu, Ndi pa luse ku syoma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nda komana ku ku syoma, Jesu wangu mubotu;",
+        "Ndi lizyi uli ambebo, U li ambe bo lyoonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, nda mu syoma, Nda ka mu sola kanji;",
+        "Jesu, Jesu, Jesu wangu, Ndi pa luse ku syoma."
+      ]
+    }
+  ]
+}

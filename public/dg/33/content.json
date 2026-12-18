@@ -1,0 +1,48 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "L’enfant est né...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "L’enfant est né à Bethléhem,",
+        "Alléluia!",
+        "Réjouis-toi, Jérusalem,",
+        "Alléluia, Alléluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Au ciel les anges vont chantant,",
+        "Alléluia!",
+        "Pour annoncer le saint enfant,",
+        "Alléluia, Alléluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le Sauveur est né aujourd’hui,",
+        "Alléluia!",
+        "Et les bergers s’en vont à lui,",
+        "Alléluia, Alléluia!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dans l’humble étable ils sont entrés,",
+        "Alléluia!",
+        "Avec leur seule pauvreté,",
+        "Alléluia, Alléluia!"
+      ]
+    }
+  ],
+  "revision": 1
+}

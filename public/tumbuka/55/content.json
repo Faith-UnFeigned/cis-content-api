@@ -1,0 +1,77 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Kasi Mwampokerera?",
+  "title_english": "Have You Been To Jesus?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kasi mwampokerera Yesu Fumu?",
+        "Kasi mwasamba m'ndopa zake?",
+        "Kasi mwagomezga uchizi wake?",
+        "Kasi mwasamba m'ndopa zake?",
+        "Kasi mwasukika mu ndopa za Mwana-mberere?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kasi mutima winu watozgeka?",
+        "Kasi mwasamba mndopa zake?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kasi mukwenda nayo muponoski?",
+        "Kasi mwasamba m'ndopa zake?",
+        "Kasi m'ngiza kwake kuti m'pumule?",
+        "Kasi mwasamba m'ndopa zake?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kasi mutima winu watozgeka?",
+        "Kasi mwasamba mndopa zake?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kasi mwanozgeka pakwiza Mtaski?",
+        "Kasi mwasamba m'ndopa zake?",
+        "Kuti mukanjire m'malo ghaweme,",
+        "Kasi mwasamba m'ndopa zake?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kasi mutima winu watozgeka?",
+        "Kasi mwasamba mndopa zake?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lekani uheni wamzotofyani,",
+        "Kasi mwasamba m'ndopa zake?",
+        "Wati wasukenge kwananga kwinu,",
+        "Kasi mwasamba m'ndopa zake?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kasi mutima winu watozgeka?",
+        "Kasi mwasamba mndopa zake?"
+      ]
+    }
+  ]
+}

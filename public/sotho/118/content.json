@@ -1,0 +1,84 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Jesu O Lefile.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Matla a fokola",
+        "’Moloki O rialo,",
+        "Lebela u rapele,",
+        "Ho ’na thola tsohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O lefile,",
+        "’Na ke molato,",
+        "’Be ne se nkhoramese,",
+        "O se hlatsoisitse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ruri joale, Morena,",
+        "Ke bona matla a hao,",
+        "A fetola lepera,",
+        "A nolofatsa pelo,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O lefile,",
+        "’Na ke molato,",
+        "’Be ne se nkhoramese,",
+        "O se hlatsoisitse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ho letho le ho ’na,",
+        "Le lokelang mohau,",
+        "Ke hlatsoa seaparo,",
+        "Maling a Konyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O lefile,",
+        "’Na ke molato,",
+        "’Be ne se nkhoramese,",
+        "O se hlatsoisitse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha ke ema teroneng,",
+        "Pel’a Hae phethehong,",
+        "Meqhaka e roleloa",
+        "Maotong a Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O lefile,",
+        "’Na ke molato,",
+        "’Be ne se nkhoramese,",
+        "O se hlatsoisitse."
+      ]
+    }
+  ],
+  "revision": 1
+}

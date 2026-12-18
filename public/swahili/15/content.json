@@ -1,0 +1,65 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Nena Rohoni Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nena rohoni Yesu, nena kwa upole,",
+        "Sema kwangu kwa pendo, “huachwi upweke,”",
+        "Fungua moyo wangu, nisikie mara,",
+        "Jaza roho na sifa, sifa zako Bwana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kila siku unene, vile kwa upole.",
+        "Nong’oneza kwa pole, upole wa pendo,",
+        "“Daima utashinda, uhuru ni wako.”",
+        "Nisikie maneno, “huachwi upweke.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nena kwa wana wako, waonyeshe njia,",
+        "Wajaze kwa furaha, fundisha kuomba,",
+        "Wajifunze kutoa, maisha kamili,",
+        "Wahimize ufalme, tumwone Mwokozi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kila siku unene, vile kwa upole.",
+        "Nong’oneza kwa pole, upole wa pendo,",
+        "“Daima utashinda, uhuru ni wako.”",
+        "Nisikie maneno, “huachwi upweke.”"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nena kama zamani, ulipoitoa,",
+        "Sheria takatifu, niishike pia,",
+        "Nipate kutukuza Wewe Mungu wangu,",
+        "Mapenzi yako tena, daima kusifu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kila siku unene, vile kwa upole.",
+        "Nong’oneza kwa pole, upole wa pendo,",
+        "“Daima utashinda, uhuru ni wako.”",
+        "Nisikie maneno, “huachwi upweke.”"
+      ]
+    }
+  ],
+  "revision": 1
+}

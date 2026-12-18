@@ -1,0 +1,40 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Luvuyele, Luveyele Langa Lokuphumla",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siyavuya ngalo mhla Owasikelelwayo;",
+        "Siwamkela ngovuyo, Ngokwelanga lezulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lilanga lokuphumla, Lihamba kuhl’ ixesha;",
+        "Sithuthuzelwa ngalo, Kude kuphel’ ubomi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Min’ engcwele enkulu, Yokubonga iNkosi,",
+        "Sifunda ngawo lo mhla, Ngentsikelelo zaKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Siyavuya ngalo mhla, Neempembelelo zawo;",
+        "Sivula nentliziyo, Siphe uMoya waKho."
+      ]
+    }
+  ],
+  "revision": 1
+}

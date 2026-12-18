@@ -1,0 +1,35 @@
+{
+  "index": "277",
+  "number": 277,
+  "title": "Seli Le Molemo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Seli le molemo lefifing, Ntsamaise!",
+        "Ho lefifi ke hole le lehae, Ntsamaise.",
+        "Nts’ehetse maoto ha ke batle pono e haufi e lekane ho ’na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khale ke sa rapele ke re, Ntsamaise.",
+        "Ke ne ke ikhethela tsela: Ntsamaise;",
+        "Ke ne ke ithata ke sa ts’abe, se hopole sebe sa ka joale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U ntlhohonolofatse, le ’na nketele pele,",
+        "Merung, nokeng tse bohale ho ea hoseng,",
+        "’Me hosasa mangeloi a thaba ao kea latileng khale khale le ’na."
+      ]
+    }
+  ],
+  "revision": 1
+}

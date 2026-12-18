@@ -1,0 +1,58 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "Amazing Grace",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amazing grace! how sweet the sound,",
+        "That saved a wretch like me!",
+        "I once was lost, but now am found,",
+        "Was blind, but now I see."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "’Twas grace that taught my heart to fear,",
+        "And grace my fears relieved;",
+        "How precious did that grace appear",
+        "The hour I first believed!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "The Lord has promised good to me,",
+        "His word my hope secures;",
+        "He will my shield and portion be,",
+        "As long as life endures."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Through many dangers toils and snares,",
+        "I have already come;",
+        "’Tis grace hath brought me safe thus far,",
+        "And grace will lead me home."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "When we’ve been there ten thousand years,",
+        "Bright shining as the sun,",
+        "We’ve no less days to sing God’s praise",
+        "Than when we'd first begun."
+      ]
+    }
+  ],
+  "revision": 1
+}

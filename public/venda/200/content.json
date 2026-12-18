@@ -1,0 +1,38 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Mudzimu Mukhethwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mudzimu Mukhethwa, Mukona zwothe,",
+        "Matsheloni ra vuwa ri imbelawe,",
+        "Mudzimu Mukhethwa, U na vhuthu hothe;",
+        "U ingamela kha shango lothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mudzimu Mukhethwa, Vhathu vha losha,",
+        "Vharunwa vhothe vha tshi ima phanda hau,",
+        "Vha u gwadamela vhe zwigidi,",
+        "Ene wa kale, Musikavhathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mudzimu Mukhethwa, vhugalani hau,",
+        "Wo dzumbama Mato a vhaitazwivhi;",
+        "Vhone vha a kundwa u u lavhelesa,",
+        "Wo tou di szumba nga ndila dzothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,66 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Letšang Tshipi Tša Legodimo",
+  "title_english": "Ring The Bells Of Heaven.",
+  "hymnal_references": "CH 29",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thabang lena ba legodimo",
+        "Ka moya o o thakgetšego",
+        "Bona Tate o mo gahlanetša tseleng",
+        "O amogela ya lapilego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgethwa! Kgethwa! Go 'Opela mageloi",
+        "Kgethwa! Kgethwa! Ka harepa",
+        "Ke bontši bjo bo rekolotšwego",
+        "Ba opela koš'a tokologo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thabang lena ba legodimo",
+        "Ka motimedi yo a phološitšwego",
+        "Maya o bolokilwe mo sebeng",
+        "Ngwana yo a tšwetšwego leswa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgethwa! Kgethwa! Go 'Opela mageloi",
+        "Kgethwa! Kgethwa! Ka harepa",
+        "Ke bontši bjo bo rekolotšwego",
+        "Ba opela koš'a tokologo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thabang mme le dire thato",
+        "Mangeloi a opela ka phenyo",
+        "Bolelang poleo ya lethabo",
+        "Ka moya o tee o tšwetšwego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgethwa! Kgethwa! Go 'Opela mageloi",
+        "Kgethwa! Kgethwa! Ka harepa",
+        "Ke bontši bjo bo rekolotšwego",
+        "Ba opela koš'a tokologo"
+      ]
+    }
+  ]
+}

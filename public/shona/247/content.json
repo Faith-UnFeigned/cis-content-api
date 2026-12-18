@@ -1,0 +1,62 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Ridza Matare Ekudenga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ridzanyi matare kune rufaro!",
+        "Mweya wapumhuka wadzoka",
+        "Baba wom’gashira ari munzira",
+        "Omugashira mwana wake"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbiri ngirosi dzinoimba",
+        "Mbiri marimba anorira",
+        "Hondo yekudenga senyanza huru",
+        "Yoimba vasununguka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ridzanyi matare kune rufaro!",
+        "Mupumhuki agashirwazve",
+        "Mweya waponeswa kubva muzvivi",
+        "Wabarwa patsva aponeswa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbiri ngirosi dzinoimba",
+        "Mbiri marimba anorira",
+        "Hondo yekudenga senyanza huru",
+        "Yoimba vasununguka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ridzanyi matare kune mutambo!Ne ngirosi ngadzi imbewoVaudze rufaro usvike kweseMunyangadzi abarwa patsva"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbiri ngirosi dzinoimba",
+        "Mbiri marimba anorira",
+        "Hondo yekudenga senyanza huru",
+        "Yoimba vasununguka"
+      ]
+    }
+  ],
+  "revision": 1
+}

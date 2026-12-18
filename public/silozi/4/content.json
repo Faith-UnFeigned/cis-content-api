@@ -1,0 +1,53 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "A Ku Lumbiwe Libizo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kabe ni kona ku bina, A ku lumbiwe libizo!",
+        "Ni bulena bwa Mulimu, A ku lumbiwe libizo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo!",
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu U leleka sabo, A ku lumbiwe libizo!",
+        "Pina ku mueza libi, A ku lumbiwe libizo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo!",
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu U felisa sibi, A ku lumbiwe libizo!",
+        "Mali a Hae a tapisa, A ku lumbiwe libizo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo!",
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo."
+      ]
+    }
+  ],
+  "revision": 1
+}

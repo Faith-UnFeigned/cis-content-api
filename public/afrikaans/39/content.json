@@ -1,0 +1,48 @@
+{
+  "index": "039",
+  "number": 39,
+  "title": "Die Dag, O Heer, Wat U Gegee Het",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Die dag, o Heer, wat U gegee het,",
+        "Daal in die weste; dit word nag.",
+        "Soos ons die oggenduur bestee het",
+        "Met U, so eindig ons die dag."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ons dank U dat U kerk, steeds wakend,",
+        "Haar oog oor heel die wêreld hou,",
+        "Terwyl die aarde, immer kerend,",
+        "Uit son en ster Sy dae bou."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "So breek oor elke land en eiland,",
+        "Op Sy gesette tyd, die dag;",
+        "Onafgebroke hoor die Heiland",
+        "Die loflied van Sy kerk op wag."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dit sy so, Heer; U troon sal nimmer",
+        "Soos aardse koninkryke val,",
+        "Want U gesag verbrei Hom immer,",
+        "O koning van die groot heelal."
+      ]
+    }
+  ],
+  "revision": 1
+}

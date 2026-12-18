@@ -1,0 +1,39 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Thakgalela Tšatši La Go Khutša",
+  "title_english": "Welcome, Welcome, Day Of Rest",
+  "hymnal_references": "AH 383 CH 459",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re thakgalele letšatši",
+        "La go ikhutša faseng",
+        "Le tle ka mahube",
+        "Lesedi la godimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Letšatši la go ikhutša",
+        "Go fihla nako ya 'Go",
+        "Phodiso boikhutšo",
+        "Re fetše, Re fetše le modiro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "tšatši le lekgethilwego",
+        "La tumišo, Thapelo",
+        "Ke le lehlalefišago",
+        "Le tliša Tšhegofatšo"
+      ]
+    }
+  ]
+}

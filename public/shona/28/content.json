@@ -1,0 +1,48 @@
+{
+  "index": "028",
+  "number": 28,
+  "title": "Iwanyi nenguva Yekuponeswa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iwanyi nenguva Yekuponeswa,",
+        "Taura naTenzi, Munozogutswa,",
+        "Ngeizwi’ro rake Uzadze moyo,",
+        "Tsvaka kuna Iye Chikomborero"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iwanyi nenguva Yekuponeswa,",
+        "Iwanyi nenguva naJesu ega,",
+        "Nekumunangisa, Mufane na’Ye,",
+        "Vese vachaona Jesu kunewe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iwanyi nenguva Yekuponeswa,",
+        "Musaenda mberi, asi teverai,",
+        "Jesu Muponesi, Anotungamira,",
+        "Ndizvo muBhaibheri, Munosimbira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Iwanyi nenguva Yekuponeswa,",
+        "Zvese’zvo zvifungo Zvamunoita,",
+        "Zvinotungamirwa NdiJesu Kristu,",
+        "Zve munogadzirwa Humambo hwedu"
+      ]
+    }
+  ],
+  "revision": 1
+}

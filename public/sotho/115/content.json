@@ -1,0 +1,68 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "Ngaka E Kholo.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngaka e kholo e haufi, Jesu ngaka ea batho,",
+        "O ts’elisa ba nyahameng, Utloang hle ntsoe la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O binoa leholimong, O ratoa le ke batho",
+        "O monate hakakang Jesu ea ratehang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ho isoe khanya ho Konyana, Ke lumela ho Jesu,",
+        "Ke rata bitso la Jesu Bitso leo la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O binoa leholimong, O ratoa le ke batho",
+        "O monate hakakang Jesu ea ratehang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bitso la hae le leleka, Ts’abo, bobe, le tsuo,",
+        "Moea oa ka oa nyakalla, Bitsong le letle la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O binoa leholimong, O ratoa le ke batho",
+        "O monate hakakang Jesu ea ratehang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mohla a tlang le meqhaka, Ea bophelo le khanya,",
+        "Re tla lula lehlakoreng, Re bolele litaba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O binoa leholimong, O ratoa le ke batho",
+        "O monate hakakang Jesu ea ratehang."
+      ]
+    }
+  ],
+  "revision": 1
+}

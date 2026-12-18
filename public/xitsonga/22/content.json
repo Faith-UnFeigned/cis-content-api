@@ -1,0 +1,64 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Ndzi Twa Nkateko Wa Tshona",
+  "title_english": "Lord, I Hear Of Showers Of Blessing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Twa Nkateko Wa Tshona, Wu Averiwa Mahala;",
+        "Wu Pfuxelela Wa Torha, Wu Nise Henhla Ka Mina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka Mina, Ka Mina, Wu Nise Ne Ka Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Nga Ndzi Siyi Tatana, Na Hambi Ndzi Ri Mudyohi;",
+        "Ndzi Kombela Ntsetselelo, Ndzi He Tintswalo Ta Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka Mina, Ka Mina, Wu Nise Ne Ka Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khale Ndzi Tlele Vudyohwen, Ndzi Tshova Mbilu Ya Wena;",
+        "Ndzi Tinyikele Misaveni, Tsetselela, Ndzi Ponise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka Mina, Ka Mina, Wu Nise Ne Ka Mina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wena Moya Wo Kwetsima, Ndzi He Ku Rhula Ka Wena;",
+        "Pfula Mahlo Ndzi Ta Byela Vanhu Vumbhoni Bya Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka Mina, Ka Mina, Wu Nise Ne Ka Mina."
+      ]
+    }
+  ]
+}

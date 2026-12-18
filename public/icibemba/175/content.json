@@ -1,0 +1,39 @@
+{
+  "index": "175",
+  "number": 175,
+  "title": "We Mupusushi Kakumba",
+  "title_english": "Saviour Like A Shepherd",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "We mupusushi, kakumba wesu, shi tusunge bwino:",
+        "Tulisheni ifisu-ma, tube mwicinka lyobe ‘li ;",
+        "Yesu Mfumu, we wapalwa, bonse tuli fye bobe;",
+        "Yesu Mfumu, we wapalwa, twashitilwe fye nobe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuli bobe fye Cibu-sa wesu tungulule nshila:",
+        "Tutalushe fye kubu-bi bonse, bwesha nga twaluba;",
+        "Yesu Mfumu, we wapalwa, umfwo kupepa kwesu,",
+        "Yesu Mfumu, we wapalwa, umfwo kupepa kwesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Walitulayo kutu-poka, nangu fye tuli babi;",
+        "Waliba no luse 'la-twafwa, icikuku na maka,",
+        "Yesu Mfumu, we wapalwa, tuleisa kuli iwe,",
+        "Yesu Mfumu, we wapalwa, tuleisa kuli iwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

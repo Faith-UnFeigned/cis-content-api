@@ -1,0 +1,59 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Kesha Ukaombe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kesha ukaombe, panapo nafasi,",
+        "Wakati si mwingi, kwa hiyo ukeshe,",
+        "Mwili ni dhaifu, adui hodari,",
+        "Karibu atakuja, Bwana wa arusi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kesha, Omba, Kesha, Omba,",
+        "Kesha kaombe gizani, mchana daima kesha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fukuza usingizi, fukuza mashaka,",
+        "Ahadi ni yako, raha ya milele,",
+        "Bwana alikesha, kwa ajili yako,",
+        "Jasho lake likawa, matone ya damu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kesha, Omba, Kesha, Omba,",
+        "Kesha kaombe gizani, mchana daima kesha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu umkubali, awe nguvu zako,",
+        "Silaha uzivae, adui karibu,",
+        "Sasa nafasi iko, isipite bure,",
+        "Bila kukawia, Masihi yuaja."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kesha, Omba, Kesha, Omba,",
+        "Kesha kaombe gizani, mchana daima kesha."
+      ]
+    }
+  ],
+  "revision": 1
+}

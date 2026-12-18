@@ -1,0 +1,38 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Ó Deus de Amor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ó Deus de amor, vimos nós Te adorar.",
+        "Vós, ó nações, rendei louvor!",
+        "És Tu, Senhor, o poderoso Vencedor;",
+        "És Criador e Rei sem par."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Por Teu poder nos criaste, Senhor ,",
+        "Deste-nos vida e perfeição;",
+        "E ao desviar-nos de Teu plano de amor,",
+        "Veio, em Jesus, a salvação."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Teu é o poder e o louvor, nosso Deus;",
+        "Teu, nosso amor, fervor também.",
+        "Qual rocha firme a verdade ficará ,",
+        "Deus eternal, Senhor. Amém."
+      ]
+    }
+  ],
+  "revision": 1
+}

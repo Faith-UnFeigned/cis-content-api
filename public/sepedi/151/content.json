@@ -1,0 +1,66 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Na Go Tlo Ba Le Dinaledi?",
+  "title_english": "Will There Be Any Star?",
+  "hymnal_references": "CH 626",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke gopola ka fase le botse kudu",
+        "Ke tlo fihla gona phirimong",
+        "Ka mogau wa M'phološi, Ke tlo ema",
+        "A ke tlo rwala dinaledi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphapahlogo o tlo ba le dinaledi",
+        "Ge letšatši le tlo phirima?",
+        "Ge ke tsoga le bakgethwa ke ya khutšong",
+        "A ke tlo rwala dinaledi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka maatl’a Morena ke leke go šoma",
+        "Go buša matimela gae",
+        "Ke be le naledi tše di phadimago",
+        "Ka letšatši la go tumiša"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphapahlogo o tlo ba le dinaledi",
+        "Ge letšatši le tlo phirima?",
+        "Ge ke tsoga le bakgethwa ke ya khutšong",
+        "A ke tlo rwala dinaledi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Go tlo ba le thabo ge ke mmona yena",
+        "Ke bee tše bohlokwa 'naong",
+        "Go tlo ba monate motseng wa gauta",
+        "Ge ke wala dinaledi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphapahlogo o tlo ba le dinaledi",
+        "Ge letšatši le tlo phirima?",
+        "Ge ke tsoga le bakgethwa ke ya khutšong",
+        "A ke tlo rwala dinaledi"
+      ]
+    }
+  ]
+}

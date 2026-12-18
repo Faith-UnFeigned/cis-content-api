@@ -1,0 +1,53 @@
+{
+  "index": "275",
+  "number": 275,
+  "title": "Miithi Itandatu Ni Wira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mĩĩthĩ ĩtaandatũ nĩ wĩra, Wa mũgwanja nĩ wa Jesũ,",
+        "ũhuurũkwo nĩ Mũtheru, Tondũ ũcio nĩ wa Jesũ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ũmwe ĩĩrĩ, ĩtatũ, ĩna, ĩtano, ĩtandatũ,",
+        "ĩtandatũ nĩyo iitũ, Wa mũgwanja nĩ wa Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Atwĩraga tũkahooe, Mũthenya ũcio wake,",
+        "Okire thĩ gũtũruta, Tũmũrũmagĩrĩre."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ũmwe ĩĩrĩ, ĩtatũ, ĩna, ĩtano, ĩtandatũ,",
+        "ĩtandatũ nĩyo iitũ, Wa mũgwanja nĩ wa Jesũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩtũthiĩ nyumba-inĩ yake, Tũrutwo ciugo ciake,",
+        "Rĩathani rĩake tũrũmie, Nĩguo tũtũũre nake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ũmwe ĩĩrĩ, ĩtatũ, ĩna, ĩtano, ĩtandatũ,",
+        "ĩtandatũ nĩyo iitũ, Wa mũgwanja nĩ wa Jesũ."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,59 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Mazgu Gha Umoyo",
+  "title_english": "Sing Them Over Again",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwimbenge mazgu ghaweme,",
+        "mazgu gha umoyo Ghanozgeso",
+        "mtima wane, mazgu gha umoyo,",
+        "Mazgu gha uchizi, ghakundisambizga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngakunozga, nga uchizi,",
+        "mazgu gha umoyo. (kawiri)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khristu wakutipa tose,",
+        "mazgu gha umoyo;",
+        "Wa muheni upulike, mazgu gha umoyo,",
+        "Chose nchawanangwa, tiwe wakusangwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngakunozga, nga uchizi,",
+        "mazgu gha umoyo. (kawiri)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Likuchema ivangeli,",
+        "mazgu gha umoyo,",
+        "Wati wakugowokere, mazgu gha umoyo,",
+        "Yesu mtaski mwene, watuwiske iwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngakunozga, nga uchizi,",
+        "mazgu gha umoyo. (kawiri)"
+      ]
+    }
+  ]
+}

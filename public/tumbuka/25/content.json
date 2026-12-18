@@ -1,0 +1,80 @@
+{
+  "index": "025",
+  "number": 25,
+  "title": "Nkhupereka Vyonse Kwa Yesu",
+  "title_english": "All To Jesus I Surrender",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhupereka vyose kwa Yesu,",
+        "vyose mwa wanangwa,",
+        "Nditi ndimtemwe",
+        "Fumu Yesu pa mazuwa ghose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhuvipereka vyose kwa Yesu;",
+        "Nkhupereka kwinu,",
+        "Yesu munditumbike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhupereka vyose kwa Yesu",
+        "pa malundi ghake",
+        "Vya mcharu ndavireka vyose,",
+        "nditorani Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhuvipereka vyose kwa Yesu;",
+        "Nkhupereka kwinu,",
+        "Yesu munditumbike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhupereka vyose kwa Yesu,",
+        "ndiwe winu Dada,",
+        "Mzimu winu wandisambizge",
+        "kuti muli wane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhuvipereka vyose kwa Yesu;",
+        "Nkhupereka kwinu,",
+        "Yesu munditumbike."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkhupereka vyose kwa Yesu,",
+        "mundipe nkhongono",
+        "Nkhusangwa nadi m'chiponosko,",
+        "ndithuwuske imwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhuvipereka vyose kwa Yesu;",
+        "Nkhupereka kwinu,",
+        "Yesu munditumbike."
+      ]
+    }
+  ]
+}

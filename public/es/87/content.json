@@ -1,0 +1,56 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Venid, fieles todos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Venid, fieles todos, a Belén marchemos,",
+        "de gozo triunfantes, henchidos de amor,",
+        "y al Rey de los cielos contemplar podremos."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Venid, adoremos; venid, adoremos;",
+        "venid, adoremos a Cristo, el Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En pobre pesebre yace reclinado,",
+        "al hombre ofreciendo eternal salvación,",
+        "el santo Mesías, Verbo humanado."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Venid, adoremos; venid, adoremos;",
+        "venid, adoremos a Cristo, el Señor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cantad jubilosas, célicas criaturas,",
+        "resuenen los cielos con vuestra canción:",
+        "¡Al Dios bondadoso, gloria en las alturas!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Venid, adoremos; venid, adoremos;",
+        "venid, adoremos a Cristo, el Señor."
+      ]
+    }
+  ],
+  "revision": 1
+}

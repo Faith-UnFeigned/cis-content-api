@@ -1,0 +1,65 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Kupona Kwangu Nkubotu",
+  "title_english": "When Peace Like A River",
+  "hymnal_references": "CS 516 AH 250 CH 313 SDAH 530",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kumuna kula ndime na ndipenga Na kuba kuusa kwa vula",
+        "Na kuba buti nda kaiya kale kwabota kuli &#212;me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwabota kuli &#212;me Kwabota kwabota Kuli &#212;me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuti Satani waleta masunko Ula jana ndi mu yumu",
+        "Jesu wandi gwasya anguzu zyakwe Wakandi tilila bulowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwabota kuli &#212;me Kwabota kwabota Kuli &#212;me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda komana nkaambo ndalekelelwa Cinyonyono cangu conse",
+        "Cagagailwa a cingano cakwe Ndalumba ndalumba O Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwabota kuli &#212;me Kwabota kwabota Kuli &#212;me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Buzuba bufwambe tukaswangane Makumbi a jaluluke",
+        "Mpeta ilile Jesu bole E kwabota kwabota kuli &#212;me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwabota kuli &#212;me Kwabota kwabota Kuli &#212;me."
+      ]
+    }
+  ]
+}

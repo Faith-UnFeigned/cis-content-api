@@ -1,0 +1,37 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Yiza Moni!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "X’ u-Yesu esabiza, Moni yiza!",
+        "Sisakuthandazela, Moni yiza!",
+        "Lixa lokumamkela, Moni yiza!",
+        "Lixesha lokumazi, Moni yiza!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unomthwalo onzima, Moni yiza!",
+        "U-Yes’ uzakunceda, Moni yiza!",
+        "Ngekhe akukhohlise, Moni yiza!",
+        "Uyakukuhlangula, Moni yiza!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Phulaphul’ ekucenga, Moni yiza!",
+        "Yiz’ akusikelele, Moni yiza!",
+        "Esakubiz’ uYesu, Moni yiza!"
+      ]
+    }
+  ],
+  "revision": 1
+}

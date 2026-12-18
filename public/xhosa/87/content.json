@@ -1,0 +1,56 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Bawo Siza Kuwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bawo siza kuWe, AkaKho ongomnye;",
+        "Uyinqaba yethu, Themba lethu;",
+        "Umhlaba umnyama xa ungekho wena;",
+        "Yiz’ usithuthuzel’ O, Msindisi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bawo siza kuWe, Sinetyala; u-Msindisi nguWe; Siyakhala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sisindise thina Kuzo zonk’ intshaba;",
+        "Ungu-Mthetheli no-Mhlawuleli;",
+        "Thina siyoyika; Siqinise Bawo,",
+        "Ngengalo yegazi, Sisindise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bawo siza kuWe, Sinetyala; u-Msindisi nguWe; Siyakhala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Siph’ inceba yaKho, Nelo lizwi laKho;",
+        "Nenyawo zethu ziqondisise.",
+        "O, sikhokele Nkos’ Size S’yokuwela,",
+        "Sibe ngaphesheya Ezulwini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bawo siza kuWe, Sinetyala; u-Msindisi nguWe; Siyakhala."
+      ]
+    }
+  ],
+  "revision": 1
+}

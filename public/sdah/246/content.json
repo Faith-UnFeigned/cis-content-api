@@ -1,0 +1,68 @@
+{
+  "index": "246",
+  "number": 246,
+  "title": "Worthy, Worthy Is the Lamb",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Worthy, worthy is the lamb,",
+        "Worthy, worthy is the lamb;",
+        "Worthy, worthy is the lamb",
+        "That was slain."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Glory, hallelujah!",
+        "Praise Him, hallelujah!",
+        "Glory, hallelujah",
+        "To the Lamb!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Saviour, let Thy kingdom come!",
+        "Now the power of sin consume;",
+        "Bring Thy blest millenium,",
+        "Holy Lamb."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Glory, hallelujah!",
+        "Praise Him, hallelujah!",
+        "Glory, hallelujah",
+        "To the Lamb!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thus may we each moment feel,",
+        "Love Him, serve Him, praise Him still,",
+        "Till we all on Zion’s hill",
+        "See the lamb."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Glory, hallelujah!",
+        "Praise Him, hallelujah!",
+        "Glory, hallelujah",
+        "To the Lamb!"
+      ]
+    }
+  ],
+  "revision": 1
+}

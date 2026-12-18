@@ -1,0 +1,38 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "Ke Nako E Kae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Tla Diega Nako E Kae Mmoloki?",
+        "Re lapisiwa pelo, Ke tiego ya Go.",
+        "Lo tla tla leng lobaka, Lo gaisang moso,",
+        "Tsatsi ja kgalalelo Ya ’Go bathung ba ’Go."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba ’Go O Tla Ba Tlogela Nako E Kae?",
+        "Ka O diega go tla, Go dumela bonnye,",
+        "Re bona mo bomatleng Batlhanka ba gago,",
+        "Re se kae re eme Re iketleeditse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsosa Batho Ba Gago, O Romele Pisto;",
+        "Baitshepi botlhe ba re \"Mmoloki O gaufi;\"",
+        "A re tshubeng dipone, R’ itlameng ditheka,",
+        "Botlhe ba iketleetse Go bona Morena."
+      ]
+    }
+  ],
+  "revision": 1
+}

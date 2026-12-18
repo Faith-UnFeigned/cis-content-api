@@ -1,0 +1,84 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "- Bwenzi Palibe Lofana Naye",
+  "title_english": "No, Not One",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bwenzi palibe loposa Yesu, palibe, palibe",
+        "Wina palibe wochiza nthenda, palibe, palibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu adziwa zovuta zo, Atitsogoza konseko;",
+        "Bwenzi palibe lofana naye; Palibe, palibe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bwenzi palibe lofana naye, palibe, palibe",
+        "Iye ngofatsa koposa onse, palibe, palibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu adziwa zovuta zo, Atitsogoza konseko;",
+        "Bwenzi palibe lofana naye; Palibe, palibe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nthawi palibe amatisiya, palibe, palibe",
+        "Akondweretsa mu mdima monse, palibe, palibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu adziwa zovuta zo, Atitsogoza konseko;",
+        "Bwenzi palibe lofana naye; Palibe, palibe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Iye samasiya munthu wake, palibe, palibe",
+        "Pena kukana wolapa konse, palibe, palibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu adziwa zovuta zo, Atitsogoza konseko;",
+        "Bwenzi palibe lofana naye; Palibe, palibe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mphatso palibe yofana Yesu, palibe, palibe",
+        "Iye satimana malo m’mwamba? Palibe, palibe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu adziwa zovuta zo, Atitsogoza konseko;",
+        "Bwenzi palibe lofana naye; Palibe, palibe."
+      ]
+    }
+  ],
+  "revision": 1
+}

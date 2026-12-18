@@ -1,0 +1,84 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Ridza Tsuri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ridza tsuri yevangeri,",
+        "Murindi wanyewera;",
+        "Avo vanonzwa mashoko,",
+        "vapinduke, vapone."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ridzanyi, murindi, ridza,",
+        "Pasi pese ridzisa;",
+        "Mwari arikuti, ridza!",
+        "Vasungwi vaponeswe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ridza pamakomo ese,",
+        "Makomo nemikana;",
+        "Nepanyanza ridzanyizve,",
+        "Shoko rekuponeswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ridzanyi, murindi, ridza,",
+        "Pasi pese ridzisa;",
+        "Mwari arikuti, ridza!",
+        "Vasungwi vaponeswe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ridzanyizve pamagwenzi,",
+        "Nenzvimbo dzine dima;",
+        "Taura zvakagadzirwa,",
+        "Baba atidayidza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ridzanyi, murindi, ridza,",
+        "Pasi pese ridzisa;",
+        "Mwari arikuti, ridza!",
+        "Vasungwi vaponeswe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ridza kune vakaneta,",
+        "Vanoda kuponeswa;",
+        "Muponesi wadayidza,",
+        "Mwese munodikanwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ridzanyi, murindi, ridza,",
+        "Pasi pese ridzisa;",
+        "Mwari arikuti, ridza!",
+        "Vasungwi vaponeswe."
+      ]
+    }
+  ],
+  "revision": 1
+}

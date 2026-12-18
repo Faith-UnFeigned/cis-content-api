@@ -1,0 +1,32 @@
+{
+  "index": "191",
+  "number": 191,
+  "title": "Mkate wa Mbingu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mkate wa mbingu mega kwetu, ulivyotoa kwa thenashara,",
+        "Katika kitabu twakuona, Moyo unatweta kukutana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Neno la ukweli libariki, tusikie mwito wa upole,",
+        "Vizuizi vyote vitakoma, tena tutapata uungwana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uzima na nguvu utanena, nakimbilia kukufuata,",
+        "Lakini mnyonge ndiye mimi: naye mshindaji ndiye wewe!"
+      ]
+    }
+  ],
+  "revision": 1
+}

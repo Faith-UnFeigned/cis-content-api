@@ -1,0 +1,41 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Mwe Lesa Kafwa",
+  "title_english": "O God Our Help",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwe Lesa kafwa wakale, Ne nshita shikesa;",
+        "Cubo cesu ku cipupu, We ng'anda yesu pe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwe cinshingwa ca cipuna, Twakulasungwa pe.",
+        "Kuboko kwenu kwamaka Kwakulatucinga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lintu mpili tashaliko, Pamo ne ci calo;",
+        "Nshita shonse uli Lesa, kufika ne mpela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Imyaka ikana limo, yaba nge cungulo;",
+        "Nshiku shesu nasho bwipi, shaba ngo lucelo."
+      ]
+    }
+  ],
+  "revision": 1
+}

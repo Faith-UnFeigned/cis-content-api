@@ -1,0 +1,38 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "A Ti, Toda Glória",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Ti, toda glória e louvores rendemos,",
+        "Senhor do Universo e Deus, Criador!",
+        "Reunidos, rogamos as Tuas santas bênçãos,",
+        "E graças ofertamos por Teu grande amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ó fonte perene de bênçãos constantes,",
+        "Fruindo Tua graça queremos viver;",
+        "Sustém-nos os passos, pois, são mui vacilantes;",
+        "Somente pela fé nós podemos vencer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Louvores rendemos por Tua bondade.",
+        "Teu Filho querido nos deste, na cruz;",
+        "Sua morte nos trouxe perdão e eternidade,",
+        "E abriu-nos os portais para o reino de luz."
+      ]
+    }
+  ],
+  "revision": 1
+}

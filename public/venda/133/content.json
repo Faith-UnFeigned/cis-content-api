@@ -1,0 +1,35 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Ndi Tshimbila Na Mudzimu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi tshimbila na Mudzimu, ndi fane-vho na Henoxe;",
+        "U nkokodze-vho nga Tshanda, uri ndi vhuye ndilani;",
+        "Musi ndi tshi vho do neta, kha ndi kokodzwe nga Iwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi nga si kone ndi ndothe, zwa ralo ndi do balelwa;",
+        "Zwikhukhuliso ndi zwinzhi, na maswina a tshi ntanga,",
+        "Ho dala zwikhukhuliso, nthange phanda ndi tshimbile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musi ndo awela kha ’we, zwa shangoni a s tshithu;",
+        "Ndi tshimbila ndo talifha, ndi do hwala tshifhambano,",
+        "Ndi de ndi vhone Tsioni, Ida u tshimbile na nne."
+      ]
+    }
+  ],
+  "revision": 1
+}

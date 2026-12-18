@@ -1,0 +1,39 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "Sinjira Yanga",
+  "title_english": "Not My Way",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sinjira yanga bi, Ngakhale ide bi;",
+        "Tsogolerenitu, Mndisankhire njira,",
+        "Ndisasankhe ndekha; Msandilekerere;",
+        "Sankhireni Mbuye, Ndiyendemo bwino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ufumu ndifuna wanu, M’patse njira",
+        "Yofitsa ku moyo Yolunjika kwanu",
+        "Mndisungire cikho codzaza ndi moyo,",
+        "Sankhireni abwenzi, Cuma pena tsoka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sankhireni abwenzi, Nthenda pena thanzi;",
+        "Musankhire ine condiyeneraco;",
+        "Ndisandzisankhire cokula  cocepa",
+        "Tsogolerenitu, Mndikwanire Mbuye"
+      ]
+    }
+  ],
+  "revision": 1
+}

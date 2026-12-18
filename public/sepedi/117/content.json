@@ -1,0 +1,85 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "Ke Tla Moreneng",
+  "title_english": "I Am Coming Lord",
+  "hymnal_references": "AH 173 CH 224",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke kwa ntšu la go",
+        "Le mpitša Morena",
+        "Go botsefatšwa ke madi",
+        "A elang khalfari"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla Morena",
+        "ke tla go wena",
+        "O ntlhapiše mo mading",
+        "A elang kalfari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke tla ke fokola",
+        "Maatla a go wena",
+        "Ntlwekiše dibe tšohle",
+        "Ke be yo' a hwekilego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla Morena",
+        "ke tla go wena",
+        "O ntlhapiše mo mading",
+        "A elang kalfari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jeso o mpiletša",
+        "Tumelong, Leratong",
+        "Ditshepišong le mo khutšong",
+        "Lefaseng legodimong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla Morena",
+        "ke tla go wena",
+        "O ntlhapiše mo mading",
+        "A elang kalfari"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tumišang madi a 'Gwe",
+        "Tumišang poloko",
+        "Tumišang neo ya Morena",
+        "Tišong ya rena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla Morena",
+        "ke tla go wena",
+        "O ntlhapiše mo mading",
+        "A elang kalfari"
+      ]
+    }
+  ]
+}

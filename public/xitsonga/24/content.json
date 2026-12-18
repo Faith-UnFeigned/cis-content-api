@@ -1,0 +1,74 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Minkarhi Hinkwayo",
+  "title_english": "I Need Thee Every Hour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Minkarhi Hinkwayo, Hosi Ya Tintswalo Ku Hava Un’wana. Wo Nyika Ku Rhula"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Minkarhi Hinkwayo, Ndzi Navela Wena Ndzi Katekise Yesu, Ndzi Wa Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Minkarhi Hinkwayo, Tshama Ekusuhi, U Heta Miringi Matimba Ya Yona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Minkarhi Hinkwayo, Ndzi Navela Wena Ndzi Katekise Yesu, Ndzi Wa Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Minkarhi Hinkwayo, Ntsakwen’ Swivavini Vutomi Bya Phyama, Ehandle Ka Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Minkarhi Hinkwayo, Ndzi Navela Wena Ndzi Katekise Yesu, Ndzi Wa Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Minkarhi Hinkwayo, Ndzi Enerisiwa",
+        "Hi Vudyoho, Rirhandzu Nkateko Wa Wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Minkarhi Hinkwayo, Ndzi Navela Wena Ndzi Katekise Yesu, Ndzi Wa Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Minkarhi Hinkwayo, Wena Wo Kwetsima! Ndzi Endle Wa Wena, Yesu Mukutsuri."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Minkarhi Hinkwayo, Ndzi Navela Wena Ndzi Katekise Yesu, Ndzi Wa Wena."
+      ]
+    }
+  ]
+}

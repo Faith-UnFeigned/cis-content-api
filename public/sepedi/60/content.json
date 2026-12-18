@@ -1,0 +1,49 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Jeso Thabo Ya Pelo",
+  "title_english": "Jesus Thou Joy Of Loving Hearts",
+  "hymnal_references": "AH 128 CH 154",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso thabo ya pelo",
+        "Wena noka ya bophelo",
+        "Lethabong la lefase",
+        "Re boela go wena gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wena bogobe bjo 'phelago",
+        "Re lakatša go ja wena",
+        "Re nwa go wena sediba",
+        "O tlatše meoya ya rena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re go lakatša Meoyeng",
+        "Gohle moo re lahlelwago ntshe",
+        "Go lethabo ge bosele",
+        "Mahlatse ge re go dumela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jeso o dule go rena",
+        "O re direle khutšo",
+        "Leleka swiswi la sebe",
+        "O kgantšhetše lefase"
+      ]
+    }
+  ]
+}

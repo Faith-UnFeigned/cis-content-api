@@ -1,0 +1,68 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Phulaphula Imali Isiwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yiv’ imal’ isiwa, Mamel’ iyawa,",
+        "Yeka Yesu yonke, Iya kuye le."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qatha, qatha, qatha, qatha, Yiva iyawa,",
+        "Yeka Yesu yonke, Iya kuYe le."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Qatha, qatha, njalo, Zis’ umnikelo",
+        "Sipho sika-Yesu, Ebantwaneni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qatha, qatha, qatha, qatha, Yiva iyawa,",
+        "Yeka Yesu yonke, Iya kuYe le."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Noko sise lula, Sizama njalo;",
+        "Kunye nabadala, sakunikela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qatha, qatha, qatha, qatha, Yiva iyawa,",
+        "Yeka Yesu yonke, Iya kuYe le."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Naxa siswelayo Yena simthanda",
+        "Yena wowamkela Ngokuncumayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qatha, qatha, qatha, qatha, Yiva iyawa,",
+        "Yeka Yesu yonke, Iya kuYe le."
+      ]
+    }
+  ],
+  "revision": 1
+}

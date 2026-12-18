@@ -1,0 +1,52 @@
+{
+  "index": "400",
+  "number": 400,
+  "title": "Mwami Nje Ngusanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami nje ngusanga, Nje bugufi bwawe.",
+        "Umpire Mwami, Wowe soko y'ubugingo bw'iteka;",
+        "Umpire Mwami; Wowe soko y'ubugingo bw'iteka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mp'umutim'utuje, Mwami ndakwinginze.",
+        "Ngwin'umvugishe, Unganirize, Mwami mwiza wera;",
+        "Ngwin'umvugishe, Unganirize, Mwami mwiza wera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umpe gusa nawe, Mpa kamere yawe;",
+        "Ndashaka rwose kumera nkawe, Mpa kumera nkawe;",
+        "Ndashaka rwose kumera nkawe, Mpa kumera nkawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mp'ubutwari Mwami, Unshoboze Mwami;",
+        "Umpe gukor'umurimo wawe, Uko bikwiriye;",
+        "Umpe gukor'umurimo wawe, Uko bikwiriye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ubw'uzab'uje kujyan'intore zawe;",
+        "Nanjy'uzanjyane Mwami w'abami, Ubw'uzagaruka;",
+        "Nanjy'uzanjyane Mwami w'abami, Ubw'uzagaruka."
+      ]
+    }
+  ]
+}

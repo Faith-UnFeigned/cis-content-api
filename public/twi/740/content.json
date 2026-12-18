@@ -1,0 +1,31 @@
+{
+  "index": "740",
+  "number": 740,
+  "title": "N45 Whispers a Pray",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bɔ m-pae brεòo anɔpa b're,",
+        "Bɔ m-pae brεoo awia;",
+        "Bɔ m-pae brεoo anwummere,",
+        "Na wo komam' atew.",
+        "Nyame tie m-pae anɔpa,",
+        "Nyame tie m-pae awia,",
+        "Nyame tie m-pae anwummere,",
+        "Ma wo koma mu tew."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu tumi ba anɔpa",
+        "Yesu tumi ba ‘wia",
+        "Yesu tumi ba anwumm're,",
+        "Enti maw' komam' ntew"
+      ]
+    }
+  ],
+  "revision": 1
+}

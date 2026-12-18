@@ -1,0 +1,68 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Likezo Ni Miliko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Likezo, miliko ha li fela,",
+        "Mi ni li fa likamba le linde,",
+        "Ni be ku Yena Ye ni lolisa,",
+        "Ni ka ba ni tabo ya kamita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta ba ni nyakalalo",
+        "ALTO ; (Ni ta ba ni nyakalalo)",
+        "Nyakalalo, Nyakalalo",
+        "Ha ni ta mu bona sifateho,",
+        "Ki nyakalalo, ki nyakalalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka mpo ya sishemo sa kamita,",
+        "Ni filwe sibaka kwa halimu,",
+        "Ku baten' ni ku yo mu bata,",
+        "Ni ka ba ni tabo ya kamita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta ba ni nyakalalo",
+        "ALTO ; (Ni ta ba ni nyakalalo)",
+        "Nyakalalo, Nyakalalo",
+        "Ha ni ta mu bona sifateho,",
+        "Ki nyakalalo, ki nyakalalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ba latiwa ba ka yo ba kwa ten',",
+        "Nyakalalo i ka ba ye tuna,",
+        "Ha ni ka bona lumenyo lwa Hae,",
+        "Ni ka ba ni tabo ya kamita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta ba ni nyakalalo",
+        "ALTO ; (Ni ta ba ni nyakalalo)",
+        "Nyakalalo, Nyakalalo",
+        "Ha ni ta mu bona sifateho,",
+        "Ki nyakalalo, ki nyakalalo."
+      ]
+    }
+  ],
+  "revision": 1
+}

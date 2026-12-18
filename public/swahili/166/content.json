@@ -1,0 +1,35 @@
+{
+  "index": "166",
+  "number": 166,
+  "title": "Furaha kwa Ulimwengu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Furaha kwa ulimwengu, Bwana atakuja.",
+        "Kila moyo umpokee, viumbe imbeni,",
+        "Viumbe imbeni, viumbe vyote imbeni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na Bwana atatawala, watu na waimbe,",
+        "Miti milima na mawe, kariri furaha,",
+        "Kariri furaha, kariri furaha kubwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Atatawala kwa wema, atawafundisha",
+        "Mataifa haki yake, ajabu za pendo,",
+        "Ajabu za pendo, ajabu za pendo lake."
+      ]
+    }
+  ],
+  "revision": 1
+}

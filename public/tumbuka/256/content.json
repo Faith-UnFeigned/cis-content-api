@@ -1,0 +1,49 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Chiuta Mukatovwira",
+  "title_english": "Ogod, Our Help",
+  "hymnal_references": "CH 81",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chiuta mukatovwira chigomezgo ndimwe",
+        "Mvikiriri mumasuzgo na kwithu kwandanda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pasi pa chizumbe chinu tikubisamapo,",
+        "Woko linu ndakukwana kutivikirira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mapiri ghandalengeke charu chindaweko,",
+        "Pa mtendeko mukawako mwamkuwakoso swi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Myaka yinandi kwa Imwe ndi dazi limoza,",
+        "Ufupi ngeti mbusiku, zuwa lindafume."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Chiuta mukatovwira chigomezgo ndimwe,",
+        "Muwe murongozgi withu na kwithu kwandanda."
+      ]
+    }
+  ]
+}

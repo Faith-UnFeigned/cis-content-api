@@ -1,0 +1,62 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Tierno y amante, Jesús nos invita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tierno y amante, Jesús nos invita.",
+        "Llámate a ti, y a mí.",
+        "Mírale allá en la puerta esperando;",
+        "aguarda a ti y a mí."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Venid, venid, tristes, cansados, venid!",
+        "Tierno y amante, Jesús nos invita:",
+        "¡Oh, pecadores, venid!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sigue llamando; ¿por qué dilatamos?",
+        "Llámate a ti, y a mí.",
+        "¿Tantas mercedes en poco tendremos?",
+        "Ámate a ti y amí."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Venid, venid, tristes, cansados, venid!",
+        "Tierno y amante, Jesús nos invita:",
+        "¡Oh, pecadores, venid!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "¡Oh, maravilla de amor prometido",
+        "tanto a ti como a mí!",
+        "Ven y recibe el perdón ofrecido,",
+        "dado de gracia a ti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Venid, venid, tristes, cansados, venid!",
+        "Tierno y amante, Jesús nos invita:",
+        "¡Oh, pecadores, venid!"
+      ]
+    }
+  ],
+  "revision": 1
+}

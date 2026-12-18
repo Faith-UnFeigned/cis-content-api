@@ -1,0 +1,50 @@
+{
+  "index": "055",
+  "number": 55,
+  "title": "Awero Teko Mar Nyasaye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Awero teko mar Nyasaye",
+        "Ma noloso gode,",
+        "Ma noketo nembe matut,",
+        "Ma noyaro polo;",
+        "Awero rieko mochiko Wang`",
+        "chieng` mondo mi piny ler;",
+        "Dwe to orieny kuom chikne to,",
+        "Sulwe duto winje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Awero ng`wono mar Nyasaye",
+        "Mamiyowa chiemo,",
+        "Nochweyo duto gi Wachne,",
+        "Noneno duto ber,",
+        "Ruoth, ka manade mang`iyo",
+        "aneno tich mag lueti;",
+        "Polo ohulo duong` Nyasaye,",
+        "Piny nyiso herane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yien,to gi cham, g`alote be,",
+        "Duto hulo duong`ni;",
+        "Yembe kudho, be koth ochwe",
+        "Nikech chikni, Ruodhwa,",
+        "Duto mimiyo ngima to",
+        "gibedo e bwo ritni;",
+        "Onge kamoro mwadhiye",
+        "to Nyasaye ni kanyo."
+      ]
+    }
+  ],
+  "revision": 2
+}

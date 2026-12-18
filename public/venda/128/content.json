@@ -1,0 +1,76 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Tshifhinga Tsha Thabelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshifhinga tsha thabelo, mbilu dzi vhutungu,",
+        "Ri tangana kha Yesu, khonani yashu;",
+        "Ri ya khae nga u tenda, O ri tsireledza,",
+        "Hu rulwa vho netaho, vha do wana Maanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshifhinga tsha-vhudi, tsho shudufhadziwa,",
+        "Hu rulwa vho netaho, vha do wana malamba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tshifhinga tsha thabelo, U tsini na rine,",
+        "U khathutshela vhothe, vha rabelaho;",
+        "U ri matungu othe, a kumedzwe khae,",
+        "Hu rulwa vho netaho, vha do wana Maanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshifhinga tsha-vhudi, tsho shudufhadziwa,",
+        "Hu rulwa vho netaho, vha do wana malamba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tshifhinga tsha thabelo, milingo yo dala,",
+        "Kha ri sendele khae, Mutshidzi washu;",
+        "Ene u nao Maanda, a bvisa vhutungu,",
+        "Hu rulwa vho netaho, vha do wana Maanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshifhinga tsha-vhudi, tsho shudufhadziwa,",
+        "Hu rulwa vho netaho, vha do wana malamba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tshifhinga tsha thabelo, ri tenda Mutshidzi,",
+        "Ri do wana mashudu, ane ra lila;",
+        "Ri tshi mu fulufhela, ri sa vhilaleli,",
+        "Hu rulwa vho netaho, vha do wana Maanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshifhinga tsha-vhudi, tsho shudufhadziwa,",
+        "Hu rulwa vho netaho, vha do wana malamba."
+      ]
+    }
+  ],
+  "revision": 1
+}

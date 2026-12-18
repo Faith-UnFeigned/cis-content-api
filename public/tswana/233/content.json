@@ -1,0 +1,59 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Mpolelelang Polelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpolelelang Polelo, Ka Tse Sa Itsiweng,",
+        "Ka Jeso kgalalelong Ka Jeso loratong.",
+        "Lo mpolelele sentle, Jaaka mo ngwanyaneng,",
+        "Ke bokoa ke lapile, Ke mo bofutsaneng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpolelelang polelo, Mpolelelang polelo,",
+        "Mpolelelang polelo, Ka Jeso loratong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mpolelelang Ka Bonya’ Ntle Ke Tlhaloganye,",
+        "Thekololo ’kgamatsang, Phodiso ya sebe.",
+        "Mpolelelang gantsi, Ntle ke se lebale,",
+        "Monyo wa phakela o Feta motshegari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpolelelang polelo, Mpolelelang polelo,",
+        "Mpolelelang polelo, Ka Jeso loratong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mpolelelang Yone Fa Lo Boifa Gore,",
+        "Ke gatswa ke lefatshe, Kgalalelong ya jo.",
+        "E, fa kgalalelo eo E ntlhabela moyeng,",
+        "Lo mpolelelang gape; Jeso Oa go tlatsa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpolelelang polelo, Mpolelelang polelo,",
+        "Mpolelelang polelo, Ka Jeso loratong."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "292",
+  "number": 292,
+  "title": "Mavwoko Ghachite Mlimo",
+  "title_english": "Two Little Hands",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mawoko ghachite mlimo wake lulimi limuchindike,",
+        "Makutu ghapulike mazgu mazgu ghamwimbire Sumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikwiza a Fumu tikwiza tichaLi wana,",
+        "Tikwiza a Fumu kup ika vinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Malundi ghithu ghende mu nthowa yakukafika kuchanya,",
+        "Maso nagho ghawazge Baibo likwandula vya chitemwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikwiza a Fumu tikwiza tichaLi wana,",
+        "Tikwiza a Fumu kup ika vinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mtima ndiupereke kwa Yesu wathaske umoyo wane,",
+        "Kuti ndim tewetere mlimo ndiwe nadi wake yose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikwiza a Fumu tikwiza tichaLi wana,",
+        "Tikwiza a Fumu kup ika vinu."
+      ]
+    }
+  ]
+}

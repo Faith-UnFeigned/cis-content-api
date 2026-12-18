@@ -1,0 +1,66 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Molapo Wa Beula",
+  "title_english": "Vale Of Beulah",
+  "hymnal_references": "CS 610",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke feta molapong woo ba rego o bodutu",
+        "Mme ke humana tšela yeo e tletšego matšoba",
+        "Go nna ke molapo wa Beula, o mo botse",
+        "Gobane ke sepa le Mphološi molekane"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Molapo wa Beula",
+        "O a hlokega go nna",
+        "Gobane ke bona fase",
+        "Le lebotse la tshepišo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga go na moriti o ka fifatšago tsela",
+        "Gobane phadimo ya kgalalelo e ka mehla",
+        "Mme melodi e opelwago ke ba legodimong",
+        "E kwagala melapong yeo, E mphodiša matswalo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Molapo wa Beula",
+        "O a hlokega go nna",
+        "Gobane ke bona fase",
+        "Le lebotse la tshepišo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eke ke lethabong go ya motseng wa lesedi",
+        "Lethabo la ka le'a gola, Le phadimo",
+        "Mme ke atamela difero tša borena godimo",
+        "Gona tseleng e rotogago 'pušong ya lerato"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Molapo wa Beula",
+        "O a hlokega go nna",
+        "Gobane ke bona fase",
+        "Le lebotse la tshepišo"
+      ]
+    }
+  ]
+}

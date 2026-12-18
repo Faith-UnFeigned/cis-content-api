@@ -1,0 +1,94 @@
+{
+  "index": "238",
+  "number": 238,
+  "title": "Ni Ba 'Ni Aba?",
+  "title_english": "Who Who Are These?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushe nibani 'ba bayabuka Bapusuka ukufuma kumfwa",
+        "Yesu abapususha basambwa mumulopa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bengile fipata mu Jerusalemu",
+        "Basambwa mumulopa wakwe",
+        "Bengile fipata mu Jerusalemu",
+        "Basambwa mu mulopa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aba mano mubwaice bwabo Basalile nshila shakwa Yesu",
+        "Basangile cikulu, Basambwa mu mulopa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bengile fipata mu Jerusalemu",
+        "Basambwa mumulopa wakwe",
+        "Bengile fipata mu Jerusalemu",
+        "Basambwa mu mulopa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aba ebo bali mu macusho Bali na Yesu baleseketa",
+        "Ne mitima yabuta, basambwa mumulopa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bengile fipata mu Jerusalemu",
+        "Basambwa mumulopa wakwe",
+        "Bengile fipata mu Jerusalemu",
+        "Basambwa mu mulopa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Aba ebo bali mumatunko Bayanshishe maka ya mulilo",
+        "Nomba Yesu abeta, basambwa mumulopa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bengile fipata mu Jerusalemu",
+        "Basambwa mumulopa wakwe",
+        "Bengile fipata mu Jerusalemu",
+        "Basambwa mu mulopa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nabapusuka bali pa cabu Bubi misongo ne mfwa takuli",
+        "Balesekela lyonse basambwa mumulopa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bengile fipata mu Jerusalemu",
+        "Basambwa mumulopa wakwe",
+        "Bengile fipata mu Jerusalemu",
+        "Basambwa mu mulopa."
+      ]
+    }
+  ],
+  "revision": 1
+}

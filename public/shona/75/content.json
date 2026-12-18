@@ -1,0 +1,65 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Vapinzenyi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inzwa inzwi reMufudzi",
+        "Kunze kugwenga redima",
+        "Arikudaidza hwai",
+        "Dzakarasika’ko kure"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pinzanyi, Pinzanyi,",
+        "Dzese dzarasika pinzanyi",
+        "Pinzanyi, Pinzanyi,",
+        "Unza dzese kuna Jesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndiani anobatsira",
+        "M’fudzi mukuru wemutsa?",
+        "Kuti aone dzaraswa",
+        "Nekudzipinza mudanga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pinzanyi, Pinzanyi,",
+        "Dzese dzarasika pinzanyi",
+        "Pinzanyi, Pinzanyi,",
+        "Unza dzese kuna Jesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inzwanyi dziri kuchema",
+        "Kugomo guru kugwenga",
+        "Tenzi anoti kunesu",
+        "Endanyi kutsvaka dzangu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pinzanyi, Pinzanyi,",
+        "Dzese dzarasika pinzanyi",
+        "Pinzanyi, Pinzanyi,",
+        "Unza dzese kuna Jesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

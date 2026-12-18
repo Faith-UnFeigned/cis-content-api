@@ -1,0 +1,50 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Louez le Seigneur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Louez le Seigneur",
+        "Du haut des cieux.",
+        "Chantez sa grandeur.",
+        "Vous, anges de Dieu ;",
+        "Brillantes étoiles,",
+        "Soleil, firmament,",
+        "Louez, dans sa gloire,",
+        "Le Dieu tout-puissant."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Louez le Seigneur,",
+        "Terrestres voix.",
+        "De tout votre cœur.",
+        "Chantez ses exploits ;",
+        "Sa droite éternelle",
+        "Soutient l'univers,",
+        "D'une âme fidèle",
+        "Louez le Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Louez le Seigneur",
+        "Pour tous ses biens.",
+        "Rendez-lui honneur",
+        "Aux siècles sans fin ;",
+        "Sa grâce est immense,",
+        "Multiples ses dons ;",
+        "Louez sa clémence,",
+        "Sa paix, son pardon."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "191",
+  "number": 191,
+  "title": "Jeso Ke Wa Me Ka Tlhomamo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso Ke Wa Me Ka Tlhomamo!",
+        "Ke lekela tsa kwa kgalalelong!",
+        "Morua poloko ya Modimo,",
+        "Ke tsetswe ka Moya le madi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E puo ya me le kopelo,",
+        "Ke baka Mmoloki ka metlha;",
+        "E puo ya me le kopelo,",
+        "Ke baka Mmoloki ka metlha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Boineelo Jwa Botlalo",
+        "Ponatshegelo tsa boitumelo,",
+        "Ba’ngele ba tswa legodimong",
+        "Ba tla le tshwaro le lorato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E puo ya me le kopelo,",
+        "Ke baka Mmoloki ka metlha;",
+        "E puo ya me le kopelo,",
+        "Ke baka Mmoloki ka metlha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Boineelo Boikhutsong",
+        "Nna ke sego ke na le Mmoloki;",
+        "Ke lebeletse legodimong,",
+        "O ntlatsa molemo wa Gagwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E puo ya me le kopelo,",
+        "Ke baka Mmoloki ka metlha;",
+        "E puo ya me le kopelo,",
+        "Ke baka Mmoloki ka metlha."
+      ]
+    }
+  ],
+  "revision": 1
+}

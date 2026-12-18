@@ -1,0 +1,76 @@
+{
+  "index": "208",
+  "number": 208,
+  "title": "Fambai Zvinyoronyoro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyararai, nyararai, Kunozewezwa",
+        "Nyararai, nyararai, Tererai inzwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fambanyi zvinyoro, Tenzi arimo;",
+        "(Fambai zvinyoro-nyoro)",
+        "Fambanyi zvinyoro, Ngatiswedere",
+        "(Fambai zvinyoro-nyoro)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyararai, nyararai, nzvimbo itswene",
+        "Iyi Altar younza, Soko zwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fambanyi zvinyoro, Tenzi arimo;",
+        "(Fambai zvinyoro-nyoro)",
+        "Fambanyi zvinyoro, Ngatiswedere",
+        "(Fambai zvinyoro-nyoro)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyararai, nyararai, muchinamata",
+        "Tonzwa nezve Eden, neino nguva"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fambanyi zvinyoro, Tenzi arimo;",
+        "(Fambai zvinyoro-nyoro)",
+        "Fambanyi zvinyoro, Ngatiswedere",
+        "(Fambai zvinyoro-nyoro)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nyararai, nyararai, Tarisa tsitsi",
+        "Nyararai, nyararai, Rindira Tenzi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fambanyi zvinyoro, Tenzi arimo;",
+        "(Fambai zvinyoro-nyoro)",
+        "Fambanyi zvinyoro, Ngatiswedere",
+        "(Fambai zvinyoro-nyoro)"
+      ]
+    }
+  ],
+  "revision": 1
+}

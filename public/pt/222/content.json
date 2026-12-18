@@ -1,0 +1,65 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Oh! Que Belo Hino Deus me Deu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eu canto um hino inspirado",
+        "Por Jesus, meu Redentor;",
+        "Jamais aqui soou com tal fervor",
+        "Este canto de amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh! que belo hino Deus me deu!",
+        "Me pôs no coração dulcíssima canção!",
+        "Oh! que belo hino Deus me deu!",
+        "Um hino do divino amor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eu amo a Cristo que foi morto",
+        "Sobre a cruz pra me salvar;",
+        "Jesus um hino em meus lábios pôs,",
+        "Para a Deus melhor louvar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh! que belo hino Deus me deu!",
+        "Me pôs no coração dulcíssima canção!",
+        "Oh! que belo hino Deus me deu!",
+        "Um hino do divino amor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Quando estiver eu lá na glória,",
+        "Vendo os anjos a cantar,",
+        "Um belo hino vou cantar também,",
+        "Lá no meu eterno lar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oh! que belo hino Deus me deu!",
+        "Me pôs no coração dulcíssima canção!",
+        "Oh! que belo hino Deus me deu!",
+        "Um hino do divino amor!"
+      ]
+    }
+  ],
+  "revision": 1
+}

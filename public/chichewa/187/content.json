@@ -1,0 +1,49 @@
+{
+  "index": "187",
+  "number": 187,
+  "title": "Tili Kuyimba Nyimbo Yomweyi",
+  "title_english": "Our Parting Hymn",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tili kuyimba nyimbo yomweyi,",
+        "Yakuyamika Mbuye wathuyo,",
+        "Mtendere wake tiufunadi,",
+        "Titapemphera tinka kwathuko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Titanka kwathu, mkhale nafeko,",
+        "Tikufunani, Yesu, Mbuyathu,",
+        "Mutisungire nthawi zonsezo,",
+        "Mutiyeretse m’mtima mwathu mbu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usiku uno mutisungedi,",
+        "Khalani mfupi mnyumba mwathumo.",
+        "Mamawanso mudzatidzutse nji!",
+        "Kuti tigwire ntchito zathuzo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mtitsogolere nthawi zonsezo,",
+        "Kuyenda tokha sitikhozai.",
+        "Ngati mukhala, Mbuye, mfupimo,",
+        "Sitidzaopa kanthu kena bi."
+      ]
+    }
+  ],
+  "revision": 1
+}

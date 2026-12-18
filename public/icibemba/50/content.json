@@ -1,0 +1,53 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Calo Tusumina",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Calo tusumina ciliko, No busumino tucimona",
+        "Pantu Tata alepembela, Tukekala mu calo cilya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukaya kumana Kucalo Yesu ateyanya (teyanya);",
+        "Tukaya kumana Na Yesu na bonse basuma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa cabu cawama tukemba, Nyimbo sho shawama shapalwa;",
+        "E, no bulanda takwakabe, No kulila kwine kukapwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukaya kumana Kucalo Yesu ateyanya (teyanya);",
+        "Tukaya kumana Na Yesu na bonse basuma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A nakuli Shifwe mu mulu, Tukamulumbanya ne mbila;",
+        "Mulandu wa bupe, Kutemwa, Na mapalo ya nshiku shonse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tukaya kumana Kucalo Yesu ateyanya (teyanya);",
+        "Tukaya kumana Na Yesu na bonse basuma."
+      ]
+    }
+  ],
+  "revision": 1
+}

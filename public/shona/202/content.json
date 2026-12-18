@@ -1,0 +1,44 @@
+{
+  "index": "202",
+  "number": 202,
+  "title": "Jesu, Mponesi Nditungamire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi nditungamire,",
+        "Mukati mezviyedzo",
+        "Mananda andi bata,",
+        "Ndimwi dombo ndiwige",
+        "Ndimi mutungamiri,",
+        "Tenzi nditungamire"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Semwana onyaradzwa,",
+        "Munga nyaradze, nyanza;",
+        "Mananda anomudzwa,",
+        "Kana mati nyarara!;",
+        "Imwi Tenzi wenyanza,",
+        "Tenzi nditungamire"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Apo ndasvika nyanza,",
+        "Mananda ondityisa",
+        "Handichinazororo,",
+        "Ndotsamira kunemi",
+        "Ngandinzwe imimoti,",
+        "Ndinokutungamira"
+      ]
+    }
+  ],
+  "revision": 1
+}

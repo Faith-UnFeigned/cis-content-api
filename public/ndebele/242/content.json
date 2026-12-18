@@ -1,0 +1,40 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Si Busisiwe Isibopho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Intamb’ ebophela, Inhliziyo zethu;",
+        "Kulo uthando lwezulu, Sibusiso sethu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Phambili kwes’hlalo, Sizo zincengela;",
+        "Ukwesaba nokulila, Kwethu ku yophela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inhlupheko zethu, Nayo imithwalo;",
+        "Noku khalelana kwethu, Konke ku ndawonye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nxase sehlukana, Kubanga usizi;",
+        "Kodwa siyethemba sizo, Hlangana phambili."
+      ]
+    }
+  ],
+  "revision": 1
+}

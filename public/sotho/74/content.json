@@ -1,0 +1,65 @@
+{
+  "index": "074",
+  "number": 74,
+  "title": "Re Roetse Mangata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re jala kamehla peo ea ho loka,",
+        "Hoseng, mots’ehare le mantsiboea;",
+        "Re se re emetse nako ea kotulo,",
+        "Re tla thaba re a roetse mangata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Roetse mangata, roetse mangata;",
+        "Re tla thaba ha re roetse mangata,",
+        "Roetse mangata, roetse mangata;",
+        "Re tla thaba ha re roetse mangata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re jala lefats’eng le ha’ra meriti,",
+        "Ha re ts’abe le phoka ea mariha;",
+        "Re se re tla qeta pele mosebetsi,",
+        "Re tla thaba re a roetse mangata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Roetse mangata, roetse mangata;",
+        "Re tla thaba ha re roetse mangata,",
+        "Roetse mangata, roetse mangata;",
+        "Re tla thaba ha re roetse mangata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re jalla Morena le ka mahlomola,",
+        "Ka meokho ka linako tse ngata,",
+        "Ha lillo li fela re se re tla ’mona,",
+        "Re tla thaba re a roetse mangata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Roetse mangata, roetse mangata;",
+        "Re tla thaba ha re roetse mangata,",
+        "Roetse mangata, roetse mangata;",
+        "Re tla thaba ha re roetse mangata."
+      ]
+    }
+  ],
+  "revision": 1
+}

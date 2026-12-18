@@ -1,0 +1,49 @@
+{
+  "index": "165",
+  "number": 165,
+  "title": "Natemwa",
+  "title_english": "I Love Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Natemwa, natemwa. na-temwe Mfumu;",
+        "Natemwo m'pusushi, na-temwa Lesa,",
+        "Nalikutemwisha, we walishiba;",
+        "Nga nali-kutemwa, mu-lifyo ncita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndeanga, ndeanga, ndeanga nganshi;",
+        "Ukucankwa kwandi, ukushakapwe;",
+        "Ndefuluka kulya, kwabo bulayo;",
+        "Ukuka-ba Yesu 'lyo na bangeli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mupusu-shi wandi, Nshuka ngepoli,",
+        "Niwe mweo wandi, kwanga butusho;",
+        "Ukute-mwa kobe, Elwimbo lwandi;",
+        "Nda sansamushiwa, no luse lobe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nani wa-ba ngo mupu-sushi wandi?",
+        "Alinte-mwa ine, ‘langafwa lyonse;",
+        "Nakula mutasha, Nokumwimbila;",
+        "Nokutemwa lyonse, mu-tima wandi."
+      ]
+    }
+  ],
+  "revision": 1
+}

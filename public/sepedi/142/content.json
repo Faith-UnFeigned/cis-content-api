@@ -1,0 +1,39 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Go Monate Bjang",
+  "title_english": "How Sweet",
+  "hymnal_references": "CH 458 AH 382",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Le monate bjang tšatši le",
+        "Leo le halalelago",
+        "Ge re lahla tša lefase",
+        "Re lebelela Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A mantšu a Khutšo",
+        "Ao a tšwago go Yena",
+        "A tsošago ya iponago molato",
+        "Go ya legodimong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mme ge go tloša dibe",
+        "Go re paella",
+        "Yena yo a bonago tša pelong",
+        "O romela mogau"
+      ]
+    }
+  ]
+}

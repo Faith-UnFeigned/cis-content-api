@@ -1,0 +1,53 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "Moya Wa Ka U Bubeka Lilato La Lihalimu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moya wa ka u bubeka lilato la lihalimu;",
+        "Ki mani ya ka tumisa lona lilato le la Jesu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato le li makaza, lilato le la Jesu.",
+        "Lilato le li makaza, lilato le la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Li na ni kozo busihu, li kanya ni mwa lififi,",
+        "Ki mulyani o folisa, lona lilato le la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato le li makaza, lilato le la Jesu.",
+        "Lilato le li makaza, lilato le la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sepo ya swalelo ku 'na mwa bupilo ni mwa lifu;",
+        "Tuso kun a haiba ni wa, haisi lilato le la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato le li makaza, lilato le la Jesu.",
+        "Lilato le li makaza, lilato le la Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

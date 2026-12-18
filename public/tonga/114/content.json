@@ -1,0 +1,69 @@
+{
+  "index": "114",
+  "number": 114,
+  "title": "Mulyango Wajulwa",
+  "title_english": "The Gate Open For Me",
+  "hymnal_references": "CS 91 AH 177 CH 561",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngulya mulyango wa julwa, Mukati mula mweka;",
+        "Cingano ca Mufutuli, Luyando lwa li bonya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Luse lupati sena, Nda u julilwa mulyango,",
+        "Ime&#201;..Ime&#201;.Wa julilwa ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wa julilwa bantu bonse, Bayanda kufutuka;",
+        "Bavubide aba cete, Amikowa mikowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Luse lupati sena, Nda u julilwa mulyango,",
+        "Ime&#201;..Ime&#201;.Wa julilwa ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kamuciya muta yowi, Kwa cili ku julilwe;",
+        "Mu citambule cingano, Mula pegwa misyini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Luse lupati sena, Nda u julilwa mulyango,",
+        "Ime&#201;..Ime&#201;.Wa julilwa ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kwital&#213;a mulonga tula, Ku bik&#213; ansi cingano;",
+        "Tula ku tola misyini, Tula ku mu yandisya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Luse lupati sena, Nda u julilwa mulyango,",
+        "Ime&#201;..Ime&#201;.Wa julilwa ime."
+      ]
+    }
+  ]
+}

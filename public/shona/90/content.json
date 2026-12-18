@@ -1,0 +1,48 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Basa Reviki",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Basa revhiki rapera,",
+        "Sabata rimwe ravamba,",
+        "Moyo wangu uzorore,",
+        "Musi wakakomborerwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kudza Mwari wakatipa,",
+        "Ruzororo rwakanaka,",
+        "Wakomborera Sabata,",
+        "Kupinda misi yebasa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngoma dzedu dzinokwira,",
+        "Serusensi rwekutenda,",
+        "Kuna Jesu tigashire,",
+        "Kuzorora kwatapira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Runyararo rwemumoyo,",
+        "Riri chitsidzo chaMwari,",
+        "Arikutigadzirira,",
+        "Ruzororo rwekudenga"
+      ]
+    }
+  ],
+  "revision": 1
+}

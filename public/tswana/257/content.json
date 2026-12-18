@@ -1,0 +1,32 @@
+{
+  "index": "257",
+  "number": 257,
+  "title": "O Tla Ema A Tlhomane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Tla Ema A Tlhomane Le Jaaka Dithaba;",
+        "A ikhutse jaaka lefika Yo ikanyang Jehofa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "No Go Se Tse Ka Femelang Salem Sentle Jalo,",
+        "Jaaka mabog’a sa khutleng A ’mo baitsheping."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dira Molemo Morena Ba Go Ngaparelang,",
+        "Ba nna boammaaaruring jwa ’Go, Ga ba tloge molaong."
+      ]
+    }
+  ],
+  "revision": 1
+}

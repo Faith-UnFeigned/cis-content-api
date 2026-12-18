@@ -1,0 +1,84 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Yesu Akudza",
+  "title_english": "Watch Ye Saints",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yang’anirani Akristu, Zammwamba zigwedezeka",
+        "Yatsani nyali zanuzo, Kukomana naye Mbuye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onani Yesu adza; Akudza mulemerero,",
+        "Adzakhala mfumu yathu, Onani! Ali kudza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ona lonjezano lace, Wakhululukira tchimo,",
+        "Mwazi nutsuka minjiro, Nena nthano ya chombolo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onani Yesu adza; Akudza mulemerero,",
+        "Adzakhala mfumu yathu, Onani! Ali kudza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mafumu anjenjemera, Imva! ali kudza ndithu",
+        "Nena za cisomo chake, M’mene lipenga lilira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onani Yesu adza; Akudza mulemerero,",
+        "Adzakhala mfumu yathu, Onani! Ali kudza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mitundu yonse idzatha, Khristu wafulumiratu;",
+        "Dziko lili kutha ndithu; Mbuye wathu ali kudza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onani Yesu adza; Akudza mulemerero,",
+        "Adzakhala mfumu yathu, Onani! Ali kudza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yesu aitana nonse, Akupembedzera inu;",
+        "Kangaza nthawi ikutha, Ungadzatsaletu kunja."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Onani Yesu adza; Akudza mulemerero,",
+        "Adzakhala mfumu yathu, Onani! Ali kudza."
+      ]
+    }
+  ],
+  "revision": 1
+}

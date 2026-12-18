@@ -1,0 +1,68 @@
+{
+  "index": "252",
+  "number": 252,
+  "title": "Mweya Yatambudzwa Uyai",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uya mweya yatambudzwa, Tenzi anemutsa,",
+        "Muchazopiwa zororo, Mukamusimbira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musimbire, musimbire, M’simbire zvino",
+        "Ane rudo ane rudo, Unoponeswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu aparadza ropa, Kuti komborera",
+        "Chipinda zvino muropa, Kuti ucheneswe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musimbire, musimbire, M’simbire zvino",
+        "Ane rudo ane rudo, Unoponeswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hunde Jesu ndiyo nzira, Idi nezororo,",
+        "Daira zvino kwaari, Unokomborerwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musimbire, musimbire, M’simbire zvino",
+        "Ane rudo ane rudo, Unoponeswa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Uya muchita choyera, Ugashire mutsa",
+        "Ugare munyika iyo, Izere rufaro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musimbire, musimbire, M’simbire zvino",
+        "Ane rudo ane rudo, Unoponeswa"
+      ]
+    }
+  ],
+  "revision": 1
+}

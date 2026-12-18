@@ -1,0 +1,65 @@
+{
+  "index": "303",
+  "number": 303,
+  "title": "Nanyanchete",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyas'aror'amaber'as'enyoni",
+        "gekogwa nse;",
+        "Onye bwanchete chinyoni,",
+        "Nainche nanyanchete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nanyanchete, nanyanchete,",
+        "Nainche nanyanchete;",
+        "Bun'anchet'ebike,",
+        "Nainche nanyanchete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ebisicha bir'ense,",
+        "Nyasae abitonga;",
+        "Onye bwanchet'ebisicha,",
+        "nainche nanyanchete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nanyanchete, nanyanchete,",
+        "Nainche nanyanchete;",
+        "Bun'anchet'ebike,",
+        "Nainche nanyanchete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyasa'agatonga bionsi,",
+        "chinyoni n'ebisicha;",
+        "Takweba abana baye,",
+        "Nainche nanyanchete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nanyanchete, nanyanchete,",
+        "Nainche nanyanchete;",
+        "Bun'anchet'ebike,",
+        "Nainche nanyanchete."
+      ]
+    }
+  ],
+  "revision": 2
+}

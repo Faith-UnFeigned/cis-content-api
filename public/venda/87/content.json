@@ -1,0 +1,53 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Khotsi Ri da Ha Iwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khotsi ri da kha Iwe a hu na munwe, U mutsireledzi, fulufhelo,",
+        "Shangoni ndi swiswi arali u siho, Ri fhumudze rothe khotsi-ashu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotsi ri da kha ’we si ri sie;",
+        "A ri tshe na Maanda Yesu ri pfe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ri tshi dzhena rothe maswinani ashu, I vha Mukhuthadzi ri lwendoni,",
+        "rine ri a ofha khitsi ri khwathise, Nga tshanda tsha Maanda ri phuluse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotsi ri da kha ’we si ri sie;",
+        "A ri tshe na Maanda Yesu ri pfe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri fhe-vho tshilidzi na luswayo lwau, Bvisa milenzhe yash zwivhini,",
+        "Ida u ri bvise kha one mathupho, U swika ri tshi swika tadulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khotsi ri da kha ’we si ri sie;",
+        "A ri tshe na Maanda Yesu ri pfe"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,76 @@
+{
+  "index": "126",
+  "number": 126,
+  "title": "Ndzi Na Risimu Ronghasi",
+  "title_english": "I Have A Song I Love O Sing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Na Risimu Ronghasi, Ra Nkutsulo Wanga;",
+        "I Ra Muponisi Yesu, La Ndzi Kutsuleke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ra Ku Kutsuriwa (Soprano)",
+        "Ra Ku Kutsuriwa, Ra Ku Kutsuriwa Mpfhuka Ndzi Kutsuriwa; Ndzi Ta Dzunisa Yena.",
+        "Ra Ku Kutsuriwa (Soprano)",
+        "Ra Ku Kutsuriwa, Ra Ku Kutsuriwa, Ndzi Ta Dzunisa Muponisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu U Ndzi Wisa Mbilu, Mukutsuri Wanga;",
+        "Ndzi Endla Ku Rhandza Kakwe, Mukutsuri Wanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ra Ku Kutsuriwa (Soprano)",
+        "Ra Ku Kutsuriwa, Ra Ku Kutsuriwa Mpfhuka Ndzi Kutsuriwa; Ndzi Ta Dzunisa Yena.",
+        "Ra Ku Kutsuriwa (Soprano)",
+        "Ra Ku Kutsuriwa, Ra Ku Kutsuriwa, Ndzi Ta Dzunisa Muponisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu Muyimeri Wanga, Mukutsuri Wanga",
+        "Nkanankano Na Ku Chava; U Swi Herisile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ra Ku Kutsuriwa (Soprano)",
+        "Ra Ku Kutsuriwa, Ra Ku Kutsuriwa Mpfhuka Ndzi Kutsuriwa; Ndzi Ta Dzunisa Yena.",
+        "Ra Ku Kutsuriwa (Soprano)",
+        "Ra Ku Kutsuriwa, Ra Ku Kutsuriwa, Ndzi Ta Dzunisa Muponisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndzi Lunghiseriwe Kaya, HI Ye Mukutsuri;",
+        "Kaya Leri Nga Heriki, Na Ye Mukutsuri."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ra Ku Kutsuriwa (Soprano)",
+        "Ra Ku Kutsuriwa, Ra Ku Kutsuriwa Mpfhuka Ndzi Kutsuriwa; Ndzi Ta Dzunisa Yena.",
+        "Ra Ku Kutsuriwa (Soprano)",
+        "Ra Ku Kutsuriwa, Ra Ku Kutsuriwa, Ndzi Ta Dzunisa Muponisi."
+      ]
+    }
+  ]
+}

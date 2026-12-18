@@ -1,0 +1,66 @@
+{
+  "index": "057",
+  "number": 57,
+  "title": "Eo A Kwag",
+  "title_english": "Whosoever Heareth",
+  "hymnal_references": "AH 179 CH 571",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mang le mang, Yo a kwago a goelele",
+        "Mantšu a tšegofatšo, 'Faseng lohle",
+        "A boleleng gohle mo go leng batho",
+        "Le ge e le mang a tle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ge e le mang, Le ge e le mang",
+        "A botšeng bohle baleng mo lefaseng",
+        "Tate wa ba bitša 'O re batle gae'",
+        "'Le ge e le mang a tle'"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le ge e le mang ya tlang se diege",
+        "Monyako o sa butšwe o ka tsena",
+        "Jeso ke nnete, Tsela e phedišang",
+        "'Le ge e le mang a tle'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ge e le mang, Le ge e le mang",
+        "A botšeng bohle baleng mo lefaseng",
+        "Tate wa ba bitša 'O re batle gae'",
+        "'Le ge e le mang a tle'"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Lege e le mang, Tshepišo e ntshe",
+        "'Le ge e le mang' A duleleruri",
+        "'Le ge e le mang, 'Phelo bosafeleng",
+        "'Le ge e le mang a tle'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ge e le mang, Le ge e le mang",
+        "A botšeng bohle baleng mo lefaseng",
+        "Tate wa ba bitša 'O re batle gae'",
+        "'Le ge e le mang a tle'"
+      ]
+    }
+  ]
+}

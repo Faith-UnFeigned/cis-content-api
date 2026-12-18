@@ -1,0 +1,54 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Kuli Munzi Wa Luumuno",
+  "title_english": "There Is A Place Of Quiet Rest",
+  "hymnal_references": "AH 252 CH 681 SDAH 495",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuli munzi wa lumuno, Ku cuno ca Leza,",
+        "U ko cibi tacijanwi kucuno ca Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Jesu Mufutuli, O zwa kuli Leza,",
+        "Tutambule tobabi, Kucuno ca Leza"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cilawo ca kulyokezya ku cuno ca Leza,",
+        "Nkotuya kuswana a Mwami, Ku cuno ca Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Jesu Mufutuli, O zwa kuli Leza,",
+        "Tutambule tobabi, Kucuno ca Leza"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku munzi wa lwanguluko, ku cuno ca Leza,",
+        "Oko kuli kukomana, ku cuno ca Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Jesu Mufutuli, O zwa kuli Leza,",
+        "Tutambule tobabi, Kucuno ca Leza"
+      ]
+    }
+  ]
+}

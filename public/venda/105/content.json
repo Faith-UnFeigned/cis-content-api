@@ -1,0 +1,60 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Vha Kule Na Tsini",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vha kule na tsini no vhofhololwa",
+        "Vho-inwi ni pfaho no vhofhololwa;",
+        "Kha wone mulilo na khathuloni yaYesu",
+        "Mutshidzi ine ya do da."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ri vhofholola na u ri tshidza",
+        "Musi ri tshi tenda khonani yanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zwi nga itea naa? Ni vhofhololwe",
+        "Maanda a hone naa? Ndi vhofhololwe",
+        "Mbudze fhungo ngoho nga Yesu Kristo;",
+        "Ene kha ntshidze-vho Yesu Kristo;",
+        "Ene kha ntshidze-vho kha Sathani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ri vhofholola na u ri tshidza",
+        "Musi ri tshi tenda khonani yanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inwi ni ofhaho no vhofhololwa",
+        "Ni tenda Yesu naa? A re Mutshidzi.",
+        "Si ofhe Sathane, Iya kha Yesu",
+        "Litshani u ofha, ima u khwathe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ri vhofholola na u ri tshidza",
+        "Musi ri tshi tenda khonani yanga."
+      ]
+    }
+  ],
+  "revision": 1
+}

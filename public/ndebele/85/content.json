@@ -1,0 +1,38 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Ngi Babaz’ Amandl’ eNkosi!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi babaz’ amandl’ eNkosi A dal’ izintaba;",
+        "Nal’ ulwandle alweneka, Nesibhakabhaka;",
+        "Ngi babaza leyongqondo, Nelanga yalenza,",
+        "Nenyang’ ebus’ ebusuku, Yebo, nenkanyezi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi babaz’ umusa waYo, O si pha ukudla;",
+        "Ya dala ngelizwi laYo, Wonke amabandla;",
+        "Si bon’ izimangaliso, Nhlangothini zonke,",
+        "Njalo ku yamangalisa, OkweNkosi konke!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi babaza zon’ imbali, Utshani, nenkungu;",
+        "Ku yafakaza ngoMenzi, Noba ku thule du!",
+        "NgaYe ku yaphila naphi, Ku yondliwa kona.",
+        "Si ngabalekela ngaphi?, Nalapho u khona!"
+      ]
+    }
+  ],
+  "revision": 1
+}

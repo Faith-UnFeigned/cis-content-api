@@ -1,0 +1,59 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Khanya Pelong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ho teng letsatsi lithabeng, le teng le mo leoatleng;",
+        "Mahlaseli a gauda a bonoa    le botaleng;",
+        "’Me leseli le leholo le tlatsa pelo ea ka,",
+        "O lutse teng ’Moloki leseli le ho Uena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A! Ke leseli le letle ke letsatsi ka pelong;",
+        "Jesu O tlosa masoabi ke letsatsi ka pelong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Roleng ke siea masoabi a matsatsi a fetileng;",
+        "U nkapesa ka thabo ’me u ntlatsa le ka pako,",
+        "Lehaeng la khalalelo lee u nkhapetseng lona,",
+        "Ke nyoloha ka pelo moea oa ka o latetse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A! Ke leseli le letle ke letsatsi ka pelong;",
+        "Jesu O tlosa masoabi ke letsatsi ka pelong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uena ’Moloki ’nthekile hohle ha ka ha Hao;",
+        "Bone la rato la Hao le tuke ho U boka,",
+        "Lehaeng la khalelo U nkhapetseng ho lona,",
+        "Pelo, kelello lia hloa, moea ka oa latela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A! Ke leseli le letle ke letsatsi ka pelong;",
+        "Jesu O tlosa masoabi ke letsatsi ka pelong."
+      ]
+    }
+  ],
+  "revision": 1
+}

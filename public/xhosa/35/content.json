@@ -1,0 +1,53 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Yayama Ezingalweni Zaphakade",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hai ubudlelane buka-Yesu, O sayamis’ ezingalweni;",
+        "Intsikelelo zona zinkulu Xa ndayame kuy’ engalweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshe . . . la, Tshe . . . la, Usinde ekusabeni;",
+        "Tshe . . . la, Tshe . . . la, Yayama kuy’ ezingalweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O, kumnandi ukuba ngumhambi, Ndayam’ engalweni yaKhe;",
+        "Indlela iya khanya kumhambi Xa ase zingalweni zaKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshe . . . la, Tshe . . . la, Usinde ekusabeni;",
+        "Tshe . . . la, Tshe . . . la, Yayama kuy’ ezingalweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndingoyika-na? Ndingoyika-ni? Sendinokuthuthuzeleka;",
+        "Naxa ndibanjiswe ekulingweni, Ndayama engalweni yaKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tshe . . . la, Tshe . . . la, Usinde ekusabeni;",
+        "Tshe . . . la, Tshe . . . la, Yayama kuy’ ezingalweni."
+      ]
+    }
+  ],
+  "revision": 1
+}

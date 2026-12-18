@@ -1,0 +1,65 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "Tsvakanyi Vakarasika",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsvakanyi vese vakarasika",
+        "Nekuvaunza kwaMponesi",
+        "Soko raJesu kutaurira",
+        "Uya kuneni, Iye ati"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Endai kure... pamakomo’yo",
+        "Unzai vafambi... kumusha",
+        "Pinzai m’danga... raMuponesi",
+        "Jesu Nyenye... yabayiwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsvakanyi vese vakarasika",
+        "Kuvaratidza kuna Jesu",
+        "Kutungamira muiyo nzira",
+        "Yeruponeso neupenyu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Endai kure... pamakomo’yo",
+        "Unzai vafambi... kumusha",
+        "Pinzai m’danga... raMuponesi",
+        "Jesu Nyenye... yabayiwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndizvo ndinoda, ngekuti Jesu",
+        "Vandidayidza kum’teera",
+        "Kuvabatsira vakarasika",
+        "Nekuna Jesu kuvaunza"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Endai kure... pamakomo’yo",
+        "Unzai vafambi... kumusha",
+        "Pinzai m’danga... raMuponesi",
+        "Jesu Nyenye... yabayiwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

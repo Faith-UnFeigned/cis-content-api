@@ -1,0 +1,48 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Motori' Atotebia Torende",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Motori' atotebia torende,",
+        "tosabe rioka",
+        "Aru' Omoika bwe chinguru",
+        "'Se baria banchire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Totebia torende tosabe,",
+        "Tob' abarwani",
+        "Tokonye toigw' eriogi riao,",
+        "Koigwer 'obogima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Totebia torende tosabe,",
+        "Naki bwango ng'ache",
+        "Gototimokia atoire,",
+        "Enka ya botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Totebia torende, tosabe,",
+        "'Mogambi ochire",
+        "Na toigwere n'omogoko,",
+        "Torende goik' ache."
+      ]
+    }
+  ],
+  "revision": 2
+}

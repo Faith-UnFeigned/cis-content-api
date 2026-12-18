@@ -1,0 +1,88 @@
+{
+  "index": "305",
+  "number": 305,
+  "title": "Give Me Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "In the morning when I rise,",
+        "In the morning when I rise,",
+        "In the morning when I rise,",
+        "Give me Jesus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Give me Jesus,",
+        "Give me Jesus,",
+        "You may have all this world,",
+        "Give me Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dark midnight was my cry,",
+        "Dark midnight was my cry,",
+        "Dark midnight was my cry,",
+        "Give me Jesus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Give me Jesus,",
+        "Give me Jesus,",
+        "You may have all this world,",
+        "Give me Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Just about the break of day,",
+        "Just about the break of day,",
+        "Just about the break of day,",
+        "Give me Jesus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Give me Jesus,",
+        "Give me Jesus,",
+        "You may have all this world,",
+        "Give me Jesus."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Oh, when I come to die,",
+        "Oh, when I come to die,",
+        "Oh, when I come to die,",
+        "Give me Jesus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Give me Jesus,",
+        "Give me Jesus,",
+        "You may have all this world,",
+        "Give me Jesus."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,76 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Waripi Wakohwi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vacheki varipi vanocheka",
+        "Misumbu inochekwa kuminda",
+        "Nemajeko basa ngariitwe",
+        "Usamire dakara tapedza"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Varipi vacheki, Ndiyani o’ya anotibatsira",
+        "Ndiani achatibatsira, kuunganidza iyi    mwanda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Endanyi munzira mundotsvaka",
+        "Mbeu ingakure mune zvtse",
+        "Tswakai kwese musingasiyi",
+        "Unganidzai vese kumusha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Varipi vacheki, Ndiyani o’ya anotibatsira",
+        "Ndiani achatibatsira, kuunganidza iyi    mwanda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Minda yaku ibva kwese kwese",
+        "Pasi rakamirira kuchekwa",
+        "Vacheki vashoma, basa iguru",
+        "Tikanonoka tinozoshaya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Varipi vacheki, Ndiyani o’ya anotibatsira",
+        "Ndiani achatibatsira, kuunganidza iyi    mwanda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vana vevanhu unzanyi majeko",
+        "Muvunganidze mbewu  dzaTedzi",
+        "Batai basa Tenzi auye",
+        "Mozopiwa rufaro kuenga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Varipi vacheki, Ndiyani o’ya anotibatsira",
+        "Ndiani achatibatsira, kuunganidza iyi    mwanda"
+      ]
+    }
+  ],
+  "revision": 1
+}

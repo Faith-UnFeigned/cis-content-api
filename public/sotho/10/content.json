@@ -1,0 +1,68 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Na Re Tla Phutheha Nokeng?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na re tla phutheha nokeng, khatong tsa mangeloi;",
+        "Nokaneng tse halalelang tse mathang teroneng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E re tla phutheha nokeng, eona e ntle, e ntle haholo-holo",
+        "Le bona bahalaleli, nokeng e mathang teroneng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hona teng bopong la noka, moo metsi a leng matle;",
+        "Ke tla khumama kamehla, linakong tsa nyakallo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E re tla phutheha nokeng, eona e ntle, e ntle haholo-holo",
+        "Le bona bahalaleli, nokeng e mathang teroneng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha re eso fihle nokeng, re tla rola meroalo;",
+        "Re tla bona hlohonolo, le seaparo le moqhaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E re tla phutheha nokeng, eona e ntle, e ntle haholo-holo",
+        "Le bona bahalaleli, nokeng e mathang teroneng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kapele re fihla nokeng, leeto le tla fela;",
+        "Pelo li tla tlala thabo, le lipineng tsa khotso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E re tla phutheha nokeng, eona e ntle, e ntle haholo-holo",
+        "Le bona bahalaleli, nokeng e mathang teroneng."
+      ]
+    }
+  ],
+  "revision": 1
+}

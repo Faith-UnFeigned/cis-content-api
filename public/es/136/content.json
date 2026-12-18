@@ -1,0 +1,65 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "¡Oh, cuánto amo a Cristo!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Su nombre hermoso yo anhelo oír",
+        "y siempre quiero alabar.",
+        "Es dulce son en mi corazón,",
+        "me llena de gozo y paz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Primero Jesús me amó!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Me habla de su inmenso amor",
+        "y de su muerte en la cruz.",
+        "Su sangre Cristo vertió por mí,",
+        "por darme la salvación."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Primero Jesús me amó!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Su nombre me habla de gran bondad.",
+        "Él siente mi aflicción.",
+        "Comprende penas, dolor, temor,",
+        "cual nadie jamás podrá."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Primero Jesús me amó!"
+      ]
+    }
+  ],
+  "revision": 1
+}

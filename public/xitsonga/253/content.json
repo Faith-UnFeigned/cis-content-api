@@ -1,0 +1,31 @@
+{
+  "index": "253",
+  "number": 253,
+  "title": "Vona Murisi Lonene",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vona Murisi Lonene, Wa Vitana Sweswi,",
+        "Tinyimpfu Leti Tsaneke, Ku Ti Khongotela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mi Nga Ti Siveli Ku Ta, Tshikani Ku Sandza,",
+        "Minkateko Ya Nyikiwa, Vo Fanan Na Tona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Lava Vana Va Wena, Yesu Va Hlayise,",
+        "Hi Tinyiketa Ka Wena, Na Vana Va Hina."
+      ]
+    }
+  ]
+}

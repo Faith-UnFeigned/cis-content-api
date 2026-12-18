@@ -1,0 +1,68 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "Ida Muvhofhololi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi a u lilela Ida kha nne, Ida-ha Mutshidzi;",
+        "Ndi a u dzindela Ida kha nne, Ida-ha Mutshidzi;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo vha ndo xela ngei dzithavhani, nda vha kule na hayani;",
+        "Khumise ndi vhuyele hayani, Ida-ha Mutshidzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A thi na vhuawelo vhusiku, Ida-ha Mutshidzi;",
+        "Wa ndavhelesa ndi n ga di tshila, Ida-ha Mutshidzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo vha ndo xela ngei dzithavhani, nda vha kule na hayani;",
+        "Khumise ndi vhuyele hayani, Ida-ha Mutshidzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi tshimbila ndaila dzi kondaho, Ida-ha Mutshidzi;",
+        "Mato anga a lilala kha’we, Ida-ha Mutshidzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo vha ndo xela ngei dzithavhani, nda vha kule na hayani;",
+        "Khumise ndi vhuyele hayani, Ida-ha Mutshidzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U si sande u di-nyadza hanga, Ida-ha Mutshidzi;",
+        "Ndi a lila apfa thabelo yanga, Ida-ha Mutshidzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndo vha ndo xela ngei dzithavhani, nda vha kule na hayani;",
+        "Khumise ndi vhuyele hayani, Ida-ha Mutshidzi."
+      ]
+    }
+  ],
+  "revision": 1
+}

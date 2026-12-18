@@ -1,0 +1,38 @@
+{
+  "index": "295",
+  "number": 295,
+  "title": "Ni Shwezi Wena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni ku shwezi wena, na sulula mali,",
+        "Kuli u puluswe, u zuswe kwa bafu,",
+        "Ni neezi bupilo bwaka, wena u ni fa n',",
+        "Ni neezi bupilo bwaka, wena u ni fa n'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndu ya Ndate ye nde ye kanya hahulu,",
+        "Na i siya na ta lifasi la sibi,",
+        "Ne ni i siyezi wena, wena u ni fa n',",
+        "Ne ni i siyezi wena, wena u ni fa n'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni nyandezi wena ku fita tikanyo,",
+        "Maswe-maswe luli ku ku zusa mwa lifu,",
+        "Ni li lwezi kamukana, wena u ni fa n',",
+        "Ni li lwezi kamukana, wena u ni fa n'."
+      ]
+    }
+  ],
+  "revision": 1
+}

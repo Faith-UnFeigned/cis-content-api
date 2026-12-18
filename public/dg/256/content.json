@@ -1,0 +1,15 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Amen C",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,39 @@
+{
+  "index": "296",
+  "number": 296,
+  "title": "Munditsogolere Mbuye",
+  "title_english": "Lead Me, Saviour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbuye, tsogolereni, Bwino, bwino panjira;",
+        "Ndipezemo mtendere, Ndidzakhala wokondwa",
+        "Mkatsogola ndiopa kuatika (Mbuye)",
+        "Poti moyo uzunza (zunza), Tsogolereni Mbuye (Mbuye),"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thanthwe langa ndi Inu, Ndikabvutika m’moyo;",
+        "Mukakhala pafupi, sindimaopa kanthu",
+        "Mkatsogola, ndiopa kutaika (Mbuye),",
+        "Poti moyo uzunza (zunza), Tsogolereni Mbuye (Ambuye),"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mtsogole mpaka komwe, Kudzathera zobvuta",
+        "Dzikola la usana, Misozi adzacotsa",
+        "Mkatsogola, Ndiopa kutaika (Mbuye)",
+        "Poti moyo uzunza (zunza), Tsogolereni Mbuye (Ambuye)"
+      ]
+    }
+  ],
+  "revision": 1
+}

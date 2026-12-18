@@ -1,0 +1,53 @@
+{
+  "index": "262",
+  "number": 262,
+  "title": "Ngai Niendeete Tunyoni (NZK 201)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngai nĩendeete tũnyoni twĩ gũũkũ thĩ,",
+        "ũrĩa endeete tũnyoni, noguo niĩ anyendeete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩanyendeete, nĩanyendeete, nĩanyendeete o na niĩ,",
+        "Nĩ njũũĩ nĩanyendeete o na ndĩ mũnyinyi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Athakaragia mahũa na raangi ĩrĩa njega;",
+        "ũrĩa endeete mahũa, noguo anyendeete niĩ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩanyendeete, nĩanyendeete, nĩanyendeete o na niĩ,",
+        "Nĩ njũũĩ nĩanyendeete o na ndĩ mũnyinyi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngai ũrĩa wombire nyoni hamwe na mahũa,",
+        "Ndariganĩirũo nĩ ciana, nĩ ma nĩaciendeete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nĩanyendeete, nĩanyendeete, nĩanyendeete o na niĩ,",
+        "Nĩ njũũĩ nĩanyendeete o na ndĩ mũnyinyi."
+      ]
+    }
+  ],
+  "revision": 1
+}

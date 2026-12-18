@@ -1,0 +1,35 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "Dakalo Shangoni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khuwa hu tshi swika khosi, mu tanganedzeni,",
+        "Ri vule dzimbilu dzashu-vho,",
+        "Ri do mu imbela na gogo tadulu, ra mu imbela rothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ri do vhuswa nga Murena, vhothe kha vha tende,",
+        "Dzithavha na milambwana, zwi do mu khoda-vho,",
+        "Zwi do di ralo-vho zwa mu khoda nga dzinyimbo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yehova Muvhusi washu, a re na tshilidzi,",
+        "Dzitshaka nga dzi divhise ha, Madembe othe,",
+        "Lufuno luhulu. Madembe alwo lufuno."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "042",
+  "number": 42,
+  "title": "Asisoze Si Valelise!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nxa si hlangana nezihlobo, Ku khon’ ukwethaba",
+        "Ku lethel’ usizi oqobo, Nxase s’ehlukana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ezulwin’ akwehlukanwa, Akuvaleliswa",
+        "Ku lelo lizwe elihle, Kwakh’ abalungile"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si yajabula nxa si bona, Abakithi lapha",
+        "Kodwa si sakhalela lona, Izwe lokwethaba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ezulwin’ akwehlukanwa, Akuvaleliswa",
+        "Ku lelo lizwe elihle, Kwakh’ abalungile"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amazwi a thi: \"Sala kahle!\" Phind’ awakhulunywa;",
+        "Kodwa ingoma ezingcwele, Zi yahlatshelelwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ezulwin’ akwehlukanwa, Akuvaleliswa",
+        "Ku lelo lizwe elihle, Kwakh’ abalungile"
+      ]
+    }
+  ],
+  "revision": 1
+}

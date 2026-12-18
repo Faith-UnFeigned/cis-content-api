@@ -1,0 +1,65 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Fatshe Le Teng Je Lentle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fatshe Le Teng Je Lentle Thata,",
+        "Tumelong le bonwa kgakala;",
+        "Gone Rara O re letile,",
+        "Go re baakanyetsa bonno teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo bontleng.....kgantele,",
+        "Re tla rakana bontleng jole.",
+        "Mo bontleng.....kgantele,",
+        "Re tla rakana bontleng jole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re Tla Opela Bontleng Jole,",
+        "Dikopelo tsa tshegofatso;",
+        "Ga re ka ke ra hutsafala,",
+        "E seng ka ntlha ya boikhutso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo bontleng.....kgantele,",
+        "Re tla rakana bontleng jole.",
+        "Mo bontleng.....kgantele,",
+        "Re tla rakana bontleng jole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Go Rara Wa Rona Godimo",
+        "Re tla isa pina tsa pako,",
+        "Ka neo ya ’Gwe ya lorato,",
+        "Le masego a re itshepisang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo bontleng.....kgantele,",
+        "Re tla rakana bontleng jole.",
+        "Mo bontleng.....kgantele,",
+        "Re tla rakana bontleng jole."
+      ]
+    }
+  ],
+  "revision": 1
+}

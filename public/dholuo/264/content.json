@@ -1,0 +1,65 @@
+{
+  "index": "264",
+  "number": 264,
+  "title": "Nitie Piny M`oro Maber Chutho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nitie piny moro maber chutho;",
+        "Koroni pod wanene gi chien;",
+        "Nyasachwa oritowa kanyo,",
+        "Olosonwa kar dak e polo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wanamor nyaka chieng`,",
+        "Wanamor kwatundo e polo;",
+        "Wanamor nyaka chieng`,",
+        "Wanamor kwatundo e polo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wanawer e polo nyaka chieng`,",
+        "Wer mamit mar jogo molocho;",
+        "Kendo chunywa ok none kuyo,",
+        "Kata chandruok moro nyaka chieng`."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wanamor nyaka chieng`,",
+        "Wanamor kwatundo e polo;",
+        "Wanamor nyaka chieng`,",
+        "Wanamor kwatundo e polo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ruoth Nyasachwa ong`won gilala",
+        "Wagoyone erokamano,",
+        "Nikech wuode ma nochiwonwa,",
+        "To gi gwethne mosemiyowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wanamor nyaka chieng`,",
+        "Wanamor kwatundo e polo;",
+        "Wanamor nyaka chieng`,",
+        "Wanamor kwatundo e polo."
+      ]
+    }
+  ],
+  "revision": 2
+}

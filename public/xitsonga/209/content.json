@@ -1,0 +1,40 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "Famba Na Mina Xikwembu",
+  "title_english": "O For A Closer Walk",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Famba Na Xikwembu, U Tele Ku Rhula;",
+        "Ndzi Voningele Ndleleni, Ya Nyimpfana Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moya Wo Kwetsima Tana, Ndzi Venga Swidyoho;",
+        "Susa Swidyoho Ka Mina, Moya Wo Kwetsima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mina Ndzi Vile Na Ntsako, Ndza Ha Wu Hleketa;",
+        "Ndhawu Yaku A Xi Kona, Xi Nga Yi Pfalaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Susa Swikwembu Swa Mina, U Nga Siyi Nchumu;",
+        "Ndzi Tshinete Xiluvelwen, Ndzi Dzunisa Wena."
+      ]
+    }
+  ]
+}

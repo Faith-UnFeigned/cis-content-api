@@ -1,0 +1,32 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Dango La Chiuta Ili",
+  "title_english": "One Living Faith",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dango la Chiuta ili 'mwe ndakuzirwa nkhanira,",
+        "Ndakukhala myirayira ndi mazguso gha umoyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dango linu 'mwe nadituwa mutigowokere ise",
+        "Ndituwa mwa ilo lene wanji ntha wangaliwona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mugowokerenge winu ku uheni wawo wose",
+        "Mutovwirenge kusunga marango ghinu ghatuwa"
+      ]
+    }
+  ]
+}

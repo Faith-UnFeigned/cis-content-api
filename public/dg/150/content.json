@@ -1,0 +1,77 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Vers toi monte...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vers toi monte notre hommage,",
+        "Fils de Dieu, puissant Sauveur,",
+        "Qui demeures d'âge en âge",
+        "Le refuge du pécheur."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Loué soit ton amour,",
+        "Loués soient à jamais",
+        "Ton nom, Jésus,",
+        "Ta gloire et tes bienfaits,",
+        "Loué soit ton amour,",
+        "Loués soient à jamais",
+        "Ton nom, ta gloire",
+        "Et tes bienfaits !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Par ta divine Parole",
+        "Tu nous guides, nous instruis,",
+        "Et, par l'Esprit qui console,",
+        "Sûrement tu nous conduis."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Loué soit ton amour,",
+        "Loués soient à jamais",
+        "Ton nom, Jésus,",
+        "Ta gloire et tes bienfaits,",
+        "Loué soit ton amour,",
+        "Loués soient à jamais",
+        "Ton nom, ta gloire",
+        "Et tes bienfaits !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bientôt, glorieuse attente !",
+        "Tu combleras tous nos vœux :",
+        "Sur la nue étincelante,",
+        "Tu viendras à nous des cieux"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Loué soit ton amour,",
+        "Loués soient à jamais",
+        "Ton nom, Jésus,",
+        "Ta gloire et tes bienfaits,",
+        "Loué soit ton amour,",
+        "Loués soient à jamais",
+        "Ton nom, ta gloire",
+        "Et tes bienfaits !"
+      ]
+    }
+  ],
+  "revision": 1
+}

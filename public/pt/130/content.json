@@ -1,0 +1,65 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "O Rei Vindouro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Rei vindouro perto está,",
+        "O mesmo que na cruz morreu.",
+        "Aos justos Ele levará",
+        "Consigo para o Céu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Perto está, perto está,",
+        "Sim, às portas Ele já está;",
+        "Vem depressa, vem depressa!",
+        "Sim, o Rei já perto está."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Da Sua vinda vemos já",
+        "Sinais por toda parte aqui,",
+        "E logo a alva eternal",
+        "Virá pra mim e ti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Perto está, perto está,",
+        "Sim, às portas Ele já está;",
+        "Vem depressa, vem depressa!",
+        "Sim, o Rei já perto está."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O nosso lar então será",
+        "A terra nova, perenal.",
+        "A morte lá não entrará,",
+        "Pois tudo é imortal."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Perto está, perto está,",
+        "Sim, às portas Ele já está;",
+        "Vem depressa, vem depressa!",
+        "Sim, o Rei já perto está."
+      ]
+    }
+  ],
+  "revision": 1
+}

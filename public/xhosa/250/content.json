@@ -1,0 +1,65 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Mus’ Ukuhendeka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mus’ ukuhendeka, Oko sisono,",
+        "Ngalo uloyiso Wozuza omnye;",
+        "Yomelela ulwe, Yoyis’ umnqweno,",
+        "Khangela kuYesu, Wokuphumelisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hamb’ ucel’ uMsindisi,",
+        "Eze akukhusele;",
+        "Uyavum’ ukunceda,",
+        "Wokuthwala yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kheth’ abalingane, Uthetha nyulu,",
+        "Umhlonel’ uThixo, Moyike wena;",
+        "Yiba sengqondweni, Unobubele;",
+        "Khangela kuYesu, Wokuphumelisa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hamb’ ucel’ uMsindisi,",
+        "Eze akukhusele;",
+        "Uyavum’ ukunceda,",
+        "Wokuthwala yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuy’ oweyisayo Nas’ isithsaba,",
+        "Soyisa ngokholo, Noko kunzima;",
+        "U-Msindisi wethu Wosihlaziya.",
+        "Khangela kuYesu, Wokuphumelisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hamb’ ucel’ uMsindisi,",
+        "Eze akukhusele;",
+        "Uyavum’ ukunceda,",
+        "Wokuthwala yena."
+      ]
+    }
+  ],
+  "revision": 1
+}

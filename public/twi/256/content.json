@@ -1,0 +1,48 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Nyame Asomfo, Momma Mo W'ra So",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyame asomfo, momma mo W'ra so,",
+        "Na monka Ne din nwanwa no nkyerɛ;",
+        "Na mommɔ Yesu nkonim din no ho 'se;",
+        "N'ahenni yɛ 'nuonyam, Odė ade ny'naa so."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nyame di hen' s'ro, ɔyɛ Otumfo;",
+        "Nanso ɔbɛn yɛn, yɛte Ne nka ha;",
+        "Asafo kɛsen' bɛto Ne nkonim dwom,",
+        "Aka sɛ nkwagye fi Yesu yɛn Hen' no."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkwagye wɔ Nyamč a ɔte 'hengua so;",
+        "Ma obiara nteam nhvɛ 'Ba no 'nuonyam;",
+        "Soro abɔfo ka Yesu ayeyi,",
+        "Wobutu Oguammaa no anim som No."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Momma yɛnsom No mfa Ne de mma No,",
+        "'Nuonyam, tumi ne nyansa ny'naa wɔ No;",
+        "Momma yɛne 'bɔfo mfa 'nidi mma No,",
+        "Nna N'ase daa wɔ Ne dɔ kɛse no ho."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,59 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Ntjoetseng Taba Ea Khale",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A ke le ntjoetseng litaba ka tse sa tsejoeng.",
+        "Ka Jesu khalalelong ka Jesu leratong,",
+        "Le mpolelleng hantle joalo le ka ngoana,",
+        "Kea fokola ke khathetse ke fumanehile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ke le ntjoetse taba, le ke le ntjoetse taba,",
+        "Le ke le ntjoetse taba ka Jesu leratong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le ntjoetseng ka bonolo le ka kutloisiso,",
+        "Ka topollo e makatsang pholiso ea sebe,",
+        "E phetoe hangata ke se e lebale,",
+        "Ka nako e fe le e fe e ke e nts’elise."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ke le ntjoetse taba, le ke le ntjoetse taba,",
+        "Le ke le ntjoetse taba ka Jesu leratong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le mpheteleng eona le ha le ts’aba hore,",
+        "Ke thetsoa ke lefats’e menateng ea lona,",
+        "Ha botle ba lefats’e bo feta mahlong a ka,",
+        "Ntjoetse taba ea khale ka rato la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ke le ntjoetse taba, le ke le ntjoetse taba,",
+        "Le ke le ntjoetse taba ka Jesu leratong"
+      ]
+    }
+  ],
+  "revision": 1
+}

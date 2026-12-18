@@ -1,0 +1,69 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Ndakuyandisya Mwami",
+  "title_english": "I Love Thee Better Lord",
+  "hymnal_references": "CS 301",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndizyi ndakuyanda, Mwami kwiinda zya munyika,",
+        "Wakandipa ikuumuna, Kutakonzyi kufwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cisela tacina ambwa; Caluyando olu,",
+        "Cisela tacina ambwa bulowa busanzya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndilizyi uli afwaafwi kwiinda nyika yoonse;",
+        "Nkubotu kuyeeya ndiwe kwiinda kwiimba koonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cisela tacina ambwa; Caluyando olu,",
+        "Cisela tacina ambwa bulowa busanzya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wakomanya moyo wangu, &#212;Boobo ndakomana;",
+        "Kunze aluyando lwako, Nsikwe kukomana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cisela tacina ambwa; Caluyando olu,",
+        "Cisela tacina ambwa bulowa busanzya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mufutuli we mubotu, Mbuti waakuboola?",
+        "Na kutukomana sunu, Noenda andiswe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cisela tacina ambwa; Caluyando olu,",
+        "Cisela tacina ambwa bulowa busanzya."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "index": "243",
+  "number": 243,
+  "title": "Sous ton regard",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sous ton regard, ô notre Père",
+        "Tu vois ton peuple rassemblé;",
+        "Reçois nos chants et nos prières;",
+        "Car ton amour nous a comblés."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fais-nous sentir par ta présence",
+        "Que nous avons besoin de toi;",
+        "Les bruits du monde font silence;",
+        "Pour que tu parles Roi des rois."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "De ton Esprit remplis mon âme",
+        "Pour mieux te suivre tous les jours.",
+        "Ravive en nous comme une flamme.",
+        "Le zèle du premier amour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fais-nous sortir de nos ornières",
+        "Pour labourer de nouveaux champs",
+        "Et montre-nous dans la prière,",
+        "Où les besoins sont les plus grands."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

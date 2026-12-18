@@ -1,0 +1,53 @@
+{
+  "index": "312",
+  "number": 312,
+  "title": "Ndila Mucitila Nzi Jesu?",
+  "title_english": "What Shall I Do?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndila Mucitila Nzi Jesu, Ndila Kumuyanda Buti,",
+        "Wandinununa Mubuzike, Ndila Kumuyanda Buti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nceci Cindi Cakumucitila, Jesu Mufutuli Wangu,",
+        "Ndila Kukanana Luse Lwakwe, Ndila Kucilila Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndila Kumwambila Ndabisya, Ndilombe Andijokezye,",
+        "Akundipailila Lyoonse, Akundisanzya Mukubi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nceci Cindi Cakumucitila, Jesu Mufutuli Wangu,",
+        "Ndila Kukanana Luse Lwakwe, Ndila Kucilila Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nendiya kutola Bbaibbele, Ndila Kuyiya Kabotu,",
+        "Nendiya Kubagwasya Bamwi, Kumuyanda Jesu Wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nceci Cindi Cakumucitila, Jesu Mufutuli Wangu,",
+        "Ndila Kukanana Luse Lwakwe, Ndila Kucilila Jesu."
+      ]
+    }
+  ]
+}

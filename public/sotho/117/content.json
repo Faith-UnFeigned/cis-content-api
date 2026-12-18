@@ -1,0 +1,84 @@
+{
+  "index": "117",
+  "number": 117,
+  "title": "Kea Tla Morena.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke utloa lentsoe la hao,",
+        "Le mpitsa Morena,",
+        "Ho ntlafatsoa maling a hao,",
+        "A tsoang moo Kalfari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea tla Morena,",
+        "Ke tla ho uena,",
+        "U ntlhatsoise moo maling",
+        "A tsoang moo Kalfari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke tla ka phokolo,",
+        "Matla a hau uena,",
+        "U ntlhoekise libeng tsohle,",
+        "Ke be ea hloekileng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea tla Morena,",
+        "Ke tla ho uena,",
+        "U ntlhatsoise moo maling",
+        "A tsoang moo Kalfari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke Jesu ea mpitsang",
+        "Tumelong, leratong",
+        "Lits’episo le moo khotsong,",
+        "Fats’eng leholimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea tla Morena,",
+        "Ke tla ho uena,",
+        "U ntlhatsoise moo maling",
+        "A tsoang moo Kalfari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Rorisang mali a hae,",
+        "Rorisang poloko,",
+        "Rorisang neo ea Morena,",
+        "Tiiso ea rona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kea tla Morena,",
+        "Ke tla ho uena,",
+        "U ntlhatsoise moo maling",
+        "A tsoang moo Kalfari."
+      ]
+    }
+  ],
+  "revision": 1
+}

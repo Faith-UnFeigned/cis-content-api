@@ -1,0 +1,68 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Buthanani Emfuleni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sobuthana emfulweni, Kanye nezingilosi",
+        "Amanz’ ephum’ es’Hlalweni; KuJehova, iNkosi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yebo! sobuthana khona, Emfulweni omuhle khona le",
+        "Nabangcwele sohlangana; Emfulwen’ ocwebile"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khona ogwini lomfula, Sohamba si khuleka",
+        "Si dumisa ngokuthula, Imihla yethu yonke"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yebo! sobuthana khona, Emfulweni omuhle khona le",
+        "Nabangcwele sohlangana; Emfulwen’ ocwebile"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Emfuleni wokukhanya, Si zolahla umthwalo",
+        "Ngomusa si zokhululwa, Samkele imiqhele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yebo! sobuthana khona, Emfulweni omuhle khona le",
+        "Nabangcwele sohlangana; Emfulwen’ ocwebile"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Emfuleni ocwebile, Alusekho usizi;",
+        "Inhliziyo zi thabile, Ngehubo elimnandi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yebo! sobuthana khona, Emfulweni omuhle khona le",
+        "Nabangcwele sohlangana; Emfulwen’ ocwebile"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,103 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ndokutewera M’ponesi,",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndokutewera M’ponesi,",
+        "Kwese’ko ndinogara",
+        "Apo imwi munoenda,",
+        "Hunde ndokutewera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokutewera M’ponesi,",
+        "Imwi makandifira",
+        "Kana vese vakusiya,",
+        "Ini ndokutewera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kana nzira inoshata, ",
+        "Kana kusina nzira",
+        "Mwaenda pamberi pangu,",
+        "Ini ndokutewera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokutewera M’ponesi,",
+        "Imwi makandifira",
+        "Kana vese vakusiya,",
+        "Ini ndokutewera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuti ndaona dambudzo, ",
+        "Zvimwe ini ndaedzwa",
+        "Imwizve mwakamboedzwa,",
+        "Ini ndokutewera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokutewera M’ponesi,",
+        "Imwi makandifira",
+        "Kana vese vakusiya,",
+        "Ini ndokutewera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kana ndawane urombo, ",
+        "Kushaya, kusafara,",
+        "Ndatondera mwakashaya,",
+        "Tenzi, ndokutewera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokutewera M’ponesi,",
+        "Imwi makandifira",
+        "Kana vese vakusiya,",
+        "Ini ndokutewera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kuti ndinoona rufu,",
+        "Musatizve mwauya,",
+        "Mwakafa, makamboigwa,",
+        "Ndichiri kutewera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndokutewera M’ponesi,",
+        "Imwi makandifira",
+        "Kana vese vakusiya,",
+        "Ini ndokutewera."
+      ]
+    }
+  ],
+  "revision": 1
+}

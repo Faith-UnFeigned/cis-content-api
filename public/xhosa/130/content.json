@@ -1,0 +1,68 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Ndisondeze",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "NdingowaKho Nkos’, ndiv’ izwi laKho Lixel’ uthando lwaKho;",
+        "Ndingavuka ngengalo zokholo, ndibe kufuphi naWe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndisondeze kuWe, Nkosi yam, Khon’ aph’ emnqamlezweni;",
+        "Ndisondeze kufuphi naWe Nkosi, Kwelo cala lophayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndingcwalisel’ inkonzo yaKho Nkos’ Ngegunya lobungcwele;",
+        "Gxumek’ ithemba lomphefumlo wam, Ulaule intando yam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndisondeze kuWe, Nkosi yam, Khon’ aph’ emnqamlezweni;",
+        "Ndisondeze kufuphi naWe Nkosi, Kwelo cala lophayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Au ubunyulu bexa elinye Endiba kuWe ngalo,",
+        "’Ze ndithandaze kuWe Thixo wam, Njengomhlobo kumhlobo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndisondeze kuWe, Nkosi yam, Khon’ aph’ emnqamlezweni;",
+        "Ndisondeze kufuphi naWe Nkosi, Kwelo cala lophayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nzulu zothando endinge zazi Ndide ndidlul’ ulwandle;",
+        "Apho ndingeze ndifikelele Ndide ndiphumle nawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndisondeze kuWe, Nkosi yam, Khon’ aph’ emnqamlezweni;",
+        "Ndisondeze kufuphi naWe Nkosi, Kwelo cala lophayo."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,76 @@
+{
+  "index": "177",
+  "number": 177,
+  "title": "Hakuna Usiku Uko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M’nyika isingaperi,",
+        "Mune guta dzwene",
+        "Haizombopfuuri",
+        "Hakuna usiku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwari achapukuta, Masodzi avo vese",
+        "Hakuna kutya nerufo, Hakuna usiku"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mazambara \\‘nokosha",
+        "Muneguta dzvene",
+        "Nzira ngedze ndarama",
+        "Hakuna usiku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwari achapukuta, Masodzi avo vese",
+        "Hakuna kutya nerufo, Hakuna usiku"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mazambara Ha’pfigwi",
+        "Mune guta dzvene",
+        "Nzira ngedze ndarama",
+        "Hakuna usiku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwari achapukuta, Masodzi avo vese",
+        "Hakuna kutya nerufo, Hakuna usiku"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zuva harizopenyi",
+        "Mumusha mutsvene",
+        "Nyenye ndiyo kupenya",
+        "Hakuna usiku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwari achapukuta, Masodzi avo vese",
+        "Hakuna kutya nerufo, Hakuna usiku"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Nyali Shibengeshime",
+  "title_english": "Let The Lower Light Be Burning",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uluse lwakwa Shikulu, Lulabeka nshiku pe;",
+        "Atupa kasunge nyali pa cabu ca cimana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inyali shibengeshime, Bashimone pe bimbi,",
+        "Ku balecula mu fibi, Ukuti bapusuke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ububi bwafishe calo, Na mabimbi yaima;",
+        "Bambi bali mu cimana, Balefwayo lubuto."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inyali shibengeshime, Bashimone pe bimbi,",
+        "Ku balecula mu fibi, Ukuti bapusuke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ashe nyali we munyina, tupusushe balefwa;",
+        "Kuti bafike ku cabu, Mumfifi bengaluba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inyali shibengeshime, Bashimone pe bimbi,",
+        "Ku balecula mu fibi, Ukuti bapusuke."
+      ]
+    }
+  ],
+  "revision": 1
+}

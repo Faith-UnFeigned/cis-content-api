@@ -1,0 +1,68 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Eduze Nesiphambano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eduze nes’phambano, Ku noMthomb’ omuhle;",
+        "Amanzi okwelapha, Evela kuJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esiphambanweni, Ngodumisa mina.",
+        "Lapho umoya wami Wophumula khona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eduze nes’phambano, Umsa wangithola;",
+        "Lapho ngakhanyiselwa, Intando ka Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esiphambanweni, Ngodumisa mina.",
+        "Lapho umoya wami Wophumula khona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eduze nes’phambano, Ngi hlale neWundlu;",
+        "Ngi size ‘nsuku zonke, Ngi landel’ ithunzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esiphambanweni, Ngodumisa mina.",
+        "Lapho umoya wami Wophumula khona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Eduze nes’phambano, Ngothemba ngi linde;",
+        "Ukuze ngi yofika, Phesheya komfula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esiphambanweni, Ngodumisa mina.",
+        "Lapho umoya wami Wophumula khona."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,52 @@
+{
+  "index": "415",
+  "number": 415,
+  "title": "Qu'il est formidable d'aimer",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "lines": [
+        "Qu'il est formidable d'aimer, qu'il est formidable !",
+        "Qu'il est formidable d'aimer, qu'il est formidable",
+        "De tout donner pour aimer !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Quand on n'a que ses mains à tendre ou à donner,",
+        "Quand on n'a que ses yeux pour rire ou pour pleurer,",
+        "Quand on n'a que sa voix pour crier, chanter,",
+        "Quand on n'a que sa vie et qu'on veut la donner :"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qu'il est formidable d'aimer, qu'il est formidable !",
+        "Qu'il est formidable d'aimer, qu'il est formidable",
+        "De tout donner pour aimer !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Quand on n'a que sa peine à dire ou à cacher,",
+        "Quand on n'a que ses joies à taire ou à partager,",
+        "Quand on n'a que ses rêves à faire voyager,",
+        "Quand on n'a que sa vie et qu'on veut la donner :"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Qu'il est formidable d'aimer, qu'il est formidable !",
+        "Qu'il est formidable d'aimer, qu'il est formidable",
+        "De tout donner pour aimer !"
+      ]
+    }
+  ],
+  "revision": 1
+}

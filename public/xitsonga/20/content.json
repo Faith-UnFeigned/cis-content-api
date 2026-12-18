@@ -1,0 +1,40 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Pfuka, Tiya Moya Wanga",
+  "title_english": "Awake, My Soul",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pfuka Tiya Moya Wanga, Kongoma Mahlweni;",
+        "Tiyisela Eka Hosi, U Ta Kuma Harhi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xikwembu Xa Ku Vitana; Hi Rito Ra Xona;",
+        "Hi Yena A Hakelaka, Loyi A Hlulaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Varhumiwa Va Xikwembu, Va Ku Langutile;",
+        "Rivala Leswi Hundzeke, Kongoma Mahlweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muponi Musunguri, Wa Rendzo Ra Hina;",
+        "Hi Ta Kuma Eka Yena, Hakelo Ya Hina."
+      ]
+    }
+  ]
+}

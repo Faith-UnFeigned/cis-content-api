@@ -1,0 +1,65 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Totamera Kende",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Totamera kende, 'Meremo nereo,",
+        "Kabe ang'ogende, Ase oratomwe",
+        "Okorangeirire, Botamb' as' obuya,",
+        "Tibwang' emeremo, 'Miya ya Igoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aye nchwo (bono) Totamera kende,",
+        "Aye nchwo (bono) Kabe ang' ogende",
+        "Totamera kende, Ande notebigwe,",
+        "\"Aye gwanchayete, Togochia Igoro\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Totamera kende, 'Monen' orangeirie,",
+        "Kwangir' aye mono, Igw' eriogi bwango",
+        "Rigesa riamire, 'Bagesi nabake,",
+        "Kabe n'omogoko, Korer' Omonene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aye nchwo (bono) Totamera kende,",
+        "Aye nchwo (bono) Kabe ang' ogende",
+        "Totamera kende, Ande notebigwe,",
+        "\"Aye gwanchayete, Togochia Igoro\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Totamera kende, Bono totebana,",
+        "Tomochaya Ere, Ande nagotige",
+        "Ribaga korire, Orore Igoro,",
+        "Ngosororwa ore Inchuo nabwaberwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aye nchwo (bono) Totamera kende,",
+        "Aye nchwo (bono) Kabe ang' ogende",
+        "Totamera kende, Ande notebigwe,",
+        "\"Aye gwanchayete, Togochia Igoro\"."
+      ]
+    }
+  ],
+  "revision": 2
+}

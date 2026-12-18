@@ -1,0 +1,43 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Singizwa Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Singizwa Yesu, Umukiza Yazutse,",
+        "Yesu yaneshej'urupfu, Iteka ryose,",
+        "Marayik'ufit'umucyo, Aramanuka,",
+        "Yakinguye igituro, Yesu aranesha,",
+        "Singizwa Yesu, Umukiza Yazutse,",
+        "Yesu yaneshej'urupfu, Iteka ryose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Itegereze: Ni Yesu Umukiza,",
+        "Umucunguzi w'abantu, Ntushidikanye,",
+        "Ishime kand'uririmbe! Yesu ariho!",
+        "Ongera ubyamamaze, Yesu ni muzima.",
+        "Itegereze: Ni Yesu Umukiza,",
+        "Umucunguzi w'abantu, Ntushidikanye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nta bwoba mfite! Yesu ni muzima pe!",
+        "Nzajya musingiz'iteka, Mahoro yanjye.",
+        "Yesu yaraneshereje niwe nizeye.",
+        "Ni Yesu umbeshejeho, Sinzigera ntinya,",
+        "Nta bwoba mfite! Yesu ni muzima pe!",
+        "Nzajya musingiz'iteka, Mahoro yanjye."
+      ]
+    }
+  ]
+}

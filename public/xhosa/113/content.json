@@ -1,0 +1,68 @@
+{
+  "index": "113",
+  "number": 113,
+  "title": "Uyabiza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U-Yes’ uyabiza ngezwi lenceba, Uyabiza, wena nam;",
+        "Ulind’ elucangweni lwentliziyo, Ulindele wena nam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yizan,’ nina, Nidiniweyo, yizan’;",
+        "U-Yes’ uyabiza ngokunyameka, Wena, O moni yiza!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Simeleni xa u-Yes’ esicenga, Ebongozela thina?",
+        "Masingahilizel’ inceba zakhe, Ezenza ngenxa yethu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yizan,’ nina, Nidiniweyo, yizan’;",
+        "U-Yes’ uyabiza ngokunyameka, Wena, O moni yiza!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Laphela ixesha, yemk’ imizuzu, Likushiya wena nam;",
+        "Amathunz’ okufa ayasondela, Afika kuwe nakum."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yizan,’ nina, Nidiniweyo, yizan’;",
+        "U-Yes’ uyabiza ngokunyameka, Wena, O moni yiza!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Cinga ngothando aludingileyo, Eludinge wena nam;",
+        "Sonile use nenceba noxolo, Uxolo kuwe nakum."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yizan,’ nina, Nidiniweyo, yizan’;",
+        "U-Yes’ uyabiza ngokunyameka, Wena, O moni yiza!"
+      ]
+    }
+  ],
+  "revision": 1
+}

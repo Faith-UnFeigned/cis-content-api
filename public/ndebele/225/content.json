@@ -1,0 +1,76 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Yima Nje Ngeqhawe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "uMsindis’ uthi, Wena mKrestu vuka!",
+        "Nesihlangu, nenkemba esandleni,",
+        "Ukulwa nomling’ u boya nges’ bindi,",
+        "Yima njenge qhawe, qaphel’ isitha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima, yima, njenge qhawe,",
+        "Yima, u si qaphele isitha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Loko okuy’ ingozi ku qaphele;",
+        "U ngahlehli nok’ ihawu lingekho,",
+        "Uma u zozehlul’ izitha zakho,",
+        "Yima njenge qhawe, u ziqaphele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima, yima, njenge qhawe,",
+        "Yima, u si qaphele isitha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yilwel’ indaba yeNkosi ngamandla;",
+        "U lwe kuze kube sekupheleni,",
+        "Yilandele noma ikusa ngaphi,",
+        "U lwe njenge qhawe qaphel’ isitha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima, yima, njenge qhawe,",
+        "Yima, u si qaphele isitha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Qhubeka, iNkosi yakho ikhona;",
+        "Ikunika umusa nesibindi,",
+        "Lunje ngomfula uthando lweNkosi,",
+        "Ngako, yima uqaphele isitha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yima, yima, njenge qhawe,",
+        "Yima, u si qaphele isitha"
+      ]
+    }
+  ],
+  "revision": 1
+}

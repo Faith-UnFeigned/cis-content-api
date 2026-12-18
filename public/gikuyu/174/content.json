@@ -1,0 +1,59 @@
+{
+  "index": "174",
+  "number": 174,
+  "title": "O Guothe Jesu E Ho (NZK 133)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O guothe Jesũ eho gũtirĩ ũgwati",
+        "O guothe andongoretie gũkũ thĩ",
+        "O guothe atarĩ ho kũrĩ ũgwati,",
+        "O guothe Jesũ eho ndĩngĩtigĩra."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O guothe, O guothe, Ndirĩ na guoya.",
+        "O guothe Jesũ eho ndingĩtigĩra."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O guothe Jesũ arĩ ho ndirĩ nyiki,",
+        "Andũ nomandige no tiguo Jesũ",
+        "O na angĩndwara kũrĩa kũrĩ thĩna,",
+        "O harĩa Jesũ arĩ nĩ mũciĩ mwega."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O guothe, O guothe, Ndirĩ na guoya.",
+        "O guothe Jesũ eho ndingĩtigĩra."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O guothe Jesũ eho o na ingikoma,",
+        "Kũria ndigiciirio ni nduma nene,",
+        "Ngimenyaga ndigacoka gũcanga,",
+        "O guothe Jesũ eho ni mũcii mwega."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O guothe, O guothe, Ndirĩ na guoya.",
+        "O guothe Jesũ eho ndingĩtigĩra."
+      ]
+    }
+  ],
+  "revision": 1
+}

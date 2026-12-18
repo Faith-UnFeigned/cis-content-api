@@ -1,0 +1,40 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Langa Lomphefumlo Wami",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "‘Langa lomphefumlo wami, Msindisi othandekayo",
+        "Makungafiki iyezi, Kuwe elingasithayo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nasekulaleni kwami, Nenkophe zi cimezile",
+        "Ngi ngaphumula kamnandi, Phezu kwaAkho ngeyamile"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nanxa kuhlwa, nanxa kusa, Ngi yeluswa nguWe wedwa",
+        "Hlala nami, Wena Ndonsa, Ngi ngephile nxa ngi ngedwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngi saqala ukuvuka, Ngi busise ekuseni",
+        "Ukuze ngothando lwAkho, Ngi yofika ezulwini"
+      ]
+    }
+  ],
+  "revision": 1
+}

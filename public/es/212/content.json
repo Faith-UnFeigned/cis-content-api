@@ -1,0 +1,50 @@
+{
+  "index": "212",
+  "number": 212,
+  "title": "A tu puerta Cristo está",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A tu puerta Cristo está.",
+        "Ábrele.",
+        "Si le abres entrará.",
+        "Ábrele.",
+        "Tu pecado quitará,",
+        "luz y paz derramará,",
+        "su perdón te otorgará.",
+        "Ábrele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ábrele, oh pecador.",
+        "Ábrele.",
+        "Al amante Salvador",
+        "ábrele.",
+        "Hoy te ofrece salvación,",
+        "del pecado el perdón;",
+        "saciará tu corazón.",
+        "Ábrele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "No le hagas esperar.",
+        "Ábrele.",
+        "No le obligues a marchar.",
+        "Ábrele.",
+        "¡Qué dolor después tendrás,",
+        "cuando en vano clamarás",
+        "y perdido te hallarás!",
+        "Ábrele."
+      ]
+    }
+  ],
+  "revision": 1
+}

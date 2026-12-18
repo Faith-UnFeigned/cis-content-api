@@ -1,0 +1,59 @@
+{
+  "index": "290",
+  "number": 290,
+  "title": "Ri Takala Ri Tshi Shumela Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ri takala ri tshi shumela Yesu,",
+        "Ri tenda u mu shumela",
+        "Zwothe zwine Ene a ri vhudza,",
+        "Ri do ita ri sa tahedzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, nga Iwe ri do kona zwothe nga dakalo,",
+        "U ri fhatutshedza mushumoni Wau."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nga lutendo na lufuno lwawe,",
+        "Ri funza vhothe vha shangoni,",
+        "Na Yesu e kha vhuhosi hawe",
+        "U do shulula phathutshedzo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, nga Iwe ri do kona zwothe nga dakalo,",
+        "U ri fhatutshedza mushumoni Wau."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri tevhela Murena nga vhulenda,",
+        "Ri tshimbila nae tshothe,",
+        "Ri tshi talifhisa vho xelaho,",
+        "Nga yone Ngwana ya Mudzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu, nga Iwe ri do kona zwothe nga dakalo,",
+        "U ri fhatutshedza mushumoni Wau."
+      ]
+    }
+  ],
+  "revision": 1
+}

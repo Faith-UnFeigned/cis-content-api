@@ -1,0 +1,65 @@
+{
+  "index": "566",
+  "number": 566,
+  "title": "Centinelas del Maestro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Centinelas del Maestro,",
+        "por doquiera pregonad",
+        "de la cruz las buenas nuevas,",
+        "de Jesús y su bondad."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Centinelas del Maestro,",
+        "la trompeta haced oír;",
+        "y que el hombre que la escuche,",
+        "vida pueda recibir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Por la cima de los montes,",
+        "por los valles, por el mar,",
+        "por doquier el evangelio",
+        "hoy os toca proclamar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Centinelas del Maestro,",
+        "la trompeta haced oír;",
+        "y que el hombre que la escuche,",
+        "vida pueda recibir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A los antros del pecado,",
+        "dondequiera haya aflicción,",
+        "id con las alegres nuevas",
+        "de la plena redención."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Centinelas del Maestro,",
+        "la trompeta haced oír;",
+        "y que el hombre que la escuche,",
+        "vida pueda recibir."
+      ]
+    }
+  ],
+  "revision": 1
+}

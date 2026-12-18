@@ -1,0 +1,44 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Kufuphi Ngakumbi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kufuphi neyakh’ intliziyo, Nditsalele kuyo m-Sindisi wam;",
+        "Ndisongele kuwe Nkosi yam, Ndifihl’ \"Ezibukweni Lophumlo\"",
+        "Ndifihl’ \"Ezibukweni Lophumlo.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kufuphi nawe, Andinanto, Tu nombingelelo, Kumkani wam;",
+        "Kuphela ndiza nentliziyo, Nceda yihlamb’ egazini laKho,",
+        "Nceda yihlamb’ egazini laKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kufuphi nawe, ndingowaKho, Ngovuyo ndilahl’ isono sonke,",
+        "Noyolo kwa nekratshi laso, Ndinik’ u-Yesu obethelweyo,",
+        "Ndinik’ u-Yesu obethelweyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kufuphi nawe, kusekh’ ubom’ Ndize ndinqatyisw’ eluzukweni;",
+        "Ndibe lapho ngonaphakade, Kufuphi nawe O Msindisi wam.",
+        "Kufuphi nawe, O Msindisi wam."
+      ]
+    }
+  ],
+  "revision": 1
+}

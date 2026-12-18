@@ -1,0 +1,54 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Kupusuka Lolesha",
+  "title_english": "Life In A Look",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pa lupanda pa-liba umweo. Yes' ati, \"Lolesha Ine;\"",
+        "Ifyuma fya mu calo fibi, Kano ifyuma fya pa lupanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kupusu ka lolesha, lolesha pa Kalvari",
+        "Tupelwa kupusuka Kumona pa Kalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "l-lyo nalole-sha Mupusushi, Namona cimwemwe cakwe;",
+        "Nga naponena mu matunko, Ndasanga amaka pa lupanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kupusu ka lolesha, lolesha pa Kalvari",
+        "Tupelwa kupusuka Kumona pa Kalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na-ku-lacetekelo lupanda, Pamo na malayo yakwe;",
+        "Pa-ntu takawe mu matunko, Wacetekela maka ya mulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kupusu ka lolesha, lolesha pa Kalvari",
+        "Tupelwa kupusuka Kumona pa Kalvari."
+      ]
+    }
+  ],
+  "revision": 1
+}

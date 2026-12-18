@@ -1,0 +1,53 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Ku Na Nkova Lowo Xonga",
+  "title_english": "Beautiful Valley Of Jordan",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Na Nkova Lowo Xonga, Edeni Wo Rhula;",
+        "Muwisisi Wa Nhlomulo. Murhi Wo Horisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku Na Nkova Lowo Xonga, Kaya Ra Vatengi;",
+        "Na Minkarhi Ya Ku Tika, Ndzi Wisa Eka Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Embilwini Ya Murili, U Tisa Masana;",
+        "Hi Tinsimu Ta Tintsumi, Ta Le Henhla-henhla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku Na Nkova Lowo Xonga, Kaya Ra Vatengi;",
+        "Na Minkarhi Ya Ku Tika, Ndzi Wisa Eka Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ekaya Ka Muponisi, Ndzi Vona Wo Ntshungu;",
+        "Lowu Nga Hlantswa Hi Ngati, Wu Yimba Tinsimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku Na Nkova Lowo Xonga, Kaya Ra Vatengi;",
+        "Na Minkarhi Ya Ku Tika, Ndzi Wisa Eka Wena."
+      ]
+    }
+  ]
+}

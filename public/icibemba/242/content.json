@@ -1,0 +1,45 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Walishuka Umwando",
+  "title_english": "Blest Be The Tie",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Washu-ka u-mwando, Waka-ke mi-tima;",
+        "Ukwa-mpana-, 'Kuba-pamo-,",
+        "Kwaba-nga ku-mulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku ci-puna-cenu, Twape-la ma-pepo;",
+        "Mwenso-kufwa-ya ne-nsansa,",
+        "Fyonse-fili-pamo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tweshe-ukwa-fwana, Mu ma-landa-yonse;",
+        "Tuse-ndesha-nye fi-sendo-,",
+        "Tule-ba ne-nkumbu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ilyo-twale-kana, Tatu-seke-lela;",
+        "Tuli-no bucete-kelo-,",
+        "Tuka-ya ku-mana."
+      ]
+    }
+  ],
+  "revision": 1
+}

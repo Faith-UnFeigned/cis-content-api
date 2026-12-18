@@ -1,0 +1,44 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Ihiga Ria Tene Ma (NZK 192)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ihiga rĩa tene ma,nĩndĩhithe harĩ we",
+        "Tũma maaĩ na thakame,kuma mbaru-inĩ ciaku",
+        "Inine wĩhia wothe,ningĩ na hinya waguo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mawĩra makwa mothe,matingĩhiingia watho",
+        "Kĩyo gĩakwa kĩnene,kĩeha o na maithori",
+        "Itingĩnina wĩhia nowe wiki ũngĩniina"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndirĩ na ihaki niĩ ,ngwĩhoka o mũtharaba",
+        "Ndĩ njaga humba nguo,ndĩ mũhũthũ ndeithagia",
+        "Ndĩ o mwĩhia no ngũka ,ũthambie itanakua."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hingo ya muoyo wakwa,ngũtũra ngwĩhokete",
+        "Ndakoma mbĩrĩra-inĩ nĩ njũĩ nĩũkandiũkĩa",
+        "Njũke gwaku igũrũ,ndũũre ũnene-inĩ wake."
+      ]
+    }
+  ],
+  "revision": 1
+}

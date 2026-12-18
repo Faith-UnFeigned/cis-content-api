@@ -1,0 +1,58 @@
+{
+  "index": "281",
+  "number": 281,
+  "title": "Inyenyezi Imbotu",
+  "title_english": "A Beautiful Star",
+  "hymnal_references": "CS 242",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyenyezi mbotu munguzu zyakwe, Ya kasololelwa,",
+        "Akutubya bantu basongo yakabatola nkwa kazyalilwa I Mufutuli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I la munika ilasalazya nyenyezi iyo,",
+        "Ya Lufutuko I lamunika I lasalazya,",
+        "Nyenyezi iyo ya Mwami wesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kaambo kaijwi lyakabazyibya, Kuti nyenyezi,",
+        "I ya kumweka bakacilila ya kabatola,",
+        "Nkwakalede Mwami Mufutuli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I la munika ilasalazya nyenyezi iyo,",
+        "Ya Lufutuko I lamunika I lasalazya,",
+        "Nyenyezi iyo ya Mwami wesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Atucilile mumuni uyo, Mbuli bakale tuyakuzunda,",
+        "Atucilile ijwi lya Mwami Limwi tukasike ku julu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "I la munika ilasalazya nyenyezi iyo,",
+        "Ya Lufutuko I lamunika I lasalazya,",
+        "Nyenyezi iyo ya Mwami wesu."
+      ]
+    }
+  ]
+}

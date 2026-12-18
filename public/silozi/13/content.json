@@ -1,0 +1,53 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Ba Litohonolo Ba Ba Eza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Utwa manzwi a mupulusi, ki manzwi a bupilo,",
+        "Utwa u hupule Mulena u li; limbuyoti ku ba ba eza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba fuyozwi ba ba eza tato, Ba fuyozwi , ba fuyozwi.",
+        "Ba fuyozwi ba ba eza tato, Ba fuyozwi , ba fuyozwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha ku tusi ku utwa milao ni lisepiso za Hae,",
+        "Ha lu sa li ezi kaufela zona, limbuyoti ku ba ba eza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba fuyozwi ba ba eza tato, Ba fuyozwi , ba fuyozwi.",
+        "Ba fuyozwi ba ba eza tato, Ba fuyozwi , ba fuyozwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bona bat a kena mwa munzi, ba lukuluzwi kwa sibi,",
+        "Ba ba tapisizwe, ba mu lolise, bace miselo ya bupilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba fuyozwi ba ba eza tato, Ba fuyozwi , ba fuyozwi.",
+        "Ba fuyozwi ba ba eza tato, Ba fuyozwi , ba fuyozwi."
+      ]
+    }
+  ],
+  "revision": 1
+}

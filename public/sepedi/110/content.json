@@ -1,0 +1,65 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Ba Šegofaditšwe Ba Dirago",
+  "title_english": "Blessed Are They That Do",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekwa mantšu a M'phološi,",
+        "Ke mantšu a bophelo,",
+        "Theetša, O gopole Jeso o rile:",
+        "\"Ba šegofaditšwe ba dirago\","
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba šegofaditšwe ba dirago melao",
+        "Ke ba mašoto, ba masoto",
+        "Ba šegofaditšwe ba dirago molao",
+        "Ke ba mašoto, ba mašoto"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke lefela ge re ekwa",
+        "Melao le ditshepišo",
+        "Ge re sa phethe tšohle tšeo",
+        "Ba mašoto ba dirago"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba šegofaditšwe ba dirago melao",
+        "Ke ba mašoto, ba masoto",
+        "Ba šegofaditšwe ba dirago molao",
+        "Ke ba mašoto, ba mašoto"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bona batlo tšea meetseng",
+        "Ba lokolotšwe sebeng",
+        "Ba hlatswitšwe ba tsebjwa",
+        "Ba je dienywa tša bophelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba šegofaditšwe ba dirago melao",
+        "Ke ba mašoto, ba masoto",
+        "Ba šegofaditšwe ba dirago molao",
+        "Ke ba mašoto, ba mašoto"
+      ]
+    }
+  ]
+}

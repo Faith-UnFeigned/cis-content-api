@@ -1,0 +1,59 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Ukukhanya Enhliziyweni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku khon’ ilang’ entabeni, Ku khon’ ilang’ olwandle,",
+        "Ukukhanya ku yahlala, Emangweni omuhle.",
+        "Ukukhanya ku gcwalisa Umxhwele wenhliziyo;",
+        "U lapho, Wena Msindisi Nangokukhanya kwAkho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! kukhanya kwelang’ okuhle, Kukhanya enhlalweni;",
+        "uJes’ u khipha usizi, Kwakhany’ enhliziyweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi lahla usizi lwami Njengengubo endala;",
+        "U ngembese ngokuthaba Wangipha ukubonga.",
+        "Le ekhaya lobukhosi, Owang’ zuzela lona;",
+        "Inhliziyo iyavuma, Nawo umoya wami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! kukhanya kwelang’ okuhle, Kukhanya enhlalweni;",
+        "uJes’ u khipha usizi, Kwakhany’ enhliziyweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "uMsindisi wangithenga Se ngi ngo wAkhe mina.",
+        "Ma si khanye isibane Si khanyele iNkosi;",
+        "Le ekhaya lobukhosi Owang’ zuzela lona;",
+        "Inhliziyo iyavuma, Nawo umoya wami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! kukhanya kwelang’ okuhle, Kukhanya enhlalweni;",
+        "uJes’ u khipha usizi, Kwakhany’ enhliziyweni."
+      ]
+    }
+  ],
+  "revision": 1
+}

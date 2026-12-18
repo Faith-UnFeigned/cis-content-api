@@ -1,0 +1,38 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "Yesu Aliniita, “Njoo”",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu aliniita “Njoo, Raha iko kwangu,",
+        "Kichwa chako ukilaze, kifuani mwangu,”",
+        "Nilikwenda kwake mara, sana nilichoka,",
+        "Nikapata kwake raha, na furaha tena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu aliniita “Njoo, kwangu kuna maji,",
+        "Maji ya Uzima bure, unywe uwe hai.”",
+        "Nilikwenda kwake mara, na maji nikanywa,",
+        "Naishi kwake na kiu, kamwe sina tena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu aliniita “Njoo, dunia i giza,",
+        "Ukiitazama nuru, ‘takung’arizia.",
+        "Nilikwenda kwake mara, yeye jua langu,",
+        "Ni kila wakati mwanga, safarini mwangu."
+      ]
+    }
+  ],
+  "revision": 1
+}

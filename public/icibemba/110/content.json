@@ -1,0 +1,54 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Balishuka Abayacita",
+  "title_english": "Blessed Are They That Do",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amashiwi ya Mupusushi,Umfwa yali aya mweo,",
+        "Uyasakamane umfwa Yes' ati, \"Balishu-ka basu-nge funde.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Balishu-ka bo bacite funde, Balishuka-, balishuka;",
+        "Balishu-ka bo bacite funde, Bali-shuka, balishuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ukulau-mfwa amafunde, Pamo na ma-layo yakwe,",
+        "Kuyomfwa, kutina, tacili kantu, Balishu-ka abo bacita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Balishu-ka bo bacite funde, Balishuka-, balishuka;",
+        "Balishu-ka bo bacite funde, Bali-shuka, balishuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bena bakengila mu m’sumba, Tabakasa-ngwe no bubi;",
+        "Bakashi-lishiwa ukwape na pe, Bakalya ku muti wa mweo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Balishu-ka bo bacite funde, Balishuka-, balishuka;",
+        "Balishu-ka bo bacite funde, Bali-shuka, balishuka."
+      ]
+    }
+  ],
+  "revision": 1
+}

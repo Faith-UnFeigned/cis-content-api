@@ -1,0 +1,83 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Watakatifu Kesheni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Watakatifu kesheni, nguvu za mbingu zagonga,",
+        "Washeni taa tayari, kwa kurudi kwake Bwana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yuaja, Yesu mfalme, yuaja mwenye fahari,",
+        "Yesu yuaja enzini, karibu Yesu uje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Piga mbiu tangazeni, habari ya ukombozi,",
+        "Ya mponya wa upendo, nayo nguvu ya samaha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yuaja, Yesu mfalme, yuaja mwenye fahari,",
+        "Yesu yuaja enzini, karibu Yesu uje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Falme nyingi zaangushwa, panda ya saba yalia;",
+        "Tangaza neema yake, kabla ya kupita saa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yuaja, Yesu mfalme, yuaja mwenye fahari,",
+        "Yesu yuaja enzini, karibu Yesu uje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mataifa yapotea, nchi zajaa uchungu,",
+        "Kristo anaharakisha, unabii unatimizwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yuaja, Yesu mfalme, yuaja mwenye fahari,",
+        "Yesu yuaja enzini, karibu Yesu uje."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Wenye dhambi njoni sasa, Kristo awapatanishe,",
+        "Mbio twaeni neema, kitambo muda waisha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yuaja, Yesu mfalme, yuaja mwenye fahari,",
+        "Yesu yuaja enzini, karibu Yesu uje."
+      ]
+    }
+  ],
+  "revision": 1
+}

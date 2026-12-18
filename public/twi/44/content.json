@@ -1,0 +1,38 @@
+{
+  "index": "044",
+  "number": 44,
+  "title": "Adekyee Aba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Adekyee aba, sɛnea 'dii kan no,",
+        "Anomaa asu, sɛ kan de no.",
+        "Yɛto ayeyi, dwonto ne 'dekyee,",
+        "Ne Asɛm no a efim' bae nti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Sutɔ fof'ro a efi s'ro yɛ fɛ,",
+        "Te sɛ bosu a edii kan no.",
+        "Yɛto ayeyi, mfuw a afɔ nō a",
+        "Ͻde mudi pue fi neá Otiae no."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Wia hann no wɔ me! 'Dekyee no wɔ me;",
+        "Ne ny'naa fi hann a Eden hui no!",
+        "Yɛto ayeyi anɔpa biara,",
+        "Da foforo a Nyamč abɔ nti."
+      ]
+    }
+  ],
+  "revision": 1
+}

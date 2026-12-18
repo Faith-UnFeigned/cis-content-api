@@ -1,0 +1,41 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Codala Cikondi",
+  "title_english": "Blest Be The Tie",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Codala cikondi, Cotiyanjanitsa!",
+        "Ciyanjano ca akristu, Cifana ca mwamba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa mpando, wa Mlungu, Wathu tipemphera;",
+        "Tisowa cinthu cimodzi, Cotisangalatsa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Timathandizana, Akatundu athu;",
+        "Timalirirana tonse, M’zobvuta zathuzo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tikalekanatu, Timanva cisoni;",
+        "Tiyembekezerebetu, Kudzakomananso."
+      ]
+    }
+  ],
+  "revision": 1
+}

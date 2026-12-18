@@ -1,0 +1,77 @@
+{
+  "index": "194",
+  "number": 194,
+  "title": "Pakakhala Chikondi",
+  "title_english": "Love At Home",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pakakhala chikondi, Banja likondwa;",
+        "Pakakhala chimwemwe, Banja likondwa.",
+        "Mtendere ukhalitsa, Masiku awo onse;",
+        "Akhala mu mtendere, Akakondana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chikondi m’banjamo;",
+        "Akhala mu mtendere, Akakondana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M’nyumba muli chimwemwe, Akakondana;",
+        "Mulibenso madano,  Akakondana.",
+        "Ana onse akondwa, Namveranso makolo;",
+        "Moyo wao ukondwa, Akakondana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chikondi m’banjamo;",
+        "Akhala mu mtendere, Akakondana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulungu akondwera, Akakondana;",
+        "Dziko lonse likoma, Akakondana.",
+        "Zonse zowazingazo, Zimawakondweretsa;",
+        "Mulungu akondwera, Akakondana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chikondi m’banjamo;",
+        "Akhala mu mtendere, Akakondana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu mndilandire ’ne, Ndidzakondadi;",
+        "Munandifera ine, Ndidzakondadi.",
+        "Ndidzapumula ndithu, Wopanda nkhawa konse;",
+        "Mwa chifundo chanucho, Ndidzakondwadi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Chikondi m’banjamo;",
+        "Akhala mu mtendere, Akakondana."
+      ]
+    }
+  ],
+  "revision": 1
+}

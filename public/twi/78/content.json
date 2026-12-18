@@ -1,0 +1,48 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "Nyame Dɔ Yɛn Sɛ ɔsomaa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyame dɔ yɛn sɛ ɔsomaa 'Gyenkwa n';",
+        "Nyame dɔ yɛn, na ɔdɔ me nso.",
+        "Dɔ a enni awiei! Mɛto N'ayeyi,",
+        "Nyame dɔ Ne mma, ɔdɔ me nso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "ɔsomaa 'Gyenkwa, Gyefo hy'rafo no;",
+        "ɔsomaa No sɛ ɔmmɛgye me.",
+        "Dɔ a enni awiei! Mɛto N'ayeyi,",
+        "Nyame dɔ Ne mma, ɔdɔ me nso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "ɔmaa m' akwaaba, Mmɔb'rɔhun' 'sɛm ni;",
+        "ɔmaa m' akwaaba, ɔs'ro nne ni.",
+        "Dɔ a enni awiei! Mɛto N'ayeyi,",
+        "Nyame dɔ Ne mma, ɔdɔ me nso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Nuonyam ne 'nidi nka daapem dɔ no",
+        "Mmeresanten ne mfesanten ny'naa.",
+        "Dɔ a enni awiei! Mɛto N'ayeyi,",
+        "Nyame dɔ Ne mma, ɔdɔ me nso."
+      ]
+    }
+  ],
+  "revision": 1
+}

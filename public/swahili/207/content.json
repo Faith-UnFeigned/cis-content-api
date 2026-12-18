@@ -1,0 +1,31 @@
+{
+  "index": "207",
+  "number": 207,
+  "title": "Nani Ayafanya Maua",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nani ayafanya maua, maua,",
+        "Nani ayafanya, Mungu juu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nani apambaye machweo, machweo,",
+        "Nani ayapamba, ni Mungu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nani afanya theluji, theluji,"
+      ]
+    }
+  ],
+  "revision": 1
+}

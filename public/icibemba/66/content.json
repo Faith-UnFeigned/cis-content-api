@@ -1,0 +1,57 @@
+{
+  "index": "066",
+  "number": 66,
+  "title": "We Kasuba Katemwikwa",
+  "title_english": "O Happy Day",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "We kasuba katemwikwa, Lintu nasalile Yesu;",
+        "Nomba umutima wandi, Ukalanda luse lwakwe,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kasuba kasuba, Lintu Yesu ansambile;",
+        "Ansambilishe 'kupepa, Nokusekela konse pe;",
+        "Kasuba kasuba, Lintu Yesu ansambila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nomba umulandu wapwa, ali wandi ine wakwe;",
+        "Atangile ndemukonka, Pantu ali Mupusushi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kasuba kasuba, Lintu Yesu ansambile;",
+        "Ansambilishe 'kupepa, Nokusekela konse pe;",
+        "Kasuba kasuba, Lintu Yesu ansambila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "We mutima wandi tusha, Pantu wasalile Yesu;",
+        "Wipilibuka kabili, Akakupela fisuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kasuba kasuba, Lintu Yesu ansambile;",
+        "Ansambilishe 'kupepa, Nokusekela konse pe;",
+        "Kasuba kasuba, Lintu Yesu ansambila."
+      ]
+    }
+  ],
+  "revision": 1
+}

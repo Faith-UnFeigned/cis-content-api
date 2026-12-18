@@ -1,0 +1,50 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Mudzimu unoyera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mudzimu unoyera,",
+        "Unotitungamira",
+        "Uripetyo maKristu,",
+        "Vateweri vaJesu",
+        "Vaneti vanofara,",
+        "M’dzimu unodayidza",
+        "Wati, \"Vafambi uya\",",
+        "\"Nditewere kumusha\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unesu dzese nguva,",
+        "Unoda kubatsira",
+        "Musatisiye tega,",
+        "Tirikufamba m’dima",
+        "Dambudzo rinouya,",
+        "Mwoyo inozoneta",
+        "Wati, \"Vafambi uya\",",
+        "\"Nditewere kumusha\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Apo edu mazuva,",
+        "E mabasa apera",
+        "Basi kunozosara,",
+        "Kuyenda’ko kudenga",
+        "Kufunga ngemazita,",
+        "Kuti isu tanyorwa?",
+        "Wati, \"Vafambi uya\",",
+        "\"Nditewere kumusha\""
+      ]
+    }
+  ],
+  "revision": 1
+}

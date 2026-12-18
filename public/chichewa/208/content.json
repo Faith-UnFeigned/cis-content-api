@@ -1,0 +1,77 @@
+{
+  "index": "208",
+  "number": 208,
+  "title": "Usamanong’ona",
+  "title_english": "Be Silent! Be Silent!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Usamanong’ona M’kacisi muno!",
+        "Udzikhala cete, Kumvetseratu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyang’ma (tu), Nyang’ama (tu),",
+        "Poyenda muno",
+        "Popeza (tu), m’nyumba (tu)",
+        "Ya Mlungu wathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Udzikhala cete malo ano",
+        "Cifukwa Ambuye aona iwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyang’ma (tu), Nyang’ama (tu),",
+        "Poyenda muno",
+        "Popeza (tu), m’nyumba (tu)",
+        "Ya Mlungu wathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Udzidzicepetsa popempherapo;",
+        "Cifukwa Ambuye amvera iwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyang’ma (tu), Nyang’ama (tu),",
+        "Poyenda muno",
+        "Popeza (tu), m’nyumba (tu)",
+        "Ya Mlungu wathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ganiza zabwino za Mlungu wathu,",
+        "Dikira, numvere uthenga wace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyang’ma (tu), Nyang’ama (tu),",
+        "Poyenda muno",
+        "Popeza (tu), m’nyumba (tu)",
+        "Ya Mlungu wathu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,58 @@
+{
+  "index": "227",
+  "number": 227,
+  "title": "Esiphambanweni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "UMsindisi wangophela, Yaf’ iNkosi yami;",
+        "Wazidela, wangifela, Ngi sindiswe nami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esiphambanweni, ngabon’ ukukhanya,",
+        "Umthwalo wehliziyo wacasha (wacasha)",
+        "Kwaku lapho ngakholwa ngabona ,",
+        "Manje ngi yathaba impela!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngenxa yem’sebenzi yami, Yek’ uthando lomsa!    Walenga Yena emthini, Ku yamangalisa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esiphambanweni, ngabon’ ukukhanya,",
+        "Umthwalo wehliziyo wacasha (wacasha)",
+        "Kwaku lapho ngakholwa ngabona ,",
+        "Manje ngi yathaba impela!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Usizi kaluhlawuli Elami icala;",
+        "’Nkosi, nguWe inhlawulo ‘Ngi yazinikela!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Esiphambanweni, ngabon’ ukukhanya,",
+        "Umthwalo wehliziyo wacasha (wacasha)",
+        "Kwaku lapho ngakholwa ngabona ,",
+        "Manje ngi yathaba impela!"
+      ]
+    }
+  ],
+  "revision": 1
+}

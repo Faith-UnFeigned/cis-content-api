@@ -1,0 +1,68 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Yesu U A Mpfuna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "1, Yesu U a mpfuna, na Bivhili i ralo;",
+        "Vhana ndi vha Murena, Maanda avho ndi Ene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ya pfuna, U a pfuna nne;",
+        "Yesu ya pfuna, I ralo Bivhili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "2, Yesu U a mpfuna, ndi Ene O ’pfelaho;",
+        "Muvula litadulu, ntanzwe zwivhini zwanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ya pfuna, U a pfuna nne;",
+        "Yesu ya pfuna, I ralo Bivhili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu U a mpfuna, naho ndi mulwadze-vho;",
+        "Musi ndi matunguni, U ilafha nne-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ya pfuna, U a pfuna nne;",
+        "Yesu ya pfuna, I ralo Bivhili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu U a mpfuna, arali nda mu funa;",
+        "U da hawe hu tsini, A da a dzhia nne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ya pfuna, U a pfuna nne;",
+        "Yesu ya pfuna, I ralo Bivhili."
+      ]
+    }
+  ],
+  "revision": 1
+}

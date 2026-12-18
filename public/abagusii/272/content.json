@@ -1,0 +1,65 @@
+{
+  "index": "272",
+  "number": 272,
+  "title": "Nayeigure Ense",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nayeigure ense, Egotoka are,",
+        "Nomochi' omuya as' enkoro;",
+        "Yes'oyoagachire, Aria titogokwa,",
+        "Nense totakogota rinde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Totagote totagote,",
+        "'Nse ase totagote rinde;",
+        "Totagote totagote,",
+        "'Nse ase totagote rinde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "As'ens'eyi'engiya 'se totatayaye,",
+        "Toigwanane rioka botambe;",
+        "Totogi'Omogambi, s'ogotera rioka,",
+        "Nense ase totakwe rinde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Totagote totagote,",
+        "'Nse ase totagote rinde;",
+        "Totagote totagote,",
+        "'Nse ase totagote rinde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Merem'ekoera tonyore egutwa,",
+        "'Mechando n'amatemwa aere;",
+        "Bororo boere, mariogi aigwanane,",
+        "Nabanchwa abakwete kare."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Totagote totagote,",
+        "'Nse ase totagote rinde;",
+        "Totagote totagote,",
+        "'Nse ase totagote rinde."
+      ]
+    }
+  ],
+  "revision": 2
+}

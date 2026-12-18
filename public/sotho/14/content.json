@@ -1,0 +1,54 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Utloang Lipeni Li Ea Oa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Utloang peni lia oa, mamelang li ’oa;",
+        "Tsohle ke tsa Jesu, O tla li nka tsohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ts’ere, ts’ere ts’ere, ts’ere, utloang li ea oa,",
+        "Tsohle ke tsa Jesu, O tla li nka tsohle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ts’ere, ts’ere fela, mo liatlanyaneng,",
+        "Re li neha Jesu, re bana ba Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ts’ere, ts’ere ts’ere, ts’ere, utloang li ea oa,",
+        "Tsohle ke tsa Jesu, O tla li nka tsohle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka ha re le bana, re na le peni; ’e ha re holile, re tla eketsa.",
+        "Le ha li le ’nyane, re ea mo rata; O nka mpho ea rona, A",
+        "bososela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ts’ere, ts’ere ts’ere, ts’ere, utloang li ea oa,",
+        "Tsohle ke tsa Jesu, O tla li nka tsohle."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,56 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "M'anidaso Ny'naa Ne Nyame",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M'anidaso ny'naa ne Nyame;",
+        "ɔhyɛ m'ahotoso den,",
+        "ɔhwɛ me so akwan ny'naa mu",
+        "'Ma me nea eye nkutoo.",
+        "Nyankopɔn nko ara",
+        "Ná ɔgye m' koma yɛ Ne de."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nipa 'hantan ne fam 'nuonyam,",
+        "Nkrantɛ ne kyɛw di n' huammɔ;",
+        "Nea osiam ho fif'ri hyehyɛ,",
+        "Abanten ny'naa dwiri gu.",
+        "Nso Nyame tumi no",
+        "Ne m'abanten b're biara."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Onyame yieyɛ tim hɔ daa,",
+        "Ne nyansa mu dɔ kɛse;",
+        "'Nuonyam, hann ne nkwa wɔ Ne ho;",
+        "Ahoɔfɛ senŋ fi Ne mu.",
+        "ɔdɔ wɔ Ne nsā ano,",
+        "Ahosɛpɛ tie Ne fre."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ma onipa mmɔ ayeyi",
+        "Afɔre mma Nyame daa;",
+        "Ayeyi mforo nkɔ s'ros'ro,",
+        "Ne Ba Kristo 'kyɛde n' nti.",
+        "Kristo frɛ obiara:",
+        "Mo 'kyidifo munnhintiw."
+      ]
+    }
+  ],
+  "revision": 1
+}

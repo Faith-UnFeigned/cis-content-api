@@ -1,0 +1,39 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "Nke Ke Tshwane Le Jeso",
+  "title_english": "More Like Jesus",
+  "hymnal_references": "CS 286 AH 109",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nke ke swane le Jeso, Yena Morena wa ka",
+        "Ntlatše khutšo, lerato, Ke be pelo-tshekegi",
+        "Nke ke swane le Jeso, Ge ke le mo lefaseng",
+        "Ke humanege moyeng, Dula le nna M'phološi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ge nonyana e Ila, O e leba ka mogau",
+        "O bona le tše wago, Ruri o tlo nkwa le nna",
+        "O diša tsela ya ka, A tle a e lokiše",
+        "Ke tŠoma kgalalelo, Dula le nna M'phološi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nke ke swane le Jeso, Ke be bjalo ka mehla",
+        "Ke rata go ikhutša, Meetsing a itshekileng",
+        "Ke be ya tšwetšweng leswa, ka thato ya ga Jeso",
+        "Ke humile tumelong, Dula le nna M'phološi"
+      ]
+    }
+  ]
+}

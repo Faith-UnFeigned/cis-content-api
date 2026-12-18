@@ -1,0 +1,85 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Phološa Ba Ba Hwago",
+  "title_english": "Rescue The Perishing",
+  "hymnal_references": "CH 623",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Phološa ba ba hwago, Ba hlokomele",
+        "Ba phamoleng sebeng le lebitleng",
+        "Llelang basenyi, Tsošang ba welego",
+        "Ba botšeng ka Jeso M'phološi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Phološang bao ba hwago",
+        "Ba hlokomeleng",
+        "Jeso o kgaugelo",
+        "O a boloka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le ge ba monyatša, O ba letile",
+        "O letile ba ba sokologago",
+        "Ba lekeng ka maatla, Le ka bonolo",
+        "O tlo swarela ba ba dumelago"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Phološang bao ba hwago",
+        "Ba hlokomeleng",
+        "Jeso o kgaugelo",
+        "O a boloka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka pelong ya motho eo a lego tekong",
+        "Go fihlilwe se se ka bolokago",
+        "Angwe ka lerato, le pelotshekegi",
+        "Ba tlo boela ba tsoga gape"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Phološang bao ba hwago",
+        "Ba hlokomeleng",
+        "Jeso o kgaugelo",
+        "O a boloka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Phološang ba ba hwago, Go la swanetše",
+        "Morena o tlo le nea maatla",
+        "Tseleng e sesane ka boikokobetšo",
+        "Ba botšeng gore M'phološi o hwile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Phološang bao ba hwago",
+        "Ba hlokomeleng",
+        "Jeso o kgaugelo",
+        "O a boloka"
+      ]
+    }
+  ]
+}

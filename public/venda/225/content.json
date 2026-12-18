@@ -1,0 +1,76 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Imani Sa Muhali",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mukriste vuwa! U ralo Murena,",
+        "ditame nga mafumo na tshitangu,",
+        "Ni yo lwa na mulingi ni sa ofhi,",
+        "Ni vhe muhali ni tshi livha swina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imani-ha sa muhali",
+        "Imani no livhana na swina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni tshi livhana na khombo ni thanye,",
+        "Ni funa u kunda mmbi dza swiswi,",
+        "Ni furalele, tshitangu tshi hone,",
+        "Ni vhe muhali, ni tshi livha swina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imani-ha sa muhali",
+        "Imani no livhana na swina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lwelani fhungo la Murena wanu,",
+        "Ilwani u swikela vhufheloni",
+        "Hune a ni isa ni ye no thanya,",
+        "Ni vhe muhali ni tshi livha swina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imani-ha sa muhali",
+        "Imani no livhana na swina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Futelelani Murena u tsini,",
+        "U do ni nea Maanda na tshilidzi,",
+        "Lufuno lu elaho sa mulambo,",
+        "Ni vhe muhali, ni tshi livha swina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Imani-ha sa muhali",
+        "Imani no livhana na swina."
+      ]
+    }
+  ],
+  "revision": 1
+}

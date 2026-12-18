@@ -1,0 +1,38 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Num Berço de Palha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Num berço de palha dormia Jesus,",
+        "0 meigo Menino, coberto de luz,",
+        "Num rude presépio, à noite, em Belém,",
+        "Enquanto as estrelas brilhavam além."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Acorda o Menino o gado a mugir,",
+        "Mas Ele não chora, Se põe a sorrir.",
+        "Eu Te amo, Menino nascido em Belém;",
+        "Ó, guia meus pés no caminho do bem."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bem perto de nós permanece, ó Senhor,",
+        "Guardando-nos sempre com Teu santo amor;",
+        "Contigo queremos pra sempre ficar;",
+        "Ó, dá-nos entrada no Teu doce lar."
+      ]
+    }
+  ],
+  "revision": 1
+}

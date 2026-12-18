@@ -1,0 +1,56 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Khanyisani Izibani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U yakhany’ umsa ka Baba U vel’ endlini yAkhe,",
+        "Kodzwa thina u si phile Si khanye phansi lapha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khanyisani izibani Ku bonwe ngaphesheya!",
+        "Kumbe u yashon’ omunye,",
+        "U ngamsindisa yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngenxa yesono ku mnyama S’chlelwe ‘zinhlupheko,",
+        "Kad’ elindele amehlo Ukubon’ ukukhanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khanyisani izibani Ku bonwe ngaphesheya!",
+        "Kumbe u yashon’ omunye,",
+        "U ngamsindisa yena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lungis’ is’bani, mfowethu Ye, omunye u khona",
+        "Ozamayo ukungena Emthimbeni we Wundlu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khanyisani izibani Ku bonwe ngaphesheya!",
+        "Kumbe u yashon’ omunye,",
+        "U ngamsindisa yena."
+      ]
+    }
+  ],
+  "revision": 1
+}

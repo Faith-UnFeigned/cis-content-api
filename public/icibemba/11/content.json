@@ -1,0 +1,85 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ndemukonka Mwe Katula",
+  "title_english": "I Will Follow Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndemukonka mwe Katula,",
+        "Lintu fye M'ntangilila.",
+        "Konse fye muntangilila,",
+        "Mwe Mfumu ndemukonka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndemukonka mwe Katula,",
+        "Mwamfwilile ine,",
+        "Nangu bonse bamufilwa,",
+        "Lelo ine nkakonka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nangu nshila yalikosa,",
+        "Nangu nshila takuli,",
+        "Mwalintangilile kale,",
+        "Nomba ndemukonka pe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndemukonka mwe Katula,",
+        "Mwamfwilile ine,",
+        "Nangu bonse bamufilwa,",
+        "Lelo ine nkakonka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nangu ndemona macusho,",
+        "Kutunkwa na satana;",
+        "Ndebukisha mwalitunkwa,",
+        "Ndemukonka nshiku pe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndemukonka mwe Katula,",
+        "Mwamfwilile ine,",
+        "Nangu bonse bamufilwa,",
+        "Lelo ine nkakonka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nangu mwanjita kuli 'ne,",
+        "Kuleko mweo wandi,",
+        "Mwapitilile pa ntanshi,",
+        "Ndemukonka no kwanga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndemukonka mwe Katula,",
+        "Mwamfwilile ine,",
+        "Nangu bonse bamufilwa,",
+        "Lelo ine nkakonka"
+      ]
+    }
+  ],
+  "revision": 1
+}

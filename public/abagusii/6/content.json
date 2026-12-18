@@ -1,0 +1,59 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Tata Twagochera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tata twagocheire, Intwe twaremeirwe;",
+        "Nay'obotamero, Twasoroire.",
+        "'Nse'ger'omosunte, Eker'otario;",
+        "Kab'Omoremi'oito, Tat'o'bonsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tata twagocheire, totoombia",
+        "'Gw'ogosaba gwaito ntw'abareu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Totorie Korw'as' ababisa n'obobe;",
+        "Nay'obotimok'as' okogania.",
+        "'Se chitang'utang'u n'obwor'otoremie;",
+        "'Se chinguru chiao otokong'ie."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tata twagocheire, totoombia",
+        "'Gw'ogosaba gwaito ntw'abareu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Toe 'buya bwao tob'abao bori;",
+        "Tami'amagor'aito korw'ebibe.",
+        "Twasoroire torae goika tobue;",
+        "Tomeny'amo nay'eng'umbu engiya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tata twagocheire, totoombia",
+        "'Gw'ogosaba gwaito ntw'abareu."
+      ]
+    }
+  ],
+  "revision": 2
+}

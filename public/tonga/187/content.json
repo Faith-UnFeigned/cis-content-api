@@ -1,0 +1,33 @@
+{
+  "index": "187",
+  "number": 187,
+  "title": "Lwiimbo Lwakwaandaana",
+  "title_english": "Our Parting Hymn",
+  "hymnal_references": "CS 382 AH 25 CH 34",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mufutuli lino twakwiimbila I lwimbo lwesu ilwakwaandana;",
+        "Twakulumbaizya notukomba I jwi lyalumuno tulipegwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tupe luumuno notweenda Mulindiwe tumane musinzo;",
+        "Bamba milimo a myoyo yesu no tulyokezya munganda ino ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tupone mu lumuno lyonse, Kotuumuzya swe mukulila,",
+        "Mwa kutwambila kuti kwamana, Mwami tu bole ku Kulyokezya"
+      ]
+    }
+  ]
+}

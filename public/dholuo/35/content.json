@@ -1,0 +1,88 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Paruru Nying Yesu Koro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Paruru nying Yesu koro,",
+        "un jopiny machandore;",
+        "Enomiu doko mamor,",
+        "paruru nyinge koro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyinge ber moloyo,",
+        "Nyingeno wageno ka;",
+        "Nyinge ber moloyo",
+        "(Nyinge ber, ober moloyo)",
+        "Nyingeno wageno ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Paruru nying Yesu pile,",
+        "Enogeng`nu maricho;",
+        "Ka temruok odwaro lou,",
+        "Lamuru gi nyingeno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyinge ber moloyo,",
+        "Nyingeno wageno ka;",
+        "Nyinge ber moloyo",
+        "(Nyinge ber, ober moloyo)",
+        "Nyingeno wageno ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Paruru nying Yesu koro,",
+        "E manyalo konyou;",
+        "Ka orwakowa gi ng`uono,",
+        "Paruru nying Yesu Ruoth."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyinge ber moloyo,",
+        "Nyingeno wageno ka;",
+        "Nyinge ber moloyo",
+        "(Nyinge ber, ober moloyo)",
+        "Nyingeno wageno ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "En Ruodh ruodhi wanadende,",
+        "ka wagone chongwa piny;",
+        "Kucha e pinyruoth mar polo,",
+        "Ka wuodhwa me piny rumo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyinge ber moloyo,",
+        "Nyingeno wageno ka;",
+        "Nyinge ber moloyo",
+        "(Nyinge ber, ober moloyo)",
+        "Nyingeno wageno ka."
+      ]
+    }
+  ],
+  "revision": 2
+}

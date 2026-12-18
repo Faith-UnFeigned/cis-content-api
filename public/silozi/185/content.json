@@ -1,0 +1,44 @@
+{
+  "index": "185",
+  "number": 185,
+  "title": "Moya Waka, Lumba Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moya wa ka lumba Jesu, U mufe nubu ya hao,",
+        "Wa puluswa, wa swalelwa; ki man' ya ta ku fita?",
+        "Lumba Jesu! Lumba Jesu! Mulena wa kamita!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U mu lumbe ka sishemo sa ku bo Ndat'a luna,",
+        "U mu lumbe wa kamita ya liyeha ku nyema.",
+        "Lumba Jesu! Lumba Jesu! Ya sepahala luli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu swana ni lipalisa ze fefulwa ki moya,",
+        "Batu ha banze ba yunda, Mulimu ha fetuhi.",
+        "Lumba Jesu! Lumba Jesu! Wa kamita ni mita!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mang'eloi a mu lutuse mina mu Mu bonanga,",
+        "Lizazi ni wena kweli , a mu Mu showelele.",
+        "Lumba Jesu! Lumba Jesu! Lu lumbe kamukana."
+      ]
+    }
+  ],
+  "revision": 1
+}

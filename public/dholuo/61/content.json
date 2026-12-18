@@ -1,0 +1,65 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Osiep Manade, En Mor Manade",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Osiep manade, en mor manade,",
+        "Ka iyiengori kuom Ruoth Yesu.",
+        "En gweth manade, en kuwe manade,",
+        "Ka iyiengori kuom Ruoth Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yiengri, yiengri",
+        "Kigeno Yesu ma Ruodhi;",
+        "Yiengri, yiengri, yiengri",
+        "kuom Yesu ma nyaka chieng`."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anyalo wuotho e yorno madiny,",
+        "Ka ayiengora kuom Ruoth Yesu;",
+        "En yo maber madhiyo kar ngima",
+        "Ka iyiengori kuom Ruoth Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yiengri, yiengri",
+        "Kigeno Yesu ma Ruodhi;",
+        "Yiengri, yiengri, yiengri",
+        "kuom Yesu ma nyaka chieng`."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Onge gimoro monego aluor",
+        "Ka ayiengora kuom Ruoth Yesu.",
+        "Ruoth nobed koda ndalo duto te,",
+        "Ka ayiengora kuom Ruoth Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yiengri, yiengri",
+        "Kigeno Yesu ma Ruodhi;",
+        "Yiengri, yiengri, yiengri",
+        "kuom Yesu ma nyaka chieng`."
+      ]
+    }
+  ],
+  "revision": 2
+}

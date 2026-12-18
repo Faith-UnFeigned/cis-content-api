@@ -1,0 +1,84 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Okwe! Kasi Wavuni Walinkhu?",
+  "title_english": "Where Are The Reapers?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Okwe! kasi wavuni walinkhu?",
+        "Wavune uweme m'charu ichi,",
+        "Mu unenesko wateetenge,",
+        "watoketoke vuna yimale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka mwa wavuni n 'njani wize,",
+        "Tovwirane pakuwezga vyakurya,",
+        "Wavwire n'njani pa kuronga?",
+        "Nchinda ziweme m'charu ichi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rutani m'wapenje mu zinthowa,",
+        "Trigu walimo mkati mu dulu,",
+        "Mpenjeso waliyose mi' wagurwe,",
+        "Muunganyire wose kuchanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka mwa wavuni n 'njani wize,",
+        "Tovwirane pakuwezga vyakurya,",
+        "Wavwire n'njani pa kuronga?",
+        "Nchinda ziweme m'charu ichi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu minda yose vyakurya vyacha,",
+        "Charu chikulindilira vuna,",
+        "Wavuni mbachoko mlimo ng' kuru,",
+        "Para tachedwa vinangikenge"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka mwa wavuni n 'njani wize,",
+        "Tovwirane pakuwezga vyakurya,",
+        "Wavwire n'njani pa kuronga?",
+        "Nchinda ziweme m'charu ichi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zani na vikwanju imwe mose,",
+        "Muunganye pamoza vyakurya,",
+        "Mtoketoke mpaka Fumu yize,",
+        "Kuti mkakondwe nayo kuchanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka mwa wavuni n 'njani wize,",
+        "Tovwirane pakuwezga vyakurya,",
+        "Wavwire n'njani pa kuronga?",
+        "Nchinda ziweme m'charu ichi."
+      ]
+    }
+  ]
+}

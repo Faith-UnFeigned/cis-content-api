@@ -1,0 +1,53 @@
+{
+  "index": "201",
+  "number": 201,
+  "title": "Mungu Huona Vindege",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mungu huona videge, wanaoanguka,",
+        "Akiwapenda videge, vile hunipenda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunipenda, hunipenda, hunipenda pia,",
+        "Najua ananipenda, niliye mdogo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rangi ya namna nzuri, hupamba maua,",
+        "Akiyapenda maua, vile hunipenda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunipenda, hunipenda, hunipenda pia,",
+        "Najua ananipenda, niliye mdogo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mungu aliyeviumba, videge, maua,",
+        "Hatasahau watoto, kweli huwapenda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hunipenda, hunipenda, hunipenda pia,",
+        "Najua ananipenda, niliye mdogo."
+      ]
+    }
+  ],
+  "revision": 1
+}

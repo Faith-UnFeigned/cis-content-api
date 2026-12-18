@@ -1,0 +1,48 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Jesu Ningwendetee (NZK 29)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ nĩngwendete wee ũtoonga wakwa",
+        "Ikeeno cia mehia nĩihutatĩire",
+        "Nĩ Mwathani Jesũ wahonokirie",
+        "Rĩu nĩngwendeete makĩria mũno"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngoro ĩiyũrĩte wendo mũnene",
+        "Tondũ nĩwaambire kũũnyenda mbere",
+        "ũkĩndutĩra muoyo waku we mwene",
+        "Rĩu nĩngwendeete….makĩria mũno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hĩndĩ ĩrĩa waambirwo mũtharaba-inĩ",
+        "Nĩgetha twoherwo tume mehia-inĩ",
+        "Na nĩ wekĩrirwo thũũmbĩ ya mĩigua",
+        "Rĩu nĩngwendeete….makĩria mũno"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bũrũri mũthaka na itũũro njega",
+        "Rĩrĩa ngaciĩrorera kũrĩa igũrũ",
+        "Ngaaria ndĩ na thũmbĩ ĩrĩa ngekĩra",
+        "Rĩu nĩngwendeete makĩria mũno."
+      ]
+    }
+  ],
+  "revision": 1
+}

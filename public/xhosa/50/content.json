@@ -1,0 +1,53 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Kuya Kube Kuyole",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kukh’ ilizwe elihle mpela, Sesibon’ ukukhanya kwalo;",
+        "U-Bawo wethu ukhona le, Uyasakhela izindlu ke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khona le . . . Phambili . . . Sobuthan’ ezweni elihle;",
+        "Khona le . . . Phambili . . . Sobuthan’ ezweni elihle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siya kuvuma kolonxweme Ingoma ze-Nkosi yaKhona;",
+        "Asoze sibone lusizi, Kwelozwe lilelokuphumla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khona le . . . Phambili . . . Sobuthan’ ezweni elihle;",
+        "Khona le . . . Phambili . . . Sobuthan’ ezweni elihle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku-Bawo wethu ophezulu Saku hlokomisa ngodumo;",
+        "Ngenxa yeso sipho sothando, Nezibusiso ezaKhona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khona le . . . Phambili . . . Sobuthan’ ezweni elihle;",
+        "Khona le . . . Phambili . . . Sobuthan’ ezweni elihle."
+      ]
+    }
+  ],
+  "revision": 1
+}

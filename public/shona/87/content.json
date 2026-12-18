@@ -1,0 +1,65 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Baba Tinouya Kunemwi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Baba tinouya, Munotibatsira,",
+        "Kumwezve hakuna tingaende,",
+        "Pasi pane dima, Imwi musipo’ba,",
+        "Munotinyaradza, Tichengete"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baba tinouya,",
+        "Tinoshaya;,",
+        "Munotibatsira,",
+        "Munotinzwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Munotiponesa kune zvakaipa,",
+        "Mumoyo mutipe kuzorora,",
+        "Hatine masimba, Mutipe kushinga,",
+        "Ruwoko rwesimba, tinobata"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baba tinouya,",
+        "Tinoshaya;,",
+        "Munotibatsira,",
+        "Munotinzwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mutipe’vo mutsa, Wako tinozowa,",
+        "Kuti tinotiza muchitema,",
+        "Mutitungamirire dakara tisvike,",
+        "Kumusha mutsvene, tinogara"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Baba tinouya,",
+        "Tinoshaya;,",
+        "Munotibatsira,",
+        "Munotinzwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

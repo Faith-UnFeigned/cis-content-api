@@ -1,0 +1,84 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Takuli Nakalya",
+  "title_english": "No, Not One",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tatwaba na chibusa nga Yesu takuli nakalya,",
+        "Uinga tuposhe mitima yesu takuli nakalya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alishibo kuchula kwesu twakula sungwa suke se,",
+        "Takwaba na chibusa nga Yesu takuli nakalya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chibusa weswena wa mushilo, takwabo linga Yesu,",
+        "Uwaicefya uwafukisha, takwabo linga Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alishibo kuchula kwesu twakula sungwa suke se,",
+        "Takwaba na chibusa nga Yesu takuli nakalya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Takwaba nshite lyabo kutali, Alaba apepi;",
+        "Takwaba bushikwi lya shibapo, Alaba mupepi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alishibo kuchula kwesu twakula sungwa suke se,",
+        "Takwaba na chibusa nga Yesu takuli nakalya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Takwaba chibuso yo atamfya, Takwaba we nakalya,",
+        "Nangu mubi uyo ashingafwaya, T'akwaba we nakalya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alishibo kuchula kwesu twakula sungwa suke se,",
+        "Takwaba na chibusa nga Yesu takuli nakalya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Tatwakwate chabupe nga Yesu takwaba nakalya;",
+        "Bushe akatila nshi mwishibe Awe ta-kwakabe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alishibo kuchula kwesu twakula sungwa suke se,",
+        "Takwaba na chibusa nga Yesu takuli nakalya"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "U-Yesu Uyandithanda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U-Yes’ uya ndithanda, Itshilo iBhayibhile",
+        "Abantwana ngabaKhe, Ngamandla abo yena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ewe, u-Yesu uya ndithanda.",
+        "Uya ndithanda, Itsho I-Bhayibhile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U-Yes’ uya ndithanda, Yena wandifelayo;",
+        "Ukuvula phezulu, Okuhlamba izono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ewe, u-Yesu uya ndithanda.",
+        "Uya ndithanda, Itsho I-Bhayibhile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U-Yes’ uya ndithanda, Naxa ndigula apha;",
+        "Xa ndise lusizini u-Yesu uyand’ onga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ewe, u-Yesu uya ndithanda.",
+        "Uya ndithanda, Itsho I-Bhayibhile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U-Yes’ uya ndithanda, Ukuba ndiyamthanda,",
+        "Kumsinya ukufika, Aze andithathe mna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ewe, u-Yesu uya ndithanda.",
+        "Uya ndithanda, Itsho I-Bhayibhile."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,83 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Si Vuselele Futhi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si bong’ iNkosi, ngaYo iNdodana",
+        "Yen’ uJesu osifeleyo thina"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Aleluya! Aleluya! Amen",
+        "Aleluya! Aleluya! Si vuse futhi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si bonga Nkosi, NgaY’ uMoya wAkho",
+        "Osibonise uMsindisi ngaWo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Aleluya! Aleluya! Amen",
+        "Aleluya! Aleluya! Si vuse futhi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Akudunyiswe, lona lelo Wundlu",
+        "Elathwala izono zonke zethu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Aleluya! Aleluya! Amen",
+        "Aleluya! Aleluya! Si vuse futhi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Udumo lonke, lube kuWe, Nkosi",
+        "Wena wasithenga ngoaWkho umusa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Aleluya! Aleluya! Amen",
+        "Aleluya! Aleluya! Si vuse futhi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Si vuselele ngal’ uthando lwAkho",
+        "Nemiphefumlo mayivuswe njalo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Aleluya! Aleluya! Amen",
+        "Aleluya! Aleluya! Si vuse futhi!"
+      ]
+    }
+  ],
+  "revision": 1
+}

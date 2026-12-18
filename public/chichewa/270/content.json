@@ -1,0 +1,49 @@
+{
+  "index": "270",
+  "number": 270,
+  "title": "Nkhoswe Yathu",
+  "title_english": "The Comforter With Us",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mpulumutsi potsazika, Ndi mau okonda,",
+        "Msangalatsi, adzakhala Nkhoswe yathu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anadza kudzatikonza, Wansisi, wolola",
+        "Kupeza mmodzi wodekha Apumemo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Timva mau’ce odekha Ocokera m’mwamba,",
+        "Otsutsa chimo odekha aitana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ukoma wonse ndi wace, Cigonjetso conce,",
+        "Ganizo laciyeronso, Zonse nzace."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mzimu wanu waciyero, Mtimvere nsisitu;",
+        "Mukhale m’mtima mwathu, Ana ace."
+      ]
+    }
+  ],
+  "revision": 1
+}

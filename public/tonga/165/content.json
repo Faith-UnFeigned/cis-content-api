@@ -1,0 +1,49 @@
+{
+  "index": "165",
+  "number": 165,
+  "title": "Nda Ku Yanda",
+  "title_english": "I Love Thee",
+  "hymnal_references": "CS 650 AH 357 CH 343 SDAH 236",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda yanda, nda yanda, Nda ku yandisya;",
+        "Ndayanda, Muvuni, Nda yanda Leza;",
+        "Nda yanda, nda yanda, Kuzyiba iwe;",
+        "Milimo I la ku Tondezya oku."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nda seka, nda seka Kambo kabotu!",
+        "Kukomana kwangu, Ta ku kwe ku fwa!",
+        "Nda yeya lubono O lu li kwakwe,",
+        "Nda yanda ku bona Mufutuli ko,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu Mufutuli, Nda yanda kwakwe,",
+        "U li kufutuka, A kukomana,",
+        "Ndi la bula bonse, Izyina lyako;",
+        "Luse lu la ndi pa Ku kambuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nguni u li mbuli Mwami wa Salema;",
+        "U landi yandisya U la ndi gwasya",
+        "Ndi la ku mu lumba A lwimbo lwini,",
+        "Menda a kuseka U landi nwisya."
+      ]
+    }
+  ]
+}

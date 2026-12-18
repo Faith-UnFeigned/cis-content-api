@@ -1,0 +1,53 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Khathulo Yo Thoma",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khathulo yo thoma ngei tadulu, Hu sedzisiswa nga Maanda,",
+        "Hu sengiswa zwivhi na zwivhuya, Murena U a vhona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do ima ra ri mini, ri do ima ra ri mini?",
+        "Ri do mu todesa vhukuma, muimeleli washu-vho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khathulo i thoma kha vho faho, Ha tevhela vha no tshila,",
+        "Zwi tshi bva buguni ya khathulo, Ine a i shumisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do ima ra ri mini, ri do ima ra ri mini?",
+        "Ri do mu todesa vhukuma, muimeleli washu-vho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri do ri mini, hu tshi sedzuluswa zwivhi zwashu zwi khagala,",
+        "Milandu yothe i hatulwa hu si na u do fhindula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri do ima ra ri mini, ri do ima ra ri mini?",
+        "Ri do mu todesa vhukuma, muimeleli washu-vho."
+      ]
+    }
+  ],
+  "revision": 1
+}

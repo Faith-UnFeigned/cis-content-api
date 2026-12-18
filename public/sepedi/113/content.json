@@ -1,0 +1,85 @@
+{
+  "index": "113",
+  "number": 113,
+  "title": "Jeso O A Bitša",
+  "title_english": "Calling",
+  "hymnal_references": "CH 563",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ka bonolo Jeso o a go bitša",
+        "O bitša wena le nna",
+        "O letile monyakong wa pelo",
+        "'Letile wena le nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlang gae, tlang gae",
+        "Lena ba tennweng, Tlang gae",
+        "Ka bonolo Jeso o a go bitša",
+        "Modiradibe tla gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re duletšeng Jeso a re kgopela",
+        "A rapelela rena",
+        "Re diegelang go kwa mogau",
+        "Mogau wa 'go le nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlang gae, tlang gae",
+        "Lena ba tennweng, Tlang gae",
+        "Ka bonolo Jeso o a go bitša",
+        "Modiradibe tla gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nako e akgofile e a feta",
+        "E feta wena le nna",
+        "Meriti ya tla bošego bja lehu",
+        "Di tela wena le nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlang gae, tlang gae",
+        "Lena ba tennweng, Tlang gae",
+        "Ka bonolo Jeso o a go bitša",
+        "Modiradibe tla gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gopola ka tshepišo e makatšang",
+        "Tshepišo ya 'go le nna",
+        "Le ge re sentše O a re swarela",
+        "Swarela wena le nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tlang gae, tlang gae",
+        "Lena ba tennweng, Tlang gae",
+        "Ka bonolo Jeso o a go bitša",
+        "Modiradibe tla gae"
+      ]
+    }
+  ]
+}

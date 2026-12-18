@@ -1,0 +1,53 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Ndzi Hundza Hi Le Xivandlen",
+  "title_english": "Vale Of Beulah",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Hundza Hi Le Xivandlen Lexi Nga Xoxe, Lexi Hi Xona Xivandla Xo Wisela Kona,",
+        "Ndlela Yi Khavisiwile Hi Swona Swiluva, Muponisi Ndzi Hlayise Ndleleni Hinkwayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xivandleni Xo Rhula Xi Na Nkoka Ka Mina.",
+        "Ndzi Vona Vugimamusi Bya Tiko Ro Xonga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Xinyami A Xi Kumeki Ndlelen Ya Ntiyiso, Yesu U Voninga Ndlela Hi Ku Vonakala,",
+        "Va Dzunisa Hi Tsaka Kona Etilweni, Marito Yo Nandziha Ya Huma Exivandleni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xivandleni Xo Rhula Xi Na Nkoka Ka Mina.",
+        "Ndzi Vona Vugimamusi Bya Tiko Ro Xonga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muti Wa Voninga Naswona Wu Khatisa Mahlo, Ndzi Ta Tshama Ndzi Tsakile Na Ye Hosi Yesu,",
+        "Ndzi Tshinela Kona Hubyeni Ya Mfumu Wakwe, Hi Vona Ndlela Leyi Yisaka Etilweni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xivandleni Xo Rhula Xi Na Nkoka Ka Mina.",
+        "Ndzi Vona Vugimamusi Bya Tiko Ro Xonga."
+      ]
+    }
+  ]
+}

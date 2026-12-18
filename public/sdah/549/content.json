@@ -1,0 +1,38 @@
+{
+  "index": "549",
+  "number": 549,
+  "title": "Loving Shepherd of Thy Sheep",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Loving Shepherd of Thy sheep,",
+        "Keep Thy lamb, in safety keep;",
+        "Nothing can Thy power withstand;",
+        "None can pluck me from Thy hand."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Loving Shepherd, ever near,",
+        "Teach Thy lamb Thy voice to hear;",
+        "Suffer not my steps to stray",
+        "From the straight and narrow way."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Where Thou leadest I would go,",
+        "Walking in Thy steps below,",
+        "Till within the heavenly fold",
+        "I my Shepherd shall behold."
+      ]
+    }
+  ],
+  "revision": 1
+}

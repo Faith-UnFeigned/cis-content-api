@@ -1,0 +1,68 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Ubuso Nobuso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ubusobuzobukana, NoKrestuuMsindisi",
+        "Ngizakuthab’ ukumbona uJesuong’uMfeli"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ubusobuzobukana, Ngaphesheyakwomkhathi",
+        "Ubusobuzobukana, NoJes’ ekupheleni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Laphang’ bona kalufifi, Ku khon’ okusithayo;",
+        "Ngelang’ elingeluvivi, Ngobon’ Okhazim’layo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ubusobuzobukana, Ngaphesheyakwomkhathi",
+        "Ubusobuzobukana, NoJes’ ekupheleni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngizojabul’ ukubona, Kon’ okungaziwayo;",
+        "Konkekokhanyiswakhona, Ku phel’ okuhluphayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ubusobuzobukana, Ngaphesheyakwomkhathi",
+        "Ubusobuzobukana, NoJes’ ekupheleni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ubusobuzobukana, NaYeuMhlengiwami;",
+        "Ngobukananjalomina, NaY’ uMsindisiwami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ubusobuzobukana, Ngaphesheyakwomkhathi",
+        "Ubusobuzobukana, NoJes’ ekupheleni."
+      ]
+    }
+  ],
+  "revision": 1
+}

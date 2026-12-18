@@ -1,0 +1,44 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Ha Nka Ke Ka U Tlohela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha nka ke ka u lesa, ha ke na ho u lahla,",
+        "Ke tla u hula, ke boloke, ka baka la lebitso la ka.",
+        "U se ke ua ts’aba bobe u nke keletso ea ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ha u tleloa ke lifefo, u mpitsetse thapelong,",
+        "Ke tla u nka matsohong, tiisong ea hlokomelo,",
+        "Le melekong, le melekong, ke ntlafaletsoe tsela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ho le khanya holimo, le uena u le khanyeng,",
+        "Thabo e le kalo ka ka noka, tsohle e le nyakallo hle,",
+        "Ke tla ba le uena, ke tla ba le uena, ke hule khato tsa’u."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha moea o tepeletse, o tletse mahlomola,",
+        "Hohle ho thibane ts’o ke tla khantsa,",
+        "Le folaga le folaga ea rato la ka e bonoe."
+      ]
+    }
+  ],
+  "revision": 1
+}

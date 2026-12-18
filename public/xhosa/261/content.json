@@ -1,0 +1,53 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Ntili Entle Yase-Eden",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntili entle yase-Eden, Imnandi emini;",
+        "Kwintliziy’ ediniweyo Izis’ ukuphila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntili entle yase-Eden, Khaya lobumnandi;",
+        "Xa ndifikelwe zinkathazo, Ndicing’ obo bumnandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kontliziyo ikhalayo Iyakhany’ imini;",
+        "Inengoma yengelosi, Izis’ ubumnandi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntili entle yase-Eden, Khaya lobumnandi;",
+        "Xa ndifikelwe zinkathazo, Ndicing’ obo bumnandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nal’ ikhaya loMsindisi, Nabathengwa balo;",
+        "Abo bathengwa ngegazi Bavum’ ingom’ entsha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntili entle yase-Eden, Khaya lobumnandi;",
+        "Xa ndifikelwe zinkathazo, Ndicing’ obo bumnandi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Se Kope Seipato",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Se Kope Seipato, Go Tiro E Kgolo;",
+        "Leta go diris’wa Kwa Modimo O’isang.",
+        "Taletso ya Gwagwe O ntse O e newa;",
+        "Amogela, mme go Molemo go dira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tla, ao, tla (janong); Se kope seipato;",
+        "Tla, ao, tla (janong); Leta go diris’wa.",
+        "Se kope seipato, Karabo e ka re:",
+        "’Sentse rato lwa Me, Ga O ye ’godimong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Se Kope Seipato, Morena Oa Bitsa,",
+        "Ka O ntse O gana, O Mo utlwe janong.",
+        "Masimo masweu, Badiri b’otlana,",
+        "O itumelele Tiro ya Morena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tla, ao, tla (janong); Se kope seipato;",
+        "Tla, ao, tla (janong); Leta go diris’wa.",
+        "Se kope seipato, Karabo e ka re:",
+        "’Sentse rato lwa Me, Ga O ye ’godimong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Se Kope Seipato, Go Diphatsa Tiego;",
+        "Rato lo nyaditsweng, Lo tla ela ruri.",
+        "Fa tshwaro e bitsa, Mme e supa tsela,",
+        "Fa Jes’ A rapela, Tla O itshwarelwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tla, ao, tla (janong); Se kope seipato;",
+        "Tla, ao, tla (janong); Leta go diris’wa.",
+        "Se kope seipato, Karabo e ka re:",
+        "’Sentse rato lwa Me, Ga O ye ’godimong."
+      ]
+    }
+  ],
+  "revision": 1
+}

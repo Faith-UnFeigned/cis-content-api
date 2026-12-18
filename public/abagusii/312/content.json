@@ -1,0 +1,48 @@
+{
+  "index": "312",
+  "number": 312,
+  "title": "Bono Bwairire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bono bwairire Riagorobire;",
+        "Tobiswe naende 'Mosunte ime."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bono natorore Ching'enang'eni;",
+        "Ebitongwa bionsi Nkorara bire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Renda abarwaire N'abakoromwa;",
+        "'S'amaber'amange Tiga tomiamie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ase obotuko 'Malaik'ao",
+        "Bache batorende Gatwararire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Erio agwo mambia Gatokoboka,",
+        "Tore abachenu 'S'obosio bwao."
+      ]
+    }
+  ],
+  "revision": 2
+}

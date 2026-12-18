@@ -1,0 +1,68 @@
+{
+  "index": "044",
+  "number": 44,
+  "title": "Hakuna Rafiki Kama Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hakuna rafiki kama Yesu, hakuna, hakuna,",
+        "Tabibu mwingine wa rohoni, hakuna, hakuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ajua shida zetu, daima ataongoza,",
+        "Hakuna rafiki kama Yesu, hakuna, hakuna,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakati ambapo hapo yeye, hapana, hapana,",
+        "Wala giza kututenga naye, hapana, hapana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ajua shida zetu, daima ataongoza,",
+        "Hakuna rafiki kama Yesu, hakuna, hakuna,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aliyesahauliwa naye, hakuna, hakuna,",
+        "Mkosaji asiyempenda, hakuna, hakuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ajua shida zetu, daima ataongoza,",
+        "Hakuna rafiki kama Yesu, hakuna, hakuna,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kipawa kama Mwokozi wetu, hakuna, hakuna,",
+        "Ambaye atanyimwa wokovu, hakuna hakuna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu ajua shida zetu, daima ataongoza,",
+        "Hakuna rafiki kama Yesu, hakuna, hakuna,"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,32 @@
+{
+  "index": "253",
+  "number": 253,
+  "title": "Mona Kakumba Musuma",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mo-na Kakumba Aima, Kakumba musuma;",
+        "A-leite-Mpanga shakwe, Ukuyakuntwali."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le-ka shise kuli ine, Imfumwileita,",
+        "Kuti shikwatyo bupalo, Eco Aishile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twa-baleta ku-li Imwe, Mu-maboko yenu,",
+        "Twasekela tuli benu benu fye penape."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,83 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Ri Renda Khotsi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ri renda Khotsi nga Murwa wawe-vho,",
+        "Nga Yesu we a fela-vho na rine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, Haleluya, Haleluya, Amen.",
+        "Haleluya, Haleluya, Ri vusuluswe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ri renda Khotsi, nga Muya waWe,",
+        "We a ri vhonisa Mutshidzi washu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, Haleluya, Haleluya, Amen.",
+        "Haleluya, Haleluya, Ri vusuluswe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dzithendo dzothe, kha yone Ngwana-vho,",
+        "Ye ya hwala zwivhi zwothe zwa shango."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, Haleluya, Haleluya, Amen.",
+        "Haleluya, Haleluya, Ri vusuluswe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ri fhembeledzwa nga lufuno lwawe,",
+        "Vhutshilo hashu vhu vusuluswe-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, Haleluya, Haleluya, Amen.",
+        "Haleluya, Haleluya, Ri vusuluswe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Khuliso yothe na dzithendo dzothe,",
+        "Kha Uyo we a ri rengulula-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Haleluya, Haleluya, Haleluya, Amen.",
+        "Haleluya, Haleluya, Ri vusuluswe"
+      ]
+    }
+  ],
+  "revision": 1
+}

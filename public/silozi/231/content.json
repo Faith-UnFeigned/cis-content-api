@@ -1,0 +1,53 @@
+{
+  "index": "231",
+  "number": 231,
+  "title": "Musa Wa Ndata Luna Wa Kanya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musa wa Ndate wa kanya, O zwa mwa ndu ya kanya,",
+        "Mi lu fiwa puluko ya liseli fa likamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maseli ake a tuke, a bonise kwa hule,",
+        "Tusa ba ba mwa lififi, bate ba pulusiwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lififi la sibi li ten', mandinda a tuuma,",
+        "Meto a nyolezwi liseli le li fa likamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maseli ake a tuke, a bonise kwa hule,",
+        "Tusa ba ba mwa lififi, bate ba pulusiwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bonisa liseli la hao ku mutu ya lwelile,",
+        "Ya lika ku bata nzila mwa lififi u ta shwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maseli ake a tuke, a bonise kwa hule,",
+        "Tusa ba ba mwa lififi, bate ba pulusiwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

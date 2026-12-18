@@ -1,0 +1,40 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Thabo Ea Pelo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu thabo ea pelo, Uena noka ea bophelo;",
+        "Boitumelong ba lefats’e, Re khutlela ho uena hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uena bohobe bo phelang, Re lakatsa ho ja uena,",
+        "Re noe ho Uena mohloli; U tlatse meea ’rona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re u lakatsa moeeng, Hohle moo re lahleloang teng;",
+        "Ho thabo h’a bososela, Leseho ha re ho lumela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu u lule ho rona, U re etsetse khotso;",
+        "Leleka fifi la sebe, U bonesetse lefats’e."
+      ]
+    }
+  ],
+  "revision": 1
+}

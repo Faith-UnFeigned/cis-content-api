@@ -1,0 +1,57 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Skulu Ya Sabata",
+  "title_english": "Sweet Sabbath School!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Skulu ya Sabata ndithu, Yokondedwa ndine;",
+        "Mtima wanga uikonda, Skulu ya Sabata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Skulu ya (bwino), Sabata (bwino),",
+        "Skulu ya (bwino), Sabata (bwino),",
+        "Mtima wanga uikonda, Skulu ya Sabata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi mmenemo mtima wanga, Uyamba kudziwa;",
+        "Ndinayamba kuikonda, Skulu ya Sabata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Skulu ya (bwino), Sabata (bwino),",
+        "Skulu ya (bwino), Sabata (bwino),",
+        "Mtima wanga uikonda, Skulu ya Sabata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu ndi mau okonda, Andiitanatu;",
+        "Ndipo ndisankha yekhayo, M’skulu ya Sabata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Skulu ya (bwino), Sabata (bwino),",
+        "Skulu ya (bwino), Sabata (bwino),",
+        "Mtima wanga uikonda, Skulu ya Sabata."
+      ]
+    }
+  ],
+  "revision": 1
+}

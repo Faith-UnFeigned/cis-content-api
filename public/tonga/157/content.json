@@ -1,0 +1,54 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "Ciindi Ca Kutebula",
+  "title_english": "Harvest Time",
+  "hymnal_references": "CS 588 CH 627",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oyo uunka kalila, Mu luyando ula syanga;",
+        "Takatali takaoni, Luse luzwa ku julu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kolanga maila &#212;tuba, Micelo yalibonya,",
+        "Kolanga myuunda ya bizwa, Kutebula kwa swena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mume wa julu wa loka, Mitunga zuba ya mweka;",
+        "Micelo tulaipegwa, Kwiinda mu nguzu zyakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kolanga maila &#212;tuba, Micelo yalibonya,",
+        "Kolanga myuunda ya bizwa, Kutebula kwa swena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Utakatali kosyanga, Utapenzegwi &#212;kuyo&#213;wa;",
+        "Sebenza utakatali, Uya kukomanisya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kolanga maila &#212;tuba, Micelo yalibonya,",
+        "Kolanga myuunda ya bizwa, Kutebula kwa swena."
+      ]
+    }
+  ]
+}

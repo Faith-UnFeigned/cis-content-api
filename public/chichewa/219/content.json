@@ -1,0 +1,41 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Mudnitsogolere Yehova",
+  "title_english": "Guide Me O T Hou Great Jehovah",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "MBuye nditsogolereni",
+        "Ndine mlendo m’dzikoli;",
+        "Ndalefuka nditengeni",
+        "Mundisunge m’manjamo.",
+        "Mundidyetse, mundidyetse,",
+        "Mundidyetse, kufikira ndikhute"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mudnimwetse madzi anu Andicize nthandazi,",
+        "Utsogole mtambo wanu, Ndikafike komweko,",
+        "Wamphamvu’nu wamphamvunu,",
+        "Wamphamvun’u, Khalani mphamvu yanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntaponda gombe la Yordan, Mantha mundicotsere;",
+        "Ndioloke tsidya ilo, Komwe kuli cimwemwe",
+        "Nkayimbira, Nkayimira,",
+        "Nkayimbira, Nkatamabnde kosatha"
+      ]
+    }
+  ],
+  "revision": 1
+}

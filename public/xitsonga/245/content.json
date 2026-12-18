@@ -1,0 +1,77 @@
+{
+  "index": "245",
+  "number": 245,
+  "title": "Ku Hava Vito Rin’wana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Hava Vito Rin’wana, Ro Fana Na Ra Yesu,",
+        "I Ntsako Ematilweni, Na Le Ka Vapfumeri."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Xongile Vito Leri, Ku Hava Ro Fana Na Ro!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku Hava Vito Rin’wana, Ro Eneta Timbilu",
+        "Handle Ka Yesu Ku Hava Ntsako Ku Rhula Moyen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Xongile Vito Leri, Ku Hava Ro Fana Na Ro!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndza Tshemba Ndzi Ta N’wi Vona, Hi Vukwetsimi Byakwe;",
+        "Ndza Tshembha U Ta Ndzi Rhamba, Ndzi Ta Tsaka Swonghasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Xongile Vito Leri, Ku Hava Ro Fana Na Ro!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Loko A Rhandza Ndzi Tirha, Ndzi N’wini Hi Masiku;",
+        "Katekisa Yo Mintirho, Marito Yanga Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Xongile Vito Leri, Ku Hava Ro Fana Na Ro!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Loko A Pfumela Ndzi Fa, A Hi Nchumu Ndzi Wakwe;",
+        "Leswi Yesu A Nga Tshembho, Ndzi Ta Fela Ka Yena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Xongile Vito Leri, Ku Hava Ro Fana Na Ro!"
+      ]
+    }
+  ]
+}

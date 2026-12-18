@@ -1,0 +1,92 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "Urukundo Rwa Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Urukundo rwa Yesu,",
+        "Rwageze kuri twebwe;",
+        "Rudukuraho rwose,",
+        "Urubanza rwo gupfa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aradukunda, Aradukunda,",
+        "Aradukunda, Yesu Mutabazi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Abatari bahabwa,",
+        "Ubugingo bw'iteka,",
+        "Twihute tubabwire,",
+        "Urukundo rwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aradukunda, Aradukunda,",
+        "Aradukunda, Yesu Mutabazi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuko yaradukunze,",
+        "Yadupfiriye twese,",
+        "Natwe dukunde dutyo,",
+        "Abakiri mu byaha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aradukunda, Aradukunda,",
+        "Aradukunda, Yesu Mutabazi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Aho Yes'azazira,",
+        "Aje kwim'ingoma ye,",
+        "Nibwo tuzumv'ijwi rye,",
+        "Ati: Mwakoze neza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aradukunda, Aradukunda,",
+        "Aradukunda, Yesu Mutabazi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Akir'uyu mutima,",
+        "Weze maz'ub'uwawe,",
+        "Wambambiwe ku giti,",
+        "Nzagukunda mb'uwawe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aradukunda, Aradukunda,",
+        "Aradukunda, Yesu Mutabazi."
+      ]
+    }
+  ]
+}

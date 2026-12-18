@@ -1,0 +1,39 @@
+{
+  "index": "081",
+  "number": 81,
+  "title": "Baleka Musinze Ula Boola",
+  "title_english": "Work For The Night Is Coming",
+  "hymnal_references": "CS 720 AH 362 CH 446 SDAH 375",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fwambaana ku nyonena busiku buleza,",
+        "Izuba litanazwa, fuma, nyonena",
+        "Alimwi a sikati, nikucikasala,",
+        "Nyonena utaleki tula kotoka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A mu nyonene Jesu, busiku buleza",
+        "Nyonena zuba lyoonse, A kulyokezya,",
+        "Nyonena zuba lyonse, Kabotu kabotu,",
+        "Lino nyona anguzu, Ula lyokezya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muna Klistu konyona busiku buleza",
+        "Lyaunka kale zuba U kalyokezye",
+        "Nyona a mangolezya, kutanasiya mbi,",
+        "Lino milimo yonse yamaninina."
+      ]
+    }
+  ]
+}

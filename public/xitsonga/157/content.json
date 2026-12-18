@@ -1,0 +1,50 @@
+{
+  "index": "157",
+  "number": 157,
+  "title": "We Mubyari La Rilaka",
+  "title_english": "Harverst Time",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "We Mubyari La Rilaka, La Byalaka Yo Mbewu;",
+        "La Teleke Hi Rirhandzu, U Ta Katekisiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xiyaxiya We Murimi, Mavele Lamanene; Ntshovelo Wu Kusuhani, Swirimiwa Swa Vupfa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku Wa Mberha Na Vusiku, Ku Phamela Swo Swilo;",
+        "Leswi Pfumalekaka, Ka Lava Tshembhekaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xiyaxiya We Murimi, Mavele Lamanene; Ntshovelo Wu Kusuhani, Swirimiwa Swa Vupfa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Byala U Nga Karhateki, U Nga Chavi Na Nchumu;",
+        "Tiya Ku Tikeriweni, U Ta Tshovela Ngopfu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Xiyaxiya We Murimi, Mavele Lamanene; Ntshovelo Wu Kusuhani, Swirimiwa Swa Vupfa."
+      ]
+    }
+  ]
+}

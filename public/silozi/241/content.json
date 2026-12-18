@@ -1,0 +1,38 @@
+{
+  "index": "241",
+  "number": 241,
+  "title": "Mwa Kopano Ye Munati",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha ku kopanwi ku ciwa buhobe, mi ku nwiwa,",
+        "U li fa sifapano lwa ku bona mi lu ba Hao",
+        "Ni ha U sa bonwi U ten', wa shobota ka linzwi,",
+        "La hao le li na ni musa, lipilaelo za zwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lu fe taba ya bupilo ni lifu le li maswe;",
+        "U lu kwise za lifasi, U lu sepise kanya,",
+        "U lu suteleze kaufi ni ko ne U tabilwe,",
+        "Mane lu ipone hande mwa liseli la Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu zwa fa tafule cwale, ya lu yalezi Jesu,",
+        "Lu fumane katuluho, lu hule lu mu swane,",
+        "Ha lu nga mutala wa Hae, lu mu swane bupilo;",
+        "Lu mu bizanga Mulena, lu mu utwe h'a laela."
+      ]
+    }
+  ],
+  "revision": 1
+}

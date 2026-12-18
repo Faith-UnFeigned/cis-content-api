@@ -1,0 +1,34 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Yesu kwa Imani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu kwa imani, nakutumaini, peke yako,",
+        "Nisikie sasa, na kunitakasa, ni wako kabisa",
+        "Tangu leo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nipe nguvu pia, za kusaidia, moyo wangu,",
+        "Ulikufa wewe, wokovu nipewe, nakupenda wewe,",
+        "Bwana wangu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hapa nazunguka, katika mashaka, na matata,",
+        "Palipo na giza, utaniongoza, hivi nitaweza kufuata."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,44 @@
+{
+  "index": "058",
+  "number": 58,
+  "title": "Faphang Morena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rorisang matla ’Jesu, Mageloi a iname;",
+        "Tlisang moqhaka ’borena, le faphe Morena,",
+        "Tlisang moqhaka ’borena, le faphe Morena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lona ba le khethiloeng, le le ba seng ba kae",
+        "Mo tlotleng ea le bolokang, le faphe Morena,",
+        "Mo tlotleng ea le bolokang, le faphe Morena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mefuta eohle le lichaba, lefats’eng lena;",
+        "Bohle ba ke ba mo nee tlotlo, ba faphe Morena,",
+        "Bohle ba ke ba mo nee tlotlo, ba faphe Morena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Le bahalaleli, mane oelang maotong a Hae,",
+        "Re bine ka ho sa feleng, re faphe Morena;",
+        "Re bine ka ho sa feleng, re faphe Morena."
+      ]
+    }
+  ],
+  "revision": 1
+}

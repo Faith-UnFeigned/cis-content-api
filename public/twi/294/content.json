@@ -1,0 +1,65 @@
+{
+  "index": "294",
+  "number": 294,
+  "title": "Tum' Wɔ Mogya Nom'",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wonyi wo bɔn' adesoa mma wo?",
+        "Tum' wɔ mogya nom', tumi wom',",
+        "Wopɛ sɛ wudi bɔne so nkonim?",
+        "Anwanwa tum' wɔ mogya nom'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumi wom, tum', anwanwa tumi",
+        "Wɔ 'Guammaa mogya nom',",
+        "Tumi wom, tum', anwanwa tumi",
+        "Wɔ mogya a ɛsom bo nom'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wonyi w'akɔnnɔ nč ahantan mma wo?",
+        "Tum' wɔ mogya nom', tumi wom',",
+        "Bra Kalbre nsu no ho bɛtew wo ho,",
+        "Anwanwa tum' wɔ mogya nom'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumi wom, tum', anwanwa tumi",
+        "Wɔ 'Guammaa mogya nom',",
+        "Tumi wom, tum', anwanwa tumi",
+        "Wɔ mogya a ɛsom bo nom'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wobɛsom wo Hene Yesu anaa?",
+        "Tum' wɔ mogya nom', tumi wom',",
+        "Wobɛto N'ayeyi no daa anaa?",
+        "Anwanwa tum' wɔ mogya nom'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tumi wom, tum', anwanwa tumi",
+        "Wɔ 'Guammaa mogya nom',",
+        "Tumi wom, tum', anwanwa tumi",
+        "Wɔ mogya a ɛsom bo nom'."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,47 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Huguka Mutima Wanjye!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Huguka mutima wanjye!",
+        "Shishikarir'ibyiza!",
+        "Ukomez'urwan'ishyaka!",
+        "Uzambikw'ikamba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "N'Iman'iguhamagara,",
+        "Gira bwangu witabe!",
+        "Niy'iziher'ibihembo,",
+        "Abatsinze bose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inteko zikurebera,",
+        "Ziragutegereje,",
+        "Ntutekerez'ah'uvuye,",
+        "Reb'imbere yawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mukiza wacu dukunda,",
+        "Twanesheje ku bwawe,",
+        "Ubu twaje kugushima,",
+        "Turagusingiza."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "index": "230",
+  "number": 230,
+  "title": "Ndime Nzila",
+  "title_english": "I Am The Way",
+  "hymnal_references": "CS 10",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tulimbuli imbelele mbotwaingaila;",
+        "Lufutuko mu luba lwa Leza, Ndiye buti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndime nzila abumi akasimpe,",
+        "Ubola kwa Tata abole andime,",
+        "Ndime nzila abumi akasimpe,",
+        "Taku  &#212;boola kuli ba Taata cita &#213;me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndilipengede kuyeya zintu zya munyika;",
+        "Banji bala lila konse o ndazyiba buti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndime nzila abumi akasimpe,",
+        "Ubola kwa Tata abole andime,",
+        "Ndime nzila abumi akasimpe,",
+        "Taku  &#212;boola kuli ba Taata cita &#213;me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuli Jesu ndapiluka ndaleka kwingaila;",
+        "Ulakundenzya kumunzi, Kumunzi wa Mwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndime nzila abumi akasimpe,",
+        "Ubola kwa Tata abole andime,",
+        "Ndime nzila abumi akasimpe,",
+        "Taku  &#212;boola kuli ba Taata cita &#213;me."
+      ]
+    }
+  ]
+}

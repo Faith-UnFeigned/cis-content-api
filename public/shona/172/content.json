@@ -1,0 +1,38 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "Kuzowa Riniko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi kuzowa rini musati masvika",
+        "Mwoyo yedu yaneta nekumumirira",
+        "Yowa rini iyo nguwa inopenya kwazvo",
+        "Kupenya kwembiri nekuwonekwa kwenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kozowa rini Tenzi mubude kumusha?",
+        "Matononoka Tenzi vamwe vadzokera",
+        "Tenzi vatendi venyu vazara nezvivi",
+        "Vashoma vakamira murufaro rwenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mutsai vakarara, chemai vamuke",
+        "Vanoyera ngavati, Tenzi aswedera",
+        "Mwenje yedu ipfute zviunu zvisungwe",
+        "Vese vagadzirire kumuona Tenzi"
+      ]
+    }
+  ],
+  "revision": 1
+}

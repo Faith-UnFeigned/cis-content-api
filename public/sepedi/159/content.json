@@ -1,0 +1,85 @@
+{
+  "index": "159",
+  "number": 159,
+  "title": "Ke Go Hloka Ga Kakang",
+  "title_english": "How Much I Need Thee",
+  "hymnal_references": "CH 578 AH 221",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke go hloka ga kakang",
+        "Bohloking le phokolong",
+        "Ke'a thothomela nkgoge",
+        "O mmatlafatše o mphe pono"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka dinako tšohle",
+        "Morena ke go hloka bjang",
+        "Ka dinako tšohle",
+        "M'phološi o nthekge"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O nkapeše ka bonolo",
+        "Kobo ya ka e ditšhila",
+        "O nthute ke'a fokola",
+        "Ke'a rapela mphe maatla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka dinako tšohle",
+        "Morena ke go hloka bjang",
+        "Ka dinako tšohle",
+        "M'phološi o nthekge"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge o nkgoga ke tlo phela",
+        "ke tlo wa ge ke itshepile",
+        "Sepela le nna bophelong",
+        "Wena o tšohle go nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka dinako tšohle",
+        "Morena ke go hloka bjang",
+        "Ka dinako tšohle",
+        "M'phološi o nthekge"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Le ge nka hlagelwa ke tše dingwe",
+        "Lethabo le hlokofalo",
+        "Ke tlo dula ke le go wena",
+        "O dule o le mothuši wa ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka dinako tšohle",
+        "Morena ke go hloka bjang",
+        "Ka dinako tšohle",
+        "M'phološi o nthekge"
+      ]
+    }
+  ]
+}

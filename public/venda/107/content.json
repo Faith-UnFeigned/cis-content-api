@@ -1,0 +1,59 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Mmbudze Mafhungo A Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mmbudze mafhungo a Yesu, nwala mbiluni yanga,",
+        "Mmbudze mafhungo mahulu, a vhudi a sa dihwi;",
+        "Bulani zwe na vharunwa vha imba a tshi bebwa,",
+        "Thendo kha Mudzimu khotsi, na mulalo kha vhathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmbudze mafhungo a Yesu, nwala mbiluni yanga,",
+        "Mmbudze mafhungo mahulu, avhudi a sa dihwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O didzima E sogani, bula misi ya hone,",
+        "O lingelwa zwivhi zwashu, a fhedza nga u kunda;",
+        "Bula nga mishumo yawe, na vhutungu he a pfa,",
+        "O nyadzwa a rwiwa, a shaya haya, a naledzwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmbudze mafhungo a Yesu, nwala mbiluni yanga,",
+        "Mmbudze mafhungo mahulu, avhudi a sa dihwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amba nga u vhambwa hawe, na nga u vhaisala,",
+        "Na zwa tshalo he a switwa, na nga u vuwa hawe;",
+        "Zwothe zwi amba lufuno, lune lwa sathu u vhonwa,",
+        "Ndi a lila ndi tshi zwi pfa lufuno lwo nthengaho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmbudze mafhungo a Yesu, nwala mbiluni yanga,",
+        "Mmbudze mafhungo mahulu, avhudi a sa dihwi."
+      ]
+    }
+  ],
+  "revision": 1
+}

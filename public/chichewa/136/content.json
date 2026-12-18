@@ -1,0 +1,66 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "Akan’tsogoza Ndinkako",
+  "title_english": "I Remember Calvary",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Akan’tsogoza ndinkako,",
+        "Ndikhulupira Mbuyeyo;",
+        "Ndikumbukira kutitu",
+        "Anandifera pa mtanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu anditsogozatu",
+        "Ulendo wanga wonsewo.",
+        "Bwenzi loona ndiyeyo,",
+        "Ndikumbukira Mtandawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndikonda mau akewo,",
+        "Anditsogoze Mbuyeyo;",
+        "Kufuna kwake ndichite,",
+        "Anandifera pa mtanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu anditsogozatu",
+        "Ulendo wanga wonsewo.",
+        "Bwenzi loona ndiyeyo,",
+        "Ndikumbukira Mtandawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzapita osaopai,",
+        "Akhale nane Yesuyo.",
+        "Pa tsiku lina n’dzaona",
+        "Yesu tsamwali wa mtanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu anditsogozatu",
+        "Ulendo wanga wonsewo.",
+        "Bwenzi loona ndiyeyo,",
+        "Ndikumbukira Mtandawo."
+      ]
+    }
+  ],
+  "revision": 1
+}

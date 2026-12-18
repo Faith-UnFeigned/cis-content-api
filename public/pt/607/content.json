@@ -1,0 +1,35 @@
+{
+  "index": "607",
+  "number": 607,
+  "title": "Fim de Culto",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Água da vida aqui jorrou,",
+        "Da fonte eterna do viver;",
+        "Dela viemos nos saciar,",
+        "E em Jesus renovar poder."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Findamos esta comunhão,",
+        "Culto de glória ao Criador,",
+        "Reconsagrando o coração,",
+        "No altar do divino amor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amém."
+      ]
+    }
+  ],
+  "revision": 1
+}

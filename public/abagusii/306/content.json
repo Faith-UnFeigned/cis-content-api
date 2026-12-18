@@ -1,0 +1,48 @@
+{
+  "index": "306",
+  "number": 306,
+  "title": "Motogie 'Nw' Abana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Motogie'inw'aban'abake,",
+        "'Bwanchani, 'Bwanchani;",
+        "Motogie'inw'aban'abake,",
+        "'Bwanchani, 'Bwanchani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aka mbuya inw'abana,",
+        "'Bwanchani, 'Bwanchani;",
+        "Aka mbuya inw'abana,",
+        "'Bwanchani, 'Bwanchani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwanche, mwanche inw'abana,",
+        "'Bwanchani, 'Bwanchani;",
+        "Mwanche, mwanche inw'abana;",
+        "'Bwanchani, 'Bwanchani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Bana mobeker'egutwa,",
+        "'Bwanchani, 'Bwanchani;",
+        "'Bana mobeker'egutwa,",
+        "'Bwanchani, 'Bwanchani."
+      ]
+    }
+  ],
+  "revision": 2
+}

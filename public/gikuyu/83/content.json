@@ -1,0 +1,35 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Wee Niwe Wandutiire (NZK 121)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wee nĩwe wandutĩire, Igongona rĩiganu",
+        "Nĩwanyamarĩkire Mutĩ-inĩ wa kĩrumi",
+        "Ugĩtuonia kwĩnyihia Ugĩthambia nyarĩrĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngoro yakwa wahota kumena uguo ekire?",
+        "Nowe ndaigana kwĩhia koruo e haha rĩu",
+        "Ndamuthambia nyarĩrĩ Nĩguo ndĩnyihie take."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nĩ gĩkeno kĩnene Ngĩkuonia wendo wakwa",
+        "Nĩ kahinda uheete Na nĩunjuthĩrĩirie",
+        "Wone kwĩnyihia gwakwa, Ndurie ndu mbere yaku."
+      ]
+    }
+  ],
+  "revision": 1
+}

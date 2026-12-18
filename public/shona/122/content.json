@@ -1,0 +1,44 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Petyo, Kune Mwi Tenzi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Petyo, Petyo, ne mwoyo venyu, Ndiswendedze imwi munokosha",
+        "Ndifungatireyi paditi, Ndiyige muninga, yezororo,",
+        "Ndiyige \"Muninga, yezororo.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Petyo, Petyo, handina chiro chemupiro kuna Jesu mambo;",
+        "Chete mwoyo unechitema, Ndicheneseyi ne ropa renyu;",
+        "Ndicheneseyi ne ropa renyu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Petyo, Petyo, zve kuva wenyu, Ndino siya zvese zvechitema",
+        "Rufaro rwacho, nekuzvida, Ndipenyi Jesu",
+        "Akarowerwa, Ndipenyi Jesu akarowerwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Petyo, Petyo, ndichikupona, Dakara ndiswike m’mbiri",
+        "Yenyu, Ndinozowa wenyu narini,",
+        "Petyo Muponesi, petyo nemwi,Petyo Muponesi, petyo nemwi"
+      ]
+    }
+  ],
+  "revision": 1
+}

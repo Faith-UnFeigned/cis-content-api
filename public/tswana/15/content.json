@@ -1,0 +1,68 @@
+{
+  "index": "015",
+  "number": 15,
+  "title": "E Jeso O A Nthata",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E, Jeso O A Nthata, Go Bolelwa Mo Kwalong",
+        "Banyana ke ba Gagwe, Ba bokoa mme O thata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Oa nthata, E, O a nthata,",
+        "Jeso Oa nthata, Ke utlwa Lokwalong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E, Jeso O A Nthata, Mme O Ile A Ntshwela;",
+        "Mme O tla ntlhatswa dibe, Banyana ba ’Gwe ba tle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Oa nthata, E, O a nthata,",
+        "Jeso Oa nthata, Ke utlwa Lokwalong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E, Jeso O A Nthata, Fa Ke Le Bohutsaneng;",
+        "O tswa kwa legodimong Go tla nteba kwa ke teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Oa nthata, E, O a nthata,",
+        "Jeso Oa nthata, Ke utlwa Lokwalong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "E, Jeso O A Nthata, O Tla Tsamaya Le Nna",
+        "E, mme fa ke Mo rata O tla nkisa godimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso Oa nthata, E, O a nthata,",
+        "Jeso Oa nthata, Ke utlwa Lokwalong"
+      ]
+    }
+  ],
+  "revision": 1
+}

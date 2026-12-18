@@ -1,0 +1,38 @@
+{
+  "index": "253",
+  "number": 253,
+  "title": "Nangu uMalusi Umile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nang’ uMalusi umile",
+        "Ethathekisile",
+        "Uyamemeza izimvu",
+        "Az’ gone zonke-du!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uth’ azize kuYe manje",
+        "Kafuni zesabe",
+        "Lok’ ibusisa ezinje",
+        "INkosi yez’ngcwele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "S’bek’ izimvu kuz’ izandla",
+        "Nkosi unamandla",
+        "Loku nathi singabAkho",
+        "Nans’ inzalo yAkho"
+      ]
+    }
+  ],
+  "revision": 1
+}

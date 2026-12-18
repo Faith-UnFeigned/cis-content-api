@@ -1,0 +1,84 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "The Lord Is Coming",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "The Lord is coming, let this be,",
+        "The herald note of Jubilee;",
+        "And when we meet and when we part",
+        "The salutation from the heart."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "The Lord is coming, let this be",
+        "The herald note of jubilee,",
+        "The herald note of jubilee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "The Lord is coming! sound it forth",
+        "From east to west, from south to north;",
+        "Speed on! speed on the tidings glad,",
+        "That none who love Him may be sad."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "The Lord is coming, let this be,",
+        "The herald note of jubilee,",
+        "The herald note of jubilee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "The Lord is coming, swift and sure",
+        "And all His judgements shall endure,",
+        "And none can hope to escape His wrath,",
+        "Who walk not in the narrow path."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "The Lord is coming, let this be,",
+        "The herald note of jubilee,",
+        "The herald note of jubilee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "This earth, with her ten thousand wrongs",
+        "Will soon be tuned to nobler songs;",
+        "Our praise shall then, in realms of light,",
+        "With all His universe unite."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "The Lord is coming, let this be,",
+        "The herald note of jubilee,",
+        "The herald note of jubilee."
+      ]
+    }
+  ],
+  "revision": 1
+}

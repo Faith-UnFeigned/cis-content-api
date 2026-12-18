@@ -1,0 +1,64 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "K’utlwa Lentswe Ja Modisa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "K’utlwa Lentswe Ja Modisa,",
+        "Kwa ntle nageng kwa lefifing,",
+        "A bitsa tse di timetseng, Kgakala le ’saka ja ’Gwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Di tsenyeng, Di tsenyeng,",
+        "Di tsenyeng di tswa boleung;",
+        "Di tsenyeng, Di tsenyeng,",
+        "Matimela go Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Mang Yo O Tla Mo Thusang,",
+        "Go mmatlisa matimela?",
+        "Ke mang yo’ tla di busang gae,",
+        "Kwa di femelwang serameng?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Di tsenyeng, Di tsenyeng,",
+        "Di tsenyeng di tswa boleung;",
+        "Di tsenyeng, Di tsenyeng,",
+        "Matimela go Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwa Ntle Nageng Di Ya Lela,",
+        "Kwa ntle dithabeng, godimo,",
+        "Utlwa Morena O bua nao,",
+        "\"Eya o bone dinku tsa Me.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Di tsenyeng, Di tsenyeng,",
+        "Di tsenyeng di tswa boleung;",
+        "Di tsenyeng, Di tsenyeng,",
+        "Matimela go Jeso."
+      ]
+    }
+  ],
+  "revision": 1
+}

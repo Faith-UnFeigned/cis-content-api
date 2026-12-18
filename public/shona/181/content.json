@@ -1,0 +1,71 @@
+{
+  "index": "181",
+  "number": 181,
+  "title": "Tokumirira Nekurindira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hatizivi nguvapo Jesu",
+        "Achauya pasi pano",
+        "Zvimwe pamanheru usiku",
+        "Kana mangwanani kwavo",
+        "Atitaurira tirinde",
+        "Ne mwenje yagadzirirwa",
+        "Kuti Jesu achationa",
+        "Tiri kum’rindira Iye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikumirira Nekurindira,",
+        "Tikumirira, Tichiri kukurindira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinotondera mutsa wake",
+        "Kuti wakatiponesa",
+        "Wakasiya imba dzembiri",
+        "Kuwuya kuzotifira",
+        "Ndinofunga kuti afadzwa",
+        "Apo isu vanhu vake",
+        "Tofara mukuwuya kwake",
+        "Nekumurindira Iye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikumirira Nekurindira,",
+        "Tikumirira, Tichiri kukurindira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O, Jesu muponesi wangu",
+        "Ndinosimbira kunemwi",
+        "Kuti apo munozowuya",
+        "Munozondi chingamidza",
+        "Zvimwe vamwe vachakutiza",
+        "Sezvo ngewawo Mutongi",
+        "Ini ndinokuchingamidza",
+        "Nekukurindira Imwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tikumirira Nekurindira,",
+        "Tikumirira, Tichiri kukurindira"
+      ]
+    }
+  ],
+  "revision": 1
+}

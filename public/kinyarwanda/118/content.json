@@ -1,0 +1,79 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Ndumv'Umukiz'Ambwira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndumv'Umukiz'ambwira,",
+        "Ko mbuz'imbaraga;",
+        "Ngo: Njye museng'iteka,",
+        "Ntacyo nzamuburana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yanndihiriye imyenda yose;",
+        "Yambabariy'ibyaha,",
+        "Bihinduk'umweru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Niw'ufit'imbaraga,",
+        "Zihagije rwose;",
+        "Zo gukiz'ababembe,",
+        "Zikoroshy'umutima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yanndihiriye imyenda yose;",
+        "Yambabariy'ibyaha,",
+        "Bihinduk'umweru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ubwo nta cyiza nkora,",
+        "Nibesherejweho;",
+        "N'ubuntu bwawe gusa,",
+        "Ni wowe nkesha byose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yanndihiriye imyenda yose;",
+        "Yambabariy'ibyaha,",
+        "Bihinduk'umweru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Imbere ya ya ntebe,",
+        "Nzahahagarara;",
+        "Nzaba njyany'iminyago,",
+        "Nyishyikirize Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yanndihiriye imyenda yose;",
+        "Yambabariy'ibyaha,",
+        "Bihinduk'umweru."
+      ]
+    }
+  ]
+}

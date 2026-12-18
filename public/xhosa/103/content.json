@@ -1,0 +1,56 @@
+{
+  "index": "103",
+  "number": 103,
+  "title": "Nimelwe Kuzalwa Kutsha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Okunye kwez’ umphathi ku-Yesu,",
+        "Embuza ngokusindiswa nokhanyo;",
+        "Waza um-Sindisi wamcacisela, \\\"Phindani nizalwe.\\\" (zalwe)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\\\"Phindani nizalwe (zalwe), phindani nizalwe (zalwe),",
+        "Ngokwenene, inene, ndithi kuni, Phindani nizalwe (zalwe)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bonyana boluntu, liven’ izwi,",
+        "Elindilisekileyo leNkosi,",
+        "Ningafumane niliv’ oludaba, \\\"Phindani nizalwe.\\\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\\\"Phindani nizalwe (zalwe), phindani nizalwe (zalwe),",
+        "Ngokwenene, inene, ndithi kuni, Phindani nizalwe (zalwe)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nina ninga ngen’ ekuphumleni.",
+        "Nivume nabakhululwa ingoma,",
+        "Nithanda ubomi obaphakade, \\\"Phindani nizalwe.\\\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\\\"Phindani nizalwe (zalwe), phindani nizalwe (zalwe),",
+        "Ngokwenene, inene, ndithi kuni, Phindani nizalwe (zalwe)."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,52 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Chantons le jour de la victoire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chantons le jour de la victoire,",
+        "Au ciel faisons monter nos chants,",
+        "Au ciel faisons monter nos chants,",
+        "Louons le Christ, il est vivant",
+        "Dans sa splendeur et dans sa gloire!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "À lui l’honneur et la puissance :",
+        "Il est le roi de l’univers,",
+        "Il est le roi de l’univers,",
+        "Le ciel, la terre et les enfers,",
+        "Tout doit lui rendre obéissance."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Il a veillé sur son Église :",
+        "Elle est toujours sous son regard,",
+        "Elle est toujours sous son regard.",
+        "Il est pour elle un sûr rempart",
+        "Et qui la frappe un jour se brise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chantons le jour de la victoire,",
+        "Au ciel faisons monter nos chants,",
+        "Au ciel faisons monter nos chants,",
+        "Et dans nos cœurs reconnaissants",
+        "Rendons à Dieu louange et gloire!"
+      ]
+    }
+  ],
+  "revision": 1
+}

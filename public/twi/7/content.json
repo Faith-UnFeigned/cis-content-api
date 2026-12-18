@@ -1,0 +1,50 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Aw'rade Di Hen' Sion",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aw'rade di hen' Sion,",
+        "Ma wiase ny'naa nni dɛw,",
+        "Momfa ahurusi koma",
+        "Mmra Ne dom 'henguá anim;",
+        "Aw'rade di hen' Sion,",
+        "N'ayeyi bɛwoso;",
+        "Ahen' mma bɛkoto N'anim,",
+        "Ná ahen' ahyɛ N' 'nuonyam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aw'rade di hen' Sion,",
+        "Hena ná ɔne No sɛ?",
+        "Wiase abun' ny'naa wɔ Ne nsam',",
+        "Odi po kɛse so;",
+        "Monhyɛ Ne din anuonyam",
+        "Na munhim Ne frankaa;",
+        "Kosi sɛ nsupɔw ny'naa benya",
+        "Ne nkwagye tumi no."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aw'rade di hen' Sion,",
+        "Saa mm're yi yɛ Ne de;",
+        "Monhyɛn' N'asɔrefi no mu,",
+        "Na nnwonto nhyɛ hɔ ma;",
+        "N'adehye frankaa n'ase",
+        "Abɔde ny'naa nkoto,",
+        "Momma S'ro ne 'sase Hen' so",
+        "Nhyɛ N'ade ny'naa so Hen'"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,60 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Cibanda Ca Beula",
+  "title_english": "Vale Of Beulah",
+  "hymnal_references": "CS 610",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndayendesya mucibanda muli luumuno,",
+        "Ciband&#213;eci camaluba maluba mabotu,",
+        "Cibanda eci ca Beula ninzila imbotu,",
+        "Nkambo Mufutuli wangu undisololela!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cibanda eci ca Beula ndilaciyandisya,",
+        "Nyika eyo ya cisyomyo musinzo wamana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kunyina cimvule konse, Civumba inzila,",
+        "Bulemu bwakwe bumweka, Bulatubya konse,",
+        "Makamu aku julu alaimbila Mwami,",
+        "Ndilakomana kumvwa nyimbo zyakwe zibotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cibanda eci ca Beula ndilaciyandisya,",
+        "Nyika eyo ya cisyomyo musinzo wamana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndilaya aku komana, Ku munzi umweka,",
+        "Ndila komanisya lyonse, Inzila nituba,",
+        "Ndila&#213;fwafwi kubona Milyango I jukide,",
+        "Njenzila itutola kubwami bwa luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cibanda eci ca Beula ndilaciyandisya,",
+        "Nyika eyo ya cisyomyo musinzo wamana."
+      ]
+    }
+  ]
+}

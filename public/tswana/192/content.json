@@ -1,0 +1,80 @@
+{
+  "index": "192",
+  "number": 192,
+  "title": "Kwa Mmoloki Wa Me A Shwetseng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwa Mmoloki Wa Me A Swetseng,",
+        "Kwa goetseng tlhapiso sebing,",
+        "Teng ka tshas’wa madi mo pelong,",
+        "Tlotlo go Ene."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgalalelo mo L’ineng ja Gagwe,",
+        "Teng ka Tshas’wa madi mo pelong",
+        "Tlotlo go Ene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Bolokilwe Kgakgamatso,",
+        "Jeso O agile ka kwa teng,",
+        "Kwa mokgorong kwa O ntsereng teng,",
+        "Tlotl’ineng ja ’Gwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgalalelo mo L’ineng ja Gagwe,",
+        "Teng ka Tshas’wa madi mo pelong",
+        "Tlotlo go Ene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Motswedi O ’Bolokang Sebing;",
+        "Ke itumela ka ke tsenye,",
+        "Jeso O ntshegetsa polokong.",
+        "Tlotl’ ineng ja ’Gwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgalalelo mo L’ineng ja Gagwe,",
+        "Teng ka Tshas’wa madi mo pelong",
+        "Tlotlo go Ene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tla Motsweding O O Monate.",
+        "Itigela naong tsa Mmoloki,",
+        "Teng janong O itekanele,",
+        "Tlotl’ineng ja ’Gwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kgalalelo mo L’ineng ja Gagwe,",
+        "Teng ka Tshas’wa madi mo pelong",
+        "Tlotlo go Ene."
+      ]
+    }
+  ],
+  "revision": 1
+}

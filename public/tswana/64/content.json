@@ -1,0 +1,84 @@
+{
+  "index": "064",
+  "number": 64,
+  "title": "A O Tlaletswe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A O Tlaletswe, O Phatloga Pelo?",
+        "Itsise Jeso, Itsise Jeso,",
+        "A o hutsafaletse boitumelo?",
+        "Itsise Ene Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Itsise Jeso, itsise Jeso,",
+        "Ke tsala e itsiweng;",
+        "Ga o na tsala, le morwa rrago,",
+        "O bolelele Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A O Lela O Ise O Itewe?",
+        "Itsise Jeso Itsise Jeso,",
+        "A o na le dibe tse di fitlhilweng?",
+        "Itsise, Ene Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Itsise Jeso, itsise Jeso,",
+        "Ke tsala e itsiweng;",
+        "Ga o na tsala, le morwa rrago,",
+        "O bolelele Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A O Boifa ’Ru A Bohutsana?",
+        "Itsise Jeso, Itsise Jeso;",
+        "A o eletsa se se tlang ka moso?",
+        "Itsise Ene Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Itsise Jeso, itsise Jeso,",
+        "Ke tsala e itsiweng;",
+        "Ga o na tsala, le morwa rrago,",
+        "O bolelele Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A O Tshwengwa Ke Kgopolo Ya Loso?",
+        "Itsise Jeso, Itsise Jeso,",
+        "A o eletsa bogosi jwa Jeso?",
+        "Itsise Ene Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Itsise Jeso, itsise Jeso,",
+        "Ke tsala e itsiweng;",
+        "Ga o na tsala, le morwa rrago,",
+        "O bolelele Jeso."
+      ]
+    }
+  ],
+  "revision": 1
+}

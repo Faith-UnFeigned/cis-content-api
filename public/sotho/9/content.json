@@ -1,0 +1,78 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Letsang Lekolulo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Letsang ’kolulo le lle haholo, Jesu O oa tla hape;",
+        "Nyakallang bohle, thabang le bineng, Jesu O oa tla hape."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O oa tla hape, O oa tla hape, Jesu O oa tla hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hoeletsang lihlorong le lithabeng, Jesu O oa tla hape;",
+        "Konyana’e hlabiloeng, e ea khanya, Jesu O oa tla hape."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O oa tla hape, O oa tla hape, Jesu O oa tla hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maqhubu leoatleng, lumang haholo, Jesu O oa tla hape;",
+        "Lehlabathe le qhaloe lebopong, Jesu O oa tla hape."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O oa tla hape, O oa tla hape, Jesu O oa tla hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntoa lia bonts’a ka ho loana, Jesu O oa tla hape",
+        "Le ponts’o li atile ruri, Jesu O oa tla hape."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O oa tla hape, O oa tla hape, Jesu O oa tla hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Chaba li halefile haholo, Jesu O oa tla hape",
+        "Le tsebo e atile haholo, Jesu O oa tla hape."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O oa tla hape, O oa tla hape, Jesu O oa tla hape."
+      ]
+    }
+  ],
+  "revision": 1
+}

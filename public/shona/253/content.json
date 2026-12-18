@@ -1,0 +1,32 @@
+{
+  "index": "253",
+  "number": 253,
+  "title": "Izraeri Mufudzi Akanaka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tarisa Izraeri, Mufudzi weidi",
+        "Anodana zvakanaka, Hwai dzake duku!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ati Dzibvumire, Kuti dziuye kwandiri",
+        "Ndiye anokomborera, Tenzi we ngirosi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tinounza nekutenda,Tenzi chikotsayi",
+        "Zvinotava nerufaro,Tava wenyu chose"
+      ]
+    }
+  ],
+  "revision": 1
+}

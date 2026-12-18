@@ -1,0 +1,39 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Ndaimba Nguzu Zya Leza",
+  "title_english": "I Sing The Mighty Power",
+  "hymnal_references": "CS 330 AH 67 CH 93 SDAH 88",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndaimba nguzu zya Leza, Zya cita malundu,",
+        "Zya kalenga lwizyi lonse, Wa yaka I julu",
+        "Ndaimba busongo bwakwe Kulela izuba,",
+        "A mwezi u salalisya; A nyenyezi zyonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndaimba a luse lwakwe, A kutupa ku lya",
+        "Wa kalenga a zwi lyakwe, Wa zyamba nzi botu;",
+        "Mwami u ka nka manisya, Konse nko nda langa",
+        "Kuti nda langa munyika, Na kuba ku julu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A maluba luba onse, A la kule meka;",
+        "Makumbi a muwo onse, Akalengwa &#212;nduwe,",
+        "Zilengwa zi pona &#212;nduwe, U lazi langi sya,",
+        "Ta ku nko tunga tulaya; Konse Mwami nkwali."
+      ]
+    }
+  ]
+}

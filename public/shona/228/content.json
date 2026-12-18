@@ -1,0 +1,64 @@
+{
+  "index": "228",
+  "number": 228,
+  "title": "Mukudzenyi Mukudzenyi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mu-ku-dze-nyi! Jesu mununuri wedu!",
+        "Imba nyika nerudoro rwake!",
+        "Mu-ku-dze-nyi Ngirosi huru yembiri;",
+        "Mupe iye simba nerukudzo!",
+        "Jesu mufudzi ne mutungamiriri,",
+        "Ano tungamira nguva dzese."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu-ku-dze-nyi! Taura ukuru hwake!",
+        "Mu-ku-dze-nyi!’Imba ne rufaro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu-ku-dze-nyi! Jesu mununuri wedu!Akatifi-razvitema zvedu;",
+        "Dombo redu, tariro yeruponeso!",
+        "Mu-ku-dze-nyi Jesu, arowerwa ipambiri!",
+        "Akatisunungura,",
+        "Rudo rwake runoshamisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu-ku-dze-nyi! Taura ukuru hwake!",
+        "Mu-ku-dze-nyi!’Imba ne rufaro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu-ku-dze-nyi!, Jesu mununuri wedu!’",
+        "Wekudenga woimba, Hosana!",
+        "Jesu Tenzi,Achazotonga narini;",
+        "Mupe ch’remba, Mupristi naMambo!’",
+        "Kristu ouya achazotonga pasi",
+        "Simba, mbiri zvose ngezva Tenzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu-ku-dze-nyi! Taura ukuru hwake!",
+        "Mu-ku-dze-nyi!’Imba ne rufaro."
+      ]
+    }
+  ],
+  "revision": 1
+}

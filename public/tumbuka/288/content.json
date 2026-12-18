@@ -1,0 +1,58 @@
+{
+  "index": "288",
+  "number": 288,
+  "title": "Wakiza Kwa Mponoski",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wakiza kwa Mponoski kupa vyawanangwa,",
+        "Na mtima wa chitemwa wakavipereka.",
+        "Ntchito ziweme nadi kovwira wakavu,",
+        "Vyose wakapereka vikazirwa nadi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mupani vyawanangwa Yesu wakondwenge,",
+        "Mumupe mtima winu pa maLundi ghake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pakati pa wakupa pakimaso mkavu,",
+        "Wakawona wanyake wakuperekapo,",
+        "Nayoso wakanweka kupereka kanthu,",
+        "Kwani wakasowerwa wakiza wa msuma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mupani vyawanangwa Yesu wakondwenge,",
+        "Mumupe mtima winu pa maLundi ghake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wakalira kwa Fumu \"Ndivwe wakutemwa,",
+        "Mutole mntima wane ndamuheni ine.\"",
+        "Yesu wakamuzgora, \"nawe waperelka,",
+        "Icho we wandipa charuska wanyako.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mupani vyawanangwa Yesu wakondwenge,",
+        "Mumupe mtima winu pa maLundi ghake."
+      ]
+    }
+  ]
+}

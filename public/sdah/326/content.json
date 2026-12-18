@@ -1,0 +1,65 @@
+{
+  "index": "326",
+  "number": 326,
+  "title": "Open My Eyes That I May See",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Open my eyes, that I may see",
+        "Glimpses of truth Thou hast for me;",
+        "Place in my hands the wonderful key",
+        "That shall unclasp and set me free."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Silently now I wait for Thee,",
+        "Ready, my God, Thy will to see;",
+        "Open my eyes, illumine me, Spirit divine!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Open my ears, that I may hear",
+        "Voices of truth Thou sendest clear;",
+        "And while the wave-notes fall on my ear,",
+        "Everything false will disappear."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Silently now I wait for Thee,",
+        "Ready, my God, Thy will to see;",
+        "Open my ears, illumine me, Spirit divine!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Open my mouth, and let me bear",
+        "Gladly the warm truth everywhere;",
+        "Open my heart, and let me prepare",
+        "Love with Thy children thus to share."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Silently now I wait for Thee",
+        "Ready, my God, Thy will to see;",
+        "Open my heart, illumine me, Spirit divine!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Jeso O Duetse",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Utlwa Mmoloki A Re, \"Ga O Thata;",
+        "Itisa rapela, Bona tsotlhe go Nna.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso O duetse, Nna ke molato;",
+        "’Be ne se nngaparetse; O tlhatswitse sotlhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena, Ke Bona Nonofo Ya Gago,",
+        "Ka tlhatswa lepero, Ya ntlafatsa pelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso O duetse, Nna ke molato;",
+        "’Be ne se nngaparetse; O tlhatswitse sotlhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka Ke Sa Tshwanela, Tshegofatsong Ya Go,",
+        "Ke tla tlhatswa kobo Mading a khal’fari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso O duetse, Nna ke molato;",
+        "’Be ne se nngaparetse; O tlhatswitse sotlhe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fa K’ema Teroneng, Ke Itekanetse,",
+        "Ke tla rola morwalo, Otlhe naong tsa ga Jeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso O duetse, Nna ke molato;",
+        "’Be ne se nngaparetse; O tlhatswitse sotlhe."
+      ]
+    }
+  ],
+  "revision": 1
+}

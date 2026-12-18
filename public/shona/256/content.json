@@ -1,0 +1,39 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Mwari Mubatsiri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwari mubatsiri wedu, Nesimbiro yedu",
+        "Bako redu munhamodzo, Musha une mbiri"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mubvutero reumambo, Ndoona zororo",
+        "Handingatyi nechiroba, Kuti ndii nemwi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kare musati masika, Makomo, nepasi",
+        "Imwi makange mavapo, Moveko narini"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kwamuri churu, Chemakore chinofananaNeusiku humwe,Kana mangwanani mamwe"
+      ]
+    }
+  ],
+  "revision": 1
+}

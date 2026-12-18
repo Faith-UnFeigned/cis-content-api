@@ -1,0 +1,72 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "For God So Loved Us",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "For God so loved us, He sent the saviour:",
+        "For God so loved us, and loves me too."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Love so unending! I’ll sing His praises,",
+        "God loves His children, loves even me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "He sent the Saviour, the blest Redeemer;",
+        "He sent the Saviour to set me free."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Love so unending! I’ll sing His praises,",
+        "God loves His children, loves even me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "He bade me welcome, O word of mercy;",
+        "He bade me welcome, O voice divine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Love so unending! I’ll sing His praises,",
+        "God loves His children, loves even me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Glory and honour, O Love eternal;",
+        "To Him be given while life shall last."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Love so unending! I’ll sing His praises,",
+        "God loves His children, loves even me."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Dambo Liweme La Eden",
+  "title_english": "Beautiful Valley Of Eden",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dambo liweme la Eden' muli mtende mula,",
+        "Ku mitima yakuvuka likupa kuchizga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dambo Liweme La Eden' kwawo kwa warunji,",
+        "Usange ndiri mumasuzgo mundipe kupumuLa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku mutima wakulira kukwiza ungweru,",
+        "Kwimba sumu za wangelo mu kazimuzimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dambo Liweme La Eden' kwawo kwa warunji,",
+        "Usange ndiri mumasuzgo mundipe kupumuLa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuli chikaya cha mtaski na wakuthaskika,",
+        "Ku mapiri gha 'chindami kukwimbika sumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dambo Liweme La Eden' kwawo kwa warunji,",
+        "Usange ndiri mumasuzgo mundipe kupumuLa."
+      ]
+    }
+  ]
+}

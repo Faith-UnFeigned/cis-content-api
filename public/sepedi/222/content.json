@@ -1,0 +1,78 @@
+{
+  "index": "222",
+  "number": 222,
+  "title": "Ke Bolokegile Matsogong A Jeso",
+  "title_english": "Safe In The Arms Of Jesus",
+  "hymnal_references": "AH 254 CH 615",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Matsogong a ga Jeso",
+        "Ke bolokegile",
+        "Tšhireletšo leratong",
+        "Moy'a ka o'ikhutše",
+        "Kwa mantšu'a mageloi",
+        "A tla ka koša go nna",
+        "A tšwa kua kgalalelong",
+        "'watle la Jaspera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matsogong a ga Jeso",
+        "Ke bolokegile",
+        "Tšhireletšo leratong",
+        "Moy'a ka o 'khutše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Matsogong a ga Jeso",
+        "Ke phonyoge tshenyo",
+        "Diteko tša lefase",
+        "Sebe se paletšwe",
+        "Tokollo maswabing",
+        "Tokollo le poifong",
+        "Diteko ke tše mmalwa",
+        "E! le dikeledi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matsogong a ga Jeso",
+        "Ke bolokegile",
+        "Tšhireletšo leratong",
+        "Moy'a ka o 'khutše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jeso tšhireletš'wa ka",
+        "Jeso o nkhwetše",
+        "Mo leswikeng la mehla",
+        "Ke tlo tshepela ntshe",
+        "A ke lete tiišetšong",
+        "Bošego bo fete",
+        "Ke be ke bone meso",
+        "Kgaogano'a gauta"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matsogong a ga Jeso",
+        "Ke bolokegile",
+        "Tšhireletšo leratong",
+        "Moy'a ka o 'khutše"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Petyo Kana Nepam’suwo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mambo aripo pam’suwo,",
+        "Iye wafa pamchinjiko;",
+        "Asi unowuya zvino,",
+        "Kutora vake’vo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pam’suwo, Pam’suwo,",
+        "Pam’suwo, Hunde’po pam’suwo;",
+        "Anouya, Anouya,",
+        "hunde ari pam’suwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zviwoneso zvekuuya,",
+        "Zvino zviri kuitika;",
+        "Toona nekukasika,",
+        "Musi wakanaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pam’suwo, Pam’suwo,",
+        "Pam’suwo, Hunde’po pam’suwo;",
+        "Anouya, Anouya,",
+        "hunde ari pam’suwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musanangise pasi’po,",
+        "Kuti kusine dambudzo;",
+        "Dakara Muponesi’wo,",
+        "Auye pasi’po."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pam’suwo, Pam’suwo,",
+        "Pam’suwo, Hunde’po pam’suwo;",
+        "Anouya, Anouya,",
+        "hunde ari pam’suwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndizvo mupasi’po itsva,",
+        "Tichagara nekugara;",
+        "Kufa kuchawa kusafa,",
+        "Haiperi nguva."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Pam’suwo, Pam’suwo,",
+        "Pam’suwo, Hunde’po pam’suwo;",
+        "Anouya, Anouya,",
+        "hunde ari pam’suwo."
+      ]
+    }
+  ],
+  "revision": 1
+}

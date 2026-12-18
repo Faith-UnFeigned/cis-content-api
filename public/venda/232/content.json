@@ -1,0 +1,44 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "A Thi Nga U Furaleli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A thi nga u furaleli, nne a thi nga u litshi,",
+        "Nda u dededza nga tshanda, ndi itela dzina langa",
+        "U si ofhe vhuvhi hothe, tenda u eletshedzwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mathupho a tshi u tanga, u mbidze nga thabelo,",
+        "nne ndi u kuvhatedza, nda u lisa nga vhulenda,",
+        "Kha u lingwa, kha u lingwa, ndi do u vhonetshela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musi zwothe zwo u anda, wo tangwa nga zwivhuya,",
+        "U tshi dzula wo takala, wo tangedzwa nga tshedza,",
+        "Ndi do vha na iwe hothe, ndi do u dedengedza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U tshi tangwa nga mathupho na nga u tima-tima,",
+        "Zwo u tibedza sa gole, ndi do u vhonetshela,",
+        "Nga lufuno, nga lufuno ndi do u vhonetshela."
+      ]
+    }
+  ],
+  "revision": 1
+}

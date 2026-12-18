@@ -1,0 +1,65 @@
+{
+  "index": "066",
+  "number": 66,
+  "title": "Suku Oluhle!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Suk’ oluhle! Lokukhetha",
+        "iNkosi yam’ noMsindisi;",
+        "Kuhle inhliziyo yami:",
+        "Ukuyisho leyo ‘ndaba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yek’ usuk’ oluhle! A ngi hlamb’ izon’ uJesu;",
+        "Wangifundis’ ukulinda;",
+        "Ukuhlala ngi thandaza;",
+        "Yek’ usuk’ oluhle! A ngi hlamb’ izon’ uJesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku phelile, ku phelile,",
+        "Ngi ngoweNkos’ I ngeyami;",
+        "Yangihola mina moni,",
+        "Ngathokoza ngi biziwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yek’ usuk’ oluhle! A ngi hlamb’ izon’ uJesu;",
+        "Wangifundis’ ukulinda;",
+        "Ukuhlala ngi thandaza;",
+        "Yek’ usuk’ oluhle! A ngi hlamb’ izon’ uJesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Phumula ‘nhliziyo yami,",
+        "Cabanga ngalezi zinto;",
+        "U ngalahli usindiso",
+        "Ezinhluphekweni zami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yek’ usuk’ oluhle! A ngi hlamb’ izon’ uJesu;",
+        "Wangifundis’ ukulinda;",
+        "Ukuhlala ngi thandaza;",
+        "Yek’ usuk’ oluhle! A ngi hlamb’ izon’ uJesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

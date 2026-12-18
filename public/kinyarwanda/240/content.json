@@ -1,0 +1,45 @@
+{
+  "index": "240",
+  "number": 240,
+  "title": "Uko Ndushaho kumukorera",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aho menyey'Umukiza,",
+        "Nkanagengwa nawe,",
+        "Uko ndushaho kumukorera,",
+        "Nikw'arushaho kunyuzuramo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uko njya ndushaho kumukorera,",
+        "Nawe, nikw'arushaho kunyuzura,",
+        "Kandi uko ndushaho kumukunda,",
+        "Nawe nikw'arushaho kunyuzuramo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Angirir'ubuntu bwinshi,",
+        "Nkamererwa neza,",
+        "Uko ndushaho kumuyoboka,",
+        "Nikw'arushaho kunyuzuramo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uko njya ndushaho kumukorera,",
+        "Nawe, nikw'arushaho kunyuzura,",
+        "Kandi uko ndushaho kumukunda,",
+        "Nawe nikw'arushaho kunyuzuramo."
+      ]
+    }
+  ]
+}

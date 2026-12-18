@@ -1,0 +1,50 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Anokwanisa Kununura",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Angatinunura! Daidzira kwese; Ano vanunura vanonzwa;",
+        "Mumoyo mukuru, wevanyangadzi, Jesu onunura ano uyayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anotinunura, Anoponesa. Uri hama yangu, Dawira Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Angatinunura! Ngezwedi here? Kune Simba here ringanunura",
+        "Ndiudze neidi aka urawa Angandiponesa kuna Satani"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anotinunura, Anoponesa. Uri hama yangu, Dawira Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Angakununura shinga usatye, Mushandire Jesu; Anoponesa",
+        "Usatye Satani, Simba na Jesu, Usazopokane shinga umire"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anotinunura, Anoponesa. Uri hama yangu, Dawira Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,65 @@
+{
+  "index": "134",
+  "number": 134,
+  "title": "Cual mirra fragante",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cual mirra fragante que exhala su olor",
+        "y ricos perfumes esparce en redor,",
+        "tu nombre, ¡oh Amado!, a mi corazón",
+        "lo llena de gozo, transpórtalo a Sion."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya, aleluya",
+        "al Cordero de Dios;",
+        "aleluya al Amado,",
+        "al bendito Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cual voz amigable que al triste viador",
+        "en bosque perdido le inspira valor,",
+        "tu nombre me anima y me hace saber",
+        "que ofreces, piadoso, rescate a mi ser."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya, aleluya",
+        "al Cordero de Dios;",
+        "aleluya al Amado,",
+        "al bendito Jesús."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cual luz que, brillando del alto fanal",
+        "al nauta en la noche señala el canal,",
+        "tu nombre, esparciendo benéfica luz",
+        "al cielo me lleva, bendito Jesús."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya, aleluya",
+        "al Cordero de Dios;",
+        "aleluya al Amado,",
+        "al bendito Jesús."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,78 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "U-Yesu Uyeza Kwakhona",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Likhaliseni ixilongo bo!  ’Yes’ uyaphind’ ukuza;",
+        "Qinisa mhambi, memelelani, ’Yes’ uyaphind’ ukuza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yeza njalo! ’Yeza njalo! U-Yes’ uyeza njalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hlokomisani ezintabeni, ’Yes’ uyaphind’ ukuza;",
+        "I-Mvana seyikufuphi namhla, ’Yes’ uyaphind’ ukuza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yeza njalo! ’Yeza njalo! U-Yes’ uyeza njalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khwazan’ zilwandle, Phezu kwamaza, ’Yes’ uyaphind’ ukuza;",
+        "Elunxwemeni, mabeve bonke, ’Yes’ uyaphind’ ukuza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yeza njalo! ’Yeza njalo! U-Yes’ uyeza njalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Iziboniso zisixelela, ’Yes’ uyaphind’ ukuza;",
+        "Umoya uyaduma kakhulu, ’Yes’ uyaphind’ ukuza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yeza njalo! ’Yeza njalo! U-Yes’ uyeza njalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Izizwe ziyabonisa mpela, ’Yes’ uyaphind’ ukuza;",
+        "Abantu bonke mabaqondise, ’Yes’ uyaphind’ ukuza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yeza njalo! ’Yeza njalo! U-Yes’ uyeza njalo."
+      ]
+    }
+  ],
+  "revision": 1
+}

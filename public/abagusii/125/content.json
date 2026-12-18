@@ -1,0 +1,48 @@
+{
+  "index": "125",
+  "number": 125,
+  "title": "Rituko Riao Richenu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "RituKo riao richenu,",
+        "Kobua ayande,",
+        "Titorengereria ense,",
+        "Tatiga Nyasae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ribaga ria ogosaba,",
+        "Tonyare kwaberwa,",
+        "Tokwane na oboremu,",
+        "\"Tat' ore Igoro\"."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Mang'ana ay'omorembe,",
+        "Ere atotebie,",
+        "Koraa omoonchoki,",
+        "Aike Igoro."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Bibe biaito biaberwe,",
+        "Tosibore buya,",
+        "Ere bwanchete enkoro,",
+        "Natoe obuya."
+      ]
+    }
+  ],
+  "revision": 2
+}

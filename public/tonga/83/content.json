@@ -1,0 +1,54 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Lyalelekwa Izina",
+  "title_english": "Blessed Be The Name",
+  "hymnal_references": "CS 288 AH 139 CH 155",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bantu banji balaimba Izina lya kalelekwa",
+        "A bulemu bakwe Leza Izina lya kalelekwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyakalelekwa, lyakalelekwa, Izina lya Mwami Jesu",
+        "Lyakalelekwa, lyakalelekwa, Izina lya Mwami Jesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zina ligusya kuyowa, Izina lyakalelekwa!",
+        "Babisyi bala li imba Izina lyakalelekwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyakalelekwa, lyakalelekwa, Izina lya Mwami Jesu",
+        "Lyakalelekwa, lyakalelekwa, Izina lya Mwami Jesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lijaya nguzu zya bubi, Izina lyakalelekwa!",
+        "Bulowa bwakwe busanzya Izina lyakelelekwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyakalelekwa, lyakalelekwa, Izina lya Mwami Jesu",
+        "Lyakalelekwa, lyakalelekwa, Izina lya Mwami Jesu"
+      ]
+    }
+  ]
+}

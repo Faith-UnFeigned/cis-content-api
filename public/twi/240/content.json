@@ -1,0 +1,52 @@
+{
+  "index": "240",
+  "number": 240,
+  "title": "Aw'rade Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Aw'rade Yesu Abɔde nyinaa Hen'",
+        "Woyɛ Nyame ne nipa Ba;",
+        "Wosom bo ma me,",
+        "MɛhyɛW' anuonyam,",
+        "Woyɛ m'anigye ne 'henkyɛw."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sare yɛ frɔmfrɔm, Na kwae no nso yɛ fɛ;",
+        "'Suso ma wɔn nhabammono,",
+        "Nso Yesu kyɛn saa.",
+        "Yesu yɛ kronkron,",
+        "ɔma koma 'brɛfo to dwom."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Awia hann yɛ fɛ, ɔsram hann nso yɛ fɛ,",
+        "Na soro nsoromma nyinaa,",
+        "Yesu hy'rɛn kyɛn wɔn;",
+        "Ne hy'rɛn yɛ kronkron",
+        "Sen' s'ro abɔfo nyinaa de."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Gyenkwa 'hoɔfɛfo: Aman nyinaa Wura,",
+        "Nyame Ba ne nipa Ba no;",
+        "'Nuonyam ne 'nidi,",
+        "'Yeyi ne nkamfo",
+        "Nyɛ Wo de mm'resanten nyinaa."
+      ]
+    }
+  ],
+  "revision": 1
+}

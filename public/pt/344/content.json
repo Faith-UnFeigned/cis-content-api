@@ -1,0 +1,65 @@
+{
+  "index": "344",
+  "number": 344,
+  "title": "Ó Cristãos, Avante!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ó cristãos, avante! Sem temor marchar!",
+        "Pela cruz de Cristo, com ardor lutar.",
+        "Cristo, o nosso Mestre, guia o batalhão;",
+        "No calor da guerra ergue Seu pendão."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó cristãos, avante!",
+        "Marchar, marchar, marchar!",
+        "Pela cruz de Cristo,",
+        "Com ardor lutar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ó cristãos, avante, contra Satanás!",
+        "A Jesus seguindo, príncipe da paz.",
+        "Nunca o inimigo prevalecerá!",
+        "Com as hostes santas Cristo vencerá!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó cristãos, avante!",
+        "Marchar, marchar, marchar!",
+        "Pela cruz de Cristo,",
+        "Com ardor lutar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Reinos pereceram, tronos e nações,",
+        "Mas a Igreja vence, mesmo em aflições.",
+        "Vamos, pois, avante, com fervor marchar,",
+        "Rumo para a glória, nosso eterno lar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ó cristãos, avante!",
+        "Marchar, marchar, marchar!",
+        "Pela cruz de Cristo,",
+        "Com ardor lutar!"
+      ]
+    }
+  ],
+  "revision": 1
+}

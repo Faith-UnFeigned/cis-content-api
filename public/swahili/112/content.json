@@ -1,0 +1,48 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Wewe umechoka sana?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wewe umechoka sana? Wataka raha?",
+        "Kwake Yesu utapata msaada."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Alama anazo yeye? Sana makovu,",
+        "Ya mikono na miguu na mbavu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Naye amevikwa taji, kichwani mwake?",
+        "Taji kweli alivikwa miiba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Huku nikimfuata, nipate nini?",
+        "Maonjo nje na ndani - amani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kwamba namwandama yeye, mwisho ni nini?",
+        "Kurithi furaha naye - milele."
+      ]
+    }
+  ],
+  "revision": 1
+}

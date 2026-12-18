@@ -1,0 +1,59 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Ngosanga Ki Mogok'o Igoro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngosanga ki, 'mogoko Igoro",
+        "Nyeegek' ase Yeso bweka",
+        "Ngosesenigwa ki 'Morembe ki",
+        "Nyeegek' ase Yeso bweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eegeke, Moremb' otari n'obobe",
+        "Eegeke, Eegek' ase Yeso bweka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ninyenyar' enchera enyerere",
+        "Nyeegek' ase Yeso bweka",
+        "'Nchera nenyare koba enyango",
+        "Nyeegek' ase Yeso bweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eegeke, Moremb' otari n'obobe",
+        "Eegeke, Eegek' ase Yeso bweka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tikeri kende gekonyirokia",
+        "Nyeegek' ase Yeso bweka",
+        "Ninde nomorembe bw'Omonene",
+        "Nyeegek' ase Yeso bweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eegeke, Moremb' otari n'obobe",
+        "Eegeke, Eegek' ase Yeso bweka."
+      ]
+    }
+  ],
+  "revision": 2
+}

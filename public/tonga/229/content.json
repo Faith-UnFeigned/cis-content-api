@@ -1,0 +1,51 @@
+{
+  "index": "229",
+  "number": 229,
+  "title": "Nguni Uli Ambali Lya Mwami?",
+  "title_english": "Who Is On The Lord's Side?",
+  "hymnal_references": "CS 59",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nguni ula mbali lya Mwami,",
+        "Kubi a kubotu ku imvwi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sala, sala, kubi na ku ba kululama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zyulu zi la cilila kubi,",
+        "Ta lu li lubazu luyumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sala, sala, kubi na ku ba kululama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Swana a lubazu lwa Mwami,",
+        "Lolu lu ka kuba a colwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sala, sala, kubi na ku ba kululama."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "Ndikhumbul’ i-Kalvari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndoy’ apho andisa khona, Kuba ndimthembile Yena,",
+        "Kuba kwaye kungenxa yam, Ukuze af’ e-Kalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umkhokeli wam ngu-Yesu, Ebusuku nasemini,",
+        "Ungu Mhlobo wam wenene; ndikhumbula i-Kalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unencas’ umthetho waKhe, Uya khokela kakuhle,",
+        "Imnand’ intando yaKhe kum, Ingcwaliswe e-Kalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umkhokeli wam ngu-Yesu, Ebusuku nasemini,",
+        "Ungu Mhlobo wam wenene; ndikhumbula i-Kalvari."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Akukho kuthandabuza, Ndihamba ndino-Kristu wam,",
+        "Ndithemba ndohle ndimbone u-Yesu wase-Kalvari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Umkhokeli wam ngu-Yesu, Ebusuku nasemini,",
+        "Ungu Mhlobo wam wenene; ndikhumbula i-Kalvari."
+      ]
+    }
+  ],
+  "revision": 1
+}

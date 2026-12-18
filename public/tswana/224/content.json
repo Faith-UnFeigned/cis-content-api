@@ -1,0 +1,53 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Tshwaro’a Rara Ya Phatsima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tshwaro’a Rara Ya Phatsima Ntlung Ya ’Gwe Ya Lesedi,",
+        "Mme rona O re laela Go gasa sedi bathung."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A masedi a a tuke, A ye kgakala bathung.",
+        "Ba ba anapang lefifing Gongwe ba ka bolokwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fifi Ja Sebe Le Gone, Go Kgorotlha Makhubu;",
+        "Ba letile ba’ eletsa ’Sedi jemo go lona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A masedi a a tuke, A ye kgakala bathung.",
+        "Ba ba anapang lefifing Gongwe ba ka bolokwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tshuba Lobone Lwa Gago; Mongwe Yo Mo Sefefong,",
+        "Yo lekelang letsibong, Fifing o ka timela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A masedi a a tuke, A ye kgakala bathung.",
+        "Ba ba anapang lefifing Gongwe ba ka bolokwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

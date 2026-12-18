@@ -1,0 +1,85 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "¡Tu nombre es dulce, buen Jesús!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "¡Tu nombre es dulce, buen Jesús!",
+        "¡Oh cuánta paz, consuelo y luz",
+        "dimana de tu santa cruz!,",
+        "mi luz, mi esperanza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Dulce nombre: Emanuel!",
+        "¡Dulce nombre, siempre fiel!",
+        "¡Dulce nombre: gloria a él",
+        "los santos todos canten!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesús; en cuyo corazón",
+        "descargo entera mi aflicción,",
+        "pues calma toda turbación,",
+        "Jesús, tu amado nombre."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Dulce nombre: Emanuel!",
+        "¡Dulce nombre, siempre fiel!",
+        "¡Dulce nombre: gloria a él",
+        "los santos todos canten!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tu nombre pláceme escuchar;",
+        "lo siento a mi alma alentar.",
+        "Cual canto calma mi llorar,",
+        "Jesús, tu santo nombre."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Dulce nombre: Emanuel!",
+        "¡Dulce nombre, siempre fiel!",
+        "¡Dulce nombre: gloria a él",
+        "los santos todos canten!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jamás contó profano autor",
+        "cuán dulce el nombre es del",
+        "Señor;",
+        "ascienda siempre mi loor",
+        "a su glorioso nombre."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Dulce nombre: Emanuel!",
+        "¡Dulce nombre, siempre fiel!",
+        "¡Dulce nombre: gloria a él",
+        "los santos todos canten!"
+      ]
+    }
+  ],
+  "revision": 1
+}

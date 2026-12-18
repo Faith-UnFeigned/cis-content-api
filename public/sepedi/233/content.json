@@ -1,0 +1,78 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Mpotše Taba Ya Kgale-kgale",
+  "title_english": "Tell Me The Old Old Story",
+  "hymnal_references": "AH 80 CH 524",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A ke le mpotšeng ditaba",
+        "Tšeo di sa tsejwego",
+        "Ka Jeso kgalalelong",
+        "Ka Jeso leratong",
+        "Le mpotšeng ga botse",
+        "Bjalo ka ngwana",
+        "Ke'a fokola ke lapile",
+        "Ke mo manyaming"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ke le mpotše taba",
+        "Le ke le mpotše taba",
+        "Le ke le mpotše taba",
+        "Ka Jeso leratong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le mpotše ka bonolo",
+        "Le ka kwešišo",
+        "Thekolllo e makatšago",
+        "Phodišong ya sebe",
+        "E bušeletše gantši",
+        "Ke se e lebale",
+        "Bjalo ka phoka e",
+        "Fela mosegare"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ke le mpotše taba",
+        "Le ke le mpotše taba",
+        "Le ke le mpotše taba",
+        "Ka Jeso leratong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le mpotše yona ge",
+        "Le tšhaba gore",
+        "Nka forwa ke lefase",
+        "Menateng ya lona",
+        "Ge botse bja lefase",
+        "Bo feta mahlong a ka",
+        "Mpotše taba ya kgale",
+        "Ka lerato la Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le ke le mpotše taba",
+        "Le ke le mpotše taba",
+        "Le ke le mpotše taba",
+        "Ka Jeso leratong"
+      ]
+    }
+  ]
+}

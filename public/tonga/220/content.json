@@ -1,0 +1,42 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Ku Munzi",
+  "title_english": "The Home Land",
+  "hymnal_references": "CS 855 AH 428 CH 639 SDAH 436",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku munzi &#212;O kumunzi, nyika ya kuumuna;",
+        "Kunyina a masiku kusalala lyoonse,",
+        "Nyanda munzi uyo a moyo wangu onse,",
+        "Munzi unyina mapenzi, Ndayanda nkasike",
+        "Munzi unyina malwazi, Munzi waba Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwami uli ku munzi a bangele bakwe;",
+        "Taaku cibi mu munzi, Kunyina masunko;",
+        "Inyimbo zya mumo zilumbaizya Mwami;",
+        "Kuti nda uyeya munzi ilazwa misozi,",
+        "Kuti nda uyeya munzi ilazwa misozi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bantu bakala mumo bala ndiita kuya,",
+        "Uko  kunyina lufu, Kunyina mapenzi,",
+        "Munzi uyandika iwa ku lyookezya,",
+        "Klistu tutole ku munzi iwa lufutuko,",
+        "Klistu tutole ku munzi iwa lufutuko."
+      ]
+    }
+  ]
+}

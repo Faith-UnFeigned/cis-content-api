@@ -1,0 +1,85 @@
+{
+  "index": "190",
+  "number": 190,
+  "title": "Leina Le Lebotse",
+  "title_english": "Precious Name",
+  "hymnal_references": "AH 100 CH 523",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tšea leina la Jeso",
+        "Ngwana wa mahloko",
+        "Le tlo go neea khutšo",
+        "Ge o le amogela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina... le Botse",
+        "Ke tshepo ya lefase",
+        "Leina... le Botse",
+        "Lethabo la 'Godimong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tšeea leina la Jeso",
+        "Ke seširo sa rena",
+        "Ge o tlalelwa ke di teko",
+        "Tshepa 'ina la Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina... le Botse",
+        "Ke tshepo ya lefase",
+        "Leina... le Botse",
+        "Lethabo la 'Godimong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Oho! Leina la Jeso",
+        "Le a re thabiša",
+        "Ge a re amogetše",
+        "Re tlo mo opelela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina... le Botse",
+        "Ke tshepo ya lefase",
+        "Leina... le Botse",
+        "Lethabo la 'Godimong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Re khunama ka 'ina la 'Gwe",
+        "Re wele naong tša 'Gwe",
+        "Ke Kgoši ka mphapahlogo",
+        "Re tumiša ka gosafelego"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leina... le Botse",
+        "Ke tshepo ya lefase",
+        "Leina... le Botse",
+        "Lethabo la 'Godimong"
+      ]
+    }
+  ]
+}

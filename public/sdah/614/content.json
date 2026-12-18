@@ -1,0 +1,80 @@
+{
+  "index": "614",
+  "number": 614,
+  "title": "Sound the Battle Cry",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sound the battle cry,",
+        "See! the foe is nigh;",
+        "Raise the standard high",
+        "For the Lord;",
+        "Gird your armor on,",
+        "Stand firm, every one,",
+        "Rest your cause upon",
+        "His holy word."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rouse, then, soldiers! rally round the banner!",
+        "Ready, steady, pass the word along;",
+        "Onward, forward, shout aloud hosanna!",
+        "Christ is Captain of the mighty throng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Strong to meet the foe,",
+        "Marching on we go,",
+        "While our cause we know",
+        "Must prevail;",
+        "Shield and banner bright,",
+        "Gleaming in the light,",
+        "Battling for the right,",
+        "We ne’er can fail."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rouse, then, soldiers! rally round the banner!",
+        "Ready, steady, pass the word along;",
+        "Onward, forward, shout aloud hosanna!",
+        "Christ is Captain of the mighty throng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O Thou God of all,",
+        "Hear us when we call,",
+        "Help us, one and all,",
+        "By Thy grace;",
+        "When the battle’s done,",
+        "And the victory won,",
+        "May we wear the crown",
+        "Before Thy face."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rouse, then, soldiers! rally round the banner!",
+        "Ready, steady, pass the word along;",
+        "Onward, forward, shout aloud hosanna!",
+        "Christ is Captain of the mighty throng."
+      ]
+    }
+  ],
+  "revision": 1
+}

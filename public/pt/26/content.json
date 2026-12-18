@@ -1,0 +1,38 @@
+{
+  "index": "026",
+  "number": 26,
+  "title": "Luzes da Aurora",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Luzes da aurora faze brilhar,",
+        "Ó Pai, agora, ao despertar;",
+        "Sim, bem cedinho, faze luzir,",
+        "Hoje, o caminho meu a seguir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cresça Teu brilho, luz divinal,",
+        "Sobre meu trilho, longe do mal;",
+        "Eu me humilho ante Teus pés,",
+        "Pois sou Teu filho; meu Deus Tu és."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dia após dia, dá-me, Senhor,",
+        "Mais alegria e mais fervor;",
+        "Felicidade na retidão,",
+        "E santidade de coração."
+      ]
+    }
+  ],
+  "revision": 1
+}

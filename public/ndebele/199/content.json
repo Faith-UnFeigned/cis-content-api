@@ -1,0 +1,65 @@
+{
+  "index": "199",
+  "number": 199,
+  "title": "Makubongwe uNkulunkulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Makubongw’ iNkosi ngekwenzileyo,",
+        "Yathand’ ilizwe yasiph’ uJesu;",
+        "Wadel’ ukuphila ngezono zethu,",
+        "Wavula isango si ngene ngalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bongani iNkosi, mawuzwe umhlaba,",
+        "Bongani iNkosi, yenamani ‘bantu,",
+        "Wozani kuYise ngay’ iNdodana;",
+        "Nimnike udumo ngakwenzileyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yek’ inkululo ithengwe ngegazi!",
+        "Sithembiso seNkosi kokholwayo;",
+        "Isoni esibi esikholwayo",
+        "Masinya si yaxolelwa nguJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bongani iNkosi, mawuzwe umhlaba,",
+        "Bongani iNkosi, yenamani ‘bantu,",
+        "Wozani kuYise ngay’ iNdodana;",
+        "Nimnike udumo ngakwenzileyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kukhul’ akwenzile wakufundisa;",
+        "Inkul’ intokozo ngay’ iNdodana,",
+        "Koba kuhle kuphakame, kumsulwa;",
+        "Lapho si bona senyuka noJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bongani iNkosi, mawuzwe umhlaba,",
+        "Bongani iNkosi, yenamani ‘bantu,",
+        "Wozani kuYise ngay’ iNdodana;",
+        "Nimnike udumo ngakwenzileyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

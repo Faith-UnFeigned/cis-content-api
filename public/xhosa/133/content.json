@@ -1,0 +1,35 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Ukuhamba No-Thixo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndihambe naWe, Thixo wam, Njengay’ u-Enok’ mandulo;",
+        "Ndibambe wena ngesandla, Uze-ke udlelane nam;",
+        "Nax’ indlela isithele, Yesu, mandihambe naWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndingekhe ndihambe ndedwa, Luvuthuza uqhwithela;",
+        "Inyawo zam zithiyelwe, Ndilalelwe zintshaba zam;",
+        "Zolis’ ugqumo lolwandle; O Mongameli, hamba nam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Xa ndibambelele kuWe, Andiw’ nanzi ngant’ umhlaba,",
+        "Ndohamba ndikhaliphile; Ndithwel’ indwe yomnqamlezo;",
+        "Ndide ndibon’ i-Ziyoni; Msindisi wam, ’zu hambe nam."
+      ]
+    }
+  ],
+  "revision": 1
+}

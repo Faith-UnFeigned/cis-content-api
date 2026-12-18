@@ -1,0 +1,40 @@
+{
+  "index": "113",
+  "number": 113,
+  "title": "Ku Munati Cwani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Li munati cwani lizazi, lifita a mang'wi;",
+        "Ha lu siya za lifasi, lu te ku Mulimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku munati ku lapela kuli lu swalelwe;",
+        "Mi ka sepo luli, ''Ndate ya kwa lihalimu'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Manzwi a mande a kozo, a tisa swalelo;",
+        "Mi a tusa ya inyaza, ku ya kwa halimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Haiba lu sin a maata, ku i zwisa sibi,",
+        "Yena ya bona mwa pilu, u ka lu hauhela."
+      ]
+    }
+  ],
+  "revision": 1
+}

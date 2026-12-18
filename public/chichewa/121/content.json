@@ -1,0 +1,68 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Ndiyimbatu Za Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi’mbatu za Yesuyo, Yemwe anakonda ’ne;",
+        "Anachoka m’mwambamo, Anafa mtandapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi’mbatu za Yesuyo, Kuyamika kosatha;",
+        "Nadza kundifera ’ne, Ndi’mbabe chikondicho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu analira ’ne Mu Getsemane kale;",
+        "Napemphera inedi, Ndisanamdziwetu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi’mbatu za Yesuyo, Kuyamika kosatha;",
+        "Nadza kundifera ’ne, Ndi’mbabe chikondicho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anthu ndi angelowo Sangazindikiretu,",
+        "M’mene tchimo langali Liyeretsedwadi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi’mbatu za Yesuyo, Kuyamika kosatha;",
+        "Nadza kundifera ’ne, Ndi’mbabe chikondicho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sinachite kanthu bi Kulipira chikondi;",
+        "Ndingopatsa mtimanga, Ndimkonda konseko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi’mbatu za Yesuyo, Kuyamika kosatha;",
+        "Nadza kundifera ’ne, Ndi’mbabe chikondicho."
+      ]
+    }
+  ],
+  "revision": 1
+}

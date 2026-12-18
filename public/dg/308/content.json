@@ -1,0 +1,65 @@
+{
+  "index": "308",
+  "number": 308,
+  "title": "Me voici, jeune ouvrier",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Me voici, jeune ouvrier.",
+        "Seigneur, veux-tu m'employer ?",
+        "Je suis faible et sans talent,",
+        "Mais, Jésus, je t'aime tant !",
+        "Toute petite est ma main,",
+        "Mais son effort n'est pas vain."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Me voici, jeune ouvrier,",
+        "Seigneur, veux-tu m'employer ?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Que j'apprenne chaque jour",
+        "À lire au livre d'amour.",
+        "Que je marche devant toi",
+        "En chantant : « Gloire à mon Roi ».",
+        "Oh ! prends mes mains, prends mon cœur,",
+        "Et rends-moi toujours vainqueur."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Me voici, jeune ouvrier,",
+        "Seigneur, veux-tu m'employer ?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Apprends-moi la charité,",
+        "La douceur, la sainteté.",
+        "Par ton Esprit bienfaisant,",
+        "Sois en moi toujours présent.",
+        "Ô mon Maître, enseigne-moi",
+        "À bien travailler pour toi !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Me voici, jeune ouvrier,",
+        "Seigneur, veux-tu m'employer ?"
+      ]
+    }
+  ],
+  "revision": 1
+}

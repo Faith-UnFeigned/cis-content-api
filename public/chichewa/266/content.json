@@ -1,0 +1,54 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "tNdidzakutsatani",
+  "title_english": "I Will Follow Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu nditsata Inu, Ndamva mundiitana;",
+        "Nkonda Inu, ndidzadi, Munditsogolere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikutsatani, ndikutsatani,",
+        "Ndikutsatani komwe muntsogoza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Timaso tiphophonya, Mapazi asocera;",
+        "Ndifooka mwinamo, Mundilimbikitsa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikutsatani, ndikutsatani,",
+        "Ndikutsatani komwe muntsogoza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zisoni zindipinga, Ndipusa ndi zoipa,",
+        "Ndidzalimbikitsidwa, Potsatira Inu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikutsatani, ndikutsatani,",
+        "Ndikutsatani komwe muntsogoza."
+      ]
+    }
+  ],
+  "revision": 1
+}

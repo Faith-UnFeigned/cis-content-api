@@ -1,0 +1,65 @@
+{
+  "index": "335",
+  "number": 335,
+  "title": "Mi hogar celestial",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hay en el cielo un dulce hogar,",
+        "donde prefiero yo morar;",
+        "Jesús, mi Señor, me prepara allí",
+        "un hogar, un bellísimo hogar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bello hogar, dulce hogar,",
+        "donde anhelo estar.",
+        "Miro al fulgor de la patria de luz:",
+        "mi dulce hogar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Con mis amados me veré;",
+        "a Cristo allí coronaré;",
+        "loor le daré por la eternidad",
+        "en mi hogar, mi bellísimo hogar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bello hogar, dulce hogar,",
+        "donde anhelo estar.",
+        "Miro al fulgor de la patria de luz:",
+        "mi dulce hogar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "La vida es breve, pronto iré",
+        "a estar con mi glorioso Rey;",
+        "con clara visión puedo contemplar",
+        "mi hogar, mi bellísimo hogar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bello hogar, dulce hogar,",
+        "donde anhelo estar.",
+        "Miro al fulgor de la patria de luz:",
+        "mi dulce hogar."
+      ]
+    }
+  ],
+  "revision": 1
+}

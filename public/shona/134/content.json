@@ -1,0 +1,59 @@
+{
+  "index": "134",
+  "number": 134,
+  "title": "Rudo Runoshamisa Rwa Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Panzwimbo yakakwirira",
+        "Mwoyo wangu unotenda",
+        "Ndiyani angatsanangura",
+        "Neurwu rudo rwaJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rwoshamisa, Rwoshamisa, Ururudo rwaJesu",
+        "Runotishamisa isu, Ururudo rwaJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Rufaro pamasikati",
+        "Nerujeko panedima",
+        "Mushonga mudambudzo",
+        "Irwo rudo rwo rwaJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rwoshamisa, Rwoshamisa, Ururudo rwaJesu",
+        "Runotishamisa isu, Ururudo rwaJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tariro yesununguro",
+        "Mubatsiri ndaputsika",
+        "Muupenyu nemukufa",
+        "Ndirwo uru rudo rwaJesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rwoshamisa, Rwoshamisa, Ururudo rwaJesu",
+        "Runotishamisa isu, Ururudo rwaJesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

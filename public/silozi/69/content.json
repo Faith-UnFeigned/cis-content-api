@@ -1,0 +1,35 @@
+{
+  "index": "069",
+  "number": 69,
+  "title": "Jesu Mupulusi Ni Etelele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mupulusi etelela mwa hal'a miliko,",
+        "Ni telwa ki miliko licwe le li sa bonwi,",
+        "Tuso ye zwa ku Wena, Jesu ni etelele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku isa liwate sina musali ku mwana,",
+        "Mandinda a mamela ha uli a kuze tuu,",
+        "Wena Mulen'a liwate, U ni etelele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha ne ni li fa likamba, mandinda a nz'a tuuma;",
+        "Mwa hal'a ka ni kozo, ni fa sifuba sa Hao,",
+        "Ni utwe ha U li, 'si sabi nit a ku tusa.'"
+      ]
+    }
+  ],
+  "revision": 1
+}

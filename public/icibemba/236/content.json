@@ -1,0 +1,65 @@
+{
+  "index": "236",
+  "number": 236,
+  "title": "Ukutemwa Kwakwe",
+  "title_english": "His Loving Kindness",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "We mutima shibuka, mwimbile kabumba obe",
+        "Ima ne nseko no kuya kukwimba nokutotela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ima ne nseko no kuya kukwimba nokutotela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Alimwene lyo nawile, antemenwe'lyo nali lyo,",
+        "Ampuswishe mukuluba, luse elyo ne cikuku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ima ne nseko no kuya kukwimba nokutotela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nangu fita fyafulisha nangu calo cilendufya",
+        "Antungulula mu mweo, luse elyo ne cikuku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ima ne nseko no kuya kukwimba nokutotela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lyo macusho yafulisha, nga makumbi yafitisha",
+        "Lyonse eminina pepi, luse elyo ne cikuku"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ima ne nseko no kuya kukwimba nokutotela."
+      ]
+    }
+  ],
+  "revision": 1
+}

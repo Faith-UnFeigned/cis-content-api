@@ -1,0 +1,64 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Ang'e N' Aye Nyasae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ang'e n'Aye Nyasae,",
+        "Ang'e kobua,",
+        "Omonene one,",
+        "Ang'e kobua.",
+        "Amatuko onsi,",
+        "Nimbe ang'e naye,",
+        "Ang'e n'aye Nyasae,",
+        "Ang'e kobua."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nonya nagendire",
+        "'Mosunte ime,",
+        "Nay' obotamero",
+        "Emiaka yonsi",
+        "Ase okorota",
+        "nindigetie koba",
+        "Ang'e naye Nyasae,",
+        "Ang'e kobua."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bionsi Aye kwang'eire,",
+        "N'amaber' ao,",
+        "'Malaika bonsi",
+        "Bandangeirie,",
+        "Korwa ense eye,",
+        "As'ore Igoro",
+        "Ang'e n'aye Nyasae,",
+        "Ang'e kobua."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ne chinguru chiane,",
+        "Ninkobake,",
+        "Egetare kiane",
+        "Kia obuya",
+        "Emechando yonsi,",
+        "Twaretir' as'ore;",
+        "Ang'e naye Nyasae",
+        "Ang'e kobua."
+      ]
+    }
+  ],
+  "revision": 2
+}

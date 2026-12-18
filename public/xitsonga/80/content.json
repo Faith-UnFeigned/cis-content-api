@@ -1,0 +1,64 @@
+{
+  "index": "080",
+  "number": 80,
+  "title": "Tirhani, Tirhani Malandza Ya Hosi",
+  "title_english": "To The Work",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tirhani, Tirhani Malndza Ya Hosi, A Hi Landzeni Ntila Wa Hosi Yerhu,",
+        "Hi Rito RAkwe Hi Ta Kuma Matimba, A Hi Tirheni Hi Matimba Hinkwawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tirhani. . . . .Tirhani, Tirhani. . . . . Tirhani, Ku Fika Yi Vuya Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tirhani Mi Phamela La Nga Ni Ndlala, Va Yiseni Xihlobyeni Xa Vutomi,",
+        "Xihambano Xi Ta Va Ntsako Wa Hina, Hi Twarisa Tona Ta Ku Ponisiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tirhani. . . . .Tirhani, Tirhani. . . . . Tirhani, Ku Fika Yi Vuya Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tirhani Ntirho Wu Tele Wa Hinkwerhu, Hikuva Mfumu Wa Munyama Wu Ta Wa,",
+        "Ku Ta Kurisiwa Mfumu Wa Xikwembu, Ku Dzunisiwa Ngati Leyo Ponisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tirhani. . . . .Tirhani, Tirhani. . . . . Tirhani, Ku Fika Yi Vuya Hosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tirhani Hosi Yi Kondxa Yi Tshinela, Ku Ta Kuma Wo Ntshovelo Wa Misava,",
+        "Hi Ta Tshama Mutini Wa Vakwetsimi, Hi Khensa Hi To Tinsimu Ta Masiku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tirhani. . . . .Tirhani, Tirhani. . . . . Tirhani, Ku Fika Yi Vuya Hosi."
+      ]
+    }
+  ]
+}

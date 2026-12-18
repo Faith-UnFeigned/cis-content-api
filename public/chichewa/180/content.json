@@ -1,0 +1,66 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "Sitidziwa Nthawi Ya Kudza",
+  "title_english": "We Know Not The Hour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sitidziwa nthawi yakudza kwa Mbuye,",
+        "Koma zooneka pa dziko zinena",
+        "Adzabwera msanga, tikondwa,",
+        "Komatu sitidziwa nthawi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Adzatu! Tikonzeke, tilinde!",
+        "Adzatu! Aleluya! Aleluya!",
+        "Adza ndi mphamvu za ’Tate wake,",
+        "Komatu sitidziwa nthawi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku’nika kulipo kwa anthu a nzeru,",
+        "Cho’nadi chilipo mu mau a Mlungu,",
+        "Alembi anena momveka,",
+        "Komatu sitidziwa nthawi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Adzatu! Tikonzeke, tilinde!",
+        "Adzatu! Aleluya! Aleluya!",
+        "Adza ndi mphamvu za ’Tate wake,",
+        "Komatu sitidziwa nthawi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tilinde, tipemphe ndi nyali zowala,",
+        "Tigwirenso ntchito mpakatu abwera.",
+        "Poona zozizwa tiyimbe,",
+        "Komatu sitidziwa nthawi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Adzatu! Tikonzeke, tilinde!",
+        "Adzatu! Aleluya! Aleluya!",
+        "Adza ndi mphamvu za ’Tate wake,",
+        "Komatu sitidziwa nthawi."
+      ]
+    }
+  ],
+  "revision": 1
+}

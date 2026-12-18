@@ -1,0 +1,59 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Edlula Amalanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bakhon’ abane sizungu, Edlula amalanga",
+        "Bakon’ abahluphekayo, Edlula amalanga",
+        "Sibo moyizela-ke Ngendlela yethu yonke",
+        "Okuhle! singakwenza, Edlula amalanga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Edlula, edlula, edlula, edlula",
+        "Oku hle! Singekwenza Edlula amalanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mabu ngabikh’ ubuvila, Edlula amalanga",
+        "Ubuso abukhanye, nge! Edlula amalanga",
+        "Izwi linezinhlupho, Kukhona ukukhala",
+        "Siza yen’ owileyo, Edlula amalanga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Edlula, edlula, edlula, edlula",
+        "Oku hle! Singekwenza Edlula amalanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zonk’ izibopho zothanda, Edlula amalanga",
+        "Siya zishiya emuva, Edlula amalanga",
+        "Kodwa imbewu enhle, Esiyihlanyelayo",
+        "Iyo sijabulisa, Edlula amalanga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Edlula, edlula, edlula, edlula",
+        "Oku hle! Singekwenza Edlula amalanga"
+      ]
+    }
+  ],
+  "revision": 1
+}

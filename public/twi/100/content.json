@@ -1,0 +1,68 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Wo Nokwar'di Dɔɔso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wo nokwar'di dɔɔso, O m'Agya Nyame,",
+        "Adanedane sunsum nniWo mu;",
+        "Wonsakra da, Wo mmɔb'rɔhun nso nsa da,",
+        "Sɛnea Wote tete n', Wote saa daa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wo nokwar'di dɔɔso",
+        "Wo nokwar'di dɔɔso,",
+        "Anɔpa biara minyaW' dom fofro;",
+        "Nea mihia nyinaa manya afri Wo nsam,",
+        "Wo nokwar'di dɔɔso me so, Wura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Huhub're nč awɔb're, 'gub're ne 'twab're.",
+        "Owia ne ɔsram ne ns'romma wɔ wim,",
+        "Ne abɔde nyinaa di adanse wɔ",
+        "Wo nokwar'di, Wo dom, ne Wo dɔ ho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wo nokwar'di dɔɔso",
+        "Wo nokwar'di dɔɔso,",
+        "Anɔpa biara minyaW' dom fofro;",
+        "Nea mihia nyinaa manya afri Wo nsam,",
+        "Wo nokwar'di dɔɔso me so, Wura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bɔne faf'ri ne daa asomdwoe fri Wo;",
+        "Woka me hō a minya 'nigye kwaky'rɛ;",
+        "Nnɛ ahoɔden ne ɔkyena 'nidaso,",
+        "Nhyira a Wode ma no dɔɔso pii."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wo nokwar'di dɔɔso",
+        "Wo nokwar'di dɔɔso,",
+        "Anɔpa biara minyaW' dom fofro;",
+        "Nea mihia nyinaa manya afri Wo nsam,",
+        "Wo nokwar'di dɔɔso me so, Wura."
+      ]
+    }
+  ],
+  "revision": 1
+}

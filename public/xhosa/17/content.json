@@ -1,0 +1,56 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Luthando Olusivuyisayo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siyavuya ngothando, Luyasonwabisa;",
+        "Lusenza sinyamekele Abanye abantu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-Thix’ uthand’ abancinane, Sifun’ ukufana naYe.",
+        "Siyavuya ngothando, Luyasonwabisa;",
+        "Lusenza sinyamekele Abanye abantu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Apha kuko usizi, Izono nokufa;",
+        "Ngokuvuya sakuzama Ukuzuza omnye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-Thix’ uthand’ abancinane, Sifun’ ukufana naYe.",
+        "Siyavuya ngothando, Luyasonwabisa;",
+        "Lusenza sinyamekele Abanye abantu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bakuphela obubom, Afike u-Yesu,",
+        "Soyihlabela ingoma Yothand’ olukhulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-Thix’ uthand’ abancinane, Sifun’ ukufana naYe.",
+        "Siyavuya ngothando, Luyasonwabisa;",
+        "Lusenza sinyamekele Abanye abantu."
+      ]
+    }
+  ],
+  "revision": 1
+}

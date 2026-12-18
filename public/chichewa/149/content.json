@@ -1,0 +1,87 @@
+{
+  "index": "149",
+  "number": 149,
+  "title": "Yenda Mkuunika",
+  "title_english": "Walk In The Light",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yenda mk’unika kwakeko, Atsogolere ’we;",
+        "Ndi Mzimu wa kumwambayo ’Dzainga mdimawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yendanibe, Mkuunikatu;",
+        "Yendanibe, Mkun’ikatu kwa Mlunguyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "(Bass and Tenor):",
+        "Yendanibe mku’nikatu kwa Mlunguyo,",
+        "Yendanibe mku’nikatu kwa Mlunguyo,",
+        "Yendanibe mku’nikatu kwa Mlunguyo;",
+        "Mku’nikatu kwa Mlunguyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yendanibe, Mkuunikatu;",
+        "Yendanibe, Mkun’ikatu kwa Mlunguyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yenda mku’nika Yesuyo, Wowala m’mauyo,",
+        "Atsogolera onsewo, Okhulupirawo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yendanibe, Mkuunikatu;",
+        "Yendanibe, Mkun’ikatu kwa Mlunguyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkana mithunzi igwetu, Kudetsa njirayo.",
+        "Mdimawo udzathawatu, Ku’nika kwakeko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yendanibe, Mkuunikatu;",
+        "Yendanibe, Mkun’ikatu kwa Mlunguyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yenda mku’nika kwakeko, Udziwe nsisizo,",
+        "Chikondi chidzaposadi, Pofika mmwambamo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yendanibe, Mkuunikatu;",
+        "Yendanibe, Mkun’ikatu kwa Mlunguyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

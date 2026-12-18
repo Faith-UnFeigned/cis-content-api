@@ -1,0 +1,57 @@
+{
+  "index": "147",
+  "number": 147,
+  "title": "Mpalamikwe Mupepi",
+  "title_english": "Draw Me Closer To Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tata mumpalamike, Ndefwaya mfukatilwe ;",
+        "Mbe fye mu maboko yenu, Kuti nsange kutusha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpa-lamikwe mupepi,",
+        "Mpa-lamikwe kuli Imwe,",
+        "Mpa-lamine pepi na 'Mwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mupusushi 'ne mbe pepi, Nimfuma kuli Iwe,,",
+        "Ng’ufwe naumfukatila, Ndi mu maboko yenu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpa-lamikwe mupepi,",
+        "Mpa-lamikwe kuli Imwe,",
+        "Mpa-lamine pepi na 'Mwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mupashi mpalamikile Kuti mbe fye na Iwe,",
+        "Mbutisheni umutima, Munsambe mbute tutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mpa-lamikwe mupepi,",
+        "Mpa-lamikwe kuli Imwe,",
+        "Mpa-lamine pepi na 'Mwe"
+      ]
+    }
+  ],
+  "revision": 1
+}

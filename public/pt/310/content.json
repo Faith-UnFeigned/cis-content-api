@@ -1,0 +1,65 @@
+{
+  "index": "310",
+  "number": 310,
+  "title": "O Mestre Chama",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Já os campos da seara",
+        "Têm o trigo a madurar!",
+        "O Senhor procura obreiros,",
+        "Eis que O ouço a me chamar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eis que O ouço a me chamar,",
+        "Eis que O ouço a me chamar!",
+        "O Senhor procura obreiros,",
+        "Eis que O ouço a me chamar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cristo, amigo dos perdidos,",
+        "Esta ovelha quis buscar.",
+        "Hoje, aos outros quer que eu busque,",
+        "Eis que O ouço a me chamar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eis que O ouço a me chamar,",
+        "Eis que O ouço a me chamar!",
+        "O Senhor procura obreiros,",
+        "Eis que O ouço a me chamar!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eu me entrego ao Seu serviço,",
+        "Sigo aonde me mandar.",
+        "São mui poucos os obreiros,",
+        "Eis que O ouço a me chamar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Eis que O ouço a me chamar,",
+        "Eis que O ouço a me chamar!",
+        "O Senhor procura obreiros,",
+        "Eis que O ouço a me chamar!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "031",
+  "number": 31,
+  "title": "Eza Mo Latela, Mulena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eza mo latela Mulena;",
+        "U mubupi na ni lizupa,",
+        "U ni bupe ka tato ya Hao,",
+        "Ni litezi ni ku ineela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eza mo latela Mulena;",
+        "Jesu ni tatube kacenu,",
+        "U ni tapise sina litwa,",
+        "Na ikokobeza pila Hao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eza mo latela Mulena;",
+        "Jesu nituse na lapela,",
+        "Maata kamukana ki a Hao,",
+        "U ni folise Mupulusi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Eza mo latela Mulena;",
+        "Etelela bupilo bwa ka,",
+        "U ni taze ka moya wa Hao,",
+        "Kreste feela A pile ku na."
+      ]
+    }
+  ],
+  "revision": 1
+}

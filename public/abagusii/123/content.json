@@ -1,0 +1,71 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Eskuru Y'Esabato",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eskuru y' Esabato,",
+        "Ngiya mon'ase nde;",
+        "Moy'one okogokeire,",
+        "Esabat enyansu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabato (Sabato)",
+        "Enyansu (enyansu)",
+        "Sabato (Sabato)",
+        "Enyansu (enyansu)",
+        "Moy'one okogokeire,",
+        "Esabat'enyansu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkoro yane entayayi,",
+        "'Karor'encher' enyia;",
+        "Nkarigia aas'agiya,",
+        "Enka y'esabato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabato (Sabato)",
+        "Enyansu (enyansu)",
+        "Sabato (Sabato)",
+        "Enyansu (enyansu)",
+        "Moy'one okogokeire,",
+        "Esabat'enyansu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "As'eriogi riobwanchani,",
+        "Yeso ondangeire;",
+        "Erio' mochor'erev bweka,",
+        "'S'enka y'Esabato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabato (Sabato)",
+        "Enyansu (enyansu)",
+        "Sabato (Sabato)",
+        "Enyansu (enyansu)",
+        "Moy'one okogokeire,",
+        "Esabat'enyansu."
+      ]
+    }
+  ],
+  "revision": 2
+}

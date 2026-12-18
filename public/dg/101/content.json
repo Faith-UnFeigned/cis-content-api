@@ -1,0 +1,38 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Victoire au Seigneur de la vie",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Victoire au Seigneur de la vie,",
+        "Victoire au Dieu de l’infini,",
+        "Victoire au nom de Jésus-Christ,",
+        "Victoire pour le Saint-Esprit!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le règne est pour le Tout-Puissant,",
+        "Le règne à lui dans tous les temps,",
+        "Car l’Agneau a donné son sang",
+        "Qui crie victoire maintenant."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Son nom est Parole de Dieu,",
+        "Il juge et règne dans les cieux,",
+        "Il est le lion de Juda",
+        "Qui a triomphé du combat."
+      ]
+    }
+  ],
+  "revision": 1
+}

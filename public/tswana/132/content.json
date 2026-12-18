@@ -1,0 +1,68 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Jeso Ke Nne Mokgorong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso Ke Nne Mokgorong, Go Motswedi Gone,",
+        "O o fodisang bothle, O tswa Khalefari."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mokgorong, mokgorong, Ke tla ipelafatsa;",
+        "Go tsam’a ke ikhutse Moseja ga noka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Roroma Mokgorong, Rato Lo Mphithletse;",
+        "Teng Naledi ya Moso E ne ya ntlhabela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mokgorong, mokgorong, Ke tla ipelafatsa;",
+        "Go tsam’a ke ikhutse Moseja ga noka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gone Mpontshe Mokgorong Kwana Ya Modimo.",
+        "O nthusa go tsamaya Ka metlha mokgorong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mokgorong, mokgorong, Ke tla ipelafatsa;",
+        "Go tsam’a ke ikhutse Moseja ga noka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mokgorong Ke Tla Leta, Tsholofeng Fela;",
+        "Ke tle ke fitlhe khumong Moseja ga noka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mokgorong, mokgorong, Ke tla ipelafatsa;",
+        "Go tsam’a ke ikhutse Moseja ga noka."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "150",
+  "number": 150,
+  "title": "Ba Kae Bakotuli?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ba kae bakotuli ba kotulang, mangata a molemo masimong",
+        "Nkang sekele tsa ’nete le sebetse le se tlohe teng ho eso phuthoe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba kae bakotuli?ho tla tla mang ho neoa khalalelo le bona,",
+        "Ke mang ea tla thusa ho bokella ngata tse tsoang masimong a sebe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsoelang mapatlelong le a batle mabele a ka ba teng maholeng,",
+        "Batlang litseleng se feteng letho, bokellang tsohle hae holimo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba kae bakotuli?ho tla tla mang ho neoa khalalelo le bona,",
+        "Ke mang ea tla thusa ho bokella ngata tse tsoang masimong a sebe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Masimo a butsoa hole-hole, lefats’e le emetse kotulo;",
+        "Bakotuli ba sieo empa he, mosebetsi oona o moholo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba kae bakotuli?ho tla tla mang ho neoa khalalelo le bona,",
+        "Ke mang ea tla thusa ho bokella ngata tse tsoang masimong a sebe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tlang ka sekele bana ba batho, ’me le bokelle tlhaku tsa gauda;",
+        "Sebetsang mong-a-teng A be A tle thabang le eena kotulong ea Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ba kae bakotuli?ho tla tla mang ho neoa khalalelo le bona,",
+        "Ke mang ea tla thusa ho bokella ngata tse tsoang masimong a sebe."
+      ]
+    }
+  ],
+  "revision": 1
+}

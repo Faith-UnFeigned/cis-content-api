@@ -1,0 +1,40 @@
+{
+  "index": "094",
+  "number": 94,
+  "title": "Ngoro Yakwa Arahuka (NZK 94)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngoro yakwa arahũka, ũkĩrutanĩrie;",
+        "Mwathani akũhotithia, nĩũkaheeo thũũmbĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mũgaambo ũcio wa Ngai, nĩguo ũragwĩta,",
+        "Nĩguo agũtanahĩre, na thũũmbĩ ya muoyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aira nĩguo maigĩhĩte, arĩa magũkuona;",
+        "Thiĩ mbere ndũkehũgũre, rora mbere wega."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwathani nĩũtwambĩrĩirie, kĩhĩtahĩtano;",
+        "O na ningĩ twahootana, hootani nĩ waku."
+      ]
+    }
+  ],
+  "revision": 1
+}

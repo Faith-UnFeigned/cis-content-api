@@ -1,0 +1,41 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Kristofo Mmom' Nto Dwom",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kristofo mmom' nto dwom, Haleluya, Amen!",
+        "Ayeyi nka Kristo; Haleluya, Amen!",
+        "Ma koma ne nne ny'naa",
+        "Nni dɛw N'agua anim;",
+        "Ayeyi na ɔpɛ, Haleluya, Amen!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Momma mo koma so, Haleluya, Amen!",
+        "Ma 'yeyi nhyɛ s'ro ma, Haleluya, Amen!",
+        "Yɛn yɔnko Kwanky'rɛfo",
+        "Brɛ Ne hō ase ma yɛn;",
+        "Ne dɔ to rentwa da, Haleluya, Amen!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munyi Kristō ayɛ bio, Haleluya, Amen!",
+        "Nnyigyei no rensa ha, Haleluya, Amen!",
+        "S'ro 'somdwoe mpoano hɔ",
+        "Yɛkamfo Ne yieyɛ;",
+        "Yɛbɛto dwom daa daa, Haleluya, Amen!"
+      ]
+    }
+  ],
+  "revision": 1
+}

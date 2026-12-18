@@ -1,0 +1,56 @@
+{
+  "index": "170",
+  "number": 170,
+  "title": "Lu Tabiswa Ki 'Lato Le Li Wabelisa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lwa taba ka lilato, la lu wabelisa;",
+        "Li lu fa mukekecima, kwa batu ba ban'wi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulimu U lata banana, kabe lu ba sina yena;",
+        "Lwa taba ka lilato, la lu wabelisa;",
+        "Li lu fa mukekecima kwa batu ba ban'wi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fa fasi ki manyando, matuku ni lifu;",
+        "ka ku taba lu ka lika, ku kwenula mutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulimu U lata banana, kabe lu ba sina yena;",
+        "Lwa taba ka lilato, la lu wabelisa;",
+        "Li lu fa mukekecima kwa batu ba ban'wi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha bupilo bu fela, Mi lu se lu bizwa;",
+        "Lu ta yo opela pina, ya musa wa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulimu U lata banana, kabe lu ba sina yena;",
+        "Lwa taba ka lilato, la lu wabelisa;",
+        "Li lu fa mukekecima kwa batu ba ban'wi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,74 @@
+{
+  "index": "315",
+  "number": 315,
+  "title": "Père, je viens à toi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Père, je viens à toi,",
+        "Je t'implore avec foi.",
+        "Seigneur, exauce-moi, dans ton amour.",
+        "Qu'il est triste mon sort",
+        "Sans ton aide, ô Dieu fort !",
+        "Sois mon seul réconfort,",
+        "Jour après jour."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Père, à toi j'ai recours",
+        "Dès le matin.",
+        "Dans la tienne, oh ! toujours,",
+        "Garde ma main !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Soulage tous mes maux,",
+        "Allège mes fardeaux",
+        "Et sois mon seul repos dans le malheur.",
+        "Mon pas est chancelant;",
+        "Que ton bras tout-puissant",
+        "Donne à ton faible enfant",
+        "Force et vigueur."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Père, à toi j'ai recours",
+        "Dès le matin.",
+        "Dans la tienne, oh ! toujours,",
+        "Garde ma main !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "De ton sceau marque-moi.",
+        "Par ta grâce, ô mon roi !",
+        "Que je marche avec toi jusqu'à la mort !",
+        "Conduis-moi par la main",
+        "Tout le long du chemin",
+        "Et que j’arrive enfin",
+        "Au divin port !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Père, à toi j'ai recours",
+        "Dès le matin.",
+        "Dans la tienne, oh ! toujours,",
+        "Garde ma main !"
+      ]
+    }
+  ],
+  "revision": 1
+}

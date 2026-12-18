@@ -1,0 +1,54 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Mupashi Wamushilo",
+  "title_english": "Holy Spirit, Faithful Guide",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mupashi Wamushilo, Mwikale mupepi pe;",
+        "Munjikata 'kuboko, Ine mu matololo;",
+        "Ndesekela ukumfwa Kwitwa kwa kutemwikwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutepeta, Munkonka ku mwesu ukutusha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Icibusa ca cine, Twacetekela Imwe;",
+        "Mwituleka kufilwa, No kuluba mu mfifi;",
+        "Fipupu fyaluluma, Imitima yanaka,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutepeta, Munkonka ku mwesu ukutusha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mungafwa ine kuno, Ukuposa ububi;",
+        "Nshilefwaya fimbi 'yo, Kano kutota Imwe;",
+        "Mwe Cibusa ca cine, Lintu fyonse fikapwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutepeta, Munkonka ku mwesu ukutusha"
+      ]
+    }
+  ],
+  "revision": 1
+}

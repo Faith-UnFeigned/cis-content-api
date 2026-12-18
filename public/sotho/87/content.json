@@ -1,0 +1,51 @@
+{
+  "index": "087",
+  "number": 87,
+  "title": "Ntate Re Tla Ho Uena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntate re tla ho Uena, Ke Uena thuso, U re sireletse, rea u ts’epa;",
+        "Fats’e lea nts’ofala ha Uena U le sieo; E ba mots’elisi Natat’a",
+        "rona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntate re tla ho ’Uena, Se re lahle; Re tla re fokola, U re utloe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re pholosoe bobeng, ba meleko eohle, U be mots’elisi, tseleng ena;",
+        "Rona rea ts’aba, Uena re khothatse, Ka ’tsoho le matla, re pholose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntate re tla ho ’Uena, Se re lahle; Re tla re fokola, U re utloe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re nehe mohau, Bea ’tsoho la Hau, Tlosa maoto a rona sebeng sohle,",
+        "U re tataise, mats’oenyehong ’ohle, Re tle re lule le Uena khanyeng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntate re tla ho ’Uena, Se re lahle; Re tla re fokola, U re utloe."
+      ]
+    }
+  ],
+  "revision": 1
+}

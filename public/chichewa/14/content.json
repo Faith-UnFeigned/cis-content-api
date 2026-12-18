@@ -1,0 +1,69 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Imva Makobidi",
+  "title_english": "Hear The Pennies Dropping",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imva makobidi, tili kuponya!",
+        "Tili kupereka, onse kwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwingwi! ngwingwi! Ngwingwi! ngwingwi!",
+        "Tili kuponya! Tili kupereka, Onse kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tonse tipereka, kobidi lathu;",
+        "Kuti anthu ena amve za Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwingwi! ngwingwi! Ngwingwi! ngwingwi!",
+        "Tili kuponya! Tili kupereka, Onse kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pakuperekatu tili kusunga;",
+        "Tikakula, Mbuye adzatipatsa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwingwi! ngwingwi! Ngwingwi! ngwingwi!",
+        "Tili kuponya! Tili kupereka, Onse kwa Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Makamaka Yesu afuna ife;",
+        "Kuti tipereke mitima yathu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngwingwi! ngwingwi! Ngwingwi! ngwingwi!",
+        "Tili kuponya! Tili kupereka, Onse kwa Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

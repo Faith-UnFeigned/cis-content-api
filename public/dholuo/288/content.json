@@ -1,0 +1,74 @@
+{
+  "index": "288",
+  "number": 288,
+  "title": "Hera Mamiyowa Mor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hera mamiyowa mor,",
+        "Hera maloso chuny,",
+        "Omiyowa bedo mang`won;",
+        "Gi ji duto pile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En hera;",
+        "wan nyithindo mage,",
+        "En hera; wabedo kaka En;",
+        "Wabedo gi chuny mar hera;",
+        "Kaka Nyasaye Wuonwa;",
+        "Ruoth Yesu osechikowa,",
+        "Waherore kama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E piny ka nitie kuyo,",
+        "Chandruok, gi keth, gi tho;",
+        "Chuny mar hera nyalo hoyo,",
+        "Jo madwaro konyruok."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En hera;",
+        "wan nyithindo mage,",
+        "En hera; wabedo kaka En;",
+        "Wabedo gi chuny mar hera;",
+        "Kaka Nyasaye Wuonwa;",
+        "Ruoth Yesu osechikowa,",
+        "Waherore kama."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chieng` koduogo e pinyni,",
+        "Mond oterwa polo;",
+        "Wanawer kuno nyaka chieng`,",
+        "Hera mar Ruoth Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En hera;",
+        "wan nyithindo mage,",
+        "En hera; wabedo kaka En;",
+        "Wabedo gi chuny mar hera;",
+        "Kaka Nyasaye Wuonwa;",
+        "Ruoth Yesu osechikowa,",
+        "Waherore kama."
+      ]
+    }
+  ],
+  "revision": 2
+}

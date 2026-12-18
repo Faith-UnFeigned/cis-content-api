@@ -1,0 +1,77 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Hoje Sou Feliz",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Perdido foi que Cristo me encontrou",
+        "Neste mundo vil;",
+        "Salvou-me, no Seu sangue me lavou.",
+        "Hoje sou feliz!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hoje sou feliz,",
+        "Foi-se o meu temor;",
+        "Vou permanecer",
+        "Junto ao Salvador;",
+        "Foi-se a escuridão,",
+        "Raia a luz do Céu,",
+        "Pois eu sei que sou do meu Senhor",
+        "E Ele é meu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Se muitas tentações me sobrevêm,",
+        "Para Ele vou;",
+        "Recebo forças que do Céu me vêm",
+        "Se com Ele estou!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hoje sou feliz,",
+        "Foi-se o meu temor;",
+        "Vou permanecer",
+        "Junto ao Salvador;",
+        "Foi-se a escuridão,",
+        "Raia a luz do Céu,",
+        "Pois eu sei que sou do meu Senhor",
+        "E Ele é meu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Se negra noite assustar-me vem,",
+        "Sinto Seu amor.",
+        "As trevas tornam-se em luz também,",
+        "Com meu Salvador!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hoje sou feliz,",
+        "Foi-se o meu temor;",
+        "Vou permanecer",
+        "Junto ao Salvador;",
+        "Foi-se a escuridão,",
+        "Raia a luz do Céu,",
+        "Pois eu sei que sou do meu Senhor",
+        "E Ele é meu."
+      ]
+    }
+  ],
+  "revision": 1
+}

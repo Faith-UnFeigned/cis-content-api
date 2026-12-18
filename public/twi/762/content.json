@@ -1,0 +1,44 @@
+{
+  "index": "762",
+  "number": 762,
+  "title": "NG12 Ma Yεn Ɔdɔ",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ma yεn ɔdɔ, Yesu' e, ma yεn ɔdɔ,",
+        "Ma yεn ɔdɔ Yesu' e, Ma yεn ɔdɔ,",
+        "W'adwumadi yε den, yehia ɔdɔ nko' ara",
+        "Sε 'bεyε yie a, gye sε ɔdɔ,",
+        "W'adwum'a'I so, ma yεn ɔdɔ,",
+        "Ma yεn ɔdɔ, Yesu' e, ma yεn ɔdɔ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ma y'abot'rε, Yesu' e, ma yεn y'abotrε,",
+        "Ma y'abot'rε Yesu'e, Ma y'abot'rε,",
+        "W'adwumadi yε den, yehia abot'rε Nko' ara",
+        "Sε ‘bεyε yie a, gye sε abot'rε,",
+        "W'adwum'a'i so,ma y'abot'rε,",
+        "Ma y'abot'rε, Yesu' e, ma y'abot'rε."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ma y'asomdwoe, Yesu' e, ma y'asomdwoe",
+        "Ma y'asomdwoe Yesu' e, Ma y'asomdwoe,",
+        "W'adwumadi yε den, yehia somdwo Nko' ara",
+        "Sε ‘bεyε yie a, gye sε somdwoe,",
+        "W'adwum'a'I so, ma y'asomdwoe,",
+        "Ma y'asomdwoe, Yesu' e, ma y'asomdwoe."
+      ]
+    }
+  ],
+  "revision": 1
+}

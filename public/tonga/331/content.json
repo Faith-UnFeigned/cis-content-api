@@ -1,0 +1,38 @@
+{
+  "index": "331",
+  "number": 331,
+  "title": "Munzi Okuya",
+  "title_english": "The Home Over There",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amuyeye munzi okuya, Mumulonga wakusalala;",
+        "Basetekene obatafwi, Baya kusama kusalala,",
+        "Okuya, Okuya, Amuyeye munzi okuya,",
+        "Okuya, Okuya, Okuya, Amuyeye munzi okuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mufutuli uli okuya Bakwesu baya kukala ko;",
+        "Mukulila amukupenga, Andiilukile okuya,",
+        "Okuya, Okuya, Mufutuli uli okuya",
+        "Okuya, Okuya, Okuya, Mufutuli uli okuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndiya kusika okuya, Musinzo uyeya kumana;",
+        "Konditola kumunzi kuya, Bangele bala kundilonda,",
+        "Okuya, Okuya, Ndiya kusika okuya,",
+        "Okuya, Okuya, Okuya, Ndiyakusika okuya."
+      ]
+    }
+  ]
+}

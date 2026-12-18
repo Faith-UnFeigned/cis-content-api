@@ -1,0 +1,56 @@
+{
+  "index": "341",
+  "number": 341,
+  "title": "Ndali Salila",
+  "title_english": "I Have Decided",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndalisalila ku musebezela, Jesu wangu (2)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwenda a Jesu mazuba onse,",
+        "Kwenda a Jesu mubumi bwangu bonse,",
+        "Muya usalala, uya kundenzya,",
+        "Kwenda a Jesu mazuba onse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bamwi bakaka kumu sebenzela, Jesu wangu (2)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwenda a Jesu mazuba onse,",
+        "Kwenda a Jesu mubumi bwangu bonse,",
+        "Muya usalala, uya kundenzya,",
+        "Kwenda a Jesu mazuba onse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndasiya zya nyika, Nkamusebenzele, Jesu wangu (2)"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwenda a Jesu mazuba onse,",
+        "Kwenda a Jesu mubumi bwangu bonse,",
+        "Muya usalala, uya kundenzya,",
+        "Kwenda a Jesu mazuba onse."
+      ]
+    }
+  ]
+}

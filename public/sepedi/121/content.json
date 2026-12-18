@@ -1,0 +1,85 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Ke Opela Ka Rato La Jeso",
+  "title_english": "I Will Sing Of Jesus Love",
+  "hymnal_references": "AH 111 CH 529",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "K' opela ka ga Jeso",
+        "Ke yena a nthatileng",
+        "O tlogile godimong",
+        "Go tlo hwa sefapanong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "K' opela 'rato la 'Gwe",
+        "Jeso ke motumiše",
+        "O nkhwetše nna ke phele",
+        "Ke tlo opela rato"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pele ke sešo ke lle",
+        "Jeso o tlo ntellela",
+        "Ke sešo ke rapele",
+        "O ile a nthapelela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "K' opela 'rato la 'Gwe",
+        "Jeso ke motumiše",
+        "O nkhwetše nna ke phele",
+        "Ke tlo opela rato"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gotsenelela 'rato",
+        "'Fase ga le go tsebe",
+        "Ge dibe tše kang tša ka",
+        "Tšona di šweufetše"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "K' opela 'rato la 'Gwe",
+        "Jeso ke motumiše",
+        "O nkhwetše nna ke phele",
+        "Ke tlo opela rato"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ga kena se bohlokwa",
+        "O be'a ka nthata bang",
+        "Morena o khumane",
+        "Nthuše ke go rate"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "K' opela 'rato la 'Gwe",
+        "Jeso ke motumiše",
+        "O nkhwetše nna ke phele",
+        "Ke tlo opela rato"
+      ]
+    }
+  ]
+}

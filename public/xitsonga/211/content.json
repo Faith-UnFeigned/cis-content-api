@@ -1,0 +1,68 @@
+{
+  "index": "211",
+  "number": 211,
+  "title": "Hi Ta Kuma Minkateko",
+  "title_english": "There Shall Be Showing Of Blessings",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Hi Ta Kuma Minkateko, Lexi I Xitshembhiso;",
+        "Hi Ta Kuma Mpfuxelelo, Wu Humaka Ka Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Pfuxelele",
+        "Na Nsovo A Wu Xike; Hi Kombela Eka Wena, Mpfula Ya Minkateko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hi Ta Kuma Minkateko, Hi Pfuxeleriwa,",
+        "Tintshaveni, Minkoveni, Yi Ta Va Hi Xitalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Pfuxelele",
+        "Na Nsovo A Wu Xike; Hi Kombela Eka Wena, Mpfula Ya Minkateko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Ta Kuma Minkateko, Hi Rhumele We Hosi;",
+        "Hi Kombela Mpfuxelelo, Hetisa Xitshembhiso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Pfuxelele",
+        "Na Nsovo A Wu Xike; Hi Kombela Eka Wena, Mpfula Ya Minkateko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hi Ta Kuma Minkateko, U Yi Nise Namuntlha; Hi Rivalele Swidyoho,",
+        "Hosi Yesu Hi Pfune."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Pfuxelele",
+        "Na Nsovo A Wu Xike; Hi Kombela Eka Wena, Mpfula Ya Minkateko."
+      ]
+    }
+  ]
+}

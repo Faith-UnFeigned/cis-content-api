@@ -1,0 +1,65 @@
+{
+  "index": "239",
+  "number": 239,
+  "title": "Wakatazigwa",
+  "title_english": "Art Thou Weary?",
+  "hymnal_references": "CS 104 AH 326 CH 341",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wapengesya wakatala, Hena watyompwa?",
+        "Bola kwangu Mwami uita lyookezye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Undi sololela buti, Nanditondezya,",
+        "Bona matende a mu manza&#213;kwe wayaswa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hena musyini wa bwami, bamu samika?",
+        "Oyu musyini wakasimpe, wa mamvwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mufutuli na ndajana, Ula ndipa nzi?",
+        "Kuusa kwamana buumi butafwi nda jana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kuti ndajatisya kwakwe, Ula ndipa nzi?",
+        "Kuusa kwamana buumi butafwi nda jana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Na ndalomba kuba wakwe ula ndikaka?",
+        "Takwe kukala limwi cisyomyo cimane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Ndamu jana nda cilila, Ula ndipa nzi?",
+        "Baluleme bonse mbabakwe, Fwambaana."
+      ]
+    }
+  ]
+}

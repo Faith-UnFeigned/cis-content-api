@@ -1,0 +1,65 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Ka Jabura Nong`ad Buchwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ka Jabura nong`ad buchwa,",
+        "E ngima kata e tho,",
+        "Enokwanwa nade chieng`no,",
+        "Jo maler koso joketh?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Opimi e rapim mar Ruoth,",
+        "oyudi kirem;",
+        "Opimi kuom weche mage,",
+        "oyudi kirem."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wanawinj weche kowacho,",
+        "\"Jatich maber, makare,\"",
+        "Koso enokwerwa chutho,",
+        "\"In Jaricho moloyo?\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Opimi e rapim mar Ruoth,",
+        "oyudi kirem;",
+        "Opimi kuom weche mage,",
+        "oyudi kirem."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dak wawinj dwonde kosayo,",
+        "\"Donji e ng`wono mara.\"",
+        "Koso wanabed kwadeko,",
+        "nyaka bura nolowa?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Opimi e rapim mar Ruoth,",
+        "oyudi kirem;",
+        "Opimi kuom weche mage,",
+        "oyudi kirem."
+      ]
+    }
+  ],
+  "revision": 2
+}

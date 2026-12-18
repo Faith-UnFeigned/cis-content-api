@@ -1,0 +1,53 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Ukubizwa Kwabavuni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Amasimu a lindile, Amhlophe ngamabele;",
+        "Ekude si wabonile, Ezigangen’ ezinhle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi yokuvuna yizwa, NguWe wedw’ ongasiza;",
+        "Ba thume abokuvuna, Li ngakadlul’ ihlobo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba thumele ekuseni Nantambama ba ngemi;",
+        "Noma se li shon’ ilanga, Mavavun’ izinyanda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi yokuvuna yizwa, NguWe wedw’ ongasiza;",
+        "Ba thume abokuvuna, Li ngakadlul’ ihlobo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wen’ othunywayo iNkosi Vunisis’ amabele;",
+        "Bhek’ ezulwin’ isiphelo, Wothol’ umvuz’ omkulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi yokuvuna yizwa, NguWe wedw’ ongasiza;",
+        "Ba thume abokuvuna, Li ngakadlul’ ihlobo."
+      ]
+    }
+  ],
+  "revision": 1
+}

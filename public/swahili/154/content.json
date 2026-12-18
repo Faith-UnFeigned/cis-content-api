@@ -1,0 +1,68 @@
+{
+  "index": "154",
+  "number": 154,
+  "title": "Yanipasa Kuwa Naye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yanipasa kuwa naye, Mwokozi Bwana wangu,",
+        "Akiwa karibu nami, napata nguvu kweli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyo hauogopi, wala kutikisika.",
+        "Nitakwenda apendapo, kwa kuwa anilinda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yanipasa kuwa naye, kwani nategemea,",
+        "Anaweza kufariji, na maneno matamu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyo hauogopi, wala kutikisika.",
+        "Nitakwenda apendapo, kwa kuwa anilinda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yanipasa kuwa naye maisha yangu yote,",
+        "Yakiwapo majaribu, na mashaka yo yote."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyo hauogopi, wala kutikisika.",
+        "Nitakwenda apendapo, kwa kuwa anilinda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yanipasa kuwa naye, katika njia zangu,",
+        "Macho yake yaongoza, hatua zangu zote."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyo hauogopi, wala kutikisika.",
+        "Nitakwenda apendapo, kwa kuwa anilinda."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,77 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Adwaro Manyo Rombe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Adwaro manyo rombe mobayo,",
+        "Mondo gibi ir Yesu Jakwath;",
+        "Anyisgi weche kaka owacho,",
+        "\"Biuru ira, aherou.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abiro dhiyo",
+        "(koro) mondo amanygi,",
+        "Rombe molal",
+        "ma nobayo (chutho),",
+        "Mondo gidonj",
+        "e kund (Yesu) Jawarwa;",
+        "Yesu Nyarombo",
+        "ma notho ni wan (mothonwa)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Adwaro manyo rombe mobayo,",
+        "Mondo anyisgi Yesu Jawar;",
+        "Mondo akelgi, duto giyudi",
+        "Ngima mochwere mosingonwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abiro dhiyo",
+        "(koro) mondo amanygi,",
+        "Rombe molal",
+        "ma nobayo (chutho),",
+        "Mondo gidonj",
+        "e kund (Yesu) Jawarwa;",
+        "Yesu Nyarombo",
+        "ma notho ni wan (mothonwa)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mano e tich ma adwaro timo,",
+        "tinde awinjo koluongae;",
+        "Mondo ating` rombe mosepodho,",
+        "akelgi ir Jakwadha Maber."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Abiro dhiyo",
+        "(koro) mondo amanygi,",
+        "Rombe molal",
+        "ma nobayo (chutho),",
+        "Mondo gidonj",
+        "e kund (Yesu) Jawarwa;",
+        "Yesu Nyarombo",
+        "ma notho ni wan (mothonwa)."
+      ]
+    }
+  ],
+  "revision": 2
+}

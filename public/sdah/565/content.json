@@ -1,0 +1,44 @@
+{
+  "index": "565",
+  "number": 565,
+  "title": "For the Beauty of the Earth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "For the beauty of the earth,",
+        "For the glory of the skies,",
+        "For the love which from our birth",
+        "Over and around us lies;",
+        "Lord of all, to Thee we raise",
+        "This our grateful song of praise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "For the joy of human love,",
+        "Brother, sister, parent, child,",
+        "Friends on earth and Friend above,",
+        "Pleasures pure and undefiled,",
+        "Lord of all, to Thee we raise",
+        "This our grateful song of praise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "For the gift of Thy dear Son,",
+        "For the hope of heaven at last,",
+        "For the Spirit’s victory won,",
+        "For the crown when life is past,",
+        "Lord of all, to Thee we raise",
+        "Songs of gratitude and praise."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Ka Tamkongana Pa Mronga",
+  "title_english": "Shall We Gather",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ka tamkongana pa mronga, Wangelo wakwendamo?",
+        "Ukwenda na kujeduka pa chizumbe cha Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inya, tamkongana papo, Pa mronga wakutowa wa Fumu,",
+        "Tam 'kuwonana na watuwa, pa muronga 'mwe kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa mronga wakung'azima kayilole wa Fumu,",
+        "Watuwa wa mkwimba wezi, Hyengo za myirayira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inya, tamkongana papo, Pa mronga wakutowa wa Fumu,",
+        "Tam 'kuwonana na watuwa, pa muronga 'mwe kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tindafike pa muronga tam'thula wakatundu,",
+        "Tamkutaskika mu wezi, Na kupokera mphumphu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inya, tamkongana papo, Pa mronga wakutowa wa Fumu,",
+        "Tam 'kuwonana na watuwa, pa muronga 'mwe kuchanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Luwiro tayam'fikako, Pa kumara kwa lwendo,",
+        "Mitima yithu yam'kondwa kwimba sumu za mtende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inya, tamkongana papo, Pa mronga wakutowa wa Fumu,",
+        "Tam 'kuwonana na watuwa, pa muronga 'mwe kuchanya."
+      ]
+    }
+  ]
+}

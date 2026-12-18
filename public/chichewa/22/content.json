@@ -1,0 +1,65 @@
+{
+  "index": "022",
+  "number": 22,
+  "title": "Inenso",
+  "title_english": "Lord, I Hear",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mbuye ndamva muchitira, Anthu ena zabwino;",
+        "Muli kuwadalitsira, Mudalitse inenso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inenso, inenso, Mudalitse inenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tate m’sandipitirire, Ndimaipa mtimamo;",
+        "Ndiyenera imfa, koma Chitireni chifundo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inenso, inenso, Mudalitse inenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinagona mwa zoipa, Ndinakunyozanitu,",
+        "Dziko lino ndinakonda, Mundikhululukire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inenso, inenso, Mudalitse inenso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mzimu m’sandipitirire, Mupenyetsa akhungu;",
+        "Munapatsa ena mphamvu, Mpatse mphamvu inenso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Inenso, inenso, Mudalitse inenso."
+      ]
+    }
+  ],
+  "revision": 1
+}

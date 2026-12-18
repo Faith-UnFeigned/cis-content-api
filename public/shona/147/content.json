@@ -1,0 +1,62 @@
+{
+  "index": "147",
+  "number": 147,
+  "title": "Upenyu Hwenyu Kuneni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi ndipfuwe petyo nemwi",
+        "Ndigumbatirenyi",
+        "Petyopo mumaoko enyu",
+        "Ndinoda zororo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Petyo nerudo rwenyu, Ndipfuwenyi kumusoro",
+        "Petyo Petyo nerudo rwenyu, Ndipfuwe",
+        "kunemwi k’msoro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tenzi ndipfuwe petyo nemwi",
+        "Ndisamusiyenyi",
+        "Ndofara mumawoko enyu",
+        "Handi-chapumhuki"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Petyo nerudo rwenyu, Ndipfuwenyi kumusoro",
+        "Petyo Petyo nerudo rwenyu, Ndipfuwe",
+        "kunemwi k’msoro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndipfuwenyi nemweya wenyu",
+        "Ndifanane nemwi",
+        "Ndimutse ndisambe",
+        "Ndinatse dakara ndichene"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Petyo nerudo rwenyu, Ndipfuwenyi kumusoro",
+        "Petyo Petyo nerudo rwenyu, Ndipfuwe",
+        "kunemwi k’msoro"
+      ]
+    }
+  ],
+  "revision": 1
+}

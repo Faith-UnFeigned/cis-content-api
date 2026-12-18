@@ -1,0 +1,53 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "Mwokozi Wangu Alinipenda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwokozi wangu alinipenda, maovu hayanitengi naye,",
+        "Alijitoa kuniponya, sasa mimi wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mimi wake kabisa, naye Yesu wangu,",
+        "Si kwa wakati huu tu, bali na milele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dhambini nilijidhili sana, Yesu akaja kunikomboa,",
+        "Akanitoa sumbukoni, sasa mimi wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mimi wake kabisa, naye Yesu wangu,",
+        "Si kwa wakati huu tu, bali na milele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Furaha nyingi moyoni mwangu, Bwana Yesu kuni-",
+        "fanya huru, Kunitwaa kwa damu yake, sasa m"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mimi wake kabisa, naye Yesu wangu,",
+        "Si kwa wakati huu tu, bali na milele."
+      ]
+    }
+  ],
+  "revision": 1
+}

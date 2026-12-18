@@ -1,0 +1,77 @@
+{
+  "index": "128",
+  "number": 128,
+  "title": "Nthawi Ya Pemphero",
+  "title_english": "Blessed Hour Of Prayer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nthawi ya pempheroyo, powerama ife,",
+        "Tisonkhana kwa Yesu, Ambuyathuyo;",
+        "Tikakhulupiratu adzatibisanso,",
+        "Tidzapeza mpumulo tikapempheratu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi yokomadi, nthawi ya pempho,",
+        "Tidzapeza mpumulo tikapempheratu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nthawi ya pempheroyo, Yesu ali mfupi",
+        "Ndi chifundo chakecho atimvera ’fe.",
+        "Atiuza nkhawazo, tizataye kwa ’Ye,",
+        "Tidzapeza mpumulo, tikapempheratu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi yokomadi, nthawi ya pempho,",
+        "Tidzapeza mpumulo tikapempheratu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nthawi ya pempheroyo, akuyesedwawo",
+        "Amatula kwa Yesu zisoni zawo;",
+        "Yesu wachifundoyo amazichotsatu,",
+        "Tidzapeza mpumulo tikapempheratu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi yokomadi, nthawi ya pempho,",
+        "Tidzapeza mpumulo tikapempheratu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nthawi ya pempheroyo tikhulupiranso",
+        "Kuti zomwe tisowa tilandiradi;",
+        "Tikakhulupiradi nkhawa zichokanso;",
+        "Tidzapeza mpumulo tikapempheratu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndi yokomadi, nthawi ya pempho,",
+        "Tidzapeza mpumulo tikapempheratu"
+      ]
+    }
+  ],
+  "revision": 1
+}

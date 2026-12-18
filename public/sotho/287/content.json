@@ -1,0 +1,38 @@
+{
+  "index": "287",
+  "number": 287,
+  "title": "Horeng Ea Moleko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Horeng ea moleko, Jesu nthapelle,",
+        "Boiteko bo bobe bo se nkhelose hle,",
+        "Ha U mpona ha ke oa talima U nkhopole,",
+        "Ts’abong kapa ts’epong se ntese ke oe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Menyakeng e hanoang na e ka nkhula.",
+        "Matlotlo a lona a tla ho ntoants’a,",
+        "A nkhopotsa masoabi a koa Gethesemane.",
+        "Pono ea Gologotha e Sefapanong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha u ka ntlisetsa masoabi lillo.",
+        "Bohloko bo ka ntlela tseleng ea ka.",
+        "Nthuse ke se ke ka haelloa ke tsoho la Hau,",
+        "U nthuse kamehla meroalong ea ka."
+      ]
+    }
+  ],
+  "revision": 1
+}

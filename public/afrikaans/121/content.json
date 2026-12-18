@@ -1,0 +1,44 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "O Liefde, Wat Het U Gedoen",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O liefde, wat het U gedoen!",
+        "Gesterf - uit deernis met ons lot -",
+        "Om sondaars met U te versoen,",
+        "O Vleesgeworde Woord van God!",
+        "Om my te red van die verderf,",
+        "Het my geliefde Heer gesterf."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Het Hy vir vyande gely?",
+        "Kon Hy rebelle so bemin?",
+        "Ja, hy't gesterf vir U en my",
+        "Om ons tot God terug te win;",
+        "Dat ons die lewe mag beërf,",
+        "Het my geliefde Heer gesterf."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kyk, onverskillige, aanskou",
+        "Die Prins van vrede aan die kruis!",
+        "Val voor Hom neer in diep berou,",
+        "Vir jou is Hy so wreed verguis;",
+        "Om jou te red van die verderf,",
+        "Het my geliefde Heer gesterf."
+      ]
+    }
+  ],
+  "revision": 1
+}

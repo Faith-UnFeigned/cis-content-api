@@ -1,0 +1,104 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Re Tsošološe",
+  "title_english": "We Praise Thee O God",
+  "hymnal_references": "AH 157 CS 396",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lebogang Modimo",
+        "ka Morwa wa Gagwe",
+        "Yena Jeso a re",
+        "hwetsego dibeng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Motumišeng!",
+        "Aleluya! Amen!",
+        "Aleluya! Aleluya!",
+        "re tsošološe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lebogang Modimo",
+        "ka Moya Mokgethwa",
+        "'Sedi le re bontshitsego",
+        "M' phološi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Motumišeng!",
+        "Aleluya! Amen!",
+        "Aleluya! Aleluya!",
+        "re tsošološe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tumišo le theto go",
+        "Kwan 'e hlabilweng",
+        "Ya rwala dibe tšohle",
+        "ya re hlatšwišiša"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Motumišeng!",
+        "Aleluya! Amen!",
+        "Aleluya! Aleluya!",
+        "re tsošološe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tumišo yohle e",
+        "be go Morena",
+        "Ya re rekilego",
+        "ka mogau wa 'Gwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Motumišeng!",
+        "Aleluya! Amen!",
+        "Aleluya! Aleluya!",
+        "re tsošološe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Re tsošološe re",
+        "llatse lerato",
+        "Re tsošwe moyeng",
+        "ka mollo wa Go"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! Motumišeng!",
+        "Aleluya! Amen!",
+        "Aleluya! Aleluya!",
+        "re tsošološe"
+      ]
+    }
+  ]
+}

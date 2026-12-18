@@ -1,0 +1,53 @@
+{
+  "index": "286",
+  "number": 286,
+  "title": "Thwala Mina",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, ngondele lolosuku! Nxa abahlengwayo",
+        "BeseZion ngezimhlophe, Besekhaya labo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ngithwale, ngithwale Ngi yeZion;",
+        "Ngithwal’ ungise msizini wothando, Emsizin’ wabangcwele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi yozwa o-aleluya, Iz’xulu zibasho",
+        "Umphefumlo ujabula, Nabahlengiweyo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ngithwale, ngithwale Ngi yeZion;",
+        "Ngithwal’ ungise msizini wothando, Emsizin’ wabangcwele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Thabani ngalo losuku, Lufiswa sihambi",
+        "Lophelisa izinhlungu, Baphumle kuMenzi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, ngithwale, ngithwale Ngi yeZion;",
+        "Ngithwal’ ungise msizini wothando, Emsizin’ wabangcwele"
+      ]
+    }
+  ],
+  "revision": 1
+}

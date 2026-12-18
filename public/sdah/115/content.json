@@ -1,0 +1,62 @@
+{
+  "index": "115",
+  "number": 115,
+  "title": "O Come, O Come, Immanuel",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O come, O come, Immanuel,",
+        "And ransom captive Israel",
+        "That mourns in lonely exile here",
+        "Until the Son of God appear."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rejoice! Rejoice! Immanuel",
+        "Shall come to thee, O Israel!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O come, Thou Wisdom from on high,",
+        "And order all things, far and nigh;",
+        "To us the path of knowledge show,",
+        "And cause us in her ways to go."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rejoice! Rejoice! Immanuel",
+        "Shall come to thee, O Israel!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O come, Desire of nations, bind",
+        "All peoples in one heart and mind;",
+        "Bid envy, strife, and quarrels cease;",
+        "Fill the whole world with heaven’s peace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Rejoice! Rejoice! Immanuel",
+        "Shall come to thee, O Israel!"
+      ]
+    }
+  ],
+  "revision": 1
+}

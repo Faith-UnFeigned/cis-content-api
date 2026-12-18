@@ -1,0 +1,39 @@
+{
+  "index": "527",
+  "number": 527,
+  "title": "Señor Jehová, omnipotente Dios",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Señor Jehová, omnipotente Dios,",
+        "tú que los astros riges con poder,",
+        "oye clemente nuestra humilde voz,",
+        "nuestra oración hoy puedas",
+        "responder."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A nuestra patria da tu bendición;",
+        "enséñanos tus leyes a guardar;",
+        "alumbra la conciencia y la razón,",
+        "y reina siempre tú en todo hogar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Danos valor al enfrentar el mal;",
+        "condúcenos por sendas de virtud.",
+        "Protégenos con mano paternal,",
+        "concédenos tu paz, consuelo y luz."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,66 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "Leratong Ka Bonolo O A Bitša",
+  "title_english": "Lovingly, Tenderly Calling",
+  "hymnal_references": "AH 168 CH 572",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Modiši wa lerato, Wa go bitša bjale",
+        "Lešakeng la poloko, Khutšo, madulo a ntshe",
+        "Tla ka maatla' senna, Tla o sa le moswa",
+        "Tsena lešakeng tsena, Tseleng ya nnete"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leratong ka Bonolo o a bitšwa",
+        "Tla motimedi, Tla keno go nna",
+        "Ke mmona a eme Ka kgotlelelong",
+        "Jeso modiši wa ka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Modiši wa lerato, O ineetše wena",
+        "O bitša ka bonolo, Tla go nna motimedi",
+        "Akgofa kots 'e gona, Tla, o a go bitša",
+        "Tsena lešakeng tsena Lefelong la boikhutšo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leratong ka Bonolo o a bitšwa",
+        "Tla motimedi, Tla keno go nna",
+        "Ke mmona a eme Ka kgotlelelong",
+        "Jeso modiši wa ka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tiego ke botlatla, Diphiri di tletše",
+        "Di nyaka matimela, Go bol 'a dikonyana",
+        "Jeso modiši wa lerato, O a go bitša",
+        "Go tsena lešakeng, Moo go lego khutšo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Leratong ka Bonolo o a bitšwa",
+        "Tla motimedi, Tla keno go nna",
+        "Ke mmona a eme Ka kgotlelelong",
+        "Jeso modiši wa ka"
+      ]
+    }
+  ]
+}

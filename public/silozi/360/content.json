@@ -1,0 +1,62 @@
+{
+  "index": "360",
+  "number": 360,
+  "title": "U Tone Ni Ku Lapela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nako i felile, U tone Kacenu;",
+        "U kome lifasi, tona mulumeli;",
+        "Nama ya fokola, lubeta lu maata,",
+        "Wa taha munyali, ni h'a liyehile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U tone ni ku lapela,",
+        "Tona mwa lififi ni musihali;",
+        "Tona libuto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Leleka buloko, u si bilaeli,",
+        "Mupuzo wa hao ki pumulo sakata;",
+        "Tona mulumeli, Jesu n'a litezi,",
+        "Mane pata ya Hae, ya suluha mali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U tone ni ku lapela,",
+        "Tona mwa lififi ni musihali;",
+        "Tona libuto."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Isepele Jesu, sila si kaufi,",
+        "Swala tebe ya hao, u yemele Jesu;",
+        "Lizazi ha li zwa, 'sike wa liyeha,",
+        "Ka yona nako ye, tona u lapele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U tone ni ku lapela,",
+        "Tona mwa lififi ni musihali;",
+        "Tona libuto."
+      ]
+    }
+  ],
+  "revision": 1
+}

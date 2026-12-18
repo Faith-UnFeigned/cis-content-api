@@ -1,0 +1,65 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Sempre Alegre",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Seja o coração alegre,",
+        "Sempre a transbordar louvor,",
+        "Pois o nosso Pai celeste",
+        "Mostra-nos o Seu amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sempre alegre, sempre alegre",
+        "É o viver do bom cristão;",
+        "Oh! que regozijo pleno",
+        "Brota-lhe da salvação!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Temos proteção nas lutas,",
+        "Deus nos toma pela mão;",
+        "Sua sempiterna graça",
+        "Dá-nos forças na aflição."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sempre alegre, sempre alegre",
+        "É o viver do bom cristão;",
+        "Oh! que regozijo pleno",
+        "Brota-lhe da salvação!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sempre guiará os justos",
+        "Com amor, em Sua luz;",
+        "Juntos serviremos todos",
+        "Ao amado e bom Jesus."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sempre alegre, sempre alegre",
+        "É o viver do bom cristão;",
+        "Oh! que regozijo pleno",
+        "Brota-lhe da salvação!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,60 @@
+{
+  "index": "250",
+  "number": 250,
+  "title": "Ukufuma Ku Mesho",
+  "title_english": "Yield Not To Temptation",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Su-la matunko-ya-twa-la ku bubi,",
+        "Nga 'we wayaci-mfya 'ka-leta bambi,",
+        "Lwi-sha fye nama-ka ka-nisho bubi,",
+        "U-mwipushe Yesu- E-na lekwafwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwi-pushe Yesu E-ka Ma-ka alekupe-la",
+        "A-Ii Uwaipe-Ia U-kukwafwa iwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Fu-ma kububi na- ‘ba-sose nsele,",
+        "Shi-nailya Mfumu -- wi- bula 'pa fye,",
+        "Ba-uwa cine-we Ba' -walekanya,",
+        "U-mwipushe Ye-su E-na 'ukwafwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwi-pushe Yesu E-ka Ma-ka alekupe-la",
+        "A-Ii Uwaipe-Ia U-kukwafwa iwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kulyu-yo wansha 'kapelwe citebo,",
+        "No-lucetekelo, A-we tukansha,",
+        "Mupusushi Ena, Emaka yesu,",
+        "U-mwipushe Yesu, E-na ‘lekwafwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwi-pushe Yesu E-ka Ma-ka alekupe-la",
+        "A-Ii Uwaipe-Ia U-kukwafwa iwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

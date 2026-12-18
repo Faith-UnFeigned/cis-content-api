@@ -1,0 +1,62 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Apo Ipenga Lya Mfumu Likapelelekesha",
+  "title_english": "When The Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Apo ipenga lya Mfumu likapelelekesha,",
+        "Apo bukaca no lubuto tutu;",
+        "Apo abasalwa bakaya longana pe shilya,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Apwe penga likalila nkabako",
+        "Apwe pe 'nga likeli-la, Apwe pe-nga likali-la,",
+        "Apwe pe-nga likali-la, Apwe penga likalila nkabako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muli ilya nshita lintu basuma bakabuka",
+        "Lintu basuma bonse bakabuka;",
+        "Apo abasalwa bakaya longana pe shilya,",
+        "Apwe penga likalila nkabako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Apwe penga likalila nkabako",
+        "Apwe pe 'nga likeli-la, Apwe pe-nga likali-la,",
+        "Apwe pe-nga likali-la, Apwe penga likalila nkabako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Aleni tulebombela Shikulwifwe nshiku pe,",
+        "Tulelanda ifya kutemwa kwakwe;",
+        "Elyo lintu imilimo yesu yonse ikapwa,",
+        "Apwe penga likalila nkabako"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Apwe penga likalila nkabako",
+        "Apwe pe 'nga likeli-la, Apwe pe-nga likali-la,",
+        "Apwe pe-nga likali-la, Apwe penga likalila nkabako"
+      ]
+    }
+  ],
+  "revision": 1
+}

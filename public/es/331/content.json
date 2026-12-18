@@ -1,0 +1,58 @@
+{
+  "index": "331",
+  "number": 331,
+  "title": "La mañana gloriosa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Cuán gloriosa será la mañana",
+        "cuando venga Jesús el Salvador;",
+        "cuando todos, unidos como",
+        "hermanos,",
+        "bienvenida daremos al Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "No habrá necesidad de la luz el",
+        "resplandor;",
+        "ni el sol dará su luz, ni tampoco su",
+        "calor.",
+        "Allí llanto no habrá, ni tristeza, ni",
+        "dolor;",
+        "porque entonces Jesús, el Rey del",
+        "cielo,",
+        "para siempre será el Consolador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Esperamos la mañana gloriosa",
+        "para dar la bienvenida al Dios de",
+        "amor.",
+        "Donde todo será color de rosa,",
+        "en la santa presencia del Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "No habrá necesidad de la luz el",
+        "resplandor;",
+        "ni el sol dará su luz, ni tampoco su",
+        "calor.",
+        "Allí llanto no habrá, ni tristeza, ni",
+        "dolor;",
+        "porque entonces Jesús, el Rey del",
+        "cielo,",
+        "para siempre será el Consolador."
+      ]
+    }
+  ],
+  "revision": 1
+}

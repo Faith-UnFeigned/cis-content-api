@@ -1,0 +1,59 @@
+{
+  "index": "403",
+  "number": 403,
+  "title": "Let Us Break Bread Together",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Let us break bread together on our knees;",
+        "Let us break bread together on our knees."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "When I fall on my knees,",
+        "With my face to the rising sun,",
+        "O Lord, have mercy on me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Let us drink wine together on our knees;",
+        "Let us drink wine together on our knees."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "When I fall on my knees,",
+        "With my face to the rising sun,",
+        "O Lord, have mercy on me."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Let us praise God together on our knees;",
+        "Let us praise God together on our knees."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "When I fall on my knees,",
+        "With my face to the rising sun,",
+        "O Lord, have mercy on me."
+      ]
+    }
+  ],
+  "revision": 1
+}

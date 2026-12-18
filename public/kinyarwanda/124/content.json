@@ -1,0 +1,47 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "Yesu Gusa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu gusa, niw'ukwiriy'ikuzo;",
+        "Naho jyewe, ntacyo ndi cyo rwose;",
+        "Sinkwiriye kub'ari jyew'uratwa;",
+        "Yesu gusa, niw'uzajy'uvugwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu gusa, niw'umar'agahinda;",
+        "Naho jyewe nd'uwo gushavura.",
+        "Sinshobora kwikorer'ibindushya;",
+        "Naho Yesu nta kimushengura."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu gusa, ab'ari we wogezwa;",
+        "Sinkwiriye kwiratan'ibyanjye.",
+        "Yesu gusa, niw'uzambonekamo;",
+        "Kugez'ubwo nzahinduka nka we."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu gusa niw'umar'ubukene;",
+        "Niwe gusa nkesh'ibyanjye byose.",
+        "Yesu gusa, niw'undutira byose;",
+        "Yesu Mwami twibanir'iteka."
+      ]
+    }
+  ]
+}

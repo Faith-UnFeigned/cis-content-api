@@ -1,0 +1,44 @@
+{
+  "index": "404",
+  "number": 404,
+  "title": "Ó Deus, Contigo Almejo Andar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ó Deus contigo almejo andar,",
+        "sim como Enoc contigo andou",
+        "Ó toma, pois a minha mão,",
+        "pois sabes que mui débil sou",
+        "E se o caminho escuro for,",
+        "Contigo quero andar, Senhor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Não posso andar sozinho, ó Deus,",
+        "a tempestade ruge hostil",
+        "Mil laços se armam aos meus pés;",
+        "à espreita estão perigos mil",
+        "Para arrastar-me à perdição;",
+        "só tenho em Ti a salvação."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Podendo andar contigo, ó Deus,",
+        "o mundo aqui é sem valor",
+        "Eu sigo pois a Tua luz,",
+        "E avanço firme, sem temor",
+        "E ainda lá no eterno lar Contigo,",
+        "ó Deus almejo andar"
+      ]
+    }
+  ],
+  "revision": 1
+}

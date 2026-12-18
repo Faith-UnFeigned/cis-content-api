@@ -1,0 +1,48 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Rufaro Rwemwoyo Inoda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu rufaro rwemwoyo,",
+        "Tsime reupenyu hwedu",
+        "Tinosiya zvepasi’po",
+        "Todzokera kuna Jesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chingwa cheupenyu hwedu",
+        "Tinoda kugutswa ndimwi",
+        "Tinomwa mutsime renyu",
+        "Nyota yemwoyo ipere"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tinoda mugare nesu,",
+        "Kwese uko tinoenda",
+        "Tofara nemutsa wenyu",
+        "Ngerudawiro tosimba"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O, Jesu mutibatsire",
+        "Mutiitenyi tipenye",
+        "Dzinga dima rechitema",
+        "Penyeranyi pasi pese"
+      ]
+    }
+  ],
+  "revision": 1
+}

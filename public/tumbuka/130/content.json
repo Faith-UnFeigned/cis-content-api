@@ -1,0 +1,84 @@
+{
+  "index": "130",
+  "number": 130,
+  "title": "Ndine Winu Fumu",
+  "title_english": "I Am Thine, O Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndine winu ndapulika mazgu,",
+        "Mwe gha chitemwa chinu,",
+        "Nkhunweka kwima mu chigomezgo,",
+        "M'ndiguzire kwa imwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M'ndiguzire (kwinu) kufupi namwe,",
+        "Na kumphinjika yinu,",
+        "M'ndiguzire kwinu 'mwe Fumu yane,",
+        "Ku ndopa zikathika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mndipatulire ku mimo winu,",
+        "M'nkhongono za uchizi,",
+        "Ndimdodoliskeni imwe Fumu,",
+        "Mumakhumbiro ghinu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M'ndiguzire (kwinu) kufupi namwe,",
+        "Na kumphinjika yinu,",
+        "M'ndiguzire kwinu 'mwe Fumu yane,",
+        "Ku ndopa zikathika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhudoka kuwa na nyengo namwe,",
+        "Pa chizumbe kuchanya,",
+        "Pakujikamira imwe Fumu,",
+        "Nga mubwezi na mnyake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M'ndiguzire (kwinu) kufupi namwe,",
+        "Na kumphinjika yinu,",
+        "M'ndiguzire kwinu 'mwe Fumu yane,",
+        "Ku ndopa zikathika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Za ukuru wa chitemwa chinu,",
+        "Ndam manyira kusirya,",
+        "Nkhutondeka kuphala chimwemwe,",
+        "Mpaka nkhafike kura."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "M'ndiguzire (kwinu) kufupi namwe,",
+        "Na kumphinjika yinu,",
+        "M'ndiguzire kwinu 'mwe Fumu yane,",
+        "Ku ndopa zikathika."
+      ]
+    }
+  ]
+}

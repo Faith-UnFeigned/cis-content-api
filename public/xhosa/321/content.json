@@ -1,0 +1,40 @@
+{
+  "index": "321",
+  "number": 321,
+  "title": "Yesu, Wena Uyindlela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu, Wena uyindlela, Soya ngaWe ezulwini;",
+        "Wanga ungasikhokela, Sisindiswe ebubini!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu, Wena uyinene, Nawo onk’ amazwi aKho;",
+        "Bonke ubumenemene Bubi ebusweni baKho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu, Wena ububomi, Sesinokuphila ngaWe;",
+        "Koba njalo sakungena Ezulwini, sibe naWe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndlela, Nene, Bomi bethu, Sesikubulela sonke;",
+        "Ngazo intliziyo zethu, Sobulela maxa onke."
+      ]
+    }
+  ],
+  "revision": 1
+}

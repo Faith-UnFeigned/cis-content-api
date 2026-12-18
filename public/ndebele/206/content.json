@@ -1,0 +1,38 @@
+{
+  "index": "206",
+  "number": 206,
+  "title": "Wenzeni Na?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nganikela ukuphila kwami ngawe,",
+        "Ukuze u be ngohlengiweyo wena,",
+        "Nganikela ukuphila, Wa ngi nikani na?",
+        "Nganikela ukuphila, Wa ngi nikani na?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Indlu ka Baba ekhanyayo kakhulu,",
+        "Ngayishiya, ngeza ngaba nesizungu ,",
+        "Ngakushiya, ngakushiya konke ngenxa yakho,",
+        "Wena, washiyani ngenxa yomsebenzi wami?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngahlupheka oku ngalinganiswayo;",
+        "Ukukhulula wena ekubhubheni,",
+        "Ngakushiya, ngakushiya konke ngenxa yakho,",
+        "Wathwalani wena ngenxa yomsebenzi wami?"
+      ]
+    }
+  ],
+  "revision": 1
+}

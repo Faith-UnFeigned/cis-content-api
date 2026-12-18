@@ -1,0 +1,69 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Pe Tako",
+  "title_english": "No, Not One",
+  "hymnal_references": "CS 57",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kunyina mukwesu mbuli Jesu, Na omwe! Na omwe!",
+        "Kunyina ukonzya kufu tu sya, Na omwe! Na omwe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu uzyi kupenga kwesu, U la twenzya tuka sike,",
+        "Kunyina mukwesu mbuli Jesu, Na omwe! Na omwe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku nyina mukwesu ula nguzu, Na omwe! Na omwe!",
+        "Na kuba bobo ulali senda, Na omwe! Na omwe!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu uzyi kupenga kwesu, U la twenzya tuka sike,",
+        "Kunyina mukwesu mbuli Jesu, Na omwe! Na omwe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ta ciko cindi nca katusiya, Na comwe! Na comwe!",
+        "Nkwali ngwa kaleka mumundima, Pe tako, Pe tako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu uzyi kupenga kwesu, U la twenzya tuka sike,",
+        "Kunyina mukwesu mbuli Jesu, Na omwe! Na omwe!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sena nkwali mu Klustu ngwasiya? Pe tako! Pe tako!",
+        "Sena nkwali mubi ngwa ka kaka? Pe tako! Pe tako!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu uzyi kupenga kwesu, U la twenzya tuka sike,",
+        "Kunyina mukwesu mbuli Jesu, Na omwe! Na omwe!"
+      ]
+    }
+  ]
+}

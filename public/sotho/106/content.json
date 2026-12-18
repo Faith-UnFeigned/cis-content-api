@@ -1,0 +1,56 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Re Tla Aha Lefikeng.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re tla aha ho Jesu, Lefikeng le le sa feleng;",
+        "Joale mohlang lifefo li tsohang, Na re tla ema joang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re aha lefikeng;",
+        "Fikeng la ’nete, Re tla aha lefikeng ruri",
+        "E leng Eena Kreste."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba bang ba aha lehlabatheng, La Maruo a lefats’e;",
+        "Ba bang maqhubung a sebe, A letlotlo la menyaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re aha lefikeng;",
+        "Fikeng la ’nete, Re tla aha lefikeng ruri",
+        "E leng Eena Kreste."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A le keng le ahe lefikeng, Motheong o tiileng,",
+        "Ts’epo ea poloko ea rona; Ke ee e leng ’netena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re aha lefikeng;",
+        "Fikeng la ’nete, Re tla aha lefikeng ruri",
+        "E leng Eena Kreste."
+      ]
+    }
+  ],
+  "revision": 1
+}

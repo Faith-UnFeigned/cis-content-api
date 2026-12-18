@@ -1,0 +1,40 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "O, Ngibe Ne Nkosi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, ngibe neNkos’ eduze Insika enkulu,",
+        "Ubhaq’ ol’khanyisa kude Indlela yeWundlu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Buya Jub’ el’Ngcwele, buya S’thunywa esimnandi,",
+        "Ngizond’ ongakuthandiyo Kwaku xosha kimi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngangi nokuthula ngaWe Ngisakukhumbula,",
+        "Kusavuka njalo ngaWe Umoya Wok’thula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Usithandwa esikhulu Noba sinjani nje!",
+        "Sihle sivela phezulu Ngiyas’khonza sinje."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "Akhuyam’ Indlela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Akuyon’ indlela, Nom’ imnyama Nkosi!",
+        "Ngihole ngokwAkho, Ung’khethel’ eyami",
+        "Ngingezikhethele ngingethande loko,",
+        "Ngikhethele Wena ngothi-ke ngime ngqo!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "NgoWakho uMbuso, Vezake indlela,",
+        "Nokukhanya kuwo, Hleze ng’shiy’indlela",
+        "Gcin’ uk’phila kwami, noma kuhle, kubi",
+        "Ngokubona kwAkho Ngithole nantoni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngikhethel’ is’hlobo, Ng’xwale nom’ impilo",
+        "Ngikhethel’ okwami, ‘Nala nob’ indlala",
+        "Kunga khethi mina, kok’khulu nok’ncane",
+        "Ngu Wena Mandl’ ami, Nakuko okunye"
+      ]
+    }
+  ],
+  "revision": 1
+}

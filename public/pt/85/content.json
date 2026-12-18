@@ -1,0 +1,39 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Lindo És, Meu Mestre",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lindo és, meu Mestre,",
+        "Rei do Céu, da Terra!",
+        "Ó Homem-Deus, Senhor Jesus!",
+        "Teu é o reino, é Tua a honra,",
+        "És minha glória e minha luz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Flores do campo, como sois tão lindas!",
+        "Sois o fulgor de prados mil!",
+        "Mais belo é Cristo, mais puro e lindo;",
+        "É sempre meigo, bom, gentil."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lua brilhante! Sol, tão resplendente!",
+        "Quão divinal é vossa luz!",
+        "Mas há um brilho mais fulgurante:",
+        "O brilho do Senhor Jesus."
+      ]
+    }
+  ],
+  "revision": 1
+}

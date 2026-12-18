@@ -1,0 +1,51 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Moya O Mokgethwa",
+  "title_english": "Holy Spirit Faithful Guide",
+  "hymnal_references": "CH 211",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moya o mokgethwa",
+        "hlatla mokreste kgauswi",
+        "Re goge ka seatla",
+        "Re baeng lefaseng",
+        "Ea lapilego a kwe",
+        "Ntšu la mohomotši",
+        "Seba 'tlang molelere",
+        "ntatele go ya gae'"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O mogwer 'a potego",
+        "O kgauswi go thuša",
+        "O se ke wa re šia",
+        "Poifong le leswiswing",
+        "Ge go le matshwenyego",
+        "Dipelo di fifala",
+        "Seba 'ta molelere",
+        "Ntatele go ya gae'"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge mošom 'o fedile",
+        "Re tlo leta tokologo",
+        "Re maketše thapelong",
+        "Re sa tsebe re ngwadilwe",
+        "Re taboga meetsefula",
+        "'Kgopelang madi 'a Jeso",
+        "Seba 'tla molelere",
+        "ntatele go ya gae'"
+      ]
+    }
+  ]
+}

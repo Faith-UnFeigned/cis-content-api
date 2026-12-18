@@ -1,0 +1,65 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Bautízanos hoy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bautízanos hoy",
+        "con tu gran poder;",
+        "tu amor nos renueve,",
+        "acércate hoy."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Humildes pedimos",
+        "a ti, Salvador,",
+        "que el Espíritu Santo",
+        "descienda aquí hoy."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Indignos del don,",
+        "confiamos en ti.",
+        "¡Oh, lava y limpia",
+        "hoy nuestra maldad!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Humildes pedimos",
+        "a ti, Salvador,",
+        "que el Espíritu Santo",
+        "descienda aquí hoy."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Paloma de amor,",
+        "desciende aquí,",
+        "otorga a tu pueblo",
+        "tu gran bendición."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Humildes pedimos",
+        "a ti, Salvador,",
+        "que el Espíritu Santo",
+        "descienda aquí hoy."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,69 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Ibimbi Lya Kubutisha",
+  "title_english": "The Cleansing Wave",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "l-bimbi i-lya kashika Ku Kafukauka;",
+        "Ye-su Mfumu walashilwe, A-le tupususha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-mumana naumona, 'Wa kunsangu-lula ine;",
+        "Na-mutasha Mfumu yandi, Pakubutisho mutima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na-ba ici-lengo cipya, Mulopa wanjita;",
+        "U-bubi bonse nabufwa, Bwa-shikwa mu m'lopa,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-mumana naumona, 'Wa kunsangu-lula ine;",
+        "Na-mutasha Mfumu yandi, Pakubutisho mutima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na-laenda mu lubuto, pa mulu wa calo;",
+        "Ni-nsambwa ndi u-wabuta, Yesu muli ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-mumana naumona, 'Wa kunsangu-lula ine;",
+        "Na-mutasha Mfumu yandi, Pakubutisho mutima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "We cikuku ca kulisha, Nsambe mu mulopa;",
+        "Ni Yesu fye 'waishiba, Yesu 'watanikwe,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U-mumana naumona, 'Wa kunsangu-lula ine;",
+        "Na-mutasha Mfumu yandi, Pakubutisho mutima."
+      ]
+    }
+  ],
+  "revision": 1
+}

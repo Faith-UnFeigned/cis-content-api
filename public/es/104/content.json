@@ -1,0 +1,65 @@
+{
+  "index": "104",
+  "number": 104,
+  "title": "La tumba le encerró",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "La tumba le encerró. ¡Cristo bendito!",
+        "El alba allí esperó Cristo el Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cristo la tumba venció;",
+        "y con gran poder resucitó;",
+        "ha vencido a la muerte y el dolor;",
+        "vive para siempre nuestro Salvador.",
+        "¡Gloria a Dios! ¡Gloria a Dios!",
+        "El Señor resucitó."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "De guardas escapó. ¡Cristo bendito!",
+        "El sello destruyó Cristo el Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cristo la tumba venció;",
+        "y con gran poder resucitó;",
+        "ha vencido a la muerte y el dolor;",
+        "vive para siempre nuestro Salvador.",
+        "¡Gloria a Dios! ¡Gloria a Dios!",
+        "El Señor resucitó."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "La muerte dominó. ¡Cristo bendito!",
+        "Y su poder venció Cristo el Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cristo la tumba venció;",
+        "y con gran poder resucitó;",
+        "ha vencido a la muerte y el dolor;",
+        "vive para siempre nuestro Salvador.",
+        "¡Gloria a Dios! ¡Gloria a Dios!",
+        "El Señor resucitó."
+      ]
+    }
+  ],
+  "revision": 1
+}

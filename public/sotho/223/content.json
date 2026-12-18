@@ -1,0 +1,84 @@
+{
+  "index": "223",
+  "number": 223,
+  "title": "Ke U Latele Hohle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke utloa ’Moloki a bitsa,",
+        "Ka lentsoe le bonolo;",
+        "Ke utloa mantsoe a re:",
+        "\\\"Tlo, ntatele, ka mehla eohle.\\\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla nka fapano sa ka,",
+        "’Me ke latele ’Moloki.",
+        "Moo a nkisang ke latele,",
+        "Ke tsamae le Eena tseleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Leha tsela e nts’ofala,",
+        "Maoto a ka a khathetse,",
+        "Pelo ea ka e thabile",
+        "Ha ke latela tseleng eohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla nka fapano sa ka,",
+        "’Me ke latele ’Moloki.",
+        "Moo a nkisang ke latele,",
+        "Ke tsamae le Eena tseleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu O haufi le ’na,",
+        "O mphatsimisetsa seli",
+        "O ntsosolosa mo ho oeng,",
+        "Ha ke latela tseleng eohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla nka fapano sa ka,",
+        "’Me ke latele ’Moloki.",
+        "Moo a nkisang ke latele,",
+        "Ke tsamae le Eena tseleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O ntsamaisa khohlong,",
+        "O mpha manna a holimo,",
+        "Nakong tsohle kea U batla,",
+        "Ha ke latela tseleng eohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla nka fapano sa ka,",
+        "’Me ke latele ’Moloki.",
+        "Moo a nkisang ke latele,",
+        "Ke tsamae le Eena tseleng"
+      ]
+    }
+  ],
+  "revision": 1
+}

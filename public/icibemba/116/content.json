@@ -1,0 +1,49 @@
+{
+  "index": "116",
+  "number": 116,
+  "title": "Nangu Kamo Kuli Yesu",
+  "title_english": "Nothing For Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngo muti-ma wa cula, Bushe tet' e-kale-mo?",
+        "Ku-sendwa ne fya calo, Bushe tet' e-kale-mo?",
+        "Mo-na 'le-kunta pa cibi, Aleko-nkosha fye lyonse;",
+        "U-mfwa a-lepa-pata, Bushe tet' e-kale-mo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wa-pose nshita shobe, Kwabule nci-to ya-kwe?",
+        "Wa-ona-ula maka, Kwabule nci-to ya-kwe?",
+        "Kwa-bula 'kwesho kucimfya, Na-ngu ku-letapo umo;",
+        "Na-ngu fye uwa-luba, Taubombe-le Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wa-temwa fyamu calo, Yes' ena 'le-ti sha-ni?",
+        "Wa-kane ncito yakwe, Yes' ena ‘le-ti-sha-ni?",
+        "Wa-temwa fye ukwangala, Ne fyuma ifya mu calo;",
+        "No-kui-seke-sha fye, Yes' ena 'leti sha-ni?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fi-mabu-la fye-ka fye, Ukwabule fitwa-lo?",
+        "U-Ii fye minwe-nkutwa, Ukwabule fitwa-lo?",
+        "Na-ngu ka-me taukwete, Na-ngu ni ncito ya maka;",
+        "Ta-ukwe-te bu-seko, Bwakukuma-nya Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

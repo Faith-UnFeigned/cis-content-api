@@ -1,0 +1,45 @@
+{
+  "index": "235",
+  "number": 235,
+  "title": "Musi Wadzokazve",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Musi wezororo wauya zve",
+        "Wakakomborerwa pakusika",
+        "Apo Tenzi akamisa basa",
+        "Kuti zvese zvive murunyararo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuti misirenyi, Uyu musi",
+        "Kudzidza kuita rudo rwake",
+        "Ano tinzwa Apo tinokwidza",
+        "Minamato, zve nenzwiyo nzedu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chitinzwayi Tenzi wemapasi",
+        "Nemutsa chinzwayi vana venyu",
+        "Tonderayi nechitsidzo chenyu",
+        "Pangidzayi vanhu tsitsi dzenyu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Baba imwi muri vimbo yeduMunotirwira, M’notungamiraMuri m’chengeti wedu mu’penyuNgandiwe wenyu narini Baba"
+      ]
+    }
+  ],
+  "revision": 1
+}

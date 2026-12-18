@@ -1,0 +1,98 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "All Things Bright and Beautiful",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "* All things bright and beautiful,",
+        "All creatures great and small,",
+        "All things wise and wonderful,",
+        "The Lord God made them all."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Each little flower that opens,",
+        "Each little bird that sings;",
+        "He made their glowing colours,",
+        "He made their tiny wings."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "All things bright and beautiful,",
+        "All creatures great and small,",
+        "All things wise and wonderful,",
+        "The Lord God made them all."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "The purple-headed mountain,",
+        "The river running by,",
+        "The sunset, and the morning",
+        "That brightens up the sky,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "All things bright and beautiful,",
+        "All creatures great and small,",
+        "All things wise and wonderful,",
+        "The Lord God made them all."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "The cold wind in the winter,",
+        "The pleasant summer sun,",
+        "The ripe fruits in the garden,",
+        "He made them every one."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "All things bright and beautiful,",
+        "All creatures great and small,",
+        "All things wise and wonderful,",
+        "The Lord God made them all."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "He gave us eyes to see them,",
+        "And lips that we might tell",
+        "How great is God Almighty,",
+        "Who has made all things well."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "All things bright and beautiful,",
+        "All creatures great and small,",
+        "All things wise and wonderful,",
+        "The Lord God made them all."
+      ]
+    }
+  ],
+  "revision": 1
+}

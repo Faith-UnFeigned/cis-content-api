@@ -1,0 +1,53 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Ngi Yakholwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Baba, ngi ziletha kuWe U ng’uMsizi Wena",
+        "Nxa ngi zisitha ngakuWe Ngi ngaya ngaphi na?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Namhlanjena ngi yakholwa, uJes’ u ngi fele",
+        "Wachitha igazi lAkhe, Ukungikhulula"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi yakholw’ eNdodaneni Engiph’ amandl’ aYo",
+        "Konke ukweswela kwami Ku gcwaliswa yiYo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Namhlanjena ngi yakholwa, uJes’ u ngi fele",
+        "Wachitha igazi lAkhe, Ukungikhulula"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mqalisi wokukholwa kwam’ Ngi vusa amehlo",
+        "Ma ng’amukel’ isipho sam’ Ngi philiswe ngaso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Namhlanjena ngi yakholwa, uJes’ u ngi fele",
+        "Wachitha igazi lAkhe, Ukungikhulula"
+      ]
+    }
+  ],
+  "revision": 1
+}

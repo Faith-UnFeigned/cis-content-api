@@ -1,0 +1,54 @@
+{
+  "index": "292",
+  "number": 292,
+  "title": "Utuboko Tubili",
+  "title_english": "Two Little Hands",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi no tuboko twakubomba na ka lulimi kamutashe,",
+        "Tu matwi nato twakumfwila, Ka shiwi kamulumbanye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twaisa. Twaisa, Fwe bana bobe twaisa,",
+        "Twaisa, Twaisa, Twishibe Imwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndi no tukasa twakwendela, Ukulaya ku mulu kulya,",
+        "Tu menso nato twakumona 'Pali amashiwi yakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twaisa. Twaisa, Fwe bana bobe twaisa,",
+        "Twaisa, Twaisa, Twishibe Imwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na ka mutima mpele Yesu, Na ka mupashi kapusuke;",
+        "Na ka mweo kamubombele, Ine kuti naba wakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twaisa. Twaisa, Fwe bana bobe twaisa,",
+        "Twaisa, Twaisa, Twishibe Imwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

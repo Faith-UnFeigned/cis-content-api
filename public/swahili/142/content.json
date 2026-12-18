@@ -1,0 +1,68 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Nasikia Mwito",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nasikia mwito, ni sauti yako,",
+        "Nikasafiwe kwa damu, ya kwangikwa kwako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimesogea, mtini pako,",
+        "Unisafi kwa damu, ya kuangikwa kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni mnyonge kweli, umenipa nguvu,",
+        "Ulivyonisafi taka, ni utimilivu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimesogea, mtini pako,",
+        "Unisafi kwa damu, ya kuangikwa kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu hunijuvya, mapenzi imani,",
+        "Tumai amani radhi, hapa na mbinguni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimesogea, mtini pako,",
+        "Unisafi kwa damu, ya kuangikwa kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Napata wokovu, wema na neema,",
+        "Kwako Bwana nina nguvu, na haki daima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimesogea, mtini pako,",
+        "Unisafi kwa damu, ya kuangikwa kwako."
+      ]
+    }
+  ],
+  "revision": 1
+}

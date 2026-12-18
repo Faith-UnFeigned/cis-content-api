@@ -1,0 +1,51 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "E Sego Tsela Ya Ka",
+  "title_english": "Not My Way",
+  "hymnal_references": "CS 661",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsel 'a 'Go Morena, E sego ya ka",
+        "Le ge leswiswi le le bjang",
+        "Ntshepediše ka seatla",
+        "O nkgethele le tsela",
+        "Ga ke rate le go ikgethela",
+        "Nka se ke ka ikgethela",
+        "O nkgethele Modimo",
+        "Ke tle ke sepele tokong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mmuš 'o ke o nyakago ke wa Gago",
+        "Tsela e šupiwe ke Wena",
+        "Eo e išago gona ga Gago",
+        "Nka tla ka timela",
+        "Tshwara le bophelo bjaka",
+        "Bo tletšego thabo le manyami",
+        "Mphe se ntoketšego",
+        "O nkgethele se ntoketšego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkgethele bagwera",
+        "Bophelo goba bolwetši",
+        "Nkgethele tša bophelo",
+        "Bodidi goba bohumi",
+        "Kgetho e se be ya ka",
+        "Go tše kgolo goba tše nyenyane",
+        "Wena o be montshepidiši",
+        "Bohlale bjaka le tšohle"
+      ]
+    }
+  ]
+}

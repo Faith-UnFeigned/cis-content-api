@@ -1,0 +1,53 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Tindzimi Ta Wo Magidi",
+  "title_english": "O For A Thousand Togues",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tindzimi Ta Wo Magidi, Ti Dzunisa Hosi Yesu,",
+        "Na Vukosi Lebyonghasi, Byi Dzunisa Vito Ra Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Na Nkateko Ri Na Nkateko, Vito Ra Yesu Muferi,",
+        "Ri Na Nkateko Ri Na Nkateko, Vito Ra Yesu Muferi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu Wa Hi Chavelela, A Hi Khenseni Xikwembu,",
+        "Risimu Ra Yona Nsini, Ri Dzuna Vito Ra Hosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Na Nkateko Ri Na Nkateko, Vito Ra Yesu Muferi,",
+        "Ri Na Nkateko Ri Na Nkateko, Vito Ra Yesu Muferi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri Herisa Na Vubihi, Dzunani Vito Ra Hosi,",
+        "Ngati Yi Hlantswa Swidyoho, Khensani Vito Ra Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri Na Nkateko Ri Na Nkateko, Vito Ra Yesu Muferi,",
+        "Ri Na Nkateko Ri Na Nkateko, Vito Ra Yesu Muferi."
+      ]
+    }
+  ]
+}

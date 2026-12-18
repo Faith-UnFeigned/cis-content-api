@@ -1,0 +1,70 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Jy'Uhor'Undinganirije",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jy'uhor'undinganirije,",
+        "Amagamb'atunganye.",
+        "Umpugure meny'ukuri,",
+        "Kw'amagambo yawe.",
+        "Nkund'amagambo yawe,",
+        "Kw'ampa kukwizigira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amagambo meza cyane,",
+        "Anter'ibyishimo byinshi;",
+        "Niyo meza, ndayakunda;",
+        "Ntabw'atanezeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Krist'ahet'abantu bose,",
+        "Amagamb'atunganye.",
+        "Nimwitabe banyabyaha!",
+        "Mwumv'iby'ubugingo!",
+        "Abayoboz'ituza,",
+        "N'amagamb'atunganye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amagambo meza cyane,",
+        "Anter'ibyishimo byinshi;",
+        "Niyo meza, ndayakunda;",
+        "Ntabw'atanezeza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Menyesha bos'ubutumwa!",
+        "N'amagamb'atunganye!",
+        "Nimuze mubabarirwe!",
+        "Mwumv'iby'ubugingo!",
+        "Yesu niwe Mukiza,",
+        "Utwonger'ubugingo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Amagambo meza cyane,",
+        "Anter'ibyishimo byinshi;",
+        "Niyo meza, ndayakunda;",
+        "Ntabw'atanezeza."
+      ]
+    }
+  ]
+}

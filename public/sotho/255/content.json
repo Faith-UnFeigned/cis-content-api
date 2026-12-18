@@ -1,0 +1,38 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Jesu Kea U Hloka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kea U hloka Jesu, Ke le mofutsana,",
+        "Moeti motsamai, Ha ke na tsa Lefats’e.",
+        "Ke hloka rato la Hau, Ho nkhothatsa tseleng,",
+        "Tiisa mehato ea ka, Ho ba matla a ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke hloka pelo’a Jesu, Ho ba e le hloko.",
+        "Bolela teko ea ka; Ho nthusa bohlokong,",
+        "Ke hloka mosa’ Hau Ho ba thuso ea ka,",
+        "Ho mponts’a tsa Jesu, ’’Supa le Konyana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kea U hloka Jesu, ’Me ke tla U bona,",
+        "U le mo khalalelong, U lutse teroneng,",
+        "Ke na le balopolloa, Ke tle ke thabele,",
+        "Ho bina thoko tsa Hau, Ho sheba Morena."
+      ]
+    }
+  ],
+  "revision": 1
+}

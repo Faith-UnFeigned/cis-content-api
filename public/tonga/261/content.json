@@ -1,0 +1,54 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Cibanda Ca Edeni",
+  "title_english": "Beautiful Valey Of Eden",
+  "hymnal_references": "CS 850 AH 429 CH 550",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyika imbotu ya Edeni, Kuli kuumuna,",
+        "Mumyoyo yabapengede, Kuli kulyokezya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika imbotu ya Edeni, Munzi usalala,",
+        "Nondili mukupenga kunji, Ndalota kulyokezya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mu moyo onse ulila, Uyaku komana,",
+        "Bangele balaimbisya, Kunyika imbotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika imbotu ya Edeni, Munzi usalala,",
+        "Nondili mukupenga kunji, Ndalota kulyokezya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkokukala Mufutuli, Bulowa busanzye",
+        "Mu malundu abulemu, Bangele baimba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyika imbotu ya Edeni, Munzi usalala,",
+        "Nondili mukupenga kunji, Ndalota kulyokezya."
+      ]
+    }
+  ]
+}

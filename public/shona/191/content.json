@@ -1,0 +1,53 @@
+{
+  "index": "191",
+  "number": 191,
+  "title": "Chitsidzo Chakakomborerwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ndewangu Ndofara sei! Ndoraura mbiri Yekudenga;",
+        "Mudyi wenhaka ndakatengwa, Ndasambwa muropa reNyenye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyo nyaya-nerwiyo rwangu, Kukudza Tenzi zuva rese,",
+        "Ndiyo nyaya-nerwiyo rwangu, Kukudza Tenzi zuva rese."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndinozvipira, nekufara, Zvno ndowona rufaro rwangu.",
+        "Ngirosi dzino-dzika pasi, Dzounza rudo netsitsi zve."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyo nyaya-nerwiyo rwangu, Kukudza Tenzi zuva rese,",
+        "Ndiyo nyaya-nerwiyo rwangu, Kukudza Tenzi zuva rese."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndinozvipira, ndozorora; Ndinofara ku-na Muponesi,",
+        "Ndakarindira, Ndamirira, Ndazadzwa ne-ku-naka kwake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndiyo nyaya-nerwiyo rwangu, Kukudza Tenzi zuva rese,",
+        "Ndiyo nyaya-nerwiyo rwangu, Kukudza Tenzi zuva rese."
+      ]
+    }
+  ],
+  "revision": 1
+}

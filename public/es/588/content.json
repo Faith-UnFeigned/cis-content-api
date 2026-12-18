@@ -1,0 +1,38 @@
+{
+  "index": "588",
+  "number": 588,
+  "title": "Ven, alma que lloras",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ven, alma que lloras, ven al Salvador;",
+        "en tus tristes horas dile tu dolor.",
+        "Sí, dile tu duelo; ven tal como estás;",
+        "habla sin recelo, y no llores más."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Penas y tristezas, dilas al Señor;",
+        "crueles desventuras, lágrimas y error;",
+        "en su tierno seno tú descansarás;",
+        "ven, Cristo es bueno, y no llores más."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Guía al extraviado, muéstrale tu luz.",
+        "Lleva al angustiado al manso Jesús.",
+        "La bendita nueva de celeste paz",
+        "al triste, pues, lleva, y no llores más."
+      ]
+    }
+  ],
+  "revision": 1
+}

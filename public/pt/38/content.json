@@ -1,0 +1,46 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Encanto Sem Igual",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Há encantos no sol pela tarde,",
+        "Encantos no lindo arrebol;",
+        "Mas encanto de encantos será pra mim,",
+        "Ter-me Deus amado assim."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Há encanto sem igual, encanto sem igual,",
+        "Em ter Deus me amado assim;",
+        "Há encanto sem igual, encanto sem igual,",
+        "Em ter Deus amor por mim."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Há encantos no céu, numa estrela,",
+        "Nos vales e campos em flor;",
+        "Mas encanto de encantos será pra mim,",
+        "Esse amor de Deus, sem fim."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Há encanto sem igual, encanto sem igual,",
+        "Em ter Deus me amado assim;",
+        "Há encanto sem igual, encanto sem igual,",
+        "Em ter Deus amor por mim."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Nxa Likhala Ijuva",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nxa likhala ijuba ke Lenza kube kuhle kimi,",
+        "Bese ngicabang’ iNkosi Ngi khumbule eGalile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! Galile elimnandi, Lapha kwakuthand’ uJesu,",
+        "O! Galile ‘lihuhlaza, woz’ uhlabelele kimi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lapha ku geleza ‘manzi Laph’ inyoni zi yabonga",
+        "Zi dumisa ngalilanga Ngodumo lwase Galile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! Galile elimnandi, Lapha kwakuthand’ uJesu,",
+        "O! Galile ‘lihuhlaza, woz’ uhlabelele kimi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nxa ngi bala kwakhona le NgaYe owa hamb’ olwandhle,",
+        "Ngi kufisa kodwa kandwa kanye Ukumlandel’ eGalile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O! Galile elimnandi, Lapha kwakuthand’ uJesu,",
+        "O! Galile ‘lihuhlaza, woz’ uhlabelele kimi!"
+      ]
+    }
+  ],
+  "revision": 1
+}

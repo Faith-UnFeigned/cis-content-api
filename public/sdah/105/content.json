@@ -1,0 +1,41 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Sing to the Great Jehovah’s Praise",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sing to the great Jehovah’s praise!",
+        "All praise to Him belongs;",
+        "Who kindly lengthens out our days,",
+        "Inspires our choicest songs,",
+        "Inspires our choicest songs."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "His providence hath brought us through",
+        "Another various year;",
+        "We all, with vows and anthems new,",
+        "Before our God appear,",
+        "Before our God appear."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O God, Thy mercies past we own,",
+        "And Thy continued care;",
+        "To Thee presenting through Thy Son",
+        "Whate’er we have and are,",
+        "Whate’er we have and are."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,32 @@
+{
+  "index": "006",
+  "number": 6,
+  "title": "Ruciini Gukiire Wega (NZK 6)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rũcinĩ gũkĩire wega, Ndahiingũra maitho;",
+        "Mwathani nĩamenyereire, Niĩ mwana wake."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngai wakwa menyerera, Mũthenya ũyũ wothe;",
+        "ũnjohere mehia makwa, Njikarage nawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Roho waku nĩaikarage, Ngoro-inĩ yakwa;",
+        "Nĩaatherie nĩguo nyonage, ũthiũ wake mwega."
+      ]
+    }
+  ],
+  "revision": 1
+}

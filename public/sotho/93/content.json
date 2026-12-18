@@ -1,0 +1,53 @@
+{
+  "index": "093",
+  "number": 93,
+  "title": "Sekolo Sa Sabbatha Se Monate",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sekolo see sa Sabbatha,Ho ’na s’a rateha;",
+        "Pelo ea ka h’lokomela,Tsatsi la Sabbatha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabbatha.... e ntle, Sabbata...e ntle,",
+        "Pelo ea ka hlokomela, Tsatsi la Sabbatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka na ka qala ho bona, Tsela ea bophelo;",
+        "Ka ba ka bona ho hotle, Ka bona le lehae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabbatha.... e ntle, Sabbata...e ntle,",
+        "Pelo ea ka hlokomela, Tsatsi la Sabbatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Teng Jesu O ntse A eme, A re e tla ho ’na,",
+        "Hore ke tle ke mo khethe, Le Sabbatha ea Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sabbatha.... e ntle, Sabbata...e ntle,",
+        "Pelo ea ka hlokomela, Tsatsi la Sabbatha."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,60 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "Yama Ku Manza",
+  "title_english": "What A Fellowship",
+  "hymnal_references": "CS 503 AH 261 CH 611 SDAH 469",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku swangana munzila ya Leza,",
+        "Yama ku manza ata mani",
+        "Mbonda lelekwa, Mbonda umuna",
+        "Yama ku manza atamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yama, yama, yama ku manza a tamani",
+        "Yama, yama, kumanza &#212;tu vunane lyonse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nku botu buti mu lwendo olu",
+        "Yama ku manza ata mani",
+        "Yatuba nzila mazuba onse",
+        "Yama ku manza ata mani"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yama, yama, yama ku manza a tamani",
+        "Yama, yama, kumanza &#212;tu vunane lyonse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Njowe nzi hena, ntije nzi hena",
+        "Yama ku manza atamani",
+        "Ndi la ku muna nkambo nda Mwami",
+        "Yama ku manza ata mani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yama, yama, yama ku manza a tamani",
+        "Yama, yama, kumanza &#212;tu vunane lyonse"
+      ]
+    }
+  ]
+}

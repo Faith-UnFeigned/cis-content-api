@@ -1,0 +1,103 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Somos del oriente",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Somos del oriente los tres,",
+        "y venimos a adorar",
+        "al bebé recién nacido,",
+        "que es Rey Divinal."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh!, bella estrella angelical,",
+        "tu fulgor nos guiará",
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Oro traigo para ofrendar",
+        "al nacido para reinar",
+        "y a sus plantas mi corona",
+        "quiero depositar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh!, bella estrella angelical,",
+        "tu fulgor nos guiará",
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Llevo incienso para el Señor,",
+        "que también es el Mediador",
+        "entre el Padre y los mortales,",
+        "único intercesor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh!, bella estrella angelical,",
+        "tu fulgor nos guiará",
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mirra ofrezco para el dolor",
+        "del sufriente Salvador,",
+        "que en cruenta cruz su sangre",
+        "dio por el pecador."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh!, bella estrella angelical,",
+        "tu fulgor nos guiará",
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ved la gloria de Emanuel,",
+        "Sacerdote, Rey, Redentor.",
+        "Aleluya, tierra y cielo,",
+        "canten su gran amor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Oh!, bella estrella angelical,",
+        "tu fulgor nos guiará",
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ]
+    }
+  ],
+  "revision": 1
+}

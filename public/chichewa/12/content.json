@@ -1,0 +1,69 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Kasupe Ali Wodzaza",
+  "title_english": "There Is A Fountain",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kasupe ali wodzaza,",
+        "Ndi mwazi wa Yesu;",
+        "Omwe asamba mwa uyu",
+        "Ataya zoipa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Woba wakufa napenya,",
+        "Kasupe nakondwa;",
+        "Ndi ine enso mwa uyu,",
+        "Ndisamba ndiyera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwazi wa Yesu wokondwa,",
+        "Ukhala wamphamvu;",
+        "Kwa ana onse a Mlungu",
+        "Uchita kuombola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mmene ndapenya mwazi",
+        "wa Mabala Anuwo,",
+        "Kukonda kwanu nditama",
+        "Kwa kutha kwa moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndikhulupirira kuti",
+        "Mwakakonza malo",
+        "Ndipo ndidzalowa ine",
+        "Ku moyo wosatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Kumwamba ndikayimbanso",
+        "Zamphamvu za Mlungu,",
+        "Zopulumutsa onsewa",
+        "Omvana ndi Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

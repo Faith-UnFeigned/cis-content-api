@@ -1,0 +1,65 @@
+{
+  "index": "203",
+  "number": 203,
+  "title": "This Is the Threefold Truth",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "This is the threefold truth",
+        "On which our faith depends;",
+        "And with this joyful cry",
+        "Worship begins and ends;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Christ has died!",
+        "Christ is risen!",
+        "Christ will come again!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "By this we are upheld",
+        "When doubt and grief assails",
+        "Our Christian fortitude,",
+        "And only grace avails."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Christ has died!",
+        "Christ is risen!",
+        "Christ will come again!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "This is the threefold truth",
+        "Which, if we hold it fast,",
+        "Changes the world and us",
+        "And brings us home at last."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Christ has died!",
+        "Christ is risen!",
+        "Christ will come again!"
+      ]
+    }
+  ],
+  "revision": 1
+}

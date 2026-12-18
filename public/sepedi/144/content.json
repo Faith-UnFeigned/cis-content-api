@@ -1,0 +1,85 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Mobung Wa Godimo",
+  "title_english": "Higher Ground",
+  "hymnal_references": "CH 631",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke mo tseleng e rotogang",
+        "ke rotoga 'tšatši ohle",
+        "Ke sepela ke rapela",
+        "Morena mpee godimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena ntshware ke eme",
+        "Ka tumelo legodimong",
+        "Godimo go feta mokhwi",
+        "Morena mpee godimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga ke kganyoge go dula",
+        "Ngongoregong le poifong",
+        "Le ge bangwe ba go rata",
+        "Nna ke rata godimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena ntshware ke eme",
+        "Ka tumelo legodimong",
+        "Godimo go feta mokhwi",
+        "Morena mpee godimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke nyaka go ba godimo",
+        "Le ge Satane a nkgoga",
+        "Ka tumelo ke ekwele",
+        "Koš 'a mangeloi godimo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena ntshware ke eme",
+        "Ka tumelo legodimong",
+        "Godimo go feta mokhwi",
+        "Morena mpee godimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke nyaka go ya godimo",
+        "Ke bone sedi bophelo",
+        "Ke sa rapela le tseleng",
+        "Morena nkiše godimong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena ntshware ke eme",
+        "Ka tumelo legodimong",
+        "Godimo go feta mokhwi",
+        "Morena mpee godimo"
+      ]
+    }
+  ]
+}

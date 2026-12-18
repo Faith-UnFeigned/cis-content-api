@@ -1,0 +1,74 @@
+{
+  "index": "208",
+  "number": 208,
+  "title": "Mngatokotoskanga",
+  "title_english": "Be Silent Be Silent",
+  "hymnal_references": "CH 601",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M'ngatokotoskanga m'nyumba ya Fumu,",
+        "Mupulikizgenge ku mazgu ghake.",
+        "Nyanyamphiraninge pakwenda muno,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "(Nyanyamphira nyanyamphira pakwenda muno),",
+        "Nyanyamphiraninge pa maso pake,",
+        "(Nyanyamphira nyanyamphira pa maso pake)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M'ngatokotoskanga ndi mtuwa muno,",
+        "Mazgu gha uchizi ghapharazgike"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "(Nyanyamphira nyanyamphira pakwenda muno),",
+        "Nyanyamphiraninge pa maso pake,",
+        "(Nyanyamphira nyanyamphira pa maso pake)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M'ngatokotoskanga tikumusopa,",
+        "Ngeti mu Edeni tiri pamoza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "(Nyanyamphira nyanyamphira pakwenda muno),",
+        "Nyanyamphiraninge pa maso pake,",
+        "(Nyanyamphira nyanyamphira pa maso pake)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mngatokotoskanga lusungu ndwake,",
+        "Mukhalenge chete kumulindizga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "(Nyanyamphira nyanyamphira pakwenda muno),",
+        "Nyanyamphiraninge pa maso pake,",
+        "(Nyanyamphira nyanyamphira pa maso pake)."
+      ]
+    }
+  ]
+}

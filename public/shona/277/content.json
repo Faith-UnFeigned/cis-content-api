@@ -1,0 +1,38 @@
+{
+  "index": "277",
+  "number": 277,
+  "title": "Mwenje Titungamire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwenje, nditungamire, Mudima tungamira",
+        "Ndiri mudima,  Kure nemusha tungamira",
+        "Ndichengete, Handidi kuona zvirikure",
+        "Tsiko rimwe chete"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kare ndaisa kumbira, Kuti ndibatsirwe",
+        "Ndaizvisarudzira, Zvino nditungamire",
+        "Ndaidisa nzira inopenya",
+        "Ndaidada, ndikanganwireyi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Simba renyu randikomborera, Tungamira",
+        "Munzvimbo dzese, Dzakaipa, nedzakanaka,",
+        "Nengirosi dzichinyemwerera,Dzo ndaida,",
+        "Ndanga ndisinadzo"
+      ]
+    }
+  ],
+  "revision": 1
+}

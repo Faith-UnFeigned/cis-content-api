@@ -1,0 +1,77 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Ka Mu Ya Basyilumamba",
+  "title_english": "Onward Christian Soldiers",
+  "hymnal_references": "CS 656 AH 370 CH 360 SDAH 612",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ka mu ya basyilumamba ba Klistu!",
+        "Cingano cakwe ci la ya kumbele",
+        "Mukomi, u la solola lumamba,",
+        "Ka mu ya mu lwanine Mwami wenu!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka mu ya basyilumamba ba Klistu!",
+        "Cingano cakwe ci la ya kumbele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inkamu ya Satani I la yowa,",
+        "Ka mu ya basyilumamba, mu kone!",
+        "Bulelo bwa Satani bu la zunganya,",
+        "Bakwesu, amu imbe lwa ku Koma."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka mu ya basyilumamba ba Klistu!",
+        "Cingano cakwe ci la ya kumbele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Malelo manjimanji a ka inda,",
+        "Inkamu ya Leza I tana komwa;",
+        "Satani ta kwe kuyanda inkamu;",
+        "Cisyomyo ca Jesu ci la ku ima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka mu ya basyilumamba ba Klistu!",
+        "Cingano cakwe ci la ya kumbele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A mu swangane nkamu ya Jesu,",
+        "A tu imbisye lwimbo lwa ku koma!",
+        "Colwe cipati, kuli Jesu Mwami;",
+        "Mbo tu ya kuimbisya kutamani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka mu ya basyilumamba ba Klistu!",
+        "Cingano cakwe ci la ya kumbele."
+      ]
+    }
+  ]
+}

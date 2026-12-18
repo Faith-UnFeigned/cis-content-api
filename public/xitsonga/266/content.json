@@ -1,0 +1,53 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Yesu, Ndzi Ta Landzela",
+  "title_english": "Jesus, I Will Follow Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu, Ndzi Ta Landzela, Wa Ndzi Vitana Wena;",
+        "Ndzi Ta Hi Ntsako, Yesu, Ndzi Yise Kaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Landzela, Ndzi Sala Ndzhaku; Laha U Yaka,",
+        "Ndzi Ta Ku Landzela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mahlo Ya Nga Ndzi Xisa, Nenge Wu Nga Ndzi Lahla; Ndzi Tsana Na Ku Karhala,",
+        "U Ntamu Wanga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Landzela, Ndzi Sala Ndzhaku; Laha U Yaka,",
+        "Ndzi Ta Ku Landzela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vusweti Na Nhlomulo, Vudyoho Byi Karhata;",
+        "Ndzi Ta Tiya Eka Wena, Ndzi Landzelea."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndzi Ta Landzela, Ndzi Sala Ndzhaku; Laha U Yaka,",
+        "Ndzi Ta Ku Landzela."
+      ]
+    }
+  ]
+}

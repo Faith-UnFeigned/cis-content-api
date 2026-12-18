@@ -1,0 +1,56 @@
+{
+  "index": "072",
+  "number": 72,
+  "title": "Jenga Juu ya Mwamba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tutajenga juu ya mwamba, wa Yesu mwamba wa kale,",
+        "Tutavumilia kishindo, tufani ivumapo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tutajenga juu, (Tutajenga juu ya mwamba mkuu)",
+        "Tutajenga juu, (Tutajenga juu ya mwamba mkuu)",
+        "Tutajenga juu ya mwamba mkuu, juu yake Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wengine hujenga katika, mchanga wa ulimwengu,",
+        "Wengine katika mawimbi, ya anasa za dhambi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tutajenga juu, (Tutajenga juu ya mwamba mkuu)",
+        "Tutajenga juu, (Tutajenga juu ya mwamba mkuu)",
+        "Tutajenga juu ya mwamba mkuu, juu yake Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jenga nawe juu ya mwamba, msingi pekee wa kweli,",
+        "Tumai lake litadumu, tumai la wokovu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tutajenga juu, (Tutajenga juu ya mwamba mkuu)",
+        "Tutajenga juu, (Tutajenga juu ya mwamba mkuu)",
+        "Tutajenga juu ya mwamba mkuu, juu yake Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

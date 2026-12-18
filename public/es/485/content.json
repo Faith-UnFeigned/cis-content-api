@@ -1,0 +1,49 @@
+{
+  "index": "485",
+  "number": 485,
+  "title": "Unidos en verdad",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Por nuestro Señor, unidos en",
+        "verdad,",
+        "lo adoramos con fervor.",
+        "Gozo da vivir unidos por la fe;",
+        "siempre Jesús nos guiará"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vamos al cielo, Jesús nos espera;",
+        "hay un lugar para ti.",
+        "Contigo, yo quiero cantar en el",
+        "cielo;",
+        "vamos, mi hermano, al hogar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Al gran capitán habremos de seguir;",
+        "la gran victoria cerca está.",
+        "Sin vacilación al cielo vamos, sí;",
+        "que nadie falte allá."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Vamos al cielo, Jesús nos espera;",
+        "hay un lugar para ti.",
+        "Contigo, yo quiero cantar en el",
+        "cielo;",
+        "vamos, mi hermano, al hogar."
+      ]
+    }
+  ],
+  "revision": 1
+}

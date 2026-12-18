@@ -1,0 +1,83 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Nzabona Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nzabona Yesu mu maso,",
+        "Umuns'azatujyana;",
+        "Niho nzamwitegereza,",
+        "Kw'ari we wampfiriye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nzamurora mu maso ye,",
+        "Turi kumwe mw'ijuru;",
+        "Meny'uk'ubwiza bwe busa,",
+        "Nzamusingiz'iteka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ubu ndamutekereza,",
+        "Ariko simurora;",
+        "Umuns'uhiriw'uzaza,",
+        "Nzamubonan'ubwiza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nzamurora mu maso ye,",
+        "Turi kumwe mw'ijuru;",
+        "Meny'uk'ubwiza bwe busa,",
+        "Nzamusingiz'iteka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tuzishimir'imbere ye,",
+        "Ubw'ishavu rishize;",
+        "Ibigande biganduwe,",
+        "N'ahijimye hakeye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nzamurora mu maso ye,",
+        "Turi kumwe mw'ijuru;",
+        "Meny'uk'ubwiza bwe busa,",
+        "Nzamusingiz'iteka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nzanezererw'imbere ye,",
+        "Nzamurora mumenye;",
+        "Nzabana na Yes'unkunda,",
+        "Niwe Mukiza wanjye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nzamurora mu maso ye,",
+        "Turi kumwe mw'ijuru;",
+        "Meny'uk'ubwiza bwe busa,",
+        "Nzamusingiz'iteka."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "index": "086",
+  "number": 86,
+  "title": "Kudzanyi Mambo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kudzanyi Mambo arikudenga,",
+        "Imbai ngerudo runoshamisa,",
+        "Mudziwiri wedu, atichengeta,",
+        "Agere mumbiri, awirikidzwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Taura zvake simba nemutsa,",
+        "Kujeka kwake kuriko kwese,",
+        "Tonzwa kutinhira kudenga kwake,",
+        "Zviripo pam’soro, nepamakore"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Munochengeta zviro’zvo zvese,",
+        "Munopa mweya, neupenyuzve,",
+        "Zvipo zvenyu zviri pasi, kudenga,",
+        "Muzuva, mudima, m’dowa nem’mvura"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tirivaduku, nevemhukuta,",
+        "O, Baba wedu, tinosimbira ,",
+        "Musiki wezvese, neMuchengeti,",
+        "Mununuri wedu, nezveShamwari"
+      ]
+    }
+  ],
+  "revision": 1
+}

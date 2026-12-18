@@ -1,0 +1,52 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Tsini-Tsini",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsini-tsini na mbilu yau,",
+        "Ntsendedze Iwe Yesu wanga;",
+        "Nkuvhatedza-ha Yesu wanga,",
+        "Iwe ndzumbe kha vhuawelo hau,",
+        "Iwe ndzumbe kha vhuawelo hau."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsini na Iwe a thi na na",
+        "tshithavhelo-vho Murena wanga;",
+        "Fhedzi ndi disa mbilu yanga,",
+        "ntanzwe nga malofha a Mutshidzi.",
+        "ntanzwe nga malofha a Mutshidzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsini na Iwe u ntsendedze,",
+        "Ndi kone u furalela zwivhi;",
+        "Madakalo na u dihudza,",
+        "Ndi de ha Yesu o vhambiwaho;",
+        "Ndi de ha Yesu o vhambiwaho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kha Iwe vhu hone vhutshilo,",
+        "Kha ndi dzumbiwe ngei vhugalani;",
+        "Ndi vhe hone lini na lini,",
+        "Tsini na Iwe Mutshidzi wanga,",
+        "Tsini na Iwe Mutshidzi wanga."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,41 @@
+{
+  "index": "271",
+  "number": 271,
+  "title": "Nokuba Izono Zibomvu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nob’ izono zibomvu, Zobamhlophe njengekheph’;",
+        "Nob’ izono zibomvu, Zobamhlophe njengekheph’;",
+        "Noba sezibomvu krwe, Zingaba mhlophe,",
+        "EzaKho ezibomvu, EzaKho ezibomvu,",
+        "Zobamhlophe njengekheph’, Zoba mhlophe njengekheph’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yivan’ izwi licenga, Yizani kuYehova;",
+        "Yivan’ izwi licenga, Yizani kuYehova.",
+        "Yena unenceba nothand’ olukhulu;",
+        "Yivan’ izwi licenga, Yivan’ izwi licenga,",
+        "Yizani kuYehova, Yizani kuYehova."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wosus’ izono zenu, Soze azikhumbule;",
+        "Wosus’ izono zenu, Soze azikhumbule;",
+        "Khangelani kum zizwe, Utsh’ uYehova.",
+        "Wosus’ izono zenu, Wosus’ izono zenu,",
+        "Soze azikhumbule, Soze azikhumbule."
+      ]
+    }
+  ],
+  "revision": 1
+}

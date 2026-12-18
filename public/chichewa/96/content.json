@@ -1,0 +1,41 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Idza Tsiku Lopuma",
+  "title_english": "Welcome, Welcome, Day Of Rest",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Idza tsiku lopuma, Lopatsidwa ku dziko.",
+        "Idza mmtima mwangamu, Monga nyali ya mmwamba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsiku lokondweretsa, Likupita msangatu;",
+        "Litisangalatsanso Mpaka ntchito idzatha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tsiku loyeretsetsa, Tsiku lakupemphera;",
+        "Tsiku lakulandira madalitso anuwo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Idza tsiku lopuma ndi zimphamvu za mmwamba,",
+        "Ndi kuyera kwanuko Kudze m’mtima mwangamu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,72 @@
+{
+  "index": "215",
+  "number": 215,
+  "title": "Linda U Ngasoli",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ikhay’ elethembekayo Lapho ku ngekh’ inkathazo",
+        "Ikhay’ elibusisiwe Sohlala si phunyuziwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Linda, u bekezele",
+        "Wena Lind’ ungaze wasola",
+        "Linda Linda, Linda, u ngasoli"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nxa u sindwa imithwalo Oyinikiwe ng’uThixo",
+        "Ikhaya u lizondelele Linda u zubekezele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Linda, u bekezele",
+        "Wena Lind’ ungaze wasola",
+        "Linda Linda, Linda, u ngasoli"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nxa u sindwa imithwalo Kumbula kuye ekhanda,",
+        "Nxa i nosiz’ inhliziyo Yena wayenalo njalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Linda, u bekezele",
+        "Wena Lind’ ungaze wasola",
+        "Linda Linda, Linda, u ngasoli"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Noma ku nzima qhubeka U ngakhohlwa kukhuleka",
+        "Ku seduze ukuphumla Linda u ngaze wasola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Linda, u bekezele",
+        "Wena Lind’ ungaze wasola",
+        "Linda Linda, Linda, u ngasoli"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,78 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Ku Hava, Ku Hava",
+  "title_english": "No, Not One",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munghana Tani Hi Hosi Yesu, Ku Hava, Ku Hava;",
+        "La Hi Horisaka Mavabyini, Ku Hava, Ku Hava."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu U Tiva Maxangu Yerhu, Wa Hi Pfuna Hi Masiku; Munghana Tani Hi Hosi Yesu, Ku Hava, Ku Hava."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku Hava Yena Muhlawuriwa, Wo Fana Na Yesu;",
+        "Yena La Nga Mutitsongahati, Ku Hava, Ku Hava."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu U Tiva Maxangu Yerhu, Wa Hi Pfuna Hi Masiku; Munghana Tani Hi Hosi Yesu, Ku Hava, Ku Hava."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Masiku Hinkwawo U Kona, Kusuhi Na Hina;",
+        "Ni Le Nkarhini Wa Wo Munyama, U Kona Kusuhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu U Tiva Maxangu Yerhu, Wa Hi Pfuna Hi Masiku; Munghana Tani Hi Hosi Yesu, Ku Hava, Ku Hava."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A Nga Tsan’wi La Tinyiketaka, Na Un’we, Na Un’we;",
+        "NaMudyohi Wa N’wi Amukela, U Fele Na Yena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu U Tiva Maxangu Yerhu, Wa Hi Pfuna Hi Masiku; Munghana Tani Hi Hosi Yesu, Ku Hava, Ku Hava."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ku Hava Nyiko Leyi Yonghasi, Yo Fana Na Yena;",
+        "La Hi Nyikeke Kaya Tilweni, Ku Hava, Ku Hava."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu U Tiva Maxangu Yerhu, Wa Hi Pfuna Hi Masiku; Munghana Tani Hi Hosi Yesu, Ku Hava, Ku Hava."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "index": "161",
+  "number": 161,
+  "title": "Mwari Wangu Neni",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndine shamwari yangu",
+        "Yandinodisisisa",
+        "Anorudo rwakanaka",
+        "Anondida kwazvo",
+        "Handisaigara kure,",
+        "Ndoda ave petyo",
+        "Tichagara pamwepo",
+        "Iye, neni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndoziya nekuneta",
+        "Iye anoziva",
+        "Sezvo achindidaidza",
+        "Ndoda kubatsirwa",
+        "Anonditungamiririra",
+        "Nenzira’no penya",
+        "Zve tinofamba tese",
+        "Iye, neni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndomu’dza zvangu zvese",
+        "Rufaro ne nhamo",
+        "Ndom’dza zvinondifadza",
+        "Nezvisingafadzi",
+        "Anondiudza zvva’noda",
+        "Nekuyedza kwangu",
+        "Tichataura tese",
+        "Iye, neni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Anoziva ndinoda",
+        "Kubatsira mweya",
+        "Zvino anoti ndiende",
+        "Kunotaurira",
+        "Vamwe norudo rwake vo",
+        "Nokufa kwake zve",
+        "Tinobatira pamwe",
+        "Iye, neni"
+      ]
+    }
+  ],
+  "revision": 1
+}

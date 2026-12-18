@@ -1,0 +1,53 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Kwakukhala Ihobe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwakukhala ihob’ apha, Kubamnandi, apha kum;",
+        "Ndikhumbule iNkosi yam; Ndikhumbule eGalili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Galili ndaw’ emnandi, Apho kwakuthand’ uYesu;",
+        "O, Galili eluhlaza, Vuma ingoma yaKho kum."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iintyatyambo zidubule, Nentakana ziyacula;",
+        "Intsas’ entle iyabonga; Yiv’ udumo eGalili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Galili ndaw’ emnandi, Apho kwakuthand’ uYesu;",
+        "O, Galili eluhlaza, Vuma ingoma yaKho kum."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Xa ndifunda ngombon’ omhle Wokuhamaba emanzini,",
+        "Ndinqwenel’ ukumlandela U-Msindisi eGalili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O, Galili ndaw’ emnandi, Apho kwakuthand’ uYesu;",
+        "O, Galili eluhlaza, Vuma ingoma yaKho kum."
+      ]
+    }
+  ],
+  "revision": 1
+}

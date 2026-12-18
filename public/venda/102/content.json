@@ -1,0 +1,48 @@
+{
+  "index": "102",
+  "number": 102,
+  "title": "Mu Vulele A Dzhene",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "1.Mueni munangoni, kha dzhene;",
+        "Ndi kale o lindela, kha dzhene",
+        "Mueni A songo huma, kha dzhene ndi Mukhethwa,",
+        "Yesu murwa wa Khotsi, kha dzhene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muneye mbilu yau, kha dzhene;",
+        "Nangani Ene zwino, kha dzhene;",
+        "Khoyo e munangoni, Ri do newa dakalo;",
+        "Rendani dzina lawe, kha dzhene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ipfa a tshi u vhidza, kha dzhene;",
+        "Mutende zwino Yesu, kha dzhene",
+        "A saathu u nala, Yesu u do u tshidza,",
+        "Rabela dzina lawe, kha dzhene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U vhidzwa nga Mudzimu, kha dzhene;",
+        "Mutanganedze zwino, kha dzhene",
+        "U do hangwelwa zwivhi, Uya nga hu sa fheli;",
+        "A u isa tadulu, kha dzhene."
+      ]
+    }
+  ],
+  "revision": 1
+}

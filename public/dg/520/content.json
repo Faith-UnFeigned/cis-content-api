@@ -1,0 +1,48 @@
+{
+  "index": "520",
+  "number": 520,
+  "title": "Viens, lance-toi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Viens, lance-toi dans la mêlée,",
+        "Lutte et combats le bon combat.",
+        "Prends ton armure et ceins l'épée,",
+        "Christ est ta force, et Christ est là."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Entre avec joie dans la lice,",
+        "Lève les yeux vers Jésus-Christ.",
+        "Offre ta vie en sacrifice,",
+        "Il est la route, il est le prix."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Laisse soucis, fardeaux et plaintes,",
+        "De Christ l'amour ne change pas.",
+        "Fais confiance et va sans crainte :",
+        "Il peut garder de tout faux-pas."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Chasse la peur : ses bras te portent,",
+        "Et sa bonté te sert d'appui.",
+        "Crois seulement : sa grâce est forte.",
+        "Tout est en Christ : regarde à lui."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "153",
+  "number": 153,
+  "title": "Fumu Ntha Nkhumurombani",
+  "title_english": "Just For Today",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Fumu ntha nkhumurombani vya machero,",
+        "Mundithaske ku uheni mhanya uno,",
+        "Mndovwire m'kutokatoka na kuromba,",
+        "Ndichite lusungu m'mazgu m'hanya uno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwampho m'khumbo lane chara, n'pulikire,",
+        "M'ndovwire nkhujipereka sono, Dada,",
+        "Ndireke kuyowoya mazgu ghaheni,",
+        "Mujale milomo yane dazi lose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mu nyengo ziheni Fumu, na ziweme,",
+        "Ndigomezgeke mwa Imwe sono, Dada,",
+        "Fumu ntha nkhumurombani vya machero,",
+        "Mndisunge mundirongozge mhanya uno."
+      ]
+    }
+  ]
+}

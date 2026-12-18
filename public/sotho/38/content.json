@@ -1,0 +1,53 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Emang Lefikeng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tiisetsang ho Molimo lefats’eng, Le har’a meferefere eohle,",
+        "Ke eena fika le matla ’ohle. Ha sera se re loants’a."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re emeng fikeng, re tieng lefikeng, Fika la Jesu Kreste,",
+        "’Me ha re ka hlola, Re tla kopana, Ka har’a bohle teroneng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tiisetsang le emele ho loka, Le bete pelo, tieang tumelong,",
+        "Jesu ke eena ea tla le thusa, Melekong ea lefats’e."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re emeng fikeng, re tieng lefikeng, Fika la Jesu Kreste,",
+        "’Me ha re ka hlola, Re tla kopana, Ka har’a bohle teroneng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tiisetsang, emelang ’nete eohle, Leha bothata bole boholo,",
+        "Lefika ke lona le tla thusa, Har’a bothata bohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A re emeng fikeng, re tieng lefikeng, Fika la Jesu Kreste,",
+        "’Me ha re ka hlola, Re tla kopana, Ka har’a bohle teroneng."
+      ]
+    }
+  ],
+  "revision": 1
+}

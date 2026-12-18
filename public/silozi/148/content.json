@@ -1,0 +1,32 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Liseli Le Li Nde",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zazi la Sabata bunde! Ni mataseli a lona,",
+        "Nako yeo ni siya 'fasi, na fufiswa ka tumelo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nako ye nde ya pumulo ya pumulisa mwa 'lato;",
+        "Linako ha li nze liya, ni bona za kwa halimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nako se i kusufala, musipili u ka fela,",
+        "Lu opelange kamita, la Sabata ye sa feli."
+      ]
+    }
+  ],
+  "revision": 1
+}

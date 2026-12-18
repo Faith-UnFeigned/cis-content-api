@@ -1,0 +1,65 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Tenena Bokong'u ase Nyasae",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenena bokong'u ase Nyasae,",
+        "Komwaga omonge okogusa;",
+        "Ner' egetare, nere chinguru,",
+        "'Bibe kobire ang'e."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Totenene bokong'u as' egetare,",
+        "'Getare Kristo bweka;",
+        "Gatoraremererie ntotenene,",
+        "'S' ekerogo ki'obonene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tenena bokong'u s' oboronge,",
+        "Nkoro y'ekeene y'okwegena;",
+        "Nas' Egetare orabuere,",
+        "Obonge bw' obosiru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Totenene bokong'u as' egetare,",
+        "'Getare Kristo bweka;",
+        "Gatoraremererie ntotenene,",
+        "'S' ekerogo ki'obonene."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tenena bokong'u s'ekeene,",
+        "nonya kegotebana nkebue;",
+        "'Getar' Omorembe",
+        "Motimoko 'merindo keraete."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Totenene bokong'u as' egetare,",
+        "'Getare Kristo bweka;",
+        "Gatoraremererie ntotenene,",
+        "'S' ekerogo ki'obonene."
+      ]
+    }
+  ],
+  "revision": 2
+}

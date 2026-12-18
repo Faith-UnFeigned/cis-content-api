@@ -1,0 +1,50 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "Na Cruz Morri por Ti",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na cruz morri por ti,",
+        "Por ti, ó pecador!",
+        "Meu sangue ali verti,",
+        "Provando amarga dor.",
+        "Na cruz a Minha vida pus,",
+        "Do Céu por isso vim.",
+        "Das trevas te chamei à luz;",
+        "Que fazes tu por Mim?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Em vão Eu não deixei",
+        "O trono lá na luz;",
+        "Em vão não permutei",
+        "A glória pela cruz.",
+        "Por ti deixei no Céu Meu lar,",
+        "Fui peregrino aqui.",
+        "Não queiras, pois, desculpas dar;",
+        "Que fazes tu por Mim?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imensa foi a dor,",
+        "A angústia que sofri!",
+        "Não pode haver maior!",
+        "A ela sucumbi.",
+        "Mas mesmo a morte desprezei,",
+        "Pra te salvar, assim;",
+        "Por ti a Minha vida dei;",
+        "Que fazes tu por Mim?"
+      ]
+    }
+  ],
+  "revision": 1
+}

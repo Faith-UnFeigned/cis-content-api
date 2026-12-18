@@ -1,0 +1,84 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "Monate Mafoko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Monate Mafoko A Tlelang Moeng,",
+        "Fa a le kgakala le legae,",
+        "Kgantele M-moloki o tla bonala,",
+        "Le bogosi bo tla tla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O e tla, o e tla ke a itse,",
+        "O tla fatshing jeno gape,",
+        "Me ba’ lapileng ba tla ya kgalalelong",
+        "Fa Mmoloki a tla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Diphupu Tsa Baeti Ba Bogologolo,",
+        "Di tla bulwa jaaka pele,",
+        "Bontsi jo bo robetseng lewatleng,",
+        "Bo tla tshela fatshing jeno."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O e tla, o e tla ke a itse,",
+        "O tla fatshing jeno gape,",
+        "Me ba’ lapileng ba tla ya kgalalelong",
+        "Fa Mmoloki a tla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re Tla Kopana Legaeng Ja Edene,",
+        "R’opela pako ya poloko",
+        "Go tswa botsheka borwa, botlhe ba tla tla,",
+        "Ba obamela kgosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O e tla, o e tla ke a itse,",
+        "O tla fatshing jeno gape,",
+        "Me ba’ lapileng ba tla ya kgalalelong",
+        "Fa Mmoloki a tla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Haleluja Amen, Haleluja Gape,",
+        "Kgantele re tla nna gone,",
+        "Letang tsholofelong, lo itumeleng,",
+        "Mme re tla rwala serwalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O e tla, o e tla ke a itse,",
+        "O tla fatshing jeno gape,",
+        "Me ba’ lapileng ba tla ya kgalalelong",
+        "Fa Mmoloki a tla."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,59 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "L'amour de Dieu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "L'amour de Dieu gonfle la voile blanche",
+        "Du bateau qui vogue vers l'horizon.",
+        "Il ne tient pas la coque qui s'élance,",
+        "L'amour de Dieu n'est pas une prison."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "L'amour de Dieu gonfle la voile blanche",
+        "Du bateau qui vogue vers l'horizon."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nous connaissons bien cette voie royale,",
+        "Celle qui mène au pays liberté.",
+        "Si en chemin tu tombes ou tu défailles,",
+        "La main de Dieu pourra te relever."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "L'amour de Dieu gonfle la voile blanche",
+        "Du bateau qui vogue vers l'horizon."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Viens nous aider, Seigneur, toi qui nous aimes,",
+        "À désirer transformer notre vie.",
+        "Nous ne saurions résoudre nos problèmes",
+        "Si tu ne viens. Seigneur, je t'ai choisi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "L'amour de Dieu gonfle la voile blanche",
+        "Du bateau qui vogue vers l'horizon."
+      ]
+    }
+  ],
+  "revision": 1
+}

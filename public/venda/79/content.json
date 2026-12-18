@@ -1,0 +1,53 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "U Vhidzwa Ha Vhakani.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsimu dzone dzo no lindela, mavhele o vhibva;",
+        "Dzi re kule ro no dzi vhona, hayani o vhibva."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khosi ya khano thetshelesa, Muthusi ndi Iwe;",
+        "Vha rume avho vha kanaho, tshifhinga tsho fhira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vha rume na nga matsheloni, na nga masiari;",
+        "Naho hu na swiswi lihulu. Vha kana mavhele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khosi ya khano thetshelesa, Muthusi ndi Iwe;",
+        "Vha rume avho vha kanaho, tshifhinga tsho fhira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iwe wo runwaho nga Yesu, kana u si bvafhe;",
+        "Wa fulufhela zwa tadulu, u wana malamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khosi ya khano thetshelesa, Muthusi ndi Iwe;",
+        "Vha rume avho vha kanaho, tshifhinga tsho fhira."
+      ]
+    }
+  ],
+  "revision": 1
+}

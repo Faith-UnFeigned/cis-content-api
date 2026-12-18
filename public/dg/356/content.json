@@ -1,0 +1,84 @@
+{
+  "index": "356",
+  "number": 356,
+  "title": "Oh! quel beau jour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Oh ! quel beau jour où, devant ta face,",
+        "Tous tes rachetés apparaîtront,",
+        "En célébrant ta gloire et ta grâce !",
+        "De leurs chants les cieux retentiront."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nombreux comme le sable des plages !",
+        "Oh ! que ce sera beau,",
+        "Lorsque nous irons là-haut,",
+        "Aussi nombreux que le sable des plages !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Je la vois, cette armée innombrable,",
+        "Ses rangs reflétant l'éclat des cieux,",
+        "Tressaillant d'un bonheur ineffable,",
+        "Sur le seuil du séjour radieux."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nombreux comme le sable des plages !",
+        "Oh ! que ce sera beau,",
+        "Lorsque nous irons là-haut,",
+        "Aussi nombreux que le sable des plages !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "De son trône éclatant de lumière,",
+        "J'entends la douce voix du Seigneur :",
+        "« Venez, vous, bien-aimés de mon Père,",
+        "La couronne est à chaque vainqueur. »"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nombreux comme le sable des plages !",
+        "Oh ! que ce sera beau,",
+        "Lorsque nous irons là-haut,",
+        "Aussi nombreux que le sable des plages !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Puis au sein du vaste océan d'anges,",
+        "Nos cohortes déversent leurs flots;",
+        "L'univers tremble au son des louanges,",
+        "Plus de combats, de pleurs, de sanglots !"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nombreux comme le sable des plages !",
+        "Oh ! que ce sera beau,",
+        "Lorsque nous irons là-haut,",
+        "Aussi nombreux que le sable des plages !"
+      ]
+    }
+  ],
+  "revision": 1
+}

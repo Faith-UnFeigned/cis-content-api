@@ -1,0 +1,68 @@
+{
+  "index": "054",
+  "number": 54,
+  "title": "Ndi Tama U Itelwa Tshithihi Nga Murena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Murena ndi ama hetshi, Ndila dzanga dzo vhifhaho;",
+        "Kha dzi tambe nga madi na mulilo-vho, ntanzwe tshothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ntanzwe nga ngomu hanga, ntanzwe na nga mulilo;",
+        "Na nga ndila-de, A thi nga hani uri tshivhi tshi fe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Musi ndi tshi vhona tshedza, Ndi takala na muyani;",
+        "Ndi funa mbilu ntswa-vho, Zwi nakese na kha nne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ntanzwe nga ngomu hanga, ntanzwe na nga mulilo;",
+        "Na nga ndila-de, A thi nga hani uri tshivhi tshi fe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Musi mbilu yo no tshena, Ndi nga vha na bono fulu;",
+        "Vhutshilono hanga hu vhe na zwithu zwire zwikhethwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ntanzwe nga ngomu hanga, ntanzwe na nga mulilo;",
+        "Na nga ndila-de, A thi nga hani uri tshivhi tshi fe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndi linga u bva vhuvhini, Ndi dzule ndo vhofholowa;",
+        "Ndi linga nga hothe uri ndi kone u vha mukhethwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "ntanzwe nga ngomu hanga, ntanzwe na nga mulilo;",
+        "Na nga ndila-de, A thi nga hani uri tshivhi tshi fe."
+      ]
+    }
+  ],
+  "revision": 1
+}

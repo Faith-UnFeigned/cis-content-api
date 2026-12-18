@@ -1,0 +1,73 @@
+{
+  "index": "241",
+  "number": 241,
+  "title": "Nyika Ya Beula",
+  "title_english": "Beulah Land",
+  "hymnal_references": "CS 691 AH 433 CH 554",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndasika mu nyika impya, Lubono lonse ndu lwangu,",
+        "Oku ku nyika imbotu, A masiku aka mane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku nyika ya ku Kenani, Ndikaime a cilundu,",
+        "Ndi langisyisye kutala nkokuli nganda ku julu",
+        "Ndi kabone ijulu munzi uta kamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mufutuli ul&#213;ambebo, Tukakanane anguwe,",
+        "Ula ndi kwela a janza, Ku munyinza wa kujulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku nyika ya ku Kenani, Ndikaime a cilundu,",
+        "Ndi langisyisye kutala nkokuli nganda ku julu",
+        "Ndi kabone ijulu munzi uta kamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku nunkilila nkubotu, kuzwa mu ma lubaluba,",
+        "Kunyina oko ziyuma, Oko kuli meenda &#212;bumi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku nyika ya ku Kenani, Ndikaime a cilundu,",
+        "Ndi langisyisye kutala nkokuli nganda ku julu",
+        "Ndi kabone ijulu munzi uta kamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zila sika ziimbo ano, inyimbo zizwa ku julu,",
+        "A ba ngele balaimba, Inyimbo zya ku futuka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku nyika ya ku Kenani, Ndikaime a cilundu,",
+        "Ndi langisyisye kutala nkokuli nganda ku julu",
+        "Ndi kabone ijulu munzi uta kamani."
+      ]
+    }
+  ]
+}

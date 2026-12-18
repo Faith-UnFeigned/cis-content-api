@@ -1,0 +1,60 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Ndaambile Kaambo Kakaindi",
+  "title_english": "Tell Me The Old, Old Story",
+  "hymnal_references": "CS 311 AH 80 CH 524 SDAH 196",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndambile kambo kakwe, Kuzintu zya kujulu;",
+        "Zya Jesu bulemu bwakwe aluyando lwakwe,",
+        "Ndambile kambo kabotu, Nka kabotu ku Mwana,",
+        "Nsijisi nguzu ndapenga, Undi gusye cibi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndambile kambo kakwe, Kambo ka Mwami Jesu,",
+        "Kambo Ka Mufutuli, aluyando lwakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndambile kambo kakwe, Kuti ndizyibisye;",
+        "Ka Lufutuko lupati, Aluyando lwakwe,",
+        "Ndambile kambo lyonse, Nditaka lubi limbi,",
+        "Mume wacifumofumo wayuma sikati."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndambile kambo kakwe, Kambo ka Mwami Jesu,",
+        "Kambo Ka Mufutuli, aluyando lwakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndambile kambo kakwe waba muku yowa;",
+        "Bubotu bwa nyika eyi, Butola ku lufu,",
+        "E abulemu bwanyika, Bwaca ku bumi bwangu,",
+        "Ndambile kambo ka Mwami, Jesu ula ponya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndambile kambo kakwe, Kambo ka Mwami Jesu,",
+        "Kambo Ka Mufutuli, aluyando lwakwe."
+      ]
+    }
+  ]
+}

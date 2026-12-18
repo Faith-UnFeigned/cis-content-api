@@ -1,0 +1,83 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Ri Lovhedze Nga Huswa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ri lovhedze-ha nga Maanda au,",
+        "Ri vuse nga lufuno, ri sendedze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri rabele khotsi ri a humbela,",
+        "Ri lovhedze nga muya, na lufuno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A ro ngo fanela, ri na tshika,",
+        "Khotsi, ri tanzwe-ha kha vhuvhi hothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri rabele khotsi ri a humbela,",
+        "Ri lovhedze nga muya, na lufuno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Muya wau Yesu nga u de ngeno,",
+        "Ri a U humbela, ima tsini-ha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri rabele khotsi ri a humbela,",
+        "Ri lovhedze nga muya, na lufuno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nthetshelese, ngeo tadulu,",
+        "nne ndi a U funa, ndo takala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri rabele khotsi ri a humbela,",
+        "Ri lovhedze nga muya, na lufuno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ri renda khotsi, ri a U renda,",
+        "Ngwana yo thavhiwaho, Amen, Amen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri rabele khotsi ri a humbela,",
+        "Ri lovhedze nga muya, na lufuno."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,56 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Gok'ens' Omonene Nache",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gok'ens' Omonene nache,",
+        "Rotot' Omogambi,",
+        "Ker'oyomo amoganye,",
+        "Ere kagochicha,",
+        "Ere kagochicha,",
+        "Ere, Ere kagochicha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gok'ens' Omonene agambe,",
+        "Banto bamotogie,",
+        "Bonsi na bionsi Motogie,",
+        "Motogie kobua,",
+        "Motogie kobua,",
+        "Moto-motogie kobua."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nagamb' ense as' obuya,",
+        "Bisaku bimanye,",
+        "Obonene bwaye bori,",
+        "Obwanchani bwaye,",
+        "Obwanchani bwaye,",
+        "'Bwanchani 'bwanchani bwaye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Bib' obororo mbikoba,",
+        "gos'amagw'as'ense,",
+        "Naretan' ogosesenia,",
+        "gotub' amab'onsi,",
+        "'Y' okoragereria,",
+        "'y' oko-'y' okoragereria."
+      ]
+    }
+  ],
+  "revision": 2
+}

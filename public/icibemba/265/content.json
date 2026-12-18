@@ -1,0 +1,49 @@
+{
+  "index": "265",
+  "number": 265,
+  "title": "Umutende Usuma",
+  "title_english": "Peace Perfect Peace",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U-mutende mu calo ca bipa?",
+        "Mulo-pa wakwa Yesu mu-tende,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U-mutende mu kumubombela?",
+        "Kuci-te fya Mfumu e bu-tu-sho,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "3 U-mutende naculishe cibi?",
+        "Kuli Ye-su nasango bu-tu-sho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U-mutende ne fibusa kulya,",
+        "Muli Ye-su bonse tule-su-ngwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "U-mutende nangu tatwishiba,",
+        "Twai-shiba Ali pa cipuna."
+      ]
+    }
+  ],
+  "revision": 1
+}

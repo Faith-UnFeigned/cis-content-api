@@ -1,0 +1,76 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Mhlope Ku Neqhwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, ‘Nkosi ngi fisa ukuphelela",
+        "Ngi thanda ukuba u hlale nami",
+        "Xebula wonke amaxhwala ami",
+        "Ngi gezisiswe ngaphezu kweliqhwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku neliqhwa Ye! Ku neliqhwa",
+        "Ngi gezisiswe ngaphezu kweliqhwa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "‘Jesu ngiqaphele u sezulwini",
+        "Ngelekelel’ ukuphum’ ebubini",
+        "Ngi yazinikela ngokuphelele",
+        "Ngi gezisiswe ngaphezu kweliqhwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku neliqhwa Ye! Ku neliqhwa",
+        "Ngi gezisiswe ngaphezu kweliqhwa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "‘Jesu ngi yakunxusa ngokuncenga",
+        "Ngi kulindel’ ezinyaweni zAkho",
+        "Ngi zinikela nako enginako",
+        "Ngi gezisiswe ngaphezu kweliqhwa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku neliqhwa Ye! Ku neliqhwa",
+        "Ngi gezisiswe ngaphezu kweliqhwa!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "’Jesu ngi linda ngokubekezela",
+        "Phenduka inhliziyo iyakhala",
+        "Kulowo, okufunayo kawali",
+        "Ngi gezisiswe ngaphezu kweliqhwa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku neliqhwa Ye! Ku neliqhwa",
+        "Ngi gezisiswe ngaphezu kweliqhwa!"
+      ]
+    }
+  ],
+  "revision": 1
+}

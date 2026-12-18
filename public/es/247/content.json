@@ -1,0 +1,84 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Yo te seguiré",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yo te seguiré, ¡oh Cristo!,",
+        "dondequiera que estés;",
+        "donde tú me guíes, sigo;",
+        "sí, Señor, te seguiré."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yo te seguiré, ¡oh Cristo!",
+        "Tú moriste para mí.",
+        "Aunque todos te negaren,",
+        "yo, Señor, te seguiré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aunque duro el camino,",
+        "sin señales y sin luz,",
+        "seguiré siempre confiado",
+        "en las huellas de Jesús."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yo te seguiré, ¡oh Cristo!",
+        "Tú moriste para mí.",
+        "Aunque todos te negaren,",
+        "yo, Señor, te seguiré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Afligido, agotado,",
+        "débil, lleno de dolor,",
+        "regocíjome, pues ando",
+        "en las huellas del Señor."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yo te seguiré, ¡oh Cristo!",
+        "Tú moriste para mí.",
+        "Aunque todos te negaren,",
+        "yo, Señor, te seguiré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Si me guías al gran río",
+        "del Jordán, no temeré;",
+        "has pasado tú su frío,",
+        "y gozoso seguiré."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yo te seguiré, ¡oh Cristo!",
+        "Tú moriste para mí.",
+        "Aunque todos te negaren,",
+        "yo, Señor, te seguiré."
+      ]
+    }
+  ],
+  "revision": 1
+}

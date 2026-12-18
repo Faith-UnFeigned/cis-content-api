@@ -1,0 +1,44 @@
+{
+  "index": "314",
+  "number": 314,
+  "title": "Pardonne, ô Dieu...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pardonne, ô Dieu, les vains tourments",
+        "De nos cœurs agités.",
+        "Rends-nous plus droits, plus confiants.",
+        "Que par nos cœurs purifiés,",
+        "Tu sois mieux honoré,",
+        "Tu sois mieux honoré."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Comme autrefois, au bord des flots",
+        "Tes premiers serviteurs,",
+        "A ton appel fais qu'aussitôt",
+        "Nous nous levions vaillants de cœur,",
+        "Pour te suivre, ô Seigneur,",
+        "Pour te suivre, ô Seigneur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Repos du lac galiléen",
+        "Et de ses doux sommets,",
+        "Où Jésus, priant pour les siens,",
+        "Rayonnait de l'éclat divin,",
+        "De l'amour, de la paix !",
+        "De l'amour, de la paix !"
+      ]
+    }
+  ],
+  "revision": 1
+}

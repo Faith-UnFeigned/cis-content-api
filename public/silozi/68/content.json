@@ -1,0 +1,68 @@
+{
+  "index": "068",
+  "number": 68,
+  "title": "Jesu Muliululi Waka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu Mupulusi wa ka, U pina ya ka,",
+        "Mupulusi ni mutusi mwa liziezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mupulusi wa ka na ku opela,",
+        "Ha ni na mulikani, ya swana ni Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ki Wena sepo ya ka, lilimo kaufela,",
+        "U nz'o li pina ya ka, mwa hal'a lififi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mupulusi wa ka na ku opela,",
+        "Ha ni na mulikani, ya swana ni Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni sepile ku Wena Mupulusi wa ka,",
+        "U wa butokwa ku fita lika kaufela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mupulusi wa ka na ku opela,",
+        "Ha ni na mulikani, ya swana ni Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ki Wena tabo ya ka mwa lifasi la sibi,",
+        "Ni yo taba ni Wena, ni kwa lihalimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mupulusi wa ka na ku opela,",
+        "Ha ni na mulikani, ya swana ni Wena."
+      ]
+    }
+  ],
+  "revision": 1
+}

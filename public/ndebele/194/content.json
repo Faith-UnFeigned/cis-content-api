@@ -1,0 +1,72 @@
+{
+  "index": "194",
+  "number": 194,
+  "title": "Uthando Ekhaya",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuhl’ endaweni zonke, ngothandw’ ekhaya,",
+        "Kuhle umsindo wonke, ngothandw’ ekhaya,",
+        "Ukuthula nenala, kuchume yonk’ indawo,",
+        "Is’khathi asizwakali, kukuhl’ ekhaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uthando ekhaya, Is’khathi asizwakali, Ngothandw’ ekhaya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku jatshul’ efukwini, ngothandw’ ekhaya,",
+        "Kakukho sicanulo, ngothandw’ ekhaya,",
+        "Indlel’ ihlotshisiwe, yonk’ indawo i yihle,",
+        "Konke ku jabulise, ngothandw’ ekhaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uthando ekhaya, Is’khathi asizwakali, Ngothandw’ ekhaya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Phezulu ku yathatshwa; Ngothandw’ ekhaya;",
+        "Umhlab’ u gcwel’ ubuhle, Ngothandw’ ekhaya.",
+        "Imfundlan’ ihlokoma,Izulu li cwathile.",
+        "iNkos’ i yathokoza, iNkos’ i yathokoza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uthando ekhaya, Is’khathi asizwakali, Ngothandw’ ekhaya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu ng’enze owAkho, ngothandw’ ekhaya",
+        "Ngi zidele njengaWe, ngothandw’ ekhaya",
+        "Ngophepha engozini, Ngi ngakhathazwa bubi",
+        "Ngi busisiwe nguWe, Ngothandw’ ekhaya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uthando ekhaya, Is’khathi asizwakali, Ngothandw’ ekhaya"
+      ]
+    }
+  ],
+  "revision": 1
+}

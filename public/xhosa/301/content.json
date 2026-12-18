@@ -1,0 +1,41 @@
+{
+  "index": "301",
+  "number": 301,
+  "title": "Nkosi Yam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkosi yam, ubundithanda,",
+        "Ekulahlekeni kwam,",
+        "Nkosi yam, waman’ ulanda",
+        "Futhi emkhondweni wam,",
+        "Ndafunyanwa, Nkosi yam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkosi yam, ilizwi laKho",
+        "Lingukhanyiseli wam.",
+        "Nkosi yam, ufefe lwaKho",
+        "Lusisonwabiso sam.",
+        "Ndinovuyo, Nkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkosi yam, u-Moya waKho",
+        "Uyandingcwalisa nam.",
+        "Nkosi yam, izulu laKho",
+        "Lona lilikhaya lam.",
+        "Mandingene, Nkosi yam."
+      ]
+    }
+  ],
+  "revision": 1
+}

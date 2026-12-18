@@ -1,0 +1,85 @@
+{
+  "index": "252",
+  "number": 252,
+  "title": "Tshepa Yena Fela",
+  "title_english": "Only Trust Him",
+  "hymnal_references": "CH 567",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Etlang bohle ba imelwago sebeng",
+        "Morena o na le mogau",
+        "O tlo le fa Khutšo",
+        "Ge le mo tshepile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo tshepeng, mo tshepeng",
+        "Mo tshepeng bjale",
+        "O'a boloka o'a boloka",
+        "o'a boloka bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jeso o tšholotše madi",
+        "Go re nea mašoto",
+        "Ikineleng bjale ka mading",
+        "Ao a hlatswišišago"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo tshepeng, mo tshepeng",
+        "Mo tshepeng bjale",
+        "O'a boloka o'a boloka",
+        "o'a boloka bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E, Jeso ke nnete, tsela",
+        "Yeo e išago khutšong",
+        "Dumelang bjale go Yena",
+        "Le šegofatšwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo tshepeng, mo tshepeng",
+        "Mo tshepeng bjale",
+        "O'a boloka o'a boloka",
+        "o'a boloka bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Etlang bjale tsenang bakgethweng",
+        "Le ye kgalalelong",
+        "Agang faseng la godimo",
+        "Kua lethabong"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mo tshepeng, mo tshepeng",
+        "Mo tshepeng bjale",
+        "O'a boloka o'a boloka",
+        "o'a boloka bjale"
+      ]
+    }
+  ]
+}

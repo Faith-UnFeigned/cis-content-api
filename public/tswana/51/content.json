@@ -1,0 +1,84 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Re Kolobetse",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re Kolobetse O Re Nonotshe,",
+        "Ka lorato, Ao Morena Mmoloki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya Go rapela Morena Jeso,",
+        "Ka ’rato le Moya re kolobetse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re Sa Tshwanela, Re Leswafetse,",
+        "Re tlhapise mo lesweng ja boleo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya Go rapela Morena Jeso,",
+        "Ka ’rato le Moya re kolobetse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moya Wa Legodimo Fologa;",
+        "Re lopa masego A tshegofatso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya Go rapela Morena Jeso,",
+        "Ka ’rato le Moya re kolobetse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Reetsang Lentswe Le Duleng Godimo,",
+        "Ja re: O moratwa, O ya nkgatlhisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya Go rapela Morena Jeso,",
+        "Ka ’rato le Moya re kolobetse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "CHORUS YA BOFELO:",
+        "Re ya Go baka kwana e tlhabilweng,",
+        "Re ya Go tlotla, Amen, amen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re ya Go rapela Morena Jeso,",
+        "Ka ’rato le Moya re kolobetse"
+      ]
+    }
+  ],
+  "revision": 1
+}

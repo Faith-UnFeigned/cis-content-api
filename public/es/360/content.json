@@ -1,0 +1,65 @@
+{
+  "index": "360",
+  "number": 360,
+  "title": "En Jesucristo, mártir de paz",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "En Jesucristo, mártir de paz,",
+        "en horas negras y de tempestad,",
+        "hallan las almas dulce solaz,",
+        "grato consuelo, felicidad."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloria cantemos al Redentor,",
+        "que por nosotros quiso morir;",
+        "y que la gracia del Salvador",
+        "siempre dirija nuestro vivir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En nuestras luchas, en el dolor,",
+        "en tristes horas de gran tentación,",
+        "calma le infunde, santo vigor,",
+        "nuevos alientos al corazón."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloria cantemos al Redentor,",
+        "que por nosotros quiso morir;",
+        "y que la gracia del Salvador",
+        "siempre dirija nuestro vivir."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cuando en la lucha falte la fe",
+        "y esté el alma por desfallecer,",
+        "Cristo nos dice: \"Siempre os daré",
+        "gracia divina, santo poder\"."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gloria cantemos al Redentor,",
+        "que por nosotros quiso morir;",
+        "y que la gracia del Salvador",
+        "siempre dirija nuestro vivir."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,76 @@
+{
+  "index": "013",
+  "number": 13,
+  "title": "Kuchena Kwazvo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O Jesu ndinoda kurapwa kwazvo",
+        "Ndinoda imwi mugare mumoyo",
+        "Bvisa zvakaipa, dzinga mhandu’yo",
+        "Mundisambe ndichachena kwazvo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndichachena, ndichene kwazvo",
+        "Mundisambidze, ndichachena kwazvo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Jesu, kudenga nangisa pasi",
+        "Mundibatsire ndinopira zvese",
+        "Ndinozvipa ini zvese ndinazvo",
+        "Mundisambidze, ndichachena kwazvo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndichachena, ndichene kwazvo",
+        "Mundisambidze, ndichachena kwazvo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu, ndikukumbire nekupfawa",
+        "Pamakumbo ako, Tenzi ndamira",
+        "Ndachena ngeropa ngekudawira",
+        "Mundisambidze ndichachena kwazvo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndichachena, ndichene kwazvo",
+        "Mundisambidze, ndichachena kwazvo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu, ndarindira nekutiwira",
+        "Uya mundipinze nemoyo mutsva",
+        "Haurambe vese vakutsvaka’vo",
+        "Mundisambidze, ndichachena kwazvo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndichachena, ndichene kwazvo",
+        "Mundisambidze, ndichachena kwazvo"
+      ]
+    }
+  ],
+  "revision": 1
+}

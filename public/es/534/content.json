@@ -1,0 +1,65 @@
+{
+  "index": "534",
+  "number": 534,
+  "title": "En tu nombre comenzamos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "En Tu nombre comenzamos",
+        "esta escuela, ¡oh Señor!",
+        "Con fervor te suplicamos",
+        "seas nuestro Director."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cada sábado venimos",
+        "a tu escuela, ¡oh Jesús!",
+        "Ven, Señor, a instruirnos",
+        "en la ciencia de la cruz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Esta escuela nos enseña",
+        "tu Palabra a obedecer,",
+        "y tu Ley en nuestra vida",
+        "ante el mundo a enaltecer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cada sábado venimos",
+        "a tu escuela, ¡oh Jesús!",
+        "Ven, Señor, a instruirnos",
+        "en la ciencia de la cruz."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ven, Señor, a enseñarnos",
+        "tus preceptos a cumplir.",
+        "Ya reunidos, esperamos",
+        "tu presencia aquí sentir."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cada sábado venimos",
+        "a tu escuela, ¡oh Jesús!",
+        "Ven, Señor, a instruirnos",
+        "en la ciencia de la cruz."
+      ]
+    }
+  ],
+  "revision": 1
+}

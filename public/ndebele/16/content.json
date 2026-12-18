@@ -1,0 +1,53 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Zinyawana Qaphelani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi gezil’ izandla, Ngazenza zabamhlope",
+        "uJesu ngamnika, Zi msebenzele kuhlwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nina, ‘zinyawana, Qaphelani bo!",
+        "Lapho ning’sa khona, Kube kuJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi tshel’ izindlebe,  Zizwe-ke, yonk’ imihla",
+        "Umsebenzi wonke, Ongenziwa yizandhla"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nina, ‘zinyawana, Qaphelani bo!",
+        "Lapho ning’sa khona, Kube kuJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Amehl’ alindile, Lapho zi qonde khona",
+        "Ngi ngaze ngi gange, Bes’ uJesu ngi mona"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nina, ‘zinyawana, Qaphelani bo!",
+        "Lapho ning’sa khona, Kube kuJesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

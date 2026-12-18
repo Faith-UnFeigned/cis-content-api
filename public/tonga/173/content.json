@@ -1,0 +1,54 @@
+{
+  "index": "173",
+  "number": 173,
+  "title": "O Lusyomo",
+  "title_english": "O For A Faith",
+  "hymnal_references": "CS 723 AH 203 CH 245 SDAH 533",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O lusyomo lutasimpi nakuba masunko;",
+        "O lutatyompwi nakuba mu bucete,",
+        "Nakuba mu nkondo, Nakuba mu bucete."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Olu luta tongauki nakuba mapenzi;",
+        "Pele muku ciswa konse luya kujata;",
+        "Ku Mwami Leza lula jata, kuli Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lusyomo lumweka konse, Maiwe na uma;",
+        "Mumasunko talu yoowi, Taku ku yoowa;",
+        "Musinze onse, taaku ku yoowa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lukoma masunko onse A Ku inda zyonse;",
+        "Nakuba lwizi lwa zibi, Talu kakomi;",
+        "Lusyomo lwini talu komwi lusyomo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mwami ndipe lusyomo lwakuti ndikazunde",
+        "Ndila kumvwa zileleko zya ku munzi utamani;",
+        "Eezyo zya mu munzi utamani."
+      ]
+    }
+  ]
+}

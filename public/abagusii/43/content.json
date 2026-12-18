@@ -1,0 +1,77 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Ntebi' Amang'ana A Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ntebi' amangana a Yeso,",
+        "Mbeke onsi omoyo",
+        "Nyorokereria boronge,",
+        "Maya abuete onsi",
+        "Ntebie bun' Amalaika,",
+        "Baterete kaiborwa",
+        "\"Obonen' ase Nyasae,",
+        "'Moremb' obuy'as'ense\"."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntebi' emeremo ya Yeso,",
+        "Mbeke onsi enkoro",
+        "Nyorokereria boronge,",
+        "Maya abuete onsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Keng'ata bweka eroro,",
+        "Ntebi'engak' akorete",
+        "'S'ebibe biait' agatemwa,",
+        "Omoeri'akabua",
+        "Ntebi' engaki y'emeremo,",
+        "N'oboror'anyorete",
+        "Achayetwe nagochandwa,",
+        "'Motak' otari n'enka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntebi' emeremo ya Yeso,",
+        "Mbeke onsi enkoro",
+        "Nyorokereria boronge,",
+        "Maya abuete onsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntebie ase abambetwe,",
+        "Akaba n'obororo",
+        "Ntebi' ember' atindegetwe,",
+        "Ntebie bun'are moyo",
+        "'Bwanchani 'S'mang'an' ayio,",
+        "Bore maiso marore",
+        "Karakira ndararera,",
+        "'Bwanchani bwamboririe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntebi' emeremo ya Yeso,",
+        "Mbeke onsi enkoro",
+        "Nyorokereria boronge,",
+        "Maya abuete onsi."
+      ]
+    }
+  ],
+  "revision": 2
+}

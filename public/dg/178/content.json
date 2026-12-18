@@ -1,0 +1,44 @@
+{
+  "index": "178",
+  "number": 178,
+  "title": "Ô mon âme, magnifie le Seigneur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ô mon âme, magnifie",
+        "Le Seigneur, le roi des cieux !",
+        "Il t’a sauvée, affranchie",
+        "Par son pardon généreux.",
+        "Alléluia ! Alléluia !",
+        "Chante son nom glorieux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bénis sa main favorable,",
+        "Prévenante en ses bontés,",
+        "Et la grâce incomparable",
+        "De ce Dieu de charité.",
+        "Alléluia ! Alléluia !",
+        "Chante sa fidélité."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Près des anges qui l’adorent",
+        "Dans l’éclat de sa splendeur,",
+        "Les saints prosternés l’honorent",
+        "Et contemplent sa grandeur.",
+        "Alléluia ! Alléluia !",
+        "Tous, adorons le Seigneur."
+      ]
+    }
+  ],
+  "revision": 1
+}

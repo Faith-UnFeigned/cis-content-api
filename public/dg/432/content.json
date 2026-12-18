@@ -1,0 +1,59 @@
+{
+  "index": "432",
+  "number": 432,
+  "title": "Pour la terre...",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pour la terre et sa beauté,",
+        "Pour la majesté des cieux,",
+        "Pour l'amour illimité",
+        "Que tu répands en tous lieux,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Père, nous t'offrons ce chant",
+        "D'un accent reconnaissant."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pour l'amour des bien-aimés,",
+        "Les amis chers à nos cœurs,",
+        "Le partage et la bonté,",
+        "Avant-goût du vrai bonheur,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Père, nous t'offrons ce chant",
+        "D'un accent reconnaissant."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pour l'espoir, en Jésus-Christ,",
+        "D'une éternité sans pleurs,",
+        "Pour le fruit du Saint-Esprit",
+        "Par qui nous serons vainqueurs."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Père, nous t'offrons ce chant",
+        "D'un accent reconnaissant."
+      ]
+    }
+  ],
+  "revision": 1
+}

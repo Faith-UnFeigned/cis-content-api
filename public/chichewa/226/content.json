@@ -1,0 +1,39 @@
+{
+  "index": "226",
+  "number": 226,
+  "title": "Pafupi Kukopeka",
+  "title_english": "Almost Persuaded",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pang’onong’ono kukopedwa;",
+        "Pang’onong’ono kumlandira,",
+        "Wina akutero, \"Pita, Mzimu, pita,",
+        "Ndikaona nthawi n’kuitana.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pang’onong’ono, lero idza;",
+        "Pang’onong’ono usalubze,",
+        "Yesu akwitana, angelo mpafupi,",
+        "Anthu akupempha, Bweranitu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Pangonong’ono mwayi wathaa;",
+        "Pang’onong’ono tsoka ladza!",
+        "Kucedwa simwayi, ndi tsoka loopsa.",
+        "Ha, adaliradi, \"Ndacedwatu!\""
+      ]
+    }
+  ],
+  "revision": 1
+}

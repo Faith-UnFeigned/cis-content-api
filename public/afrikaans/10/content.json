@@ -1,0 +1,52 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Met Eerbied Moet Die Heil'ges Wag",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Met eerbied moet die heil'ges wag",
+        "En need'rig kniel voor God;",
+        "Beef voor Sy woord met diep ontsag,",
+        "Getrou aan Sy gebod,",
+        "Getrou aan Sy gebod."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hoe vreeslik is U majesteit!",
+        "Hoe groot U leërskaar!",
+        "Wie kan U teenstaan in die stryd,",
+        "Of waarheid spreek so klaar,",
+        "Of waarheid spreek so klaar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sing, vrygekooptes van die Heer,",
+        "Van U verlosser, sing!",
+        "Pelgrims op weg na sion, leer",
+        "U koning hulde bring,",
+        "U koning hulde bring."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O Jesus, onse hemelheer,",
+        "Wat steeds U volk vertroos,",
+        "U kom toe al die dank en eer",
+        "Vir ewig en altoos,",
+        "Vir ewig an altoos."
+      ]
+    }
+  ],
+  "revision": 1
+}

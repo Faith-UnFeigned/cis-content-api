@@ -1,0 +1,51 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "E Tla Sediba Sa Mahlatse",
+  "title_english": "Come Fountain Of Joy",
+  "hymnal_references": "AH 197 CH 291",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tla sediba sa mahlatse",
+        "O nthute go opela",
+        "Melatšwana ya mogau",
+        "e lokela tumišo",
+        "Onthute go go kgabiša",
+        "Ke bontšhe toko ya go",
+        "Ge tshepo ya kgaugelo",
+        "yona o mpha fela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke bea kgopolo yaka",
+        "Ka thušo ya 'Go ke mo",
+        "Ke na le tshepo go",
+        "fila gae ka lethabo",
+        "Jes 'o nyakile timelong",
+        "Ke tšwile ka lešakeng:",
+        "Go mpoloka le dikotsing",
+        "A tšolla madi a 'Gwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka mogau ke wa molato",
+        "ka mehla yohle",
+        "Mme o ntleme ka dithapo",
+        "Ke be kgauswi le wena",
+        "Morena ge ke timela",
+        "Ke tloga go Modimo",
+        "Tšea pelo yekhwi ya ka",
+        "O e tliše go wena"
+      ]
+    }
+  ]
+}

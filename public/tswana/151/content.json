@@ -1,0 +1,65 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Ke Gopola Ka Fatshe Jele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Gopola Ka Fatshe Jele Je Lentle,",
+        "Ke tla fitlha maitsiboya",
+        "Fa ka tshwaro ya Mmoloki ke tla ema,",
+        "A ke tla rwala dinaledi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A go tla nna dinaledi ’rwalong sa me,",
+        "Fa letsatsi le tla phirima?",
+        "Fa ke tsogela dikagong tsa boikhutso,",
+        "A ke tla rwala dinaledi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mo Nonofong Ya Morena Ke Tla Dira;",
+        "Go gapela Morena mewa;",
+        "Ke tle ke nne le naledi tse phatsimang,",
+        "Letsatsing ja pako ya Gagwe"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A go tla nna dinaledi ’rwalong sa me,",
+        "Fa letsatsi le tla phirima?",
+        "Fa ke tsogela dikagong tsa boikhutso,",
+        "A ke tla rwala dinaledi?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Go Tla Nna Boitumelo Fa Ke Mmona,",
+        "Go ba’a magwekana naong sa ’Gwe",
+        "Go ka itumedisa motseng wa gouda,",
+        "Fa ke ka rwala dinaledi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A go tla nna dinaledi ’rwalong sa me,",
+        "Fa letsatsi le tla phirima?",
+        "Fa ke tsogela dikagong tsa boikhutso,",
+        "A ke tla rwala dinaledi?"
+      ]
+    }
+  ],
+  "revision": 1
+}

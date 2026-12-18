@@ -1,0 +1,69 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "U La Ku Boola",
+  "title_english": "He's Coming",
+  "hymnal_references": "CS 914 AH 407 CH 669",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kambo ka telelwa mwenzu nka botu, Nali kule kule a munzi!",
+        "Ndiilyona Jesu u la kuliboonya, Bulelo bu la boola."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U la ku bola a lino, ndi li zyi, Kunyika eyi alimwi;",
+        "Benzu ba katede ba la ku unka, A zyokeela ku tu lela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zyumbwe zya kaindi, nkoba ona benzu, Zi la kuja lulwa alimwi;",
+        "Zyuulu zyuulu zila ona mu lwizi, Zi la ku ba munyika"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U la ku bola a lino, ndi li zyi, Kunyika eyi alimwi;",
+        "Benzu ba katede ba la ku unka, A zyokeela ku tu lela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tu la ku swangana, tatu kandani, Tu la kwimba kunununwa;",
+        "Bala ku zwa konse konse bantu, ku lumbaizya Mwami"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U la ku bola a lino, ndi li zyi, Kunyika eyi alimwi;",
+        "Benzu ba katede ba la ku unka, A zyokeela ku tu lela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Colwe, colwe, akube colwe alimwi, Twa syomeka tuya kubako;",
+        "A mu syome mu, linde a ka sike, Tu ka same misyini"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U la ku bola a lino, ndi li zyi, Kunyika eyi alimwi;",
+        "Benzu ba katede ba la ku unka, A zyokeela ku tu lela."
+      ]
+    }
+  ]
+}

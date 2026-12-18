@@ -1,0 +1,65 @@
+{
+  "index": "193",
+  "number": 193,
+  "title": "Igwa Amang'ana A Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Igwa amang'ana a Yeso,",
+        "'Mang'an' obogima bori",
+        "Otari gosaba, igwa inyora,",
+        "Basesenigw' abagokora."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ababwatete amachik' Aye,",
+        "Mbare negesio negesio",
+        "Ababwetete amachik' Aye,",
+        "Mbuya, mbuya, mbuya bare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koigwa bosa nkori kende,",
+        "chiira nachibe bosa",
+        "Kobigwa, kwoboa, mbigototoria,",
+        "Basesenigw' abagokora."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ababwatete amachik' Aye,",
+        "Mbare negesio negesio",
+        "Ababwetete amachik' Aye,",
+        "Mbuya, mbuya, mbuya bare."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Baso' omochie n'omogoko,",
+        "Abachenu abasera",
+        "Basibekire bare n'obonene,",
+        "Barie Omote bw'obogima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ababwatete amachik' Aye,",
+        "Mbare negesio negesio",
+        "Ababwetete amachik' Aye,",
+        "Mbuya, mbuya, mbuya bare."
+      ]
+    }
+  ],
+  "revision": 2
+}

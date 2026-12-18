@@ -1,0 +1,54 @@
+{
+  "index": "221",
+  "number": 221,
+  "title": "Ndapulika Nkhunda",
+  "title_english": "Memories Of Galilee",
+  "hymnal_references": "CS 247",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndapulika nkhunda k'lira na minthavi ya makuni",
+        "Vikuphala uChiuta kukumbuska Galileya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "GaLiLeya wakutowa, Uko Yesu waka wiako,",
+        "GaLiLeya wakuzirwa, Iza uzakandimbire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mumadamb muli ndere na tuyuni tukwimbira",
+        "Na mulenji kutamika mwakufwasa m'Galileya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "GaLiLeya wakutowa, Uko Yesu waka wiako,",
+        "GaLiLeya wakuzirwa, Iza uzakandimbire."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhawazgamo mimazgu ghinu vya wakwenda mwe panyanja.",
+        "Nkhukhumba 'mwe kwakuruska kumondezga m Galeya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "GaLiLeya wakutowa, Uko Yesu waka wiako,",
+        "GaLiLeya wakuzirwa, Iza uzakandimbire."
+      ]
+    }
+  ]
+}

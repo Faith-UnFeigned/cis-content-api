@@ -1,0 +1,60 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "O Nader Die Heer",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "o Nader die Heer",
+        "In die sieraad van heiligheid;",
+        "Buig en aanbid Hom,",
+        "Verkondig Sy eer,",
+        "Met goud van gehoorsaamheid",
+        "En wierook van need'righeid;",
+        "Bring Hom die hulde",
+        "As Koning en Heer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lê aan Sy voete",
+        "U las van beslommernis -",
+        "Hy het belowe om alles te dra -",
+        "Werp op die Heer",
+        "U verdriet en bekommernis,",
+        "Want Hy vertroos u",
+        "En skenk wat u vra."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vrees nie, al voel u gebrek en",
+        "Armoedigheid,",
+        "Tree tot Sy heiligdom",
+        "Toe met gesang;",
+        "Waarheid en liefde",
+        "En tere sagmoedigheid -",
+        "Dit is die offers wat Jesus verlang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ja, al u onrus en bange vertwyfeling",
+        "Sal in Sy liefde soos newels verdwyn;",
+        "Jesus genees al ons dwaasheid",
+        "En weifeling,",
+        "En skenk weer vreugde na",
+        "Droefheid en pyn."
+      ]
+    }
+  ],
+  "revision": 1
+}

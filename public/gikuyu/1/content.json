@@ -1,0 +1,38 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "No Wee Wi Mutheru",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "No Wee wĩ Mũtheru! Ngai Mũrungu!",
+        "Rũciinĩ tene nĩtũgũkũinĩra;",
+        "No wee wĩ Mũtheru, Mwathani mũigua tha,",
+        "Wĩ Ngai Mũũmbi tene na tene"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "No Wee wĩ Mũtheru! Na araika,",
+        "Aingĩ mũno nĩmakũhooyaga othe;",
+        "Nĩ ngiri na ngiri cinamagĩrĩra,",
+        "Ngai wa tene na hingo ciothe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "No Wee wĩ Mũtheru! ũrĩ hitho-inĩ,",
+        "Maitho maitũ matingĩhota gũkuona,",
+        "No Wee wĩ Mũtheru! O Wee wiki no We,",
+        "Wĩ na ũhoti na wendo wa ma."
+      ]
+    }
+  ],
+  "revision": 1
+}

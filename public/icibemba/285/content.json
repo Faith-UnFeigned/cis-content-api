@@ -1,0 +1,54 @@
+{
+  "index": "285",
+  "number": 285,
+  "title": "Ku Cifulo Catalala",
+  "title_english": "There Is A Place Of Quiet Rest",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku cifulo catalala, Mupepi na Lesa,",
+        "Ububi tabukowesha, Mupepi na Lesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Yesu Mupusushi, Atumwa na Lesa;",
+        "Twikate fwe balinda, Mupepi na Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku cifulo icansansa, Mupepi na Lesa,",
+        "Eko tukumanye Mfumu, Mupepi na Lesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Yesu Mupusushi, Atumwa na Lesa;",
+        "Twikate fwe balinda, Mupepi na Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku cifulo ca kutusha, Mupepi na Lesa,",
+        "Kwabe nsansa no mutende, Mupepi na Lesa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O Yesu Mupusushi, Atumwa na Lesa;",
+        "Twikate fwe balinda, Mupepi na Lesa."
+      ]
+    }
+  ],
+  "revision": 1
+}

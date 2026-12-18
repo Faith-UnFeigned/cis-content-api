@@ -1,0 +1,56 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Qui dit au soleil",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Qui dit au soleil sur la terre",
+        "D'éclairer tout homme en tout lieu,",
+        "Et qui donne aux nuits leur mystère?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "C'est l'Éternel, c'est notre Dieu.",
+        "C'est l'Éternel, c'est notre Dieu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le bleuet et le ciel superbe,",
+        "Qui les a teints d'un si beau bleu?",
+        "Qui verdit l'émeraude et l'herbe?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "C'est l'Éternel, c'est notre Dieu.",
+        "C'est l'Éternel, c'est notre Dieu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Quand nous pleurons, qui nous console?",
+        "Qui veille sur nous en tout lieu?",
+        "Qui nous soutient par sa parole?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "C'est l'Éternel, c'est notre Dieu.",
+        "C'est l'Éternel, c'est notre Dieu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,85 @@
+{
+  "index": "023",
+  "number": 23,
+  "title": "Ntlatše Gona Bjale.",
+  "title_english": "Hover O'er Me, Holy Spirit",
+  "hymnal_references": "AH 152 CH 212",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moya o mokgethwa",
+        "Hlatšwa pelo e tshogilego",
+        "Ntlatše ka bogona bja Gago",
+        "Etla o ntlatše gona bjale"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntlatše bjale hle",
+        "Jeso tla o ntlatše bjale",
+        "Ntlatše ka bogona bja Gago",
+        "Etla o ntlatše gona bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moya o bonolo o ka ntlata",
+        "Ga ke tsebe bjang",
+        "Gomme ke hloka wena ka kudu",
+        "Tla o ntlatše bjale"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntlatše bjale hle",
+        "Jeso tla o ntlatše bjale",
+        "Ntlatše ka bogona bja Gago",
+        "Etla o ntlatše gona bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tletše bofokodi",
+        "Maotong a makgethwa",
+        "Moya o Segofaditšwe",
+        "Ntlatše lerato gona bjale"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntlatše bjale hle",
+        "Jeso tla o ntlatše bjale",
+        "Ntlatše ka bogona bja Gago",
+        "Etla o ntlatše gona bjale"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nhlatšwe, nkhomotše",
+        "mphološe, O hlatšwe pelo ya ka",
+        "O a homotša, O a phološa",
+        "O a ntlatša le bjale"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O ntlatše bjale hle",
+        "Jeso tla o ntlatše bjale",
+        "Ntlatše ka bogona bja Gago",
+        "Etla o ntlatše gona bjale"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "index": "030",
+  "number": 30,
+  "title": "Tsatsi Le Ya Phirima",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsatsi Le Ya Phirima; Boikhutso Jwa Godimo:",
+        "Obamang fa bosigo Bo bonesa dipone Legodimong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O boitshepo More-na Modimo!",
+        "Legodimo lefatshe di baka Wena Mogodimo-dimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena Oa Botshelo, Tlase Ga Gae Ja Gago,",
+        "Rona ba re Go batlang, Re phuthele sakeng,",
+        "Gonne O gaufi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O boitshepo More-na Modimo!",
+        "Legodimo lefatshe di baka Wena Mogodimo-dimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Fa Lefifi Le Tsena, Re Tsee Ratong Lwa Gago,",
+        "Kgalalelong le tshwarong Ya losire lwa Gago r’a tlhatloga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O boitshepo More-na Modimo!",
+        "Legodimo lefatshe di baka Wena Mogodimo-dimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Fa Dinaledi, ’Tsatsi, Bosigo, Di Nyelela,",
+        "Moren’a ba’ngele re Senolele moso wa bosakhutleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O boitshepo More-na Modimo!",
+        "Legodimo lefatshe di baka Wena Mogodimo-dimo."
+      ]
+    }
+  ],
+  "revision": 1
+}

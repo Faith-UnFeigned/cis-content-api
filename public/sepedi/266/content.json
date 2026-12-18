@@ -1,0 +1,66 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Jeso Ke Tlo Go Latela",
+  "title_english": "Jesus, I Will Follow Thee",
+  "hymnal_references": "CH 429 AH 444",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso ke tlo go latela",
+        "Gobane ke ekwa o mpitša",
+        "Ratong tumišong ke etla",
+        "Gore o nkiše gae"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tlo latela",
+        "Ke tlo latela",
+        "Ke tlo latela",
+        "Kae le kae moo o nkišago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Maahlo a ka tšwa tseleng",
+        "Dinao tša fapoga",
+        "Le ge ke fokola",
+        "Ke wena maatla a ka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tlo latela",
+        "Ke tlo latela",
+        "Ke tlo latela",
+        "Kae le kae moo o nkišago"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge ke le mahlokong",
+        "Dibe di le tseleng",
+        "Ke tho ba le Khutšo",
+        "Ge ke go latela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tlo latela",
+        "Ke tlo latela",
+        "Ke tlo latela",
+        "Kae le kae moo o nkišago"
+      ]
+    }
+  ]
+}

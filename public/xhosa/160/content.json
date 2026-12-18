@@ -1,0 +1,68 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Ndigcinelwe u-Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "\"Ndigcinelwe u-Yesu!\" Ngamandla ka-Thixo;",
+        "Kungabikho bala kum, Ndilandel’ u-Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Ndigcinelwe u-Yesu!\" Nkosi ndingowaKho;",
+        "Mandingabi nto, konke, konke; Wena unto zonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "\"Ndigcinelwe u-Yesu!\" Ndimkhonza ngovuyo;",
+        "Ndisenz’ intando yakhe, Ngamaxesha onke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Ndigcinelwe u-Yesu!\" Nkosi ndingowaKho;",
+        "Mandingabi nto, konke, konke; Wena unto zonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "\"Ndigcinelwe u-Yesu!\" Kude nehlabathi;",
+        "Ndingothobekileyo, Ontliziyo intle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Ndigcinelwe u-Yesu!\" Nkosi ndingowaKho;",
+        "Mandingabi nto, konke, konke; Wena unto zonke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "\"Ndigcinelwe u-Yesu!\" Ndinguye owakhe!",
+        "Kuse ephakadeni, NdingowaKhe yedwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Ndigcinelwe u-Yesu!\" Nkosi ndingowaKho;",
+        "Mandingabi nto, konke, konke; Wena unto zonke."
+      ]
+    }
+  ],
+  "revision": 1
+}

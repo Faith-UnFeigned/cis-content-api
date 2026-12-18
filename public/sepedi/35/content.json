@@ -1,0 +1,67 @@
+{
+  "index": "035",
+  "number": 35,
+  "title": "A Kwano",
+  "title_english": "What A Fellowship",
+  "hymnal_references": "AH 261 CH 611",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A kwano 'e kgolo e tletšeng thabo",
+        "Mo a tleng tša bosafeleng",
+        "A tšhegofatšo le go ba khutšong",
+        "Mo atleng tša Bosafeleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ithekge, ithekge",
+        "o bolokege go tšohle",
+        "Ithekge, Ithekge",
+        "mo atleng tša bosafeleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A monate go sepela tsela",
+        "Mo atleng tša bosafeleng",
+        "Go sedi tseleng matšatši ole",
+        "Mo atleng tša bosafeleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ithekge, ithekge",
+        "o bolokege go tšohle",
+        "Ithekge, Ithekge",
+        "mo atleng tša bosafeleng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tlo tšhošwa keng",
+        "Ke tlo tšhaba eng",
+        "Mo atleng tša bosafeleng",
+        "Ke na le khutšo le Moren 'a ka",
+        "Mo atleng tša bosafeleng"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ithekge, ithekge",
+        "o bolokege go tšohle",
+        "Ithekge, Ithekge",
+        "mo atleng tša bosafeleng"
+      ]
+    }
+  ]
+}

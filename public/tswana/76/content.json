@@ -1,0 +1,76 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Bolokang Ba Ba Swang",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bolokang Ba Ba Swang, Ba Babaleleng,",
+        "Ba phamoleng sebeng le bobipong;",
+        "Lelelang batlodi, Tsosang ba’ oleng,",
+        "Ba boleleleng Jeso Mmoloki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bolokang ba ba swang, Ba babaleleng,",
+        "Jeso O tshwaro O tla boloka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lefa Ba Mo Nyatsa, O Ba Letile,",
+        "O letile ba ba sokologang.",
+        "Ba lekeng ka thata, Le ka bonolo;",
+        "O tla itshwarela ba ba dumelang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bolokang ba ba swang, Ba babaleleng,",
+        "Jeso O tshwaro O tla boloka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mo Pelong Ya Motho Yo O Raelwang,",
+        "Go fitlhilwe se se ka bolokwang;",
+        "B’ angwa ka lorato, Le pelonomi,",
+        "Ba tla boela ba tsoga gape."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bolokang ba ba swang, Ba babaleleng,",
+        "Jeso O tshwaro O tla boloka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Bolokang Ba Ba Swang, Go Lo Tshwanetse,",
+        "Morena O tla lo na’a nonofo",
+        "Tseleng e tshesane Ka boitshoko;",
+        "Ba reeng lo re Mmoloki O sule."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bolokang ba ba swang, Ba babaleleng,",
+        "Jeso O tshwaro O tla boloka."
+      ]
+    }
+  ],
+  "revision": 1
+}

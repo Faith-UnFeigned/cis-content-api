@@ -1,0 +1,34 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Warora Mutharaba Wa Jesu (NZK 125)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Warora mũtharaba wa Jesũ, nĩũkuona muoyo ti itherũ",
+        "Riiri wa thĩ o na ũtonga, Ndiracona thengia mũtharaba.",
+        "Warora, mũtharaba nĩũkwĩgĩĩra na muoyo",
+        "Mũtĩ-inĩ wa Kalwarĩ, Na ndũkũrĩhio kĩndũ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndacũũthĩrĩria ngona Jesũ ho, Ngũigua ta ngwenda gũkena,",
+        "Kĩbii kĩa magerio gĩoka ndĩonaga hinya mũtharaba-inĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndĩroraga mũtharaba wake ndĩhokee Ngai wakwa,",
+        "Ndangĩreka ngwe nĩ magerio Tondũ nĩndĩrĩmwathĩkagĩra."
+      ]
+    }
+  ],
+  "revision": 1
+}

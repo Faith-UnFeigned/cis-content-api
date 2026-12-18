@@ -1,0 +1,65 @@
+{
+  "index": "543",
+  "number": 543,
+  "title": "Na Balança do Senhor",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ao pesar nossos motivos",
+        "O Juiz, em retidão,",
+        "Nos terá por ouro puro,",
+        "Ou refugo mau e vão?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sim, na balança do Senhor",
+        "Foste pesado?",
+        "Pela palavra do Senhor,",
+        "Foste aprovado?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O Senhor irá dizer-nos:",
+        "\"Bem está, servo fiel\"?",
+        "Ou a nós dará a sentença:",
+        "\"Servo mau e infiel\"?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sim, na balança do Senhor",
+        "Foste pesado?",
+        "Pela palavra do Senhor,",
+        "Foste aprovado?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hoje a voz de Deus ouçamos",
+        "A falar ao coração,",
+        "Antes que, passando a graça,",
+        "Fique além a salvação."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Sim, na balança do Senhor",
+        "Foste pesado?",
+        "Pela palavra do Senhor,",
+        "Foste aprovado?"
+      ]
+    }
+  ],
+  "revision": 1
+}

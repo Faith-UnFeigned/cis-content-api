@@ -1,0 +1,50 @@
+{
+  "index": "164",
+  "number": 164,
+  "title": "Je chanterai, Seigneur",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Je chanterai, Seigneur,",
+        "Tes œuvres magnifiques,",
+        "Ton pouvoir infini,",
+        "Ta suprême grandeur ;",
+        "Aux concerts de tes saints",
+        "J’unirai les cantiques",
+        "Que pour toi me dicte mon cœur,",
+        "Que pour toi me dicte mon cœur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Oh ! Que de l’Eternel",
+        "La parole est féconde !",
+        "L’univers fut jadis",
+        "L’ouvrage de sa voix ;",
+        "Il dit…les éléments,",
+        "Le ciel, la terre et l’onde",
+        "Du néant sortent à la fois,",
+        "Du néant sortent à la fois."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le monde passera :",
+        "Ce superbe édifice",
+        "Un jour s’ébranlera",
+        "Jusqu’en ses fondements.",
+        "Ta sagesse, grand Dieu !",
+        "Ta bonté, ta justice",
+        "Subsisteront dans tous les temps,",
+        "Subsisteront dans tous les temps."
+      ]
+    }
+  ],
+  "revision": 1
+}

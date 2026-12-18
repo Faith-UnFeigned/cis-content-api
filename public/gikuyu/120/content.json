@@ -1,0 +1,32 @@
+{
+  "index": "120",
+  "number": 120,
+  "title": "Thabatu Niyakinya (NZK 86)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thabatũ nĩyakinya, mũthenya wa gĩkeno,",
+        "Ngoro yakwa kenera, ũtheri wa matu-inĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngoro nĩĩhoreragio, kĩhuurũko-inĩ gĩĩkĩ,",
+        "Tũninagĩrũo thĩĩna, nginya tũkinye mũciĩ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tũkumagia Mwathani, hamwe na kũmũhooya,",
+        "Kwamũkĩra, irathimo, mũthenya ũyũ mũtheru."
+      ]
+    }
+  ],
+  "revision": 1
+}

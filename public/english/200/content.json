@@ -1,0 +1,38 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "Holy, Holy, Holy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Holy, holy, holy! Lord God Almighty!",
+        "Early in the morning our song shall rise to Thee;",
+        "Holy, holy, holy! Merciful and mighty!",
+        "God over all who rules eternity."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Holy, holy, holy! Angels adore Thee,",
+        "Casting down their bright crowns around the glassy sea;",
+        "Thousands and ten thousands worship low before Thee,",
+        "Which wert and art and evermore shalt be"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Holy, holy, holy! Though darkness hide Thee,",
+        "Though the eye of man Thy great glory may not see",
+        "Only Thou art holy; there is none beside Thee,",
+        "Perfect in power, in love and purity."
+      ]
+    }
+  ],
+  "revision": 1
+}

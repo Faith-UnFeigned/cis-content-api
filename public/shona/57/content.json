@@ -1,0 +1,65 @@
+{
+  "index": "057",
+  "number": 57,
+  "title": "Uyo unoda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vese’wo vanonzwa, tauranyi",
+        "Soko rakanaka murese pasi",
+        "Kuti vanhu vese ngaarinzwe’ri",
+        "Uyo unoda, uya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyo unoda, uyo unoda",
+        "Tuma soko pagomo nemikana",
+        "Baba wodikanwa akudaidza",
+        "Uyo unoda, Uya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uyo unouya, nhasi uya",
+        "Pinda pamusiwo wazarurirwa",
+        "Jesu ndiyenzira yeidi ega",
+        "Uyo unoda, Uya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyo unoda, uyo unoda",
+        "Tuma soko pagomo nemikana",
+        "Baba wodikanwa akudaidza",
+        "Uyo unoda, Uya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Uyo unoda, dawira idi",
+        "Uyo unoda tiwira ngeizwi",
+        "Uyo unoda, upenyu narini",
+        "Uyo unoda, Uya"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Uyo unoda, uyo unoda",
+        "Tuma soko pagomo nemikana",
+        "Baba wodikanwa akudaidza",
+        "Uyo unoda, Uya"
+      ]
+    }
+  ],
+  "revision": 1
+}

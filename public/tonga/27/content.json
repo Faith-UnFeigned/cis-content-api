@@ -1,0 +1,69 @@
+{
+  "index": "027",
+  "number": 27,
+  "title": "Twa Ku Lumba Leza",
+  "title_english": "We Praise Thee O God",
+  "hymnal_references": "CS 396 AH 157",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twa lumba Leza kambo ka mwanakwe,",
+        "A Jesu wa ka fwa Wa ya kujulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya a ku lumbwe Aleluya Amen,",
+        "Aleluya! A ku lumbwe Tu buzye Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Twa lumba Leza Wa ka tuma muya,",
+        "O wa ka tu tondezya Mufutuli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya a ku lumbwe Aleluya Amen,",
+        "Aleluya! A ku lumbwe Tu buzye Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A lumbwe Mwana Ambelele Jesu,",
+        "O wa ka tu gusya mu Kubi konse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya a ku lumbwe Aleluya Amen,",
+        "Aleluya! A ku lumbwe Tu buzye Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A lumbwe Leza Wa luzyalo lonse,",
+        "Owa ka tu nununa A bulowa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya a ku lumbwe Aleluya Amen,",
+        "Aleluya! A ku lumbwe Tu buzye Jesu."
+      ]
+    }
+  ]
+}

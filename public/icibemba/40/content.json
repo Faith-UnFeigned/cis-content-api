@@ -1,0 +1,77 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Nga Twaya Ne Mfumu",
+  "title_english": "Trust And Obey",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nga twaya ne Mfumu mu mashiwi yakwe",
+        "Atupelo lubuto pefye:",
+        "Lintu tunakila, Ekala mupepi,",
+        "Na kuli bonse banakila"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mumfwile pe, pantu kuli bonse,",
+        "Basumina na Yesu, Abapela kwanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Amacusho yonse yafumiwa bwangu",
+        "Lintu Lesa ati, \"Mutende.\"",
+        "Te ukutwishika, takuli bulanda,",
+        "Lintu tulenakila Yesu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mumfwile pe, pantu kuli bonse,",
+        "Basumina na Yesu, Abapela kwanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lelo tatwishiba, Ukutemwa kwakwe,",
+        "Pantu tatumusuminisha;",
+        "Amapalo yakwe, No buseko bonse,",
+        "Kuli abo bamusumina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mumfwile pe, pantu kuli bonse,",
+        "Basumina na Yesu, Abapela kwanga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nomba ne cacine, Tukaba pankasa,",
+        "Nelyo tukenda nankwe bwino;",
+        "Amashiwi yakwe, Tukacita pe pe.",
+        "Muli fyonse tukasumina,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mumfwile pe, pantu kuli bonse,",
+        "Basumina na Yesu, Abapela kwanga"
+      ]
+    }
+  ],
+  "revision": 1
+}

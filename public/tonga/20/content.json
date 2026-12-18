@@ -1,0 +1,49 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Buka Buumi Bwangu",
+  "title_english": "Awake My Soul",
+  "hymnal_references": "CS 793 AH 325 CH 355 SDAH 611",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Buka bumi bwangu yuma",
+        "Ko ya u taiimi,",
+        "Kujulu ku la kuita,",
+        "U jane mu syini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngu Leza Mwami u Kwita,",
+        "Usike ku julu",
+        "Janza lya kwe litambika",
+        "Musyini wa buumi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "I kumbi lya ba kamboni",
+        "Lila kuli ndiila",
+        "Luba nzila zya kaindi",
+        "Koya uta cebi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mufutuli ko tukwela",
+        "Tu ta like kwenda,",
+        "Tukome mazuba onse",
+        "Tutule mikuli."
+      ]
+    }
+  ]
+}

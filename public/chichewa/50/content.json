@@ -1,0 +1,60 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Bwinoli Tipita",
+  "title_english": "There's A Land",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuli dziko labwino m’mwamba",
+        "Lakuwala koposa dzuwa,",
+        "Ndi Atate akonza malo,",
+        "Pokhalira ife komweko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwinoli tipita,",
+        "Tikomana ku dziko lija (lijalo)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tidzayimba komweko nyimbo,",
+        "Za abwino omvera Yesu,",
+        "Sitidzamvatu zisoninso,",
+        "Tidzakondwa masiku onse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwinoli tipita,",
+        "Tikomana ku dziko lija (lijalo)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tidzatama Atate wathu,",
+        "Kuti iye ’napatsa Yesu,",
+        "Kuchotsera zochimwa zonse,",
+        "Ndi kutidalitsira ife."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwinoli tipita,",
+        "Tikomana ku dziko lija (lijalo)."
+      ]
+    }
+  ],
+  "revision": 1
+}

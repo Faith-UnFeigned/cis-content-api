@@ -1,0 +1,66 @@
+{
+  "index": "228",
+  "number": 228,
+  "title": "Mchindikeni M'chindikeni",
+  "title_english": "Praise Him Praise Him",
+  "hymnal_references": "CH. 645",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M'chindikeni Yesu muwomboli withu,",
+        "Charu chimbe chiphale chitemwa,",
+        "Mtamikeni imwe wangelo kuchanya,",
+        "Zina lake ndakwenera ntchindi,",
+        "Nga ndi mliska Yesu wakupwerera,",
+        "Kutiyegha mumawoko ghake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mchindikeni myowoye ukuru wake,",
+        "Mchindikeni m'sumu za kukondwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M'chindikeni Yesu muwomboli withu,",
+        "Wakafwira ise tawaheni,",
+        "Vpnanji yithu yachiponosko chandanda,",
+        "Mtamikeni wakapayikika,",
+        "Mwimbireni vitima wakayegha,",
+        "Chitemwa 'mwe chikuru nkhanira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mchindikeni myowoye ukuru wake,",
+        "Mchindikeni m'sumu za kukondwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M'chindikeni Yesu muwomboli withu,",
+        "uchanya kose kwimbe Hosana,",
+        "Yesu mtaski wakuwusa nyengo Zose,",
+        "M pani mphumphu musofi na Fumu,",
+        "Yesu wizenge m'charu wakuvivya,",
+        "Mazaza na ntchindi vyose n'vyake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mchindikeni myowoye ukuru wake,",
+        "Mchindikeni m'sumu za kukondwa."
+      ]
+    }
+  ]
+}

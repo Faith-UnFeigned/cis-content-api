@@ -1,0 +1,36 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Nda Ku Syoma Mwami",
+  "title_english": "My Faith Looks Up To Thee",
+  "hymnal_references": "CS 108 AH 204 CH 246 SDAH 517",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda ku syoma Mwami, Mwana wa Mbelele, U salala;",
+        "Komvwa ne ncilomba, Gusya bubi bwangu",
+        "Ndi be Mwana wako ku tamani"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kondi yu mya moya, Ndiyumye mu bumi Ndizyibisye;",
+        "Mbo wa ka ndifwinda, Ndi kuyandisyisye,",
+        "Mbe u ta sanduki cindi coonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda enda munzila Akuusa kubi Nsolo lele;",
+        "Tanda cibi conse Ndyusule misozyi",
+        "Tandi le kele li ndizi mine."
+      ]
+    }
+  ]
+}

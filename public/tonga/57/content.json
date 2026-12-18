@@ -1,0 +1,66 @@
+{
+  "index": "057",
+  "number": 57,
+  "title": "Kufumbwa Uyanda",
+  "title_english": "Whosoever Heareth",
+  "hymnal_references": "CS 12 AH 179 CH 571",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Onse utelela na ompolole",
+        "Mulumbe uya ku masi amasi",
+        "Kambaukila bantu konse konse",
+        "wa telela na bole!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oyo uyanda, o yo uyanda;",
+        "Kotumina mulumbe konse konse",
+        "Tata wa luyando ulatu ita",
+        "Wa telela na bole!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Onse utelela na ompolole;",
+        "Mulyango wajaluka lino njila",
+        "Jesu alike njenzila ya bumi;",
+        "Wa telela na bole!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oyo uyanda, o yo uyanda;",
+        "Kotumina mulumbe konse konse",
+        "Tata wa luyando ulatu ita",
+        "Wa telela na bole!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Onse uyandisya nzila imbotu",
+        "Onse uyandisya bola ukale;",
+        "Onse uyandisya kupona lyoonse",
+        "Onse uyanda &#212;bole!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Oyo uyanda, o yo uyanda;",
+        "Kotumina mulumbe konse konse",
+        "Tata wa luyando ulatu ita",
+        "Wa telela na bole!"
+      ]
+    }
+  ]
+}

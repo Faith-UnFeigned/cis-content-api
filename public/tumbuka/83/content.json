@@ -1,0 +1,65 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Wanthu Wanandi Wakwimba",
+  "title_english": "O For A Thousand Tongues",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wanthu wanandi wakwimba,",
+        "Thuwuska zina la Fumu",
+        "Uchindami kwa Chiuta,",
+        "Thuwuska zina la Fumu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Litumbikike, Litumbikike,",
+        "Zina La Kananda, Yesu,",
+        "Litumbikike, Litumbikike,",
+        "Zina La Kananda, Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mzina ili m'lije wofi,",
+        "Muzina la Fumu Yesu,",
+        "Ndi sumu kwa iwe mheni,",
+        "Zina la kananda, Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Litumbikike, Litumbikike,",
+        "Zina La Kananda, Yesu,",
+        "Litumbikike, Litumbikike,",
+        "Zina La Kananda, Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Watonda kwananga kose,",
+        "Lithuwuskike zina 'lo,",
+        "Ndopa zake zikusavya,",
+        "Lithuwuskike zina lo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Litumbikike, Litumbikike,",
+        "Zina La Kananda, Yesu,",
+        "Litumbikike, Litumbikike,",
+        "Zina La Kananda, Yesu."
+      ]
+    }
+  ]
+}

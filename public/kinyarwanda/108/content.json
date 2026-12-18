@@ -1,0 +1,69 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "Yes'Umwungeri Mwiza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yes'Umwungeri mwiza, Aragutarura,",
+        "Ngo winjire mw'ishyo rye; Nih'uzaruhukira.",
+        "Ngwin'ugif'ubusore, Ngwin'ukiri muto;",
+        "Injir'uzarindwa rwose, Ntuzagir'icy'uganya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aragutaruran'urukundo, ati:",
+        "Wa mpabe we, ngwino nsanga.",
+        "Dor'Umukiz'arategereje,",
+        "Yes'Umwungeri wanjye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yes'Umwungeri mwiza, Yarakwitangiye;",
+        "Araguhamagara ati: Nyabuna ngwino,",
+        "Gira bwang'uve mu kaga,",
+        "Ntugumye, kwijyana.",
+        "Injir'uzarindwa rwose,",
+        "Wibere mu mahoro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aragutaruran'urukundo, ati:",
+        "Wa mpabe we, ngwino nsanga.",
+        "Dor'Umukiz'arategereje,",
+        "Yes'Umwungeri wanjye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Reka kuragiriza, Isega yateye,",
+        "Ishak'intama zose,",
+        "Zazimiriye kure.",
+        "Arik'Umwungeri mwiza,",
+        "Arakuburira;",
+        "Injir'uzarindwa rwose,",
+        "Muban'akaramata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aragutaruran'urukundo, ati:",
+        "Wa mpabe we, ngwino nsanga.",
+        "Dor'Umukiz'arategereje,",
+        "Yes'Umwungeri wanjye"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "U Mtakatifu,",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "U Mtakatifu! Mungu Mwenyezi!",
+        "Alfajiri sifa zako tutaimba,",
+        "U Mtakatifu, Bwana wa huruma,",
+        "Mungu wa vyote, hata milele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Mtakatifu! Na malaika,",
+        "Wengi sana wanakuabudu wote.",
+        "Elfu na maelfu, wanakusujudu,",
+        "Wa zamani na hata milele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U Mtakatifu! Ingawa giza,",
+        "Lakuficha fahari tusiione,",
+        "U Mtakatifu! Wewe peke yako,",
+        "Kamili kwa uwezo na pendo."
+      ]
+    }
+  ],
+  "revision": 1
+}

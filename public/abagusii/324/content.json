@@ -1,0 +1,65 @@
+{
+  "index": "324",
+  "number": 324,
+  "title": "Mbigusuigwe Aria Kaiwari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bororo, gwechand'okonge,",
+        "Biarosia chinkoro,",
+        "Mbigusuigwe aria Kalwari,",
+        "Yeso nare ang'e."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbigusuigwe aria Kalwari,",
+        "Kalwari, Kalwari,",
+        "Mbigusuigwe aria Kalwari,",
+        "Yeso nare ang'e."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tigera Yes'onsi rero,",
+        "Bwoba n'ogwechanda,",
+        "Mbigusuigwe aria Kaiwari,",
+        "Yeso nare ang'e."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbigusuigwe aria Kalwari,",
+        "Kalwari, Kalwari,",
+        "Mbigusuigwe aria Kalwari,",
+        "Yeso nare ang'e."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mochandeku Yes'Arora,",
+        "mechando, mariga,",
+        "Mbigusuigwe aria Kalwari,",
+        "Yeso nare ang'e."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mbigusuigwe aria Kalwari,",
+        "Kalwari, Kalwari,",
+        "Mbigusuigwe aria Kalwari,",
+        "Yeso nare ang'e."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,40 @@
+{
+  "index": "176",
+  "number": 176,
+  "title": "Tsholofelo E Sego",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsholofelo ’Sego, Ke E E Tlhokegang",
+        "Go feta boipelo jwa Tshotlo ya lefatshe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naledi E Teng E E Bonesang Fifing,",
+        "E e ntshang kgalalelo ya Kagiso bobipong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntswe Je Le Gomotsang, Je Le Tsholetsang Mo’a",
+        "Je le tlosang pelaelo, \"Modimo’ lorato.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntswe Ja Khalefari Je Le Itshwarelang;",
+        "Sedi jele ja tshenolo, Yone tsholofelo."
+      ]
+    }
+  ],
+  "revision": 1
+}

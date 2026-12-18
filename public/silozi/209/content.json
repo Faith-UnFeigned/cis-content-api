@@ -1,0 +1,44 @@
+{
+  "index": "209",
+  "number": 209,
+  "title": "Mulena Ni Utwa Mbuyoti",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulena ni utwa mbuyoti, yo nz'o fana feela,",
+        "Malotoli a katulusa, a ni kolobise,",
+        "Ni ku 'na, ni ku 'na, a to ni kolobisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Si fiteleli, mupulusi, ni ha ni li maswe;",
+        "Mwendi wena U ka ni siya, kono ni fe musa,",
+        "Ni ku 'na, ni ku 'na, kono U ni fe musa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ne ni lobezi mwa bumaswe? Ni ku swabisize?",
+        "Pilu ya ngwa ki za lifasi? Ni swalele Jesu.",
+        "Ni ku 'na, ni ku 'na, U ni swalele Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U si ni fiteleli, moya! Wena ya bonisa;",
+        "Paka ni za musa wa Jesu, Ni zibise kozo.",
+        "Ni ku 'na, ni ku 'na, U ni zibise kozo."
+      ]
+    }
+  ],
+  "revision": 1
+}

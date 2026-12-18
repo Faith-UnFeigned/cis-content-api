@@ -1,0 +1,113 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "E Rituko Riomogoko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E Rituko ri'omogoko,",
+        "Nachoret' Omotori' one",
+        "Tig'enkoro yan'echenge,",
+        "Nakorari' obuya'onsi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rituko! mogoko!",
+        "Kero Yeso ansibetie",
+        "'Kanyegeria ogosaba,",
+        "'Menye nomochengo rioka.",
+        "Rituko! `mogoko!",
+        "Kero Yeso ansibetie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Okobwatana kwabeire,",
+        "Nche n'oyoye, ner'oyone",
+        "Akang'usa nkamotunya,",
+        "Nagokigwe komwatora"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rituko! mogoko!",
+        "Kero Yeso ansibetie",
+        "'Kanyegeria ogosaba,",
+        "'Menye nomochengo rioka.",
+        "Rituko! `mogoko!",
+        "Kero Yeso ansibetie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Enkoro yane timoka,",
+        "Ase obotoereru",
+        "Gose torw' as' Omonene,",
+        "Ere oyore n'obuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rituko! mogoko!",
+        "Kero Yeso ansibetie",
+        "'Kanyegeria ogosaba,",
+        "'Menye nomochengo rioka.",
+        "Rituko! `mogoko!",
+        "Kero Yeso ansibetie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Gor'ekaigw' okobwatana,",
+        "okoyia kera rituko",
+        "Goik' omoerio nyekanye,",
+        "Goseseni' okobwatana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rituko! mogoko!",
+        "Kero Yeso ansibetie",
+        "'Kanyegeria ogosaba,",
+        "'Menye nomochengo rioka.",
+        "Rituko! `mogoko!",
+        "Kero Yeso ansibetie."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "'Ker'omoganda o Igoro,",
+        "Gotirimboka goch'ense",
+        "Eri Omonen'atenene,",
+        "'Gambe nk'engiya botambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rituko! mogoko!",
+        "Kero Yeso ansibetie",
+        "'Kanyegeria ogosaba,",
+        "'Menye nomochengo rioka.",
+        "Rituko! `mogoko!",
+        "Kero Yeso ansibetie."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,49 @@
+{
+  "index": "309",
+  "number": 309,
+  "title": "Yesu Wesu Afyelwe",
+  "title_english": "The Birth Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu wesu afyelwe, Mu Betelemu;",
+        "Asendeme mu fyani, Fya mu mukondo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O, Yesu uleshiba, Ifinti kuno;",
+        "Washo bufumu bobe, Kututula 'fwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O, Cibusa ca bana, Ndetota Iwe;",
+        "Pantu washile kale, Ing'anda iyobe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndemukabila Yesu, Ukwafwa ine;",
+        "Ndemukonke nshiku pe, Ndemunakila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndepalamina Iwe, Cibusa wandi;",
+        "Ndetemwa ukuleka, Fyabipa fyandi."
+      ]
+    }
+  ],
+  "revision": 1
+}

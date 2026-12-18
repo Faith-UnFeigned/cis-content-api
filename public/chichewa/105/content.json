@@ -1,0 +1,60 @@
+{
+  "index": "105",
+  "number": 105,
+  "title": "Yesu Ap’lumutsa",
+  "title_english": "Able To Deliver",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu awombola! Nena konseko;",
+        "Yesu awombola yemwe amvatu;",
+        "Yesu awombola m’ng’anjo ya moto;",
+        "Yesu awombola yemwe adzatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu awombola konsekonseko,",
+        "Mukakhulupira mau akewo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu awombola! Ndi zoona ko?",
+        "Kodi kuli mphamvu yop’lumutsa ’ne?",
+        "Tandiuzanitu, Kodi Khristuyo",
+        "Nkutha kumasula nsinga zangazo?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu awombola konsekonseko,",
+        "Mukakhulupira mau akewo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu awombola! Limba mtima ’we,",
+        "Gwira ntchito yake, awombola ’we;",
+        "Usaope mdani, gwira Yesuyo,",
+        "Usakaiketu, ima ndithu nji."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yesu awombola konsekonseko,",
+        "Mukakhulupira mau akewo."
+      ]
+    }
+  ],
+  "revision": 1
+}

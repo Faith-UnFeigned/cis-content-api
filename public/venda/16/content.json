@@ -1,0 +1,58 @@
+{
+  "index": "016",
+  "number": 16,
+  "title": "Ndo tanzwa Zwanda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zwanda khezwi khezwi,",
+        "Ndo zwi tanzwa zwa tshena;",
+        "Ndi nekedza Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na milenzhe yanga, nga i thanyele,",
+        "Hune ya ya hone, i ye ha Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na ndevhe nga dzi pfe,",
+        "Na nga maduvha othe;",
+        "Mishumo yavhudi,",
+        "Ine nda nga ita-vho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na milenzhe yanga, nga i thanyele,",
+        "Hune ya ya hone, i ye ha Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mato nga a sedze,",
+        "Hothe hune nda ya-vho;",
+        "Uri ndi si tshine,",
+        "Nda do khakhela Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na milenzhe yanga, nga i thanyele,",
+        "Hune ya ya hone, i ye ha Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,52 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Nakuphi NoJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nakuphi noJesu ngi ngahamba nje Noma ku kuphi kulomhlaba wonke;Ngaphandle kwAkhe a ngi nakuthaba Laph’ uJesu ekhona a ngesabi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakuphi noJesu ngi ngahamba nje.",
+        "Nakuphi ukwesaba a ngi kwazi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nxa ngi kuphi noJesu a ngi ngedwa Nxa ngi delwa ngabany’ u khona Yena;",
+        "Noma ezongiholela ehlane, Nxa uJesu ekhona ku lungile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakuphi noJesu ngi ngahamba nje.",
+        "Nakuphi ukwesaba a ngi kwazi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nxa ngi kuphi noJesu ngi ngalala Nxa ithunzi lokufa li sondela;",
+        "Noko ngi yobuya ngi vuke mina Ngi y’ezulwini ekhaya kuJesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nakuphi noJesu ngi ngahamba nje.",
+        "Nakuphi ukwesaba a ngi kwazi"
+      ]
+    }
+  ],
+  "revision": 1
+}

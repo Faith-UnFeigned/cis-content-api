@@ -1,0 +1,40 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Mushumo Wa maduvha Matanu na lithihi Wo Fhela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mushumo wo no di fhela, Ro thoma inwe Savhatha,",
+        "Muya wanga awela-vho, Hulisa duvha likhethwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ida u rende Murena, U awele wo takala,",
+        "Ri do fhiwa phathutshedzo, dza fhira dza minwe misi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mihumbula na ndivhuwo dzashu dzi rende Mudzimu,",
+        "Ri wane kha Kristo vhuawela ha vha mu divhaho"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mulalo wa vha mbiluni ndi vhuawelo ha khwine;",
+        "Fulufhelo la vhatendi, li pandelaho matungu."
+      ]
+    }
+  ],
+  "revision": 1
+}

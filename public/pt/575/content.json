@@ -1,0 +1,65 @@
+{
+  "index": "575",
+  "number": 575,
+  "title": "Silêncio",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Silêncio! Silêncio!",
+        "É santo o lugar.",
+        "Ensinos preciosos",
+        "Provêm deste altar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Silêncio!, Silêncio",
+        "Na casa de Deus!",
+        "Escuta a mensagem",
+        "Que vem lá dos Céus!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Silêncio! Silêncio!",
+        "Perante o Senhor!",
+        "Atenta às palavras",
+        "De luz e de amor!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Silêncio!, Silêncio",
+        "Na casa de Deus!",
+        "Escuta a mensagem",
+        "Que vem lá dos Céus!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Silêncio! Silêncio!",
+        "É tempo de orar,",
+        "E com reverência",
+        "Em Deus meditar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Silêncio!, Silêncio",
+        "Na casa de Deus!",
+        "Escuta a mensagem",
+        "Que vem lá dos Céus!"
+      ]
+    }
+  ],
+  "revision": 1
+}

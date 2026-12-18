@@ -1,0 +1,36 @@
+{
+  "index": "143",
+  "number": 143,
+  "title": "Mutufumye No Bupalo",
+  "title_english": "Lord Dismiss",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mutufumye no bupalo, Mu mitima yesu pe;",
+        "Tube no kutemwa kwenu, Twange no luse lwenu;",
+        "Mutukoshe, mutukoshe, Lyonse tuli pano nse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "No mucinshi twatotela, Pa fyebo ifisuma;",
+        "Cibe cakulya ca myeo, Cikale mu mitima;",
+        "Imwe bene, Imwe bene. Muleba ne fwe lyonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nshiku shonse shesu Mfumu, Twashipela kuli ‘mwe;",
+        "Tusansamusheni lyonse, Tuketaba ne nseko;",
+        "Tukekala, tukekala, Na Yesu Inshiku pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

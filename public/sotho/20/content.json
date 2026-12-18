@@ -1,0 +1,32 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Tsoha Khothala Moea Oa Ka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Molimo O ea U bitsa, Ka lentsoe le utloalang;",
+        "Ke Eena ea fang moputso, Litakatsong tsa hao"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Leru la lipaki le teng Le ka u bolokang",
+        "Lebala tse kamorao, Tsoela pele tseleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke ’Moloki Ea qalileng Lebelo la rona,",
+        "Re tla bea maotong a hae Moputso oa rona."
+      ]
+    }
+  ],
+  "revision": 1
+}

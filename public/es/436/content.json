@@ -1,0 +1,50 @@
+{
+  "index": "436",
+  "number": 436,
+  "title": "Él vive hoy",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dios nos envió a Jesucristo",
+        "para sufrir en mi lugar.",
+        "Vivió y murió por rescatarme;",
+        "vacía está su tumba, sé que él vive",
+        "hoy."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Él vive hoy, no hay mañana incierto.",
+        "Él vive hoy, ya no hay temor.",
+        "Mi vida tiene más sentido ahora,",
+        "pues mi futuro en sus manos hoy",
+        "está."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cuán dulce es un tierno niño,",
+        "cuánta ternura y gozo da.",
+        "Pero es mejor saber que él puede",
+        "triunfar mañana porque Cristo vive",
+        "hoy."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Él vive hoy, no hay mañana incierto.",
+        "Él vive hoy, ya no hay temor.",
+        "Mi vida tiene más sentido ahora,",
+        "pues mi futuro en sus manos hoy",
+        "está."
+      ]
+    }
+  ],
+  "revision": 1
+}

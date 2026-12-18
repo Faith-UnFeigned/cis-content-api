@@ -1,0 +1,64 @@
+{
+  "index": "332",
+  "number": 332,
+  "title": "Ta Ku Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ta ku Jesu, Ta ku Jesu, Ta ku Jesu cwale,",
+        "Cwale ta ku Jesu, Ta ku Jesu cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wa pulusa, Wa pulusa, Wa pulusa cwale,",
+        "Cwale Wa pulusa, Ta ku Jesu cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "U ka eza, U ka eza, U ka eza cwale,",
+        "Cwale U ka eza, Ta ku Jesu cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Biza Jesu, Biza Jesu, Biza Jesu cwale,",
+        "Cwale Biza Jesu, Ta ku Yena cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "U litezi, U litezi, U litezi cwale,",
+        "Cwale U litezi, Ta ku Yena cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "U mu sepe, U mu sepe, U mu sepe cwale,",
+        "Cwale U mu sepe, Ta ku Yena cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Wa fuyola, Wa fuyola, Wa fuyola cwale,",
+        "Cwale Wa fuyola, Ta ku Yena cwale."
+      ]
+    }
+  ],
+  "revision": 1
+}

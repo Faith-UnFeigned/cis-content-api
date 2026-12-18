@@ -1,0 +1,84 @@
+{
+  "index": "008",
+  "number": 8,
+  "title": "Winji Yuakna",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Winji yuakna, inyisa ng`wononi,",
+        "In Jakonya, bina;",
+        "Chunya motur ogombo bironi,",
+        "In Jakonya, bina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Asebayo mabor e piny malich,",
+        "Asebayo mabor kodi;",
+        "kawa koro, idwoka e kundi,",
+        "In Jakonya bina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Aonge kara, kata kar konyruok.",
+        "In Jakonya, bina;",
+        "Wang`i mang`uon miya bedo gi ler,",
+        "In Jakonya, bina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Asebayo mabor e piny malich,",
+        "Asebayo mabor kodi;",
+        "kawa koro, idwoka e kundi,",
+        "In Jakonya bina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "An kenda ka, to tienda ol e yo,",
+        "In Jakonya, bina;",
+        "Ang`iyoi, mond` ayud mor kuomi,",
+        "In Jakonya, bina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Asebayo mabor e piny malich,",
+        "Asebayo mabor kodi;",
+        "kawa koro, idwoka e kundi,",
+        "In Jakonya bina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "In ok nidag jalo ma chunye tur,",
+        "In Jakonya, bina;",
+        "Winj alamna, kendo iwinj yuakna,",
+        "In Jakonya, bina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Asebayo mabor e piny malich,",
+        "Asebayo mabor kodi;",
+        "kawa koro, idwoka e kundi,",
+        "In Jakonya bina."
+      ]
+    }
+  ],
+  "revision": 2
+}

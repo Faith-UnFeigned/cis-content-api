@@ -1,0 +1,56 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Kuwatafuta",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuwatafuta wasioweza, kuomba wamrejee Yesu,",
+        "Kuwaambia maneno yake “Njooni kwangu nawapenda.”"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitakwenda (Nitakwenda) niwatafute wapotevu",
+        "(wapotevu) wageuke, waingie (Waingie) katika zizi",
+        "la Mwokozi (la Mwokozi)Yesu Kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kuwatafuta wasioweza, waonyeshwe Mwokozi wetu,",
+        "Kuwaongoza wapate wote, uzima ule wa milele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitakwenda (Nitakwenda) niwatafute wapotevu",
+        "(wapotevu) wageuke, waingie (Waingie) katika zizi",
+        "la Mwokozi (la Mwokozi)Yesu Kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kazi hiyo nataka kufanya, leo nimesikia mwito,",
+        "Kuwainua waangukao, waletwe kwake Yesu njia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nitakwenda (Nitakwenda) niwatafute wapotevu",
+        "(wapotevu) wageuke, waingie (Waingie) katika zizi",
+        "la Mwokozi (la Mwokozi)Yesu Kristo."
+      ]
+    }
+  ],
+  "revision": 1
+}

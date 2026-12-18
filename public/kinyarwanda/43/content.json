@@ -1,0 +1,47 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Gupfa Twiringiye Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gupfa twiringiye Yesu,",
+        "Kubera n'ugusinzira.",
+        "Nta wukangurwamw arira,",
+        "Ntaw'umwanz'ashukirayo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gusinzira muri Yesu,",
+        "N'uburuhukiro bwiza,",
+        "N'amahirwe y'abizeye,",
+        "Ko bazahabw'ubugingo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gusinzira muri Yesu,",
+        "No gukangurwamo nawe,",
+        "N'imbaraga y'Umukiza;",
+        "Ntabw'izabuzwa n'ibyago."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gusinzira muri Yesu,",
+        "Kuzurwa n'ijwi ry'impanda.",
+        "Maz'ibituro bivemo,",
+        "Abera bose barame."
+      ]
+    }
+  ]
+}

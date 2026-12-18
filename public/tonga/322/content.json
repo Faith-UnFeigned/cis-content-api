@@ -1,0 +1,59 @@
+{
+  "index": "322",
+  "number": 322,
+  "title": "Nyika Yoonse Yakazimina",
+  "title_english": "The Whole World Went Astray",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyika yoonse yakazimina (2)",
+        "Mu musinze wa cinyonyono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koya mumuni umweka",
+        "Bwaca mumoyo wako,",
+        "Uta mucengi kuti komuzyi,",
+        "A moyo wako ulikuzyi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sunu bwaca mbwakumwiimbila, (2)",
+        "Tumwiimbile tulumbaizye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koya mumuni umweka",
+        "Bwaca mumoyo wako,",
+        "Uta mucengi kuti komuzyi,",
+        "A moyo wako ulikuzyi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kunyina musinze kwa Jesu (2)",
+        "Swebo tukala mumusinze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Koya mumuni umweka",
+        "Bwaca mumoyo wako,",
+        "Uta mucengi kuti komuzyi,",
+        "A moyo wako ulikuzyi."
+      ]
+    }
+  ]
+}

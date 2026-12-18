@@ -1,0 +1,39 @@
+{
+  "index": "082",
+  "number": 82,
+  "title": "Infumu Mulucelo Pe",
+  "title_english": "Lord In The Morning",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Imfumu mu lucelo pe,",
+        "Mukang'ufwe shiwi;",
+        "Mu kupepa kuli Imwe,",
+        "Lesa wa ku mulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndefwayo Mupashi wenu,",
+        "Wakuntungulula;",
+        "Unange mulimo wandi,",
+        "Ni lufyanishiwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abantu abamutemwa,",
+        "Babe na mapalo;",
+        "Lesa akabafwa bonse,",
+        "Inshiku shonse pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

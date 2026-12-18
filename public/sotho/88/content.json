@@ -1,0 +1,68 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Se Mphete",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Se mphete ’Moloki oa ka, Utloa ’llo sa ka,",
+        "Ha u ntse u bitsa batho, Se mphete le ’na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, utloa sello hle!",
+        "Ha u ntse u bitsa ba bang, Se mphete le ’na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moo teroneng ea mohau, Ke hauheloe,",
+        "Ke khumame ka boinyatso, Nthuse tumelong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, utloa sello hle!",
+        "Ha u ntse u bitsa ba bang, Se mphete le ’na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hoba ha ke ts’epa uena, Ke tla u batla,",
+        "Mpholise moea o kulang, Uena mpoloke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, utloa sello hle!",
+        "Ha u ntse u bitsa ba bang, Se mphete le ’na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U seliba sa ts’eliso, Se fetang tsohle,",
+        "Ha ke na e mong lefats’eng Ha e se uena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu, utloa sello hle!",
+        "Ha u ntse u bitsa ba bang, Se mphete le ’na."
+      ]
+    }
+  ],
+  "revision": 1
+}

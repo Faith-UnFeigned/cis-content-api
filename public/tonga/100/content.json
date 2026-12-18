@@ -1,0 +1,39 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Jesu Mwenzuma Mwini",
+  "title_english": "What A Friend We Have In Jesus!",
+  "hymnal_references": "CS 643 AH 271 CH 320 SDAH 499",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndajana mwenzuma mwini, Wa ndi yanda sansinya;",
+        "Ne ndi taningamu yanda, Wa ndi angaluyando;",
+        "Wa uzambaila moyo Intambo ya luyando,",
+        "Ndi li kwakwe u li kwangu, Kwangu o kutamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nda jana mwenzuma mwini, O wa ka ndi yasilwa;",
+        "Wa ka ndi pa kufutuka O lwakwe mwini Jesu",
+        "Kunyina nce nda &#212;mba cangu, Nkwe ndi jisi nku kwakwe",
+        "Moyo a inguzu zyangu Nzi zyakwe kutamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nda jana mwenzuma mwini, Wa pegwa nguzu zyonse,",
+        "Zya ku ndi enzya munzila, Ndi ka sike kujulu,",
+        "Colwe ci la mweka munzi, Ci la ndi buzya calo;",
+        "Lino nda nyona, nda lwana, Ndi la ku lyokezya ko."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "¡Cuánto nos ama jesús!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "¡Cuánto Jesús te ama a ti!",
+        "¡Cuánto me ama él a mí!",
+        "Su vida dio, no podía dar más.",
+        "¡Oh, cuánto te ama! ¡Oh, cuánto",
+        "me ama!",
+        "¡Cuánto nos ama Jesús!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En el Calvario murió,",
+        "su sangre allí derramó,",
+        "el buen Jesús, nos compró en la",
+        "cruz.",
+        "¡Oh, cuánto te ama! ¡Oh, cuánto",
+        "me ama!",
+        "¡Cuánto nos ama Jesús!"
+      ]
+    }
+  ],
+  "revision": 1
+}

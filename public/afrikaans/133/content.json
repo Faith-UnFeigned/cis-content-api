@@ -1,0 +1,44 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Skoonste Heer Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Skoonste Heer Jesus,",
+        "Skepper, Heer en Koning;",
+        "o Seun van God en van die mens;",
+        "U sal ek liefhê",
+        "U sal ek huldig,",
+        "U is my vreugde en my kroon."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Skoon is die velde,",
+        "Skoner nog die bosse,",
+        "In hulle fris, jong lentegroen;",
+        "Jesus is skoner,",
+        "Jesus is reiner,",
+        "Hy wat bedroefde harte troos."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Skoon is die sonskyn,",
+        "Skoner nog die maanlig",
+        "En al die sterre in hul prag!",
+        "Jesus skyn skoner,",
+        "Jesus skyn reiner,",
+        "As al die engele omhoog!"
+      ]
+    }
+  ],
+  "revision": 1
+}

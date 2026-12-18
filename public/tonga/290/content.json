@@ -1,0 +1,54 @@
+{
+  "index": "290",
+  "number": 290,
+  "title": "Nyonena Jesu",
+  "title_english": "Toiling For Jesus",
+  "hymnal_references": "CS 574",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twa komana ku nyonena Jesu, Manza esu a la zumina,",
+        "Konse nkwa twambila tu ku cite, Mu ku syomeka tu la nyona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyonena Jesu, Muku komana, muku komana,",
+        "Nyonena Jesu, Mu munda wakwe muno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A ku seka tuka ambe kambo, Ka luyando lwakwe ku bantu,",
+        "Jesu kasalala kwakwe usyi, U la tu abila bulelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyonena Jesu, Muku komana, muku komana,",
+        "Nyonena Jesu, Mu munda wakwe muno."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A ku li senda, tu mu cilile Mu kukondwa munzila yakwe,",
+        "Tu sololele benzu kwa Jesu, Tu tondezye babisyi Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nyonena Jesu, Muku komana, muku komana,",
+        "Nyonena Jesu, Mu munda wakwe muno."
+      ]
+    }
+  ]
+}

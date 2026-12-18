@@ -1,0 +1,59 @@
+{
+  "index": "275",
+  "number": 275,
+  "title": "Ni Bulelele Za Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni bulelele za Jesu, ng'ola mwa pilu ya ka,",
+        "Ni bulelele za manzwi, a munati ku utwa.",
+        "Bulela za mang'eloi, ha pina za ku pepwa,",
+        "Kanya ibe ku Mulimu, kozo I be teni 'fasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bulelele za Jesu, Ng'ola mwa pilu ya ka,",
+        "Ni bulelele za manzwi za manzwi, a munati ku utwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A itima lico nahen', bulela za nako ye;",
+        "A lwala libi, A likwa, kono A ba ya tuzi;",
+        "Bulela sebezi wa hae, ni maswabi A lwezi;",
+        "A kendwa, A ba munyandi, ya sina hae, A hanwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bulelele za Jesu, Ng'ola mwa pilu ya ka,",
+        "Ni bulelele za manzwi za manzwi, a munati ku utwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bulela za sifapano, fo, A na takisizwe;",
+        "Bulele ni za libita, ni za zuho ya Hae.",
+        "'lato la Jesu kwa bunde, li bonahala hande,",
+        "Yema pili, na ni lile, lilato la pulusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bulelele za Jesu, Ng'ola mwa pilu ya ka,",
+        "Ni bulelele za manzwi za manzwi, a munati ku utwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

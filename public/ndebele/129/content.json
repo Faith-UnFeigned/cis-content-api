@@ -1,0 +1,59 @@
+{
+  "index": "129",
+  "number": 129,
+  "title": "Jesu, Sibusise",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu Wena wathi, \"Nxa ku buthene",
+        "Ababili nabathathu ngi khona\";",
+        "Si yakholw’ izwi lAkho, soguqile",
+        "Jesu, woza u si busise thina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, woza u si busise sonke;",
+        "Jesu, si busise u beseduze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu, u bu khona ngez’ khathi zonke,",
+        "Kodwa si yakuthanda kwokuphela;",
+        "Woza O! ‘Msindis’ obusisiweyo",
+        "Si zwe, u s’amkele, nxa si khuleka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, woza u si busise sonke;",
+        "Jesu, si busise u beseduze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu, sisahlabelela sisize",
+        "Ube khon’ ekukhulekeni kwethu;",
+        "Ukuz’ ithemba lethu libe kuWe",
+        "I kany’ ibe mhlope indlela yethu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, woza u si busise sonke;",
+        "Jesu, si busise u beseduze."
+      ]
+    }
+  ],
+  "revision": 1
+}

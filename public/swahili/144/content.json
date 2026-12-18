@@ -1,0 +1,59 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Ni Wako Bwana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni wako Bwana, ninasikia, unaponena nami,",
+        "Lakini kweli, nataka kwako, nizidi kusogea."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana vuta, (vuta) nije nisongee,",
+        "Sana kwako mtini,",
+        "Bwana vuta, (vuta) nije nisogee,",
+        "Pa damu ya thamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Niweke sasa, nikatumike, kwa nguvu za neema,",
+        "Uyapendayo, nami nipende, nizidi kukwandama."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana vuta, (vuta) nije nisongee,",
+        "Sana kwako mtini,",
+        "Bwana vuta, (vuta) nije nisogee,",
+        "Pa damu ya thamani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nina furaha, tele kila saa, nizungumzapo nawe,",
+        "Ninanena kama kwa rafiki, nikipiga magoti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bwana vuta, (vuta) nije nisongee,",
+        "Sana kwako mtini,",
+        "Bwana vuta, (vuta) nije nisogee,",
+        "Pa damu ya thamani."
+      ]
+    }
+  ],
+  "revision": 1
+}

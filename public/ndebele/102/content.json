@@ -1,0 +1,48 @@
+{
+  "index": "102",
+  "number": 102,
+  "title": "Mvulele Angene",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku kon’ umhamb’ emnyango; Mvulele (Vulel’ uJesu)",
+        "Kade selok’ ekhona, Mvulele (Vulel’ uJesu)",
+        "Mvulel’ angaze make, Vulela oiNgcwele",
+        "‘Jes’ uMntwana weNkosi, Mvulele (Vulel’ uJesu)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vul’ inhliziyo yakho, Mvulele (Vulel’ uJesu)",
+        "Ma wephuz’ uzomuka, Mvulele (Vulel’ uJesu)",
+        "Vulela isihlobo, solwel’ uMoya wakho",
+        "U yoba nawe njalo, Mvulele (Vulel’ uJesu)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yizwa ma esancenga, Mvulele(Vulel’ uJesu)",
+        "Manje mukhethe Yena, Mvulele (Vulel’ uJesu)",
+        "U semi ngas’ emnyango, Wobuyis’ injabulo",
+        "Womudumisa Yena, Mvulele(Vulel’ uJesu)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yamkel’ Owaphezulu, Mvulele(Vulel’ uJesu)",
+        "Wokwenzela idili, Mvulele (Vulel’ uJesu)",
+        "Wothi, uthethelelwe, Ku citwe okwomhlaba",
+        "Wokuyis’ ezulwini, Mvulele (Vulel’ uJesu)"
+      ]
+    }
+  ],
+  "revision": 1
+}

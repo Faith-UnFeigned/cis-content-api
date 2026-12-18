@@ -1,0 +1,65 @@
+{
+  "index": "228",
+  "number": 228,
+  "title": "Dumisani Umkhululi Wethu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mdumisen’ uYesu umKhululi wethu,",
+        "Vuma, mhlaba Ngothand’ olukhulu;",
+        "Mbabazeni Zingelosi ezinkulu,",
+        "Zukisan’ iGama elingcwele.",
+        "Njengomalus’, ’Yes’ ugcin’ abantwana,",
+        "Ubagona yonk’ imihla yabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mdumiseni, Balis’ ubukhulu baKhe,",
+        "Mdumiseni ngengoma novuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mdumisen’ uYesu umKhululi wethu,",
+        "Wabulaleka wafel’ isono;",
+        "Liwa lethu, Themba noMsindisi wethu,",
+        "Mdumiseni, ’Yes’ owabethelwa.",
+        "Makabongwe Owathwala izono,",
+        "’Thando lukhulu, Lumangalisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mdumiseni, Balis’ ubukhulu baKhe,",
+        "Mdumiseni ngengoma novuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mdumisen’ uYesu umKhululi wethu,",
+        "’Masango ezulu ahlokome;",
+        "U-Yesu unguKumkani naphakade,",
+        "Mthwesen’ isithsaba, UyiNkosi.",
+        "’Krist’ uyeza uzakoyis’ umhlaba,",
+        "Ubukhosi namandla ngawaKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mdumiseni, Balis’ ubukhulu baKhe,",
+        "Mdumiseni ngengoma novuyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

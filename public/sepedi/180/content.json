@@ -1,0 +1,66 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "Ga Re Tsebe Nako",
+  "title_english": "We Know Not The Hour",
+  "hymnal_references": "CH 540",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gare tsebe nako ye Moren'a tlago",
+        "Mme ditšhupo di šupa gore o kgauswi",
+        "Ge a bowa ke tšhepiso yeo e thabišago",
+        "Ga re tsebe nako"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tlo tla... A re emeng re loke",
+        "O tlo tla... haleluya, haleluya",
+        "O tla ka maru kgalalelong ya Tate",
+        "Ga re tsebe nako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lesedi le gona go boa ba nyakago poloko",
+        "Nnete e gona pukung ya kutullo ya Jeso ",
+        "Le boporofeta bo šupa nako yela",
+        "Ga re tsebe nako"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tlo tla... A re emeng re loke",
+        "O tlo tla... haleluya, haleluya",
+        "O tla ka maru kgalalelong ya Tate",
+        "Ga re tsebe nako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re tlo rapela re tšhubile mabone",
+        "Re lete mošomong Morena a be a tle",
+        "Re opele lethabong re hlokometše",
+        "Ditšhupo, Ga re tsebe nako"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "O tlo tla... A re emeng re loke",
+        "O tlo tla... haleluya, haleluya",
+        "O tla ka maru kgalalelong ya Tate",
+        "Ga re tsebe nako"
+      ]
+    }
+  ]
+}

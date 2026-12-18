@@ -1,0 +1,40 @@
+{
+  "index": "377",
+  "number": 377,
+  "title": "Zazi La Pumulo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zazi la pumulo lwa katulusiwa,",
+        "Mwa ku nahana hahulu, lu fe puka ya nca."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ki zazi la kozo ye taza lipilu;",
+        "Mififili i fele, mandinda a kuze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zazi la tapelo lu te ku Mulimu;",
+        "Lipilu li nanuliwe, ta lu be ni Wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zazi le li tuna, lufe moya Wa Hao,",
+        "Zusa bafu ba lumbeke, Mutuli wa lifu."
+      ]
+    }
+  ],
+  "revision": 1
+}

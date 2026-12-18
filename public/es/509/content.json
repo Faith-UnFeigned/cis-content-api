@@ -1,0 +1,74 @@
+{
+  "index": "509",
+  "number": 509,
+  "title": "¡Firmes! ¡Fuertes!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siervos de Jesús, hombres de",
+        "verdad,",
+        "guardas del deber, somos, sí;",
+        "libres de maldad, ricos en bondad,",
+        "fieles en la lid seremos, sí."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Firmes! ¡Fuertes! Alcen la",
+        "bandera,",
+        "grande, noble emblema del deber.",
+        "¡Prontos! ¡Bravos! Pasen la",
+        "consigna,",
+        "marchen todos, vamos a vencer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Cuán hermosos son los que sin",
+        "temor,",
+        "listos, al llamar del clarín,",
+        "luchan con valor, sufren sin cesar;",
+        "guardas del deber hasta el fin."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Firmes! ¡Fuertes! Alcen la",
+        "bandera,",
+        "grande, noble emblema del deber.",
+        "¡Prontos! ¡Bravos! Pasen la",
+        "consigna,",
+        "marchen todos, vamos a vencer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nuestro Capitán es ya vencedor,",
+        "él nos redimió por su cruz.",
+        "Guardas del deber, él nos da",
+        "poder,",
+        "él nos guiará hasta la luz."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "¡Firmes! ¡Fuertes! Alcen la",
+        "bandera,",
+        "grande, noble emblema del deber.",
+        "¡Prontos! ¡Bravos! Pasen la",
+        "consigna,",
+        "marchen todos, vamos a vencer."
+      ]
+    }
+  ],
+  "revision": 1
+}

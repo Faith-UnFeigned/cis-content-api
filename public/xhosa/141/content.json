@@ -1,0 +1,53 @@
+{
+  "index": "141",
+  "number": 141,
+  "title": "Ndingowakho Ndonke",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndinga ndingaba ngowaKho, Nkos’; Yiz’ undifundise;",
+        "Ndinga ndingenz’ intando yaKho; Ndincede ngoku."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndonke Nkos’, Ndonke Nkos’, Ndonke Nkos’ ndithembisa,",
+        "Ndonke Nkosi’, Ndonke Nkos’, Ndonke Nkos’, Ngoku Nkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bonke ubutyebi nodumo Buyinton’ ungekho?",
+        "Ndishiya konke ngenxa yaKho, u-Butyebi bam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndonke Nkos’, Ndonke Nkos’, Ndonke Nkos’ ndithembisa,",
+        "Ndonke Nkosi’, Ndonke Nkos’, Ndonke Nkos’, Ngoku Nkosi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndizilahla zonk’ iziyolo, Yiza kufuphi nam;",
+        "Ndizifumana zonke kuwe, Ndize ndonwabe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndonke Nkos’, Ndonke Nkos’, Ndonke Nkos’ ndithembisa,",
+        "Ndonke Nkosi’, Ndonke Nkos’, Ndonke Nkos’, Ngoku Nkosi."
+      ]
+    }
+  ],
+  "revision": 1
+}

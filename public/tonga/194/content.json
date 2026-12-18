@@ -1,0 +1,77 @@
+{
+  "index": "194",
+  "number": 194,
+  "title": "Notu Yandana",
+  "title_english": "Love At Home",
+  "hymnal_references": "CS 580 SDAH 652",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munzi uli mubotu, No tu yandana;",
+        "Kuseka konse konse, Notu yandana,",
+        "Nkokuli kuumuna Kunyina nzala nkuko,",
+        "Cindi cila fwambana, No tu yandana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuliswe, Kuliswe, Cindi cila fwambana,",
+        "No tu yandana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nku komana mu nkanda, No tuyandana,",
+        "Kunyina kusulana, No tu yandana,",
+        "Nzila ila maluba, Nzila yonse nimbotu,",
+        "Ila tu komanisya No tu yandana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuliswe, Kuliswe, Cindi cila fwambana,",
+        "No tu yandana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kujulu kula seka, No tuyandana,",
+        "Nyika ila luyando, No tu yandana,",
+        "Kalonga kalaseka, Izuba lila bala,",
+        "Mwami ula sekesya, No tu yandana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuliswe, Kuliswe, Cindi cila fwambana,",
+        "No tu yandana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu tuvune kuti, Tu kayandane,",
+        "Atu lisende kuti, Tu kayandane,",
+        "Taci ko cindi penzya, A twa munyika tonse;",
+        "Nda lelekwa mu luse, Tuka yandane."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kuliswe, Kuliswe, Cindi cila fwambana,",
+        "No tu yandana."
+      ]
+    }
+  ]
+}

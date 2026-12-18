@@ -1,0 +1,41 @@
+{
+  "index": "062",
+  "number": 62,
+  "title": "Jesu Wami, Ngi Yakuthanda",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi yakuthanda Wena Jesu wami,",
+        "Ngenxa yAkho ngi del’ izono namhla;",
+        "U ng’ uMsindisi-ke,, noMhlengi wami,",
+        "Uma ngakuthanda Jesu, ku namhla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ngi yakuthanda, ngoba wangithanda,",
+        "Esiphambanweni ngahlaulelwa;",
+        "Ngi yakuthanda ngoba wangifela,",
+        "Uma ngakuthanda Jesu, ku namhla.     Ekuphileni nakuko ukufa,",
+        "uMsindisi wami ngi zomdumisa;",
+        "Ngothi ecansini lami lokufa,",
+        "Uma ngakuthanda Jesu, ku namhla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Endlini zobukosi ngi jabule,",
+        "Ngi hlal’ ezulwini ngi kudumisa;",
+        "Ngi hlabelele ngi thwele umqhele,",
+        "Uma ngakuthanda Jesu, ku namhla."
+      ]
+    }
+  ],
+  "revision": 1
+}

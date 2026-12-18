@@ -1,0 +1,40 @@
+{
+  "index": "242",
+  "number": 242,
+  "title": "Lehlohonolo La Kopano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke lehlohonolo, kopano leratong,",
+        "Setsoalle e ka ba se ts’oanang le sa holimo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ka pele ho terone, Re lla ka thapelo;",
+        "Boikemisetso ba rona bo tla fela teng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mats’oenyeho ohle, le eona meroalo;",
+        "Le ho Llellana ha rona, Hohle ho ea tsejoa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha re khaohana, Re utloa bohloko;",
+        "Empa re ts’epa hore re tla be re kopane."
+      ]
+    }
+  ],
+  "revision": 1
+}

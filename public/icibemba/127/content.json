@@ -1,0 +1,54 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Alintemwa",
+  "title_english": "He Loves Me Too",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lesa amona ifyuni, Ena ‘lafitemwa;",
+        "Nga alitemwa ifyuni, Alintemwa ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alintemwa Alintemwa, Alintemwa ine:",
+        "Pantu alitemwa fyonse, Alintemwa ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lesa abyala maluba, Ilyena Lisuma;",
+        "Nga alitemwa tuluba, Alintemwa ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alintemwa Alintemwa, Alintemwa ine:",
+        "Pantu alitemwa fyonse, Alintemwa ine."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lesa apangile ifyuni, Fintu fyonse kuno;",
+        "Takalabe kana kakwe, Alitemwa bonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alintemwa Alintemwa, Alintemwa ine:",
+        "Pantu alitemwa fyonse, Alintemwa ine."
+      ]
+    }
+  ],
+  "revision": 1
+}

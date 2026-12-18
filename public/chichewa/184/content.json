@@ -1,0 +1,45 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "A M’dziko Akondweretu",
+  "title_english": "Joy To The World",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A m’dziko akondweretu,",
+        "Ambuye adzanso.",
+        "Mlandire Mfumu yathuyo",
+        "Poyimba mokondwa,",
+        "Poyimba mokondwa,",
+        "Poyimbayimba mokondwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A m’dziko akondweretu,",
+        "Adzalamula ’Ye.",
+        "Ndi anthuwo ayimbetu",
+        "Kutama Mbuyeyo,",
+        "Kutama Mbuyeyo,",
+        "Kutama Mbuye wathuyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Adzalamula mwa nsisi",
+        "Mitundu yonseyo;",
+        "Nawasonyeza onsewo",
+        "Chikondi Chakecho,",
+        "Chikondi Chakecho,",
+        "Chikondi Chake Mbuyeyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

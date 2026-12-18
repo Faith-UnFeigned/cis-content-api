@@ -1,0 +1,77 @@
+{
+  "index": "367",
+  "number": 367,
+  "title": "Togw'as'amatemwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Togw'as' amatemwa,",
+        "Kogwa nebibe,",
+        "Korabu'okomo,",
+        "Nobu'ayande;",
+        "Orwane gesacha,",
+        "Tiga 'ngencho chimbe,",
+        "Rigeria Yeso,",
+        "Nagokony'obue."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saba Omotoria,",
+        "Akaoe chinguru,",
+        "Nanchet' agokonye,",
+        "Nagokony'obue."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tig'abant'ababe,",
+        "chinkwana chimbe,",
+        "'Rieta ria Nyasae,",
+        "Risike mono;",
+        "Nach'ebiri'ebiya,",
+        "Ob'omoitongo,",
+        "Rigereria Yeso,",
+        "Nagokony'obue."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saba Omotoria,",
+        "Akaoe chinguru,",
+        "Nanchet' agokonye,",
+        "Nagokony'obue."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Er'oyorobabue,",
+        "Nonyor'egutwa,",
+        "'S'okwegena ntobue,",
+        "Nonya tokogwa;",
+        "Er'Omotori'oito,",
+        "Naratokong'ie,",
+        "Rigereria Yeso,",
+        "Nagokony'obue."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Saba Omotoria,",
+        "Akaoe chinguru,",
+        "Nanchet' agokonye,",
+        "Nagokony'obue."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,56 @@
+{
+  "index": "106",
+  "number": 106,
+  "title": "Tinowakira Padombo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tinozowakira paDombo, Jesu Dombo remako...re",
+        "Tinozomira takashinga, Cham’pupuri Chouya,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tozo...wakira paDo...mbo Kristu",
+        "(Tozowakira padombo Kristu) (Tozowakira padombo Kristu)",
+        "(Pamve) Tozowakira padombo Kristu, Padombo guru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vamwe vanowaka pajecha, Pandangariro dzepfuma;",
+        "Vamwe pachitema nehondo, Pambiri nerufaro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tozo...wakira paDo...mbo Kristu",
+        "(Tozowakira padombo Kristu) (Tozowakira padombo Kristu)",
+        "(Pamve) Tozowakira padombo Kristu, Padombo guru."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O wakira paDombo redi; Nheyo yedi yakasimba,",
+        "Rine vimbo inokurira; vimbo yeruponeso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tozo...wakira paDo...mbo Kristu",
+        "(Tozowakira padombo Kristu) (Tozowakira padombo Kristu)",
+        "(Pamve) Tozowakira padombo Kristu, Padombo guru."
+      ]
+    }
+  ],
+  "revision": 1
+}

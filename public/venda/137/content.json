@@ -1,0 +1,53 @@
+{
+  "index": "137",
+  "number": 137,
+  "title": "Mphe Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dzhia shango u mphe Yesu, ngauri ndi lifhedzi;",
+        "Zwi re khalo a si tshithu, Yesu Ene ha fheli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe tshilidzi tshau Yesu, vhuhulu ha lufuno;",
+        "Na u rengululwa hanga, vhutshilo vhu sa fheli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Shango a si tshithu kha nne, musi ndo wana Yesu;",
+        "Ndi lindwa nga Mutshidzi, ndi imba lu difhesaho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe tshilidzi tshau Yesu, vhuhulu ha lufuno;",
+        "Na u rengululwa hanga, vhutshilo vhu sa fheli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Shango a si tshithu kha nne, ndo sedza tshifhambano;",
+        "Kha ndi vhone-ha Murena, ndo’ bonyoloswa tshothe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mphe tshilidzi tshau Yesu, vhuhulu ha lufuno;",
+        "Na u rengululwa hanga, vhutshilo vhu sa fheli."
+      ]
+    }
+  ],
+  "revision": 1
+}

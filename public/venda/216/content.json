@@ -1,0 +1,65 @@
+{
+  "index": "216",
+  "number": 216,
+  "title": "A Thi Ndothe Na Khathihi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A thi ndothe ngauri Yesu u hone;",
+        "Ndi takadzwa nga Ene, ndi divha E hone.",
+        "Thi nga tshuwi, Yesu khonani E tsini,",
+        "Ha nga do shanduka u swikela vhufheloni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A thi ndothe nandi! A thi ndothe!",
+        "(Hai! A thi ndothe, Hai! A thi ndothe)",
+        "A nga si do nnditsha ndi ndothe.",
+        "Thi sali ndi ndothe, Na kathihi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U wa? Ndi nga si we, ndi zwandani zwawe.",
+        "Ndi tou difhelwa nga u netuluwa tshothe,",
+        "Nangwe ndi si tshithu ndo tikwa nga Ene,",
+        "Tshanda tsha Yesu tshi na thuso khulu kha nne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A thi ndothe nandi! A thi ndothe!",
+        "(Hai! A thi ndothe, Hai! A thi ndothe)",
+        "A nga si do nnditsha ndi ndothe.",
+        "Thi sali ndi ndothe, Na kathihi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndo lindela u pfa zwine wa zwi funa.",
+        "Nda mangala nda ri, Murena U si hangwe.",
+        "Zwothe zwine wa zwi amba zwi a difha,",
+        "Iwe tshisima tshi re na mudifho muhulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A thi ndothe nandi! A thi ndothe!",
+        "(Hai! A thi ndothe, Hai! A thi ndothe)",
+        "A nga si do nnditsha ndi ndothe.",
+        "Thi sali ndi ndothe, Na kathihi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,57 @@
+{
+  "index": "166",
+  "number": 166,
+  "title": "Leswika La Bosafelego",
+  "title_english": "Rock Of Ages",
+  "hymnal_references": "CH 474",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "‘Swika la bosafeleng",
+        "Ke iphihle go wena",
+        "A meetse le madi ao",
+        "A tšwang hlakoreng",
+        "A a mphodiše dibe",
+        "Mpoloke mo melatong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga se ka maatla a ka",
+        "Nka lokiša melato",
+        "Le ge ke sa ikhutše",
+        "Keledi di tšhologa",
+        "Ga go tokišo sebeng",
+        "Ge e se wena fela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ga ke na selo go nna",
+        "Ke kgomaretše wena",
+        "Ke hloka go apešwa",
+        "Ke hloka tšhegofatšo",
+        "Ke fofela motsweding",
+        "Nhlatšwe Morena ke'a hwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge ke sa le bophelong",
+        "Ke bodulala ke hwa",
+        "Ge ke ya le leswiswing",
+        "Ke letile kahlolo",
+        "Swika la bosafeleng",
+        "Ke iphihle go wena"
+      ]
+    }
+  ]
+}

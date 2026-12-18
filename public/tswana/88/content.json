@@ -1,0 +1,80 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Se Mphete",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Se Mphete Mmoloki Oa Me,",
+        "Kea Go rapela;",
+        "Fa O etela ba bangwe,",
+        "Se mphete le nna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Jeso, O nkutlwe telong;",
+        "Fa O etela ba bangwe,",
+        "Se mphete le nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E Re Teroneng Ya Tshwaro",
+        "Ke gololege;",
+        "Ke khubame ka boingotlo,",
+        "Nthusa tumelong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Jeso, O nkutlwe telong;",
+        "Fa O etela ba bangwe,",
+        "Se mphete le nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E Re Ka Ke Ikanya Wena,",
+        "Ke tla Go batla;",
+        "Mphodisa moya o dintho,",
+        "Tshwarong mpoloka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Jeso, O nkutlwe telong;",
+        "Fa O etela ba bangwe,",
+        "Se mphete le nna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O Motswedi Wa Kgomotso,",
+        "Go gaisa tsotlhe;",
+        "Ga ke na ope lefatshing:",
+        "Ke Wena fela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Jeso, O nkutlwe telong;",
+        "Fa O etela ba bangwe,",
+        "Se mphete le nna."
+      ]
+    }
+  ],
+  "revision": 1
+}

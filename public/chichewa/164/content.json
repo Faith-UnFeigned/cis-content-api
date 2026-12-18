@@ -1,0 +1,39 @@
+{
+  "index": "164",
+  "number": 164,
+  "title": "Pa Mapazi Ake Yesu",
+  "title_english": "At The Feet Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pa mapazi ake Yesu, Ndimva mau akewo!",
+        "Ee, pafupi ndi Ambuye, N’khale nthawi zonsezo;",
+        "Pa mapazi ake Yesu, Ndiyang’ana m’mbuyomo,",
+        "Ee, chikondi chake chonse, Chakopadi mtimanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pa mapazi ake Yesu, Malo opambanawo;",
+        "Ndisiyepo tchimo langa, Ndi kupeza mpumulo;",
+        "Pa mapazi ake Yesu, Ndimalira mtimanga,",
+        "Pomwe ndimapeza nsisi, Tsiku lili lonselo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inu Yesu mndidalitse, Ndigwadira Inuyo;",
+        "Muyang’anetu pa ine, Nane ndikuoneni;",
+        "Ndikhaletu nawo mtima, Monga Yesu Mbuyeyo,",
+        "Ndionetseretu Yesu, Chilungamo changacho."
+      ]
+    }
+  ],
+  "revision": 1
+}

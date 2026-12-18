@@ -1,0 +1,68 @@
+{
+  "index": "004",
+  "number": 4,
+  "title": "U a da",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A’difha mafhungo ndevheni ya mudali, e kule-kule na hayani",
+        "Hu tsini-tsini-ha u vhuya ha Murena, na muvhuso U a da nawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da, U a da nga u tavhanya, U a da fhano shangoni;",
+        "Vhatshimbili vha do dzhena hayani, musi Yesu a tshi vhuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vho faho kale-kale vho lala zwaloni, vha do vuwa zwaloni zwavho;",
+        "Vhothe vhare lwanzheni lu re na maanda, vha do vhu wana vhutshilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da, U a da nga u tavhanya, U a da fhano shangoni;",
+        "Vhatshimbili vha do dzhena hayani, musi Yesu a tshi vhuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ri do di tangana ngei shangoni liswa, ri tshi do imba ro takala;",
+        "Vhane vha bva kule na kha mashango othe, ri do rabela Mudzimu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da, U a da nga u tavhanya, U a da fhano shangoni;",
+        "Vhatshimbili vha do dzhena hayani, musi Yesu a tshi vhuya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Haleluya Amen Haleluya Amen, ri do swika nga u tavhanya;",
+        "Fhatuwa u fulufhele Murena khotsi, U a da Murena na khare."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U a da, U a da nga u tavhanya, U a da fhano shangoni;",
+        "Vhatshimbili vha do dzhena hayani, musi Yesu a tshi vhuya."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,89 @@
+{
+  "index": "014",
+  "number": 14,
+  "title": "Ah Ekwa Dipeni Di E Wa",
+  "title_english": "Hear The Pennies Dropping",
+  "hymnal_references": "CS 573",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwa tshelet 'e tshelwa",
+        "E kwa ge e wa",
+        "Ke ya Jeso yohle",
+        "e fiwe yena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khenkhe! Khenkhe!",
+        "Khenkhe! Khenkhe!",
+        "\"E kwa e tshelwa",
+        "Ke ya Jeso yohle",
+        "E fiwe yena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khenkhe! Khenkhe!",
+        "Bjalo ke moneelo",
+        "O fiago Morwa",
+        "Ke bananyana"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khenkhe! Khenkhe!",
+        "Khenkhe! Khenkhe!",
+        "\"E kwa e tshelwa",
+        "Ke ya Jeso yohle",
+        "E fiwe yena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re le bananyana",
+        "re tliša peni",
+        "Mohla re godile",
+        "re tliše kudu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khenkhe! Khenkhe!",
+        "Khenkhe! Khenkhe!",
+        "\"E kwa e tshelwa",
+        "Ke ya Jeso yohle",
+        "E fiwe yena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ge re sena selo",
+        "re mofe 'rato",
+        "O tlo thaba kudu",
+        "a amogele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khenkhe! Khenkhe!",
+        "Khenkhe! Khenkhe!",
+        "\"E kwa e tshelwa",
+        "Ke ya Jeso yohle",
+        "E fiwe yena"
+      ]
+    }
+  ]
+}

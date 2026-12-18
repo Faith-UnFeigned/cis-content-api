@@ -1,0 +1,48 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "Un Muhero Ruodh Polo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Un muhero Ruodh polo,",
+        "Weruru kuwuotho ka;",
+        "Wendewa omedo duong`",
+        "Ni Yesu ma Jawarwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wan wadwaro piny maber,",
+        "Kaka kwerewa machon;",
+        "Yesu e motelonwa,",
+        "Obedo Jakwath mang`won."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kik waluor masiche wuoth,",
+        "thurwa koro chiegini;",
+        "Wanane Jatelowa,",
+        "Ok nowewa nyaka chieng`."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wuothuru, Jowetewa;",
+        "Kik wariwre e wang`yo;",
+        "Yueyo to oritowa,",
+        "Wanacham mwandu kuno."
+      ]
+    }
+  ],
+  "revision": 2
+}

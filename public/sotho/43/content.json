@@ -1,0 +1,48 @@
+{
+  "index": "043",
+  "number": 43,
+  "title": "Ho Robala Ho Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Robala ts’epong ho Jesu,",
+        "Moo ho seng motho ea ka llang;",
+        "Khatholohong e monate,",
+        "Sera se ke ke sa u ts’osa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Robala ho Jesu Hantle,",
+        "Uena mootseli joale!",
+        "Ea ts’epileng ho phomola,",
+        "Lehlohonolong kamehla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Robala Khotsong Ea Hae!",
+        "Tsoho ea Hae e leng ts’epo;",
+        "Ha ho ts’abo, malimabe,",
+        "Hona matleng a ’Moloki."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Robala ’me u tla tsoha,",
+        "Ha lekolilo le tla lla;",
+        "U robe tlamo lebitleng,",
+        "U tsohe u le ea sa shoeng."
+      ]
+    }
+  ],
+  "revision": 1
+}

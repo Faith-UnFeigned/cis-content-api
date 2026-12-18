@@ -1,0 +1,68 @@
+{
+  "index": "299",
+  "number": 299,
+  "title": "Timbilu Leti Tsakeke",
+  "title_english": "Always Cheerful",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Timbilu Leti Tsakeke, Kule Na N’unun’uta;",
+        "A Ti Ve Tona Ta Hina, Tatana Wa Tintswalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntsakweni Nkarhi Hinkwawo, Hi Va Ku Vonakaleni;",
+        "Ku Saseken Ka Ndlela Ya Hosi, Ntsakweni Nkarhi Hinkwawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vunene Bya Vufambisi, Bya Tatana Wa Hina;",
+        "Nala U Hava Matimba, Hi Xitshembhiso Xakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntsakweni Nkarhi Hinkwawo, Hi Va Ku Vonakaleni;",
+        "Ku Saseken Ka Ndlela Ya Hosi, Ntsakweni Nkarhi Hinkwawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loko Hi Hambuka Ndlelen, Khombo Ri Hi Rindzele;",
+        "Na Ndzhuti Wa Funengeta, Ku Hela Na Tinsimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntsakweni Nkarhi Hinkwawo, Hi Va Ku Vonakaleni;",
+        "Ku Saseken Ka Ndlela Ya Hosi, Ntsakweni Nkarhi Hinkwawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Va Tsaka Nkarhi Hinkwawo, Endleleni Yo Basa;",
+        "A Hi Rhandzen Swo Lulama, Hi Venga Leswo Biha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntsakweni Nkarhi Hinkwawo, Hi Va Ku Vonakaleni;",
+        "Ku Saseken Ka Ndlela Ya Hosi, Ntsakweni Nkarhi Hinkwawo."
+      ]
+    }
+  ]
+}

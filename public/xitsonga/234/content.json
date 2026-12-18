@@ -1,0 +1,68 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Tintsumi Ta Dzunisa",
+  "title_english": "Jesus, The Light Of The World",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tintsumi Ta Dzunisa, Yesu I Rivoningo,",
+        "To Tswariwa Ka Yena, Ku Voninga Misava."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Famba Kuvonakaleni, Ku Vonakaleni Ka Nkateko,",
+        "Loku Ku Nga Ka Nkarhi Hinkwawo, U Voninga Misava."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tsakani N’wina Vanhu, Yesu I Rivoningo,",
+        "Yesu A Dzunisiwe, U Voninga Misava."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Famba Kuvonakaleni, Ku Vonakaleni Ka Nkateko,",
+        "Loku Ku Nga Ka Nkarhi Hinkwawo, U Voninga Misava."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "N’wina Tlangelani Yena, Yesu I Rivoningo,",
+        "Hilaha Ku Nga Heriki, Yesu U Ta Voninga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Famba Kuvonakaleni, Ku Vonakaleni Ka Nkateko,",
+        "Loku Ku Nga Ka Nkarhi Hinkwawo, U Voninga Misava."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hoyozelani Yesu, Yesu I Rivoningo, Yena U Lulamile,",
+        "U Voninga Misava."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hi Famba Kuvonakaleni, Ku Vonakaleni Ka Nkateko,",
+        "Loku Ku Nga Ka Nkarhi Hinkwawo, U Voninga Misava."
+      ]
+    }
+  ]
+}

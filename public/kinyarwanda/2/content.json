@@ -1,0 +1,87 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Umwam'Ageze Kw'Irembo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umwam'ageze kw'irembo,",
+        "Wabambwe ku musaraba;",
+        "Yaje gukorany'abera,",
+        "Babane mw'ijuru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kw'irembo (Kw'irembo),",
+        "Kw'irembo (Kw'irembo),",
+        "Kw'irembo, Ub'ari kw'irembo;",
+        "Nukw'araje (araje), Nukw'araje (araje),",
+        "Kand'ageze kw'irembo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ibyerekana kuza kwe,",
+        "Birihuta kuboneka;",
+        "Kandi tugiye guhabwa,",
+        "Kubaho kw'iteka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kw'irembo (Kw'irembo),",
+        "Kw'irembo (Kw'irembo),",
+        "Kw'irembo, Ub'ari kw'irembo;",
+        "Nukw'araje (araje), Nukw'araje (araje),",
+        "Kand'ageze kw'irembo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntabw'intambar'izashira,",
+        "Ntabw'amahor'azahora,",
+        "Kerek'ibyaha n'urupfu,",
+        "Byatsembwe na Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kw'irembo (Kw'irembo),",
+        "Kw'irembo (Kw'irembo),",
+        "Kw'irembo, Ub'ari kw'irembo;",
+        "Nukw'araje (araje), Nukw'araje (araje),",
+        "Kand'ageze kw'irembo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Maze mw'isi yagizwe nshya,",
+        "Niho tuzabahw'iteka;",
+        "Kudapfa kwakuye gupfa,",
+        "Dushiz'agahinda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kw'irembo (Kw'irembo),",
+        "Kw'irembo (Kw'irembo),",
+        "Kw'irembo, Ub'ari kw'irembo;",
+        "Nukw'araje (araje), Nukw'araje (araje),",
+        "Kand'ageze kw'irembo."
+      ]
+    }
+  ]
+}

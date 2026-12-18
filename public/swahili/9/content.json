@@ -1,0 +1,44 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Mwumbaji Mfalme",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwumbaji Mfalme, vitu vyote vyako,",
+        "Ni kwa ukarimu wako ninabarikiwa,",
+        "Ni kwa ukarimu wako ninabarikiwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Uliyeniumba, Nakutegemea,",
+        "Sina budi kuzisifu hisani zako kuu,",
+        "Sina budi kuzisifu hisani zako kuu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nitatoa Nini? Kwanza vyote vyako,",
+        "Upendo wako wadai moyo wa shukrani,",
+        "Upendo wado wadai moyo wa shukrani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nipewe neema, Niwe na uwezo,",
+        "Wa kuishi kwako, Bwana siku zangu zako,",
+        "Wa kuishi kwako, Bwana siku zangu zako."
+      ]
+    }
+  ],
+  "revision": 1
+}

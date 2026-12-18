@@ -1,0 +1,52 @@
+{
+  "index": "301",
+  "number": 301,
+  "title": "Ku Nga Ri Khale Hosi Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku Nga Ri Khale Hosi Yesu Wa Vuya, U Ta Ku Teka Lava N’wi Tirhelaka;",
+        "Va Hlayiseka Na Milawu Ya Yena, Va Ri a Vumbhoni Bya Yena, Na Savata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlayisa Milawu (Ya Xikwembu)",
+        "Mi Nga Rivali Na Savata (Ya Xikwembu) Mi Tshembeka Ngopfu (Ka Xikwembu), Yesu U Kusuhi Wa Vuya, Hundzukani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Loko A Ta U Ta Fika Hi Rihati, Tintsumi Ta Chaya Timhalamhala;",
+        "Ku Va Ku Twakala Rito Ra Xikwembu, Yi Teka Lava Yi Rhandzaka, Hundzukani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlayisa Milawu (Ya Xikwembu)",
+        "Mi Nga Rivali Na Savata (Ya Xikwembu) Mi Tshembeka Ngopfu (Ka Xikwembu), Yesu U Kusuhi Wa Vuya, Hundzukani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vafi Lava Hlawuriweke Va Pfuka, Lava Hanyaka Va Ta Hundzuriwa;",
+        "Hi Kona Va Nga Ta Hlangana Na Hosi, Swin’we Va Ya Wisa Etilweni, Hundzukani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Hlayisa Milawu (Ya Xikwembu)",
+        "Mi Nga Rivali Na Savata (Ya Xikwembu) Mi Tshembeka Ngopfu (Ka Xikwembu), Yesu U Kusuhi Wa Vuya, Hundzukani."
+      ]
+    }
+  ]
+}

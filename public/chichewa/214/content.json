@@ -1,0 +1,77 @@
+{
+  "index": "214",
+  "number": 214,
+  "title": "Kodi Yesu Asamala",
+  "title_english": "Does Jesus Care?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kodi Yesu asamalira",
+        "Nkasowa cimwemwe;",
+        "Ndikapsinjika ndi kuda nkhawa",
+        "M’njira yonse yaitari?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidziwa amasamala, Inde ndikabvutika;",
+        "Ndithu masana ndi usiku amandisamalirane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kodi yesu asamalitsa",
+        "Mu’siku woopsa,",
+        "Pamene kwada zoopsa zadza,",
+        "Andisamalabe kodi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidziwa amasamala, Inde ndikabvutika;",
+        "Ndithu masana ndi usiku amandisamalirane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kodi Yesu asamalitsa",
+        "Ndikagwa m’mayeso?",
+        "Mwa za cisoni zosapumitsa,",
+        "Misozi usiku wonse?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidziwa amasamala, Inde ndikabvutika;",
+        "Ndithu masana ndi usiku amandisamalirane."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kodi Yesu asamalitsa",
+        "Poleka za dziko,",
+        "Ndiri kuthatha pafupi kufa",
+        "Kodi akundionadi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidziwa amasamala, Inde ndikabvutika;",
+        "Ndithu masana ndi usiku amandisamalirane."
+      ]
+    }
+  ],
+  "revision": 1
+}

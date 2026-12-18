@@ -1,0 +1,54 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Yesu Adza Kuwerenga",
+  "title_english": "When He Cometh",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu adza kuwerenga Ana ’Ke abwino,",
+        "Ngale zake zowalitsa, Okondedwawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ana omwe angonga Nyenyezi za mmwamba,",
+        "Nadza naye mokondwa, Onyezima nye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu adzasonkhanitsa Oyera mu mtima,",
+        "Ana ake onyezima, Okondedwawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ana omwe angonga Nyenyezi za mmwamba,",
+        "Nadza naye mokondwa, Onyezima nye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ana, inde, ana ake Ndi nyenyezi zake;",
+        "Adzakhala owalitsa, Okondedwawo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ana omwe angonga Nyenyezi za mmwamba,",
+        "Nadza naye mokondwa, Onyezima nye."
+      ]
+    }
+  ],
+  "revision": 1
+}

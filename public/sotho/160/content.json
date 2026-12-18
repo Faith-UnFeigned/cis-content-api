@@ -1,0 +1,68 @@
+{
+  "index": "160",
+  "number": 160,
+  "title": "Ke Boloketsoe Jesu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke bolokeloe Jesu, Ka matla ’Molimo;",
+        "Ke tsehetsoe lefats’eng, Likhatong tsa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bolokeloe Jesu, Ke oele maotonga Hae;",
+        "Ha ke lakatse, letho, letho, E ba tsohle-tsohle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke bolokeloe Jesu, Ke etse thato ’Hae;",
+        "Ke thabele Moreneng, Mosebetsing oa Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bolokeloe Jesu, Ke oele maotonga Hae;",
+        "Ha ke lakatse, letho, letho, E ba tsohle-tsohle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke bolokeloe Jesu, Khaohanong ea lefats’e;",
+        "Ee ikokobelitse, Ka pelo e hloekileng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bolokeloe Jesu, Ke oele maotonga Hae;",
+        "Ha ke lakatse, letho, letho, E ba tsohle-tsohle."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ke bolokeloeJesu, Ke be oa Hae hohle;",
+        "E be ka ho sa feleng, Ke be oa Hae feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke bolokeloe Jesu, Ke oele maotonga Hae;",
+        "Ha ke lakatse, letho, letho, E ba tsohle-tsohle."
+      ]
+    }
+  ],
+  "revision": 1
+}

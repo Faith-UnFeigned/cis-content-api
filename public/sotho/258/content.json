@@ -1,0 +1,32 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Tumelo E Phelang",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Molao o batla tumelo e le ’ngoe e phelileng;",
+        "E e reng Molimo Oa re: Mesebetsi e phelileng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Morena; U re ts’oarele molao oa Hau o robiloe,",
+        "Oona oa halalela ’me ha re o utloisise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ts’oarela tlolo ea rona, Tlosa bokhopo ba rona.",
+        "Thusa ka baka la Mora, Re boloke molao hape"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,69 @@
+{
+  "index": "118",
+  "number": 118,
+  "title": "Apele Fyonse",
+  "title_english": "Jesus Paid It All",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ye-su anjeba 'ti, \"Maka taukwete;",
+        "Pe-mpula upepe, Le-ta fyonse 'ko ndi.'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A-pele fyonse, I-ne ndi wakwe,",
+        "Bu-bi e bwafitishe, Nde-bu-ta nge mpemba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni-we weka mfumu, U-wa-kwata maka,",
+        "Ku-po-sha malwele, Ku-na-sho mutima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A-pele fyonse, I-ne ndi wakwe,",
+        "Bu-bi e bwafitishe, Nde-bu-ta nge mpemba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na-ngula nshakwata, Ica-kumupela;",
+        "Sa-mfye fyakufwala, Mu mu-lopa obe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A-pele fyonse, I-ne ndi wakwe,",
+        "Bu-bi e bwafitishe, Nde-bu-ta nge mpemba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku-ci-puna cobe, E-ko nkeminina;",
+        "Nka-tu-le citebo, Pa-ma-kasa yobe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A-pele fyonse, I-ne ndi wakwe,",
+        "Bu-bi e bwafitishe, Nde-bu-ta nge mpemba."
+      ]
+    }
+  ],
+  "revision": 1
+}

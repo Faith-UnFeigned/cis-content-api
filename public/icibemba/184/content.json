@@ -1,0 +1,39 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "Angeni Mfumuyaisa",
+  "title_english": "Joy To The World",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Angeni Mfumu yaisa! Natu isengele,",
+        "Tute ya-ni she ci fulo,",
+        "Bapanonse bembe, bapanonse bembe,",
+        "Bapa bapa-nonse-bembe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Angeni Mfumu yateka! Bantu bonse bembe,",
+        "Menshi-ma-bwe-mpili sha-nge",
+        "Nafimbisho lwimbo, nafimbisho lwimbo",
+        "Nafi Nafi-mbisho lwimbo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nomba line aleteka cine, necikuku,",
+        "Abe-na fya-lo be-shi-be",
+        "Ubukata bwakwe, Bololoke bwakwe",
+        "Uku uku-temwa kwakwe."
+      ]
+    }
+  ],
+  "revision": 1
+}

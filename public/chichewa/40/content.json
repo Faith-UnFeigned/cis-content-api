@@ -1,0 +1,84 @@
+{
+  "index": "040",
+  "number": 40,
+  "title": "Poyenda Ndi Mbuye",
+  "title_english": "Trust And Obey",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Poyenda ndi Mbuye, mkuwala kwakeko, Aunikira m’njira mwathu;",
+        "Pakugwira ntchito amakhala nafe, Ndi onse amene amvera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khulupira, palibenso njira, Yakukondwa mwa Yesu,",
+        "Komatu kumvera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mthunzi sungagwetu, pena mtambo mmwamba, Komatu azipirikitsa;",
+        "Nkhawa ndi chisoni zidzachoka ngati, Tikhulupira ndi kumvera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khulupira, palibenso njira, Yakukondwa mwa Yesu,",
+        "Komatu kumvera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chifukwa cha ntchito ndi zisoni zathu, Adzatilipira mokwana;",
+        "Kopandanso imfa, kapena kukwiya, Tidzadalitsika pomvera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khulupira, palibenso njira, Yakukondwa mwa Yesu,",
+        "Komatu kumvera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sitingadziwetu zachikondi chake, Mpaka titadziperekatu;",
+        "Chifukwa chifundo ndi chimwemwe chake, Amapatsa anthu omvera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khulupira, palibenso njira, Yakukondwa mwa Yesu,",
+        "Komatu kumvera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Pompo m’chiyanjano tidzakhala naye, Kapena kuyenda ndi Iye;",
+        "Ndipo tidzachita chifuniro chake, Tidzakhala omvera ndithu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khulupira, palibenso njira, Yakukondwa mwa Yesu,",
+        "Komatu kumvera."
+      ]
+    }
+  ],
+  "revision": 1
+}

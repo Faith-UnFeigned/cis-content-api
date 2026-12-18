@@ -1,0 +1,42 @@
+{
+  "index": "271",
+  "number": 271,
+  "title": "Zibi Zyako Nozi Subila",
+  "title_english": "Though Your Sins Be As Scarlet",
+  "hymnal_references": "CS 79",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Zibi zyako nozivula, Ziya ku tubizigwa,",
+        "Zibi zyako nozivula, Zya ku tubizigwa.",
+        "Mbuli bulowa zisalale, Zila tuba bu,",
+        "Zibi zyako nozivula, Zibi zyako nozivula,",
+        "Ziya ku tubizigwa, Ziya ku tubizigwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Komvwa Mwami ulaita, Kopiluka kwa Leza,",
+        "Komvwa Mwami ula ita, Kopiluka kwa Leza,",
+        "Mwami Siluse lupati, lwa luyando,",
+        "Komvwa Mwami ulaita, Komvwa Mwami ula ita,",
+        "Kopiluka kwa Leza, Kopilika kwa Leza."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ula lekelela zibi, Aku ziluba lyonse,",
+        "Ula lekelela zibi, aku ziluba lyonse,",
+        "Ula baita bantu bonse, Ula&#213;mba Leza,",
+        "Ula lekelela zibi, Ula lekelela zibi,",
+        "Aku ziluba lyonse, aku ziluba lyonse."
+      ]
+    }
+  ]
+}

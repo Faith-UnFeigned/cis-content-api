@@ -1,0 +1,38 @@
+{
+  "index": "338",
+  "number": 338,
+  "title": "Ndater'Ase Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndater'ase Yeso, As'obuya bwaye,",
+        "Nigo nkonyora ogosesenigw'as'are;",
+        "Natoter'ase Yeso ekengw'anso kiaye,",
+        "Aiteret'amanyinga Omokonyi one."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndater'ase Yeso amatuko onsi,",
+        "Kondanyare koinyor'obuya bwaye bwonsi;",
+        "Ndater'ase Yeso nony'as'emechando,",
+        "Ere nadende ase amaboko Aye."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndater'se Yeso, Gonkogend'enchera,",
+        "Ning'use orogendo, ng'ike asare;",
+        "Nainche ninsoe egesieri keria,",
+        "Nimoterere Yeso, Igoro botambe."
+      ]
+    }
+  ],
+  "revision": 2
+}

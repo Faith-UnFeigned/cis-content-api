@@ -1,0 +1,84 @@
+{
+  "index": "331",
+  "number": 331,
+  "title": "Gosira Korw'ase Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Gosira korw'ase Yeso,",
+        "Gochia ase abe;",
+        "Gosira botuko 'Mobaso,",
+        "Gosira aye bweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gosira korw'ase Yeso,",
+        "korw'obwanchani bwaye;",
+        "Ng'ora eker'agokorangeria,",
+        "Ngosir'ore korw'as'Are."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gosira korw' ase Yeso,",
+        "'Yorakogusuyie;",
+        "Gosira botuko 'mobaso,",
+        "Gosira korwa as'Are."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gosira korw'ase Yeso,",
+        "korw'obwanchani bwaye;",
+        "Ng'ora eker'agokorangeria,",
+        "Ngosir'ore korw'as'Are."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gosira korw' ase Yeso,",
+        "kogenda moeneno;",
+        "Gosira botuko 'mobaso,",
+        "Gochia 'ngongo chi'obobe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gosira korw'ase Yeso,",
+        "korw'obwanchani bwaye;",
+        "Ng'ora eker'agokorangeria,",
+        "Ngosir'ore korw'as'Are."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Gosira korw' ase Yeso,",
+        "Malaika beumia;",
+        "Ning'otera' somogoko,",
+        "korw'as'endib'etambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gosira korw'ase Yeso,",
+        "korw'obwanchani bwaye;",
+        "Ng'ora eker'agokorangeria,",
+        "Ngosir'ore korw'as'Are."
+      ]
+    }
+  ],
+  "revision": 2
+}

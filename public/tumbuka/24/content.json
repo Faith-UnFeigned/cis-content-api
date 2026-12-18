@@ -1,0 +1,101 @@
+{
+  "index": "024",
+  "number": 24,
+  "title": "Nkhukhumbiska Imwe",
+  "title_english": "I Need Thee Every Hour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khukhumbiska Imwe",
+        "Fumu yane Ndimwe mwekha",
+        "Pera m'kupa mtende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhukhumba Imwe",
+        "Sono na mazuwa ghose;",
+        "Mundovwire a Yesu",
+        "Nkhwiza kwinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhukhumbiska lImwe,",
+        "Mkhale nane;",
+        "Ntha ndingatondeka",
+        "Imwe m lipo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhukhumba Imwe",
+        "Sono na mazuwa ghose;",
+        "Mundovwire a Yesu",
+        "Nkhwiza kwinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhukhumbiska imwe",
+        "Mukukondwa,",
+        "Na mkuwinya wuwo",
+        "Ntha nkhufwasa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhukhumba Imwe",
+        "Sono na mazuwa ghose;",
+        "Mundovwire a Yesu",
+        "Nkhwiza kwinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nkhukhumbiska lmwe,",
+        "M'ndisambizge; Mapangano",
+        "Ghose ghafiskike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhukhumba Imwe",
+        "Sono na mazuwa ghose;",
+        "Mundovwire a Yesu",
+        "Nkhwiza kwinu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nkhukhumbiska Imwe,",
+        "Mwa watuwa,",
+        "Mundikumbukenge,",
+        "Ndiwe winu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkhukhumba Imwe",
+        "Sono na mazuwa ghose;",
+        "Mundovwire a Yesu",
+        "Nkhwiza kwinu."
+      ]
+    }
+  ]
+}

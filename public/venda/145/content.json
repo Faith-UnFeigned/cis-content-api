@@ -1,0 +1,65 @@
+{
+  "index": "145",
+  "number": 145,
+  "title": "Ni Songo Hana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni songo tou hana, mushumo muhulu,",
+        "Ni vhe no no luga, musi ni tshi runwa,",
+        "Ene nga tshilidzi u khou ni vhidza,",
+        "Mune wa tadulu, U ruma inwi-ha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Idani ni songo mangala,",
+        "Idani ni de mushumoni,",
+        "Ni songo mangala ni sa do shoniswa,",
+        "Nga u hana hanu na latwa tadulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni songo tou hana, ni tshi vhidzwa zwino,",
+        "Ndi kale no hana, tavhanyani zwino,",
+        "Masimu o vhibva, vhakani a vha-ho,",
+        "Mushumo wa Yesu, ni u takalele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Idani ni songo mangala,",
+        "Idani ni de mushumoni,",
+        "Ni songo mangala ni sa do shoniswa,",
+        "Nga u hana hanu na latwa tadulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni songo tou hana, ndi khombo u bvafha,",
+        "Wa vhenga lufuno lu do tuwa tshothe,",
+        "Tshilidzi tshi hone, no sumbwa tadulu,",
+        "Yesu o lindela, adani ni hangwelwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Idani ni songo mangala,",
+        "Idani ni de mushumoni,",
+        "Ni songo mangala ni sa do shoniswa,",
+        "Nga u hana hanu na latwa tadulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

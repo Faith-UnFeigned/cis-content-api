@@ -1,0 +1,68 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Nmbusi Wethu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ingoma ezimnandi, Ngelanga elihle",
+        "Sibonga uMsindisi, Ngenhlalo neNdlela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonga... bonga uMsindisi wethu",
+        "Bonga... bonga Ubukhosi bAkhe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Waye thanda’ abantwana, Nxa elapha phansi;",
+        "Noma esezulwini, Loku ebathanda"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonga... bonga uMsindisi wethu",
+        "Bonga... bonga Ubukhosi bAkhe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sithanda ukuMbonga, Sizw’ indaba yAkhe",
+        "Nxa esahlala lapha Khona eGalile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonga... bonga uMsindisi wethu",
+        "Bonga... bonga Ubukhosi bAkhe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O’ Nkos’ eBusisiwe! Siya guqa kuWe",
+        "Sicela ukusizwa, Siphilele Wena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bonga... bonga uMsindisi wethu",
+        "Bonga... bonga Ubukhosi bAkhe"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "151",
+  "number": 151,
+  "title": "Chantez l’Éternel",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chantez l’Éternel, votre Dieu, Alléluia !",
+        "Vous les saints, vivant en ces lieux, Alléluia !",
+        "Et les anges dans les cieux, Alléluia !",
+        "Célébrez ses dons merveilleux ! Alléluia !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Proclamez dans tout l’univers, Alléluia !",
+        "Au ciel et sur la terre entière, Alléluia !",
+        "D’âge en âge, acclamez sa grandeur, Alléluia !",
+        "N’oubliez jamais sa splendeur! Alléluia !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Louez Dieu, tous ses bienheureux, Alléluia !",
+        "Son pardon toujours gracieux, Alléluia !",
+        "Sa compassion et sa charité, Alléluia !",
+        "Se prolongent à perpétuité. Alléluia !"
+      ]
+    }
+  ],
+  "revision": 1
+}

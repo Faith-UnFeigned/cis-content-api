@@ -1,0 +1,41 @@
+{
+  "index": "186",
+  "number": 186,
+  "title": "Mfumu Twalongana",
+  "title_english": "Lord We Have Met",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfumu twalo-ngana, Mung'a-nda ye-nwiyi;",
+        "Ise-ni Mfu-mu mwi-kale pamo-fye na-ifwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imi-tima-yesu ile-mufwa-isha;",
+        "Ne mi-pashi yesu nayo, Ile-muli-lila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Umu-pashi wesu, Leke-ni u-twalwe,",
+        "Uku-mfwa ma-shiwi yesu, Twika-le na-imwe,"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tufu-mishe-nipo ifya-bipa-fyonse.",
+        "Kuti ngamwa-isa Mfumu, Mutu-sende kwenu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,47 @@
+{
+  "index": "184",
+  "number": 184,
+  "title": "Thabang Lefaseng",
+  "title_english": "Joy To The World",
+  "hymnal_references": "AH 403 CH 189",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thabang Morena o a tla",
+        "Amogelang Kgoši",
+        "Pelo tšohle di lokišwe",
+        "Go tsebišwe ka lerato",
+        "Le hlago e opele, Le hago e opele",
+        "Le hla... le hlag 'e opele"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Thabang Moren ‘o tlo buša",
+        "Batho ba opele",
+        "Mašemong, meetseng, matlapeng",
+        "Mebotong le mabaleng",
+        "Go tumišwe gape, Go tumišwe gape",
+        "Go tu... go tumišwe gape"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O tlo buša lefaseng",
+        "Batho ba tlo šupa",
+        "Kgalalelo toko ya 'Gwe",
+        "Kgalalelo le mogau",
+        "Le go loka ga 'Gwe",
+        "Bo botse bja rato",
+        "bo botse bja rato, Bo botse",
+        "Bo botse bja lerato"
+      ]
+    }
+  ]
+}

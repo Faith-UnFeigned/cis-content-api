@@ -1,0 +1,84 @@
+{
+  "index": "190",
+  "number": 190,
+  "title": "Zita Rino Kosha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tora zita rake Jesu",
+        "Iwe mwana wenhamo",
+        "Rinozokupa zororo",
+        "Tora ufambe naro"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita ri... nokosha",
+        "Rinotipa rufaro",
+        "Zita ri...nokosha",
+        "Rinotipa rufaro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tora zita rake Jesu",
+        "Riwe chidziwiriro",
+        "Kana wave muzviyedzo",
+        "Ridane mum’namato"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita ri... nokosha",
+        "Rinotipa rufaro",
+        "Zita ri...nokosha",
+        "Rinotipa rufaro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tora zita rake Jesu,",
+        "Rinofadza mumwoyo",
+        "Apo achitigashira,",
+        "Tichazomuimbira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita ri... nokosha",
+        "Rinotipa rufaro",
+        "Zita ri...nokosha",
+        "Rinotipa rufaro"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tichapfugamira Jesu",
+        "Towa pamberi pake",
+        "Tomupfekedza chirenba",
+        "Tapedza rwendo rwedu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zita ri... nokosha",
+        "Rinotipa rufaro",
+        "Zita ri...nokosha",
+        "Rinotipa rufaro"
+      ]
+    }
+  ],
+  "revision": 1
+}

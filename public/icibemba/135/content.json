@@ -1,0 +1,69 @@
+{
+  "index": "135",
+  "number": 135,
+  "title": "Nalikutemwa",
+  "title_english": "I Love Thee Better Lord",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nalikutemwa we Mfumu, Ukucila fyonse,",
+        "Pamutendyo yo wampela, Ushingonaulwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tatulati twebwe fyonse, Fyakutemwa kobe",
+        "Tatulati twebwe fyonse, Fyamulopa obe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ninjishiboli mupepi, Nokucila fyonse;",
+        "Nelintu ntontonkanyeci, Mutima 'sekela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tatulati twebwe fyonse, Fyakutemwa kobe",
+        "Tatulati twebwe fyonse, Fyamulopa obe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wambikila mo buseko, Eco ndesekela;",
+        "Kwabulo kutemwa kwenu, nga teti nsekele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tatulati twebwe fyonse, Fyakutemwa kobe",
+        "Tatulati twebwe fyonse, Fyamulopa obe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "We mfumu yandi Katula! Ngacabefi nomba,",
+        "Tacakacilyo busuma, 'Lyo tukamonana?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tatulati twebwe fyonse, Fyakutemwa kobe",
+        "Tatulati twebwe fyonse, Fyamulopa obe"
+      ]
+    }
+  ],
+  "revision": 1
+}

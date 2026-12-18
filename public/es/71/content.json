@@ -1,0 +1,84 @@
+{
+  "index": "071",
+  "number": 71,
+  "title": "Cada cosa hermosa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A cada flor que se abre,",
+        "al ave musical,",
+        "vistió de tonos bellos,",
+        "el Padre Celestial."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,",
+        "es la obra sin igual",
+        "del grande Creador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Montañas majestuosas,",
+        "el río al correr,",
+        "la paz del sol poniente,",
+        "el bello amanecer."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,",
+        "es la obra sin igual",
+        "del grande Creador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "El viento del invierno,",
+        "la brisa estival,",
+        "los frutos en el huerto,",
+        "el fresco manantial."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,",
+        "es la obra sin igual",
+        "del grande Creador."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nos concedió la vista",
+        "y labios para hablar",
+        "del Creador eterno",
+        "que tanto pudo amar."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,",
+        "es la obra sin igual",
+        "del grande Creador."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "440",
+  "number": 440,
+  "title": "Quiero, Jesús, contigo andar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Quiero, Jesús, contigo andar,",
+        "y en tu servicio trabajar;",
+        "dime el secreto de saber",
+        "llevar mis cargas con placer."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Haz que mi lengua sepa hablar",
+        "solo el lenguaje del amor,",
+        "y al extraviado pueda guiar",
+        "hasta el redil de mi Pastor."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tenme a tu lado, enséñame",
+        "a ser paciente, noble y fiel;",
+        "que en tus pisadas pueda andar,",
+        "y al abatido consolar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dame del cielo aquella fe",
+        "que en la tormenta ve la luz.",
+        "Colme mi alma tu bondad,",
+        "y viva siempre con tu paz."
+      ]
+    }
+  ],
+  "revision": 1
+}

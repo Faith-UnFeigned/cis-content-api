@@ -1,0 +1,73 @@
+{
+  "index": "113",
+  "number": 113,
+  "title": "Ita",
+  "title_english": "Calling",
+  "hymnal_references": "CS 76 AH 181 CH 563 SDAH 287",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ulakombelezya Jesu siluse, Boola iwe a ndime,",
+        "Atumutambule mumyoyo yesu, Ulatukombelezya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boola&#201;.Boola, Inywe nomukatede",
+        "Boola Boola",
+        "Jesu Mufutuli Ulamuita, Uita babi boola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tulindilanzi Jesu ulaita, Ulatuita toonse,",
+        "Tumukilanzi kutambula luse, luse lwa Mufutuli;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boola&#201;.Boola, Inywe nomukatede",
+        "Boola Boola",
+        "Jesu Mufutuli Ulamuita, Uita babi boola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ciindi camana katulibambila, Tulibambile toonse,",
+        "Izuba lyabbila lufu lwaswena, Tutafwi mucibi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boola&#201;.Boola, Inywe nomukatede",
+        "Boola Boola",
+        "Jesu Mufutuli Ulamuita, Uita babi boola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ko yeya luyando ndwakasyomezya, Kuli ndiwe andime,",
+        "Nakuba twakabisya ulatwita, Ulatuengelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Boola&#201;.Boola, Inywe nomukatede",
+        "Boola Boola",
+        "Jesu Mufutuli Ulamuita, Uita babi boola."
+      ]
+    }
+  ]
+}

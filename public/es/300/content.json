@@ -1,0 +1,84 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "Lejos de mi Padre Dios",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lejos de mi Padre Dios,",
+        "por Jesús hallado,",
+        "por su gracia y por su amor",
+        "solo fui salvado."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En Jesús, mi Señor,",
+        "es mi gloria eterna;",
+        "él me amó y me salvó",
+        "en su gracia tierna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "En Jesús, mi Salvador,",
+        "pongo mi confianza;",
+        "toda mi necesidad",
+        "suple en abundancia."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En Jesús, mi Señor,",
+        "es mi gloria eterna;",
+        "él me amó y me salvó",
+        "en su gracia tierna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Cerca de mi buen Pastor",
+        "vivo cada día;",
+        "toda gracia en ti, Señor,",
+        "halla el alma mía."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En Jesús, mi Señor,",
+        "es mi gloria eterna;",
+        "él me amó y me salvó",
+        "en su gracia tierna."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Guárdame, Señor Jesús,",
+        "para que no caiga;",
+        "cual sarmiento de la vid,",
+        "vida de ti traiga."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "En Jesús, mi Señor,",
+        "es mi gloria eterna;",
+        "él me amó y me salvó",
+        "en su gracia tierna."
+      ]
+    }
+  ],
+  "revision": 1
+}

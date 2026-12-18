@@ -1,0 +1,48 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Vuka, Moya Wam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vuka, khuthala moya wam,",
+        "Qhubela phambili;",
+        "Batsho njalo ezulwini,",
+        "Naso isitsaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Leli lizwi lika-Thixo",
+        "Elikubizayo;",
+        "Nguye onika umvuzo",
+        "Kuw’ okhutheleyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Maninzi ke amangqina",
+        "Akubonelayo;",
+        "Yeka indlela zalapha,",
+        "Tsalela phezulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Singeniswe ngu-msindisi",
+        "Wazo zonk’ izizwe;",
+        "Sobeka ezinyaweni",
+        "Lowo mvuzo wethu."
+      ]
+    }
+  ],
+  "revision": 1
+}

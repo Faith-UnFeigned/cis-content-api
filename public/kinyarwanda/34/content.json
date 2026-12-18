@@ -1,0 +1,79 @@
+{
+  "index": "034",
+  "number": 34,
+  "title": "Nimbon'Amahoro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nimbon'amahoro",
+        "yomboka nk'uruzi,",
+        "Naho naba mfit'ishavu,",
+        "Uko mba kose,",
+        "Njya nkunda kuvuga Nti:",
+        "Nguwe neza mu mutima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni neza (ni neza) ndatuje (ndatuje);",
+        "Ko nguwe neza mu mutima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Satani n'antera,",
+        "Nkagira n'ibyago,",
+        "Nkomezwa no kwiringira,",
+        "Kuko Kristo yabonye ko nd'intebyi;",
+        "Ni ko kumvir'amaraso ye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni neza (ni neza) ndatuje (ndatuje);",
+        "Ko nguwe neza mu mutima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nshima cyane kuko mbabariw'ibyaha,",
+        "Nta na kimwe cyasigaye;",
+        "Byabambanywe nawe ku musaraba;",
+        "Mutima wanjye shim'Umwami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni neza (ni neza) ndatuje (ndatuje);",
+        "Ko nguwe neza mu mutima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwami tebuts'umuns'uzagarukaho,",
+        "Ubw'ibicu bizarundwa,",
+        "Impand'ivuze,",
+        "Umwam'amanuke Nti:",
+        "Nguwe neza mu mutima."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni neza (ni neza) ndatuje (ndatuje);",
+        "Ko nguwe neza mu mutima."
+      ]
+    }
+  ]
+}

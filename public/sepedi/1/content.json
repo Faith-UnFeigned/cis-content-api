@@ -1,0 +1,85 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Letša Phalafala Moleti",
+  "title_english": "Watchman, Blow The Gospel Trumpet",
+  "hymnal_references": "AH 350 CH 613",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Letša phalafal'a efangedi",
+        "Bohle ba kgalemelwe",
+        "Bohle ba kwago molaetša",
+        "Ba ikokobetše ba phele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Letša phalafala moleti",
+        "Ekwagale kgole",
+        "Modimo o a go roma",
+        "Lokolla ba tlemilwego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "E kwagale dithabeng",
+        "le gona mafelong ohle",
+        "Lewatle le tumiše",
+        "Phološo e thabišago"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Letša phalafala moleti",
+        "Ekwagale kgole",
+        "Modimo o a go roma",
+        "Lokolla ba tlemilwego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "E letšeng le mebileng",
+        "moo go lego batimedi",
+        "Dilo tšohle di lokišitšwe",
+        "Tate o ba letile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Letša phalafala moleti",
+        "Ekwagale kgole",
+        "Modimo o a go roma",
+        "Lokolla ba tlemilwego"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Leletša ba lego mathateng",
+        "Ba lakatšago go phološwa",
+        "Ekwang taletšo ya M'phološi",
+        "Yeo e rego etlang keno go nna"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Letša phalafala moleti",
+        "Ekwagale kgole",
+        "Modimo o a go roma",
+        "Lokolla ba tlemilwego"
+      ]
+    }
+  ]
+}

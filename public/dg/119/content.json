@@ -1,0 +1,38 @@
+{
+  "index": "119",
+  "number": 119,
+  "title": "Saint-Esprit, écoute",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Saint-Esprit, écoute,",
+        "Inspire nos chants.",
+        "Écarte le doute",
+        "Loin de tes enfants."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Saint-Esprit, inspire",
+        "Ton peuple à genoux.",
+        "Sous ton seul empire,",
+        "Ce moment est doux."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Saint-Esprit, vient vivre",
+        "En nous qui prenons",
+        "Le pain de ton livre.",
+        "Nous te bénissons."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,56 @@
+{
+  "index": "139",
+  "number": 139,
+  "title": "Uliniimbie Tena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uliniimbie tena, neno la uzima,",
+        "Uzuri wake nione, neno la uzima,",
+        "Neno hili zuri, lafundisha kweli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maneno ya, uzima ni, maneno mazuri,",
+        "Maneno ya, uzima ni, maneno mazuri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kristo anatupa sote, neno la uzima,",
+        "Mwenye dhambi asikie, neno la uzima,",
+        "Latolewa bure, tupate wokovu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maneno ya, uzima ni, maneno mazuri,",
+        "Maneno ya, uzima ni, maneno mazuri."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Neno tamu la injili, neno la uzima,",
+        "Lina amani kwa wote, neno la uzima,",
+        "Litatutakasa, kwa haki ya mwana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maneno ya, uzima ni, maneno mazuri,",
+        "Maneno ya, uzima ni, maneno mazuri."
+      ]
+    }
+  ],
+  "revision": 1
+}

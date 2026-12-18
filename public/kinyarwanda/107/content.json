@@ -1,0 +1,76 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Menyesh'Ibya Yesu Byose",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Menyesh'ibya Yesu byose,",
+        "Maz'ubinyandikemo;",
+        "Mbwir'ibye by'ingenzi byose,",
+        "Nezezwa no kubyumva.",
+        "Mbwir'ukw'abamarayika",
+        "baririmbye yavutse,",
+        "Ngw'Icyubahiro ku Mana,",
+        "Amahoro abe mu b'isi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Menyesh'ibya Yesu byose,",
+        "Maz'ubinyandikemo.",
+        "Mbwir'ibye by'ingenzi byose,",
+        "Nezezwa no kubyumva."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mbwira n'ibyo mu butayu,",
+        "N'iminsi yahamaze;",
+        "N'uburyo yageragejwe,",
+        "Agatsind'ibishuko;",
+        "Mbwira n'iby'imirimo ye,",
+        "Vug'uko yababajwe;",
+        "Agahemurwa bamwanze,",
+        "Agahinyurwa nk'impabe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Menyesh'ibya Yesu byose,",
+        "Maz'ubinyandikemo.",
+        "Mbwir'ibye by'ingenzi byose,",
+        "Nezezwa no kubyumva."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mbwir'iby'umusaraba we,",
+        "Uwo bamubambyeho,",
+        "Mbwira n'aho bamuhambye,",
+        "Mbwira n'uko yazutse,",
+        "N'urukundo ruhebuje,",
+        "Ntacyo narugeraho.",
+        "Dore, ndababaye,",
+        "mbwira iby'urukundo rwancunguye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Menyesh'ibya Yesu byose,",
+        "Maz'ubinyandikemo.",
+        "Mbwir'ibye by'ingenzi byose,",
+        "Nezezwa no kubyumva."
+      ]
+    }
+  ]
+}

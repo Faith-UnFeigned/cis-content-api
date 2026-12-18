@@ -1,0 +1,56 @@
+{
+  "index": "066",
+  "number": 66,
+  "title": "Le Monate Letsatsi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Le Monate, Tsatsi Ja Go Itlhaolela Modimo;",
+        "A pelo e e ipele, E bolele boitumelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le monate tsatsi Le Jeso O ntlhapisitseng:",
+        "O nthutile go rapela, Le go tshela boitumelong;",
+        "Le monate tsatsi Le Jeso O ntlhapisitseng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Go Fedile, Go Dirilwe; Ke Wa Moren’ Ene Wa Me;",
+        "O mpiditse, ka latela, Ke itumela mo pitsong."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le monate tsatsi Le Jeso O ntlhapisitseng:",
+        "O nthutile go rapela, Le go tshela boitumelong;",
+        "Le monate tsatsi Le Jeso O ntlhapisitseng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gone Janong Pelo Ya Me, Ikhutse Boitumelong;",
+        "O se tloge, go Morena, Yo O ruileng molemo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Le monate tsatsi Le Jeso O ntlhapisitseng:",
+        "O nthutile go rapela, Le go tshela boitumelong;",
+        "Le monate tsatsi Le Jeso O ntlhapisitseng."
+      ]
+    }
+  ],
+  "revision": 1
+}

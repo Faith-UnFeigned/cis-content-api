@@ -1,0 +1,56 @@
+{
+  "index": "046",
+  "number": 46,
+  "title": "Amazwi Amangalisayo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Phinda undihlabelele Amazw’ okuphila;",
+        "Endibon’ ubuhle bawo, Amazw’ okuphila:",
+        "Ngamazwi amahle, Aya ndifundisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngamazwi amahle wona, Aya mangalisa;",
+        "Ngamazwi amahle wona, Aya mangalisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U-Yesu wabapha bonke Amazw’ okuphila;",
+        "Moni uyabizwa, yiva Amazw’ okuphila;",
+        "Aphiwa ngesihle, Asisa ku-Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngamazwi amahle wona, Aya mangalisa;",
+        "Ngamazwi amahle wona, Aya mangalisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Xelela abantu bonke Amazw’ okuphila;",
+        "Azisa uxolo wona, Yes’ ungu-Msindisi;",
+        "Uya hlambulula Intliziyo zethu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngamazwi amahle wona, Aya mangalisa;",
+        "Ngamazwi amahle wona, Aya mangalisa."
+      ]
+    }
+  ],
+  "revision": 1
+}

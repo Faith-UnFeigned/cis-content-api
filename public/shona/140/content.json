@@ -1,0 +1,49 @@
+{
+  "index": "140",
+  "number": 140,
+  "title": "Izwi Ra Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndanzwa izwi",
+        "Jesu Ati Uya uzorore",
+        "Iwe waneta",
+        "Urarepo paditi pangu",
+        "Ndauya ndaneta",
+        "Ini Tenzi ndakasuwa",
+        "Ndawana zororo",
+        "Rino-fadza kuna iye"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndanzwa izwi",
+        "Jesu Ati, Ona ndinokupa",
+        "Chimwa mvura yeupenyu    Kuti urarame",
+        "Ndauya ndamwa kunaIye",
+        "Mvura yeupenyu",
+        "Nyota yapera ndapona",
+        "Kuna’ye M’ponesi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndanzwa izwi,",
+        "Jesu Ati, ndini mwenje wenyu",
+        "Nditarise kwakuyedza",
+        "Ndichakupenyera",
+        "Ndawona nyenyedzi",
+        "Nemwedzi kuna Jesu",
+        "Ndichafara mukujeka",
+        "Ndipedzise rwendo"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "038",
+  "number": 38,
+  "title": "Ha Ku Laezanwi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku kopana ni balikani fafasi lwa taba'",
+        "Kono lwa ishonda muta lu li 'Mu siyale fo'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa lihalimu, batili, Ha ku laezanwi,",
+        "Mwa naha yeo ya tabo, Ha ku laezanwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Balatiwa ha ba laeza lu na ni ku sepa,",
+        "Kakuli lu ta y'o inanga ni bona kamita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa lihalimu, batili, Ha ku laezanwi,",
+        "Mwa naha yeo ya tabo, Ha ku laezanwi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kwa halimu ha ku bulelwi kuli 'siyala fo',",
+        "Konji ku opela lipina za kozo ni tabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kwa lihalimu, batili, Ha ku laezanwi,",
+        "Mwa naha yeo ya tabo, Ha ku laezanwi."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "index": "073",
+  "number": 73,
+  "title": "Jesu Ni Ta Ku Latelela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu na latelela, na utwa U ni biza,",
+        "Ka lilato na taha, u ni ise kwa hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni latelele, Ni latelele,",
+        "Ni latelele, ko ta ni isa ten'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Meto ha zwa mwa nzila, mautu ha fapuha,",
+        "Ni ha ni ka fokola, Wena U maat'a ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni latelele, Ni latelele,",
+        "Ni latelele, ko ta ni isa ten'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ni ha ni ka ba mwelwa, libi li li mwa nzila,",
+        "Ni ta ba ni sibiti, ha ni latelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni latelele, Ni latelele,",
+        "Ni latelele, ko ta ni isa ten'."
+      ]
+    }
+  ],
+  "revision": 1
+}

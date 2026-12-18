@@ -1,0 +1,53 @@
+{
+  "index": "075",
+  "number": 75,
+  "title": "Li Kenyeng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke utloa lentsoe la Molisa, Lefeelleng le mo lefifing;",
+        "A bitsa tse lahlehileng, Hole le mohlape oa Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li kenyeng, li kenyeng, Li tsoa mo naheng e mpe;",
+        "Li kenyeng, li kenyeng, malahleha a Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke mang ea ka eang ho thusa, Ho ’matlisa malahleha;",
+        "Ke mang ea tla li khutlisang Moo li ka ba polokehong?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li kenyeng, li kenyeng, Li tsoa mo naheng e mpe;",
+        "Li kenyeng, li kenyeng, malahleha a Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Utloa ha li lla mo feelleng, Moo lithabeng tse phahameng;",
+        "Utloa ha Morena A re: Tsamaea u eo li batla."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li kenyeng, li kenyeng, Li tsoa mo naheng e mpe;",
+        "Li kenyeng, li kenyeng, malahleha a Jesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "index": "096",
+  "number": 96,
+  "title": "Tinofara Ngemusi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tinofara ngemusi",
+        "Wakapiwa ngemutsa",
+        "Unotifadzisisa",
+        "Sekujeka kwedenga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Musi wekunamata",
+        "Kuimba nekutenda",
+        "Nekufunga ngebasa",
+        "ReMusiki wedenga"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sabata rinokosha",
+        "Musi wekuzorora",
+        "Nekutipa kuziva",
+        "Ndiwo takomborerwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Kunyika Imbotu",
+  "title_english": "There's A Land",
+  "hymnal_references": "CS 879 AH 432 CH 551 SDAH 428",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyika mbotu nko ili kuya, I lamweka kuiinda Zuba",
+        "Taata ulabamba cilawo Tuka kale aguwe kuya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kunyika imbotu Tuka swangane kunyika eyo",
+        "Kunyika imbotu Tuka swangane kunyika eyo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tuya kuimba kunyik&#213; eyo Inyimbo zibotu bunene",
+        "Tatu kwe kuunsa insoni Pele kulyookezya kulike."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kunyika imbotu Tuka swangane kunyika eyo",
+        "Kunyika imbotu Tuka swangane kunyika eyo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Taata tula kulumbaizya Mbowaka tutu mina Jesu",
+        "Kutu gusya muzi nyonyono A kutuleleka mu myoyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kunyika imbotu Tuka swangane kunyika eyo",
+        "Kunyika imbotu Tuka swangane kunyika eyo"
+      ]
+    }
+  ]
+}

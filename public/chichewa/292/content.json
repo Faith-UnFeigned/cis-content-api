@@ -1,0 +1,54 @@
+{
+  "index": "292",
+  "number": 292,
+  "title": "Timanja Tiwiri",
+  "title_english": "Two Little Hands",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Timanja tigwire ntchito yace, Lilime limlemekeze,",
+        "Makuatu amve mau ace, Mau ayimbetu nyimbo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzatu, Ambuye, Tidzatu tikali ana,",
+        "Tidzatu, Ambuye, Kumva za Inu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Timapazi tiyende m’njirayo, Yopita nayo kumwamba;",
+        "Timaso tiwerenge Bible, Linena cikondi cace."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzatu, Ambuye, Tidzatu tikali ana,",
+        "Tidzatu, Ambuye, Kumva za Inu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kamtima ndipereke kwa Yesu, Apulumutse moyowu",
+        "Kuti ndigwire ntchitoyace, Ndikhaletu wace konse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tidzatu, Ambuye, Tidzatu tikali ana,",
+        "Tidzatu, Ambuye, Kumva za Inu."
+      ]
+    }
+  ],
+  "revision": 1
+}

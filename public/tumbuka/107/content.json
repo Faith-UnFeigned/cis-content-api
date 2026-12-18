@@ -1,0 +1,76 @@
+{
+  "index": "107",
+  "number": 107,
+  "title": "Mundiphalire Vya Yesu",
+  "title_english": "Tell Me The Story Of Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mundiphalire vya Yesu,",
+        "vilembeke pa mtima,",
+        "M'phale nkhani ya kunozga,",
+        "na yakuluska zose",
+        "M'phale sumu ya wangelo,",
+        "pakubabika Yesu,",
+        "Uchindami kwa Chiuta,",
+        "mtende pa charu chose."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "MundiphaLire vya Yesu,",
+        "viLembeke pa mtima,",
+        "MphaLe nkhani ya kunozga,",
+        "na yakuLuska zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Muphale vya mumapopa",
+        "wakaziwizga kurya,",
+        "Wakanjira mkuyezgeka,",
+        "kweni 'yo wakatonda,",
+        "Phalani vya mlimo wake,",
+        "na kusuzgika kwake,",
+        "Nadi wakatombozgeka",
+        "mu charu cha uheni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "MundiphaLire vya Yesu,",
+        "viLembeke pa mtima,",
+        "MphaLe nkhani ya kunozga,",
+        "na yakuLuska zose."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M'ndiphalire vya mphinjika,",
+        "na vyakuwinya vyake,",
+        "Muphale vya dindi lake,",
+        "na vyakuwuka kwake,",
+        "M'nkhani nkhuwona chinthemwa cha Yesu Fumu yane,",
+        "Pakupulika nkhulira,",
+        "wakandithaska ine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "MundiphaLire vya Yesu,",
+        "viLembeke pa mtima,",
+        "MphaLe nkhani ya kunozga,",
+        "na yakuLuska zose."
+      ]
+    }
+  ]
+}

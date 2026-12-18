@@ -1,0 +1,66 @@
+{
+  "index": "050",
+  "number": 50,
+  "title": "Go Na Le Lefase Le Lebotse",
+  "title_english": "There's A Land",
+  "hymnal_references": "CH 551",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go na le 'fase le lebotse",
+        "Tumelong re le bona pele",
+        "Tate wešo o re letile",
+        "Go re lokišetša bodulo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monate kua pele",
+        "re kopane faseng le botse",
+        "Monate kua pele",
+        "re kopane faseng le botse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Re tlo opela faseng lela",
+        "Dikoša tše botse tumišong",
+        "Re ka se ke ra ba manyaming",
+        "E seng ka baka la boikhutšo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monate kua pele",
+        "re kopane faseng le botse",
+        "Monate kua pele",
+        "re kopane faseng le botse"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Go Tate wešo kwa Godimo",
+        "Re tlo goa koš 'a tumišo",
+        "Ka mpho e kgolo lerato",
+        "Le mahlatse a tšhegofatšo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Monate kua pele",
+        "re kopane faseng le botse",
+        "Monate kua pele",
+        "re kopane faseng le botse"
+      ]
+    }
+  ]
+}

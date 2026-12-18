@@ -1,0 +1,59 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "todani Vho Xelaho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "todani avho vho xelaho, Ni vha thuse-ha nga tshilidzi;",
+        "Vha fheni-ha maipfi a Murena, Ane ari: Idani nothe.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iyani-ha kule henengei thavhani,",
+        "Ni de navho vhothe vha sa mu divhi,",
+        "Ngomu sambini la Yesu Mufeli,",
+        "O ombelwa nga vhaitazwivhi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "todani avho vho no xelaho, Vhaswogeni-ha vhade khae;",
+        "Vha kokodzeni nga yone ndila, i no ya hone vhutshiloni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iyani-ha kule henengei thavhani,",
+        "Ni de navho vhothe vha sa mu divhi,",
+        "Ngomu sambini la Yesu Mufeli,",
+        "O ombelwa nga vhaitazwivhi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi a tuwa-vho Yesu o mbidza, U ntevhele nga misi yothe.’",
+        "toda vho faho na vho no waho, u ri vha do divhadzwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Iyani-ha kule henengei thavhani,",
+        "Ni de navho vhothe vha sa mu divhi,",
+        "Ngomu sambini la Yesu Mufeli,",
+        "O ombelwa nga vhaitazwivhi."
+      ]
+    }
+  ],
+  "revision": 1
+}

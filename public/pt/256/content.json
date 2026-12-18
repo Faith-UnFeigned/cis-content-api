@@ -1,0 +1,84 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Ó Salvador, Creio em Ti",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mestre divino, Jesus, meu Senhor,",
+        "Eu creio em Ti, sim, creio em Ti.",
+        "Força recebo, sustento e vigor;",
+        "Ó Salvador, creio em Ti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Creio, creio,",
+        "Cristo Jesus, creio em Ti!",
+        "Graça me dás, alegria e vigor;",
+        "Ó Salvador, creio em Ti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Quando me cercam as ondas do mar,",
+        "Eu creio em Ti, sim, creio em Ti.",
+        "Tenho prazer, alegria sem-par;",
+        "Ó Salvador, creio em Ti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Creio, creio,",
+        "Cristo Jesus, creio em Ti!",
+        "Graça me dás, alegria e vigor;",
+        "Ó Salvador, creio em Ti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Inda que as trevas encubram o céu,",
+        "Eu creio em Ti, sim, creio em Ti.",
+        "Faz-me obediente, constante e fiel;",
+        "Ó Salvador, creio em Ti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Creio, creio,",
+        "Cristo Jesus, creio em Ti!",
+        "Graça me dás, alegria e vigor;",
+        "Ó Salvador, creio em Ti."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Cristo Jesus, meu Amigo leal,",
+        "Eu creio em Ti, sim, creio em Ti.",
+        "És meu refúgio, defesa real;",
+        "Ó Salvador, creio em Ti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Creio, creio,",
+        "Cristo Jesus, creio em Ti!",
+        "Graça me dás, alegria e vigor;",
+        "Ó Salvador, creio em Ti."
+      ]
+    }
+  ],
+  "revision": 1
+}

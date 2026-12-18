@@ -1,0 +1,38 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "How Sweet.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "How sweet upon this sacred day,",
+        "The best of all the seven;",
+        "To cast our earthly thoughts away,",
+        "And think of God and heaven!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "How sweet the words of peace to hear,",
+        "From him to whom ‘tis given;",
+        "To wake the penitential tear,",
+        "And lead the way to heaven!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "And if to make our sins depart,",
+        "In vain the will has striven;",
+        "He who regards the inmost heart,",
+        "Will send his grace from heaven."
+      ]
+    }
+  ],
+  "revision": 1
+}

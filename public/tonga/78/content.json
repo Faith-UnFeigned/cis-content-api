@@ -1,0 +1,66 @@
+{
+  "index": "078",
+  "number": 78,
+  "title": "Ku Yandaula Ba Soweki",
+  "title_english": "Seeking The Lost",
+  "hymnal_references": "CS 532 SDAH 373",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tula yandaula basoweki",
+        "Baingaila mu malundu,",
+        "Tu la ba bula majwi a Mwami",
+        "&#210;A mu bole ku lime I nywe.&#211;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kule, kule mu malundu malamfu,",
+        "Tu la leta, basoweki alimwi,",
+        "Muluba, muluba lwa mufutuli,",
+        "Mwana &#212;mbelele o wa kayaswa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tu la yandaula basoweki;",
+        "Twa tondezya ba bisyi Jesu",
+        "Tu la benzya mu nzila ya Mwami",
+        "Nda yanda ku imisya abawi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kule, kule mu malundu malamfu,",
+        "Tu la leta, basoweki alimwi,",
+        "Muluba, muluba lwa mufutuli,",
+        "Mwana &#212;mbelele o wa kayaswa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndila yanda ku cilila Jesu",
+        "Ku engelela aba ciswa,",
+        "Kuleta ba soweki kwakwe,",
+        "A kufutuka kuta mani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kule, kule mu malundu malamfu,",
+        "Tu la leta, basoweki alimwi,",
+        "Muluba, muluba lwa mufutuli,",
+        "Mwana &#212;mbelele o wa kayaswa."
+      ]
+    }
+  ]
+}

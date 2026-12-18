@@ -1,0 +1,61 @@
+{
+  "index": "270",
+  "number": 270,
+  "title": "Nyobora Mwami Wanjye",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyobora Mwami wanjye (Mwami wanjye),",
+        "Ne kurorongotana (mbane nawe),",
+        "Mb'amahor'unyoboye (unyoboye),",
+        "Iyo nkuri bugufi (nkuri bugufi)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukiza we, Mpabura nahabiye kure,",
+        "Unyambutse mw'isumo (mw'isumo),",
+        "Mwami ngendane nawe (nawe)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Iyo ngeze mu kaga (ncits'intege)",
+        "Umber'ubuhungiro (buhungiro),",
+        "Nyakiran'imbabazi (imbabazi),",
+        "Nezerwa turi kumwe (turi kumwe)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukiza we, Mpabura nahabiye kure,",
+        "Unyambutse mw'isumo (mw'isumo),",
+        "Mwami ngendane nawe (nawe)."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ntabara Mwami mwiza (Mwami mwiza),",
+        "Mu mibabaro yanjye (yanjye yose),",
+        "Kugez'ubwo nzager'aho (nzager'aho),",
+        "Ntazarir'ukundi (ntazarir'ukundi)."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mukiza we, Mpabura nahabiye kure,",
+        "Unyambutse mw'isumo (mw'isumo),",
+        "Mwami ngendane nawe (nawe)."
+      ]
+    }
+  ]
+}

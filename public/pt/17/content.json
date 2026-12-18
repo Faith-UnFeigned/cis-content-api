@@ -1,0 +1,44 @@
+{
+  "index": "017",
+  "number": 17,
+  "title": "Nós Te Adoramos",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nós Te adoramos, Deus infinito,",
+        "E a Teu Filho, Rei, Salvador;",
+        "Teu nome e terno é sempre bendito;",
+        "Teu Espírito traz-nos amor.",
+        "Glória rendemos, honra, louvor,",
+        "E adoraçăo a Ti, ó Senhor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Éramos presos pelo pecado,",
+        "Tu nos livras-te dessa prisăo;",
+        "E por Teu Filho imaculado,",
+        "Ofertaste-nos a salvaçăo.",
+        "Glória rendemos, honra, louvor,",
+        "E adoraçăo a Ti, Redentor!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tu nos convences dos vis pecados,",
+        "E da justiça, luzes nos dás,",
+        "E ŕ verdade somos guiados,",
+        "Ó Espírito Santo de paz.",
+        "Glória rendemos, honra, louvor,",
+        "E adoraçăo, ó consolador!"
+      ]
+    }
+  ],
+  "revision": 1
+}

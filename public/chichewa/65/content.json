@@ -1,0 +1,68 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "N’kwabwino Kukhulupirira",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "N’kwabwino kukhulupira, M’mau ake a Yesu;",
+        "Kupuma m’malonjezo’ke, Ndimtama nthawi zonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikhulupirira Yesu, Ndimtama nthawi zonse;",
+        "Yesu ali wa chifundo, Ndimtama nthawi zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "N’kwabwino kukhulupira, Mwazi wake wa Yesu;",
+        "Kungomkhulupira Iye Adzatitsuka ife."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikhulupirira Yesu, Ndimtama nthawi zonse;",
+        "Yesu ali wa chifundo, Ndimtama nthawi zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "N’kwabwino kukhulupira, Kuti achotse tchimo;",
+        "Nadzatipatsa’fe moyo, Chimwemwe ndi mtendere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikhulupirira Yesu, Ndimtama nthawi zonse;",
+        "Yesu ali wa chifundo, Ndimtama nthawi zonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndikondwa kumdziwa Iye, Mpulumutsi wangayo;",
+        "N’dziwa adzakhala nane, Mpaka chimaliziro."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndikhulupirira Yesu, Ndimtama nthawi zonse;",
+        "Yesu ali wa chifundo, Ndimtama nthawi zonse."
+      ]
+    }
+  ],
+  "revision": 1
+}

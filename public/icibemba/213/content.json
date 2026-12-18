@@ -1,0 +1,69 @@
+{
+  "index": "213",
+  "number": 213,
+  "title": "Lwimbo Lwandi",
+  "title_english": "My Song",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu we Mu-pusu-shi, Niwe lwimbo-lwandi;",
+        "We ka-lubu-la wa-ndi, Ilyo nape-lelwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We Mu-pusu-shi wa-ndi, Naku-lakwi-mbila;",
+        "Niwe Cibu-sa wa-ndi, Yesu ndeku-temwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Niwe buce-teke-lo, Bwandi myaka-yonse;",
+        "'Lyo nsa-ngwa mu-macu-sho, Ndepo-nye fi-lamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We Mu-pusu-shi wa-ndi, Naku-lakwi-mbila;",
+        "Niwe Cibu-sa wa-ndi, Yesu ndeku-temwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Niwe nace-teke-la, Cibu-sa wa-cine;",
+        "Mutemwikwa kuli 'ine, Uku-cila fyonse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We Mu-pusu-shi wa-ndi, Naku-lakwi-mbila;",
+        "Niwe Cibu-sa wa-ndi, Yesu ndeku-temwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu e lwi-mbo lwandi, 'Lyo ndi muno-calo;",
+        "Aka-ba lwi-mbo lwa-ndi, 'Lyo nka-ba ku-mulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We Mu-pusu-shi wa-ndi, Naku-lakwi-mbila;",
+        "Niwe Cibu-sa wa-ndi, Yesu ndeku-temwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

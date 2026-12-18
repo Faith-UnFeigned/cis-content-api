@@ -1,0 +1,69 @@
+{
+  "index": "037",
+  "number": 37,
+  "title": "Munsi Kwako",
+  "title_english": "Nearer, My God To Thee",
+  "hymnal_references": "CS 663 AH 312 CH 382 SDAH 473",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munsi kwako Leza, munsi kwako",
+        "Na ciba cingano nce ndi bweza",
+        "Lwimbo lwangu ndolu, munsi kwako Leza,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Munsi kwako Leza Munsi kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndaba mbuli mwenzu, kwa siya mbi",
+        "Ndaba, mu mu dima, ko ndi bweza",
+        "Mu ku lo ta ndi be munsi kwako Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Munsi kwako Leza Munsi kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nzila na ibonwe ya kuyako",
+        "Konse nko ndi pegwa muluzyalo",
+        "Bangele bandita, munsi kwako Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Munsi kwako Leza Munsi kwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nda ba amababa ndi uluke,",
+        "Ndi lube izuba mu kuya ko,",
+        "Lwimbo lwangu ndolu, munsi kwako Leza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Munsi kwako Leza Munsi kwako."
+      ]
+    }
+  ]
+}

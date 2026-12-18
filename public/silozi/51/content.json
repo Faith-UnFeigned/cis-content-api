@@ -1,0 +1,38 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Hanyinyani Ni Lumele",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ni batile ku kolwa za Hao,",
+        "Ni batil'o lumela Jesu,",
+        "Yo mun'wi uli; U tahe, moya, taha;",
+        "Ni ka ku biza zazi le lin'wi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni batile ku kolwa cwale,",
+        "Ni batil'o kolwa, si kuti",
+        "Jesu wa ku mema, mang'eloi a ten',",
+        "Wa lapelelwa u tahe feela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kolwa, katulo i felile,",
+        "Ku taha sinyeho kwa pili,",
+        "Ku lika-lika ha ku tusi sesin'wi",
+        "Ku bata ku kolwa ha ku tusi."
+      ]
+    }
+  ],
+  "revision": 1
+}

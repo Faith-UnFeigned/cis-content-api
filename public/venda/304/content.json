@@ -1,0 +1,34 @@
+{
+  "index": "304",
+  "number": 304,
+  "title": "Yesu O Lwelaho Vhathu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu o lwelaho vhathu, O kunda Sathane.",
+        "O iswa phanda ha marena, na phanda ha Pilato",
+        "O landulwa nga Vhayuda, Lushaka lwa hawe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vhasadzi vha mu tevhela vha tshi mu lilela.",
+        "Ene a mbo amba navho a ri: ’Ni si ndilele.’",
+        "dilileleni inwi vhane na vhana vhanu-vho’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "’Pfani Yesu tshifhambanoni, U tavha mukosi.",
+        "U ri Khotsi vha farele, A vha divhi tshithu.U ri Khotsi vha farele, A vha divhi tshithu."
+      ]
+    }
+  ],
+  "revision": 1
+}

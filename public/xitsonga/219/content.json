@@ -1,0 +1,35 @@
+{
+  "index": "219",
+  "number": 219,
+  "title": "Ndzi Letele Hosi Yesu!",
+  "title_english": "Guide Me, O Thou Great Jehovah!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndzi Letele Hosi Yesu, Endleleni Ya Wena,",
+        "Eku Tsaneni Ka Mina, Ndzi Kombela Matimba, Mukutsuri, Muhlayisi,",
+        "U Matimba Ya Mina (Mina)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U Xihlovo Xa Vutomi, U Mati Ya Vutomi,",
+        "Langavi Leri Pfurhaka, Munyameni Wa Vusiku, Mukutsuri, Muhlayisi,",
+        "U Matimba Ya Mina (Bis)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Fikile Eyordan Susa Mapfalo Yanga,",
+        "Ndzi Perise U Ndzi Veka, Kanana Ro Saseka, Hoyohoyo, Yimbelela,",
+        "Ndzi Ta Dzunisa Wena (Bis)"
+      ]
+    }
+  ]
+}

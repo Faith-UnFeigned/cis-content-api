@@ -1,0 +1,69 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Twendeni Askari",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Twendeni askari watu wa Mungu, Yesu yuko mbele,",
+        "tumwandame juu, Ametangulia Bwana vitani,",
+        "twende mbele kwani ndiye amini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twendeni askari, watu wa Mungu,",
+        "Yesu yuko mbele, tumwandame juu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jeshi la Shetani likisikia, jina la Mwokozi litakimbia,",
+        "Kelele za shangwe zivume pote, ndugu inueni zenu sauti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twendeni askari, watu wa Mungu,",
+        "Yesu yuko mbele, tumwandame juu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kweli kundi dogo watu wa Mungu, la watakatifu ni letu fungu,",
+        "Hatutengwi nao moja imani, tumaini moja na moja dini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twendeni askari, watu wa Mungu,",
+        "Yesu yuko mbele, tumwandame juu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Haya mbele watu nasi njiani, inueni mioyo nanyi sifuni,",
+        "Heshima na sifa yake Mfalme. juu hata chini sana zivume."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Twendeni askari, watu wa Mungu,",
+        "Yesu yuko mbele, tumwandame juu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,69 @@
+{
+  "index": "159",
+  "number": 159,
+  "title": "Ndakuyandisya",
+  "title_english": "How Much I Need Thee",
+  "hymnal_references": "CS 597 AH 221 CH 578",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nda kuyanda mwami wangu, Ndimubisyi, mucete;",
+        "Ndisololele a janza, Ndipa inguzu zyako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Coonse ciindi ndayanda, Mwami ndila kuyandisya",
+        "Coonse ciindi ndayanda, Mufutuli nditole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndisamike moyo wako, Moyo wangu mubisyi;",
+        "Ime ndili mutete &#212;te, Kondiyumya mu moyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Coonse ciindi ndayanda, Mwami ndila kuyandisya",
+        "Coonse ciindi ndayanda, Mufutuli nditole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kondisololela Mwami, Kotako ndasoweka;",
+        "Ndalomba ube andime, Ndiwe mumuni wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Coonse ciindi ndayanda, Mwami ndila kuyandisya",
+        "Coonse ciindi ndayanda, Mufutuli nditole."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Elyo nsika yoowi limbi, Kuseka a kulila;",
+        "Andijate muli ndiwe, Ndiwe Muvuni wangu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Coonse ciindi ndayanda, Mwami ndila kuyandisya",
+        "Coonse ciindi ndayanda, Mufutuli nditole."
+      ]
+    }
+  ]
+}

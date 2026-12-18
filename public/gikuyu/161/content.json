@@ -1,0 +1,35 @@
+{
+  "index": "161",
+  "number": 161,
+  "title": "Jesu Ngwihokete (NZK 123)",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesũ ngwĩhokete, ũtuĩke Mũndwari, O we wiki:",
+        "Thikĩrĩria rĩu, Na ningĩ ũtherie,",
+        "Ndĩ waku waku ki, kuuma rĩu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "He hinya wa ngoro, wa kũndeithĩrĩria ndikanagwe:",
+        "Tondũ nĩwakuire, Nĩ getha honokie,",
+        "Nĩngwendete mũno, Ngai wakwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Gũkũ nĩndangagwo, nĩ mathĩna maingĩ, O na kĩeha,",
+        "Harĩa he na ndũma, nĩũrĩndongoragia,",
+        "Na niĩ ngume thutha, Mwathi wakwa."
+      ]
+    }
+  ],
+  "revision": 1
+}

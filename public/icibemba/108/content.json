@@ -1,0 +1,66 @@
+{
+  "index": "108",
+  "number": 108,
+  "title": "No Kutemwa Yesu",
+  "title_english": "Lovingly Tenderly Calling",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu ni Kakumba, alekwitila",
+        "Mukati ke cinka emofili fifulo;",
+        "Iseni mwe-bakulu, na baice bonse;",
+        "Mwingile mubutusho, mwingile mu cine."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nokutemwa Yesu alekwita,",
+        "We waluba Yesu alekwita,",
+        "Naiminina lekulindila;",
+        "Yesu Kakumba wandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu Kakumba wine, afwilile iwe;",
+        "Alekwita no luse, we waluba isa;",
+        "Butuka ubusanso, isa alekwita,",
+        "Ingila mu mutende, ingila utushe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nokutemwa Yesu alekwita,",
+        "We waluba Yesu alekwita,",
+        "Naiminina lekulindila;",
+        "Yesu Kakumba wandi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wipembelela Panse Mimbulu yafula;",
+        "Ilefwaya impanga, shalubila panse,",
+        "Kakumba wakutemwa; Alekwita iwe,",
+        "Mwicinka mubucingo, Isa emo tushe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nokutemwa Yesu alekwita,",
+        "We waluba Yesu alekwita,",
+        "Naiminina lekulindila;",
+        "Yesu Kakumba wandi."
+      ]
+    }
+  ],
+  "revision": 1
+}

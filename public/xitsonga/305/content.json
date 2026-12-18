@@ -1,0 +1,59 @@
+{
+  "index": "305",
+  "number": 305,
+  "title": "Siku Rin’wana Yesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siku Rin’wana Yesu U Vulavularile, Na Vadyondzisiwa Vakwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Va Byela A Ku: ‘Moya Wanga Wu Ri Sweswi Ndzi Ya Eku Feni’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yudasi Yena A Tendla Muxengi, A N’wi Xavisela Valala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Va Byela A Ku: ‘Moya Wanga Wu Ri Sweswi Ndzi Ya Eku Feni’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A Va Byela A Ku Loko Ndzi Fika, Mi Ta Vona Ndzi N’wi Tswontswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Va Byela A Ku: ‘Moya Wanga Wu Ri Sweswi Ndzi Ya Eku Feni’."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kasi Yesu Yena A Va A Swi Tiva, Ku Ri Yudasi I Muxengi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A Va Byela A Ku: ‘Moya Wanga Wu Ri Sweswi Ndzi Ya Eku Feni’."
+      ]
+    }
+  ]
+}

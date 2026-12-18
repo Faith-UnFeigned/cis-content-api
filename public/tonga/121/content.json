@@ -1,0 +1,69 @@
+{
+  "index": "121",
+  "number": 121,
+  "title": "Ndiya Kwiimba Luyando Lwa Jesu",
+  "title_english": "I Will Sing Of Jesus' Love",
+  "hymnal_references": "CS 194 AH 111 CH 529 SDAH 183",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Njakwiimba a luyando, Luyando ilwa Jesu,",
+        "Wakasiya ma julu, Akufwa a kalivali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njakwiimba luyando lwakwe, A moyo uka mwiimbile,",
+        "Wakafwa wandiponya, Njakwiimba a luyando"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nketa jisi misozi, Jesu wa ndililila,",
+        "Nsitana mupaila, Wakandipailila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njakwiimba luyando lwakwe, A moyo uka mwiimbile,",
+        "Wakafwa wandiponya, Njakwiimba a luyando"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bupati bwa luyando, Nyika tiikwe kuzyiba,",
+        "Zibi zya ngu zya vula, Zila kutubisigwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njakwiimba luyando lwakwe, A moyo uka mwiimbile,",
+        "Wakafwa wandiponya, Njakwiimba a luyando"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kunyina ncenda cita, Nakuba wandi yanda,",
+        "Kotola moyo wangu, Nditondezye Luyando."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njakwiimba luyando lwakwe, A moyo uka mwiimbile,",
+        "Wakafwa wandiponya, Njakwiimba a luyando"
+      ]
+    }
+  ]
+}

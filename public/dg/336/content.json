@@ -1,0 +1,48 @@
+{
+  "index": "336",
+  "number": 336,
+  "title": "Joyeusement nous saluons",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Joyeusement nous saluons",
+        "Le saint jour du Seigneur.",
+        "Avec bonheur nous adorons",
+        "Dieu, notre rédempteur."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dans ta maison tous rassemblés",
+        "Nous t'offrons notre cœur;",
+        "Reçois nos hommages sacrés,",
+        "Ô notre Dieu sauveur !"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Avec ton Église ici-bas,",
+        "Tous guidés par l'Esprit,",
+        "Nous prendrons part aux saints combats",
+        "Du Seigneur Jésus-Christ."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Salut, ô jour saint et béni !",
+        "Donné par le Seigneur,",
+        "Où tout son peuple réuni",
+        "Le loue avec ferveur."
+      ]
+    }
+  ],
+  "revision": 1
+}

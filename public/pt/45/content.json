@@ -1,0 +1,56 @@
+{
+  "index": "045",
+  "number": 45,
+  "title": "Nasce Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nasce Jesus, fonte de luz!",
+        "Descem os anjos cantando.",
+        "Nasce Jesus, é nossa luz,",
+        "Trevas vem, pois, dissipando.",
+        "Nasce Jesus, fonte de luz!",
+        "Oh! glória a Deus nas alturas!",
+        "Vede a redenção raiar, Cristo ao mundo vem!",
+        "Se, pois, bem-vindo! Firma Teu justo império!",
+        "Honras e glórias, anjos e homens dêem!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nasce Jesus fonte de luz!",
+        "Oh! glória a Deus nas alturas!",
+        "Paz na Terra, aos homens",
+        "A quem quer Ele bem."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Deus nos amou, Deus nos mandou",
+        "Cristo, Seu Filho querido.",
+        "Deus nos amou, Deus encarnou.",
+        "Vede o Menino nascido!",
+        "Deus nos amou! Deus nos salvou!",
+        "Digam-no todos os povos;",
+        "Podem salvação fruir, todos os que crêem!",
+        "Reino bendito! Reino do amor divino!",
+        "Eis que resgate, todos, por Cristo, têm!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nasce Jesus fonte de luz!",
+        "Oh! glória a Deus nas alturas!",
+        "Paz na Terra, aos homens",
+        "A quem quer Ele bem."
+      ]
+    }
+  ],
+  "revision": 1
+}

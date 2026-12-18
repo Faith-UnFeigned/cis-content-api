@@ -1,0 +1,80 @@
+{
+  "index": "102",
+  "number": 102,
+  "title": "Rituru, Lemuru",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Rituru, lemuru,",
+        "Kapod kinde nite,",
+        "Ndalo odong matin,",
+        "Nyaka Ruodhwa Nobi;",
+        "Ringruok dhano onyap,",
+        "Jasikwa en otek;",
+        "Lemuru kurito",
+        "biro mar Yesu Ruoth."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Warit, Walem,",
+        "Warit, Walem;",
+        "Watim kinda nyaka chieng`",
+        "Ruodhwa biro;",
+        "Warit gi lemo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nindo kik mak wang`wa,",
+        "Chunywa kik go kiawa;",
+        "To osesingonwa ngima",
+        "ma nyaka chieng`;",
+        "Remb Yesu nochwernwa",
+        "nochandore ni wan;",
+        "Watim kinda Koro,",
+        "Kik othonwa nono."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Warit, Walem,",
+        "Warit, Walem;",
+        "Watim kinda nyaka chieng`",
+        "Ruodhwa biro;",
+        "Warit gi lemo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Genuru Yesu chuth,",
+        "Enobed tekowa;",
+        "Watwe gi lwenjewa,",
+        "Jasigu ni butwa;",
+        "Kinde mapod odong`",
+        "kik kadhonwa nono,",
+        "Nyaka Ruodhwa no bi",
+        "to warite galam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Warit, Walem,",
+        "Warit, Walem;",
+        "Watim kinda nyaka chieng`",
+        "Ruodhwa biro;",
+        "Warit gi lemo."
+      ]
+    }
+  ],
+  "revision": 2
+}

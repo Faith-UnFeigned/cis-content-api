@@ -1,0 +1,54 @@
+{
+  "index": "134",
+  "number": 134,
+  "title": "Boipelong Legodimong",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Boipelong Legodimong, Ke Tsholeletsa ’Ntswe Ja Me;",
+        "Mang yo o ka opelang pako Ya lorato lwa ga Jeso?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rato lo lo gakgamatsang; Ke ’rato lwa ga Jeso;",
+        "Rato lo lo gakgamatsang; Ke ’rato lwa ga Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke Boipelo Le Kagiso, Tidimalo Le Lesedi,",
+        "Ke phodiso, le nonotsho, Lorato lo lo gakgamatsang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rato lo lo gakgamatsang; Ke ’rato lwa ga Jeso;",
+        "Rato lo lo gakgamatsang; Ke ’rato lwa ga Jeso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke Boitshwarelo Jwa Me, Ke Thuso Ya Me Fa Ke Wa;",
+        "Tshelong, losong, tsa me tsotlhe, Ke rato lo lo",
+        "gakgamatsang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Rato lo lo gakgamatsang; Ke ’rato lwa ga Jeso;",
+        "Rato lo lo gakgamatsang; Ke ’rato lwa ga Jeso."
+      ]
+    }
+  ],
+  "revision": 1
+}

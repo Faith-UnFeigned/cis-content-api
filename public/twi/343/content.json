@@ -1,0 +1,65 @@
+{
+  "index": "343",
+  "number": 343,
+  "title": "Mɛto Me Gyefo No Ho Dwom",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mɛto me Gyefo no ho dwom,",
+        "N'anwanwa dɔ kɛse no;",
+        "Ohuu amane dua no so,",
+        "Faa mmusu mu de gyee me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mɛto me Gyefo no ho dwom,",
+        "ɔde Ne mogya tɔɔ me;",
+        "Maa me faf'ri 'sɛnnua no so",
+        "Na minyaa ahofadi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mɛka 'nwanwasɛm no aky'rɛ",
+        "Sɛ me nɔkwagye no nti,",
+        "Ofi dɔ ne mmɔb'rɔhun' mu",
+        "Yɛɛ mpata maa bɔne kwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mɛto me Gyefo no ho dwom,",
+        "ɔde Ne mogya tɔɔ me;",
+        "Maa me faf'ri 'sɛnnua no so",
+        "Na minyaa ahofadi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mɛto me Gyefo no ho dwom,",
+        "Ne soro dɔ kɛse no;",
+        "ɔde me fi wum' aba nkwam'",
+        "Na Wayɛ me Nyame ba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mɛto me Gyefo no ho dwom,",
+        "ɔde Ne mogya tɔɔ me;",
+        "Maa me faf'ri 'sɛnnua no so",
+        "Na minyaa ahofadi."
+      ]
+    }
+  ],
+  "revision": 1
+}

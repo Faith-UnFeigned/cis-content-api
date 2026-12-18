@@ -1,0 +1,32 @@
+{
+  "index": "142",
+  "number": 142,
+  "title": "Ri Hlawulekile Siku",
+  "title_english": "How Sweet Upon This Sacred Day!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ri Hlawulekile Siku, Ri Tlula Hinkwaswo;",
+        "Ro Ehleketa Xikwembu, Ku Nga Ri Misava."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hungu Ro Rhula Na Ntsako, Ro Sula Mihloti;",
+        "I Nyiko Ya Muponisi, Ri Yisa Tilweni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loko Mina Ndzi Tsandzeka, Ku Sukela Swivi;",
+        "U Tiva Mbilu Ya Mina, Wena Wa Ndzi Pfuna."
+      ]
+    }
+  ]
+}

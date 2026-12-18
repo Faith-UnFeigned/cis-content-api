@@ -1,0 +1,50 @@
+{
+  "index": "112",
+  "number": 112,
+  "title": "Ku Na Vutomi Exihambanweni",
+  "title_english": "Life In A Look",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kuna Vutomi Exihambanweni Yesu U Ri Ndzi Langute;",
+        "Swa Yo Misava I Swa Hava, Vutomi Byi Kumeka Ka Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Languta, Xihambanwen, U Ta Kuma Vutomi; Byi Nyikiwa Hi Yesu, Ka Loya Byi Lavaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siku Ndzi Nga Langutisa Yesu, Yesu U Swi Tsakerile;",
+        "Hambi Miringo Yi Nga Fika, Ndzi Kuma Ntamu Xihambanwen."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Languta, Xihambanwen, U Ta Kuma Vutomi; Byi Nyikiwa Hi Yesu, Ka Loya Byi Lavaka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndzi Ta Xi Languta Hi Masiku, Ndzi Hlayisa Xitshembiso;",
+        "La Tshembaka Ntamu Wa Yesu, A Nge Hluriwi Hi Ye Muringi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Languta, Xihambanwen, U Ta Kuma Vutomi; Byi Nyikiwa Hi Yesu, Ka Loya Byi Lavaka."
+      ]
+    }
+  ]
+}

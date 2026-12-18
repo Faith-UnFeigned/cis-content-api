@@ -1,0 +1,53 @@
+{
+  "index": "136",
+  "number": 136,
+  "title": "Ke Hopola Golgotha.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moo a nkisang teng ke tla ea, ke ithule ho mo ts’epa,",
+        "Ke ’ne ke hopole hore O bolailoe  Golgotha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O nkisa le hohle, Jesu O tla nkisa le tseleng.",
+        "Ke motsoalle Ea ts’epehang, ke hopola Golgotha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ke thabela mohau oa Hae, ke huloe ke rato la Hae,",
+        "’Rato la Hae le monate, ke le halaletsang bohle."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O nkisa le hohle, Jesu O tla nkisa le tseleng.",
+        "Ke motsoalle Ea ts’epehang, ke hopola Golgotha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ke tsamaea ka sebete, Jesu a le haufi le ’na,",
+        "Ke ts’epa ho bona Jesu ka tsatsi le leng Golgotha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu O nkisa le hohle, Jesu O tla nkisa le tseleng.",
+        "Ke motsoalle Ea ts’epehang, ke hopola Golgotha."
+      ]
+    }
+  ],
+  "revision": 1
+}

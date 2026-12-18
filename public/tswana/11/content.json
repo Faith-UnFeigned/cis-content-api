@@ -1,0 +1,83 @@
+{
+  "index": "011",
+  "number": 11,
+  "title": "Ke Tla Latela Mmoloki",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ke Tla Latela Mmoloki Gotlhe Kwa Ke Isiwang;",
+        "Kwa O yang ke tla ya gone; E Morena ke ye teng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela Mmoloki, O ntshololetse madi",
+        "Lefa bangwe ba Go latlha, Nna ke tla Go latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lefa Tsela E Le Mitlwa, Mme E Sa Bonafale,",
+        "O e ntsamaetse pele, Ke tla ka boitumelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela Mmoloki, O ntshololetse madi",
+        "Lefa bangwe ba Go latlha, Nna ke tla Go latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lefa Go Le Pitlagano, Ke Raelwa Ga Botlhoko,",
+        "Ke gakologelwa Wena, Mme ke tla ke itumela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela Mmoloki, O ntshololetse madi",
+        "Lefa bangwe ba Go latlha, Nna ke tla Go latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lefa O Ntsamaisa ’Tshwenyong, Ke Le Mo Bohutsaneng;",
+        "O no Wa tlhoka legae, Mme ke ya Go latela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela Mmoloki, O ntshololetse madi",
+        "Lefa bangwe ba Go latlha, Nna ke tla Go latela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Le’ O Ntsamaisa Jordane, Letsididing Botenying,",
+        "O tlotse kwa pele ga me, Mme ke tla Go latela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ke tla latela Mmoloki, O ntshololetse madi",
+        "Lefa bangwe ba Go latlha, Nna ke tla Go latela"
+      ]
+    }
+  ],
+  "revision": 1
+}

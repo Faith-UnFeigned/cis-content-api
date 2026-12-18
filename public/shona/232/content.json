@@ -1,0 +1,56 @@
+{
+  "index": "232",
+  "number": 232,
+  "title": "Handi Zomusiyi Imwi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Handizokusiyi iwe",
+        "Handizokurambiba",
+        "Ndinozokutungamira",
+        "Pamusana petsitsi",
+        "Usatyeba chakaipa",
+        "Tora mazano angu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Apo mhepo yakubata",
+        "Ndidane m’munamato",
+        "Ndichakugumbatira iwe",
+        "Ndikutungamirire",
+        "Ndicharuramisa nzira yako",
+        "Muzviyedzozvo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kuti denga rapenya",
+        "Kose, kose kwajeka",
+        "Rufaro rwozoyerera",
+        "Zvino zvose zvofara",
+        "Ini ndinozova newe",
+        "Ndinokutungamira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kana mwoyo wa’ne dima",
+        "Wazara kupokana",
+        "Ndinozokujekesera",
+        "Nemukati memhute",
+        "Mureza mureza",
+        "Ini ndinozousimudza"
+      ]
+    }
+  ],
+  "revision": 1
+}

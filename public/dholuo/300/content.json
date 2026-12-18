@@ -1,0 +1,65 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "Yesu, Analu Bang`i",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu analu bang`i,",
+        "Asewinji kiluonga;",
+        "Adwaro mond` itelna,",
+        "Inyisa wang`yori."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Analu bang`i,",
+        "analu bang`i,",
+        "Analu bang`i",
+        "ka ma itelona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu, mak itelona,",
+        "An abiro bayo yo;",
+        "Ok ang`eyo wang`yori,",
+        "In mondo itelna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Analu bang`i,",
+        "analu bang`i,",
+        "Analu bang`i",
+        "ka ma itelona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "An kenda nanyap chutho,",
+        "To di po kaol e yo;",
+        "An ageno tekoni,",
+        "Adwaro itelna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Analu bang`i,",
+        "analu bang`i,",
+        "Analu bang`i",
+        "ka ma itelona."
+      ]
+    }
+  ],
+  "revision": 2
+}

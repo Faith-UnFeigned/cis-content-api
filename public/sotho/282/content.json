@@ -1,0 +1,53 @@
+{
+  "index": "282",
+  "number": 282,
+  "title": "Mantsoe A Sekete",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Utloang le mamele mantsoe, a binoang leholimong.",
+        "Jesu O busa hona teng leholimo lea thaba.",
+        "O lutse hona teroneng, O busa le lefats’eng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya! Alleluya! Alleluya! Amen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Busa Morena, ’marena, busa ka ho sa feleng.",
+        "Ba ke ke ba arohana bao U ba ngolileng.",
+        "Ke ba e leng nyakallo ea Hau, ba pholositsoe joalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya! Alleluya! Alleluya! Amen."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Phakisa khutla ’Moloki, letsatsi la Hau le tle.",
+        "Ha ho s’o hlajoa mokhosi, lefats’e le ea feta.",
+        "Re tla ’ne re bina re re: Khanya, khanya ho Morena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Alleluya! Alleluya! Alleluya! Amen."
+      ]
+    }
+  ],
+  "revision": 1
+}

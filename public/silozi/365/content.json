@@ -1,0 +1,68 @@
+{
+  "index": "365",
+  "number": 365,
+  "title": "Wa Ni Etelela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu wa ni etelele, ki manzwi a ku silisa!",
+        "Kaufela ze ni eza, lizoho la hae li ku 'na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, wa ni etelela, ka lizoho la hae luli;",
+        "Ni ta ba mulateleli, yena wa ni etelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwa lififi le li li wi, ni mwa sibaka se sinde;",
+        "Ni mwa mezi a ku nyanda, lizoho la hae li ku 'na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, wa ni etelela, ka lizoho la hae luli;",
+        "Ni ta ba mulateleli, yena wa ni etelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Na ku swala mwa lizoho, ni sa tongi ni ku swaba;",
+        "Ni kolwa ka ze ni bona, kakuli wa ni etelela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, wa ni etelela, ka lizoho la hae luli;",
+        "Ni ta ba mulateleli, yena wa ni etelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha ni feza musebezi, ha ni ka koma ka wena;",
+        "Ha ni na ku saba lifu, u ni silisa Jordani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, wa ni etelela, ka lizoho la hae luli;",
+        "Ni ta ba mulateleli, yena wa ni etelela."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,67 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Isiphephelo Ngesikhati Sesiphepho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inkos’ I liDwala lethu, I yisiphephelo sethu",
+        "Inqaba noMthunzi wethu, I yisiphephelo sethu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li Dwala... elinamandla, Ng’uMthunzi… owalomhlaba;",
+        "Ng’uMholi... wethu impela, U yiSiphephelo sethu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "uJesu nguMthunzi wethu, U yiSiphephelo sethu",
+        "As’esabi, u ngowethu, U yiSiphephelo sethu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li Dwala... elinamandla, Ng’uMthunzi… owalomhlaba;",
+        "Ng’uMholi... wethu impela, U yiSiphephelo sethu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nxa si hanqwa impopoma, U yiSiphephelo sethu",
+        "Si huba yona ingoma, U yiSiphephelo sethu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li Dwala... elinamandla, Ng’uMthunzi… owalomhlaba;",
+        "Ng’uMholi... wethu impela, U yiSiphephelo sethu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Inqaba neDwala lethu, U yiSiphephelo sethu       Hlal’ eduze Msizi wethu, U yiSiphephelo sethu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li Dwala... elinamandla, Ng’uMthunzi… owalomhlaba;",
+        "Ng’uMholi... wethu impela, U yiSiphephelo sethu"
+      ]
+    }
+  ],
+  "revision": 1
+}

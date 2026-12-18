@@ -1,0 +1,103 @@
+{
+  "index": "056",
+  "number": 56,
+  "title": "Tenzi Ndodzoka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndafamba kure kumusha",
+        "Tenzi ndodzoka",
+        "Ndakaita zvakaipa",
+        "Tenzi ndodzoka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndodzoka kumusha,",
+        "Zvekusafamba",
+        "Tambanudza mawoko,",
+        "Tenzi ndodzoka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndarasa makore mamwe",
+        "Tenzi ndodzoka",
+        "Ndopinduka nemasodzi",
+        "Tenzi ndodzoka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndodzoka kumusha,",
+        "Zvekusafamba",
+        "Tambanudza mawoko,",
+        "Tenzi ndodzoka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tenzi ndaneta kutadza",
+        "Tenzi ndodzoka",
+        "Rudo rwenyu ndosimbira",
+        "Tenzi ndodzoka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndodzoka kumusha,",
+        "Zvekusafamba",
+        "Tambanudza mawoko,",
+        "Tenzi ndodzoka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Rusimbiro rwangu rwega",
+        "Tenzi ndodzoka",
+        "Kuti Jesu wandifira",
+        "Tenzi ndodzoka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndodzoka kumusha,",
+        "Zvekusafamba",
+        "Tambanudza mawoko,",
+        "Tenzi ndodzoka"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ndashaya ropa reNyenye",
+        "Tenzi ndodzoka",
+        "Mundisambidze ndichene",
+        "Tenzi ndodzoka"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndodzoka kumusha,",
+        "Zvekusafamba",
+        "Tambanudza mawoko,",
+        "Tenzi ndodzoka"
+      ]
+    }
+  ],
+  "revision": 1
+}

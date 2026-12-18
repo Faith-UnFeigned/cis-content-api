@@ -1,0 +1,50 @@
+{
+  "index": "180",
+  "number": 180,
+  "title": "A Hi Tivi Nkarhi",
+  "title_english": "We Know Not The Hour",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A Hi Tivi Nkarhi Wo Vuya Ka Hosi, Swikombiso Swa Tiyisa, U Kusuhi;",
+        "U Vuya A Ta Hetisa Xitshembhiso, A Hi Tivi Nkarhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Ta Ta. . . .Langutani, Rindzela, (A Fika) U Ta Ta. . . .Dzunisani Aleluya; (I Yesu) Hi Ku Kwetsima Ka Xikwembu Wa Fika, A Hi Tivi Nkarhi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I Vutlhari Ku Hlawula Muponisi, Tsalwa Ri Hlavutela Ntiyiso Ntsena;",
+        "Wo Hetiseka Ka Byona Vuprofeta, A Hi Tivi Nkarhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Ta Ta. . . .Langutani, Rindzela, (A Fika) U Ta Ta. . . .Dzunisani Aleluya; (I Yesu) Hi Ku Kwetsima Ka Xikwembu Wa Fika, A Hi Tivi Nkarhi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hi Swikhongelo A Hi Languteleni, Hi Tirha, Hi Rindzela Ku Ta Ka Yesu;",
+        "Hi N’wi Dzunisa Loko Yesu A Vuya, A Hi Tivi Nkarhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U Ta Ta. . . .Langutani, Rindzela, (A Fika) U Ta Ta. . . .Dzunisani Aleluya; (I Yesu) Hi Ku Kwetsima Ka Xikwembu Wa Fika, A Hi Tivi Nkarhi."
+      ]
+    }
+  ]
+}

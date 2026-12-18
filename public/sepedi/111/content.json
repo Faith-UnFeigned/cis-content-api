@@ -1,0 +1,103 @@
+{
+  "index": "111",
+  "number": 111,
+  "title": "Aowa Ga Go Le O Tee.",
+  "title_english": "No Not One",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ga go mogwer 'a swanang",
+        "Le Jeso, Le o tee ga gona,",
+        "Ga go ya re alafago moyeng,",
+        "Le o tee ga gona;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jes 'o tseba mathat 'a rena",
+        "O thuša matšatši ohle",
+        "Ga go mogwer 'a swanang le Jeso",
+        "Le o tee ga gona!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ga go mogwera ya halalelang",
+        "Le o tee ga gona!",
+        "Gape ga go ya 'ikokobetšang",
+        "Le o tee ga gona!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jes 'o tseba mathat 'a rena",
+        "O thuša matšatši ohle",
+        "Ga go mogwer 'a swanang le Jeso",
+        "Le o tee ga gona!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ga go nako e a sego kgauswi",
+        "Lee tee ga e go!",
+        "Ga go 'šego bjo a sa homotšeng",
+        "Le bjo tee gabo go!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jes 'o tseba mathat 'a rena",
+        "O thuša matšatši ohle",
+        "Ga go mogwer 'a swanang le Jeso",
+        "Le o tee ga gona!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A 'o kile 'a lahla mohalaledi",
+        "Le ga tee ga sešo!",
+        "Goba a lahla modiradibe",
+        "Le o tee ga sešo!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jes 'o tseba mathat 'a rena",
+        "O thuša matšatši ohle",
+        "Ga go mogwer 'a swanang le Jeso",
+        "Le o tee ga gona!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ga go mpho e bjaka Mophološi",
+        "Le e tee ga e go!",
+        "Na o tlo re phega legodimong?",
+        "Le ga tee! Aowa!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jes 'o tseba mathat 'a rena",
+        "O thuša matšatši ohle",
+        "Ga go mogwer 'a swanang le Jeso",
+        "Le o tee ga gona!"
+      ]
+    }
+  ]
+}

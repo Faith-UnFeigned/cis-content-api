@@ -1,0 +1,59 @@
+{
+  "index": "195",
+  "number": 195,
+  "title": "And'onsi Na Yeso",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "And'onsi na Yeso nigo ndagende,",
+        "Karantang'an' and'onsi as'ens'eye;",
+        "Mogoko tori Monene ataiyo,",
+        "And'onsi na Yeso tindi nche bweka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "And'onsi, and'onsi tindi kwoboa,",
+        "And'onsi na Yeso nigo ndagende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "And'onsi na Yeso tindi nche bweka,",
+        "Basani mbantiga Ere noyone;",
+        "Karanda' ase chinchera chinkong'u,",
+        "And'onsi nimosasim' Omotoria."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "And'onsi, and'onsi tindi kwoboa,",
+        "And'onsi na Yeso nigo ndagende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "And'onsi na Yeso ningende ndare,",
+        "'Mosunte nimoinyore Omonene;",
+        "Tingosira korwa enchera yaye,",
+        "And'onsi na Yeso nimenye n'Ere."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "And'onsi, and'onsi tindi kwoboa,",
+        "And'onsi na Yeso nigo ndagende."
+      ]
+    }
+  ],
+  "revision": 2
+}

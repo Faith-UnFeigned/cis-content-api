@@ -1,0 +1,33 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Umutima Wandi",
+  "title_english": "My Soul Be On Thy Guard",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umutima wandi ubibi bwafula,",
+        "Ciwa aleesha cibi kunasha ne fibi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pempula mwipepo wileka kulwisha",
+        "Inshiku shonse pe lomba amaka kwa Lesa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ubwansho ta bwapwa wifumya inkwela;",
+        "Mulimo obe pakupwa wapelwa citebo."
+      ]
+    }
+  ],
+  "revision": 1
+}

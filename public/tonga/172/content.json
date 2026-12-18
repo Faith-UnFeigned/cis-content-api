@@ -1,0 +1,39 @@
+{
+  "index": "172",
+  "number": 172,
+  "title": "Ndilili?",
+  "title_english": "How Long?",
+  "hymnal_references": "CS 716 AH 368 CH 354 SDAH 618",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kube lili O Mwami, &#212;We kotana sika?",
+        "I myoyo yakatala, A kumuka kwako;",
+        "Ciindi cisike lili, Kumweka kupati?",
+        "I kwa bulemu bwako, Nokuya kusika."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kube lili O Mwami, Kosiya inkamu?",
+        "Uli mukide kale, Bamwi bakatyompwa;",
+        "Banjila mukubisya, I batwanga bako,",
+        "Mbasyonto balindila, Ikukutambula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Sinsimuna balede; Tuma jwi babuke;",
+        "Basale baambe kuti, &#210;Muvuni wasika&#211;;",
+        "I malambe ka  &#212;yaka, Tulindile tonse;",
+        "Bonse bali bambile, Kuya kumubona."
+      ]
+    }
+  ]
+}

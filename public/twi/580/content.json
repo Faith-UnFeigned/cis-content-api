@@ -1,0 +1,47 @@
+{
+  "index": "580",
+  "number": 580,
+  "title": "Me Kanea Kumaa Yi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Me kanea kumaa yi",
+        "Mɛma no ahyerɛn (hy'rɛn);",
+        "Me kanea kumaa yi,",
+        "Mɛma no ahyerɛn (hy'rɛn);",
+        "Me kanea kumaa yi,",
+        "Mɛmɛ no ahyerɛn,",
+        "Ahyerɛn, ahyerɛn, ahyerɛn."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Baabiara mɛkɔ no,",
+        "Mɛma no ahyerɛn (hy'rɛn);",
+        "Baabiara mɛkɔ no,",
+        "Mɛma no ahyerɛn (hy'rɛn);",
+        "Baabiara mɛkɔ no,",
+        "Mɛma no ahyerɛn",
+        "Ahyerɛn, ahyerɛn, ahyerɛn."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Anadwo no nyinaa,",
+        "Mɛma no ahyerɛn (hy'rɛn);",
+        "Anadwo no nyinaa,",
+        "Mɛma no ahyerɛn (hy'rɛn);",
+        "Anadwo no nyinaa,",
+        "Mɛma no ahyerɛn,",
+        "Ahyerɛn, ahyerɛn, ahyerɛn."
+      ]
+    }
+  ],
+  "revision": 1
+}

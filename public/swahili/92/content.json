@@ -1,0 +1,83 @@
+{
+  "index": "092",
+  "number": 92,
+  "title": "Magharibini Jua",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Magharibini jua, limekwisha kushuka,",
+        "Mwezi na nyota sasa, vinamsifu muumba wa usiku ."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mungu Mtukufu, Mungu mkuu,",
+        "Wote juu mbinguni, na wanadamu chini twakusifu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mpaji wa uhai, ukaaye mbinguni,",
+        "Utuhifadhi sisi, tufahamu gizani u karibu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mungu Mtukufu, Mungu mkuu,",
+        "Wote juu mbinguni, na wanadamu chini twakusifu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mapenzi yako makuu, yawe nasi usiku,",
+        "Tuli usingizini, kucha vivyo rohoni tushukuru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mungu Mtukufu, Mungu mkuu,",
+        "Wote juu mbinguni, na wanadamu chini twakusifu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na utakapokuja, na nguvu kutawala,",
+        "Mungu wangu kubali, kunipeleka mimi uliko juu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mungu Mtukufu, Mungu mkuu,",
+        "Wote juu mbinguni, na wanadamu chini twakusifu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Baba Mwana Roho, Mungu wetu,",
+        "Wote juu mbinguni, na wanadamu chini twakusifu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mungu Mtukufu, Mungu mkuu,",
+        "Wote juu mbinguni, na wanadamu chini twakusifu."
+      ]
+    }
+  ],
+  "revision": 1
+}

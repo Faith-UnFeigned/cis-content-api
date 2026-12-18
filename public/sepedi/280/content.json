@@ -1,0 +1,85 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Koša Tša Lethabo",
+  "title_english": "Our King",
+  "hymnal_references": "CS 256",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Koša tša lethabo",
+        "Letšatšing le lebotse",
+        "Re tlo reta M'phološi",
+        "Bophelo le tsela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re opela tumišo",
+        "Tša Kgoši (ya rena)",
+        "Re opela kgalalelo",
+        "'a Kgoši"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O ratile le bana",
+        "Ge a sa le lefaseng",
+        "Le kua legodimong o",
+        "Sa rata re 'a tseba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re opela tumišo",
+        "Tša Kgoši (ya rena)",
+        "Re opela kgalalelo",
+        "'a Kgoši"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Re rata tumišo tša",
+        "'Gwe, Le go kwa ditaba",
+        "Tša ge'a le Galelia",
+        "Ya bogologolo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re opela tumišo",
+        "Tša Kgoši (ya rena)",
+        "Re opela kgalalelo",
+        "'a Kgoši"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "M'phološi wa mahlatse",
+        "Re khunama mokhwi",
+        "Re tlo go kgopela thušo",
+        "Go phelela Wena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Re opela tumišo",
+        "Tša Kgoši (ya rena)",
+        "Re opela kgalalelo",
+        "'a Kgoši"
+      ]
+    }
+  ]
+}

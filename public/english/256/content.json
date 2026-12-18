@@ -1,0 +1,40 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "O, God Our Help.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, God our help in ages past, Our hope for years to come;",
+        "Our shelter from the stormy blast, And our eternal home!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Under the shadow of Thy throne, Thy saints have dwelt secure;",
+        "Sufficient is Thine arm alone, And our defence is sure."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Before the hills in order stood, Or each received her frame;",
+        "From everlasting Thou art God, To endless years the same."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A thousand ages in Thy sight, Are like an ev’ning gone;",
+        "Short as the watch that ends the night, Before the rising sun."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "index": "226",
+  "number": 226,
+  "title": "O Nyakile A Dumela",
+  "title_english": "Almost Persuaded",
+  "hymnal_references": "CH 228",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O nyakile a dumela",
+        "O nyakile go amogela Kreste",
+        "Eke motho o re tloga moya tloga",
+        "Ke tlo go bitša ka nako e ngwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O nyakile a dumela",
+        "Etla gona bjale se retologe",
+        "Jeso' wa go laletša",
+        "Mangeloi a gona",
+        "O a rapelelwa, A ke o tle"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Puna šetše e fetile",
+        "Tshenyego e gona mafelelong",
+        "Go nyaka fela ga go thuše selo",
+        "Sello se bohloko ge o lahlilwe"
+      ]
+    }
+  ]
+}

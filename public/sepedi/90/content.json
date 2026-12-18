@@ -1,0 +1,50 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Mošomo Wa Matšatši A Selelago",
+  "title_english": "Another Six Day's Work",
+  "hymnal_references": "AH 384 CH 456",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go fedile go Šoma",
+        "Go thoma Sabatha",
+        "Etla boikhutšong moya waka",
+        "Mo letšatšing la",
+        "Modimo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Reta Morena, Rato la",
+        "'Gwe le na le boikhutšo pelong",
+        "Go masoto tšatšing le",
+        "Go feta a mangwe matšatši (ohle)"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A megopolo ya rena",
+        "Le tebogo di tlhatloge",
+        "Di amogele boiKhutšo",
+        "Bjo bo tšwago go Morena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Khutšo e mo pelong",
+        "BoiKhutšo bja kgalalelo",
+        "Bja phuthego ya Modimo",
+        "Ke bofelo bja dithabi"
+      ]
+    }
+  ]
+}

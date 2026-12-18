@@ -1,0 +1,53 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Amagugu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Maxa sele fika yena ukubuth’ imfuyo",
+        "Yonk’ imfuyo eligugu, bathandwa baKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njengazo inkwenkwezi Sokhany’ isithsaba",
+        "Boqaqamba bebahle, kweso sitsaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wowabutha, wowabutha, amagugu aKhe;",
+        "Abanyule bayakhanya, Bethandwa nguYe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njengazo inkwenkwezi Sokhany’ isithsaba",
+        "Boqaqamba bebahle, kweso sitsaba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Abantwana abancinci, Abathand’ u-Yesu,",
+        "Bayimfuyo ka-Yehova, Amagug’aKhe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Njengazo inkwenkwezi Sokhany’ isithsaba",
+        "Boqaqamba bebahle, kweso sitsaba."
+      ]
+    }
+  ],
+  "revision": 1
+}

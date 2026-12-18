@@ -1,0 +1,35 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Wago Ni Ruoth Erokamano",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Wago ni Ruoth Nyasachwa erokamano ngang`;",
+        "To oseritowa ma nyaka nend` okinyi.",
+        "Yesu ritwa gotienoni, kaka iseritowa chon."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "To tichwa mar tinende koro oserumo;",
+        "Kendo waduogo paki, kendo wakwayoi,",
+        "Iritwa duto ka mang`won ka wanindo gotienoni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyasaye, bedi Jakwadhwa, kaka nisingo chon",
+        "Nikech nitie e piny ka gik moko maricho Yaye!",
+        "Yesu, winjwa koro: warwa e gik maricho gi."
+      ]
+    }
+  ],
+  "revision": 2
+}

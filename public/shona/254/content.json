@@ -1,0 +1,35 @@
+{
+  "index": "254",
+  "number": 254,
+  "title": "Kudza Zita RaJehova",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Simukanyi mese, Murikudze zita ra Jehova",
+        "Taurayi nebasa rerudo rwake,",
+        "Netsitsi dzake ihuru kwazvo"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Reganyi hwamanda imukudze, Nebopoto guru;",
+        "Reganyi marinda ese amukudze;",
+        "Manzwi azare nezita rake"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Apo muchim’kudza, Ridzisanyi zvese zvinakidze;",
+        "Anopa upenyu, mweya imupe mbiri;",
+        "Yake huru, m’kudzenyi Tenzi"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,48 @@
+{
+  "index": "070",
+  "number": 70,
+  "title": "Jesu Na Taha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na lukuluha mwa maswabi, Jesu na ta, Jesu na ta,",
+        "Mwa tukuluho ye tabisa, Jesu ni fitile,",
+        "Ni siye matuku, ni pile, bubotana bu zwe, ni fume,",
+        "Ni zwa sibi ni ta ku Wena, Jesu ni fitile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ni palezwi ni latehile, Jesu na ta, Jesu na ta,",
+        "Ni mwa kanya ya sifapano, Jesu ni fitile,",
+        "Ku zwa mwa maswabi fa fasi, ku siya ni mifilifili,",
+        "Ni zwe mwa bubi ni to lumba, Jesu ni fitile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwa ku sa pumula ni ka shwau, Jesu na ta, Jesu na ta,",
+        "Ni to ina mwa tato ya Hao, Jesu ni fitile,",
+        "Ni si itati, ni ku late, ni siye butata ni tabe,",
+        "Ni te ni yo fufa wa liiba, Jesu ni fitile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni siya lifu ni libita, Jesu na ta, Jesu na ta,",
+        "Ni to ikola mwa liseli, Jesu ni fitile,",
+        "Ni zwe mwa matota a maswe,ni kene mwa lapa la kozo,",
+        "Ni nze ni ku buha mwa kanya, Jesu ni fitile."
+      ]
+    }
+  ],
+  "revision": 1
+}

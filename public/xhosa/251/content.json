@@ -1,0 +1,72 @@
+{
+  "index": "251",
+  "number": 251,
+  "title": "Soze Ndisindiswe Ngokukhala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Soze ndisindiswe Ngokukhal’ inyembezi;",
+        "Ngekhe kuphel’ uvalo, Ngekhe kuhlamb’ isono;",
+        "’Kukhal’ akuncedi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yesu wandililela, Wandifela emthini,",
+        "Uza kundikhulula, ’Yes’ uyasindisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Soze ndisindiswe Ngemisebenzi;",
+        "Nangengcinga ezintle, Andingekhe ndibe mtsha;",
+        "Msebenz’ awuncedi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yesu wandililela, Wandifela emthini,",
+        "Uza kundikhulula, ’Yes’ uyasindisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Soze ndisindiswe Kuba ndilinde apha,",
+        "Ndiva izwi lenceba. Ndakulinda ndakufa,",
+        "Kulind’ akuncedi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yesu wandililela, Wandifela emthini,",
+        "Uza kundikhulula, ’Yes’ uyasindisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngokholo kuKristu, Ndithembele kuYesu;",
+        "Ndithemb’ isenzo saKhe,Ndayam’ ezingalweni;",
+        "Ndosinda ngokholo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "’Yesu wandililela, Wandifela emthini,",
+        "Uza kundikhulula, ’Yes’ uyasindisa."
+      ]
+    }
+  ],
+  "revision": 1
+}

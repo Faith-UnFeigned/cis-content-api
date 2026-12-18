@@ -1,0 +1,77 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Yesu Nyali Ya Dziko",
+  "title_english": "Jesus The Light Of The Word",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ha! Nayimba angelo, Yesu nyali ya dziko;",
+        "Mwana wabadwa Mfumu, Yesu nyali ya dziko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yenda m’kuunika kwabwiniko,",
+        "Idza kumene kuli cifuno,",
+        "Kuwala kwa msana ndi usiku;",
+        "Yesu, nyali ya dziko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mapfukonu kondwani, Yesu nyali ya dziko;",
+        "Kondwani ndi a m’mwamba, Yesu nyali ya dziko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yenda m’kuunika kwabwiniko,",
+        "Idza kumene kuli cifuno,",
+        "Kuwala kwa msana ndi usiku;",
+        "Yesu, nyali ya dziko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M’mwamba amlekeza, Yesu nyali ya dziko;",
+        "Yesu Mbuye wosatha, Yesu nyali ya dziko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yenda m’kuunika kwabwiniko,",
+        "Idza kumene kuli cifuno,",
+        "Kuwala kwa msana ndi usiku;",
+        "Yesu, nyali ya dziko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mfumu ya mtenderedi, Yesu nyali ya dziko;",
+        "Dzuwa la cilungamo, Yesu nyali ya dziko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Yenda m’kuunika kwabwiniko,",
+        "Idza kumene kuli cifuno,",
+        "Kuwala kwa msana ndi usiku;",
+        "Yesu, nyali ya dziko."
+      ]
+    }
+  ],
+  "revision": 1
+}

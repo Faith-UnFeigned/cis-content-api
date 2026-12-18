@@ -1,0 +1,68 @@
+{
+  "index": "144",
+  "number": 144,
+  "title": "Emhlabeni Olidundu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi qond’ indlel’ enyukayo Ngi khwela zonk’ izinsuku.",
+        "Ngi nguye okhulekayo; Nkosi, ngi mise phezulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, ngi simamiseke Emhlabeni olidundu,",
+        "Endaweni ephakheme Nkosi, ngi mise phezulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A ngi thandi ukuhlala Lapho kunenkan’ enkulu.",
+        "Kumb’ abanye, ba ngahlala, Mina ngi thanda phezulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, ngi simamiseke Emhlabeni olidundu,",
+        "Endaweni ephakheme Nkosi, ngi mise phezulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngiph’ inhlalw’ ehlanzekile uSathan’ u yangigwaza;",
+        "Kodw’ inkolo yam’ I zwile; Nkosi, Ngi mise phezulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, ngi simamiseke Emhlabeni olidundu,",
+        "Endaweni ephakheme Nkosi, ngi mise phezulu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ngi zokhwel’ esiqongweni Ngi bone ukukhazimla;",
+        "Ngi finyel’ ezulwini Nkosi, ngi mise phezulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nkosi, ngi simamiseke Emhlabeni olidundu,",
+        "Endaweni ephakheme Nkosi, ngi mise phezulu."
+      ]
+    }
+  ],
+  "revision": 1
+}

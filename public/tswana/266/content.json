@@ -1,0 +1,53 @@
+{
+  "index": "266",
+  "number": 266,
+  "title": "Jeso Ntla Go Latela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso Ntla Go Latela, Gonne K’utlwa O Mpitsa,",
+        "’Ratong ikanyong ke tla, Gore O nkise gae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntla Go latela, Ntla Go latela,",
+        "Ntla Go latela Kae le kae ko’nkisang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Matlho A Ka Tswa Tseleng, ’Naonyana Tsa Fapoga;",
+        "Lefa ke le bokoa, Mme O thata ya me."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntla Go latela, Ntla Go latela,",
+        "Ntla Go latela Kae le kae ko’nkisang."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Le Ke Le Bofutsaneng, Dibe Di Le Mo Tseleng;",
+        "Ke tla nna pelokgale Fa ke Go latela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ntla Go latela, Ntla Go latela,",
+        "Ntla Go latela Kae le kae ko’nkisang."
+      ]
+    }
+  ],
+  "revision": 1
+}

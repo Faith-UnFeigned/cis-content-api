@@ -1,0 +1,38 @@
+{
+  "index": "303",
+  "number": 303,
+  "title": "Sublime gracia",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sublime gracia del Señor,",
+        "de muerte me libró.",
+        "Perdido fui, me rescató;",
+        "fui ciego, me hizo ver."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mi corazón enterneció,",
+        "mis dudas disipó.",
+        "Preciosa fue la hora en que",
+        "rendí mi vida a él."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesús promete darme el bien;",
+        "confío siempre en él.",
+        "Mi protector y guía fiel",
+        "me llevará al hogar."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,54 @@
+{
+  "index": "083",
+  "number": 83,
+  "title": "Anthu Ambiri Ayimba",
+  "title_english": "O For A Thousand Tongues",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Anthu ambiri ayimba, Lodala dzina la Mbuye!",
+        "Ulemelero kwa Mlungu, Lodala dzina la Mbuye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina lodala, dzina lodala, dzina la Ambuye Yesu.",
+        "Dzina lodala, dzina lodala, dzina la Ambuye Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dzinali lichotsa mantha, Lodala dzina la Mbuye!",
+        "Lili nyimbo ya ochimwa, Lodala dzina la Mbuye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina lodala, dzina lodala, dzina la Ambuye Yesu.",
+        "Dzina lodala, dzina lodala, dzina la Ambuye Yesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Athyola mphamvu ya tchimo, Lodala dzina la Mbuye!",
+        "Mwazi wake utitsuka, Lodala dzina la Mbuye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dzina lodala, dzina lodala, dzina la Ambuye Yesu.",
+        "Dzina lodala, dzina lodala, dzina la Ambuye Yesu."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,46 @@
+{
+  "index": "341",
+  "number": 341,
+  "title": "Más cerca del hogar",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "La Biblia asegura que Jesús",
+        "muy pronto en las nubes volverá.",
+        "¡Prepárate, mi hermano, porque hoy",
+        "más cerca estamos del hogar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Más cerca del hogar,",
+        "más cerca del hogar,",
+        "más cerca estamos hoy que ayer,",
+        "más cerca del hogar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "La obra ya debemos terminar,",
+        "pues muchos necesitan conocer.",
+        "Las buenas nuevas hay que proclamar:",
+        "¡Más cerca estamos del hogar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Más cerca del hogar,",
+        "más cerca del hogar,",
+        "más cerca estamos hoy que ayer,",
+        "más cerca del hogar."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,69 @@
+{
+  "index": "033",
+  "number": 33,
+  "title": "U Ndi Sololela",
+  "title_english": "He Leadth Me",
+  "hymnal_references": "CS 677 AH 292 CH 393 SDAH 537",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwami wa ndi sololela! Nga majwi a kuumuna!",
+        "Nkwe ndi cita, onkwe ndi ya, Luboko lwakwe lu ndezya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U la ndezya, ula ndenzya, Mbwa ndenzya luboko lwakwe;",
+        "Ndi la ku ba mucilili, Mbwa ndi sololela Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ne ndi ba mu ku siya mbi, Antela mukukomana",
+        "Na ku ba ku penga kwini, U ci indi enzya kabotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U la ndezya, ula ndenzya, Mbwa ndenzya luboko lwakwe;",
+        "Ndi la ku ba mucilili, Mbwa ndi sololela Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi jate itansyi lyako, Nsi ku yandi kutongoka,",
+        "Ndi zulide nkwe ndi jisi, Mbwa li Leza undi enzya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U la ndezya, ula ndenzya, Mbwa ndenzya luboko lwakwe;",
+        "Ndi la ku ba mucilili, Mbwa ndi sololela Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wa mana mulimo wangu, No nda koma mu luzyalo,",
+        "Nsyi kwe ku lu yowa lufu, Jesu mbwa ndi sololela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U la ndezya, ula ndenzya, Mbwa ndenzya luboko lwakwe;",
+        "Ndi la ku ba mucilili, Mbwa ndi sololela Jesu."
+      ]
+    }
+  ]
+}

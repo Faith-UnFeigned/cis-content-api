@@ -1,0 +1,39 @@
+{
+  "index": "052",
+  "number": 52,
+  "title": "Iseni Nomba Katula",
+  "title_english": "Come, Thou Fount",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Iseni nomba Katula, M'wamye mutima wandi;",
+        "Mimana ya luse lwa pe, Yatwita ukutasha,",
+        "Ndefwaya ukumutasha, pantu luse lwafula;",
+        "Busumino bwa mweo pe, Bulempelo buseko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndeimika Ebenesar, Mwangafwilile ine;",
+        "Ndesumina ukufika ku nganda ya Katula;",
+        "Yesu amfwaile ine, Nalubile mu mfifi,",
+        "Ampuswishe ku macusho, Ampele umulopa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Luse lwenu lwafulisha, Ndelumone nshiku pe;",
+        "Kabili ndefwaya nomba, Mpalame kuli Imwe;",
+        "Ine ndi ne mpulumushi, Shonse ndepela Imwe;",
+        "O, Yehofa ndemufwaya, Munyingishe ku mulu"
+      ]
+    }
+  ],
+  "revision": 1
+}

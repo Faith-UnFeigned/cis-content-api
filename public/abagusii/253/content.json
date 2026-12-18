@@ -1,0 +1,65 @@
+{
+  "index": "253",
+  "number": 253,
+  "title": "Ekina Giachakirwe Igoro",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ekina giachakirwe Igoro,",
+        "Naki ntwe torateneneo;",
+        "Anache Nyasa' Omogambi,",
+        "Ker'ogokora n'enchera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naki ntwe torantenene,",
+        "Rituko riria rinene;",
+        "'Go toratoke twaremeirwe,",
+        "Gos'ebibe biatinyigwe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Abakure banacheirw' ekina,",
+        "Erio nyuma abare moyo;",
+        "Bonsi nabanyorerw' ekina,",
+        "'Kina getari mabera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naki ntwe torantenene,",
+        "Rituko riria rinene;",
+        "'Go toratoke twaremeirwe,",
+        "Gos'ebibe biatinyigwe?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Naki torabe ase ekin' ekio,",
+        "Ebibe bikoorokigwa;",
+        "Kogiaikire konachwa,",
+        "Kina getari goochoka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Naki ntwe torantenene,",
+        "Rituko riria rinene;",
+        "'Go toratoke twaremeirwe,",
+        "Gos'ebibe biatinyigwe?"
+      ]
+    }
+  ],
+  "revision": 2
+}

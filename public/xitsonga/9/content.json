@@ -1,0 +1,83 @@
+{
+  "index": "009",
+  "number": 9,
+  "title": "Chayani Mhalamhala Swinene",
+  "title_english": "Lift Up The Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chayani Mhalamhala Swinene, Yesu Wa Vuya Kambe;",
+        "N’wina Vaendzi Tiyiselani, Yesu Wa Vuya Kambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Ta Kambe, Wa Ta Kambe;",
+        "Yesu Wa Vuya Kambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Huwelelani Etintshaveni, Yesu Wa Vuya Kambe;",
+        "Nyimpfana Yi Kusuhi No Fika, Yesu Wa Vuya kambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Ta Kambe, Wa Ta Kambe;",
+        "Yesu Wa Vuya Kambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Huwelelani Na Le Malwandle, Yesu Wa Vuya Kambe;",
+        "Emagandlatini Yo Chavisa, Yesu Wa Vuya Kambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Ta Kambe, Wa Ta Kambe;",
+        "Yesu Wa Vuya Kambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Na Swi Kombiso Swa Hi Kombisa, Leswo Wa Vuya Kambe;",
+        "Na Mabubutsa Ya Tiyisisa, Yesu Wa Vuya Kambe,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Ta Kambe, Wa Ta Kambe;",
+        "Yesu Wa Vuya Kambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Na Wo Matiko Ma Karihile, Yesu Wa Vuya Kambe;",
+        "Vutivi Na Byona Byi Andzile, Yesu Wa Vuya Kambe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa Ta Kambe, Wa Ta Kambe;",
+        "Yesu Wa Vuya Kambe."
+      ]
+    }
+  ]
+}

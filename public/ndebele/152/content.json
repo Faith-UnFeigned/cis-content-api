@@ -1,0 +1,66 @@
+{
+  "index": "152",
+  "number": 152,
+  "title": "Khuluma Kimi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Khuluma kimi Jesu, Yisho ngezw’ elihle",
+        "Nyenyeza ngokomusa, Awusele wedwa",
+        "Vul’ inhliziy’ ikuzwe, I lalele izwi",
+        "Yenz’ umoy’ u kubonge, KuWe ngi thabele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khuluma u nyenyeze ilizwi lothando",
+        "Njalo woba ngumnqobi, u yokhululeka",
+        "Nkosi khuluma njalo, ngezwi lokuthemba",
+        "Ma ngo zwe okushoyo, Awusele wedwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Khuluma kithi njalo, Si bonis’ indlela",
+        "Si gcwalis’ intokozo, Si fund’ umkhuleko",
+        "Kuthi ngokuzidela, Sibe yib’ abAkho",
+        "Sheshis’ umbus’ ozayo, Si wuthokozele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khuluma u nyenyeze ilizwi lothando",
+        "Njalo woba ngumnqobi, u yokhululeka",
+        "Nkosi khuluma njalo, ngezwi lokuthemba",
+        "Ma ngo zwe okushoyo, Awusele wedwa"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Khuluma njengendulo, lapho bazi Wena",
+        "Ngaz’ umsebenzi wami, Ngenz’ umthetho",
+        "wAkho; Ngenze ngi kudumise, Ngi sh’",
+        "udumo lwAkho; Ngi vume ukuthunywa,",
+        "Ngi hloniphe Wena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khuluma u nyenyeze ilizwi lothando",
+        "Njalo woba ngumnqobi, u yokhululeka",
+        "Nkosi khuluma njalo, ngezwi lokuthemba",
+        "Ma ngo zwe okushoyo, Awusele wedwa"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,50 @@
+{
+  "index": "044",
+  "number": 44,
+  "title": "Morning Has Broken",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Morning has broken",
+        "Like the first morning,",
+        "Blackbird has spoken",
+        "Like the first bird.",
+        "Praise for the singing!",
+        "Praise for the morning!",
+        "Praise for them springing",
+        "Fresh from the word!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Sweet the rain’s new fall",
+        "Sunlit from heaven,",
+        "Like the first dew fall",
+        "On the first grass.",
+        "Praise for the sweetness",
+        "Of the wet garden,",
+        "Sprung in completeness",
+        "Where His feet pass."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mine is the sunlight!",
+        "Mine is the morning",
+        "Born of the one light",
+        "Eden saw play!",
+        "Praise with elation,",
+        "Praise every morning,",
+        "God’s recreation",
+        "Of the new day!"
+      ]
+    }
+  ],
+  "revision": 1
+}

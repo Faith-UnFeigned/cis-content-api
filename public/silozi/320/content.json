@@ -1,0 +1,59 @@
+{
+  "index": "320",
+  "number": 320,
+  "title": "Puluso Mwa Mazoho A Jesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ki puluso ku Jesu, fa sifuba sa Hae.",
+        "Foo ka lilato moyo wa ka wa pumula,",
+        "Teeleza mang'eloi a ta kuna ka pina,",
+        "A zwa kwa liseli liwate la Jasipa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki puluso ku Jesu fa sifuba sa Hae,",
+        "Foo ka lilato moyo wa ka wa pumula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ki puluso ku Jesu, puluso kwa sibi,",
+        "Kwa miliko ya lifasi ni tula sibi,",
+        "Ku lukuluha kwa maswabi ni kwa sabo,",
+        "Miliko ya fukuzeha, mioko ya kala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki puluso ku Jesu fa sifuba sa Hae,",
+        "Foo ka lilato moyo wa ka wa pumula."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Jesu si sabelo sa ka ya na ni shwezi,",
+        "Ni sepa ku Jesu lichwe la myaha-myaha,",
+        "Ni litela ka sepo ku fitela busa,",
+        "Ni bone masa fa likamba leo la Gauda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki puluso ku Jesu fa sifuba sa Hae,",
+        "Foo ka lilato moyo wa ka wa pumula."
+      ]
+    }
+  ],
+  "revision": 1
+}

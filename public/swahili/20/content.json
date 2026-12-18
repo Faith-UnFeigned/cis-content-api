@@ -1,0 +1,68 @@
+{
+  "index": "020",
+  "number": 20,
+  "title": "Mungu Wetu Yeye Mwamba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mungu wetu yeye mwamba, kimbilio taabuni,",
+        "Msaada penye shida, ulio karibu sana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwamba wetu kutupumzisha, yu kivuli kuburudisha,",
+        "Huongoza katika njia, kimbilio taabuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mchana usiku yeye, kimbilio taabuni,",
+        "Hivyo hatutaogopa, kwani yu karibu sana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwamba wetu kutupumzisha, yu kivuli kuburudisha,",
+        "Huongoza katika njia, kimbilio taabuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Iwayo yote Yeye tu, kimbilio taabuni,",
+        "Twamjua Yeye mlinzi, aliye karibu sana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwamba wetu kutupumzisha, yu kivuli kuburudisha,",
+        "Huongoza katika njia, kimbilio taabuni."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mungu wetu ficho kwetu, kimbilio taabuni,",
+        "Siku zote uwe boma, lililo karibu sana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwamba wetu kutupumzisha, yu kivuli kuburudisha,",
+        "Huongoza katika njia, kimbilio taabuni."
+      ]
+    }
+  ],
+  "revision": 1
+}

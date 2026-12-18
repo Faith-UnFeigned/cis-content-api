@@ -1,0 +1,68 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "Ku Ta Ba Matohonolo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku ta ba matohonolo, ye ki yona sepiso;",
+        "Ku ta taha ni muhau, o zwa ku Mupulusi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matohonolo, lu tokwa limbuyoti,",
+        "Malotoli a lu nela, lu kupa pula luli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku ta ba matohonolo, ku lu ncafaza hape;",
+        "Fa malundu ni mabala, pula ise i nela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matohonolo, lu tokwa limbuyoti,",
+        "Malotoli a lu nela, lu kupa pula luli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku ta ba matohonolo, a ku lume, Jesu;",
+        "A k'u lu fe katuluho, kuteka linzwi la Hao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matohonolo, lu tokwa limbuyoti,",
+        "Malotoli a lu nela, lu kupa pula luli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku ta ba matohonolo, kabe a ta kacenu;",
+        "Lu inyaza ku Mulimu, lu lapele ku Jesu!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matohonolo, lu tokwa limbuyoti,",
+        "Malotoli a lu nela, lu kupa pula luli."
+      ]
+    }
+  ],
+  "revision": 1
+}

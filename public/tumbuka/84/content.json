@@ -1,0 +1,65 @@
+{
+  "index": "084",
+  "number": 84,
+  "title": "M'mawoko Ghake",
+  "title_english": "Under His Wings",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M'mapapindo ghake nkhubisama;",
+        "Nanga masuzgo ghandizingizge;",
+        "Nkhumugomezga watindisungenge;",
+        "Wandithaska ndine mwana Wake."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmapapindo, m'mapapindo;",
+        "Wangandifumyamo njani?",
+        "M'mapapindo ghake ndikaLe",
+        "Inya kwa muyirayira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "M'mapapindo ndi linga mumasuzgo;",
+        "Ndiko kuli kuvukuka mtima.",
+        "Pala charu chilijeso wovwiri,",
+        "Ndiko nkhusangwa nak'tumbikika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmapapindo, m'mapapindo;",
+        "Wangandifumyamo njani?",
+        "M'mapapindo ghake ndikaLe",
+        "Inya kwa muyirayira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "M'mapapindo ghake muli chimwemwe",
+        "N'bisame mpaka suzgo limare.",
+        "Wali nane wakundivikirira,",
+        "Inya mwa Yesu nkhupumula swi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mmapapindo, m'mapapindo;",
+        "Wangandifumyamo njani?",
+        "M'mapapindo ghake ndikaLe",
+        "Inya kwa muyirayira"
+      ]
+    }
+  ]
+}

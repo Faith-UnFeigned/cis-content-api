@@ -1,0 +1,71 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Iminina Ngo Wamaka",
+  "title_english": "Stand Like The Brave",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mu Kristu ima! Shikulu akwita;",
+        "Fwala ku mutwe, Lupanga ku minwe;",
+        "Ulwishe Satana, Kwabulo mwenso;",
+        "Ima nge cita ulwishe mulwani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wilatina, Wilatina, Wilatina; ulwishe mulwani"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na mubusanso cenjela, Lolesha wifutatuka,",
+        "Nkwela tailiko; Mabumba yababi ngawayacimfya,",
+        "Ima nge cita ulwishe mulwani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wilatina, Wilatina, Wilatina; ulwishe mulwani"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mulimo wakwe wiulekelesha usunge bwino,",
+        "Ube wa cishinka; Ulwishe na maka ukufike mpela,",
+        "Ima namaka ulwishe umulwani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wilatina, Wilatina, Wilatina; ulwishe mulwani"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Wilatwishika kabiye kuntanshi",
+        "Ape cikuku nokusansamusha ~",
+        "Kutemwa kwakwe kwaba fye nga menshi,",
+        "Ima nge cita ulwishe mulwani"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wilatina, Wilatina, Wilatina; ulwishe mulwani"
+      ]
+    }
+  ],
+  "revision": 1
+}

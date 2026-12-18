@@ -1,0 +1,65 @@
+{
+  "index": "300",
+  "number": 300,
+  "title": "Yeso Ningotunyane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yeso ningotunyane,",
+        "Naigur'okorangeria;",
+        "Nachire nkwegenete,",
+        "Ondae gochia nka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ningotunyane,",
+        "Ningotunyane;",
+        "Ningotunyane,",
+        "gochi'as'orandae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yes'otantang'aneti,",
+        "Nigo ndasir'enchera;",
+        "Nche n'omwor' omorosu,",
+        "Aye n'Omonguru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ningotunyane,",
+        "Ningotunyane;",
+        "Ningotunyane,",
+        "gochi'as'orandae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Boror' okoremerwa,",
+        "'Bibe mbintang'enchera;",
+        "Korende nkogutunya,",
+        "Nimbe n'oboremu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ningotunyane,",
+        "Ningotunyane;",
+        "Ningotunyane,",
+        "gochi'as'orandae."
+      ]
+    }
+  ],
+  "revision": 2
+}

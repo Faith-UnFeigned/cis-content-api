@@ -1,0 +1,48 @@
+{
+  "index": "298",
+  "number": 298,
+  "title": "Ndirije Vyane, Vyose N'vinu",
+  "title_english": "None Of Self And All Of Thee",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Mwe nadi kungawa nyengo ya suzgo na chitima,",
+        "Apo nkham'phalira Yesu, Vyose n'vyane, imwe cha.",
+        "Vyose n'vyane, Imwe cha Vyose n'vyane, Imwe cha.",
+        "Apo nkham'phalira Yesu, \"Vyose n'vyane, Imwe cha.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wakandisanga nkhamwona pamphinjika pakufwa,",
+        "Mumutima nkhayowoya, Vinji n'vyane na imwe",
+        "Vinji n'vyane na Imwe, vinji n'vyane na imwe.",
+        "Mumutima nkhayowoya, \"Vinji n'vyane na Imwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dazi na dazi lusungu lwake lukandivwira,",
+        "Kundikhizga apo nkhati, \"Ndichepe Imwe mkule.\"",
+        "Ndichepe, Imwe mkule, Ndichepe Imwe mkule.",
+        "Kundikhizga apo nkhati, \"Ndichepe, Imwe mkule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ntchitali kuruska m'chanya kunjira 'ruska nyanja,",
+        "Chitemwa chinu ntchikuru tirije kithu, n vinu",
+        ". Ndirije vyane, n'vinu, ndirije vyane, n'vinu,",
+        "Chitemwa chinu chatonda tirije kithu, n'vinu."
+      ]
+    }
+  ]
+}

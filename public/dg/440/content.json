@@ -1,0 +1,49 @@
+{
+  "index": "440",
+  "number": 440,
+  "title": "Christ est mon rocher",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Christ est mon rocher, ma lumière et mon Sauveur,",
+        "Je ne crains rien,",
+        "Il est mon rempart et mon ferme soutien,",
+        "De qui pourrais-je avoir peur?",
+        "Même si la tempête fait rage,",
+        "Au plus fort de l'orage,",
+        "Si mon cœur est troublé,",
+        "S'il venait à douter, accablé",
+        "Dieu ranime toujours mon courage",
+        "Et je suis consolé."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mon âme espère en l'Éternel!",
+        "Qu'un chant s'élève au Dieu du ciel!",
+        "Mon âme espère en l'Éternel!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mon âme espère en l'Éternel!",
+        "Qu'un chant s'élève au Dieu du ciel!",
+        "Mon âme espère en l'Éternel!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Amen !"
+      ]
+    }
+  ],
+  "revision": 1
+}

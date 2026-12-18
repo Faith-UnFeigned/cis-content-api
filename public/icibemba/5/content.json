@@ -1,0 +1,49 @@
+{
+  "index": "005",
+  "number": 5,
+  "title": "Kutali Shani Ku Kwesu",
+  "title_english": "How Far From Home?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kutali shani ku mwesu? Naipwishe kwa kalinda,",
+        "Amashiwi anjebele, \"Kasuba kaisa;",
+        "Mwilalila, endesheni, Ntungulushi busumino;",
+        "Mukafika ku lubuto Mu calo ca Mfumu.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Naipwishe abankondo, Basosele kuli ine,",
+        "\"Tukakosa ukulwisha, Ifita fyacepa;",
+        "Mwilalila, koselesha, kulwisha pano pa calo,",
+        "Tukapoka ifitebo lintu bwansho bwapwa.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Naipwishe ifibumbwa, fyamoneka ukwasuka,",
+        "\"Inshita sha mpulumushi, Shikesapwa bwangu;",
+        "Mwilalila, mumfwe landwe, Malangililo yatweba,",
+        "Fibumbwa fyonse fyalinda ku mpela ya fita.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mupepi nomba ku mwesu, Kutontonkanya kwapalwa,",
+        "Ilandwe ili lyawama, kutusekelesha;",
+        "Mwilalila, pantu bwangu, macusho yonse yakapwa;",
+        "Tukasekela pe na pe Mu Ng'anda mwa Tata."
+      ]
+    }
+  ],
+  "revision": 1
+}

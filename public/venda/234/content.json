@@ -1,0 +1,68 @@
+{
+  "index": "234",
+  "number": 234,
+  "title": "Yesu Tshedza Tsha Shango",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vha a imba vharunwa, Yesu ndi tshedza tshashu,",
+        "Ndi nwana o bebwaho, Yesu ndi tshedza tshashu,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri na tshedza tshavhudi, i da fhano mutshidzi wa u penyesa,",
+        "Ro tangelwa nga tshone tshedza, Yesu ndi tshedza tshashu-vho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Takalani nothe mashango, Yesu ndi tshedza,",
+        "Imani na dzikhoro, Yesu ndi tshedza tshashu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri na tshedza tshavhudi, i da fhano mutshidzi wa u penyesa,",
+        "Ro tangelwa nga tshone tshedza, Yesu ndi tshedza tshashu-vho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kha hu rendwe-ha, Ene Yesu ndi tshedza tshashu,",
+        "Imani na dzikhoro, Yesu ndi tshedza tshashu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri na tshedza tshavhudi, i da fhano mutshidzi wa u penyesa,",
+        "Ro tangelwa nga tshone tshedza, Yesu ndi tshedza tshashu-vho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Vho da kha Ene nwana, Yesu ndi tshedza tshashu.",
+        "Vho da-n nga u luga, Yesu ndi tshedza tshashu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ri na tshedza tshavhudi, i da fhano mutshidzi wa u penyesa,",
+        "Ro tangelwa nga tshone tshedza, Yesu ndi tshedza tshashu-vho."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,49 @@
+{
+  "index": "186",
+  "number": 186,
+  "title": "Morena Re Kopane",
+  "title_english": "Lord We Have Met",
+  "hymnal_references": "CH 26",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jeso re kopane",
+        "Gona ntlong ya 'Go",
+        "Tla le wena tsena mmogo",
+        "Re be mahlong a 'Go"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dipelo tša rena",
+        "Di’ a go golela",
+        "Le wona moya wa rena",
+        "O go hloka kudu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kgopelo tša gago",
+        "Tate re tle re kwe",
+        "Ge go bulwa lentšu la 'Go",
+        "Le wena o re kwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O re lokišetše",
+        "Rena batho ba 'Go",
+        "Mohlang re hwa",
+        "Re bole leroleng la Gago"
+      ]
+    }
+  ]
+}

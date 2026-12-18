@@ -1,0 +1,84 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Neem Die Naam Van Jesus Met Jou",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Neem die Naam van Jesus met jou,",
+        "Kind van smarte en van wee;",
+        "Dit bring vreugde en vertroosting,",
+        "Neem dit oral met jou mee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dierb're Naam, o hoe soet!",
+        "Hoop van aarde, hemelsvreug!",
+        "Dierb're Naam, o hoe soet,",
+        "Hoop van aarde, hemelsvreug!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Neem die Naam van Jesus altyd",
+        "As 'n pantser teen gevaar;",
+        "As versoekings jou oorweldig,",
+        "Fluister: Jesus, wonderbaar!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dierb're Naam, o hoe soet!",
+        "Hoop van aarde, hemelsvreug!",
+        "Dierb're Naam, o hoe soet,",
+        "Hoop van aarde, hemelsvreug!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O die dierb're Naam van Jesus!",
+        "Dit vervul my siel met vreug;",
+        "Vind ek in Sy skadu skuiling,",
+        "Sing my tong Sy lof en deug!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dierb're Naam, o hoe soet!",
+        "Hoop van aarde, hemelsvreug!",
+        "Dierb're Naam, o hoe soet,",
+        "Hoop van aarde, hemelsvreug!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ons sal eendag voor Hom neerbuig,",
+        "En Sy grote Naam bely;",
+        "Daar kroon ons Hom Heer der Here,",
+        "Dan is al ons stryd verby."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Dierb're Naam, o hoe soet!",
+        "Hoop van aarde, hemelsvreug!",
+        "Dierb're Naam, o hoe soet,",
+        "Hoop van aarde, hemelsvreug!"
+      ]
+    }
+  ],
+  "revision": 1
+}

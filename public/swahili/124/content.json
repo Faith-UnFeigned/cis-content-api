@@ -1,0 +1,68 @@
+{
+  "index": "124",
+  "number": 124,
+  "title": "Umechoka? Je, Umesumbuka?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umechoka je umesumbuka? mwambie Yesu sumbuko",
+        "lako, Unayalilia yapitayo? mwambie Yesu pekee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwambie Yesu sumbuko lako, yu rafiki amini,",
+        "Hakuna rafiki kama yeye, mwambie Yesu pekee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Je, machozi yakulengalenga? mwambie Yesu sumbuko",
+        "lako, Walemewa na dhambi rohoni? mwambie Yesu pekee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwambie Yesu sumbuko lako, yu rafiki amini,",
+        "Hakuna rafiki kama yeye, mwambie Yesu pekee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Waogopa shida na majonzi? mwambie Yesu sumbuko lako,",
+        "Wasumbukia mambo yajayo? mwambie Yesu pekee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwambie Yesu sumbuko lako, yu rafiki amini,",
+        "Hakuna rafiki kama yeye, mwambie Yesu pekee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kuwazia kifo kukutisha? mwambie Yesu sumbuko",
+        "lako, Watamania ufalme wake? mwambie Yesu pekee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwambie Yesu sumbuko lako, yu rafiki amini,",
+        "Hakuna rafiki kama yeye, mwambie Yesu pekee."
+      ]
+    }
+  ],
+  "revision": 1
+}

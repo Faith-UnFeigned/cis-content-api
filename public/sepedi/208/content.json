@@ -1,0 +1,105 @@
+{
+  "index": "208",
+  "number": 208,
+  "title": "Gatang Ka Bonolo",
+  "title_english": "Tred Softly",
+  "hymnal_references": "CH 601",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Homolang, Homolang",
+        "Go tshebo-tshebo",
+        "Homolang, Homolang",
+        "Bolokang lentšu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gatang ka bonolo",
+        "Moreno mokhwi",
+        "Gatang ka gonanya",
+        "Re batametše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "T&B",
+        "Le gateng ka bonolo",
+        "Moreno mokhwi",
+        "Le gateng ka gonanya mo",
+        "Re batametše"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gatang ka bonolo",
+        "Moreno mokhwi",
+        "Gatang ka gonanya",
+        "Re batametše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Homolang! Homolang!",
+        "Re mo go kgethwa",
+        "Aletareng yekhwi",
+        "ya thomo 'e botse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gatang ka bonolo",
+        "Moreno mokhwi",
+        "Gatang ka gonanya",
+        "Re batametše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Homolang! Homolang!",
+        "A re rapeleng",
+        "Re kwe ka edene",
+        "ka nako yekhwi"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gatang ka bonolo",
+        "Moreno mokhwi",
+        "Gatang ka gonanya",
+        "Re batametše"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Homolong! Homolang!",
+        "Ngwalang mogau",
+        "Homolang! Homolang!",
+        "Letang Morena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Gatang ka bonolo",
+        "Moreno mokhwi",
+        "Gatang ka gonanya",
+        "Re batametše"
+      ]
+    }
+  ]
+}

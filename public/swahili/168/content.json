@@ -1,0 +1,59 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "Tarumbeta ya Mwana",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tarumbeta ya Mwana itakapolia mara,",
+        "Milele itakapopambazuka,",
+        "Nao wa haki watakapokusanyika ng’ambo,",
+        "Majina yaitwapo lo! niweko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Majina yaitwapo lo, Majina yaitwapo lo,",
+        "Majina yaitwapo lo, Majina yaitwapo lo niweko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Siku ile watakatifu watakapoamka,",
+        "Nakuondoka huru kaburini,",
+        "Watakapokusanyika makaoni kule juu,",
+        "Majina yaitwapo lo niweko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Majina yaitwapo lo, Majina yaitwapo lo,",
+        "Majina yaitwapo lo, Majina yaitwapo lo niweko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tutende kazi ya Yesu mchana kutwa kwa bidii,",
+        "Tutangaze kote pendo lake kuu,",
+        "Nayo kazi itakapotimika hapa chini,",
+        "Majina yaitwapo lo niweko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Majina yaitwapo lo, Majina yaitwapo lo,",
+        "Majina yaitwapo lo, Majina yaitwapo lo niweko."
+      ]
+    }
+  ],
+  "revision": 1
+}

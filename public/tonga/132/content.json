@@ -1,0 +1,69 @@
+{
+  "index": "132",
+  "number": 132,
+  "title": "Afwaafwi A Ciingano",
+  "title_english": "Near The Cross",
+  "hymnal_references": "CS 289 AH 240 CH 595 SDAH 312",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu mbe aCiingano, Ku mwinzo mubotu",
+        "Nkobasilikwa bonse, Mbe ku Kalivali."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kalivali, Kalivali, Andiyube kwako;",
+        "Ndijane lufutuko, Mubulowa bwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Afwaafwi aCiingano, Luse lwako ndamvwa;",
+        "Nyenyezi yako ndipa, Indisololele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kalivali, Kalivali, Andiyube kwako;",
+        "Ndijane lufutuko, Mubulowa bwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Afwafwi a Ciingano, Ndabona bulemu;",
+        "Ndipe nzila ya buumi, Kuti ndi futuke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kalivali, Kalivali, Andiyube kwako;",
+        "Ndijane lufutuko, Mubulowa bwako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A Ciingano ndalanga, Lusyomo lutafwi;",
+        "Kunyika ya Golide, Kumulonga wako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kalivali, Kalivali, Andiyube kwako;",
+        "Ndijane lufutuko, Mubulowa bwako."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "index": "089",
+  "number": 89,
+  "title": "Nguva Yakanaka",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nguva’yo yekunamata,",
+        "Naiyo takomborerwa,",
+        "Inotipa kukumbira,",
+        "Kuna Baba vekudenga,",
+        "Munguva dzekutambudzwa,",
+        "Moyo yedu yanyaradzwa,",
+        "Yapukunyuka kubatwa,",
+        "Ne’yo nguva yekutenda"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nguva’yo yekunamata,",
+        "Tapinda’wo kukumbira,",
+        "Kuna Iye warindira,",
+        "Isu kutikomborera,",
+        "Ngekuti wandidaidza,",
+        "Mutsa wake ndasimbira,",
+        "Vachabvisa zvakaipa,",
+        "Panguva yekunamata"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nguva’yo yekunamata,",
+        "Ndinodisa kunyaradzwa,",
+        "Sepagoma’ro rePisgah,",
+        "Ndoona musha kudenga,",
+        "Murumuko rwekusafa,",
+        "Chipo changu ndichapiwa,",
+        "Ndichati apo ndakwira,",
+        "Ndapinda ngekunamata"
+      ]
+    }
+  ],
+  "revision": 1
+}

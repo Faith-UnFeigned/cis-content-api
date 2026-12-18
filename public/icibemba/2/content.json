@@ -1,0 +1,69 @@
+{
+  "index": "002",
+  "number": 2,
+  "title": "Imfumu ili fye Mupepi",
+  "title_english": "The Coming King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mfumu ili fye mupepi, Asendele bubi bwesu;",
+        "Nomba abantu basuma Akesa kusenda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mupepi ... mupepi ... mupepi 'ye nomba mupepi",
+        "Akesa, akesa ili nomba mupepi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Malangililo yatweba Yesu nomba ‘li mupepi;",
+        "Bwangu tukamona fyonse Fya cilambu cesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mupepi ... mupepi ... mupepi 'ye nomba mupepi",
+        "Akesa, akesa ili nomba mupepi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwitontonkanya fyabipa Fikaleka muno calo;",
+        "Katula wesu akesa 'Konaula fyonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mupepi ... mupepi ... mupepi 'ye nomba mupepi",
+        "Akesa, akesa ili nomba mupepi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Elyo mu calo icipya Tukekala inshiku pe,",
+        "Pantu Lesa 'katupela Mweo wa pe na pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mupepi ... mupepi ... mupepi 'ye nomba mupepi",
+        "Akesa, akesa ili nomba mupepi."
+      ]
+    }
+  ],
+  "revision": 1
+}

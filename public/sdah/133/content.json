@@ -1,0 +1,58 @@
+{
+  "index": "133",
+  "number": 133,
+  "title": "Now is born the divine Christ child",
+  "lyrics": [
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Now is born the divine Christ child,",
+        "Play the musette, play the tuneful oboe,",
+        "Now is born the divine Christ child,",
+        "Sing we all and rejoice this day."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "He was born in a stable bare,",
+        "On bed of straw how He sleeps so soundly,",
+        "He was born in a stable bare,",
+        "Let us worship and to Him bow."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Now is born the divine Christ child,",
+        "Play the musette, play the tuneful oboe,",
+        "Now is born the divine Christ child,",
+        "Sing we all and rejoice this day."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ages long since are past and gone,",
+        "When the wise men foretold His coming,",
+        "Ages long since are past and gone,",
+        "When the wise men foretold His birth."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Now is born the divine Christ child,",
+        "Play the musette, play the tuneful oboe,",
+        "Now is born the divine Christ child,",
+        "Sing we all and rejoice this day."
+      ]
+    }
+  ],
+  "revision": 1
+}

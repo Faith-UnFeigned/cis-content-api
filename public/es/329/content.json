@@ -1,0 +1,40 @@
+{
+  "index": "329",
+  "number": 329,
+  "title": "En la célica morada",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "En la célica morada",
+        "de las cumbres del Edén,",
+        "donde toda voz ensalza",
+        "al Autor de todo bien,",
+        "¿el pesar recordaremos,",
+        "y la triste nublazón,",
+        "tantas luchas del Espíritu",
+        "con el débil corazón?",
+        "Sí, allí será gratísimo",
+        "conocer y alabar",
+        "al Pastor fiel y benéfico",
+        "que nos ayudó a llegar."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Oración, deberes, penas,",
+        "vías que anduvimos ya,",
+        "poseyendo las riquezas",
+        "que Jesús nos guarda allá,",
+        "¿la memoria retendremos",
+        "del pretérito dolor,",
+        "del camino largo, aspérrimo,",
+        "con sus luchas, su temor?"
+      ]
+    }
+  ],
+  "revision": 1
+}

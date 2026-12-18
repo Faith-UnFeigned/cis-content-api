@@ -1,0 +1,84 @@
+{
+  "index": "032",
+  "number": 32,
+  "title": "Chidziwiro Munguva Yechampupuri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi ari Dombo redu,",
+        "Nechidziwiriro chedu,",
+        "Tisatye muzviro zvese,",
+        "Nechidziwiriro chedu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nge-Dombo rinemasimba,",
+        "Ngebvute, apo taneta;",
+        "Ngewedu kutungamira,",
+        "Nechidziwiriro chedu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bvute redu masikati,",
+        "Nechidziwiriro chedu,",
+        "Nekupenya pausiku,",
+        "Nechidziwiriro chedu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nge-Dombo rinemasimba,",
+        "Ngebvute, apo taneta;",
+        "Ngewedu kutungamira,",
+        "Nechidziwiriro chedu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Champupuri chatinera,",
+        "Nechidziwiriro chedu,",
+        "Kuna Mwari taponeswa,",
+        "Nechidziwiriro chedu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nge-Dombo rinemasimba,",
+        "Ngebvute, apo taneta;",
+        "Ngewedu kutungamira,",
+        "Nechidziwiriro chedu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O Mwari, Bako redu’wo,",
+        "Nechidziwiriro chedu,",
+        "Mubatsiri muripetyo,",
+        "Nechidziwiriro chedu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nge-Dombo rinemasimba,",
+        "Ngebvute, apo taneta;",
+        "Ngewedu kutungamira,",
+        "Nechidziwiriro chedu"
+      ]
+    }
+  ],
+  "revision": 1
+}

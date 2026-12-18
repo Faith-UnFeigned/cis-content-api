@@ -1,0 +1,38 @@
+{
+  "index": "274",
+  "number": 274,
+  "title": "Ndi Na Bibilia Igiri",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndĩ na Bibilia igĩrĩ,",
+        "We ndũrĩ nayo na ti wega;",
+        "Nĩĩngũkũhe yakwa nĩ wendo,",
+        "Rĩu wĩ na Bibilia njega."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Niĩ ndĩ na mbica igĩrĩ,",
+        "We ndũrĩ nayo na ti wega;",
+        "Nĩĩngũkũhe yakwa nĩ wendo,",
+        "Rĩu wĩ na mbica njega ma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Niĩ ndĩ na mathoomo meerĩ,",
+        "We ndũrĩ narĩo na ti wega,",
+        "Nĩĩngũkũhe rĩakwa nĩ wendo,",
+        "Rĩu nawe wĩ na rĩega ma."
+      ]
+    }
+  ],
+  "revision": 1
+}

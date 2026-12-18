@@ -1,0 +1,65 @@
+{
+  "index": "261",
+  "number": 261,
+  "title": "Naleli Yende",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Naleli ya taha busihu;",
+        "Ka kanya ye zwa kwa halimu,",
+        "Ya bonisa ba ba butali,",
+        "Ku to bona Mupulusi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Isa kanya. Isa kanya,",
+        "Ne 'benyeza fa malundu,",
+        "Isa kanya. Isa kanya,",
+        "Yona naleli ya puluso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba ziba ka linzwi la niti,",
+        "Ne li nako kuli i kanye,",
+        "Ba i latelela kwa hule,",
+        "Naleli yeo ne li Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Isa kanya. Isa kanya,",
+        "Ne 'benyeza fa malundu,",
+        "Isa kanya. Isa kanya,",
+        "Yona naleli ya puluso."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Lu ta latelela sina bao,",
+        "'seli le li polofitilwe,",
+        "Lu latelele 'seli la Hae,",
+        "Mane lu fite halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Isa kanya. Isa kanya,",
+        "Ne 'benyeza fa malundu,",
+        "Isa kanya. Isa kanya,",
+        "Yona naleli ya puluso."
+      ]
+    }
+  ],
+  "revision": 1
+}

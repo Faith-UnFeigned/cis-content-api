@@ -1,0 +1,48 @@
+{
+  "index": "090",
+  "number": 90,
+  "title": "Umbi Umulungu Wapwa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umbi umulungu wapwa;",
+        "Isabata lyafikila;",
+        "Buli bushiku busuma,",
+        "Bwakucila nshiku shonse."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwise toteni Yehofa",
+        "Amupela ukutemwa;",
+        "Cimonwa capelwa ifwe,",
+        "Pali Sabata kucila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tuletontonkanya lelo,",
+        "Kuli Katula wapalwa;",
+        "Akatupela kwanga pe,",
+        "Na kuli bonse bam'temwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tondolo wa kwa Yehofa,",
+        "Atupela pano calo;",
+        "Lelo lintu fyonse fyapwa,",
+        "Tukatusha ku mwakwe pe."
+      ]
+    }
+  ],
+  "revision": 1
+}

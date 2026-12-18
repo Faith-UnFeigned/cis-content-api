@@ -1,0 +1,76 @@
+{
+  "index": "301",
+  "number": 301,
+  "title": "Ambuye Ali Pafupi Kudza",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ambuye ali pafupi kudza, Ndikumvaconcodi,",
+        "Ndiponso nyenyezi zikuzima, Tsopano ndi mbanda kucatu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee! Tsopano ndi mbanda kucatu!",
+        "Ee! Tsopano ndi mbanda kuca ndithu!",
+        "Usiku wathadi! Usana wadzanso.",
+        "Ee! Tsopano ndi mbanda kucatu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zizindikiro za mlengalenga Zilalikiradi;",
+        "Ndi za pa dziko zinena kuti Ambuye wayandikira"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee! Tsopano ndi mbanda kucatu!",
+        "Ee! Tsopano ndi mbanda kuca ndithu!",
+        "Usiku wathadi! Usana wadzanso.",
+        "Ee! Tsopano ndi mbanda kucatu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi nthawi yoti kunyada kuthu Mu mpingo wonsewo;",
+        "Ukhale wofulumira ntchito, Ukhale woyang’aniratu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee! Tsopano ndi mbanda kucatu!",
+        "Ee! Tsopano ndi mbanda kuca ndithu!",
+        "Usiku wathadi! Usana wadzanso.",
+        "Ee! Tsopano ndi mbanda kucatu!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Pitani msanga kukalalika Kwa osaukawo;",
+        "Ndi kwa omveka a dziko lino; Onsewo afulumirenso."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee! Tsopano ndi mbanda kucatu!",
+        "Ee! Tsopano ndi mbanda kuca ndithu!",
+        "Usiku wathadi! Usana wadzanso.",
+        "Ee! Tsopano ndi mbanda kucatu!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,60 @@
+{
+  "index": "260",
+  "number": 260,
+  "title": "Ilungu Lya Wama",
+  "title_english": "Vale Of Beulah",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndepita mwilungu ili baletila libi.",
+        "Lelo nasanga mu nshila muli fye amaluba;",
+        "Ilungu lya wama ninshila isuma,",
+        "Mupusushi nyende nankwe inshita fye shonse"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We lungu lya wama Walicindamisha;",
+        "We mpanga we yabulayo Nakumona kulya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tekuti kube cinshingwa cakulishe nshila,",
+        "Lulumbi lwa Mupusushi lubutishe nsnila;",
+        "Abangeli baleimba inyimbo shisuma,",
+        "Shawamisha, shansekesha ilyo ndeya mu nshila"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We lungu lya wama Walicindamisha;",
+        "We mpanga we yabulayo Nakumona kulya"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Awe ndi u-wacimwemwe, Ndeya ku musumba,",
+        "Nakulasekela lyonse lyo nshila yabuta;",
+        "Ndi apepi no kumona fibi fyaisulwa,",
+        "Pantu iyi e nshila i-yalola ku mulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "We lungu lya wama Walicindamisha;",
+        "We mpanga we yabulayo Nakumona kulya"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,58 @@
+{
+  "index": "007",
+  "number": 7,
+  "title": "Nyasaye 'Motoria Oito",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyasae 'Motoria oito,",
+        "Korw'emiaka yonsi;",
+        "Ekiriri'as'emechando,",
+        "Enka ya botambe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Inse y'ekiriri kiao,",
+        "natomenye buya;",
+        "'Koboko kwao ngoisaine",
+        "gotorenda twensi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Otaratonga ens'eye,",
+        "Tikiarenge gento;",
+        "Nyasae kwareo nay'",
+        "orab'emiaka yonsi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "'Biare elfu 's'ore",
+        "bing'e mogorob'eyemo;",
+        "'Bieng'e bun'ensa ya mambia",
+        "Ko bogokiamoka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nyasae 'Motoria oito,",
+        "As'emiak'egocha;",
+        "Torae gatore moyo,",
+        "'S'enka ya Igoro."
+      ]
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,42 @@
+{
+  "index": "220",
+  "number": 220,
+  "title": "Ku Mwesu",
+  "title_english": "The Home Land",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ku mwesu! 'ye ku mwesu! Mpanga ya mutende!",
+        "No bushiku takwaba! Kasuba takawa;",
+        "Ndefwaisha kwesu, Ndefulukisha kwesu;",
+        "Kukalipwa takwaba, Ku mwesu uko ndeya;",
+        "Kukalipwa takwaba, Ku mwesu uko ndeya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mfumu ili mu mushi, Ili na bangeli;",
+        "Mpulumushi takwaba, Matunko tamwaba;",
+        "Nyimbo sha ku mwesu ndemfwa iciunda,",
+        "'Lyo ntontonkanya ku mwesu ndaponya filamba;",
+        "'Lyo ntontonkanya ku mwesu, ndaponya ifilamba."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bantu bekala mulya, Bafwaya nje kulya,",
+        "Uko imfwa, bulanda, awe tafisangwa;",
+        "We calo natemwa calo ca mutende,",
+        "Kristu tusendeni ku mushi wabapusuka,",
+        "Kristu tusendeni ku mushi wabapusuka"
+      ]
+    }
+  ],
+  "revision": 1
+}

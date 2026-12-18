@@ -1,0 +1,56 @@
+{
+  "index": "224",
+  "number": 224,
+  "title": "Omotoria Ondaire",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Omotoria ondaire;",
+        "Ninki rende mborire?",
+        "Tinkoba na tang'utangu,",
+        "Ere n'Omorai one;",
+        "Nere okong'a omorembe,",
+        "Nimenye ime Yaye;",
+        "Kende nagecha ase nde,",
+        "Ere nandende buya;",
+        "Kende nagecha ase nde,",
+        "Ere nandende buya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Omotoria ondaire,",
+        "Nony' enchera er' embe;",
+        "\"Ng'obuy' ekero ngotemwa\",",
+        "Ndagera y'obogima;",
+        "Kondagochwe amagoro,",
+        "Na korang'a kegima;",
+        "Korwa ase egetare,",
+        "Narorire ensoko;",
+        "Korwa ase egetare,",
+        "Narorire ensoko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Omotoria ondaire,",
+        "As'obwanchani Bwaye!",
+        "Ninyore ogotimoka,",
+        "As'omochie o Tata;",
+        "'Kero keria ndabokigwe,",
+        "'Moerio bw'orogendo,",
+        "Nyare gotera botambe:",
+        "Yeso ndae enchera;",
+        "Nyare gotera botambe:",
+        "Yeso ndae enchera."
+      ]
+    }
+  ],
+  "revision": 2
+}

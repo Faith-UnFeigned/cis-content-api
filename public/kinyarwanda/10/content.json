@@ -1,0 +1,83 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Duhurire Ku Mugezi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Duhurire ku mugezi,",
+        "Dusang'abamarayika;",
+        "Amazi yaw'atunganye,",
+        "Atemb'av'imbere y'Imana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nuko tujye ku mugezi!",
+        "Duhurire n'abera ku mugezi!",
+        "Ku mugez'utunganye w'Imana,",
+        "Utemb'uv'imbere y'intebe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku nkombe y'uwo mugezi,",
+        "Niho tuzatambagira,",
+        "Turamy'Umwami w'iteka,",
+        "Mu gihe cyiza kidashira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nuko tujye ku mugezi!",
+        "Duhurire n'abera ku mugezi!",
+        "Ku mugez'utunganye w'Imana,",
+        "Utemb'uv'imbere y'intebe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tuzagera ku mugezi,",
+        "Dutur'imitwaro yacu;",
+        "Tuzakirishw'imbabazi,",
+        "Duhabw'umwambaro n'ikamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nuko tujye ku mugezi!",
+        "Duhurire n'abera ku mugezi!",
+        "Ku mugez'utunganye w'Imana,",
+        "Utemb'uv'imbere y'intebe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ubw'umugez'uri hafi,",
+        "Urugendo ruzashira;",
+        "Tuzishima mu mitima,",
+        "N'indirimbo z'umunezero."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nuko tujye ku mugezi!",
+        "Duhurire n'abera ku mugezi!",
+        "Ku mugez'utunganye w'Imana,",
+        "Utemb'uv'imbere y'intebe."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "index": "061",
+  "number": 61,
+  "title": "Inde Ndifuna Kumvatu",
+  "title_english": "More About Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Inde ndifuna kumvatu, Za chikondano chakecho,",
+        "Cha Yesu Mbuye wangayo, Zomwe anamva kalelo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E! Zina za Yesu, E! zina za Yesu,",
+        "Inde, ndilira mmtimamo, Chipulumutso chakecho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Zina za Yesu ndimvetu Kuti ndichite zakezo.",
+        "Mzimu Woyera mudzetu, Ndiphunzitseni zonsezo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E! Zina za Yesu, E! zina za Yesu,",
+        "Inde, ndilira mmtimamo, Chipulumutso chakecho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu ndi mmau mwakemo, Inde ndicheza nayeyo,",
+        "Liu ndimamva mbukhumo, Ndilo la Yesu Mbuyeyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E! Zina za Yesu, E! zina za Yesu,",
+        "Inde, ndilira mmtimamo, Chipulumutso chakecho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zina za Yesu mmwambamo, Ali pa mpando pakepo,",
+        "Udze Ufumu wakewo, Ndiyetu Mfumu ponsepo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "E! Zina za Yesu, E! zina za Yesu,",
+        "Inde, ndilira mmtimamo, Chipulumutso chakecho."
+      ]
+    }
+  ],
+  "revision": 1
+}

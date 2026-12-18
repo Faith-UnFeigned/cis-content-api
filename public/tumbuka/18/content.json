@@ -1,0 +1,38 @@
+{
+  "index": "018",
+  "number": 18,
+  "title": "Jisungilire",
+  "title_english": "My Soul, Be On Thy Guard",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jisungilire 'we,",
+        "Warwani mbanandi",
+        "Wakwendendeka mu charu,",
+        "Kukukora iwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Koreska nkhondo 'yi,",
+        "Nadi njinonono,",
+        "Romba kwa Chiuta,",
+        "Ndiyo yekha wangovwira."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Leka kugongowa,",
+        "Uchite mulimo,",
+        "Palije kupumula 'mwe,",
+        "Mpaka Yesu wize."
+      ]
+    }
+  ]
+}

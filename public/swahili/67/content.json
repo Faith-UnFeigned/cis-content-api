@@ -1,0 +1,32 @@
+{
+  "index": "067",
+  "number": 67,
+  "title": "Kesha Roho Yangu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kesha roho yangu, adui maelfu",
+        "Hujaribu kuangusha, kuvuta dhambini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ukeshe uombe, ili usishindwe,",
+        "Fanya vita kila siku, omba msaada."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kushinda ni bado, ulinde silaha,",
+        "Usiache kupigana, hata una taji."
+      ]
+    }
+  ],
+  "revision": 1
+}

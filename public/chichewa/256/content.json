@@ -1,0 +1,40 @@
+{
+  "index": "256",
+  "number": 256,
+  "title": "Mulungu Munathangata",
+  "title_english": "Our Help In Aces Past",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mulungu munathangata, Mudzathangathabe;",
+        "Woticinjiriza mz’opsa, Kwanu mutifitse!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mwa mthunzi wa mpando wanu, Ndimo tibisala",
+        "Dzanja lanu liposadi, Tiri mosunguka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dziko linakhazikidwa Mapiri naima,",
+        "Mulungu wosamariza, Zako zosathera"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Zaka ngati usiku, M’mawa kusanace."
+      ]
+    }
+  ],
+  "revision": 1
+}

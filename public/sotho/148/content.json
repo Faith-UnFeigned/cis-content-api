@@ -1,0 +1,50 @@
+{
+  "index": "148",
+  "number": 148,
+  "title": "Kae Le Kae Le Jesu.",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kae le kae le Jesu nka ea ka ts’epo, Kae le kae moo A ka nkisang lefats’eng;",
+        "Ka ntle ho Eena thabo ke lefeela; Kae le kae Jesu ’a le teng ha ke ts’abe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kae le kae, Kae le kae; Ts’abo e sieo, Ha ke na le Jesu nka ea kae le kae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hohle ke na le Jesu ha ke ts’abe, Ha metsoalle e ntahla, Eena O teng;",
+        "Leha A ka ntamaisa bothateng, Kae le kae Jesu ke ntlo ea lithoko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kae le kae, Kae le kae; Ts’abo e sieo, Ha ke na le Jesu nka ea kae le kae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hohle ke na le Jesu nka robala, Ha ke tleloa ke meriti e mets’o,",
+        "Ha nke ke ka ts’oha ho ea tahlehong; Kae le kae le Jesu e tla ba lehae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kae le kae, Kae le kae; Ts’abo e sieo, Ha ke na le Jesu nka ea kae le kae."
+      ]
+    }
+  ],
+  "revision": 1
+}

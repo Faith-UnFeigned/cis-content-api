@@ -1,0 +1,72 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Pholosang Balahlehi",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thusang balahlehi, Le ba baballeng;",
+        "Ba phamoleng sebeng le lebitleng, le lleleng batloli,",
+        "Tsosang ba oeleng; Ba pheteleng ka Jesu ’Moloki."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thusang balahlehi ba hlokomeleng;",
+        "Jesu O mohau Oa boloka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Leha ba mo nyatsa, O ba emetse;",
+        "O emetse ba ba sokolohang",
+        "Ba lekeng ka matla le ka bonolo O tla ts’oarela ba mo lumelang."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thusang balahlehi ba hlokomeleng;",
+        "Jesu O mohau Oa boloka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ka pelong ea motho eo a leng tekong,",
+        "Ho patiloe see seka bolokang;",
+        "Ba angoa ka lerato le ka mosa, ba tla khutlela ba tsohe hape."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thusang balahlehi ba hlokomeleng;",
+        "Jesu O mohau Oa boloka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Thusang balahlehi, ho le ts’oanetse;",
+        "Morena O tla le nea ketso,",
+        "Tseleng e ts’esane le ka mamello, ba bolelleng ’Moloki O shoele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thusang balahlehi ba hlokomeleng;",
+        "Jesu O mohau Oa boloka."
+      ]
+    }
+  ],
+  "revision": 1
+}

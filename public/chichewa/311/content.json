@@ -1,0 +1,54 @@
+{
+  "index": "311",
+  "number": 311,
+  "title": "E, Mzimuu Wa Mulungu ’Nu",
+  "title_english": "O Spirit Of The Living God",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "E, Mzimu wa Mulungu, ’Nu, Mukhale m’mtimanga;",
+        "Ndi zangazo ndipatsatu Kwa Inu, Mbuyanga"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mdzaze, mdzaze ’ne, Mdzaze Mzimu Woyera ’Nu,",
+        "Mdzaze, mdzaze ’ne, Wanu ndikhaletu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndifunatu kucitadi Kufuna kwanuko;",
+        "Sin’funa kanthu kena bi, Mndidzaze, mtimamo,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mdzaze, mdzaze ’ne, Mdzaze Mzimu Woyera ’Nu,",
+        "Mdzaze, mdzaze ’ne, Wanu ndikhaletu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndilibe kanthu kabwino, Kopatsa Inuyo;",
+        "Mutsuke Mtima wangawo, Ndi mwazi wanuwo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mdzaze, mdzaze ’ne, Mdzaze Mzimu Woyera ’Nu,",
+        "Mdzaze, mdzaze ’ne, Wanu ndikhaletu."
+      ]
+    }
+  ],
+  "revision": 1
+}

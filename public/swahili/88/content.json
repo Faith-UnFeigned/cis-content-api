@@ -1,0 +1,32 @@
+{
+  "index": "088",
+  "number": 88,
+  "title": "Siku Hii ya Sabato",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Siku hii ya Sabato, tamu kufikiri,",
+        "Juu ya Mungu na mbingu, kuacha dunia."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Tamu kusikia neno, toka mhubiri",
+        "Anayefundisha toba, tupate uzima."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Katika vita na dhambi, ikiwa twashindwa,",
+        "Yeye atatupa nguvu, aonaye moyo."
+      ]
+    }
+  ],
+  "revision": 1
+}

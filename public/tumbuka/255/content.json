@@ -1,0 +1,38 @@
+{
+  "index": "255",
+  "number": 255,
+  "title": "Nkhumukhumbani Yesu",
+  "title_english": "I Need Thee, Precious Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkhumukhumbani Yesu ndamukavu ine,",
+        "Muyeni waulendo wamburaso kanthu;",
+        "\"Mwe mundipe chitemwa chakundikondweska,",
+        "Kundirongozga m'nthowa kundipa nkhongono."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nkhukhumba mtima winu uvwire mkwenjerwa,",
+        "Undimanye m'viyezgo uvwire m' vitima;",
+        "Nkhukhumba Mzimu Mtuwa wandisambizgenge,",
+        "Wandirongore Yesu ndi mwanamberere."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkhumukhumbani Yesu ndizakam'woneni,",
+        "Muli mchiwingavula pa chizumbe chinu;",
+        "Pamoza na watuwa ndamukukondwa swi,",
+        "Kumtamikani imwe kumdodoliskani."
+      ]
+    }
+  ]
+}

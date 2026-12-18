@@ -1,0 +1,61 @@
+{
+  "index": "341",
+  "number": 341,
+  "title": "Charu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mphumphu yikulinda m'charu cha mutende",
+        "Malo uko wak'khala Yesu.",
+        "Nyifwa ntha yiliko. nam'tika pauli?",
+        "Vyalema na masuzgo m'charu,"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamfika pauli? M'charu cha mutende",
+        "Uko wanth wakufwaso chara! (nadi)",
+        "Ndamfika pauli? Mcharu cha mutende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mphumphu yikulinda m'charu cha mutende",
+        "Malo Yesu wandinozgera,",
+        "Awo wakhumbako waleke uheni,",
+        "Kuti nawoso wakatikeko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamfika pauli? M'charu cha mutende",
+        "Uko wanth wakufwaso chara! (nadi)",
+        "Ndamfika pauli? Mcharu cha mutende."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nyengo mwe yamala; Palije nkhayiko",
+        "Yesu wafikenge luwiro,",
+        "Mbamwawi awo wakulisunga dango",
+        "Wam'khala na Yesu myirayira."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndamfika pauli? M'charu cha mutende",
+        "Uko wanth wakufwaso chara! (nadi)",
+        "Ndamfika pauli? Mcharu cha mutende."
+      ]
+    }
+  ]
+}

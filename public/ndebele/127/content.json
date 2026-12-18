@@ -1,0 +1,65 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Futhi, Kimi I Nothando",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "iNkos’ i bon’ im’zwilili",
+        "Nayo i yizwele;",
+        "Lapha i yithanda yona,",
+        "I nothando kimi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Futhi kimi i nothando",
+        "Ngi yaz’ i nothando;",
+        "Ngo’ba i yathanda konke-",
+        "I nothando kimi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I yaphendula imbhali;",
+        "Zi khahleke kahle;",
+        "Uma i zithanda zona,",
+        "I nothando kimi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Futhi kimi i nothando",
+        "Ngi yaz’ i nothando;",
+        "Ngo’ba i yathanda konke-",
+        "I nothando kimi"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "iNkosi yenza inyoni,",
+        "Nakho okukhona.",
+        "I ngeze yakhohlwa yiko:",
+        "I yathanda konke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Futhi kimi i nothando",
+        "Ngi yaz’ i nothando;",
+        "Ngo’ba i yathanda konke-",
+        "I nothando kimi"
+      ]
+    }
+  ],
+  "revision": 1
+}

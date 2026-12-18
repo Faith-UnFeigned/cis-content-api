@@ -1,0 +1,57 @@
+{
+  "index": "066",
+  "number": 66,
+  "title": "Buzuba Bwa Kukomana",
+  "title_english": "O Happy Day",
+  "hymnal_references": "CS 399 AH 262 CH 310",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Buzuba bwa kukomana, No nda ka ku sala Jesu,",
+        "Moyo wangu u elele, Ku bambila bantu bonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bubotu buzuba Jesu wa ndi gusya kubi;",
+        "Wa ndi yisya kupaila, A ku komanisya lyonse,",
+        "Bubotu buzuba Jesu wa ndi gusya kubi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kwa simpila, kwa simpila, Ndili wakwe, uli wangu,",
+        "Wa ndi kwela, nda cilila, Nda ka komana ku itwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bubotu buzuba Jesu wa ndi gusya kubi;",
+        "Wa ndi yisya kupaila, A ku komanisya lyonse,",
+        "Bubotu buzuba Jesu wa ndi gusya kubi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ko lyokezya moyo wangu, Ko yeya Mwami wa zyonse,",
+        "U ta andani a leza, U li jisi zintu zyonse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bubotu buzuba Jesu wa ndi gusya kubi;",
+        "Wa ndi yisya kupaila, A ku komanisya lyonse,",
+        "Bubotu buzuba Jesu wa ndi gusya kubi."
+      ]
+    }
+  ]
+}

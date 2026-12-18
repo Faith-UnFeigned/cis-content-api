@@ -1,0 +1,66 @@
+{
+  "index": "284",
+  "number": 284,
+  "title": "Mazuba Na Amana",
+  "title_english": "While The Days Are Going By",
+  "hymnal_references": "CS 486",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nkobali ba yanda ijwi, Mazuba naamana,",
+        "Atusandule I bafwa, Mazuba Naamana,",
+        "Tubatondezye nzila, Yakusika Kujulu,",
+        "Tugwasye basoweka mazuba naamana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazuba &#201;&#201;&#201;&#201;&#201; Amana&#201;&#201;&#201;&#201;",
+        "Mazuba&#201;&#201;&#201;&#201;&#201;&#201; Amana&#201;&#201;&#201;&#201;",
+        "Tugwasye&#201;&#201;&#201;&#201; Basoweka &#201;&#201;",
+        "Mazuba &#201;&#201;&#201;&#201;&#201; Naamana &#201;&#201;&#201;&#201;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Taku ciindi cakukala, Mazuba naamana,",
+        "Lekabusyu bumwekesye, Mazuba naamana,",
+        "Munyika yamapenzi, Kuusa akulila tubusye,",
+        "Bawa cibi Mazuba naamana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazuba &#201;&#201;&#201;&#201;&#201; Amana&#201;&#201;&#201;&#201;",
+        "Mazuba&#201;&#201;&#201;&#201;&#201;&#201; Amana&#201;&#201;&#201;&#201;",
+        "Tugwasye&#201;&#201;&#201;&#201; Basoweka &#201;&#201;",
+        "Mazuba &#201;&#201;&#201;&#201;&#201; Naamana &#201;&#201;&#201;&#201;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku luyando twaswangana, Mazuba naamana,",
+        "Tatusiyi naba omwe Mazuba naamana,",
+        "Imbuto njotusyanga iyo ikakomene,",
+        "Mumyoyo itontozye, Mazuba naamana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mazuba &#201;&#201;&#201;&#201;&#201; Amana&#201;&#201;&#201;&#201;",
+        "Mazuba&#201;&#201;&#201;&#201;&#201;&#201; Amana&#201;&#201;&#201;&#201;",
+        "Tugwasye&#201;&#201;&#201;&#201; Basoweka &#201;&#201;",
+        "Mazuba &#201;&#201;&#201;&#201;&#201; Naamana &#201;&#201;&#201;&#201;"
+      ]
+    }
+  ]
+}

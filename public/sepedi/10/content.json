@@ -1,0 +1,85 @@
+{
+  "index": "010",
+  "number": 10,
+  "title": "Re Tlo Phuthega Nokeng",
+  "title_english": "Shall We Gather At The River",
+  "hymnal_references": "AH 430 CH 555",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re tlo phuthega nokeng",
+        "Mmogo le mangeloi",
+        "Meetsing ao a elelago",
+        "Go tšwa T'roneng ya Jehofa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee re tlo phuthega nokeng",
+        "Sedibeng se se botse botse",
+        "Le ba kgethwa re kopane",
+        "Sedibeng se se itshekileng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Gona lebopong la noka",
+        "Re tlo hiwa ka thapelo",
+        "Re tumiše ka lethabo",
+        "Mehleng yohle ya boiKhutšo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee re tlo phuthega nokeng",
+        "Sedibeng se se botse botse",
+        "Le ba kgethwa re kopane",
+        "Sedibeng se se itshekileng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Seso re file nokeng",
+        "Re tlo lahla merwalo",
+        "Ka mogau re lokolotšwe",
+        "Refiwe mphapahlogo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee re tlo phuthega nokeng",
+        "Sedibeng se se botse botse",
+        "Le ba kgethwa re kopane",
+        "Sedibeng se se itshekileng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kgauswi nokeng e phadimang",
+        "Go tlo fela leeto",
+        "Dipelo di tletše thabo",
+        "Ka koa ya boiKhutšo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ee re tlo phuthega nokeng",
+        "Sedibeng se se botse botse",
+        "Le ba kgethwa re kopane",
+        "Sedibeng se se itshekileng"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "index": "337",
+  "number": 337,
+  "title": "Pamene Ndizaukanso",
+  "title_english": "When I Shall Awake",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Pamene ndidzaukanso tsikulo, Komwe kulibe mdima konse bi.",
+        "Ee! Ulemerero ’dzawaliramo, Ndidzakwanitsidwatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzakwanitsidwatu, Ndidzakwanitsidwatu",
+        "Pamene ndidzaukanso tsikulo, Ndidzakwanitsidwatu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pamene ndidzamuona Iyeyo, Nandilandira mokondweratu,",
+        "Pakumva cisomo ca Ambuyeyo, Ndidzakwanitsidwatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzakwanitsidwatu, Ndidzakwanitsidwatu",
+        "Pamene ndidzaukanso tsikulo, Ndidzakwanitsidwatu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Poklomana nawo okondedwawo Omwe mwa imfa nandisiya ’ne,",
+        "Pomwepo ineyo ndidzamtama ’Ye, Ndidzakwanitsidwatu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzakwanitsidwatu, Ndidzakwanitsidwatu",
+        "Pamene ndidzaukanso tsikulo, Ndidzakwanitsidwatu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndidzamuona Yesu posacedwatu, Iye amene nandifera ’ne",
+        "Ndidzamuyimbira kosalekadi, Ndidzakwanitsidwatu"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndidzakwanitsidwatu, Ndidzakwanitsidwatu",
+        "Pamene ndidzaukanso tsikulo, Ndidzakwanitsidwatu."
+      ]
+    }
+  ],
+  "revision": 1
+}

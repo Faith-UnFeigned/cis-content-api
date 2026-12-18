@@ -1,0 +1,39 @@
+{
+  "index": "205",
+  "number": 205,
+  "title": "Jesu Nacipetekezya",
+  "title_english": "While Jesus Whispers",
+  "hymnal_references": "Cs 45 ah 167 ch 564",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Na cita Jesu kobola, We mubi;",
+        "Notu ciku pailila, Kobola,",
+        "Komutambula mu moyo, We mubi,",
+        "Lino nce cindi cibotu, Kobola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Na wa lemenwa bunene, We mubi;",
+        "Ula kuku vuna Jesu, Kobola;",
+        "Jesu takwe kuku cenga, We mubi;",
+        "Jesu ula kufutula, Kobola."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O ula ku kombelezya, We mubi;",
+        "Kobola aku leleke, Kobola;",
+        "Jesu na ciita kobola, We mubi;",
+        "Natu ciku pailila, Kobola."
+      ]
+    }
+  ]
+}

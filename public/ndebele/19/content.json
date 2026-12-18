@@ -1,0 +1,32 @@
+{
+  "index": "019",
+  "number": 19,
+  "title": "Hlala U Lindile",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O! mphefumlo wami, Hlala ulindile",
+        "iNkosi ngamandhla ami, Noma se ngi wile"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O! lind’ u khuleke, Uze u dle ifa",
+        "Ngibonis’ iqiniso-ke, Nokuphil’ okusha"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "O! yilwa nomlingi, Ngiphathise Jesu",
+        "Ngi zoboph’ izinkalo nqi, Ngi qonde pezulu"
+      ]
+    }
+  ],
+  "revision": 1
+}

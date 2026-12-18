@@ -1,0 +1,40 @@
+{
+  "index": "162",
+  "number": 162,
+  "title": "Tumaini Liko",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tumaini liko la thamani kuu,",
+        "Kupita anasa tupu zake ulimwengu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Pana nyota nzuri nuru itoayo,",
+        "Kwetu wakati wa kifo ndio ufufuo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Zikiumwa roho na hofu mashaka,",
+        "Sauti hutuambia Mungu hutupenda."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kutoka Kalwari sauti hunena,",
+        "Nyota ni nuru ya mbingu tumaini letu."
+      ]
+    }
+  ],
+  "revision": 1
+}

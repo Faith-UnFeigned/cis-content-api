@@ -1,0 +1,65 @@
+{
+  "index": "297",
+  "number": 297,
+  "title": "Zibethelelwe Emthini Izono Zam",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kwakukhon’ owavuma Ukufela mna,",
+        "Ukuz’ ongafanel’ aphile.",
+        "’Ndlela yomnqamlezo Wayihamba yena,",
+        "’Zekuxolelwe Izono zam."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zibethelw’ emthini, Zibethelw’ emthini;",
+        "O, wandithwalela Kakhulu.",
+        "U-Yesu ngentlungu, Wayemnqamlezweni",
+        "Ethwele zonke izono zam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Unothando nocengo, Nonyamezelo,",
+        "Uyandihlamba intliziyo.",
+        "Akusekho kugwetywa, Undikhulule,",
+        "Kub’ izono zam Zibethelwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zibethelw’ emthini, Zibethelw’ emthini;",
+        "O, wandithwalela Kakhulu.",
+        "U-Yesu ngentlungu, Wayemnqamlezweni",
+        "Ethwele zonke izono zam."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndobambelela kuYe U-Msindisi wam,",
+        "Ndivuye yonke indlela yam.",
+        "Ndivume ngeli lizwi Nale ntliziyo,",
+        "Ndith’, \"Izono zam Zisusiwe.\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zibethelw’ emthini, Zibethelw’ emthini;",
+        "O, wandithwalela Kakhulu.",
+        "U-Yesu ngentlungu, Wayemnqamlezweni",
+        "Ethwele zonke izono zam."
+      ]
+    }
+  ],
+  "revision": 1
+}

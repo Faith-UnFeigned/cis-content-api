@@ -1,0 +1,68 @@
+{
+  "index": "051",
+  "number": 51,
+  "title": "Si Bhaphathize Busha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Si bhaphathize ngamandla Akho",
+        "Ngothando si vuse, Jesu ngokwAkho"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si yakhuleka, Nkosi si yancenga!",
+        "Ngothando, ngoMoya, si bhaphathize"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A si fanele, O! si nensila",
+        "Nkosi ma si gezwe, kokubi konke"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si yakhuleka, Nkosi si yancenga!",
+        "Ngothando, ngoMoya, si bhaphathize"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "We, juba lami, Yehlela lapha!",
+        "Si yakuncenga, Mana eduze"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si yakhuleka, Nkosi si yancenga!",
+        "Ngothando, ngoMoya, si bhaphathize"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lalel’ ilizwi!, lasezulwini",
+        "U thandeka kimi, Ngi yajabula"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Si yakhuleka, Nkosi si yancenga!",
+        "Ngothando, ngoMoya, si bhaphathize"
+      ]
+    }
+  ],
+  "revision": 1
+}

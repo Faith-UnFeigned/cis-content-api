@@ -1,0 +1,85 @@
+{
+  "index": "137",
+  "number": 137,
+  "title": "Dziko Ai, Koma Yesu",
+  "title_english": "Give Me Jesus",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Dziko ai, koma Yesu,",
+        "Dziko ndi lachabetu;",
+        "Nsisi zake zikhalitsa",
+        "Nthawi zonse yemweyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nsisi zake n’zazikulu,",
+        "Ndi chikondi chakenso;",
+        "Chiombolo chozizwitsa,",
+        "Moyotu wosathawo!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Dziko ai, koma Yesu,",
+        "Wondisangalatsa ’ne;",
+        "Iye andiyang’anira,",
+        "Nkana m’vuto ndi’mbabe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nsisi zake n’zazikulu,",
+        "Ndi chikondi chakenso;",
+        "Chiombolo chozizwitsa,",
+        "Moyotu wosathawo!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Dziko ai, koma Yesu,",
+        "Ndiyang’ane Iyeyo;",
+        "Pa ulendo wanga wonse,",
+        "Andiunikira ’ne."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nsisi zake n’zazikulu,",
+        "Ndi chikondi chakenso;",
+        "Chiombolo chozizwitsa,",
+        "Moyotu wosathawo!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Dziko ai, koma Yesu,",
+        "Mtandawo ndigwiradi;",
+        "Mpakatu maso ndi maso,",
+        "Ndidzamone Mbuyeyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nsisi zake n’zazikulu,",
+        "Ndi chikondi chakenso;",
+        "Chiombolo chozizwitsa,",
+        "Moyotu wosathawo!"
+      ]
+    }
+  ],
+  "revision": 1
+}

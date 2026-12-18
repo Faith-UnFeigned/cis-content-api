@@ -1,0 +1,38 @@
+{
+  "index": "278",
+  "number": 278,
+  "title": "Tsela Ea Hau Morena",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tsel’a, Morena, ’seng ea ka; Leha lefifi le le joang!",
+        "Ntsamaise ka seatla, U nkhethe le tsela,",
+        "Ha ke rate le ho khetha, Nke ke leha ne nka khona,",
+        "U nkhethele Molimo. Ke tle ke tsamae botleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "’Muso ke o batlang ke oa Hau. Tsela e supjoe ke Uena,",
+        "E isang hona ha Hao, Ho se joalo ke tla lahleha,",
+        "Ts’oara le bophelo ba ka, Bo tletseng thabo le bobe.",
+        "Bona Uena se molemo. U nkhethele se ntoketseng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkethele Uena metsoalle, Bophelo kapa boloetse,",
+        "Nkhethele le phalimeho, Bofuma le lefumo.",
+        "Ho khetha e se be ha ka, ho tse kholo, tse nyenyane,",
+        "Uena. U be motsamaisi. Bohlale ba ka le tsohle."
+      ]
+    }
+  ],
+  "revision": 1
+}

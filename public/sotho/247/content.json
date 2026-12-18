@@ -1,0 +1,65 @@
+{
+  "index": "247",
+  "number": 247,
+  "title": "Letsang Lits’epe Tsa Leholimo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Itumeleng lona ba leholimo,",
+        "Ka moea oo nyakaletseng,",
+        "Bona Ntate O khahlanyetse tseleng",
+        "O amohela ea khathetseng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khanya! Mangeloi a bina joang!",
+        "Khanya ka tumo ea harepa,",
+        "Ke lets’oele la ba lopolotsoeng,",
+        "Ba bina pina tsa pholoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Itumeleng lona ba leholimo,",
+        "Molahlehi ea pholositsoeng,",
+        "Moea o bolokiloe moo sebeng,",
+        "Ngoana eo o tsoetsoe moo bocheng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khanya! Mangeloi a bina joang!",
+        "Khanya ka tumo ea harepa,",
+        "Ke lets’oele la ba lopolotsoeng,",
+        "Ba bina pina tsa pholoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Itumeleng ’me le etse taelo,",
+        "Mangeloi a bina ka tlholo,",
+        "Bolelang polelo ea linyakallo,",
+        "Ka moea o le mong o tsoetsoeng."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Khanya! Mangeloi a bina joang!",
+        "Khanya ka tumo ea harepa,",
+        "Ke lets’oele la ba lopolotsoeng,",
+        "Ba bina pina tsa pholoho."
+      ]
+    }
+  ],
+  "revision": 1
+}

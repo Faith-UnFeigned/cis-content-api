@@ -1,0 +1,59 @@
+{
+  "index": "068",
+  "number": 68,
+  "title": "Umtetee Mungu Duniani",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Umtetee Mungu duniani, ijapo pepo kali zavuma,",
+        "Mwambani pekee pana nguvu, dhambi ikilemea."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tusimame imara katika mwamba,",
+        "Mwamba wa Kristo pekee,",
+        "Ndipo salamani tutasimama,",
+        "Kule kitini pa enzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Itetee haki kwa bidii, kwa moyo mnyofu wa imani,",
+        "Mwambani pekee utashinda, wingi wa upotovu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tusimame imara katika mwamba,",
+        "Mwamba wa Kristo pekee,",
+        "Ndipo salamani tutasimama,",
+        "Kule kitini pa enzi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Itetee kweli itadumu, ijapokawia itashinda,",
+        "Mwambani pekee pana raha, yaishapo tufani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tusimame imara katika mwamba,",
+        "Mwamba wa Kristo pekee,",
+        "Ndipo salamani tutasimama,",
+        "Kule kitini pa enzi."
+      ]
+    }
+  ],
+  "revision": 1
+}

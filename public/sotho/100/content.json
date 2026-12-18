@@ -1,0 +1,38 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Jesu Motsoalle",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu Motsoalle ea jereng, Melato le makhopo,",
+        "Ke sebaka se setle joang, Ho Molimo thapelong!",
+        "Ha ngata re itima khotso, ka mokhoa’sa tsoanelang",
+        "Ha re sa ise likopo, ho Molimo thapelong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A na re na le liteko? A ho teng mats’oenyeho?",
+        "Re se ke ra nyahamisoa, Ho Morena thapelong,",
+        "Re ka bona kae motsoalle Ea utloelang bohloko,",
+        "Jesu o tseba phokolo, Ho Morena thapelong."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha re na le ho imeloa, Ke meroalo ea rona,",
+        "Jesu, ’Moloki, Phemelo, Ho Morena thapelong,",
+        "Ha u nyatsoa ke metsoalle, U bolellle Morena,",
+        "’Me o tla u sireletsa, A be a u ts’elise."
+      ]
+    }
+  ],
+  "revision": 1
+}

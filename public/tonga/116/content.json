@@ -1,0 +1,49 @@
+{
+  "index": "116",
+  "number": 116,
+  "title": "Kunyina Ca Jesu",
+  "title_english": "Nothing For Jesus",
+  "hymnal_references": "CS 100",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Uyeya zya mu nyika, Sena toyandi Jesu?",
+        "Masunko avulisya, Sena toyandi Jesu,",
+        "Ulimvwi a mulyango, Ulayanda kunjila,",
+        "Ulalombesya lyonse, Sena toyandi Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ula cisowa cindi, Sena tocipi Jesu?",
+        "Wasowa nguzu zyako, Sena tozipi Jesu?",
+        "Wayanda Zinyonyono, Waleka bazimini,",
+        "Ulaleka babisyi, Sena togwasyi Jesu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ula yanda lubono, Sena tolupi Jesu?",
+        "Ula &#212;milimo minji, Sena togwasyi Jesu?",
+        "Buvubi bwa munyika, Bonse buya ku mana,",
+        "Ula li komanisya, Sena toyandi Jesu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Taku ncomutondezya, Waleta nzi kwa Jesu?",
+        "To jisi zya kumupa, Waleta nzi kwa Jesu?",
+        "Taku ncomuyobweda, Taku ncomucitila,",
+        "Nakuba kukomana, Noya kubona Jesu."
+      ]
+    }
+  ]
+}

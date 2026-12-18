@@ -1,0 +1,53 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Mashudu Vha Itaho",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ipfa maipfi a Mutshidzi, Ndi maipfi a vhutshilo.",
+        "Ipfa, U humbule zwe Yesu a ri: ’Mashudu kha vha no zwi ita"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mashudu vhothe vha thetshelesaho milayo ya Mudzimu.",
+        "Mashudu ndi a vhane vha pfa milayo yawe, shudu nandi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "U pfa milayo na mafulufhedziso ndi mahandana,",
+        "Arali ri sa zwi tevheli zwothe, ’Mashudu kha vha no zwi ita.’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mashudu vhothe vha thetshelesaho milayo ya Mudzimu.",
+        "Mashudu ndi a vhane vha pfa milayo yawe, shudu nandi!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nga dakalo vha do dzheniswa mudini wa mulalovho,",
+        "Vha do dzula vhe vhakhethwa vha bvumo, vha la mitshelo ya vhutshilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mashudu vhothe vha thetshelesaho milayo ya Mudzimu.",
+        "Mashudu ndi a vhane vha pfa milayo yawe, shudu nandi!"
+      ]
+    }
+  ],
+  "revision": 1
+}

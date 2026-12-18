@@ -1,0 +1,68 @@
+{
+  "index": "012",
+  "number": 12,
+  "title": "Motswedi O Teng",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Motswedi O Teng Wa Madi A’ Tswang Mo Mmoloking;",
+        "Baleofi ba tsena gone Ba tlhapisiwa leswe.",
+        "Ba tlhapisiwa leswe, Ba tlhapisiwa leswe.",
+        "Baleofi ba tsena gone Ba tlhapisiwa leswe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Legodu Le Swang Ja Thama, Go Bona Motswedi;",
+        "Gone le nna ke le maswe, Nka tlhapa mo dibeng.",
+        "Nka tlhapa mo dibeng, Nka tlhapa mo dibeng.",
+        "Gone le nna ke le maswe, Nka tlhapa mo dibeng"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Madi A ’Go Kwana E Swang G’a K’a Latlha Thata;",
+        "Phuthego e rekolotsweng Botlhe ba bolokwe",
+        "Botlhe ba bolokwe, Botlhe ba bolokwe.",
+        "Phutego e rekolotsweng Botlhe ba bolokwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jaka Ke Bonye Motswedi Wa Madi Tumelong,",
+        "Rato lwa ’Go lo mo pelong, Go tsamae ke swe.",
+        "Go tsamae ke swe, Go tsamae ke swe,",
+        "Rato lwa ’Go lo mo pelong, Go tsamae ke swe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Jeso O Mpaakanyeditse, Mme Ke Sa Tshwanela",
+        "Tuelo ya neo ya madi - ’Tshelo bo sa khutleng.",
+        "’Tshelo bo sa khutleng, ’Tshelo bo sa khutleng,",
+        "Tuelo ya neo ya madi - ’Tshelo bo sa khutleng."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Gone Pako Ya Segosi, Ke Baka Poloko,",
+        "Loleme lo lo sokameng, Lo ntshitswe bobipong.",
+        "Lo ntshitswe bobipong, Lo ntshitswe bobipong.",
+        "Loleme lo lo sokameng, Lo ntshitswe bobipong."
+      ]
+    }
+  ],
+  "revision": 1
+}

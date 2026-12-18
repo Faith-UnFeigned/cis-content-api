@@ -1,0 +1,43 @@
+{
+  "index": "122",
+  "number": 122,
+  "title": "Eduze Futhi Eduze",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Eduz’ eduze Nkosi, kuWe Ngidonsele Jes’ othandekayo",
+        "Ngigon’ u ngisondeze kuWe Ngicashise, Nqaba yokuphumla",
+        "Ngicashise, Nqaba yokuphumla"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Eduz’ eduze anginanto Engumnikelo kuJes’ iNkosi",
+        "Nans’ inhliziy’ ephendukayo Ma ngi gezwe egazini lAkho",
+        "Ma ngi gezwe egazini lAkho"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Eduz’ eduze Jesu ngithathe Ngi del’ isono nobubi baso",
+        "Ukuzigabisa kususwe Ngi ph’uJesu obethelw’ emthini"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Eduz’ eduze ngi saphila Liz’ ithemba lami lime kuWe",
+        "Emnyaken’ engenakuphela Ng’sondel’ eduze Msindisi wami",
+        "Ng’sondel’ eduze Msindisi wami"
+      ]
+    }
+  ],
+  "revision": 1
+}

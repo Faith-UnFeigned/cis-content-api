@@ -1,0 +1,43 @@
+{
+  "index": "188",
+  "number": 188,
+  "title": "Ndi Mutshinyi Muhulu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi mutshinyi muhulu,",
+        "Ndo felwa nga Murena,",
+        "Uri ndi tshile tshothe,",
+        "Sa davhi li murini,",
+        "Ndi wawe Yesu wanga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lufuno lwa Murena,",
+        "Ndi luhulu nga Maanda,",
+        "Lwo tsa fhasi sa lwanzhe,",
+        "Lu hone a lu fheli,",
+        "Lufuno lwe lwa angwana,",
+        "Ndo vha ndi sa lu funi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndi mutshinyi muhulu,",
+        "Kristo u zwothe kha nne,",
+        "U divha zwi ndinaho,",
+        "Zwothe u thusa khazwo,",
+        "Na kha yothe milingo,",
+        "U tsireledza rothe."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,99 @@
+{
+  "index": "200",
+  "number": 200,
+  "title": "'Nsa Ngiya Y'ogosaba",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "'Nsa ngiya y'ogosaba,",
+        "'Mioyo koyanchire';",
+        "Twach' ase Yeso",
+        "Omotoria Mosani;",
+        "Togocha n'okwegena,",
+        "Ere natorende;",
+        "Riogo as' omorosu,",
+        "O mbuya kobao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ensa engiya,",
+        "Nsa y'ogosaba,",
+        "Riogo as'Omorosu,",
+        "O mbuya kobao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "'Nsa ngiya y'ogosaba,",
+        "'Motoria kar' ang'e;",
+        "As' amabera abaigw'",
+        "abana baye;",
+        "Atotebia tomoe,",
+        "Ogwechanda gwaito;",
+        "Riogo as' omorosu,",
+        "O mbuya kobao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ensa engiya,",
+        "Nsa y'ogosaba,",
+        "Riogo as'Omorosu,",
+        "O mbuya kobao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Nsa ngiya y'ogosaba,",
+        "Ker' abatemirwe';",
+        "Bakoretera Yes'",
+        "obororo bwabo;",
+        "N'enkoro y'amabera,",
+        "narusie mochando;",
+        "Riogo as' omorosu,",
+        "O mbuya kobao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ensa engiya,",
+        "Nsa y'ogosaba,",
+        "Riogo as'Omorosu,",
+        "O mbuya kobao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "As' Ensa y'ogosaba,",
+        "Twegenir' as'are;",
+        "Ebisio toganetie natobinyore;",
+        "Ase oboikerenu,",
+        "Tosirie mechando;",
+        "Riogo as' omorosu,",
+        "O mbuya kobao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ensa engiya,",
+        "Nsa y'ogosaba,",
+        "Riogo as'Omorosu,",
+        "O mbuya kobao."
+      ]
+    }
+  ],
+  "revision": 2
+}

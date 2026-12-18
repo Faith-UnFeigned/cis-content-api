@@ -1,0 +1,72 @@
+{
+  "index": "225",
+  "number": 225,
+  "title": "Ema Joaloka Mohale",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Moloki O re uena m’kreste tsoha,",
+        "Ka thebe la sabole ka letsohong;",
+        "Loana le meleko boea ka sebete,",
+        "Empa ka bohale talima sera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ema, ema ka bohale; Ema u talimane le sera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Hoo e leng kotsi u ho hlokomele u se cheche",
+        "U se na thebe;",
+        "Ha u tla li hlola lira tsa hau,",
+        "Ema mohale u itlhokomele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ema, ema ka bohale; Ema u talimane le sera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Loanela taba tsa morena,",
+        "Ka matla u loane ho fihla qetellong;",
+        "Mo latele hohle moo A u isang;",
+        "Loana ka bohale talima sera."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ema, ema ka bohale; Ema u talimane le sera."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Tsoela pele Morena oa hao O teng,",
+        "O u nea mosa le sebete;",
+        "Lerato la Morena le ka noka,",
+        "Ka hoo ema talimana le sera"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ema, ema ka bohale; Ema u talimane le sera."
+      ]
+    }
+  ],
+  "revision": 1
+}

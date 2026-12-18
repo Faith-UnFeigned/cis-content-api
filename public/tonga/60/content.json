@@ -1,0 +1,49 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Jesu Ndiwe Ku Komana",
+  "title_english": "Jesus Thou Joy Of Loving Hearts",
+  "hymnal_references": "CS 452 AH 128 CH 154 SDAH 242",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Jesu ndiwe ku komana",
+        "Ndiwe mukalo wa bumi",
+        "Iwe ndiwe mu muni wanyika",
+        "Twa boola kuli ndiwe"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Jesu nje nsima ya buumi",
+        "Itupa ibuumi bwesu",
+        "Tunywe mutinti lyako",
+        "O Mwami Kuti nyota imane"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tula mu yandisya Jesu",
+        "Oko koonse anko tu kala",
+        "Tuya ku komana ayebo",
+        "Na twa kujatilila"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kokala aswebo Jesu",
+        "Nzila zyesu zimwekesye",
+        "Kogusya mudima munzila",
+        "A nyika isalale."
+      ]
+    }
+  ]
+}

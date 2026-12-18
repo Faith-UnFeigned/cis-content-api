@@ -1,0 +1,38 @@
+{
+  "index": "131",
+  "number": 131,
+  "title": "Ngi Fuze uJesu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ma ngi fuze uJesu, Yona iNkosi yami,",
+        "Vuma uMsindisi wam’, Eze ahlale kimi;",
+        "Ma ngi fuze uJesu, Kulo lel’ izwe pansi,",
+        "Ngi swele okoMoya; Hlala nami, Msindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nxa kukhala inyoni, Ayinake ngomusa,",
+        "Ebon’ ezinye ziwa; Ngeqiniso wongizwa;",
+        "Welus’ indhlela yami, Aze aze ayiqondise,",
+        "Ngi thanda ngi be ngcwele; Hlala nami Msindisi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ma ngi fuze uJesu, Ngi phila nsuku zonke.",
+        "Ngi thanda ukuphumla, Endawen’ ethulile;",
+        "Ngibe ngozelwe busha, Ngentando yAkh’ uJesu",
+        "Angibe nokukholwa; Hlala nami, Msindisi."
+      ]
+    }
+  ],
+  "revision": 1
+}

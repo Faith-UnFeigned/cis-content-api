@@ -1,0 +1,65 @@
+{
+  "index": "003",
+  "number": 3,
+  "title": "Mungu Atukuzwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mungu atukuzwe, kwa mambo makuu,",
+        "Upendo wake ulitupa Yesu,",
+        "Aliyejitoa maisha yake,",
+        "Tuwe nao uzima wa milele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Msifu, msifu, dunia sikia,",
+        "Msifu, msifu watu wafurahi,",
+        "Na uje kwa Baba, kwa Yesu Mwana,",
+        "Ukamtukuze kwa mambo yote."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wokovu kamili, zawadi kwetu,",
+        "Ahadi ya Mungu kwa ulimwengu,",
+        "Wanaomwamini na kuungama,",
+        "Mara moja wale husamehewa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Msifu, msifu, dunia sikia,",
+        "Msifu, msifu watu wafurahi,",
+        "Na uje kwa Baba, kwa Yesu Mwana,",
+        "Ukamtukuze kwa mambo yote."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Alitufundisha mambo makuu,",
+        "Alihakikisha wokovu wetu,",
+        "Lakini zaidi ajabu kubwa,",
+        "Yesu atakuja na tutamwona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Msifu, msifu, dunia sikia,",
+        "Msifu, msifu watu wafurahi,",
+        "Na uje kwa Baba, kwa Yesu Mwana,",
+        "Ukamtukuze kwa mambo yote."
+      ]
+    }
+  ],
+  "revision": 1
+}

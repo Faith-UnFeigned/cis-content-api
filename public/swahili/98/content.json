@@ -1,0 +1,68 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Nilikupa Wewe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nilikupa wewe, damu ya moyoni,",
+        "Ili wokolewe, winuke ufuni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimekunyima ni wewe? Umenipa nini?",
+        "Nimekunyima ni wewe? Umenipa nini?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nilikupa miaka yangu duniani,",
+        "Upate inuka, kuishi mbinguni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimekunyima ni wewe? Umenipa nini?",
+        "Nimekunyima ni wewe? Umenipa nini?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nimekuletea, huku duniani,",
+        "Pendo na wokovu, vyatoka mbinguni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nimekunyima ni wewe? Umenipa nini?",
+        "Nimekunyima ni wewe? Umenipa nini?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nipe siku zako, udumu mwangani,",
+        "Na taabu yako, wingie rahani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nafsi nafsi pendo mali, twae Imanweli.",
+        "Nafsi nafsi pendo mali, twae Imanweli."
+      ]
+    }
+  ],
+  "revision": 1
+}

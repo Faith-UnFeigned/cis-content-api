@@ -1,0 +1,85 @@
+{
+  "index": "064",
+  "number": 64,
+  "title": "Botša Jeso",
+  "title_english": "Are You Weary?",
+  "hymnal_references": "CS 515",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "A 'o tennwe, pelo e bohloko?",
+        "Tsebiša Jeso, tsebiša Jeso",
+        "A 'o swabile o hloka lethabo?",
+        "Tsebiša yena Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Tsebiša Jeso",
+        "ke mogwera 'potego",
+        "Ga go mogwera goba ngwaneno",
+        "tsebiša Jeso fela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "O palelwa go thiba megokgo?",
+        "Tsebiša Jeso, Tsebiša Jeso",
+        "A 'o na le dibe tše fihlilwego?",
+        "Tsebiša yena Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Tsebiša Jeso",
+        "ke mogwera 'potego",
+        "Ga go mogwera goba ngwaneno",
+        "tsebiša Jeso fela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A 'o tšhaba maswabi a tlago?",
+        "Tšebisa Jeso, tšebisa Jeso",
+        "A 'o fešegela tša ka moso?",
+        "Tšebisa yena Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Tsebiša Jeso",
+        "ke mogwera 'potego",
+        "Ga go mogwera goba ngwaneno",
+        "tsebiša Jeso fela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "O tshwenywa ke kgopolo ya lehu?",
+        "Tšebisa Jeso, tšebisa Jeso",
+        "A 'o kganyoga mmušo wa Jeso?",
+        "Tšebisa yena Jeso"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jeso, Tsebiša Jeso",
+        "ke mogwera 'potego",
+        "Ga go mogwera goba ngwaneno",
+        "tsebiša Jeso fela"
+      ]
+    }
+  ]
+}

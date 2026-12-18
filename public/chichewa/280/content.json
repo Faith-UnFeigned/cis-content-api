@@ -1,0 +1,69 @@
+{
+  "index": "280",
+  "number": 280,
+  "title": "Mfumu Yathu",
+  "title_english": "Our King",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nyimbo zathu zokoma, Tadza nazo lero,",
+        "Kudzayamika Mbuye, Njira ndi moyowo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tiyimbatu kutamanda Mfumu (Mfumu)",
+        "Tiyimbatu Ulemu kwa Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anakonda tiana pokhala pansiopo,",
+        "Ngakhale ali m’mwamba amatikondabe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tiyimbatu kutamanda Mfumu (Mfumu)",
+        "Tiyimbatu Ulemu kwa Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "TIkonda kumyimbira, Ndi kumva za Iye",
+        "Pamene anakhala pa dziko kalelo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tiyimbatu kutamanda Mfumu (Mfumu)",
+        "Tiyimbatu Ulemu kwa Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mpulumutsi wodala, Tikugwadirani,",
+        "Kuti mutithandize kukhulupiranu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tiyimbatu kutamanda Mfumu (Mfumu)",
+        "Tiyimbatu Ulemu kwa Mfumu."
+      ]
+    }
+  ],
+  "revision": 1
+}

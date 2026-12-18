@@ -1,0 +1,38 @@
+{
+  "index": "053",
+  "number": 53,
+  "title": "Moya Oyingcwele, Mkhokeli Otembekileyo",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O, Moya Oyingcwele, Seku kad’ ulindile,",
+        "Ngesandla sirholele, Thina bahambi apha,",
+        "Odiniweyo, bonga Ngelizwi elilodwa",
+        "Elithi, \"Mhambi yiza, Ndakukusa ekhaya.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Wena Mhlobo wenene Ukufuph’ ukunceda,",
+        "Ungasishiyi apha, Siyoyika kakhulu;",
+        "Xa izulu ligquma, Sokwayama ngakuWe,",
+        "Sebeza, \"Mhambi yiza, Ndakukusa ekhaya.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nkosi yethu enkulu, Salathele phezulu,",
+        "Ukuthandaza kwethu; Azi amagam’ ethu",
+        "aKho-na ezulwini? Izwi liya phendula,",
+        "\"Mhambi, yiza, yiza bo, Ndakukusa ekhaya.\""
+      ]
+    }
+  ],
+  "revision": 1
+}

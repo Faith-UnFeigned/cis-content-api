@@ -1,0 +1,49 @@
+{
+  "index": "099",
+  "number": 99,
+  "title": "Lintu Namona Lupanda",
+  "title_english": "When I Survey The Wonderous",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lintu namona ‘lupanda,",
+        "Mfumu yandi yafwile 'ko;",
+        "Fyuma fyandi fyonse fyafye;",
+        "Ndesula cilumba candi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mona ifintu acita,",
+        "Pantu atutemwishisha;",
+        "Nomba fibi fyandi fyonse,",
+        "Ndeposa mu m'lopa wakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ine nalubile kale,",
+        "Nomba naelelwa cine;",
+        "Nshili ne cintu kuilumba,",
+        "Kano mu lupanda lwakwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nangu calo conse candi,",
+        "lci cacepa kupelwa;",
+        "Kuli ukutemwa kwakwe,",
+        "Alefwayo mweo weka."
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,76 @@
+{
+  "index": "076",
+  "number": 76,
+  "title": "Mwafwe Abaluba",
+  "title_english": "Rescue The Perishing",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwafwe abaluba, 'sunge balefwa,",
+        "Cita no luse kufumya kumfwa,",
+        "Bebeni baluba kuli Katula,",
+        "Alifwilile ku bubi bwabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwafwe abaluba, 'sunge balefwa,",
+        "Yesu abatemwa abafwila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nangu bam'sulile alebalinda,",
+        "Alebafwaya kuleka bubi;",
+        "Mubapapatile, pepeni nabo,",
+        "Alebelela lintu babwela"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwafwe abaluba, 'sunge balefwa,",
+        "Yesu abatemwa abafwila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kutemwa kwa Yesu kuli na maka,",
+        "Kulebaposha nga basumina;",
+        "Nangu Balenaka Yeswa batemwa,",
+        "Bomba no luse ulebabwesha"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwafwe abaluba, 'sunge balefwa,",
+        "Yesu abatemwa abafwila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwafwe abaluba e umulimo,",
+        "Maka akamupela kucita; Bwesheni baluba ube mufuke;",
+        "Bebeni Yesu alebafwila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwafwe abaluba, 'sunge balefwa,",
+        "Yesu abatemwa abafwila."
+      ]
+    }
+  ],
+  "revision": 1
+}

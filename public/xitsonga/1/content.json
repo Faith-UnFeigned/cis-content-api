@@ -1,0 +1,64 @@
+{
+  "index": "001",
+  "number": 1,
+  "title": "Chaya Mhalamhala Wena",
+  "title_english": "Watchman, Blow The Gospel Trumpet",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Chaya Mhalamhala Wena, U nyika Xitsundzuxo;",
+        "La Nga Ta Twa Evhangeli, A Hundza A Pona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Chaya Mhalamhala, U Yi Chaya Swinene, Xikwembu Xi Ri Yi Chaye, Ku Ta Pona Vanyingi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Chaya Na Le Tintshaveni, Tindhawini Hinkwato;",
+        "Na Le Lwandle Twakarisa, Vhangeli Ya Vutomi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Chaya Mhalamhala, U Yi Chaya Swinene, Xikwembu Xi Ri Yi Chaye, Ku Ta Pona Vanyingi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Chaya Ni Le Tindleleni, Ne Ndhawin Ya Munyama;",
+        "Vula Leswi Lulameke, Hosi Yi Hi Rindzile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Chaya Mhalamhala, U Yi Chaya Swinene, Xikwembu Xi Ri Yi Chaye, Ku Ta Pona Vanyingi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Byela La Tikeriwaka, La Lavaka Ku Phyuphya;",
+        "Muponisi Wa Hi Rhamba, U Vitana Hinkweru."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wena Chaya Mhalamhala, U Yi Chaya Swinene, Xikwembu Xi Ri Yi Chaye, Ku Ta Pona Vanyingi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Inshina Lya Mushilo",
+  "title_english": "The Holiest Name",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ishina ilya temwikwa Pa-calo na mu mulu;",
+        "Lyapelwe na Lesa Tata, U-mwana watemwikwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyena Iya mushilo 'Shina lya kwa Yesu,",
+        "Ilyapelwe na Tata pa calo,",
+        "Lyaletelwe na bangeli ubushiku,",
+        "'Shina lya kwa Yesu Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lisansa-musho mutima, E-lwimbo 'ne ndeimba,",
+        "Nasumi-ne Shina lyakwe, Na-kula-lisosa pe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyena Iya mushilo 'Shina lya kwa Yesu,",
+        "Ilyapelwe na Tata pa calo,",
+        "Lyaletelwe na bangeli ubushiku,",
+        "'Shina lya kwa Yesu Mfumu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mutima wakulaimba U-kute-mwa kwa Mfumu;",
+        "Nakula-lilumbanya pe, I-shina lya kwa Yesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lyena Iya mushilo 'Shina lya kwa Yesu,",
+        "Ilyapelwe na Tata pa calo,",
+        "Lyaletelwe na bangeli ubushiku,",
+        "'Shina lya kwa Yesu Mfumu."
+      ]
+    }
+  ],
+  "revision": 1
+}

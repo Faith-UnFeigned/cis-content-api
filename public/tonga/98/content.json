@@ -1,0 +1,69 @@
+{
+  "index": "098",
+  "number": 98,
+  "title": "Ndyelele Kuunka A Jesu",
+  "title_english": "I Must Have Th Saviour With Me",
+  "hymnal_references": "CS 541 AH 124",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndyelele kwenda a Jesu Nda yowa kwend&#213; endike",
+        "A ndi mumvwe nkwe ndibede a ndijate luboko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyo ta &#201; Uka yowi &#201; Nkwayanda .. Anditole",
+        "Ndaunka&#201;. Ndila umuna Ndila kumu cilila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ndyelele kwenda a Jesu Mbondikondwa Kasyonto",
+        "Ula ndika lika camba Bamwi nga taba konzya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyo ta &#201; Uka yowi &#201; Nkwayanda .. Anditole",
+        "Ndaunka&#201;. Ndila umuna Ndila kumu cilila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ndyelele kwenda a Jesu Mukwenda kwangu konse",
+        "Muku penga mu kuseka Mulumamba lupati."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyo ta &#201; Uka yowi &#201; Nkwayanda .. Anditole",
+        "Ndaunka&#201;. Ndila umuna Ndila kumu cilila."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndyelele kwenda a Jesu Meso a la Kundeenzya",
+        "Limwi ndi kasike ku Jordani ndika landuke."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Moyo ta &#201; Uka yowi &#201; Nkwayanda .. Anditole",
+        "Ndaunka&#201;. Ndila umuna Ndila kumu cilila."
+      ]
+    }
+  ]
+}

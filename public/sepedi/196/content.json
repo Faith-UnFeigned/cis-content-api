@@ -1,0 +1,85 @@
+{
+  "index": "196",
+  "number": 196,
+  "title": "Go Maatla Mading",
+  "title_english": "There Is Power In The Blood",
+  "hymnal_references": "CS 27",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "O kganyoga go rolwa sebe na?",
+        "Maatla mading, maatla mading",
+        "O kganyoga go fenya bobe na?",
+        "Maatla a gona mo mading"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A gona... maatla mo mading",
+        "A kwana... a kwana",
+        "A gona... maatla le mading",
+        "Mading a botse a kwana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A o nyaka go tloga bogaleng?",
+        "Go maatla mading, maatla mading",
+        "Tla o tlo hlapa gona le wena",
+        "Maatla a gona mo mading"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A gona... maatla mo mading",
+        "A kwana... a kwana",
+        "A gona... maatla le mading",
+        "Mading a botse a kwana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "A o rata go ba mošweu twa?",
+        "Go maatla mading, maatla mading",
+        "Tla o tlo hlapa gona le wena",
+        "Maatla a gona mo mading"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A gona... maatla mo mading",
+        "A kwana... a kwana",
+        "A gona... maatla le mading",
+        "Mading a botse a kwana"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "A o ka šomela Morena na?",
+        "Go maatla mading, Maatla mading",
+        "O fišegela go mo tumiša?",
+        "Maatla a gona mo mading"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A gona... maatla mo mading",
+        "A kwana... a kwana",
+        "A gona... maatla le mading",
+        "Mading a botse a kwana"
+      ]
+    }
+  ]
+}

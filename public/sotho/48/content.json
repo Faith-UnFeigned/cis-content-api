@@ -1,0 +1,53 @@
+{
+  "index": "048",
+  "number": 48,
+  "title": "Thabo Haufinyane",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Thabo e tla ba teng qetellong, Ha bakotuli ba fihla,",
+        "Mantsiboea ka mangata, hona Jerusalema."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thabo haufinyane, Thabo e sa feleng,",
+        "Thabo kapele bakotuli ba tla ea hae ’moho"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lintle pina tse li tla binoang, Lipelo li tletse thabo,",
+        "Re boka Jesu morena Motseng oa Jerusalema"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thabo haufinyane, Thabo e sa feleng,",
+        "Thabo kapele bakotuli ba tla ea hae ’moho"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Hloeko thabo li re emetse, Meahong metle ea gauta;",
+        "Jesu O ea e lokisa, Hona teng Jerusalema."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Thabo haufinyane, Thabo e sa feleng,",
+        "Thabo kapele bakotuli ba tla ea hae ’moho"
+      ]
+    }
+  ],
+  "revision": 1
+}

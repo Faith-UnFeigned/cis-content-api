@@ -1,0 +1,48 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Salama Tumepita",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Salama tumepita, safarini juma hii,",
+        "Tumwendee Mwokozi, atubariki sasa,",
+        "Siku hiyo ya raha, siku bora ya juma,",
+        "Siku hiyo ya raha, siku bora ya juma."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Utupe nuru leo toka hazina yako,",
+        "Ondoa dhambi zetu, tupokee na pendo,",
+        "Mikono yapumzika, tuishi ndani yako,",
+        "Mikono yapumzika, tuishi ndani yako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Twakusanyika hapa, tusifu jina lako,",
+        "Ukaribie kwetu, tupe neema Bwana,",
+        "Utamu tusikize, wa raha ya milele,",
+        "Utamu tusikize, wa raha ya milele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Injili yako leo, ishike wenye dhambi,",
+        "Itupe nguvu nyingi, iponye wenye shida,",
+        "Mioyo yetu shangaza, vyakula utulishe,",
+        "Mioyo yetu shangaza, vyakula utulishe."
+      ]
+    }
+  ],
+  "revision": 1
+}

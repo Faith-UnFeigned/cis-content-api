@@ -1,0 +1,50 @@
+{
+  "index": "422",
+  "number": 422,
+  "title": "Mon Sauveur, je voudrais être",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mon Sauveur, je voudrais être",
+        "Une fleur de tes parvis;",
+        "Briller pour toi seul, ô Maître,",
+        "Puisque par toi seul je vis !",
+        "Dans le silence répandre",
+        "Le parfum de ton amour,",
+        "Dans la nuit obscure attendre",
+        "L'aurore de ton retour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mon Sauveur, je voudrais être",
+        "Sur le sentier ténébreux",
+        "Un faible reflet, ô Maître,",
+        "De ton éclat radieux !",
+        "Luire sur la sombre route",
+        "Du cœur perdu loin de toi;",
+        "Dissiper la nuit du doute",
+        "Par la clarté de la foi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mon Sauveur, je voudrais être",
+        "Comm'un écho de ta voix",
+        "Pour proclamer, ô doux Maître,",
+        "Le mystère de ta croix !",
+        "Pour parler de délivrance",
+        "À ceux qu'assaille la mort,",
+        "Pour consoler la souffrance",
+        "Et montrer à tous le port."
+      ]
+    }
+  ],
+  "revision": 1
+}

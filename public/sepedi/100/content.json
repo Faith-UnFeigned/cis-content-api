@@ -1,0 +1,51 @@
+{
+  "index": "100",
+  "number": 100,
+  "title": "Re Na Le Mogwera Go Jeso",
+  "title_english": "What A Friend We Have In Jesus",
+  "hymnal_references": "CH 320",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Re na le mogwera Jeso",
+        "O rewaletše dibe",
+        "Nako e botse go iša",
+        "go Modimo thapelong",
+        "Gantši re hloka boikhutšo",
+        "Ka mo go sa swanelang",
+        "Ka ge re sa iše tšohle",
+        "Go Modimo thapelong"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "A re lekwa mehla yohle?",
+        "A re ne matshwenyego?",
+        "Re seke ra nyema mmoko",
+        "Go rapela Modimo",
+        "Re ka hwetša kae mogwera",
+        "Ya re kwelang bohloko",
+        "Jeso o tseba makowa",
+        "Ge re rapela yena"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ge re na le go imelwa",
+        "Ke merwalo ya rena",
+        "Jeso 'Mphološi phemelo",
+        "Ge re rapela yena",
+        "Ge o nyatšwa ke dithaka",
+        "bolela le Morena",
+        "Mme o tlo go šireletša",
+        "O tlo humana khutšo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "index": "436",
+  "number": 436,
+  "title": "Toi qui disposes",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Toi qui disposes",
+        "De toutes choses",
+        "Et nous les donnes chaque jour",
+        "Reçois ô Père!",
+        "Notre prière",
+        "De reconnaissance et d'amour."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le don suprême",
+        "Que ta main sème",
+        "C'est notre pardon, c'est ta paix",
+        "Et ta clémence,",
+        "Trésor immense",
+        "Est le plus grand de tes bienfaits."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Que par ta grâce,",
+        "L'instant qui passe",
+        "Serve à nous rapprocher de toi!",
+        "Et qu'à chaque heure,",
+        "Vers ta demeure,",
+        "Nos cœurs s'élèvent par la foi!"
+      ]
+    }
+  ],
+  "revision": 1
+}

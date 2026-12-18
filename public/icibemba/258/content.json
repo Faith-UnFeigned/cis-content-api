@@ -1,0 +1,33 @@
+{
+  "index": "258",
+  "number": 258,
+  "title": "Bucetekelo Bumo",
+  "title_english": "One Living Faith",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Funde lya Mfumu lifwaya bucetekelo bwa cine;",
+        "Bufwayo bwakwe ni ubu, bonse bacite cishinka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mfumu tubelele luse pa fintu fyonse twabifya;",
+        "Funde lyenu lya mushilo, lelo talisungwa bwino."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Tatucite fyo mufwaya, Mwe Mfumu mutubutishe,",
+        "Pa mulandu wakwa Yesu, kuti tulesunge funde."
+      ]
+    }
+  ],
+  "revision": 1
+}

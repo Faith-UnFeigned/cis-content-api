@@ -1,0 +1,80 @@
+{
+  "index": "326",
+  "number": 326,
+  "title": "Jelusalema",
+  "title_english": "Jerusalem",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Munzi mubotu wa Mwami Jesu",
+        "Munzi mubotu waku julu;",
+        "Ngotwabambilwa ku Mufutuli;",
+        "Jelusalema Munzi mubotu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jelusalema,Jelusalema munzi wa Jesu; mubotu;",
+        "Tulaitwa, tulaitwa tonse webo andime,",
+        "Jesu ula twiita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ecino ciindi Jesu ula twiita,",
+        "Tuswiililisye majwi akwe,",
+        "Amuboole noonse momukatede,",
+        "Mujane noonse kulyookezya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jelusalema,Jelusalema munzi wa Jesu; mubotu;",
+        "Tulaitwa, tulaitwa tonse webo andime,",
+        "Jesu ula twiita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ncinzi ncoyeeya mumoyo wako?",
+        "Ncinzi ncoyanda ano ansi?",
+        "Kolisalila buumi na lufu,",
+        "Kosala Jesu aku ponye."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jelusalema,Jelusalema munzi wa Jesu; mubotu;",
+        "Tulaitwa, tulaitwa tonse webo andime,",
+        "Jesu ula twiita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kolanga me sunu ndasanduka,",
+        "Ayebo mukwesu sanduka,",
+        "Ayebo mucizyi usanduke;",
+        "Tuka njile mu Jelusalema."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jelusalema,Jelusalema munzi wa Jesu; mubotu;",
+        "Tulaitwa, tulaitwa tonse webo andime,",
+        "Jesu ula twiita."
+      ]
+    }
+  ]
+}

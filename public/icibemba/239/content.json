@@ -1,0 +1,65 @@
+{
+  "index": "239",
+  "number": 239,
+  "title": "Bushe Wanaka?",
+  "title_english": "Art Thou Weary?",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Bushe iwe naunaka, naupelelwa?",
+        "Yesu ati, Isa kuno 'sotushe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Bushe nakwate tilaso 'kuti mwishibe?",
+        "Ee mu mbafu namu mimwe ne nkasa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Bushe afwele citebo pa mutwe wakwe?",
+        "Ee citebo alifwele ca myunga."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Nga nakonka namusanga akampela nshi?",
+        "Amalanda no kucula fikapwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Nga namukonka mupepi cinshi akampela?",
+        "Ubulanda nokucula fikapwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Nga namulomba ukumbula, engankana?",
+        "Tetyakane; mulu, calo tipite."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Kusango kukonka kulya bushe ampale?",
+        "Bakasesema bashila bati Ee."
+      ]
+    }
+  ],
+  "revision": 1
+}

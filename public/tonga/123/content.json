@@ -1,0 +1,60 @@
+{
+  "index": "123",
+  "number": 123,
+  "title": "Izina Lisetekene: Kwiinda",
+  "title_english": "The Holiest Name",
+  "hymnal_references": "CS 217",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Izina libotu koonse, Ndizina lisalala,",
+        "Leza Mwami wakalipa mwana&#213;kwe Uyandika."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndezina libotu lili setekene,",
+        "Taata waka lituma munyika",
+        "Mbabangele baka lileta masiku,",
+        "Izina libotu Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Lileta coolwe mumoyo, Mulomo ulaimba,",
+        "Ulazumina Izina, Koliimba alimwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndezina libotu lili setekene,",
+        "Taata waka lituma munyika",
+        "Mbabangele baka lileta masiku,",
+        "Izina libotu Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Moyo wangu ulayanda kwiimba luyando, lwakwe,",
+        "Akulilemya Izina, Lilaainda onse."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndezina libotu lili setekene,",
+        "Taata waka lituma munyika",
+        "Mbabangele baka lileta masiku,",
+        "Izina libotu Jesu."
+      ]
+    }
+  ]
+}

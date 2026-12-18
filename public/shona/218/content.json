@@ -1,0 +1,48 @@
+{
+  "index": "218",
+  "number": 218,
+  "title": "Nheyo Imwe",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Sangano rinenheyo, Iri Tenzi Jesu",
+        "Rakasikwazve Nemvura neizwi Rake",
+        "Wadzike kudenga woriita mutsvitsa",
+        "Wakaritenga neropa nekurifira"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Daidza ndudzi dzese, Sangano ngerimwe",
+        "Sungo yeruponeso naTenzi umwezve",
+        "Zita rimwe, tendo rimwe, Kubarwa kumwe",
+        "Rine tariro imwe, rine tsitsi dzese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kana richitambudzwa, Vanhu vachishama",
+        "Kana richiparadzwa, Padombo pariri",
+        "Asi vadairi vachema, Kowarini",
+        "Nekukasika kuchema kuchazopera"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mukati mezviyedzo, Mukati mehondo",
+        "Sangano rorindira, Rugare narini",
+        "Rinozokomboorerwa, Nembiri narini",
+        "Sangano rokurira, rowa nezororo"
+      ]
+    }
+  ],
+  "revision": 1
+}

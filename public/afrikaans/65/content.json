@@ -1,0 +1,44 @@
+{
+  "index": "065",
+  "number": 65,
+  "title": "Vir Die Sonskyn En Die Reën",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Vir die sonskyn en die reën,",
+        "vlei en veld en blommeprag,",
+        "vir die liefde wat my seën",
+        "sedert my geboortedag,",
+        "milde gewer, goed en wys,",
+        "sal ek U steeds dank en prys."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Vir my kommerlose jeug,",
+        "ouerliefde, broedermin,",
+        "rein genot en ware vreug,",
+        "vriendekring en huisgesin,",
+        "milde gewer, goed en wys,",
+        "sal ek U steeds dank en prys."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Vir die gawe van U seun,",
+        "vir die hoop op saligheid,",
+        "vir die heil'ge gees en steun,",
+        "vir die kroon na hierdie stryd,",
+        "milde gewer, goed en wys,",
+        "sal ek U steeds dank en prys"
+      ]
+    }
+  ],
+  "revision": 1
+}

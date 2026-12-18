@@ -1,0 +1,69 @@
+{
+  "index": "101",
+  "number": 101,
+  "title": "Yesu Wa Cikuku Alekwta",
+  "title_english": "Jesus Is Calling",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu wa cikuku alekwita, Alekwita, Alekwita,",
+        "Cinshi 'we wingafumino kwali, No kuye ciyeyeye?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ... lekwita, A ... lekwita,",
+        "Wa-cikuku, Wa luse Yesu alekwita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "We wanaka Yesu alekwita, Alekwita iso tushe;",
+        "Isa ne cisendo cobe 'kwali, Ena tet' akutamfye"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ... lekwita, A ... lekwita,",
+        "Wa-cikuku, Wa luse Yesu alekwita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "'Sa kuli Yesu alekulinda, 'Lekulinda, 'lekulinda,",
+        "Leta ububi pa nkasa shakwe, Endesha walacelwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ... lekwita, A ... lekwita,",
+        "Wa-cikuku, Wa luse Yesu alekwita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu 'lepapata Umfwe shiwi, Mumfwe lelo, mumfwe lelo;",
+        "Abasumina pe shina lyakwe, Mwandi bakasekela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ... lekwita, A ... lekwita,",
+        "Wa-cikuku, Wa luse Yesu alekwita."
+      ]
+    }
+  ],
+  "revision": 1
+}

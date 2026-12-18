@@ -1,0 +1,59 @@
+{
+  "index": "233",
+  "number": 233,
+  "title": "Ndiudze Nyayayekare",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Nd’udze nyaya yekare, Yezviro zvekudenga",
+        "Yekupenya kwaJesu, Nerudo rwaJesu",
+        "Taura nyaya zvinyoro, Semwana muduku",
+        "Zvondiri wakane  Ndisisinasimba"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nd’udze nyaya yekare, Nd’udze nyaya yekare",
+        "Nd’udze nyaya yekare, Yerudo rwaJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Nd’udze nyaya yekare,Neinzwi reidi",
+        "Funga ini mutadzi,Akafirwa naye",
+        "Ndiudze nguva dzese Kuti uchizowa munyaradzi",
+        "Panguva yematambudziko"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nd’udze nyaya yekare, Nd’udze nyaya yekare",
+        "Nd’udze nyaya yekare, Yerudo rwaJesu"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Nd’udze nyaya yekare, Une zvaunotya",
+        "Pasi risinambiri, Rinondi konjera (womera)",
+        "Hunde nyika yembiri, Iri kuwonekwa",
+        "Nd’udze nyaya yekare! Jesu ochenura"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nd’udze nyaya yekare, Nd’udze nyaya yekare",
+        "Nd’udze nyaya yekare, Yerudo rwaJesu"
+      ]
+    }
+  ],
+  "revision": 1
+}

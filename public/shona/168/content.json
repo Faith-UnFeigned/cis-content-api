@@ -1,0 +1,48 @@
+{
+  "index": "168",
+  "number": 168,
+  "title": "Tenzi Mufudzi Wangu",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Tenzi mufudzi handishayi ba",
+        "Anonditungamira zvakanaka",
+        "Onditungamira mumvura kwazvo",
+        "Ne mweya wapumhuka owuunza"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kana ndive mumubvuri worufu",
+        "Handityi kuti muchitungamira",
+        "Handizotyi kana bvute rekufa",
+        "Ngekuti imi Tenzi muneni"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Imwi mawarira tafura rangu",
+        "Mazadza ndiro nezvikomborero",
+        "Musoro wangu mauzodza imwi",
+        "Chinyi ndokumbira, munazvo zvese"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kunaka nerudo zvinova neni",
+        "Nawo mazuva eupenyu hwangu",
+        "Ndozogara mumba make Jehova",
+        "Muupenyu hwake husingaperi"
+      ]
+    }
+  ],
+  "revision": 1
+}

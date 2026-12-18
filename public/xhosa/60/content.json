@@ -1,0 +1,48 @@
+{
+  "index": "060",
+  "number": 60,
+  "title": "Mgcobo Wentliziyo Ezinothando",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Yesu mthandi wentliziyo, Wena ungumthombo wobom;",
+        "Kunazo zonke izinto, Siyakukhalela thina."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Yesu, ngenyaniso yaKho, Usindisa thina boni;",
+        "Xa sifuna wena, Nkosi, Usinika ukuphumla."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Yesu, usiSonka sethu, Sinike siphile ngaSo;",
+        "Siyasela emthonjeni Ukuze saneliseke."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Yesu, sazalw’ ezonweni, Sasibanjwe ekufeni;",
+        "Sikholwa ngamandla aKho Ukusisindisa ngawo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Yesu, wena wasifela, Wathatha ubuntu bethu;",
+        "Gxotha kuthi ubumnyama, ’Ze kuhlale ukukhanya."
+      ]
+    }
+  ],
+  "revision": 1
+}

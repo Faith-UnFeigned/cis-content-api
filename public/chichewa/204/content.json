@@ -1,0 +1,114 @@
+{
+  "index": "204",
+  "number": 204,
+  "title": "Bwera Wosocera! Bwera!",
+  "title_english": "Welcome! Welcome! Welcome!",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "M’dziko la alendo, Komwe ukhala,",
+        "Imva kuitana, \"Mwana wanga!’"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Bwera wosocera! Bwerera Kwanu!",
+        "Wasocera Kutali; Bwera kwanu!’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ku dziko la njala, Wokomokawe",
+        "Idza ukondwe, \"Mwana wanga!\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Bwera wosocera! Bwerera Kwanu!",
+        "Wasocera Kutali; Bwera kwanu!’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Siya zanduzo Coka m’matsoka,",
+        "Watopa mumtima, \"Mwana wanga!\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Bwera wosocera! Bwerera Kwanu!",
+        "Wasocera Kutali; Bwera kwanu!’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Komo Ndotseguka! Ndiwe wangabe;",
+        "Ndikuyang’anabe, \"Mwana wanga!\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Bwera wosocera! Bwerera Kwanu!",
+        "Wasocera Kutali; Bwera kwanu!’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Wasocereratu; Subwera kodi?",
+        "Wakhulukidwa, \"Mwana wanga!\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Bwera wosocera! Bwerera Kwanu!",
+        "Wasocera Kutali; Bwera kwanu!’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Gome lilindira, Suiwalika!",
+        "Udzadye upume, \"Mwana wanga!\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Bwera wosocera! Bwerera Kwanu!",
+        "Wasocera Kutali; Bwera kwanu!’"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Wopanda kwanu’we, Wopereweza,",
+        "Ndikukonda iwe, \"Mwana wanga!\""
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "\"Bwera wosocera! Bwerera Kwanu!",
+        "Wasocera Kutali; Bwera kwanu!’"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,68 @@
+{
+  "index": "324",
+  "number": 324,
+  "title": "Jesu Ula Twiita",
+  "title_english": "Jesus Is Calling Us",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Boola boola musankwa (2)",
+        "Jesu ula kwiita sunu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Atweende, atweende munzila toonse;",
+        "Jesu ula twiita sunu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Boola boola mucizyi; (2)",
+        "Jesu ula kwiita sunu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Atweende, atweende munzila toonse;",
+        "Jesu ula twiita sunu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Boola boola muzike; (2)",
+        "Jesu ula kwiita sunu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Atweende, atweende munzila toonse;",
+        "Jesu ula twiita sunu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Boola boola mukwesu; (2)",
+        "Jesu ula kwiita sunu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Atweende, atweende munzila toonse;",
+        "Jesu ula twiita sunu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "index": "110",
+  "number": 110,
+  "title": "Kristo En Jatelowa",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kristo En jatelowa e lwenjewa,",
+        "Ok waluoro dhiyo ka mochikowa;",
+        "Kata ok wang`eyo gi man e nyimwa,",
+        "Wanaluwe yo duto."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wadhiuru Ruoth ochikowa;",
+        "Wadhiuru kedo gi Satan;",
+        "Wadhiuru nyaka piny manyien,",
+        "wanalo chutho kuom kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Mond` wayal injilikuonde duto te;",
+        "Eka wanakethi teko mar Satan;",
+        "Kristo ma jatendwa oseloyo piny,",
+        "wanaluwe yo duto."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wadhiuru Ruoth ochikowa;",
+        "Wadhiuru kedo gi Satan;",
+        "Wadhiuru nyaka piny manyien,",
+        "wanalo chutho kuom kristo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kata lweny otek,",
+        "wang`eyo wanalo;",
+        "eka wanamor kaachiel gi jomaler;",
+        "Ka wariwo duondwa e wer mar locho,",
+        "kwaluwe nyaka giko."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wadhiuru Ruoth ochikowa;",
+        "Wadhiuru kedo gi Satan;",
+        "Wadhiuru nyaka piny manyien,",
+        "wanalo chutho kuom kristo."
+      ]
+    }
+  ],
+  "revision": 2
+}

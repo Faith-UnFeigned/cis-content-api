@@ -1,0 +1,42 @@
+{
+  "index": "085",
+  "number": 85,
+  "title": "Au nom du Christ",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Au nom du Christ et par son Esprit Saint qui nous assiste",
+        "De tous horizons, nous faisons monter au ciel nos plus beaux chants",
+        "Le cœur plein de joie, le cœur plein de foi.",
+        "Jésus, par ta mort, tu nous offres la victoire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nous élèverons nos voix pour crier gloire,",
+        "Gloire à toi Jésus, gloire à ton nom à jamais."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Au jour béni où nous verrons se lever l’aube nouvelle,",
+        "Au temps choisi tu nous vêtiras de ta gloire éternelle,",
+        "Et ce jour viendra, il ne tarde pas.",
+        "Jésus, le monde contemplera ta victoire."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nous élèverons nos voix pour crier gloire,",
+        "Gloire à toi Jésus, gloire à ton nom à jamais."
+      ]
+    }
+  ],
+  "revision": 1
+}

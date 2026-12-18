@@ -1,0 +1,53 @@
+{
+  "index": "127",
+  "number": 127,
+  "title": "Anoda Zwe Ini",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mwari avona kashiri kaputsika pasi;",
+        "Kuti achida kashiri Anodazve ini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anondida, anondida, anondida ini,",
+        "Anoda zviduku zvese, anodazve ini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Anogadzira maruva akanaka kwazvo;",
+        "Kuti anoda maruva anodazve ini."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anondida, anondida, anondida ini,",
+        "Anoda zviduku zvese, anodazve ini."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwari wakasika zvese, shiri ne maruva,",
+        "Haachakanganwi tupwere, Twese anotuda."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Anondida, anondida, anondida ini,",
+        "Anoda zviduku zvese, anodazve ini."
+      ]
+    }
+  ],
+  "revision": 1
+}

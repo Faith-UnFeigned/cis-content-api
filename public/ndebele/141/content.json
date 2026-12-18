@@ -1,0 +1,59 @@
+{
+  "index": "141",
+  "number": 141,
+  "title": "OwAkho Impela",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ngi fisa ukuba ngowAkho, O Msindisi wami;",
+        "Ngi fundise intando yAkho, Ngi size, Nkosi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi ngowAkho Nkosi,",
+        "Ngi ngowAkho impela",
+        "Ngi yafunga Nkosi,",
+        "Ngi ngowAkho impela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Imfuyo yomhlaba i yini, Nkosi nxa u ngekho;",
+        "Ngi yakudela konke mina Ngi zuz’ okwAkho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi ngowAkho Nkosi,",
+        "Ngi ngowAkho impela",
+        "Ngi yafunga Nkosi,",
+        "Ngi ngowAkho impela"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ngi lahla okomhlaba konke Buy’ eduze, Nkosi;",
+        "KuWe nganele ngako konke  Msindisi wami."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ngi ngowAkho Nkosi,",
+        "Ngi ngowAkho impela",
+        "Ngi yafunga Nkosi,",
+        "Ngi ngowAkho impela"
+      ]
+    }
+  ],
+  "revision": 1
+}

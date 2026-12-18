@@ -1,0 +1,35 @@
+{
+  "index": "036",
+  "number": 36,
+  "title": "Lutendo Lwanga",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Ndi sedza kha Iwe, Ngwana ya Khalivari, U mukhethwa,",
+        "’Pfa thabelo yanga, thutha zwivhi zwanga,",
+        "U bva namusi kha ndi vhe Wau"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Kha ndi newe Maanda, na u kondelela, Nga RaMaanda,",
+        "Kha ndi u tende-ha, nga ho fhelelaho,",
+        "Ngauri Iwe wo no di mpfela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Kha vhutungu hothe, ndo no swifhalelwa, U nkokodze,",
+        "Pandelai swiswi, mphulute mitodzi,",
+        "Uri ndi si pambuwe ndilani."
+      ]
+    }
+  ],
+  "revision": 1
+}

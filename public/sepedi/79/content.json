@@ -1,0 +1,66 @@
+{
+  "index": "079",
+  "number": 79,
+  "title": "Pitšo Ya Babuni",
+  "title_english": "Far And Near The Fields",
+  "hymnal_references": "CH 448",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Kgole, kgauswi mašemong",
+        "Go tletše ka puno",
+        "Go phatsima gauta ya yona",
+        "Thabeng ke mabele"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena roma babuni",
+        ", Re ya go rapela",
+        "Ba romele batlo go",
+        "Buna sešo go fete nako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ba romele mo mesong",
+        "Gape le mosegare",
+        "Ge letšatši le dikela",
+        "Batle ba phuthe tšohle"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena roma babuni",
+        ", Re ya go rapela",
+        "Ba romele batlo go",
+        "Buna sešo go fete nako"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Wena o rongwago ke Morena",
+        "O phuthe 'ngata",
+        "Legoding mantšiboa",
+        "O tlo ba le lethabo"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Morena roma babuni",
+        ", Re ya go rapela",
+        "Ba romele batlo go",
+        "Buna sešo go fete nako"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "index": "303",
+  "number": 303,
+  "title": "La Sabatha",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Lasabatha le hlabile;",
+        "Tšatši le le natefang;",
+        "La Morena le le tlileng,",
+        "Le tše di šegofatšang;"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Le re batho, Tlang le role",
+        "Tše boima magetleng",
+        "Tlang le khutše le phumule",
+        "Kudumela mo phatleng",
+        "Amen"
+      ]
+    }
+  ]
+}

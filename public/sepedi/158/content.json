@@ -1,0 +1,66 @@
+{
+  "index": "158",
+  "number": 158,
+  "title": "Akgofa Tšatši La Thabo",
+  "title_english": "Hasten On, Glad Day",
+  "hymnal_references": "CH 589",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Go bunwa ga lefase go kgauswi",
+        "Moren'o bitša ba buni go tla",
+        "Kgole le kgauswi koro 'e budule",
+        "Setše e loketše go ka bolokwa"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akgofa... tšatši",
+        "Tla tšatši, rwala di... ngata",
+        "Akgofa... tšatši",
+        "Tla tšatši, re iše gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Moso wo o sa felego ka 'thabo",
+        "O ntše o atamela ka mengwaga",
+        "Koro e phatlaladitšwe ke sebe",
+        "E phuthwe hlabula sešo le fete"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akgofa... tšatši",
+        "Tla tšatši, rwala di... ngata",
+        "Akgofa... tšatši",
+        "Tla tšatši, re iše gae"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Go botse go šoma go tletše 'rato",
+        "Nokana e gona e tšwa godimo",
+        "Ke lerato leo le re laletšang",
+        "Tshemong boineelo bjo re makatšang"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akgofa... tšatši",
+        "Tla tšatši, rwala di... ngata",
+        "Akgofa... tšatši",
+        "Tla tšatši, re iše gae"
+      ]
+    }
+  ]
+}
