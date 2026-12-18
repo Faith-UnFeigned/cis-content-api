@@ -7,8 +7,6 @@
     "sync:hymns": "node scripts/sync-hymn-content.mjs",
     "validate": "node scripts/validate-content.mjs",
     "dev": "npx wrangler@latest dev",
-    "deploy": "npx wrangler@latest deploy",
-    "docs:build": "node scripts/build-docs.mjs",
-    "docs:serve": "python3 -m http.server 8000 --directory _site"
+    "deploy": "npx wrangler@latest deploy"
   }
 }

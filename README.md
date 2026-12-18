@@ -50,15 +50,17 @@ Catalog indexes are published as `/shona/index.json`, `/english/index.json`, and
 
 ## Documentation site
 
-The developer documentation lives in `docs/` and is built with Node.js without additional dependencies. To preview it locally:
+The developer documentation uses Material for MkDocs. Edit Markdown in `docs/` and navigation in `mkdocs.yml`.
 
 ```sh
-npm run docs:build
-npm run docs:serve
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-docs.txt
+mkdocs serve
 ```
 
-Open `http://localhost:8000`. The generated `_site/` directory is ignored by Git. Edit the pages in `docs/pages/` and navigation in `docs/navigation.json`.
+Open the local URL printed by MkDocs. Run `mkdocs build --strict` to validate the generated `site/` directory.
 
-To publish, select **Settings → Pages → Build and deployment → GitHub Actions**. The `Publish documentation` workflow builds and deploys the site when documentation changes reach `main`.
+To publish, select **Settings → Pages → Build and deployment → GitHub Actions**. The **Publish documentation** workflow deploys changes to `main`.
 
-The current API URLs are unversioned, for example `/english/244/content.json`. The package version is not a URL version. See the documentation's Versioning page for the proposed approach to future breaking changes.
+The current API URLs are unversioned. See the Versioning page for the proposed approach to future breaking changes.
