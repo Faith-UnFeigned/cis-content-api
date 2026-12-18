@@ -1,0 +1,11 @@
+{
+  "name": "cis-content-api",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static JSON content API for Christ In Song",
+  "scripts": {
+    "validate": "node scripts/validate-content.mjs",
+    "dev": "npx wrangler@latest dev",
+    "deploy": "npx wrangler@latest deploy"
+  }
+}

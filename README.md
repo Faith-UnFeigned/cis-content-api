@@ -1,0 +1,42 @@
+# Christ In Song Content API
+
+A static JSON API for hymn content. JSON files in `public/` map directly to public URLs and are served by Cloudflare Workers Static Assets. There is no database or always-running application server.
+
+## Example endpoint
+
+`GET /shona/108/videos.json`
+
+The file is `public/shona/108/videos.json`. After deployment, the full URL is `https://<your-content-host>/shona/108/videos.json`.
+
+## Content format
+
+Video lists are JSON arrays. Each video has a `youtubeId` and canonical `url`; an optional `title` can be added when known. YouTube tracking query parameters are omitted.
+
+```json
+[
+  {
+    "youtubeId": "eE9ejrgniGM",
+    "url": "https://youtu.be/eE9ejrgniGM"
+  }
+]
+```
+
+## Local workflow
+
+- `npm run validate` checks all JSON content before publishing.
+- `npm run dev` starts a local Wrangler development server.
+- `npm run deploy` deploys the static assets to Cloudflare.
+
+The `wrangler.jsonc` file points directly at `public/`; Cloudflare serves matching files as static assets and does not invoke Worker code for them.
+
+## Automated deployment
+
+The GitHub Actions workflow validates every pull request and push. On pushes to `main`, it also deploys with Wrangler. Configure repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Use a Cloudflare API token scoped to this account with permission to edit Workers. Never commit the token.
+
+## Custom hostname
+
+After the first deployment, attach a custom domain such as `content.christinsong.app` to the Worker in the Cloudflare dashboard. The domain must use Cloudflare DNS. The deployed `workers.dev` address can be used before then.
+
+## Adding content
+
+Add a JSON file under `public/<language>/<hymn-number>/<resource>.json`, then run `npm run validate`. Commit and push the change to deploy it. App clients keep using the same URL and receive the updated content without an app release.
