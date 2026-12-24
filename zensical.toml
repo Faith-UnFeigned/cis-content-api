@@ -9,7 +9,7 @@ copyright = '© 2026 Faith Unfeigned · <a href="https://www.christinsong.app">C
 nav = [
   { "Start here" = [{ "Overview" = "index.md" }, { "Quickstart" = "quickstart.md" }] },
   { "API reference" = [{ "Endpoints" = "endpoints.md" }, { "JSON formats" = "formats.md" }, { "Catalogs" = "catalogs.md" }] },
-  { "Operations" = [{ "Content sync" = "sync.md" }, { "Deployment" = "deployment.md" }, { "Versioning" = "versioning.md" }] },
+  { "Operations" = [{ "Content sync" = "sync.md" }, { "Submit a hymn video" = "add-video.md" }, { "Deployment" = "deployment.md" }, { "Versioning" = "versioning.md" }] },
   { "Project" = [{ "License" = "license.md" }] },
 ]
 

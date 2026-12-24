@@ -1,0 +1,69 @@
+name: Add hymn video
+
+on:
+  workflow_dispatch:
+    inputs:
+      catalog:
+        description: Catalog key (for example, english or shona)
+        required: true
+        type: string
+      hymn_number:
+        description: Hymn number
+        required: true
+        type: string
+      youtube_url:
+        description: YouTube watch or youtu.be link
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  add-video:
+    name: Validate and submit hymn video
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate submission and update video file
+        id: video
+        env:
+          VIDEO_CATALOG: ${{ inputs.catalog }}
+          HYMN_NUMBER: ${{ inputs.hymn_number }}
+          YOUTUBE_URL: ${{ inputs.youtube_url }}
+        run: node scripts/add-hymn-video.mjs
+
+      - name: Validate repository content
+        run: npm run validate && npm test
+
+      - name: Create draft pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CATALOG: ${{ steps.video.outputs.catalog }}
+          HYMN_NUMBER: ${{ steps.video.outputs.number }}
+          YOUTUBE_ID: ${{ steps.video.outputs.youtube_id }}
+          SUBMITTED_URL: ${{ steps.video.outputs.submitted_url }}
+        run: |
+          branch="automation/add-video-${CATALOG}-${HYMN_NUMBER}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git switch --create "$branch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "public/${CATALOG}/${HYMN_NUMBER}/videos.json"
+          git commit -m "Add ${CATALOG} hymn ${HYMN_NUMBER} video"
+          git push --set-upstream origin "$branch"
+          body=$(printf '## Video submission\n\n- Catalog: `%s`\n- Hymn: %s\n- Submitted link: `%s`\n- Canonical URL: https://youtu.be/%s\n\nThis draft PR was created by the **Add hymn video** workflow.\n' \
+            "$CATALOG" "$HYMN_NUMBER" "$SUBMITTED_URL" "$YOUTUBE_ID")
+          gh pr create \
+            --draft \
+            --base main \
+            --head "$branch" \
+            --title "Add video for ${CATALOG} hymn ${HYMN_NUMBER}" \
+            --body "$body"
