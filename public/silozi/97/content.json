@@ -1,48 +1,48 @@
 {
   "index": "097",
   "number": 97,
-  "title": "Ki Libizo Kwa Munati",
+  "title": "Lu Utwile Makande",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "'Bizo la Jesu munati ha liwela zebe,",
-        "Maswabi a felisiwa, sabo i ba siyo."
+        "Lu utwile makande, Jesu wa pulusa;",
+        "A mu hasanye tabo, Jesu wa pulusa;",
+        "Isa taba mwa naha, pahama fa lilundu,",
+        "Ki taelo ya Jesu, Jesu wa pulusa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Li lukisa moya hande, sifuba sa konda;",
-        "Ki manna ku ya lapile, ni ku ya katezi."
+        "I kukise fa mezi, Jesu wa pulusa;",
+        "Zibisa ba bakopo, Jesu wa pulusa;",
+        "Lioli, mu opele, ku alabe liwate,",
+        "Lifasi li wabele, Jesu wa pulusa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "'Bizo licwe fo ni yaha, tebe ye ni pata;",
-        "Pulukelo ki ye tezi lika za sishemo."
+        "A mu bine ni mwa ndwa, Jesu wa pulusa;",
+        "Ka lifu ni bupilo, Jesu wa pulusa;",
+        "Mu bine mwa maswabi, pilu i bata kozo,",
+        "Mu bine fa libita, Jesu wa pulusa."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Jesu Mulisana wa ka, ni Muprista wa ka;",
-        "Mulen'a ka, Nzila ya ka, U ni amuhele."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Pilu ya ka ya fokola, ngana se i li po!",
-        "Ha ni ku talima cwalo, nit a ku lolisa."
+        "Mu huwe ni mwa moya, Jesu wa pulusa;",
+        "Macaba a wabelwe, Jesu wa pulusa;",
+        "Malundu ni mahaha, huweleza puluso,",
+        "ki pina yak u koma, Jesu wa pulusa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,40 +1,48 @@
 {
   "index": "218",
   "number": 218,
-  "title": "Mulimu Wa Betele",
+  "title": "Mutomo Wa Keleke",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulimu wa Betele, U fepa batu ba Hao;",
-        "Ya etelezi bo Ndat'a luna mwa lieto le."
+        "Mutomo wa keleke ki Jesu Mulena,",
+        "Mi ki pupo ye nca ka mali ni ka linzwi,",
+        "A to i bata kuli ibe munyaliwa,",
+        "U i lekile ka mali, A to i shwela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu fitisa li tapelo fa pil'a lubona,",
-        "Mulimu wa masika kaufela U lu tuse."
+        "Ba ba ketilwe fa fasi ki ba li ban'wi,",
+        "Mulena a li bu n'wi, tumelo ni sepo,",
+        "I lumba Jesu, i ca sico si li si n'wi,",
+        "I matela sepo i li n'wi ni sishemo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U luetelele mwa butata bwa bupilo,",
-        "Lu fe buhobe ka zazi ni za ku apala."
+        "Batu ni ha ba i soma manyando a yona,",
+        "Ni ha lila li ka tuba licwe la yona,",
+        "Basepehi ka tumelo ba li, 'ki li li?'",
+        "Busihu bwa matomola bu se bu ta sa."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Lu kwa hele mafufa mane lu fite kwa hae,",
-        "Lu fumane kozo kwa munzi wa Ndat'a luna."
+        "Ku sebeza, maswenyeho ni lindwa za ten',",
+        "Mi i litezi kozo ya ku ya ku ile,",
+        "Ku fitela i boniswa pono ya kanya,",
+        "Mi ka tulo keleke i ta ba mwa kozo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

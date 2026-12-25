@@ -1,65 +1,62 @@
 {
   "index": "108",
   "number": 108,
-  "title": "Ku Bata Ba Ba Latehile",
+  "title": "Pizo Ya Lilato",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "A mu bate ba ba latehile,",
-        "Mu ba kutise fa malundu",
-        "'Mu te kun a' U bulela cwalo,",
-        "Manzwi a Mulena Kacenu."
+        "Mulisi  ya lilato, Wa ku biza cwale,",
+        "U tahe mwa sakana, ku na ni pumulo,",
+        "U te ka maata a sinna, Ta, u li yo munca,",
+        "Kena sakana ya kozo, kena nzila ya niti."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mu zamaye (mu ye) ni fa malundu,",
-        "A mu (ku) tise ba ba latehile;",
-        "Mwa mutapi wa (Jesu) mupulusi,",
-        "Jesu Ngunyana ye ne tabilwe."
+        "Lilato, ka bunolo, Wa biza,",
+        "'wena mulatehi, taha ku na'",
+        "Ki ona mwa yemi ka lilato, Jesu mulisi wa ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "A mu zume ba ba latehile,",
-        "A mu ba supeze ku Jesu;",
-        "Mu ba bonise nzila ya niti,",
-        "Ye tab a isa kwa bupilo."
+        "Mulisi ya lilato, u ku shwezi wena;",
+        "U biza ka bunolo, mulatehi ta' kun a,",
+        "Akufa kozi i teni, ku biza mulisi,",
+        "Kena sakana ya kozo, mwa pumulo sakata."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mu zamaye (mu ye) ni fa malundu,",
-        "A mu (ku) tise ba ba latehile;",
-        "Mwa mutapi wa (Jesu) mupulusi,",
-        "Jesu Ngunyana ye ne tabilwe."
+        "Lilato, ka bunolo, Wa biza,",
+        "'wena mulatehi, taha ku na'",
+        "Ki ona mwa yemi ka lilato, Jesu mulisi wa ka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Na zamaya ni bizwa ki Jesu,",
-        "Ni mu latelele kamita,",
-        "Ni tuse ba ba shwa, ba ba wile,",
-        "Mi ni ba supeze ku Jesu."
+        "Tiyeho ki timelo, lila ki ze n'ata,",
+        "Libata ba latehi, kuli ba timezwe.",
+        "Mulisi ya lilato Wa kubiza cwale,",
+        "Mwa sakana ya puluko, mwa pumulo sakata."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mu zamaye (mu ye) ni fa malundu,",
-        "A mu (ku) tise ba ba latehile;",
-        "Mwa mutapi wa (Jesu) mupulusi,",
-        "Jesu Ngunyana ye ne tabilwe."
+        "Lilato, ka bunolo, Wa biza,",
+        "'wena mulatehi, taha ku na'",
+        "Ki ona mwa yemi ka lilato, Jesu mulisi wa ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

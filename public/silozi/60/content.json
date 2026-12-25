@@ -1,38 +1,40 @@
 {
   "index": "060",
   "number": 60,
-  "title": "Jesu Ha Biza",
+  "title": "Jesu Wena Tabo Ya Lipilu Ze Lata",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu h'a biza, u te, muezalibi!",
-        "Ha lu ku lapelela, u te , wena!",
-        "Ki nako ye nde, u te, muezalibi!",
-        "Ki nako u mu zibe, muezalibi!"
+        "Jesu U tabo ya batu, U siliba sa bupilo;",
+        "Ku zwa kwa tabo ya -fasi, lu kuta hape ku Wena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Na u lwezi hahulu, ta sisinyi!",
-        "Jesu u ta ku tusa, ta sisinyi!",
-        "Jesu h'a pumi, wena, ta sisinyi!",
-        "U ta ku liulula,ta sisinyi!"
+        "Niti ya Hao ki ye tiile, U pulusa ba ba biza;",
+        "U tusa ba ba bata, Bona ba ba ku fumana."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Teeleza, wa ku tokwa, ta sisinyi!",
-        "Ta, u fiwe mbuyoti, ta sisinyi!",
-        "Jesu h'a biza, wena, ta sisinyi!",
-        "H'a lu ku lapelela, ta sisinyi!"
+        "U buhobe bo bu pila, bo lubata kuli lu ce;",
+        "Wena siliba sa niti, lu ku new mi lu ku kolwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lu ku tokwa mwa lipilu, kai ni kai ko lu ya;",
+        "Lwa taba ku lu menyeza, Wena, ha lu ku tiisa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

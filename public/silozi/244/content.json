@@ -1,48 +1,64 @@
 {
   "index": "244",
   "number": 244,
-  "title": "Mwa Pilu Ya Jesu",
+  "title": "Ta Ku Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mwa pilu ya Jesu kuna ni 'lato,",
-        "Le li nde la niti, le li tungile,",
-        "U nosi cwani he, nga mulikani,",
-        "Ha pilu ya Jesu i na ni tuso."
+        "Ta ku Jesu, Ta ku Jesu, Ta ku Jesu cwale,",
+        "Cwale ta ku Jesu, Ta ku Jesu cwale."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Muhupulo wa Hae wa ku nahana,",
-        "Ha ku futumala sina litabula,",
-        "U sabelan' he ka mihupulo?",
-        "Muhupulo wa Hae wa babalela."
+        "Wa pulusa, Wa pulusa, Wa pulusa cwale,",
+        "Cwale Wa pulusa, Ta ku Jesu cwale."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Musebezi uten' wa ku tomezi,",
-        "O no ka sebezwa ni ki mang'eloi,",
-        "U yemezi n'i fo u sa sebezi?",
-        "Bo simu ya Jesu itokwa wena."
+        "U ka eza, U ka eza, U ka eza cwale,",
+        "Cwale U ka eza, Ta ku Jesu cwale."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mwa munzi wa Jesu u ta fiwa ndu,",
-        "Wa kanya, wa kanya, ku na ni kozo,",
-        "Kin'i ha u yambaela u tepelezi,",
-        "Haili mo ku Jesu u ta fiwa ndu?"
+        "Biza Jesu, Biza Jesu, Biza Jesu cwale,",
+        "Cwale Biza Jesu, Ta ku Yena cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "U litezi, U litezi, U litezi cwale,",
+        "Cwale U litezi, Ta ku Yena cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "U mu sepe, U mu sepe, U mu sepe cwale,",
+        "Cwale U mu sepe, Ta ku Yena cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Wa fuyola, Wa fuyola, Wa fuyola cwale,",
+        "Cwale Wa fuyola, Ta ku Yena cwale."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

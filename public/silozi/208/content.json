@@ -1,68 +1,80 @@
 {
   "index": "208",
   "number": 208,
-  "title": "Mulena Ni Ku Nyolezwi",
+  "title": "Kuzen",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena ni ku nyolezwi, ni ku tokwa ha kakan',",
-        "U ni swale kwa lizoho, ni ku ni matafaza."
+        "Kuzen', kuzen', lu utwen' taba,",
+        "Kuzen', teelezen' mamela linzwi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Linako kaufela, Mulena ni ku tokwa cwan',",
-        "Linako kaufela, Mupulusi ni swale."
+        "Mu zamaye hande, Mulena uteni,",
+        "Mu zamaye hande, u li, mutahe,",
+        "Tenor & Bass",
+        "Mu zamaye hande-nde, Mulena uteni,",
+        "Mu zamaye hand nde, u li, mu tahen'."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni apese ka bunolo, kubo ya ka i maswe;",
-        "Ni bonise bubi bwa ka, na lapela ni tuse."
+        "Kuzen', kuzen', n'ola za musa,",
+        "Katala ka ka talusa sishemo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Linako kaufela, Mulena ni ku tokwa cwan',",
-        "Linako kaufela, Mupulusi ni swale."
+        "Mu zamaye hande, Mulena uteni,",
+        "Mu zamaye hande, u li, mutahe,",
+        "Tenor & Bass",
+        "Mu zamaye hande-nde, Mulena uteni,",
+        "Mu zamaye hand nde, u li, mu tahen'."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni etelele ni pile, ha ni isepa na shwa;",
-        "Zamaya ni na, ni pile, Wena bupilo bwaka."
+        "Kuzen', kuzen', a lu lapele,",
+        "Kuzen', kuzen', ka nako ye."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Linako kaufela, Mulena ni ku tokwa cwan',",
-        "Linako kaufela, Mupulusi ni swale."
+        "Mu zamaye hande, Mulena uteni,",
+        "Mu zamaye hande, u li, mutahe,",
+        "Tenor & Bass",
+        "Mu zamaye hande-nde, Mulena uteni,",
+        "Mu zamaye hand nde, u li, mu tahen'."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ni ha ni telwa ki sika, liseho ni maswabi;",
-        "Moya wa ka u ku Wena, U tusa moyo wa ka."
+        "Kuzen', kuzen', ku kenile fa,",
+        "Kuzen', kuzen', lu mu litele."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Linako kaufela, Mulena ni ku tokwa cwan',",
-        "Linako kaufela, Mupulusi ni swale."
+        "Mu zamaye hande, Mulena uteni,",
+        "Mu zamaye hande, u li, mutahe,",
+        "Tenor & Bass",
+        "Mu zamaye hande-nde, Mulena uteni,",
+        "Mu zamaye hand nde, u li, mu tahen'."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

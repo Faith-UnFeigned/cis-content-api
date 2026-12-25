@@ -1,68 +1,48 @@
 {
   "index": "276",
   "number": 276,
-  "title": "Ni Bulukezwi Jesu",
+  "title": "U Til'o Ni Bata",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "'Ni bulukezwi Jesu', ka maata a Ndate;",
-        "Ni tuswe mwa lifasi, ha ni li ku Jesu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni bulukezwi Jesu, ku mu latelela,",
-        "Na ni mbango feela ki peto, Wena u likani."
+        "Jesu A ta mwa Betelehema, mi a to pepelwa mwa sicelo,",
+        "Ne li makazo, ku lumbwe Yena, U til'o ni bata,",
+        "A ni bata, bata, A ni bata, bata ( A ni bata),",
+        "Ne li makazo, ku lumbwe Yena, U til'o ni bata."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "'Ni bulukezwi Jesu', n'eze tato ya Hae;",
-        "Ni tabele Mulena, ni Mu sebeleze."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni bulukezwi Jesu, ku mu latelela,",
-        "Na ni mbango feela ki peto, Wena u likani."
+        "Jesu Mulen'a ka fa kalvary, u ni lifezi mulatu wa ka,",
+        "Ki makazo ku tahile cwan' kuli ani shwele?",
+        "A ni shwele, shwele, A ni shwele, shwele, (A ni shwele),",
+        "Ki makazo ku tahile cwan' kuli ani shwele?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "'Ni bulukezwi Jesu', ni siye za 'fasi;",
-        "Ku I shuwa mwa moya, ka pilu i lin'wi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni bulukezwi Jesu, ku mu latelela,",
-        "Na ni mbango feela ki peto, Wena u likani."
+        "Jesu Mupulusi wa kwa kale, ni sa li kwa hule ni mulaka;",
+        "A kupa moya waka ka musa, mi A to ni biza,",
+        "A ni biza, biza, A ni biza, biza, (A ni biza)",
+        "A kupa moya waka ka musa, mi A to ni biza."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "'Ni bulukezwi Jesu', ni be wa Hae kamita;",
-        "I be ku yak u ile, ni be wa Hae feela."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni bulukezwi Jesu, ku mu latelela,",
-        "Na ni mbango feela ki peto, Wena u likani."
+        "Mupulusi U ta zwa halimu, ka sepiso ya Hae ye munati,",
+        "Ni ta mu bona ha ta ka malu, ili ku to ni nga.",
+        "Ku to ni nga,ni nga, ku to ni nga, ni nga (ku to ni nga)",
+        "Ni ta mu bona ha ta ka malu, ili ku to ni nga."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

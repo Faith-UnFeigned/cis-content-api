@@ -1,48 +1,38 @@
 {
   "index": "172",
   "number": 172,
-  "title": "Lu Utwile Makande",
+  "title": "I Ta Ba Lili",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lu utwile makande, Jesu wa pulusa;",
-        "A mu hasanye tabo, Jesu wa pulusa;",
-        "Isa taba mwa naha, pahama fa lilundu,",
-        "Ki taelo ya Jesu, Jesu wa pulusa."
+        "I ta ba lili Jesu fo u ka tahela?",
+        "Lu katezi lipilu ka tiyeho ya Hao;",
+        "I ta ba lili nako, ye lateha hahulu?",
+        "Zazi li ta benya lili kwa batu ba Hao?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "I kukise fa mezi, Jesu wa pulusa;",
-        "Zibisa ba bakopo, Jesu wa pulusa;",
-        "Lioli, mu opele, ku alabe liwate,",
-        "Lifasi li wabele, Jesu wa pulusa."
+        "Ki nako ye kuma kai ye lu ta ina mo?",
+        "Ha u liyeha ku ta batu ba nyefula,",
+        "Lu bona ba tanga ba Hao ba wela mwa sibi,",
+        "Ba sikai ku luna ba itukisize."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "A mu bine ni mwa ndwa, Jesu wa pulusa;",
-        "Ka lifu ni bupilo, Jesu wa pulusa;",
-        "Mu bine mwa maswabi, pilu i bata kozo,",
-        "Mu bine fa libita, Jesu wa pulusa."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Mu huwe ni mwa moya, Jesu wa pulusa;",
-        "Macaba a wabelwe, Jesu wa pulusa;",
-        "Malundu ni mahaha, huweleza puluso,",
-        "ki pina yak u koma, Jesu wa pulusa."
+        "U zuse batu ba Hao, U lumele pizo.",
+        "Basepehi ba ta li, 'Jesu U kaufi',",
+        "Lu tukise maboni , lu itame makanda;",
+        "Bote ba itukise, ku bona Mulena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

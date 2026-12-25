@@ -1,44 +1,68 @@
 {
   "index": "211",
   "number": 211,
-  "title": "Mulena U Ta Lifasi",
+  "title": "Ku Ta Ba Matohonolo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena u ta lifasi, mu mu amuhele!",
-        "Mu mu lukiseze pilu, halimu li lumbe,",
-        "Halimu li lumbe , ni lifasi li lumbeke."
+        "Ku ta ba matohonolo, ye ki yona sepiso;",
+        "Ku ta taha ni muhau, o zwa ku Mupulusi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matohonolo, lu tokwa limbuyoti,",
+        "Malotoli a lu nela, lu kupa pula luli."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulena U to lu busa, batu ba opele,",
-        "Masimu, mezi ni macwe li bulela tumbo,",
-        "Li bulela tumbo, li tumisa milumbeko."
+        "Ku ta ba matohonolo, ku lu ncafaza hape;",
+        "Fa malundu ni mabala, pula ise i nela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matohonolo, lu tokwa limbuyoti,",
+        "Malotoli a lu nela, lu kupa pula luli."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Sibi, maswabi, za fela, seto ito fela,",
-        "U to fana li mbuyoti, sikuto si fele,",
-        "Sikuto si fele, sikuto si felelele."
+        "Ku ta ba matohonolo, a ku lume, Jesu;",
+        "A k'u lu fe katuluho, kuteka linzwi la Hao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matohonolo, lu tokwa limbuyoti,",
+        "Malotoli a lu nela, lu kupa pula luli."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "U tuha busa 'fasi, batu bat a paka,",
-        "Ku zibwe lilato la Hae, ni ku luka kwa Hae,",
-        "Ku zibwe lilato la Hae, lilato le li makaza."
+        "Ku ta ba matohonolo, kabe a ta kacenu;",
+        "Lu inyaza ku Mulimu, lu lapele ku Jesu!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Matohonolo, lu tokwa limbuyoti,",
+        "Malotoli a lu nela, lu kupa pula luli."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,68 +1,53 @@
 {
   "index": "083",
   "number": 83,
-  "title": "Jesu Wa Ni Lata",
+  "title": "A Ku Lumbiwe Libizo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Wa ni lata, na ziba, ku bulela Bibele;",
-        "Banana ki ba Jesu, ba fokola, yena nyaa."
+        "Kabe ni kona ku bina, A ku lumbiwe libizo!",
+        "Ni bulena bwa Mulimu, A ku lumbiwe libizo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ee, Wa ni lata, Ee, Wa ni lata;",
-        "Ee, Wa ni lata, Ku bulela Linzwi."
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo!",
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Wa ni lata, Na shwile, ku kwalula munyako;",
-        "U ta tapisa libi, Kuli ni te ni kene."
+        "Jesu U leleka sabo, A ku lumbiwe libizo!",
+        "Pina ku mueza libi, A ku lumbiwe libizo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ee, Wa ni lata, Ee, Wa ni lata;",
-        "Ee, Wa ni lata, Ku bulela Linzwi."
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo!",
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Wa ni lata hahulu, Ha ni li mwa maswabi;",
-        "H'a inzi fa lubona, Jesu Wa ni talima."
+        "Jesu U felisa sibi, A ku lumbiwe libizo!",
+        "Mali a Hae a tapisa, A ku lumbiwe libizo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ee, Wa ni lata, Ee, Wa ni lata;",
-        "Ee, Wa ni lata, Ku bulela Linzwi."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Wa ni lata, U ina fa kaufi-kaufi ni na;",
-        "Haiba ni mu lata, Ni ta ya kwa halimu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ee, Wa ni lata, Ee, Wa ni lata;",
-        "Ee, Wa ni lata, Ku bulela Linzwi."
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo!",
+        "A ku lumbiwe, A ku lumbiwe, A ku lumbiwe libizo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

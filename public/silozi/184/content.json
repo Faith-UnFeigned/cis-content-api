@@ -1,53 +1,44 @@
 {
   "index": "184",
   "number": 184,
-  "title": "Moya Wa Ka U Bubeka Lilato La Lihalimu",
+  "title": "Mulena U Ta Lifasi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Moya wa ka u bubeka lilato la lihalimu;",
-        "Ki mani ya ka tumisa lona lilato le la Jesu?"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lilato le li makaza, lilato le la Jesu.",
-        "Lilato le li makaza, lilato le la Jesu."
+        "Mulena u ta lifasi, mu mu amuhele!",
+        "Mu mu lukiseze pilu, halimu li lumbe,",
+        "Halimu li lumbe , ni lifasi li lumbeke."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Li na ni kozo busihu, li kanya ni mwa lififi,",
-        "Ki mulyani o folisa, lona lilato le la Jesu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lilato le li makaza, lilato le la Jesu.",
-        "Lilato le li makaza, lilato le la Jesu."
+        "Mulena U to lu busa, batu ba opele,",
+        "Masimu, mezi ni macwe li bulela tumbo,",
+        "Li bulela tumbo, li tumisa milumbeko."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Sepo ya swalelo ku 'na mwa bupilo ni mwa lifu;",
-        "Tuso kun a haiba ni wa, haisi lilato le la Jesu."
+        "Sibi, maswabi, za fela, seto ito fela,",
+        "U to fana li mbuyoti, sikuto si fele,",
+        "Sikuto si fele, sikuto si felelele."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Lilato le li makaza, lilato le la Jesu.",
-        "Lilato le li makaza, lilato le la Jesu."
+        "U tuha busa 'fasi, batu bat a paka,",
+        "Ku zibwe lilato la Hae, ni ku luka kwa Hae,",
+        "Ku zibwe lilato la Hae, lilato le li makaza."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

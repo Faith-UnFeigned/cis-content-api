@@ -1,56 +1,32 @@
 {
   "index": "096",
   "number": 96,
-  "title": "Ki Kuli Ni Lisole",
+  "title": "Ehe, Ehe, Lizazi La Pumulo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kikuli ni lisole nji? Ni wa Ngunyana nji?",
-        "Ni ka saba musebezi, nji ku mu swabela?"
+        "Ehe, ehe Sabata, Ye filwe mwa lifasi;",
+        "Taha mwa ngana ya ka, liseli la 'lihalimu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni ka to ngelwa halimu, ni sika sebeza?",
-        "Bo ba ba n'wi ba lwanile kubata mupuzo?"
+        "Lizazi la pumulo, a ku fite ka bunde;",
+        "U mulyani wa luna, mane ha lu kotoka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ki kuli ha nina lila? Ni ta li hanisa,",
-        "Lifasi ki mulikani, ku ni isa kwa Hae?"
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ni lwane kuli nib use, Mulena ni tiise,",
-        "Ni sebeze mwa butata, linzwi li ni tiise."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Ba ba kenile mwa ndwa ye, ba ta koma luli,",
-        "Ba bona ku fela kwa ndwa, ka meto a sepo."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 6,
-      "lines": [
-        "Zazi ha se li fitile, limpi ha li benya,",
-        "Ku apezwi za ku koma, kanya i be ya Hao."
+        "Lizazi le li tuna, lizazi la tapelo;",
+        "Le li fa mutu ngana, ha ki matohonolo!"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

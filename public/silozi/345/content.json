@@ -1,35 +1,48 @@
 {
   "index": "345",
   "number": 345,
-  "title": "Tumelo Ya Ka I Talimezi Ku Wena",
+  "title": "Jesu Muhupulo Wa Hao",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku Jesu na sepa, wena ya ni shwezi, mupulusi!",
-        "Utwa na lapela, zwisa sibi sa ka,",
-        "Ka zazi ni zazi, ni be wa hao."
+        "Jesu muhupulo wa Hao u ni taze pilu,",
+        "Ku ku bona ki ko kunde, ha ni to pumula."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "A ku ni fe musa, maata ni bupilo, u ni zuse;",
-        "Jesu ya ni shwezi, ni be ni lilato,",
-        "Le li sa fetuhi le li cisa."
+        "Ha ku na pina mwa pilu kapa munahano,",
+        "O munde ku fita Jesu, Mulena wa batu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha ni ziyeleha, mwa hal'a maswabi, u be ndambo;",
-        "U li bunsu bu se, u takule mioko,",
-        "Ni sike na keluha ku wena."
+        "Sepo ya ba ba imezwi tabo ya ba lili,",
+        "U ya musa ku ba ba wa, bunde ku ya bata."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Cwale ba ba fumana bo? Ha! A ku bulelwi,",
+        "Za lilato le la Jesu, ku ziba balatwa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Jesu U tabo ya luna, mupuzo wa luna,",
+        "Ku kanya ku be ku Wena, ni ku ya ku ile."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,40 +1,38 @@
 {
   "index": "205",
   "number": 205,
-  "title": "Mulena Lu Kopani",
+  "title": "Jesu Ha Biza",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu lu kopani ten' mwa ndu ya Hao,",
-        "Ta ha ni wena ha lu kena, lu be pil'a Hao."
+        "Jesu h'a biza, u te, muezalibi!",
+        "Ha lu ku lapelela, u te , wena!",
+        "Ki nako ye nde, u te, muezalibi!",
+        "Ki nako u mu zibe, muezalibi!"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lipilu za luna li nyolezwi Wena,",
-        "Ni ona moya wa luna, U nyolezwi Wena."
+        "Na u lwezi hahulu, ta sisinyi!",
+        "Jesu u ta ku tusa, ta sisinyi!",
+        "Jesu h'a pumi, wena, ta sisinyi!",
+        "U ta ku liulula,ta sisinyi!"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Pizo' hao Ndate, lu i utwe cwale,",
-        "Ha ku kutazwa linzwi, lu ku utwe Jesu."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "U si lu libali, luna batu ba Hao,",
-        "Muta lu shwa, lu kutela mwa liluli la Hao."
+        "Teeleza, wa ku tokwa, ta sisinyi!",
+        "Ta, u fiwe mbuyoti, ta sisinyi!",
+        "Jesu h'a biza, wena, ta sisinyi!",
+        "H'a lu ku lapelela, ta sisinyi!"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

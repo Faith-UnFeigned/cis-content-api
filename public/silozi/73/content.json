@@ -1,53 +1,98 @@
 {
   "index": "073",
   "number": 73,
-  "title": "Jesu Ni Ta Ku Latelela",
+  "title": "Lu Bizelizwe Kwa Mukiti",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu na latelela, na utwa U ni biza,",
-        "Ka lilato na taha, u ni ise kwa hae."
+        "Lu bizelizwe kwa mukiti, lu kubukanyizwe hamoho;",
+        "Ku tab a cwan'i ku 'na ni wena, Jesu Ha kena?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni latelele, Ni latelele,",
-        "Ni latelele, ko ta ni isa ten'."
+        "Ha mulena a kena, Jesu h'a kena,",
+        "Ku tab a cwani ku luna, Jesu h'a kena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Meto ha zwa mwa nzila, mautu ha fapuha,",
-        "Ni ha ni ka fokola, Wena U maat'a ka."
+        "Una ni mishukwe fa toho, u kabile, ya na lushwezi,",
+        "I ba pono ye nde ku luna, Jesu h'a kena."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni latelele, Ni latelele,",
-        "Ni latelele, ko ta ni isa ten'."
+        "Ha mulena a kena, Jesu h'a kena,",
+        "Ku tab a cwani ku luna, Jesu h'a kena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni ha ni ka ba mwelwa, libi li li mwa nzila,",
-        "Ni ta ba ni sibiti, ha ni latelela."
+        "Ka ku benya inge lumonyi, lika za kale ze patilwe;",
+        "Li ta bonahala kwa batu, Jesu h'a kena."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni latelele, Ni latelele,",
-        "Ni latelele, ko ta ni isa ten'."
+        "Ha mulena a kena, Jesu h'a kena,",
+        "Ku tab a cwani ku luna, Jesu h'a kena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U taba talima ka tabo, ba liapalo za mukiti.",
+        "I ta ba bunde ha lu koma, Jesu h'a kena"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha mulena a kena, Jesu h'a kena,",
+        "Ku tab a cwani ku luna, Jesu h'a kena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mawe, kauhano ye maswe, ba ba pumilwe ba ta lila;",
+        "I ta ba nako ye sabisa, Jesu h'a kena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha mulena a kena, Jesu h'a kena,",
+        "Ku tab a cwani ku luna, Jesu h'a kena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Mulena, lu fe tohonolo, ku li ka bun'wi lu litele,",
+        "Lu te lu sike lwa mu saba, Jesu h'a kena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ha mulena a kena, Jesu h'a kena,",
+        "Ku tab a cwani ku luna, Jesu h'a kena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

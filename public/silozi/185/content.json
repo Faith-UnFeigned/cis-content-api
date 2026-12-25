@@ -1,44 +1,48 @@
 {
   "index": "185",
   "number": 185,
-  "title": "Moya Waka, Lumba Jesu",
+  "title": "Lu Bulela Za Mubuso",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Moya wa ka lumba Jesu, U mufe nubu ya hao,",
-        "Wa puluswa, wa swalelwa; ki man' ya ta ku fita?",
-        "Lumba Jesu! Lumba Jesu! Mulena wa kamita!"
+        "Lu bulela za Mubuso Wan aha ye nde ye kanya;",
+        "Ku bulela bunde bwa ten' mi ku ta cwan' ku ba ten'",
+        "Kwa linzila za gauda, I kabisizwe ka macwe,",
+        "Mi nyaka ye sika bonwa, mi ku tab a cwan' ku ba ten'."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U mu lumbe ka sishemo sa ku bo Ndat'a luna,",
-        "U mu lumbe wa kamita ya liyeha ku nyema.",
-        "Lumba Jesu! Lumba Jesu! Ya sepahala luli."
+        "Lwa 'mbola za tukuluho kwa sibi ni kwa miliko;",
+        "Miliko kai ni kai mi ku tab a cwan' ku ba ten',",
+        "Ka likezo za lilato ni litino za baketwa,",
+        "Za kopano ya halimu, mi ku tab a cwan' ku ba ten'."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu swana ni lipalisa ze fefulwa ki moya,",
-        "Batu ha banze ba yunda, Mulimu ha fetuhi.",
-        "Lumba Jesu! Lumba Jesu! Wa kamita ni mita!"
+        "Sililo si ka feliswa, ha lu zusiwa ki linzwi;",
+        "Lu bone munzi o munca, U taha 'nge munyaliwa,",
+        "O lukile, o kenile, ha kuna maswabi ten',",
+        "Ha kuna manyando, sibi, ha kun a moya wa sibi."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mang'eloi a mu lutuse mina mu Mu bonanga,",
-        "Lizazi ni wena kweli , a mu Mu showelele.",
-        "Lumba Jesu! Lumba Jesu! Lu lumbe kamukana."
+        "Ni ha nib a mwa miliko, ni nyolezwi li halimu;",
+        "Mi cwanon'u fa ni zibe, ni ku utwa za kwa ten'",
+        "Lu zamaye mwa masimu A benya ni ku buheha,",
+        "Baketwa ni mang'eloi, ni Jesu U ka yo ba ten'."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

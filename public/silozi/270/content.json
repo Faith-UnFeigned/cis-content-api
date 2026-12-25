@@ -1,53 +1,48 @@
 {
   "index": "270",
   "number": 270,
-  "title": "Nga Bupilo Bwa Ka",
+  "title": "Mupulusi Wa Luna Ya Pahami",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "U nge bupilo bwa ka ka ku ineela kwa ka,",
-        "U nge mazoho aka, a eze tato ya Hao,",
-        "A eze tato ya Hao."
+        "Mupulusi ha laeza; mu siyale hande,",
+        "Mi ki ha lu siyela mutiisa-pilu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U nge mautu a ka, A sebeleze Wena,",
-        "Ni lute ku lolisa, Wena Mulena feela;",
-        "Wena Mulena feela."
+        "U tile ku lu tabisa, mueti ya lilato,",
+        "Ha fumana pilu ye mu amuhela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U nge mulomo waka, u pake linzwi la Hao,",
-        "U nge bufumu bwaka, ni sa katwi se sin'wi.",
-        "Ni sa katwi se sin'wi."
+        "Lu utwa linzwi la Hae, ili le li bunolo,",
+        "Li zwisa bubi, li katulusa pilu."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Nga muhupulo waka, u sike wa ba wa ka,",
-        "Nga pilu ya ka i be lubona lwa Hao tota,",
-        "Lubona lwa Hao tota."
+        "Mi ku luka kamukana, ni ku tula sibi,",
+        "Ni mihupulo ye minde, nz'e li za Hae."
       ]
     },
     {
       "type": "verse",
       "index": 5,
       "lines": [
-        "U nge lilato la ka, ni li tisa ku Wena,",
-        "U ni nge ni be wa Hao, ni 'nelele ku Wena,",
-        "Ni 'nelele ku Wena."
+        "Moya O munde ni musa, bona ba ba wile,",
+        "Lukisa lipilu, luswane ni Wena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

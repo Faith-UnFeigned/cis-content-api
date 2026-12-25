@@ -1,48 +1,38 @@
 {
   "index": "380",
   "number": 380,
-  "title": "Zuha Moya Waka",
+  "title": "Mukutuli Wa Batu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Zuha moya waka, zwa mwa sabo ya hao,",
-        "Sitabelo sa mali si ti le ka na,",
-        "Jesu U ni yemezi fa lubona,",
-        "Mi U n'ozi libizo la ka fa lizoho."
+        "Mukutuli wa batu, u yema feela, kin'i;",
+        "Mane busihu bute, zazi li likele?",
+        "Kin' u yemi ka buzwa, ku litela ba ban'wi?",
+        "Se i li musihali, kin' u yemi feela?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U pila halimu ku ni lapelela,",
-        "Ka lilato la Hae, ka mali a Hae,",
-        "Ka mali a Hae u lu lekile,",
-        "A tapisa fa lubona lwa muhau."
+        "A ku zwe fa malundu, 'zazi ha li punya,",
+        "U si ke wa litela musihali tuna;",
+        "Mi u tahe ka maata, u sike wa saba,",
+        "Lizazi ni salami, sebeza ka nako."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Man'iba a Jesu a fa kalvari,",
-        "A ni lapelela, a nza ni kupela;",
-        "A li mu swalele, A li muswalele,",
-        "Si siyi muezalibi kuli a shwe."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ndate Wa Mu utwa, Mutoziwa wa Hae,",
-        "Mi ha na ku fulalela mwana Hae;",
-        "Moya u alaba kwa mali, alaba kwa mali,",
-        "Kuli, 'ni pepilwe ki Ndate'."
+        "Ba ni butali tota, tuhela lifoso;",
+        "U si tuheli zibo ye tokwa ki batu,",
+        "U swale musebezi wa Mulena Jesu,",
+        "Mi mushukwe wa gauda ki ona mupuzo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

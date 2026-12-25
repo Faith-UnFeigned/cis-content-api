@@ -1,48 +1,48 @@
 {
   "index": "217",
   "number": 217,
-  "title": "Mulimu Tuso Ya Luna",
+  "title": "Mupulusi! Lilato La Hao",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulimu tuso ya luna, sepo ya kamita,",
-        "Tuso kwa ling'ungwa, munzi wa luna kamita."
+        "Jesu ya lilato U ni shwezi!",
+        "Ha ni koni ku ku hana Jesu,",
+        "Moya wa ka u kubama ka lilato,",
+        "Ni ku ni kutiseza mpo ya Hao."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mwa tas'a lubona lwa Hao, u lu sileleze,",
-        "Lizoho la Hao li likani tebe ya sibi."
+        "Fa lubona wa ni lapelela,",
+        "Ni talima ku Wena ka sepo,",
+        "U ni tuse ha ni lwala sifapano,",
+        "Ni ku opela pina ya Hao."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Malundu a sika ezwa, lifasi li siyo;",
-        "Ku zwa kwa simuluho, Wena unz'o liten'."
+        "Ni fe pilu ye swana ni ya Hao,",
+        "I be pono ya zazi ni zazi,",
+        "Likezo za sishemo se li kalile,",
+        "Ni tise muyambaeli wa Hao."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Likiti ... kiti za myaha, inge manzibuana;",
-        "Zona li ka ba sina masa ha patalala."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Mulimu tuso ya luna, sepo ya kamita,",
-        "Ibe wena sisabelo, ni munzi kamita."
+        "Na ni wa Hao ni za ka ki za Hao,",
+        "Mwa tabo, maswabi ni be wa Hao,",
+        "Ha ni ku bona ni ta ba mwa puluso,",
+        "Mi ni be wa hao ku ya ku ile."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

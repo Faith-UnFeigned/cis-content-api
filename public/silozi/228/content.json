@@ -1,48 +1,65 @@
 {
   "index": "228",
   "number": 228,
-  "title": "Mupulusi Yo Munde",
+  "title": "Mu Mu Lumbe",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mupulusi yo munde Ya latwa ki luna,",
-        "Libizo le li tuna ku fita a mang'wi,",
-        "Lwa ku lapela Wena. Lwa ku opelela,",
-        "Luna lwa ku lolisa, Mubusi, Mulena."
+        "Lumbeni Jesu Mupulusi wa luna,",
+        "Tumisen' lilato la Jesu;",
+        "A mu mu showelele mina mang'eloi,",
+        "Tumisa libizo la Mulena,",
+        "Jesu u ka lisa bana ba Hae,",
+        "A ba lwale li zazi kaufela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumben', lumben', talusa bunde bwa Hae;",
+        "Lumben', lumben', ka pina ya tabo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Wena ya lu pulusa, ya lu sebeleza,",
-        "Ya i tahisa feela ka lilato tuna,",
-        "Lwa ku lapela Wena. Lwa ku opelela,",
-        "Luna lwa ku lolisa, Mubusi, Mulena"
+        "Lumbeni Jesu Mupulusi wa luna,",
+        "A tukufazwa mi a lu shwela,",
+        "Ki licwe, sepo, puluso ye sa feli,",
+        "Showelelen' ya na takisizwe,",
+        "Tumisen' Jesu ya na lu shwezi,",
+        "A lu lata ku fita tikanyo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lumben', lumben', talusa bunde bwa Hae;",
+        "Lumben', lumben', ka pina ya tabo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Wena U tezi luli sishemo ni maata,",
-        "Kanya ye fitelezi ki ya Jesu kreste,",
-        "Lwa ku lapela Wena. Lwa ku opelela,",
-        "Luna lwa ku lolisa, Mubusi, Mulena"
+        "Lumbeni Jesu Mupulusi wa luna;",
+        "Halimu ku opelwe hosanna;",
+        "Jesu Mupulusi wa busa kamita;",
+        "Mu mu lwese Muprista, Mulena,",
+        "Jesu U taha mwa lifasi a tuzi,",
+        "Bulena ni maata ki za Jesu."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Lu melela ku konda kwa pina ya luna,",
-        "Ku ku kuteka luli ka lilato tuna,",
-        "Cwale lu ka ku lumba, ka tompo ye tezi,",
-        "Luna lu ku tumise Wena Mupulusi."
+        "Lumben', lumben', talusa bunde bwa Hae;",
+        "Lumben', lumben', ka pina ya tabo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

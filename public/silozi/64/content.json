@@ -1,48 +1,68 @@
 {
   "index": "064",
   "number": 64,
-  "title": "Jesu Muhupulo Wa Hao",
+  "title": "Zibisa Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu muhupulo wa Hao u ni taze pilu,",
-        "Ku ku bona ki ko kunde, ha ni to pumula."
+        "U katazwa ki mifili-fili? Zibisa Jesu, Zibisa Jesu;",
+        "Wa tomoha ka tabo ku fela? Zibisa Jesu feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zibisa Jesu, Zibisa Jesu, Ki mutusi ya zibwa;",
+        "Ha u na mulikani ya cwalo, zibisa Jesu feela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha ku na pina mwa pilu kapa munahano,",
-        "O munde ku fita Jesu, Mulena wa batu."
+        "Miyoko ya buba fa malama nji? Zibisa Jesu, Zibisa Jesu;",
+        "Una ni libi ze patilwe nji? Zibisa Jesu feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zibisa Jesu, Zibisa Jesu, Ki mutusi ya zibwa;",
+        "Ha u na mulikani ya cwalo, zibisa Jesu feela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Sepo ya ba ba imezwi tabo ya ba lili,",
-        "U ya musa ku ba ba wa, bunde ku ya bata."
+        "U saba maswabi a matuna? Zibisa Jesu, Zibisa Jesu;",
+        "U bilaezwa ki za kamuso? Zibisa Jesu feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zibisa Jesu, Zibisa Jesu, Ki mutusi ya zibwa;",
+        "Ha u na mulikani ya cwalo, zibisa Jesu feela."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Cwale ba ba fumana bo? Ha! A ku bulelwi,",
-        "Za lilato le la Jesu, ku ziba balatwa."
+        "U saba muhupulo wa lifu? Zibisa Jesu, Zibisa Jesu;",
+        "U lilela mubuso wa Jesu? Zibisa Jesu feela."
       ]
     },
     {
-      "type": "verse",
-      "index": 5,
+      "type": "refrain",
       "lines": [
-        "Jesu U tabo ya luna, mupuzo wa luna,",
-        "Ku kanya ku be ku Wena, ni ku ya ku ile."
+        "Zibisa Jesu, Zibisa Jesu, Ki mutusi ya zibwa;",
+        "Ha u na mulikani ya cwalo, zibisa Jesu feela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

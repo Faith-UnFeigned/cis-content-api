@@ -1,53 +1,53 @@
 {
   "index": "035",
   "number": 35,
-  "title": "Ha A Ka Taha",
+  "title": "Ha Ki Bulikani Kwa Butuna",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "H'a ka taha, h'a ka taha, ku t'o puta batu;",
-        "Kamukana balumeli, ba ba latiwa."
+        "Ha ki bulikani kwa butuna, ku yendamena fa mazoho;",
+        "Ha ki limbuyoti kwa butuna, ku yendamena fa mazoho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ku swana linaleli, ku benya hahulu;",
-        "Mwa mushukwe wa Jesu, Ba u benyise."
+        "Ye 'nda'me'na, Ni piliswa mwa likozi;",
+        "Ye 'nda'me'na, Ni yendamene fa mazoho."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U ta puta, ku putela batu mwa mubuso;",
-        "Kamukana ba bande-nde, ba ba latiwa."
+        "Ha ki bunde ku ba mwa nzila ye, ku yendamena fa mazoho;",
+        "Mawe, nzila ya iponahaza, ku yendamena fa mazoho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ku swana linaleli, ku benya hahulu;",
-        "Mwa mushukwe wa Jesu, Ba u benyise."
+        "Ye 'nda'me'na, Ni piliswa mwa likozi;",
+        "Ye 'nda'me'na, Ni yendamene fa mazoho."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Banana ba banyinyani, ba ba lata Jesu;",
-        "Ki bona batu ba Jesu, ba ba latiwa."
+        "Kana ni ka saba sika man'i? ku yendamena fa mazoho;",
+        "Ni na ni kozo ni Mulena' ka, Ku yendamena fa mazoho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ku swana linaleli, ku benya hahulu;",
-        "Mwa mushukwe wa Jesu, Ba u benyise."
+        "Ye 'nda'me'na, Ni piliswa mwa likozi;",
+        "Ye 'nda'me'na, Ni yendamene fa mazoho."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

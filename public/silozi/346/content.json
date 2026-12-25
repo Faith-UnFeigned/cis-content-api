@@ -1,59 +1,40 @@
 {
   "index": "346",
   "number": 346,
-  "title": "U Hane Miliko",
+  "title": "Jesu U Ta Busa",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "U hane miliko, ku wa ki sibi,",
-        "Ha u koma u ta kona ndwa yen'wi;",
-        "A ku lwane sinna, u tule bubi,",
-        "Talima ku Jesu, a ku fe maata."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U kupe ku Mulena, mi a ku babalele,",
-        "U lata ku ku tusa, aku fe maata."
+        "Jesu U busa ko 'zazi, li sweli ku no fitanga,",
+        "U busa ka kai ni ka kai, mane kweli ibe siyo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Hana ba ba maswe, siya matapa,",
-        "'Bizo la mulimu mu likuteke,",
-        "Hupula u tiye ka pilu ye nde,",
-        "Talima ku Jesu, a ku fe maata."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U kupe ku Mulena, mi a ku babalele,",
-        "U lata ku ku tusa, aku fe maata."
+        "Kwa mutulo ni kwa mboela, Nabi za mu kubamela,",
+        "Ba kwa wiko ba mulumba, lisinyi ba utwa linzwi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Yena ya ka tula, u fiwa ze nde,",
-        "Ka ku kolwa Jesu, lu ka tula mpi;",
-        "Mi Mulen'a luna, wa lu tiisa,",
-        "Talima ku Jesu, a ku fe maata."
+        "Tapelo i ye ku Yena, litumbo li ye ku Yena,",
+        "Libizo la Hae le linde, li ka hupulwa ka zazi."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "U kupe ku Mulena, mi a ku babalele,",
-        "U lata ku ku tusa, aku fe maata."
+        "Ba macaba ni mibuso ba ta opela ka za Hae,",
+        "Bana ba ta Mu lumbeka, ka limbuyoti za ba fa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

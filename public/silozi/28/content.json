@@ -1,32 +1,48 @@
 {
   "index": "028",
   "number": 28,
-  "title": "Ehe, Ehe, Lizazi La Pumulo",
+  "title": "U Nge Nako Ya Ku Ba Ya Lukile",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ehe, ehe Sabata, Ye filwe mwa lifasi;",
-        "Taha mwa ngana ya ka, liseli la 'lihalimu."
+        "U nge nako ya ku ambota Jesu,",
+        "U ine ku yena, itute Linzwi;",
+        "Twaelela batu ba balumezi,",
+        "Usa libali ku bata mbuyoti."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lizazi la pumulo, a ku fite ka bunde;",
-        "U mulyani wa luna, mane ha lu kotoka."
+        "U nge nako, wena lifasi la ya,",
+        "U nge nako kwa mukunda ni Jesu;",
+        "Ha u mu talima u ta mu swana,",
+        "Batu ba bone siswaniso sa hae."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lizazi le li tuna, lizazi la tapelo;",
-        "Le li fa mutu ngana, ha ki matohonolo!"
+        "U nge nako kuli A etelele,",
+        "U sike wa mata Jesu fa pili;",
+        "Kapa u mwa tabo kapa maswabi,",
+        "A ku sepe Jesu ni linzwi la hae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U nge nako, wena, a ku we pilu,",
+        "Muhupulo ni 'kezo A li buse;",
+        "U zamaiswe ki moya wa Jesu,",
+        "U yo lukela ku Mu sebeleza."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

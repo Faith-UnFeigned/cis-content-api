@@ -1,44 +1,76 @@
 {
   "index": "047",
   "number": 47,
-  "title": "Ha Ni Na Ku Ku Siya",
+  "title": "Fa Makamba A Jodani",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha ni na ku ku tuhela, ha ni na ku ku siya,",
-        "Ni ta ku nga mwa mazoho, ka 'baka la sishemo,",
-        "U sike wa saba bubi, u nge kelezo ya ka."
+        "Fa makamba a Jodani ni yema ni bona",
+        "Naha yende  ya Kanana, ko ku nzi maluwo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu yo pumula mwa naha yende,",
+        "Ili mwa buse bwa likamba,",
+        "Lu opela pina ya Mushe ni Jesu,",
+        "Lu ta yo ina kamita."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha u telwa ki ling'ungwa, ni bize mwa tapelo,",
-        "Ni ta ku nga mwa mazoho, ka tokomelo ye nde,",
-        "Mwa miliko, mwa miliko, ni ta lukisa nzila."
+        "Mwa ma bala a ma tuna, lizazi la kanya,",
+        "Jesu, lizazi Wa lena, U zwisa busihu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu yo pumula mwa naha yende,",
+        "Ili mwa buse bwa likamba,",
+        "Lu opela pina ya Mushe ni Jesu,",
+        "Lu ta yo ina kamita."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kwa halimu ha ku kanya, ni ku to ku benyisa,",
-        "Tabo ye cwale ka nuka, lika ha li tabisa,",
-        "Ni ta zamaya ni wena, ni ku ku ba balela."
+        "Ni fita lili mwa buse, ni fiwe mbuyoti?",
+        "Ni ka bona Ndate lili, ni ku yo pumula?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu yo pumula mwa naha yende,",
+        "Ili mwa buse bwa likamba,",
+        "Lu opela pina ya Mushe ni Jesu,",
+        "Lu ta yo ina kamita."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ha u telwa ki lififi, u tezi matomola,",
-        "Ni ku ba mo ku tibani, ni ta bonisa kanya,",
-        "Mi ni ka nanula tebe, ye ya lilato la ka."
+        "I tabile pilu ya ka, Ha i sa ina mo,",
+        "Ni ha ni sila ka tata, ka bundume na ya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu yo pumula mwa naha yende,",
+        "Ili mwa buse bwa likamba,",
+        "Lu opela pina ya Mushe ni Jesu,",
+        "Lu ta yo ina kamita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

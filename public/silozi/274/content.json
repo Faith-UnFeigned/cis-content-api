@@ -1,59 +1,93 @@
 {
   "index": "274",
   "number": 274,
-  "title": "Ni Bulelele Likande",
+  "title": "Ni Na Ni Mupulusi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni bulelele likande la kalekale,",
-        "Ka za Jesu mwa kanya ni lilato la Hae,",
-        "Bulela kuna ka musa ike ku mwana,",
-        "Na fokola, ni katezi, ni silafezi."
+        "Ni na ni Mupulusi Muyemeli,",
+        "Mupulusi, muzwale ya lateha,",
+        "Cwale U ni babalela ka bunolo,",
+        "Mupulusi wa ka, A ta 'be wa hao."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni bulelele taba, ni bulelele taba",
-        "Ni bulelele ka za lilato la Jesu."
+        "Na ku lapela wena, Na ku lapela wena,",
+        "Na ku lapela u be wa Hae."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Bulela ka bunolo ni ka kutwisiso,",
-        "Ni si fosi ya til'o puluswa ki Jesu",
-        "Kutela taba, ni sike nalibala",
-        "Kanako ka mukana, i te ni mutuse."
+        "Ni na ni Ndate ya ni file sepo,",
+        "Ya kamita ili ye na ni niti,",
+        "Cwale nit a bizwa ni mu katanyeze,",
+        "Ni lakaza kuli u t'o ba ten'."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni bulelele taba, ni bulelele taba",
-        "Ni bulelele ka za lilato la Jesu."
+        "Na ku lapela wena, Na ku lapela wena,",
+        "Na ku lapela u be wa Hae."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni bulelele taba ni sa sabi kuli;",
-        "Ni ka swana ni latehelwa ki lifasi,",
-        "Bunde bwa lifasi, bu koma moya wa ka,",
-        "Ni bulelele hape, Jesu Wa folisa."
+        "Ni na ni kubo ye sweu ni ye benya,",
+        "I ni yemezi mwa pono ya kanya,",
+        "Ha ni i amuhela inze i kanya,",
+        "Muzwale u ta fumana ya hao nji?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni bulelele taba, ni bulelele taba",
-        "Ni bulelele ka za lilato la Jesu."
+        "Na ku lapela wena, Na ku lapela wena,",
+        "Na ku lapela u be wa Hae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni filwe kozo ye cwale ka nuka,",
+        "Kozo ye sa zibwi ki ba lifasi,",
+        "Kozo yeo kreste ki mufani wa yona,",
+        "U te u fiwe kozo yeo ni wena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ku lapela wena, Na ku lapela wena,",
+        "Na ku lapela u be wa Hae."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ha u fumanwi, zibisa baban'wi,",
+        "Kuli mupulusi wa ka ki wa hao,",
+        "Lapela kuli A ba tise mwa kanya,",
+        "Tapelo ya hao i ta alabiwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ku lapela wena, Na ku lapela wena,",
+        "Na ku lapela u be wa Hae."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

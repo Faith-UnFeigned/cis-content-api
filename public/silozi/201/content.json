@@ -1,38 +1,84 @@
 {
   "index": "201",
   "number": 201,
-  "title": "Mulena Ha Ni Kupi Za Kamuso",
+  "title": "U Ni Ombozi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena ha ni ku kupi za kamuso;",
-        "Ni sike na wela mwa sibi kacenu.",
-        "U nit use ku sebeza ka tapelo,",
-        "Ni be ni musa mwa linzwi ni mwa 'kezo."
+        "Ne ni suhile fa pila Jehova,",
+        "Ha ne nili mwa mukoti wa sibi;",
+        "Na huwa ku Jehova mwa sileze,",
+        "A ni zwiseza fa nde ka bunolo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mi a ni zwisa mwa sileze,",
+        "Ni ku ni hatisa fa licwe,",
+        "A ni luta ni ku opela,",
+        "Pina ye nde aleluya!"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni si ezi tato ya ka ni ku utwe;",
-        "Mi ni ta ikokobeza la kacenu.",
-        "Akufa ku ni fa maata ni ku lumbe,",
-        "Ni lumele ku ineela hona cwale."
+        "A ni beya fa licwe fa tuk'o a Hae,",
+        "Mautu a ka a tiyezi fa ten',",
+        "Ha ni na ku wa ha ni sa li ten'",
+        "Ni yeme mane ni fiwe mushukwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mi a ni zwisa mwa sileze,",
+        "Ni ku ni hatisa fa licwe,",
+        "A ni luta ni ku opela,",
+        "Pina ye nde aleluya!"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni ha i shwa hona cwale ni be wa Hao;",
-        "Mi lisepiso ze za Hao li nit use,",
-        "Mulena ha ni ku kupi za kamuso,",
-        "Ni tuse ni etelele, ni buluke, Amen."
+        "A ni fa pina ye nca yak u lumba,",
+        "Ni ta i opela ka nako yote.",
+        "Ni tezi tabo ni lukuluhile,",
+        "Ni ta lumba muliululi wa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mi a ni zwisa mwa sileze,",
+        "Ni ku ni hatisa fa licwe,",
+        "A ni luta ni ku opela,",
+        "Pina ye nde aleluya!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mi nit a bina ka za muhau wa Hae,",
+        "Ni mu lolise bote ba mu zibe;",
+        "Ni ta opela za puluso ya Hae,",
+        "Batu ba utwe ba sepe Mulimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mi a ni zwisa mwa sileze,",
+        "Ni ku ni hatisa fa licwe,",
+        "A ni luta ni ku opela,",
+        "Pina ye nde aleluya!"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

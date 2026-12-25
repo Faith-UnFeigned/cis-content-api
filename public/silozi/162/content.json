@@ -1,75 +1,41 @@
 {
   "index": "162",
   "number": 162,
-  "title": "Lu Cale Lipeu Za Musa",
+  "title": "Nzila Kaufela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kubukanya lipalisa, ze lu potolohile,",
-        "Ha lu buluke mabele, mi lu late muuku.",
-        "Lu fumane katuluho, limbuyoti za cwale."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu cale 'peu za musa, Lu cale 'peu za musa,",
-        "Lu cale 'peu za musa, u tuha lu kutule."
+        "Jesu wa ni zamaisa, kin' se ni sa kupa?",
+        "Ni ka bilaela musa Wa Yena ndambo ya ka?",
+        "Kozo ya kwa lihalimu, ha ni inzi ku yena!",
+        "Ha ni tahelwa ki sika, Jesu Wa si lukisa;",
+        "Ha ni tahelwa ki sika, Jesu Wa si lukisa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kin' ha lu sa opeli, lipina za nyunywani?",
-        "Kin' ha lu sa tokomela lipalisa ze latwa?",
-        "Ha lu late, litabula ha lu sa li ku lona,",
-        "Kakuli maliha h'a ta, ha' lu sa li fumana."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu cale 'peu za musa, Lu cale 'peu za musa,",
-        "Lu cale 'peu za musa, u tuha lu kutule."
+        "Jesu wa ni zamaisa, wa ni nyakalalisa,",
+        "Kiyena ya ni fa tuso, ni sico sa bupilo;",
+        "Ni ha ni ka sitatala, kapa kushwa li nyolwa,",
+        "Bona siliba sa tabo sa buba fa pil'a ka;",
+        "Bona siliba sa tabo sa buba fa pil'a ka;"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mi ha lu ziba mwanana, yo a lu sinyelize,",
-        "Na ka zuha a timezi, mi a si bi ni luna,",
-        "U hana cwan'i ku bonwa, ha inzi mwa maswabi?",
-        "Ni ha ezize bumaswe, u kona ku swalelwa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu cale 'peu za musa, Lu cale 'peu za musa,",
-        "Lu cale 'peu za musa, u tuha lu kutule."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ha lu mu bon'a lobezi, a tahezwi ki lifu,",
-        "Mi na sa lu bulelezi, za nako ye fitile.",
-        "A lu bulelela a nza li fa kaufi ni ku shwa,",
-        "U cale lipeu za musa, u ka kutula hande."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu cale 'peu za musa, Lu cale 'peu za musa,",
-        "Lu cale 'peu za musa, u tuha lu kutule."
+        "Jesu wa ni zamaisa, ki lilato le li cwan'!",
+        "Ni sepisizwe pumulo, mwa ndu ya Ndate ye nde;",
+        "Ha ni zuhela bupilo, ku putakela puso,",
+        "Mi ni ta yo bina cwana - Jesu n'a zamaisa;",
+        "Mi ni ta yo bina cwana - Jesu n'a zamaisa;"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

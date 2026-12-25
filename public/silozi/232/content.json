@@ -1,40 +1,44 @@
 {
   "index": "232",
   "number": 232,
-  "title": "Musebezi Wa Mazazi A Mang'wi A Silezi",
+  "title": "Ha Ni Na Ku Ku Siya",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lu felize musebezi, yak ala Sabata yeng'wi;",
-        "Kuta, moyo, u to taba, ka zazi le li kenile."
+        "Ha ni na ku ku tuhela, ha ni na ku ku siya,",
+        "Ni ta ku nga mwa mazoho, ka 'baka la sishemo,",
+        "U sike wa saba bubi, u nge kelezo ya ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mu te lulumbe Mulena, Ya lufa pumulo ye nde;",
-        "Ku fiwa litohonolo, ka lona lizazi leo."
+        "Ha u telwa ki ling'ungwa, ni bize mwa tapelo,",
+        "Ni ta ku nga mwa mazoho, ka tokomelo ye nde,",
+        "Mwa miliko, mwa miliko, ni ta lukisa nzila."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mi hupulo, buitumelo za luna li lumbe Jesu;",
-        "Lu fiwe pumulo yende, ye zibiwa ki ya lumezi."
+        "Kwa halimu ha ku kanya, ni ku to ku benyisa,",
+        "Tabo ye cwale ka nuka, lika ha li tabisa,",
+        "Ni ta zamaya ni wena, ni ku ku ba balela."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ku kuza koo kwa mwa pilu, ki sepiso ya pumulo,",
-        "Ye beezwi ba lumeli, maungulo a manyando."
+        "Ha u telwa ki lififi, u tezi matomola,",
+        "Ni ku ba mo ku tibani, ni ta bonisa kanya,",
+        "Mi ni ka nanula tebe, ye ya lilato la ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

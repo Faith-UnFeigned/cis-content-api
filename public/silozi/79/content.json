@@ -1,68 +1,53 @@
 {
   "index": "079",
   "number": 79,
-  "title": "Jesu Uni Buluke Pila Sifapano",
+  "title": "Kwa Hule Ni Fa Kaufi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu Uni buluke pil'a sifapano",
-        "Nukana ya bupilo, ye buba ku sona."
+        "Masimu a se a tezi , mabele a buzwize;",
+        "Kwa hule a benya-benya, mwa mukulo, libala."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ki sifapano se ni lumba kamita;",
-        "Mane ni yo pumula mwa buse bwa nuka."
+        "Jesu luma bakutuli! Lu utwe lwa lapela;",
+        "U ba lume ku kutula, nako i si ka fela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Fa sifapano tota, ni boni lilato;",
-        "Fo ku benya lilungwe, le li ni bonisa."
+        "Ba lume  kakusasana, ba lume musihali;",
+        "Luma ni manzibuana, bayo kutula simu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ki sifapano se ni lumba kamita;",
-        "Mane ni yo pumula mwa buse bwa nuka."
+        "Jesu luma bakutuli! Lu utwe lwa lapela;",
+        "U ba lume ku kutula, nako i si ka fela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Fa sifapano Jesu, ni bonise sona;",
-        "Ni tuse ku zamaya mwa tasi a sona."
+        "Wena ya lumwa ki Jesu, kubukanya mabele;",
+        "Ha u yo fita ku yena u ta yo nyakalala."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ki sifapano se ni lumba kamita;",
-        "Mane ni yo pumula mwa buse bwa nuka."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ni 'ne fa sifapano, ka sepo kamita;",
-        "Ni fite fa likamba, mwa buse bwa nuka."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ki sifapano se ni lumba kamita;",
-        "Mane ni yo pumula mwa buse bwa nuka."
+        "Jesu luma bakutuli! Lu utwe lwa lapela;",
+        "U ba lume ku kutula, nako i si ka fela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

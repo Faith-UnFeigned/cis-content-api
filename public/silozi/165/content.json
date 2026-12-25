@@ -1,62 +1,48 @@
 {
   "index": "165",
   "number": 165,
-  "title": "Lu Ka Yaha Fa Licwe",
+  "title": "Na Ku Lata",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lu yahe ku Jesu mupulusi, licwe le li sa feli;",
-        "Kuli moya ha u ta zuha, lu tiyele ku yena."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu yahe fa licwe, lu yahe fa licwe,",
-        "Lu ka tuyela fa licwe tota, I li yena Kreste.",
-        "Alto,tenor,bass:",
-        "Lu ka tiyela fa licwe tota, Lu ka tiyela fa licwe tota,",
-        "Lu ka tiyela fa licwe tota, I li yena Kreste."
+        "Mulena a ka, na ku lata Wena,",
+        "Mupulusi waka, Mulimu wa ka.",
+        "Wa ziba kuli na ku lata Jesu",
+        "Likezo ki zona zeta bonisa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ba bang'wi ba yaha fa lishabati, la maluwo a 'fasi",
-        "Ba bang'wi fa mandinda a sibi, ba bang'wi fa minyaka."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu yahe fa licwe, lu yahe fa licwe,",
-        "Lu ka tuyela fa licwe tota, I li yena Kreste.",
-        "Alto,tenor,bass:",
-        "Lu ka tiyela fa licwe tota, Lu ka tiyela fa licwe tota,",
-        "Lu ka tiyela fa licwe tota, I li yena Kreste."
+        "Na taba, na taba, kwa komokisa,",
+        "Ki tabo luli ye si key a fela!",
+        "Ni talimezi ku yo ba kwa ten'",
+        "Ni Jesu ni mang'eloi nib a ban'wi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "A lu yahe fa licwe la niti, ki mutomo o tiile;",
-        "Sepo ya puluso ya luna, Jesu ki yena niti."
+        "Jesu u ni file litohonolo;",
+        "Tabo ni puluso ni ku pumula;",
+        "Lato la Hao li be ngambolo ya ka,",
+        "Mi ni kenise pilu ni lilimi."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Lu yahe fa licwe, lu yahe fa licwe,",
-        "Lu ka tuyela fa licwe tota, I li yena Kreste.",
-        "Alto,tenor,bass:",
-        "Lu ka tiyela fa licwe tota, Lu ka tiyela fa licwe tota,",
-        "Lu ka tiyela fa licwe tota, I li yena Kreste."
+        "Ya swana ni Jesu Mulena, ki man'?",
+        "Wa menya, Wa lata, Wa ni binisa,",
+        "Na mu lumba ka lipina ze nde-nde,",
+        "Ha ni nze ni tabiswa ki minyaka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

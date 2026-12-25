@@ -1,110 +1,83 @@
 {
   "index": "021",
   "number": 21,
-  "title": "Buineelo Tota",
+  "title": "Na Ta Kwa Sifapano",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "U nge ku  pila kwa ka, ni ineezi ku Wena,",
-        "U nge lizoho la ka, li eze tato ya Hao."
+        "Na ta kwa sifapano, ni nze nili sibofu;",
+        "Tutu ki matakala, ha ni luwa bupilo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni tapiswe mwa mali a Hae (mali a Hae)",
-        "Mwa mali a Hae a folisa (a folisa)",
-        "Mulena ni ku fa bupilo bwaka,",
-        "Bube bwa Hao kamita."
+        "Na ku sepa, Mulena, Ngunyana ye tabilwe;",
+        "Na kubama fa fasi, ni pilise Mulena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U nge mautu a ka, a matele ku Wena,",
-        "Nga linzwi la 'mita, nite ni ku binele."
+        "Ni ku lilezi kale, sibi si ni busize;",
+        "Mulena U li ku 'na, 'ni ta takula libi'."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni tapiswe mwa mali a Hae (mali a Hae)",
-        "Mwa mali a Hae a folisa (a folisa)",
-        "Mulena ni ku fa bupilo bwaka,",
-        "Bube bwa Hao kamita."
+        "Na ku sepa, Mulena, Ngunyana ye tabilwe;",
+        "Na kubama fa fasi, ni pilise Mulena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U nge mulomo wa ka, u tale manzwi a Hao,",
-        "U nge gauda ya ka, u sa siyi se sing'wi."
+        "Ni ku fa lika zaka, nako ni za lifasi;",
+        "Bupilo ni mubili, ki za Jesu kamita."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni tapiswe mwa mali a Hae (mali a Hae)",
-        "Mwa mali a Hae a folisa (a folisa)",
-        "Mulena ni ku fa bupilo bwaka,",
-        "Bube bwa Hao kamita."
+        "Na ku sepa, Mulena, Ngunyana ye tabilwe;",
+        "Na kubama fa fasi, ni pilise Mulena."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "U nge linako za ka, li ku lolise cwalo,",
-        "Nga muhupulo wa ka, u kondise za Hao."
+        "Ni sepa lisepiso, Ni se ni utwa mali;",
+        "Ni wela mwa maluli, Ni takiswa ni Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni tapiswe mwa mali a Hae (mali a Hae)",
-        "Mwa mali a Hae a folisa (a folisa)",
-        "Mulena ni ku fa bupilo bwaka,",
-        "Bube bwa Hao kamita."
+        "Na ku sepa, Mulena, Ngunyana ye tabilwe;",
+        "Na kubama fa fasi, ni pilise Mulena."
       ]
     },
     {
       "type": "verse",
       "index": 5,
       "lines": [
-        "U nge ni tato ya ka, mi ha i Sali ya ka,",
-        "U nge ni pilu ya ka, I be lubona lwa Hao."
+        "Jesu wa ta ! na taba! Ni se ni petehile;",
+        "Ni se ni folisizwe, kanya, kanya ku Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni tapiswe mwa mali a Hae (mali a Hae)",
-        "Mwa mali a Hae a folisa (a folisa)",
-        "Mulena ni ku fa bupilo bwaka,",
-        "Bube bwa Hao kamita."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 6,
-      "lines": [
-        "Nga 'lato la ka Jesu, li beiwe ku Wena,",
-        "Ni nge ni be wa Hao, ku isa kwa bufelo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni tapiswe mwa mali a Hae (mali a Hae)",
-        "Mwa mali a Hae a folisa (a folisa)",
-        "Mulena ni ku fa bupilo bwaka,",
-        "Bube bwa Hao kamita."
+        "Na ku sepa, Mulena, Ngunyana ye tabilwe;",
+        "Na kubama fa fasi, ni pilise Mulena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

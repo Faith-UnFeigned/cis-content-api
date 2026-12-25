@@ -1,80 +1,38 @@
 {
   "index": "131",
   "number": 131,
-  "title": "Kuzen",
+  "title": "Ha Ke Ni Swane Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kuzen', kuzen', lu utwen' taba,",
-        "Kuzen', teelezen' mamela linzwi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mu zamaye hande, Mulena uteni,",
-        "Mu zamaye hande, u li, mutahe,",
-        "Tenor & Bass",
-        "Mu zamaye hande-nde, Mulena uteni,",
-        "Mu zamaye hand nde, u li, mu tahen'."
+        "Ha ke ni swane Jesu, Yena Mulen'a ka;",
+        "Lumela Mupulusi, kuli U ine ni na,",
+        "Ha ke ni swane Jesu, ha ni 'nzi mwa lifasi,",
+        "Ni tokwa moya kun a, Jesu A ine ni na."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kuzen', kuzen', n'ola za musa,",
-        "Katala ka ka talusa sishemo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mu zamaye hande, Mulena uteni,",
-        "Mu zamaye hande, u li, mutahe,",
-        "Tenor & Bass",
-        "Mu zamaye hande-nde, Mulena uteni,",
-        "Mu zamaye hand nde, u li, mu tahen'."
+        "Nyunywani ha ilila, u talima ka musa,",
+        "U bona ni ze wile, kaniti wa ni utwa;",
+        "U lisa nzila yaka, A te a ilukise,",
+        "Ni bata kalaleho, Jesu A ine ni na."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kuzen', kuzen', a lu lapele,",
-        "Kuzen', kuzen', ka nako ye."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mu zamaye hande, Mulena uteni,",
-        "Mu zamaye hande, u li, mutahe,",
-        "Tenor & Bass",
-        "Mu zamaye hande-nde, Mulena uteni,",
-        "Mu zamaye hand nde, u li, mu tahen'."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Kuzen', kuzen', ku kenile fa,",
-        "Kuzen', kuzen', lu mu litele."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mu zamaye hande, Mulena uteni,",
-        "Mu zamaye hande, u li, mutahe,",
-        "Tenor & Bass",
-        "Mu zamaye hande-nde, Mulena uteni,",
-        "Mu zamaye hand nde, u li, mu tahen'."
+        "Ha ke ni swane Jesu, ni be cwalo kamita,",
+        "Ni lata ku pumula mwa sibaka se sin de;",
+        "Ni te ni pepwe sinca, ka tato ya Hae Jesu,",
+        "Ha ni be ni tumelo, Jesu A ine ni na."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

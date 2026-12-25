@@ -1,40 +1,48 @@
 {
   "index": "340",
   "number": 340,
-  "title": "Tiisa Swalelo Ya Ka",
+  "title": "Ki Libizo Kwa Munati",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni bona ya kokotezwi, a sulula mali",
-        "N'a ni talimile, ni yemi kwa sifapano."
+        "'Bizo la Jesu munati ha liwela zebe,",
+        "Maswabi a felisiwa, sabo i ba siyo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha ni na ku u libala mutalimelo wa Hae,",
-        "Ni h'a na kuzize, nawa na mushowelela."
+        "Li lukisa moya hande, sifuba sa konda;",
+        "Ki manna ku ya lapile, ni ku ya katezi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "H'a talima lwa bubeli, a li,'u swalezwi,",
-        "Ni shwile kuli u pile, ka mali a buba'."
+        "'Bizo licwe fo ni yaha, tebe ye ni pata;",
+        "Pulukelo ki ye tezi lika za sishemo."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ni ha ni mu bulaisize ka libi zaka;",
-        "Yeo ki kunutu ye tisa ku swalelwa kwa ka."
+        "Jesu Mulisana wa ka, ni Muprista wa ka;",
+        "Mulen'a ka, Nzila ya ka, U ni amuhele."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Pilu ya ka ya fokola, ngana se i li po!",
+        "Ha ni ku talima cwalo, nit a ku lolisa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,88 +1,53 @@
 {
   "index": "324",
   "number": 324,
-  "title": "Sepa Ni Ku Utwa",
+  "title": "Nga Bupilo Bwa Ka",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha lu ya ni Jesu, mwa liseli la hae,",
-        "U lu kanyiseza mwa nzila, ha lu mu mamela,",
-        "U ina ni luna, ni batu ba bat a Mu sepa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Sepa, utwa, ha kuna nzila, nya,",
-        "Ye tabisa ku Jesu, Konji ku mamela."
+        "U nge bupilo bwa ka ka ku ineela kwa ka,",
+        "U nge mazoho aka, a eze tato ya Hao,",
+        "A eze tato ya Hao."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha kun a maswabi, kappa pilaelo,",
-        "Lumenyo lwa Hae lwa i shenja, Ha ku na ni sabo,",
-        "Ha ku na sililo, se si ka ba ten ha lu sepa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Sepa, utwa, ha kuna nzila, nya,",
-        "Ye tabisa ku Jesu, Konji ku mamela."
+        "U nge mautu a ka, A sebeleze Wena,",
+        "Ni lute ku lolisa, Wena Mulena feela;",
+        "Wena Mulena feela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha lu nga mutiyo,luna ni maswabi,",
-        "Yena u ta lu fa mupuzo, ha lu sinyehelwi,",
-        "Ha lu na ku nyema, haiba lu Mu sepa, utwa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Sepa, utwa, ha kuna nzila, nya,",
-        "Ye tabisa ku Jesu, Konji ku mamela."
+        "U nge mulomo waka, u pake linzwi la Hao,",
+        "U nge bufumu bwaka, ni sa katwi se sin'wi.",
+        "Ni sa katwi se sin'wi."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Kono ha lu koni,lilato la Jesu,",
-        "Konji ha lu ka itoboha, sishemo sa Jesu,",
-        "Ni tabo ya fana, ki za bona baba Mu sepa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Sepa, utwa, ha kuna nzila, nya,",
-        "Ye tabisa ku Jesu, Konji ku mamela."
+        "Nga muhupulo waka, u sike wa ba wa ka,",
+        "Nga pilu ya ka i be lubona lwa Hao tota,",
+        "Lubona lwa Hao tota."
       ]
     },
     {
       "type": "verse",
       "index": 5,
       "lines": [
-        "Ka kopano ye nde, lu ine ni Yena,",
-        "Lu ta Mu zamaya kwa tuko, lu ta mu mamela.",
-        "Kwa lu luma lwa ya, lu sa sabi, konji ku sepa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Sepa, utwa, ha kuna nzila, nya,",
-        "Ye tabisa ku Jesu, Konji ku mamela."
+        "U nge lilato la ka, ni li tisa ku Wena,",
+        "U ni nge ni be wa Hao, ni 'nelele ku Wena,",
+        "Ni 'nelele ku Wena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

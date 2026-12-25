@@ -1,72 +1,83 @@
 {
   "index": "111",
   "number": 111,
-  "title": "Ku Lila Ha Kuni Pulusi",
+  "title": "Ha Yo Ndambo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha ni pulusiwi, ka ku sulula mioko,",
-        "Ha i felisi sabo, ha i tapisi sibi,",
-        "Ha i ni pulusi."
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo.",
+        "Ha yo ya kona ku lu folisa, nya ha yo, nya ha yo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu A ni lilela, A shwa fa sifapano,",
-        "U ka ni lukulula, ni ku ni pulusa."
+        "Jesu U ziba mikatazo, U etelela kamita,",
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha ni pulusiwi ka misebezi ya ka,",
-        "Mihupula ye minde ha i ni ezi bunde,",
-        "Ha i ni pulusi."
+        "Ha yo ya pahami inge Jesu, nya ha yo, nya ha yo",
+        "Ha yo ya ishuwa inge Jesu, nya ha yo, nya ha yo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu A ni lilela, A shwa fa sifapano,",
-        "U ka ni lukulula, ni ku ni pulusa."
+        "Jesu U ziba mikatazo, U etelela kamita,",
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha ni lika-lika ha nina ku puluswa,",
-        "Ni teeleza za musa ha ni liyeha na shwa,",
-        "Tiyeho ki lifu."
+        "Ha iyo nako ya siyo Jesu, ha i yo, ha i yo.",
+        "Ha kun a lififi ha lini, ha li yo, ha li yo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu A ni lilela, A shwa fa sifapano,",
-        "U ka ni lukulula, ni ku ni pulusa."
+        "Jesu U ziba mikatazo, U etelela kamita,",
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Tumelo ya tusa ni sepe ku mwan'a Hao,",
-        "Ni sepe za ezize, ni sabele ku yena,",
-        "Tumelo ya tusa."
+        "Na una hanile mutu Jesu? Batili, batili,",
+        "Kapa ku hana muezalibi? Batili, batili."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu A ni lilela, A shwa fa sifapano,",
-        "U ka ni lukulula, ni ku ni pulusa."
+        "Jesu U ziba mikatazo, U etelela kamita,",
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ki ifi mpo ye swana ni Jesu? Ha i yo, ha i yo.",
+        "Kana u ta lu shenja halimu? Batili, batili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu U ziba mikatazo, U etelela kamita,",
+        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,48 +1,65 @@
 {
   "index": "145",
   "number": 145,
-  "title": "Lilato La Mulimu",
+  "title": "U Si Ke Wa Itatula",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "'Lato le li tezi niti, ki la kamita ni bunca;",
-        "Li tata ku utwisisa, ha li lekwi, ha li zibwi."
+        "U si itatuli, musebezi tuna;",
+        "O zwa kwa 'lihalimu, ku Mulena Jesu,",
+        "Yona memo ya Hae, u nze u i fiwa,",
+        "U i amuhele, u mu sebeleze."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta 'he 'n' (cwale) u si itatuli;",
+        "Ta 'he 'n' (cwale) u ta sebeliswa.",
+        "U si itatuli 'halimu lit a li,",
+        "Wa hana tumo ye, ha u yi halimu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lilato le limakaza luku bona mwa mbyumbyulu,",
-        "Lu bona za hao fa fasi, mwa mawate ni linuka."
+        "U si itatuli, Mulena wa biza;",
+        "Ha unze u hana, u mu utwe cwale,",
+        "Masimw'a buzwize, bakutuli ba kai?",
+        "U itumelele, ku mu sebeleza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta 'he 'n' (cwale) u si itatuli;",
+        "Ta 'he 'n' (cwale) u ta sebeliswa.",
+        "U si itatuli 'halimu lit a li,",
+        "Wa hana tumo ye, ha u yi halimu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu bona za Hao ka Yena Ya na lwezi sifapano,",
-        "Ya na lumilwe ki Ndate, ku to shwa lifu la luna."
+        "U si itatuli, kozi i tab a ten';",
+        "Ku nyefula 'lato, ha li na ku kuta,",
+        "Ha u sa kupiwa, u supezwa nzila,",
+        "Jesu ha ku kupa, u ta ku swalela."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Lu zibile za puluso mwa lififi la libita,",
-        "Sihulu 'seli la zuho, lu bona za maat'a Hao."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "'Lato la Hao li be tebe, mwa butata bwa mwa nzila;",
-        "Lu pumulela ku wena, lilato le li sa feli."
+        "Ta 'he 'n' (cwale) u si itatuli;",
+        "Ta 'he 'n' (cwale) u ta sebeliswa.",
+        "U si itatuli 'halimu lit a li,",
+        "Wa hana tumo ye, ha u yi halimu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

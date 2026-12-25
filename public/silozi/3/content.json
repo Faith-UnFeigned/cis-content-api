@@ -1,48 +1,68 @@
 {
   "index": "003",
   "number": 3,
-  "title": "A Ku Lobale Ku Jesu",
+  "title": "Muta Lu Ta Bonana",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lobala hande ku Jesu,",
-        "Ya zuha h'a na ku lila;",
-        "Pumulo ya buiketo,",
-        "Ye sa sinyiwi ki sila."
+        "Kamuta lu ta bonana Ni Jesu ku tab a cwani?",
+        "Ki tabo ha ni Mubona, Jesu Ya n'a ni shwezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kamuta lu ta bonana, kwahule kwa halimu,",
+        "Lu ta bonana mwa kanya, Ni tuha ni mu bona."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lobala hande ku Jesu;",
-        "Ku ba mulobali cwalo;",
-        "Ku ba ni sepo yende-nde",
-        "Ya ku tohonolofazwa."
+        "Ni mu bona mwa lififi, Ni siliwa ki sika;",
+        "Lizazi le linde la ta, Ha ku ta bonwa kanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kamuta lu ta bonana, kwahule kwa halimu,",
+        "Lu ta bonana mwa kanya, Ni tuha ni mu bona."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lobala ku Jesu, mawe!",
-        "Ku zuha ki tononolo;",
-        "Nako yeo i ta taha,",
-        "Ye supa maata a Jesu."
+        "Ha ki tabo fapil'a hae, Manyando at fela;",
+        "Muta ku luka ze maswe, Ze patilwe li bonwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kamuta lu ta bonana, kwahule kwa halimu,",
+        "Lu ta bonana mwa kanya, Ni tuha ni mu bona."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Lobala, wa zuha cwale,",
-        "Pala i tuha i lila;",
-        "Loba mawenge a lifu,",
-        "U zuhele ku sa bola"
+        "Ku bonana ha ki bunde! Ku bona ni ku ziba;",
+        "Ku bonana ni mulena Jesu ya ni latile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kamuta lu ta bonana, kwahule kwa halimu,",
+        "Lu ta bonana mwa kanya, Ni tuha ni mu bona."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,83 +1,72 @@
 {
   "index": "150",
   "number": 150,
-  "title": "Liuluzwi",
+  "title": "Ba Kai Ba Kutuli",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Na lata ku bulela kuli ni liuluzwi ki Ngunyana;",
-        "Ni liuluzwi ka musa-tuna, ni mwan'a Hae wa kamita."
+        "Ba kai bakutuli ba ba tisa man'ata a mande a zwa 'simu,",
+        "Kutulen' ka litipa za niti, mu sebeze mane Jesu A te."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Liuluzwi, Ni liuluzwi ki Ngunyana;",
-        "Liuluzwi, Ni mwan'a Hae wa kamita."
+        "Ba ba kutula bona ba kai?",
+        "Ba to sebeleza Jesu mwa simu;",
+        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni liuluzwi! Mi ni tabile, tabo yaka ha i konwi;",
-        "Na ziba kuli kanya ya Hae, ha i zwi ku 'na kamita."
+        "Zwelen' lipatelo mu ba zume, mabele a ten' hala lihula,",
+        "Kenen' linzila mi mu ba tise, mu ba putele hae kwa halimu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Liuluzwi, Ni liuluzwi ki Ngunyana;",
-        "Liuluzwi, Ni mwan'a Hae wa kamita."
+        "Ba ba kutula bona ba kai?",
+        "Ba to sebeleza Jesu mwa simu;",
+        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni hupula Muliululi, ka lizazi kamukana;",
-        "Na mu binela ni sa kuzi, ni opela za lilato."
+        "Masimu a buzwize kai ni kai, lifasi li yemezi kutulo,",
+        "Bakutuli ki ba ba nyinyani, mi musebezi ki o mutuna."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Liuluzwi, Ni liuluzwi ki Ngunyana;",
-        "Liuluzwi, Ni mwan'a Hae wa kamita."
+        "Ba ba kutula bona ba kai?",
+        "Ba to sebeleza Jesu mwa simu;",
+        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mi na ziba nit a mubona, Mulena yo ni tabela;",
-        "Ya ni tokomela kamita, ku ni fa pina busihu."
+        "Mina batu mute ni litipa, mu kubukanye mabele 'moho;",
+        "Sebezen' mane Jesu a tahe, mu to abelwa kwa tabo ya Hae."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Liuluzwi, Ni liuluzwi ki Ngunyana;",
-        "Liuluzwi, Ni mwan'a Hae wa kamita."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Kuwani yaka ya bulena, I ni litezi mwa buze;",
-        "Hamoho ni ba ba lukile, nita yo ina ni Jesu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Liuluzwi, Ni liuluzwi ki Ngunyana;",
-        "Liuluzwi, Ni mwan'a Hae wa kamita."
+        "Ba ba kutula bona ba kai?",
+        "Ba to sebeleza Jesu mwa simu;",
+        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,53 +1,59 @@
 {
   "index": "325",
   "number": 325,
-  "title": "Sepiso Ya Niti",
+  "title": "Lizazi La Taha",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ka niti-niti Jesu wa ka, a ki munati za halimu,",
-        "Cwale ni na ni mucalifa, ni pepilwe since ka mali."
+        "Lizazi la ta ha ki le li tuna,",
+        "Lizazi la ta ha kwa pili,",
+        "Muta baezalibi ni ba kreste ba ketwa,",
+        "U itukiselize lona?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi;",
-        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi."
+        "U lukile? U lukile? U lukela mwa katulo, nji?",
+        "U lukile? U lukile? mwa katulo, nji?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Buineelo bo bu sepeha, ni yona tabo ka ku tala,",
-        "Mang'eloi a zwa halimu, ku tisa taba ya lilato."
+        "Lizazi la ta ha ki le li benya,",
+        "Lizazi la ta ha kwa pili,",
+        "Kono ki le linde ku ba ba lata Mulena,",
+        "U itukiselize lona?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi;",
-        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi."
+        "U lukile? U lukile? U lukela mwa katulo, nji?",
+        "U lukile? U lukile? mwa katulo, nji?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Buineelo bo bu sepeha, ni ku Mupulusi na taba,",
-        "Ni talime kwa lihalimu, mi ni tale ku luka kwa Hae."
+        "Lizazi la ta ha ki la maswabi,",
+        "Lizazi la ta ha kwa pili,",
+        "Muta baezalibi a ta utwa, 'A ku zwe fa',",
+        "U itukiselize lona?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi;",
-        "Taba ya ka ki ku opela, ku mu tumisa Mupulusi."
+        "U lukile? U lukile? U lukela mwa katulo, nji?",
+        "U lukile? U lukile? mwa katulo, nji?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

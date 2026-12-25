@@ -1,71 +1,38 @@
 {
   "index": "100",
   "number": 100,
-  "title": "Ki Tabo Ku Sebeleza Jesu",
+  "title": "Jesu Mulikani Tota",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ki tabo ku sebeleza Jesu,",
-        "Ku y'o sebeza ka ku lata,",
-        "Za na lutomezi kamukana,",
-        "Lu ta li sebeza ka sepo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu y'o sebeza, luye ka tabo, luye ka tabo",
-        "T & B;",
-        "(Lu y'o sebeleza Jesu, luye ka tabo, Ee, luye ka tabo)",
-        "Lu y'o sebeza, mwa simu ya Mulena.",
-        "T & B;",
-        "(Lu y'o sebeza, mwa simu ya Mulena)."
+        "Jesu mulikani tota, ku nga libi za luna!",
+        "Bunde bwa ku isa linto, ku yena ka tapelo!",
+        "Lu isinyeza ni kozo, lu inyandisa feela,",
+        "Lu sitwa ku isa linto ku yena ka tapelo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu bulele litaba ka tabo,",
-        "Za lilato la Hae kwa batu;",
-        "Jesu ya kanya inge Ndatahe,",
-        "U ta lu fa litohonolo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu y'o sebeza, luye ka tabo, luye ka tabo",
-        "T & B;",
-        "(Lu y'o sebeleza Jesu, luye ka tabo, Ee, luye ka tabo)",
-        "Lu y'o sebeza, mwa simu ya Mulena.",
-        "T & B;",
-        "(Lu y'o sebeza, mwa simu ya Mulena)."
+        "Kana luna ni miliko? Nji lu na ni manyando?",
+        "Lu sike lwa bilaela, lu a ise ku yena;",
+        "Kana mulikani uteni, ya lu ngisa manyando?",
+        "Lu fitise mifokolo ku yena ka tapelo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu latelele Mulena hande,",
-        "Lu zamaye mwa nzila ya Hae;",
-        "Ku isa batu ku Mupulusi,",
-        "Ku ba supeza ku Ngunyana."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu y'o sebeza, luye ka tabo, luye ka tabo",
-        "T & B;",
-        "(Lu y'o sebeleza Jesu, luye ka tabo, Ee, luye ka tabo)",
-        "Lu y'o sebeza, mwa simu ya Mulena.",
-        "T & B;",
-        "(Lu y'o sebeza, mwa simu ya Mulena)."
+        "Lwa fokola, lu imezwi, ki mutiyo butuna?",
+        "Jesu ki yena lukwakwa, alu lapele Yena;",
+        "Balikani ba ku nyenya? Lapela ku Mulena,",
+        "U ta ku nga mwa mazoho, a ku lobaze hande."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,65 +1,68 @@
 {
   "index": "132",
   "number": 132,
-  "title": "Kwa Halimu Tabo I Ten'",
+  "title": "Jesu Uni Buluke Pila Sifapano",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kwa halimu tabo i ten' kacenu,",
-        "Baken' sa mutu ya bakile;",
-        "U bone! Ndate Wa mu katanyeza,",
-        "U tabela mwana ya maswe."
+        "Jesu Uni buluke pil'a sifapano",
+        "Nukana ya bupilo, ye buba ku sona."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kanya! Man'eloi a bina;",
-        "Ki kanya! Ku lila lilimba,",
-        "Ki bun'ata bwa ba ba liuluzwi,",
-        "Ba opela pina ya tabo."
+        "Ki sifapano se ni lumba kamita;",
+        "Mane ni yo pumula mwa buse bwa nuka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kwa halimu tabo i ten' kacenu;",
-        "Muyambaeli u kutile;",
-        "Ee, mutu u lamu lezwi kwa sibi,",
-        "Mi u se a pepilwe sinca."
+        "Fa sifapano tota, ni boni lilato;",
+        "Fo ku benya lilungwe, le li ni bonisa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kanya! Man'eloi a bina;",
-        "Ki kanya! Ku lila lilimba,",
-        "Ki bun'ata bwa ba ba liuluzwi,",
-        "Ba opela pina ya tabo."
+        "Ki sifapano se ni lumba kamita;",
+        "Mane ni yo pumula mwa buse bwa nuka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Tumisa mukiti, tabo i ten',",
-        "Mang'eloi, hasanyen' tabo,",
-        "Bulela litaba! Isa kwa hule!",
-        "Se ku pepilwe mutu hape."
+        "Fa sifapano Jesu, ni bonise sona;",
+        "Ni tuse ku zamaya mwa tasi a sona."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kanya! Man'eloi a bina;",
-        "Ki kanya! Ku lila lilimba,",
-        "Ki bun'ata bwa ba ba liuluzwi,",
-        "Ba opela pina ya tabo."
+        "Ki sifapano se ni lumba kamita;",
+        "Mane ni yo pumula mwa buse bwa nuka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni 'ne fa sifapano, ka sepo kamita;",
+        "Ni fite fa likamba, mwa buse bwa nuka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki sifapano se ni lumba kamita;",
+        "Mane ni yo pumula mwa buse bwa nuka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,44 +1,56 @@
 {
   "index": "026",
   "number": 26,
-  "title": "Busihu Bo Bunde",
+  "title": "Hona Mo Ni Inezi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Busihu bo bu nde, ku li tuu, kwa kanya,",
-        "Fo ku pepezwi Jesu, mbututu ya kenile,",
-        "Lobala ka kozo, lobala ka kozo"
+        "Ni fela, ha nina kupo, ha i si mali a Jesu,",
+        "Ni kuli U ni bizize, Mwan'a Mulimu, na taha."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Busihu bo bu nde, lififi la fela,",
-        "Ba lisana ba utwa, Haleluya Mulena,",
-        "Kreste U pepilwe, Kreste U pepilwe."
+        "Ni fela ha ni liteli, Ku itapisa milatu,",
+        "Ki wena ya ni tapisa, mwan'a Mulimu, na taha."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Busihu bo bu nde, Jesu ki liseli,",
-        "Kanya ye zwa ku Ndate, Puluso ya lifasi,",
-        "Mulena ha pepwa, Mulena ha pepwa."
+        "Ni fela, na katazeha, ka baka la 'pilaelo",
+        "Ndwa mwa pilu ni ku saba, Mwan'a Mullimu, na taha."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Busihu bo bu nde, naleli ya kanya,",
-        "Lubine ni mang'eloi, Haleluya ku Jesu,",
-        "Kreste U pepilwe, Kreste U pepilwe."
+        "Ni fela, ni li sibofu, pono, maluo, kufola,",
+        "Ni fiwa ki wena zeo, Mwan'a Mulimu, na taha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ni fela, U n'amuhele, ni tapise, ni swalele;",
+        "Mi ni kolwa sepo ya hao, Mwan'a Mulimu, na taha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ni fela, lilato la hao, li folisize bumaswe;",
+        "Mi ni lata ku ba wa hao, Mwan'a Mulimu na taha."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

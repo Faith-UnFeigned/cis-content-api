@@ -1,44 +1,59 @@
 {
   "index": "158",
   "number": 158,
-  "title": "Lizazi Li Fa Fasi",
+  "title": "Akufa, Zazi La Tabo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lizazi li nata 'fasi se busile,",
-        "Pina ya malungwe i kala ka wena,",
-        "Lu ka na lu opela nako ni nako."
+        "Kutulo ya lifasi i kaufi,",
+        "Mulena biza ba kutuli ba Hao,",
+        "Hule, kaufi mabel'a buzwize,",
+        "A litezi kutulo Jesu ha ta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akufa - zazi - u tute - mang'ata",
+        "A ise - kwa lihalimu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ne lu bona lato la Hao ka butuna,",
-        "Limpo za Hao ki ze nca mun'a liseli,",
-        "Musa tuna wa Hao U tezi kai ni kai."
+        "Ku sa kwa tabo ye si key a fela,",
+        "Ku nze ku sutelela ka lilimo,",
+        "Mabele a hasanyizwe ki sibi.",
+        "A putwe 'tabula li si ka fita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Akufa - zazi - u tute - mang'ata",
+        "A ise - kwa lihalimu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha lu zibi matomola a ka ba ten',",
-        "Ten' pilu ye lata Mulena i tabe,",
-        "Mutu Ya ku sebeleza u ka bina."
+        "Ko ku nde ku sebeza ka lilato,",
+        "Nukana i ten' ye zwa halimu.",
+        "Lu memwa ni ku hohwa ki lilato,",
+        "Mwa simu ya miselo ye makaza."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Kanya i be ku Mulena ni ku mwana,",
-        "Ni moya ya kenile ku yak u ile,",
-        "Kanya i be ku Mulimu wa kamita."
+        "Akufa - zazi - u tute - mang'ata",
+        "A ise - kwa lihalimu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

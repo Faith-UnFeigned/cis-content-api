@@ -1,38 +1,53 @@
 {
   "index": "224",
   "number": 224,
-  "title": "Mupulusi Lu Lumba Libizo La Hao",
+  "title": "Musa Wa Ndata Luna Wa Kanya",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mupulusi hape lwa opela,",
-        "Pina ya luna ya kauhano,",
-        "Lu tohonolofazwe ki Wena,",
-        "Lwa kubama ku litela Wena."
+        "Musa wa Ndate wa kanya, O zwa mwa ndu ya kanya,",
+        "Mi lu fiwa puluko ya liseli fa likamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maseli ake a tuke, a bonise kwa hule,",
+        "Tusa ba ba mwa lififi, bate ba pulusiwe."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu fe sepiso ha li ya kwa Hae,",
-        "Ha lu zuha ni ha lu lobala,",
-        "Sileleza milomo ya luna,",
-        "Ha lu se lu ka zwa mwa ndu ya Hao."
+        "Lififi la sibi li ten', mandinda a tuuma,",
+        "Meto a nyolezwi liseli le li fa likamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maseli ake a tuke, a bonise kwa hule,",
+        "Tusa ba ba mwa lififi, bate ba pulusiwe."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U lu fe kozo mwa bupilo bo,",
-        "U lu omba-ombe mwa maswabi,",
-        "Ha U tali; ku se ku felile.",
-        "U lu bizeze mwa kozo ya Hao."
+        "Bonisa liseli la hao ku mutu ya lwelile,",
+        "Ya lika ku bata nzila mwa lififi u ta shwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Maseli ake a tuke, a bonise kwa hule,",
+        "Tusa ba ba mwa lififi, bate ba pulusiwe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

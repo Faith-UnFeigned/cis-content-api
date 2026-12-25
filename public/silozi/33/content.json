@@ -1,76 +1,68 @@
 {
   "index": "033",
   "number": 33,
-  "title": "Fa Makamba A Jodani",
+  "title": "Wa Ni Etelela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Fa makamba a Jodani ni yema ni bona",
-        "Naha yende  ya Kanana, ko ku nzi maluwo."
+        "Jesu wa ni etelele, ki manzwi a ku silisa!",
+        "Kaufela ze ni eza, lizoho la hae li ku 'na."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu yo pumula mwa naha yende,",
-        "Ili mwa buse bwa likamba,",
-        "Lu opela pina ya Mushe ni Jesu,",
-        "Lu ta yo ina kamita."
+        "Jesu, wa ni etelela, ka lizoho la hae luli;",
+        "Ni ta ba mulateleli, yena wa ni etelela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mwa ma bala a ma tuna, lizazi la kanya,",
-        "Jesu, lizazi Wa lena, U zwisa busihu."
+        "Mwa lififi le li li wi, ni mwa sibaka se sinde;",
+        "Ni mwa mezi a ku nyanda, lizoho la hae li ku 'na."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu yo pumula mwa naha yende,",
-        "Ili mwa buse bwa likamba,",
-        "Lu opela pina ya Mushe ni Jesu,",
-        "Lu ta yo ina kamita."
+        "Jesu, wa ni etelela, ka lizoho la hae luli;",
+        "Ni ta ba mulateleli, yena wa ni etelela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni fita lili mwa buse, ni fiwe mbuyoti?",
-        "Ni ka bona Ndate lili, ni ku yo pumula?"
+        "Na ku swala mwa lizoho, ni sa tongi ni ku swaba;",
+        "Ni kolwa ka ze ni bona, kakuli wa ni etelela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu yo pumula mwa naha yende,",
-        "Ili mwa buse bwa likamba,",
-        "Lu opela pina ya Mushe ni Jesu,",
-        "Lu ta yo ina kamita."
+        "Jesu, wa ni etelela, ka lizoho la hae luli;",
+        "Ni ta ba mulateleli, yena wa ni etelela."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "I tabile pilu ya ka, Ha i sa ina mo,",
-        "Ni ha ni sila ka tata, ka bundume na ya."
+        "Ha ni feza musebezi, ha ni ka koma ka wena;",
+        "Ha ni na ku saba lifu, u ni silisa Jordani."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu yo pumula mwa naha yende,",
-        "Ili mwa buse bwa likamba,",
-        "Lu opela pina ya Mushe ni Jesu,",
-        "Lu ta yo ina kamita."
+        "Jesu, wa ni etelela, ka lizoho la hae luli;",
+        "Ni ta ba mulateleli, yena wa ni etelela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

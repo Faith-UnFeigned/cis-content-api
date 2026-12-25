@@ -1,83 +1,53 @@
 {
   "index": "173",
   "number": 173,
-  "title": "Lu Zuse Hape",
+  "title": "O Ka Tumelo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lwa lumba, Ndate, ka ku lu fa mwana,",
-        "Jesu ya shwile A ya kwa halimu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Aleluya! U lumbiwe, Aleluya: Amen!",
-        "Aleluya! U lumbiwe, lu zuse hape."
+        "O, tumelo ye sa komwi ki lila ze n'ata,",
+        "Ye sa koni ku njanjiswa ki bumwelwa,",
+        "Kapa bufuzana, bumai, bumwelwa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lwa lumba, Ndate, ka baka la Moya,",
-        "O lu bonisize Mulena Jesu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Aleluya! U lumbiwe, Aleluya: Amen!",
-        "Aleluya! U lumbiwe, lu zuse hape."
+        "Ye sike ya n'on'oleha ni ha i likiwa,",
+        "Mi ka nako ya maswabi ni butuku,",
+        "I sama ku Jesu, I sama ku Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kanya , ku lumbwa, li be ku ngunyana,",
-        "Ya n'a shimbile milatu ya luna."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Aleluya! U lumbiwe, Aleluya: Amen!",
-        "Aleluya! U lumbiwe, lu zuse hape."
+        "Tumelo ye halaleha, ha miliko i ta;",
+        "Mwa n'alelwa ha i sabi, ha i sabi,",
+        "Ha i na nonge ni Ha ku li lififi."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Kanya, ku lumbwa, li be ku Mulimu,",
-        "Ya s'a lu kutiselize mwa nzila."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Aleluya! U lumbiwe, Aleluya: Amen!",
-        "Aleluya! U lumbiwe, lu zuse hape."
+        "Lisisinyeho za 'fasi, ha li ipwenkisi,",
+        "Ha i tibiswi ki buhali kwa sibi,",
+        "Kapa butata ni mashano a sona."
       ]
     },
     {
       "type": "verse",
       "index": 5,
       "lines": [
-        "Lu zuze hape, u lu fe lilato;",
-        "U tumbule mulilo mwa pilu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Aleluya! U lumbiwe, Aleluya: Amen!",
-        "Aleluya! U lumbiwe, lu zuse hape."
+        "Jesu ni fe tumelo ye cwale ka yona ye,",
+        "Kuli ni te ni ikole limbuyoti,",
+        "Za ku ya ku ile, za ku ya ku ile."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

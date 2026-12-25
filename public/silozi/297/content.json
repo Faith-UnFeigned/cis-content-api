@@ -1,68 +1,65 @@
 {
   "index": "297",
   "number": 297,
-  "title": "Ni Ta Opela Za Lilato La Jesu",
+  "title": "Ku Na Ni Ya Latile Ku Ni Shwela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni bina (ni bina) za lilato , la Jesu (la Jesu) Ya ni shwezi;",
-        "A zwa kwa (a zwa kwa) lihalimu, A shwa fa kalvary."
+        "Ku na ni ya latile ku ni shwela,",
+        "Kuli nay a cwana ni pile,",
+        "Mi na latile ku ya fa sifapano,",
+        "Kuli a ni swalele libi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni bina (ni bina) za Hae Jesu, ni 'lato (ni 'lato), la kamita,",
-        "U shwile (U shwile) ku pulusa, ni bine za lilato."
+        "Li kokotezwi fa sifapano sa Hae,",
+        "Mi U latile kuli lwala,",
+        "Ka pilu-butuku A ya sifapano;",
+        "Ten' a lwala libi za ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni si ka (ni si ka) lila kale, Jesu u (Jesu U) ni lilezi;",
-        "Ni si ka (ni si ka) kupa kale, U ni lapelezi."
+        "U musa, lilato ni pilu telele;",
+        "Ha tapisa pilu ye maswe,",
+        "Ha kun a nyazo, na ziba ni kuluzwi,",
+        "Libi za ka li kokotezwi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni bina (ni bina) za Hae Jesu, ni 'lato (ni 'lato), la kamita,",
-        "U shwile (U shwile) ku pulusa, ni bine za lilato."
+        "Li kokotezwi fa sifapano sa Hae,",
+        "Mi U latile kuli lwala,",
+        "Ka pilu-butuku A ya sifapano;",
+        "Ten' a lwala libi za ka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Butungi (butungi) bwa lilato, bo li sa (bo li sa) zibi 'fasi.",
-        "Libi za (libi za) ka ze maswe, li eziwe ze sweu."
+        "Ni ta kumalela Mupulusi waka,",
+        "Mi ni ta zamaya ka tabo,",
+        "Ka lipina mwa mulomo ni mwa pilu,",
+        "Kakuli ni swalezwi libi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni bina (ni bina) za Hae Jesu, ni 'lato (ni 'lato), la kamita,",
-        "U shwile (U shwile) ku pulusa, ni bine za lilato."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ha ku na (ha ku na) bunde ku na, Bwa na ka (bwa na ka) ni latela;",
-        "Jesu U (Jesu U) ni hapile, tusa ni ku late."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni bina (ni bina) za Hae Jesu, ni 'lato (ni 'lato), la kamita,",
-        "U shwile (U shwile) ku pulusa, ni bine za lilato."
+        "Li kokotezwi fa sifapano sa Hae,",
+        "Mi U latile kuli lwala,",
+        "Ka pilu-butuku A ya sifapano;",
+        "Ten' a lwala libi za ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

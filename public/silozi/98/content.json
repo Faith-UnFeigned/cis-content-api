@@ -1,83 +1,68 @@
 {
   "index": "098",
   "number": 98,
-  "title": "Ki Mali Feela",
+  "title": "Nibe Ni Muliululi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni tapiswa kinto man'i? Mali a Mulena feela;",
-        "Ni keniswa ki nto man'i? Mali a Mulena feela."
+        "Ni tokwa muliululi, ya ta ni zamaisa;",
+        "Ni mu bate fa kaufi, a ni beye mazoho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ki mali a Jesu, A ni kenisize;",
-        "Ha kuna siliba, Mali a Mulena feela."
+        "Ha ni sabi bu maswe, a ni ise kwa lata.",
+        "Ni ta ya ni sa tongoki, nit a mu latelela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Se si ka ni tapisa, Mali a Mulena feela;",
-        "Ni kupa ku swalelwa, Mali a Mulena feela."
+        "Ni tokwa muliululi, ni tiye mwa tumelo;",
+        "Ki yena ya omba-omba, mo ku sa koni mutu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ki mali a Jesu, A ni kenisize;",
-        "Ha kuna siliba, Mali a Mulena feela."
+        "Ha ni sabi bu maswe, a ni ise kwa lata.",
+        "Ni ta ya ni sa tongoki, nit a mu latelela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha luna ku kutiswa, Mali a Mulena feela;",
-        "Ni si ka eza bunde, Mali a Mulena feela."
+        "Ni tokwa muliululi, mwa bupilo bo bwa ka;",
+        "Mwa ng'alelwa ni mwa tabo, mwa ndwa ni mwa muzeko."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ki mali a Jesu, A ni kenisize;",
-        "Ha kuna siliba, Mali a Mulena feela."
+        "Ha ni sabi bu maswe, a ni ise kwa lata.",
+        "Ni ta ya ni sa tongoki, nit a mu latelela."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Sepo ya ka ni kozo, Mali a Mulena feela;",
-        "Tukelo ya ka kiye, Mali a Mulena feela."
+        "Ni tokwa muliululi, ya ni supeza nzila;",
+        "Ni yo fita kwa Jodani, ni yo fita mwa buse."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ki mali a Jesu, A ni kenisize;",
-        "Ha kuna siliba, Mali a Mulena feela."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Kanya! Kanya! Na bina, Mali a Mulena feela;",
-        "Ni tisa toko yaka, Mali a Mulena feela."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ki mali a Jesu, A ni kenisize;",
-        "Ha kuna siliba, Mali a Mulena feela."
+        "Ha ni sabi bu maswe, a ni ise kwa lata.",
+        "Ni ta ya ni sa tongoki, nit a mu latelela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

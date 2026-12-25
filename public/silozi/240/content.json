@@ -1,48 +1,56 @@
 {
   "index": "240",
   "number": 240,
-  "title": "Mutomo Wa Keleke",
+  "title": "Bona Mupulusi Fa Munyako",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mutomo wa keleke ki Jesu Mulena,",
-        "Mi ki pupo ye nca ka mali ni ka linzwi,",
-        "A to i bata kuli ibe munyaliwa,",
-        "U i lekile ka mali, A to i shwela."
+        "Ki yo Jesu fa Munyako, U kokota ka bunolo,",
+        "Seli nako a litezi, U sike wa mu swabisa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ba ba ketilwe fa fasi ki ba li ban'wi,",
-        "Mulena a li bu n'wi, tumelo ni sepo,",
-        "I lumba Jesu, i ca sico si li si n'wi,",
-        "I matela sepo i li n'wi ni sishemo."
+        "U li u leke ku Yena, Gauda ni liapalo,",
+        "U alafe meto a hao, U zwise sibi ku wena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Batu ni ha ba i soma manyando a yona,",
-        "Ni ha lila li ka tuba licwe la yona,",
-        "Basepehi ka tumelo ba li, 'ki li li?'",
-        "Busihu bwa matomola bu se bu ta sa."
+        "A ku utwe linzwi la Hae, U ku fa buiketelo,",
+        "Wena u muezalibi, kin' ha u sa fetuhi."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ku sebeza, maswenyeho ni lindwa za ten',",
-        "Mi i litezi kozo ya ku ya ku ile,",
-        "Ku fitela i boniswa pono ya kanya,",
-        "Mi ka tulo keleke i ta ba mwa kozo."
+        "U sa feza musebezi, Ha a sa lu lapelela,",
+        "Yali sila a be cwalo, ya lukile a be cwalo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "U kolobiswa ki puka, U kupa pilu ya hao,",
+        "Zuha U mu kwalulele; mu bize ate ku wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "U mu lisele a kene, u pumule fa pila Hae,",
+        "Ka kopano ye munati, u ta lalela ni Yena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,56 +1,64 @@
 {
   "index": "034",
   "number": 34,
-  "title": "Fa Sifapano",
+  "title": "Muta Kozo I Tala Nzila Ya Ka",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu U suluzi mali, a shwa Mulen'a ka,",
-        "A itoboha mi a shwa, kuli ni puluswe."
+        "Muta kozo i tala nzila ya ka, mu ta ni nzi mwa manyando;",
+        "Kai ni kai, u ize ni n'o li, 'ki hande, ki hande mwa moyo'."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Fa sifapano ne ni boni liseli,",
-        "Ni mulwalo mwa pilu wa lulwa (wa lulwa),",
-        "Ka tumelo na bona liseli, mi cwale ni se ni tabile."
+        "Ki hande . Mwa moyo'.. ki hande, ki hande mwa moyo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ne' li ka likezo zaka, ha shwile fa kota,",
-        "Makeke. Lilato, musa, ki ze fitisisa."
+        "Ni ha satani a ta ni miliko, sepo ya ka ki ye tuna;",
+        "Jesu u boni ku palelwa kwa ka, mi u na shwezi moyo waka."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Fa sifapano ne ni boni liseli,",
-        "Ni mulwalo mwa pilu wa lulwa (wa lulwa),",
-        "Ka tumelo na bona liseli, mi cwale ni se ni tabile."
+        "Ki hande . Mwa moyo'.. ki hande, ki hande mwa moyo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Maikuto a maswabi, ha koni ku lifa,",
-        "Ki na yo Mulena ni ta ni li fela fela"
+        "Muhupulo o munde ki o cwale, libi za ka kaufela;",
+        "Li fa sifapano, ha ni sa li nga, tumisa Jesu, moyo wa ka."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Fa sifapano ne ni boni liseli,",
-        "Ni mulwalo mwa pilu wa lulwa (wa lulwa),",
-        "Ka tumelo na bona liseli, mi cwale ni se ni tabile."
+        "Ki hande . Mwa moyo'.. ki hande, ki hande mwa moyo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mulena aku akufe kutaha, lihalimu li ka putwa;",
+        "Pata i ta lila, Jesu u ta ta, ku cwalo, ki hande mwa mayo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki hande . Mwa moyo'.. ki hande, ki hande mwa moyo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

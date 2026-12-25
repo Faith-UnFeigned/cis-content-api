@@ -1,65 +1,83 @@
 {
   "index": "027",
   "number": 27,
-  "title": "Cala Kakusasana",
+  "title": "Lu Zuse Hape",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Cala kakusasa', lipeu za musa",
-        "Cala musihali ni manzibua,",
-        "Yemela kutulo, nako ya kutulo,",
-        "Lu ta ta ka tabo, tisa man'ata."
+        "Lwa lumba, Ndate, ka ku lu fa mwana,",
+        "Jesu ya shwile A ya kwa halimu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Tisa mang'ata, tisa mang'ata,",
-        "Lu ta ta ka tabo, tisa mang'ata;",
-        "Tisa mang'ata, tisa mang'ata,",
-        "Lu ta ta ka tabo, tisa mang'ata."
+        "Aleluya! U lumbiwe, Aleluya: Amen!",
+        "Aleluya! U lumbiwe, lu zuse hape."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu cale mwa liseli, ni mwa lififi,",
-        "Lusa sabi malu kappa salami;",
-        "Mi kapili-pili kutulo ya fela,",
-        "Lu ta ta ka tabo, tisa mang'ata;"
+        "Lwa lumba, Ndate, ka baka la Moya,",
+        "O lu bonisize Mulena Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Tisa mang'ata, tisa mang'ata,",
-        "Lu ta ta ka tabo, tisa mang'ata;",
-        "Tisa mang'ata, tisa mang'ata,",
-        "Lu ta ta ka tabo, tisa mang'ata."
+        "Aleluya! U lumbiwe, Aleluya: Amen!",
+        "Aleluya! U lumbiwe, lu zuse hape."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "A lu ye lu lila, lu calela Jesu,",
-        "Ni ha, moya wa luna u ka nyanda;",
-        "Lu feza ku lila, lu ta amuhelwa,",
-        "Lu ta ta ka tabo, tisa mang'ata;"
+        "Kanya , ku lumbwa, li be ku ngunyana,",
+        "Ya n'a shimbile milatu ya luna."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Tisa mang'ata, tisa mang'ata,",
-        "Lu ta ta ka tabo, tisa mang'ata;",
-        "Tisa mang'ata, tisa mang'ata,",
-        "Lu ta ta ka tabo, tisa mang'ata."
+        "Aleluya! U lumbiwe, Aleluya: Amen!",
+        "Aleluya! U lumbiwe, lu zuse hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kanya, ku lumbwa, li be ku Mulimu,",
+        "Ya s'a lu kutiselize mwa nzila."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! U lumbiwe, Aleluya: Amen!",
+        "Aleluya! U lumbiwe, lu zuse hape."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Lu zuze hape, u lu fe lilato;",
+        "U tumbule mulilo mwa pilu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Aleluya! U lumbiwe, Aleluya: Amen!",
+        "Aleluya! U lumbiwe, lu zuse hape."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,48 +1,84 @@
 {
   "index": "197",
   "number": 197,
-  "title": "Muenyi U Fa Munyako",
+  "title": "Ha Ku Na Ku Ba Ni Musindi Wa Lififi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Muenyi U fa munyako, kwa (Mulen'a kene) lula (Jesu A kene);",
-        "Ki kale a yemi ten'i kwa (Mulen'a kene) lula (Jesu A kene);",
-        "Kwa lula Ha si ka ya, Mulena Ya kenile;",
-        "Jesu Mwana Mulimu, kwa (Mulen'a kene) lula (Jesu A kene)."
+        "Ku sa sili sika Jesu h'a ta,",
+        "Ku sa sili sika Jesu h'a ta;",
+        "Ku sa sili sika Jesu h'a ta;",
+        "U ka to puta ba Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ka to puta ba Hae.",
+        "U ka to puta ba Hae.",
+        "Ku sa sili sika Jesu h'a ta;",
+        "U ka to puta ba Hae."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kwa lula pilu ya hao, A . (Mulen'a kene) lula (Jesu A kene);",
-        "Ha u liyeha way a, kwa (Mulen'a kene) lula (Jesu A kene);",
-        "Kwalulela muzwale U ta ku sileleza;",
-        "A be ni wena 'mita, kwa (Mulen'a kene) lula (Jesu A kene)."
+        "Ku sina maswabi Jesu wa ta,",
+        "Ku sina maswabi Jesu wa ta,",
+        "I ta ba musa wa kalaleho,",
+        "Ha ka to puta ba Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ka to puta ba Hae.",
+        "U ka to puta ba Hae.",
+        "Ku sa sili sika Jesu h'a ta;",
+        "U ka to puta ba Hae."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ki kuli wa mu utwa, kwa (Mulen'a kene) lula (Jesu A kene)?",
-        "Cwale ukete Yena, kwa (Mulen'a kene) lula (Jesu A kene);",
-        "U yemi fa munyako, u ku tiseza tabo;",
-        "Mu mu lapele Yena, kwa (Mulen'a kene) lula (Jesu A kene)."
+        "Ha kuna sililo Jesu h'a ta,",
+        "Ha kuna sililo Jesu h'a ta,",
+        "Ki kutulo yende muta a ta,",
+        "Ku puta bana ba Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ka to puta ba Hae.",
+        "U ka to puta ba Hae.",
+        "Ku sa sili sika Jesu h'a ta;",
+        "U ka to puta ba Hae."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mu amuhele cwale, kwa (Mulen'a kene) lula (Jesu A kene);",
-        "U taeza mukiti, kwa (Mulen'a kene) lula (Jesu A kene);",
-        "U ka swalela libi ku zwiswe za lifasi;",
-        "A ku ise 'halimu, kwa (Mulen'a kene) lula (Jesu A kene)."
+        "I tab a 'pina za 'tumeliso,",
+        "I tab a 'pina za 'tumeliso,",
+        "Ni kopano ya tabo Ha ka ta,",
+        "Ku puta bana na Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ka to puta ba Hae.",
+        "U ka to puta ba Hae.",
+        "Ku sa sili sika Jesu h'a ta;",
+        "U ka to puta ba Hae."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

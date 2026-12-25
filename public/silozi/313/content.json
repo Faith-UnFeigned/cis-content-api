@@ -1,53 +1,38 @@
 {
   "index": "313",
   "number": 313,
-  "title": "O Ka Tumelo",
+  "title": "Lifasi La Ndate",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "O, tumelo ye sa komwi ki lila ze n'ata,",
-        "Ye sa koni ku njanjiswa ki bumwelwa,",
-        "Kapa bufuzana, bumai, bumwelwa."
+        "Ki 'fasi la Ndate, ni utwa ka zebe,",
+        "Libupiwa za opela, ni utwa munati,",
+        "Ki 'fasi la Ndate na ipumulela,",
+        "Ha ni bona libupiwa, ni bona maat-a Hae."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ye sike ya n'on'oleha ni ha i likiwa,",
-        "Mi ka nako ya maswabi ni butuku,",
-        "I sama ku Jesu, I sama ku Jesu."
+        "Ki 'fasi la Ndate, nyunywani za lumba,",
+        "Liseli ni lipalisa li lumba Mubupi,",
+        "Ki 'fasi la Ndate, U kanya ku ze nde,",
+        "Na mu utwa mwa bucwani, U bulela ni na."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Tumelo ye halaleha, ha miliko i ta;",
-        "Mwa n'alelwa ha i sabi, ha i sabi,",
-        "Ha i na nonge ni Ha ku li lififi."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Lisisinyeho za 'fasi, ha li ipwenkisi,",
-        "Ha i tibiswi ki buhali kwa sibi,",
-        "Kapa butata ni mashano a sona."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Jesu ni fe tumelo ye cwale ka yona ye,",
-        "Kuli ni te ni ikole limbuyoti,",
-        "Za ku ya ku ile, za ku ya ku ile."
+        "Ki 'fasi la Ndate, 'sike na libala,",
+        "Bumaswe ni ha bu li ten', Mulimu wa busa,",
+        "Ki 'fasi la Ndate, ni ka swabiswa kin'?",
+        "Mahalimu A mu lumbe, lifasi li tabe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

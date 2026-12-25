@@ -1,40 +1,76 @@
 {
   "index": "077",
   "number": 77,
-  "title": "Jesu U Ta Busa",
+  "title": "Ni Lata Ku Bulela Likande",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu U busa ko 'zazi, li sweli ku no fitanga,",
-        "U busa ka kai ni ka kai, mane kweli ibe siyo."
+        "Ni lata ku bulela likande le linde,",
+        "Ki la Jesu ni kanya, ni lilato la Hae;",
+        "Ni lata ku kandeka, kakuli na ziba;",
+        "Ki likande la niti, ku fita amang'wi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni lata ku kandeka, ni li eze lushango,",
+        "Ku bulela likande la 'lato la Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kwa mutulo ni kwa mboela, Nabi za mu kubamela,",
-        "Ba kwa wiko ba mulumba, lisinyi ba utwa linzwi."
+        "Ni lata ku bulela manzwi a makaza,",
+        "Ki a fita matangu, ku fita litolo;",
+        "Ni lata ku kandeka, mi a ni tusize,",
+        "Mi ki lona libaka ha ni ku zibisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni lata ku kandeka, ni li eze lushango,",
+        "Ku bulela likande la 'lato la Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Tapelo i ye ku Yena, litumbo li ye ku Yena,",
-        "Libizo la Hae le linde, li ka hupulwa ka zazi."
+        "Ni lata ku bulela, bunde ku li peta,",
+        "Ka nako ni nako, li munati-nati;",
+        "Ni lata ku zibisa, ba ba sika utwa,",
+        "Likande la puluso, lizwa mwa Bibele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni lata ku kandeka, ni li eze lushango,",
+        "Ku bulela likande la 'lato la Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ba macaba ni mibuso ba ta opela ka za Hae,",
-        "Bana ba ta Mu lumbeka, ka limbuyoti za ba fa."
+        "Ni lata ku bulela ku ba ba li ziba,",
+        "Ni bona ba nyolilwe, cwalo ka ba bang'wi,",
+        "Muta ni 'nzi ku Jesu, ni opela pina,",
+        "Yona taba ya kale, ye ne ni latile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni lata ku kandeka, ni li eze lushango,",
+        "Ku bulela likande la 'lato la Jesu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

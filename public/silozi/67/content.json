@@ -1,38 +1,72 @@
 {
   "index": "067",
   "number": 67,
-  "title": "Jesu Mulisana Yo Munde",
+  "title": "Lu Tahe Luna Ba Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu Mulisana yo munde u lu etelele ka bunolo,",
-        "Lu cele mwa machelo a mande, ni mwa sakana,",
-        "Jesu ya litohonolo, Wena ya lu lekile;",
-        "Jesu ya litohonolo,Wena ya lu lekile."
+        "Lu tahe ba Jesu, lu tumise tabo,",
+        "Lu t'o opela hamoho, Lu t'o opela hamoho,",
+        "Lu umbe lubona, lu umbe lubona."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ya kwa sioni, kwa sioni yo munde-nde",
+        "Lu zamaya kwa sioni, munzi o munde wa Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu ba Hao, lu eze bana, lisa nzila ya luna,",
-        "U lu lise lu mwa sibi, lu bate lwa timela,",
-        "Jesu ya litohonolo, Utwa ha lu lapela;",
-        "Jesu ya litohonolo, Utwa ha lu lapela."
+        "Ba hane ku bina, ba ba sa mu zibi;",
+        "Kono bana ba Mulena, Kono bana ba Mulena,",
+        "Ba hasanye tabo, ba hasanye tabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ya kwa sioni, kwa sioni yo munde-nde",
+        "Lu zamaya kwa sioni, munzi o munde wa Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U lu sepisize kuli, u ta lu amuhela,",
-        "Muhau u ta lu lukulula, u lu matafaze,",
-        "Jesu ya litohonolo, lu ta kuta ku Wena;",
-        "Jesu ya litohonolo, lu ta kuta ku Wena."
+        "Munzi wa Sione, ku 'nzi ze munati,",
+        "Pili lu sika y'o fita, pili lu sika y'o fita",
+        "Mwa linzila zende, Mwa linzila zende."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ya kwa sioni, kwa sioni yo munde-nde",
+        "Lu zamaya kwa sioni, munzi o munde wa Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku ate lipina, ku takulwe mioko;",
+        "Lu hata mubu wa Jesu, Lu hata mubu wa Jesu,",
+        "Ku ya kwa halimu, Ku ya kwa halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ya kwa sioni, kwa sioni yo munde-nde",
+        "Lu zamaya kwa sioni, munzi o munde wa Jesu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

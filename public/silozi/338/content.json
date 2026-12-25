@@ -1,44 +1,84 @@
 {
   "index": "338",
   "number": 338,
-  "title": "Tahen' Mina Ba Sepehi",
+  "title": "Fa Lilundu Kwa Hule-hule",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mute basepehi ka tabo ni tulo;",
-        "A mu tahe kwa Betelehema,",
-        "Mu to mu bona Mulen'a mang'eloi,"
+        "Fa lilundu ne ku yemi sifapano,",
+        "Sa poniso ya manyando,",
+        "Mi na si lata kakuli Ya lateha,",
+        "Ki fa shwezi baezalibi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mu te lu to Mu lumba,",
-        "Mu te lu to Mu lumba,",
-        "Mu te lu to Mu lumba,",
-        "Mulena."
+        "Ni ta babaza sifapano,",
+        "Mane ni yo lula mutiyo,",
+        "Ni kumalele sifapano,",
+        "Mi i ten i fiwe mushukwe."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu lumba Mulena Yena Ya pepilwe,",
-        "Jesu, litumbo li be ku Wena,",
-        "Linzwi la Ndate li tile mwa batu."
+        "Si fapano se si nyefulwa ki batu,",
+        "Si se si makaza ku na,",
+        "Ngunyana Ya Mulimu na siile kanya,",
+        "Ku to shwela fa kalvari."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mu te lu to Mu lumba,",
-        "Mu te lu to Mu lumba,",
-        "Mu te lu to Mu lumba,",
-        "Mulena."
+        "Ni ta babaza sifapano,",
+        "Mane ni yo lula mutiyo,",
+        "Ni kumalele sifapano,",
+        "Mi i ten i fiwe mushukwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ku sona sifapano se si tezi mali,",
+        "Ni bona bunde fa ten',",
+        "Kakuli Jesu kona fa na shwezi ten',",
+        "Kuli a to ni kenisa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta babaza sifapano,",
+        "Mane ni yo lula mutiyo,",
+        "Ni kumalele sifapano,",
+        "Mi i ten i fiwe mushukwe."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni ta ba ni niti kwa sifapano se,",
+        "Ni nge maswabi a sona,",
+        "Mi u ta ni biza kuli niye kwa hae,",
+        "Ni be ni Yena mwa kanya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta babaza sifapano,",
+        "Mane ni yo lula mutiyo,",
+        "Ni kumalele sifapano,",
+        "Mi i ten i fiwe mushukwe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,68 +1,53 @@
 {
   "index": "285",
   "number": 285,
-  "title": "Ni Kwa Lulezwi Munyako",
+  "title": "Ku Na Ni Sibaka Sa Pumulo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Munyako u kwaluluzwi, ki munyako o benya;",
-        "Ku benya kwa sifapano, ko ku tiswa ki Jesu."
+        "Ku na ni pumulo yende, fa kaufi ni Ndate,",
+        "Ten' sibi ha si fenyi, fa kaufi ni Ndate."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
-        "Ku na, ku na, u kwalulezwi na."
+        "O, Jesu Mupulusi, Ya zwa ku Mulimu,",
+        "Lu swale lu litezi, fa kaufi ni Ndate."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Munyako u kwalulezwi, ba ba bata puluso,",
-        "Baluwi ni bafusana, nib a mifuta-futa."
+        "Sibaka se sinde si ten', fa kaufi ni Ndate,",
+        "Mo lu kopana ni Jesu, fa kaufi ni Ndate."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
-        "Ku na, ku na, u kwalulezwi na."
+        "O, Jesu Mupulusi, Ya zwa ku Mulimu,",
+        "Lu swale lu litezi, fa kaufi ni Ndate."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Zamaya mwa hal'a lila, munyako u kwaluzwi;",
-        "Amuhela sifapano, u fumane mushukwe."
+        "Sibaka sa tukuluho, fa kaufi ni Ndate,",
+        "'Baka sa tabo ni kozo, fa kaufi ni Ndate."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
-        "Ku na, ku na, u kwalulezwi na."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Mwani mwa buse bwa nuka, lu lula sifapano;",
-        "Lu nge husi ya bulena, lu mu late hahulu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
-        "Ku na, ku na, u kwalulezwi na."
+        "O, Jesu Mupulusi, Ya zwa ku Mulimu,",
+        "Lu swale lu litezi, fa kaufi ni Ndate."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

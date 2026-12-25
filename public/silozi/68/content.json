@@ -1,68 +1,83 @@
 {
   "index": "068",
   "number": 68,
-  "title": "Jesu Muliululi Waka",
+  "title": "Liuluzwi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu Mupulusi wa ka, U pina ya ka,",
-        "Mupulusi ni mutusi mwa liziezi."
+        "Na lata ku bulela kuli ni liuluzwi ki Ngunyana;",
+        "Ni liuluzwi ka musa-tuna, ni mwan'a Hae wa kamita."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu Mupulusi wa ka na ku opela,",
-        "Ha ni na mulikani, ya swana ni Wena."
+        "Liuluzwi, Ni liuluzwi ki Ngunyana;",
+        "Liuluzwi, Ni mwan'a Hae wa kamita."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ki Wena sepo ya ka, lilimo kaufela,",
-        "U nz'o li pina ya ka, mwa hal'a lififi."
+        "Ni liuluzwi! Mi ni tabile, tabo yaka ha i konwi;",
+        "Na ziba kuli kanya ya Hae, ha i zwi ku 'na kamita."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu Mupulusi wa ka na ku opela,",
-        "Ha ni na mulikani, ya swana ni Wena."
+        "Liuluzwi, Ni liuluzwi ki Ngunyana;",
+        "Liuluzwi, Ni mwan'a Hae wa kamita."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni sepile ku Wena Mupulusi wa ka,",
-        "U wa butokwa ku fita lika kaufela."
+        "Ni hupula Muliululi, ka lizazi kamukana;",
+        "Na mu binela ni sa kuzi, ni opela za lilato."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu Mupulusi wa ka na ku opela,",
-        "Ha ni na mulikani, ya swana ni Wena."
+        "Liuluzwi, Ni liuluzwi ki Ngunyana;",
+        "Liuluzwi, Ni mwan'a Hae wa kamita."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ki Wena tabo ya ka mwa lifasi la sibi,",
-        "Ni yo taba ni Wena, ni kwa lihalimu."
+        "Mi na ziba nit a mubona, Mulena yo ni tabela;",
+        "Ya ni tokomela kamita, ku ni fa pina busihu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu Mupulusi wa ka na ku opela,",
-        "Ha ni na mulikani, ya swana ni Wena."
+        "Liuluzwi, Ni liuluzwi ki Ngunyana;",
+        "Liuluzwi, Ni mwan'a Hae wa kamita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kuwani yaka ya bulena, I ni litezi mwa buze;",
+        "Hamoho ni ba ba lukile, nita yo ina ni Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Liuluzwi, Ni liuluzwi ki Ngunyana;",
+        "Liuluzwi, Ni mwan'a Hae wa kamita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

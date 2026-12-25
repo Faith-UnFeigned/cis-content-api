@@ -1,48 +1,53 @@
 {
   "index": "049",
   "number": 49,
-  "title": "Ha U Na Se Sin'wi Sa Jesu",
+  "title": "Kupulo Ye Nde-nde",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "U tezi litakazo, Jesu h'a na maino?",
-        "U swelwi ki lifasi, Jesu H'a na maino?",
-        "U yemi mwa munyako, U sweli wa kokota,",
-        "Mu utwe wa ku kupa, na U na ni sibaka."
+        "Kupulo ye nde-nde, i nze i ta ku na;",
+        "Munzi u'nzi fa kaufi ku fita sapili."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fa kaufi ni kwa munzi;",
+        "Ki fa kaufi kacenu, ku fita sapili."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U nze u sinya nako, ha u ezezi Jesu?",
-        "U sinya maata a Hae, ha u ezezi Jesu?",
-        "Ha u liki ku koma, ni ku pulusa batu,",
-        "Ba ba nze ba timela, ha u ezezi Jesu."
+        "Kaufi ni Ndate, kwa mandu a mande;",
+        "Fa kaufi ni lubona, kwa mezi a mande."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Fa kaufi ni kwa munzi;",
+        "Ki fa kaufi kacenu, ku fita sapili."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U bata za lifasi, ha u zoti za Jesu?",
-        "U itulezi feela, ha u zoti za Jesu?",
-        "Buiketo ni liluwo, ki zona zo tabela,",
-        "Ni za ku itabisa, ha u zoti za Jesu."
+        "Se' li ku funduka, na lula mutiyo;",
+        "Ni ku siya matomola, ni y'o nga mushukwe."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "U macacani feela, a sin a litolwana?",
-        "Ha kun a so shimbile, kwa miselo ya Jesu?",
-        "Kin'i se u na ni sona, s'o ka to lifa Jesu?",
-        "Ha u na ku to taba, nako ya taha Jesu."
+        "Fa kaufi ni kwa munzi;",
+        "Ki fa kaufi kacenu, ku fita sapili."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

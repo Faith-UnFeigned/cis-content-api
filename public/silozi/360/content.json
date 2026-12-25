@@ -1,62 +1,44 @@
 {
   "index": "360",
   "number": 360,
-  "title": "U Tone Ni Ku Lapela",
+  "title": "Na, Ha Ni Ku Liseli",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Nako i felile, U tone Kacenu;",
-        "U kome lifasi, tona mulumeli;",
-        "Nama ya fokola, lubeta lu maata,",
-        "Wa taha munyali, ni h'a liyehile."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U tone ni ku lapela,",
-        "Tona mwa lififi ni musihali;",
-        "Tona libuto."
+        "Na ha ni na ku ku siya, na, ha ni ku liseli,",
+        "Ni te ni ku etelele baken'isa 'bizo la ka,",
+        "U sike wa saba bubi, eza se ni bulela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Leleka buloko, u si bilaeli,",
-        "Mupuzo wa hao ki pumulo sakata;",
-        "Tona mulumeli, Jesu n'a litezi,",
-        "Mane pata ya Hae, ya suluha mali."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U tone ni ku lapela,",
-        "Tona mwa lififi ni musihali;",
-        "Tona libuto."
+        "Man'ungwa ha potoloha, ni bize ka tapelo;",
+        "Na ni ta ku fumbatela, ni ta ku sileleza;",
+        "Mwa miliko, mwa miliko, ni ta kenisa nzila,"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Isepele Jesu, sila si kaufi,",
-        "Swala tebe ya hao, u yemele Jesu;",
-        "Lizazi ha li zwa, 'sike wa liyeha,",
-        "Ka yona nako ye, tona u lapele."
+        "Haiba ku ngwelukile, ku bonahala hande,",
+        "Ku tabisa sina nuka, lika za nyakalala;",
+        "U ta babalelwa ki na, ni ku zamaise hande."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "U tone ni ku lapela,",
-        "Tona mwa lififi ni musihali;",
-        "Tona libuto."
+        "Moyo ha u fifalizwe, ha u tezi manyando,",
+        "Ha u kwahezwi ki mbundu, ni ta tisa liseli;",
+        "Ndembela, ndembela ya ka ya lilato ifuke."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

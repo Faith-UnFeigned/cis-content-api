@@ -1,88 +1,65 @@
 {
   "index": "155",
   "number": 155,
-  "title": "Lizazi La Tabo",
+  "title": "Ni Taya Ko' Lata",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Zazi la tabo! Na keta, wena, Jesu Mupulusi;",
-        "Pilu i tokwa ku taba, I hasanye nyakalalo."
+        "Ni ha i tab a fa lilundu, kapa ki fa liwate;",
+        "Ni ha i tab a fa pila ndwa, Jesu U ka ni tokwa;",
+        "Ha ni biza ka linzwinyana, ku ya ko na sa zibi,",
+        "Ni alabe kuli mulena, nit a ya ko ka ni luma."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lizazi la tabo, Jesu n'a ni tapisize!",
-        "A ni luta ku lapela, ni ku ina ni tabile;",
-        "Lizazi la tabo, Jesu n'a ni tapisize."
+        "Ni ta ya k'o lata Mulen'a ka,",
+        "Malundu, mabala, masa,",
+        "Ni eze tato ya Hao Mulena,",
+        "Ni ta ba mo ni batela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ku felile, ni lekilwe, ni wa Jesu, yena waka;",
-        "A ni hoha, na lumela, na tabela pizo ya Hae."
+        "Mwendi Jesu U na ni manzwi, a' ni ka bulela.",
+        "Mwendi mwa linzila za sibi, kun a ni ya ka tuswa,",
+        "Jesu ha uni etelela, ni ha ku li lififi,",
+        "Ni ta bulela tumo ya Hao."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lizazi la tabo, Jesu n'a ni tapisize!",
-        "A ni luta ku lapela, ni ku ina ni tabile;",
-        "Lizazi la tabo, Jesu n'a ni tapisize."
+        "Ni ta ya k'o lata Mulen'a ka,",
+        "Malundu, mabala, masa,",
+        "Ni eze tato ya Hao Mulena,",
+        "Ni ta ba mo ni batela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Katuluha pilu yaka, u hupule pumulo ye;",
-        "U sike wa zwa ku Jesu, ki yena bufumu bwaka."
+        "Ku na ni sibaka se sinde, mwa masimu a kutulwa;",
+        "Ki mo ni ka sebeza ten', ku sebeleza Jesu.",
+        "Za ka ni libeya ku Wena, na ziba Wa ni lata,",
+        "Mi nit a eza tato ya Hao, nit a ba mo U latela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lizazi la tabo, Jesu n'a ni tapisize!",
-        "A ni luta ku lapela, ni ku ina ni tabile;",
-        "Lizazi la tabo, Jesu n'a ni tapisize."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Buitamo bo, bu ncafaze, bu utwahale ka zazi;",
-        "Bu ine ku yaku ile, bu fele ka limbuyoti."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lizazi la tabo, Jesu n'a ni tapisize!",
-        "A ni luta ku lapela, ni ku ina ni tabile;",
-        "Lizazi la tabo, Jesu n'a ni tapisize."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Makuta a lihalimu, H'a tat aha fafasi fa;",
-        "Foo nita zuha ni yena, lu buse ku yaku ile."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lizazi la tabo, Jesu n'a ni tapisize!",
-        "A ni luta ku lapela, ni ku ina ni tabile;",
-        "Lizazi la tabo, Jesu n'a ni tapisize."
+        "Ni ta ya k'o lata Mulen'a ka,",
+        "Malundu, mabala, masa,",
+        "Ni eze tato ya Hao Mulena,",
+        "Ni ta ba mo ni batela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

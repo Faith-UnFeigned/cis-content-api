@@ -1,38 +1,50 @@
 {
   "index": "087",
   "number": 87,
-  "title": "Ka Hora Ya Muliko",
+  "title": "Ndate, Lu Ta Ku Wena",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Hora ya muliko, Jesu ni tuse,",
-        "Ni si ku latuli, na zwa ku Wena,",
-        "Ha u bona ni wa, U to ni zusa,",
-        "Mi ki tato ya Hao, ni sike na wa."
+        "Ndate, lwa ta luli, ba tuso ya luna, ube sisabelo, lwa lapela;",
+        "Fasi ki le linsu, ha ku sina Wena, U be musilisi, Ndat'a luna."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndate, lwa ta luli, si lu siyi, lu ta lu fokola, u lu utwe."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni si hapiwi ki ze hanisizwe,",
-        "Ni si ka komiwa kale ki bubi,",
-        "Ni hupulise za kwa Gesemane,",
-        "Kapa Gologota ni sifapano."
+        "Pulusa kwa lila, ni mwa mafenyeho, U lu katuluse, mwa manyando;",
+        "Luna lwa ngangama, U lu fe bundume, lu ku kupa tuso, ni maat'a Hao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndate, lwa ta luli, si lu siyi, lu ta lu fokola, u lu utwe."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni ha ni ka fiwa manyando, lifu,",
-        "Kapa bufuzana, mwa nzila ya ka,",
-        "Ni tuse ku bona lizoho la Hao,",
-        "U shimbe milwalo yaka kamita."
+        "Lu fe musa wa Hao, lu be bana ba Hao, mahutu a luna, a lukiswe;",
+        "U lu zamaise, ku fitela lu shwa, lu yo 'na ni Wena, fa likamba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ndate, lwa ta luli, si lu siyi, lu ta lu fokola, u lu utwe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

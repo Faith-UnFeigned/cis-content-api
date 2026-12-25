@@ -1,62 +1,48 @@
 {
   "index": "298",
   "number": 298,
-  "title": "Ni Taha Kwa Simu",
+  "title": "Zaka Ki Za Hao",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni ta kwa simu ni nosi, puka ha i sa fumaneha,",
-        "Ni utwa linzwi ka zebe ya ka,",
-        "Mwana H'a patulula."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu ya hamoho mi lwa ambola,",
-        "A li kuti na ni wa Hae,",
-        "Mi lu taba hamoho ni Yena,",
-        "Ku sina ya zibile."
+        "Ku butuku ni maswabi ha ne ni sa lumeli!",
+        "Ha ne ni ize ku Jesu, za ka i ne si za Hao,",
+        "Za ka i ne si za Hao, Za ka i ne si za Hao,",
+        "Ha ne ni ize ku Jesu, Za ka i ne si za Hao."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha bulela, linzwi la Hae li fita ni a linyunywani,",
-        "Bunde bwaten' ha nib u utwa,",
-        "Bu sa li ten' mwa pilu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu ya hamoho mi lwa ambola,",
-        "A li kuti na ni wa Hae,",
-        "Mi lu taba hamoho ni Yena,",
-        "Ku sina ya zibile."
+        "Cwale h'a san i fumani, na mu bona fa kota,",
+        "Cwale pilu ya ka ya li, Nga zen'wi, ni na zen'wi.",
+        "Nga zen'wi, ni na zen'wi, Nga zen'wi, ni na zen'wi,",
+        "Cwale pilu ya ka ya li, Nga zen'wi, ni na zen'wi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni 'ne mwa simu ni Yena, busihu ni ha buni tela,",
-        "Uli zamaya; U ni bizeza,",
-        "Ni mo ku tatafezi."
+        "Kamita sishemo sa Hae, sa tusa sa folisa,",
+        "Na kokobezwa mi na li, Wena U nge zen'ata,",
+        "Wena U nge zen'ata, Wena U nge zen'ata,",
+        "Na kokobezwa mi na li, Wena U nge zen'ata,"
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Lu ya hamoho mi lwa ambola,",
-        "A li kuti na ni wa Hae,",
-        "Mi lu taba hamoho ni Yena,",
-        "Ku sina ya zibile."
+        "Litungile sina nuka, li pahami hahulu,",
+        "Lilato la Hao li tuzi, Kaufela se li za Hao.",
+        "Kaufela se li za Hao, Kaufela se li za Hao,",
+        "Lilato la Hao li tuzi, Kaufela se li za Hao."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

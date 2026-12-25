@@ -1,83 +1,64 @@
 {
   "index": "265",
   "number": 265,
-  "title": "Ndate Ni Tisa Mazoho",
+  "title": "Kozo, Kozo, Ye Tezi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndate ni tisa mazoho, ku li ni to tuswa;",
-        "Na U tokwahala ku na, ni ta ya ku man'"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na lumela, na lumela, Jesu U ni shwezi;",
-        "U suluzi mali a Hae, ku ni lukulula."
+        "Kozo, kozo, 'fasi le la sibi,",
+        "Mali a Jesu a lu fa kozo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni lumela ku mwan'a Hao, ni utwe maat'a Hae;",
-        "Lukulula ze ni tokwa, ka nako yona ye."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na lumela, na lumela, Jesu U ni shwezi;",
-        "U suluzi mali a Hae, ku ni lukulula."
+        "Kozo, kozo, musebezi tuna,",
+        "Ku mu sebeleza ki pumulo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mun'a tumelo! Ni tisa meto a lakaza;",
-        "Ni amuhele mpo yeo, Ha i siyo na shwa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na lumela, na lumela, Jesu U ni shwezi;",
-        "U suluzi mali a Hae, ku ni lukulula."
+        "Kozo, kozo, ha u filikani,",
+        "Ki Jesu feela ya fa pumulo."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Luli, si ni siyi ni shwa, bulela ni pile,",
-        "Ni 'ine ni nze ni pumuzi,mane moya ate."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na lumela, na lumela, Jesu U ni shwezi;",
-        "U suluzi mali a Hae, ku ni lukulula."
+        "Kozo, kozo, ba latwa kwa hule,",
+        "Lu bulukilwe 'moho ka Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 5,
       "lines": [
-        "Pilu i ta taba cwani', kuli ni ku bone,",
-        "Mi ni utwe linzwi la Hae, mane ni swalelwe."
+        "Kozo, kozo, ze lu sika ziba,",
+        "Jesu lwa ziba U 'nzi fa lubona."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 6,
       "lines": [
-        "Na lumela, na lumela, Jesu U ni shwezi;",
-        "U suluzi mali a Hae, ku ni lukulula."
+        "Kozo, kozo, lifu ni ha li ta,",
+        "Jesu Yena U li felisize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Ku likani ndwa se i ta fela,",
+        "Jesu U lu bizeza kwa kozo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

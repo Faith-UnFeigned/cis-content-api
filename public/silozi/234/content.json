@@ -1,53 +1,68 @@
 {
   "index": "234",
   "number": 234,
-  "title": "Musindi O Munde Wa Edeni",
+  "title": "Jesu Liseli La Lifasi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kwa Edeni yo munde-nde, ki pumulo yende;",
-        "Lipilu ze tomihile, li ikutwa hande."
+        "Mang'eloi a bina, Jesu ki liseli, ee;",
+        "Kanya ku ya pepilwe, Jesu ki liseli, ee."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwa Edeni yo munde-nde, munzi wa ba sepehi,",
-        "Han'ata ha ni lyangana, ni lola pumulo ye."
+        "Lu ta zamaya mwa liseli, taha ko ku 'nzi muhau-tuna,",
+        "Kanya musihali ni busihu, Jesu ki liseli, ee."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Fa pilu ya mulili yo, ku benya lizazi;",
-        "Mi mang'eloi a opela, a nza li kwahule."
+        "A mu zuhe macaba, Jesu ki liseli, ee;",
+        "Binen' ni mang'eloi, Jesu ki liseli, ee."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwa Edeni yo munde-nde, munzi wa ba sepehi,",
-        "Han'ata ha ni lyangana, ni lola pumulo ye."
+        "Lu ta zamaya mwa liseli, taha ko ku 'nzi muhau-tuna,",
+        "Kanya musihali ni busihu, Jesu ki liseli, ee."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kwa munzi wa Mupulusi, ni ba ba kenile;",
-        "Ku binwa lipina ze nca, mwa naha ya kanya."
+        "Jesu Wa kutekiwa, Jesu ki liseli, ee;",
+        "Mulena wa kamita, Jesu ki liseli, ee."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwa Edeni yo munde-nde, munzi wa ba sepehi,",
-        "Han'ata ha ni lyangana, ni lola pumulo ye."
+        "Lu ta zamaya mwa liseli, taha ko ku 'nzi muhau-tuna,",
+        "Kanya musihali ni busihu, Jesu ki liseli, ee."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lumben' nabi ya kozo, Jesu ki liseli, ee;",
+        "Ki 'zazi la tukelo, Jesu ki liseli, ee."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta zamaya mwa liseli, taha ko ku 'nzi muhau-tuna,",
+        "Kanya musihali ni busihu, Jesu ki liseli, ee."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

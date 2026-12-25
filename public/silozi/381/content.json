@@ -1,48 +1,53 @@
 {
   "index": "381",
   "number": 381,
-  "title": "Zuha, Moyo Wa Ka!",
+  "title": "Pizo Ya Buiswalo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Zuha, moyo wa ka, zuha!",
-        "U sunde ka maata;",
-        "Siyano ki tundameno,",
-        "Ku bata bupilo."
+        "Si nwi bucwala, balukuluhi, utwa kupo ya naha,",
+        "Naha ya henu i bata tuso, mu te balukuluhi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shenja sila mwa naha, shenja puso ya sona;",
+        "Shenja sila mwa naha, shenja puso ya sona."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ki linzwi la mupulusi,",
-        "Li nze li ku biza;",
-        "Ki yena ya fa mupuzo",
-        "Ku wena ya tokwa."
+        "Mu zwe mwa minzi musiye mandu, mu puluse matahwa,",
+        "Manduna a be a sepahala, lindume ze sa sabi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Shenja sila mwa naha, shenja puso ya sona;",
+        "Shenja sila mwa naha, shenja puso ya sona."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lipaki ze n-ata-n-ata",
-        "Za ku talimela;",
-        "U siye nzila ya kale.",
-        "Mi u zwele pili."
+        "Ehe! Ki fa lu yemi, lu kopani hamoho,",
+        "Mi mwa buiswalo lu sa fokoli! Lu itamile cwalo."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Mupulusi ya lateha",
-        "Lu kala siyano;",
-        "Mi ha lu se lu komile",
-        "Lu ta lula kapo."
+        "Shenja sila mwa naha, shenja puso ya sona;",
+        "Shenja sila mwa naha, shenja puso ya sona."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

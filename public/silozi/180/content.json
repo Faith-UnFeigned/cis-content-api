@@ -1,41 +1,65 @@
 {
   "index": "180",
   "number": 180,
-  "title": "Mang'eloi A Opela",
+  "title": "Ha Lu Zibi Nako",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mang'eloi a opela, ku lumbekwe Mulena;",
-        "Kozo i te fa fasi, ku be ni ku tisano,",
-        "Tabo, licaba, yemen', mu kopanele tulo,",
-        "Mina mang'eloi mu li, Jesu U sa pepilwe,",
-        "Mina mang'eloi mu li, Jesu U sa pepilwe,"
+        "Ha lu zibi nako, ya tat aha Jesu;",
+        "Mi liponiso , li lubonisa nako,",
+        "Muta a kuta, I taba nako ye nde;",
+        "Ha lu zibi nako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ta ta (u ta ta) lu yemele, lu tone,",
+        "U ta ta (u ta ta) aleluya, aleluya.",
+        "U ta ka bulena bwa kanya ya Ndatahe,",
+        "Ha lu zibi nako."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Jesu kreste Ya latwa Mulena Wa kamita;",
-        "A bewa mwa sikungu, mang'eloi a opela;",
-        "Kozo i te fa fasi ku omba-omba mutu,",
-        "Jesu U tilo yaha, Mulimu U ku luna,",
-        "Jesu U tilo yaha, Mulimu U ku luna."
+        "'seli li ten' ku ya bata puluso;",
+        "Niti i ten' mwa buka ye sinuzwi,",
+        "Bu polofita bu supa nako yeo;",
+        "Ha lu zibi nako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ta ta (u ta ta) lu yemele, lu tone,",
+        "U ta ta (u ta ta) aleluya, aleluya.",
+        "U ta ka bulena bwa kanya ya Ndatahe,",
+        "Ha lu zibi nako."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lumba N abi Ya kozo! Lizazi la ku luka;",
-        "Ya fa batu bupilo, Y a kona ku folisa,",
-        "A siya kanya ya Hae, ku to pulusa mutu,",
-        "Ku to nanula batu, bate ba pepwe sinca,",
-        "Ku to nanula batu, bate ba pepwe sinca."
+        "Lu ta lapela, maboni a nza tuka;",
+        "Lu ta sebeza mane Mulena ate,",
+        "Mi lu tabele ku bona zazi leo;",
+        "Ha lu zibi nako."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U ta ta (u ta ta) lu yemele, lu tone,",
+        "U ta ta (u ta ta) aleluya, aleluya.",
+        "U ta ka bulena bwa kanya ya Ndatahe,",
+        "Ha lu zibi nako."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

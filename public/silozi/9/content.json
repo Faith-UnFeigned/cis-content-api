@@ -1,59 +1,72 @@
 {
   "index": "009",
   "number": 9,
-  "title": "Akufa, Zazi La Tabo",
+  "title": "Mulize Pala",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kutulo ya lifasi i kaufi,",
-        "Mulena biza ba kutuli ba Hao,",
-        "Hule, kaufi mabel'a buzwize,",
-        "A litezi kutulo Jesu ha ta."
+        "Mulize pala ka ku tumusa, Jesu wa taha hape,",
+        "Taben'I baeti ni ku opela: Jesu wa taha hape."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Akufa - zazi - u tute - mang'ata",
-        "A ise - kwa lihalimu."
+        "Wa ta hape, wa ta hape, Jesu wa taha hape!",
+        "Huwa malundu, mina mabala; Jesu wa taha hape!",
+        "U ta ka kanya, Ngu ye tabilwe, Jesu wa taha hape!"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ku sa kwa tabo ye si key a fela,",
-        "Ku nze ku sutelela ka lilimo,",
-        "Mabele a hasanyizwe ki sibi.",
-        "A putwe 'tabula li si ka fita."
+        "Mandinda mwa liwate, mu huwe, Jesu wa taha hape!",
+        "Huwa mushabati fa likamba, Jesu wa taha hape!"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Akufa - zazi - u tute - mang'ata",
-        "A ise - kwa lihalimu."
+        "Wa ta hape, wa ta hape, Jesu wa taha hape!",
+        "Huwa malundu, mina mabala; Jesu wa taha hape!",
+        "U ta ka kanya, Ngu ye tabilwe, Jesu wa taha hape!"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ko ku nde ku sebeza ka lilato,",
-        "Nukana i ten' ye zwa halimu.",
-        "Lu memwa ni ku hohwa ki lilato,",
-        "Mwa simu ya miselo ye makaza."
+        "Lisisinyeho za lu zibisa, Jesu wa taha hape!",
+        "Tukundukundu twa lu lemusa, Jesu wa taha hape!"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Akufa - zazi - u tute - mang'ata",
-        "A ise - kwa lihalimu."
+        "Wa ta hape, wa ta hape, Jesu wa taha hape!",
+        "Huwa malundu, mina mabala; Jesu wa taha hape!",
+        "U ta ka kanya, Ngu ye tabilwe, Jesu wa taha hape!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ba mwa lichaba ba halifile, Jesu wa taha hape!",
+        "Zibo bun'ata kumata-mata, Jesu wa taha hape!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa ta hape, wa ta hape, Jesu wa taha hape!",
+        "Huwa malundu, mina mabala; Jesu wa taha hape!",
+        "U ta ka kanya, Ngu ye tabilwe, Jesu wa taha hape!"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

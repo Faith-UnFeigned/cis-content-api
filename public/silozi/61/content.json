@@ -1,83 +1,68 @@
 {
   "index": "061",
   "number": 61,
-  "title": "Jesu Ha Puta Macaba",
+  "title": "Ni Itute Ka Za Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha Jesu a puta macaba, ku to yema fa pila Hae;",
-        "Lu ka yo bonahala cwan'i ka lizazi leo la zuho."
+        "Ni itute ka za Jesu, ni bonise musa wa Hae,",
+        "Ni bone puluso ya Hae, ni lilato la Hae Ku 'na."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "A beye buloto mwa lituli, mi muuku a u hasanye;",
-        "Lu ka bonahala cwan'i ka lizazi leo la zuho."
+        "Ni utwe za Jesu, Ni utwe za Jesu;",
+        "Ni bone puluso ya Hae, Ni lilato la Hae ku 'na."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu ta utwa ku Mupulusi Hali; 'u ezize hande';",
-        "Kappa mwendi lu ta ngangama, lu shenjiwe kwa lubona?"
+        "Ni itute ka za Jesu, ni ka za lilato la Hae,",
+        "Moya, ba muluti waka, U ni bonise za Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "A beye buloto mwa lituli, mi muuku a u hasanye;",
-        "Lu ka bonahala cwan'i ka lizazi leo la zuho."
+        "Ni utwe za Jesu, Ni utwe za Jesu;",
+        "Ni bone puluso ya Hae, Ni lilato la Hae ku 'na."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U ta menyeza bana ba Hae, ha bona liswayo la Hae;",
-        "A to ba apesa ka bunde, ha ba kubami fafasi."
+        "Ni utwe za Hae mwa linzwi, ni ku ambola ni Jesu,",
+        "Linzwi la Hae ni li utwe, Ni te ni nge li sepiso."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "A beye buloto mwa lituli, mi muuku a u hasanye;",
-        "Lu ka bonahala cwan'i ka lizazi leo la zuho."
+        "Ni utwe za Jesu, Ni utwe za Jesu;",
+        "Ni bone puluso ya Hae, Ni lilato la Hae ku 'na."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Lu libelele, lu yemele, maboni a nze a tuka;",
-        "Muta munyali a lu biza, lu te lu kone ku fufa."
+        "Ka za Jesu fa lubona, maluwo, kanya, ki za Hae,",
+        "Kututa kwa 'muso wa Hae, ku ta kwa nabi ya kozo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "A beye buloto mwa lituli, mi muuku a u hasanye;",
-        "Lu ka bonahala cwan'i ka lizazi leo la zuho."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Ha lu hupula za halimu, lu litele nako yeo,",
-        "Muta lieto lita fela, lu ta ola pil'a Jesu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A beye buloto mwa lituli, mi muuku a u hasanye;",
-        "Lu ka bonahala cwan'i ka lizazi leo la zuho."
+        "Ni utwe za Jesu, Ni utwe za Jesu;",
+        "Ni bone puluso ya Hae, Ni lilato la Hae ku 'na."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

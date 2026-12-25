@@ -1,48 +1,38 @@
 {
   "index": "362",
   "number": 362,
-  "title": "Utwa Linzwi La Jesu Ha Li Biza",
+  "title": "Mulena Na Ku Tokwa",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Utwa Jesu H'a nza biza, ki man' ya yo sebeza?",
-        "Masimu  a sa buzwize, ki man' ya yo kutula?",
-        "Jesu u biza ka tata, mupuz'o 'fiwa feela;",
-        "Ki man' ya ta alaba 'li, 'kina yo u lume na'."
+        "Mulena na ku tokwa nay a botanile,",
+        "Ni mwenyi, muyambaeli ya sina se si n'wi,",
+        "Ni tokwa 'lato la Hae, ku ni nyakalaza,",
+        "Ku ni supeza nzila, li be maata a ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha u sa sili liwate, ku luta bahedeni;",
-        "U tuse ya nzi kaufi, ni fa munyako wa hao;",
-        "Ni ha isa bi ka puwo ya mang'eloi ni Paulusi,",
-        "Bulela 'lato la Jesu, U li U shwezi bote."
+        "Ni tokwa pilu ya Hae, i ni babalele,",
+        "Ku bonisa miliko, ku ni tiisa pilu,",
+        "Ni tokwa moya wa Hae, kuli A ni lute,",
+        "A ni bonise Jesu, ku ya ku Ngunyana."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha u si mulibeleli, wa munzi wa Sione;",
-        "U supe nzila halimu, u ba fez a bupilo,",
-        "Ka tapelo ni lineo, wa kona ku sebeza;",
-        "U ka swana ni Aroni, tusa mupolofita."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ha mioya ya batu i shwa, Mulena Ha ku biza,",
-        "U si utwahali u li, ha kuna se ni kona,",
-        "Nga bulumiwa ka tabo, tabela musebezi.",
-        "Alaba Jesu H'a biza, 'kina yo u ni lume.'"
+        "Mulena na ku tokwa, ni ku bone cwale,",
+        "Unz'o li mwa liseli, u li fa lubona;",
+        "Ni bana b'o liuluzi, ni ta bata luli,",
+        "Ku no ku opelela, ni ku talimezi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

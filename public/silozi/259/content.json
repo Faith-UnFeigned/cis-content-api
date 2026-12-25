@@ -1,53 +1,68 @@
 {
   "index": "259",
   "number": 259,
-  "title": "Nako Ya Kutulo",
+  "title": "Lu Ta Kopana Mwa Buse Bwa Nuka Nji",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ya zamaya a nz'a lila, a nza shimbile peu,",
-        "A sa katali ni mutu, u fumana muhau."
+        "Lu ta kopana mwa buse, mo ku si na lin'ungwa?",
+        "Mwa kanya ya kamita, mo ku sina matomola?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bona lipeu za mela! Bona lico za zuha;",
-        "Bona, masimu a buzwa, kutulo i kaufi."
+        "Lu ta kopana nji? Lu ta kopana mwa buse?",
+        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Pula inela handende, mi liseli la kanya;",
-        "Ku ta kutulwa hahulu ka maata a Mulimu."
+        "Lu ta kopana kwa nuka, moyo ha u kuzize?",
+        "Kikuli lu ka yo fweka, fa likamba le linde."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bona lipeu za mela! Bona lico za zuha;",
-        "Bona, masimu a buzwa, kutulo i kaufi."
+        "Lu ta kopana nji? Lu ta kopana mwa buse?",
+        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Cala peu si katali, mi u si ke wa saba;",
-        "U si ke wa ba ya swaba, u ta kutula ze nde."
+        "Lu ta kopana mwa munzi, kwa miyaho ye benya?",
+        "Ya mamota a Jasipa, A yahilwe  ki Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bona lipeu za mela! Bona lico za zuha;",
-        "Bona, masimu a buzwa, kutulo i kaufi."
+        "Lu ta kopana nji? Lu ta kopana mwa buse?",
+        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lu ta kopana ni kreste, ha ta ku to nga ba Hae?",
+        "Na lu ta ziba sishemo, lu ine fa lubona?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta kopana nji? Lu ta kopana mwa buse?",
+        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

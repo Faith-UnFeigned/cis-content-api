@@ -1,35 +1,83 @@
 {
   "index": "262",
   "number": 262,
-  "title": "Ndate Lu Kauhanye Hande",
+  "title": "Kreste Kapa Barabas",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndate lu kauhanye hande , lu fe tabo ni kozo,",
-        "U lufe lilato la Hao, kuli lu te lu kome,",
-        "Lu 'ncafaze, lu 'ncafaze, ha lu nze lu yambaela."
+        "Ni ezen' ka Jesu ya yemi fa pil'a ka,",
+        "Mwa kubo ye fubelu ni husi ya miutwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cwale ki ye puzo, kalabo ki ifi?",
+        "Fa, ni takise Jesu nji, kapa barabas?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu fe tumbo, buitumelo, kabaka la evang'eli",
-        "Kambe peu ya puluso ne ka ina ku luna,",
-        "Lu sepehe, lu sepehe, lu fumanwe mwa niti."
+        "Ni zwise lisholi, mutu wa sibangoki,",
+        "Sibi kapa Mulena? Kapa ku shwe man'i?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cwale ki ye puzo, kalabo ki ifi?",
+        "Fa, ni takise Jesu nji, kapa barabas?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha lu sa na ni mazazi, lu a tise ku Wena,",
-        "Lu sike lwa tepelela, ha lu nze lu susuezwa,",
-        "Ku fitela, ku fitela, lu fita kwa halimu."
+        "Puzo ye sabisa, nit a likanya cwan'i?",
+        "Musa wa kata-kata u nze u ni kupa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cwale ki ye puzo, kalabo ki ifi?",
+        "Fa, ni takise Jesu nji, kapa barabas?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni atule cwani, ni kete lifasi nji?",
+        "Ba huweleza ba li, ku takiswe Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cwale ki ye puzo, kalabo ki ifi?",
+        "Fa, ni takise Jesu nji, kapa barabas?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Fa ha ku buziwi, muezalibi a nosi,",
+        "Mamela mukreste nako ya miliko"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Cwale ki ye puzo, kalabo ki ifi?",
+        "Ni takise barabasi, ni tuhele Jesu?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

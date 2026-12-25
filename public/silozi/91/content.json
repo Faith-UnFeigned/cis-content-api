@@ -1,103 +1,62 @@
 {
   "index": "091",
   "number": 91,
-  "title": "Kana U Ka Tiya",
+  "title": "U Tone Ni Ku Lapela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kana U ka tiya mwa lin'ungwa,",
-        "Malu ha s'a binisa maata;",
-        "Ha mandinda ni ntambo li tiya,",
-        "Tumelo ya hao i ka tiya?"
+        "Nako i felile, U tone Kacenu;",
+        "U kome lifasi, tona mulumeli;",
+        "Nama ya fokola, lubeta lu maata,",
+        "Wa taha munyali, ni h'a liyehile."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Luna ni tumelo ye tiile,",
-        "Ye tiisa moyo mwa man'ungwa,",
-        "I fa licwe le li sa suti,",
-        "I tomilwe mwa lilato la Hae."
+        "U tone ni ku lapela,",
+        "Tona mwa lififi ni musihali;",
+        "Tona libuto."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha i tiisizwe ha i sutiswi,",
-        "Kakuli i swelwi ki Jesu,",
-        "Lintambo za Hae ze ta ku wena,",
-        "Likona ku yemisa moya."
+        "Leleka buloko, u si bilaeli,",
+        "Mupuzo wa hao ki pumulo sakata;",
+        "Tona mulumeli, Jesu n'a litezi,",
+        "Mane pata ya Hae, ya suluha mali."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Luna ni tumelo ye tiile,",
-        "Ye tiisa moyo mwa man'ungwa,",
-        "I fa licwe le li sa suti,",
-        "I tomilwe mwa lilato la Hae."
+        "U tone ni ku lapela,",
+        "Tona mwa lififi ni musihali;",
+        "Tona libuto."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "I ka tiisa mwa 'nzila za sabo,",
-        "Likamba ha lili fa kaufi,",
-        "Ni ha lin'ungwa, moya, li fuka,",
-        "Zeo ha li na ku lu lwelisa."
+        "Isepele Jesu, sila si kaufi,",
+        "Swala tebe ya hao, u yemele Jesu;",
+        "Lizazi ha li zwa, 'sike wa liyeha,",
+        "Ka yona nako ye, tona u lapele."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Luna ni tumelo ye tiile,",
-        "Ye tiisa moyo mwa man'ungwa,",
-        "I fa licwe le li sa suti,",
-        "I tomilwe mwa lilato la Hae."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Kaniti i ka tiya mwa lifu,",
-        "Moya ni ha u ta batiswa,",
-        "Ha i na ku tulwa ki mandinda,",
-        "Sepo ya luna i patilwe."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Luna ni tumelo ye tiile,",
-        "Ye tiisa moyo mwa man'ungwa,",
-        "I fa licwe le li sa suti,",
-        "I tomilwe mwa lilato la Hae."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Ha lu bona mi nyako ye mi nde,",
-        "Ha ku se ku patalalile,",
-        "Lu ka yo fweka kwa lihalimu,",
-        "Man'ungwa ha sa na ku ba ten'."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Luna ni tumelo ye tiile,",
-        "Ye tiisa moyo mwa man'ungwa,",
-        "I fa licwe le li sa suti,",
-        "I tomilwe mwa lilato la Hae."
+        "U tone ni ku lapela,",
+        "Tona mwa lififi ni musihali;",
+        "Tona libuto."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

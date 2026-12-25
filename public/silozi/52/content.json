@@ -1,56 +1,38 @@
 {
   "index": "052",
   "number": 52,
-  "title": "Hona Mo Ni Inezi",
+  "title": "Ta Siliba Sa Mbuyoti",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni fela, ha nina kupo, ha i si mali a Jesu,",
-        "Ni kuli U ni bizize, Mwan'a Mulimu, na taha."
+        "Ta siliba sa mbuyoti, ni to tumisa wena;",
+        "Ni muhau o sa feli, U swanela ku lumbwa.",
+        "Ni lute ku ku lolisa, ni bone bunde bwa Hao;",
+        "Pilu yaka i kanye ka lilato ni ka tabo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni fela ha ni liteli, Ku itapisa milatu,",
-        "Ki wena ya ni tapisa, mwan'a Mulimu, na taha."
+        "Mo ni yemisa kupuzo, ka ku ni zamaisa;",
+        "Ka tuso ya hao na sepa, nit a yo fita kwa hae.",
+        "Kelesite A ni zuma, Ha ne ni latehile;",
+        "A ni tusa mwa likozi, ka ona mali a Hae."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni fela, na katazeha, ka baka la 'pilaelo",
-        "Ndwa mwa pilu ni ku saba, Mwan'a Mullimu, na taha."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ni fela, ni li sibofu, pono, maluo, kufola,",
-        "Ni fiwa ki wena zeo, Mwan'a Mulimu, na taha."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Ni fela, U n'amuhele, ni tapise, ni swalele;",
-        "Mi ni kolwa sepo ya hao, Mwan'a Mulimu, na taha."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 6,
-      "lines": [
-        "Ni fela, lilato la hao, li folisize bumaswe;",
-        "Mi ni lata ku ba wa hao, Mwan'a Mulimu na taha."
+        "Ni na ni mulatu luli, ka muhau wa ni fa;",
+        "Tuhela kuluka kwa Hae, ku ni tise ku wena,",
+        "Ni bata ku yambaela, ku siya Mupulusi;",
+        "Mawe pilu yaka ki ye, beya liswayo la Hao."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

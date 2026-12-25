@@ -1,88 +1,84 @@
 {
   "index": "054",
   "number": 54,
-  "title": "I Ta Ba Kakusasana",
+  "title": "Ni Lakaza Nto Ilin'wi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "I ta ba masa lizazi ha li caba,",
-        "'seli ha li ta, Jesu ha taha hape.",
-        "A apezi kanya ya bulena bwa Hae,",
-        "Ku to nga batu ba Hae."
+        "Ni lakaza nto ilin'wi,",
+        "Linzila za ka li maswe;",
+        "Ka mezi nji ka mulilo,",
+        "Ni kenise, ni kenise."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mulena i tab a lili,",
-        "Ha lu ta opela,",
-        "Jesu wa ta aleluya,",
-        "Aleluya Amen;",
-        "Aleluya Amen."
+        "Kenisa kwande mwa hali,",
+        "Ni ha ili ka Mulilo,",
+        "Nji sika sifi ni sifi,",
+        "Kabe sibi si shwa ku 'na."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ka musihali, kapa i ba swalala;",
-        "Kapa fa hal'a lififi la busihu,",
-        "Ta lu katanyezwe ki kanya-tuna ya Hae,",
-        "Ha ta ku to nga ba Hae."
+        "Ha u ni bonisa hande,",
+        "Moyo waka u ta taba;",
+        "Kono pilu ye kenile,",
+        "Na i tokwa, na i tokwa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mulena i tab a lili,",
-        "Ha lu ta opela,",
-        "Jesu wa ta aleluya,",
-        "Aleluya Amen;",
-        "Aleluya Amen."
+        "Kenisa kwande mwa hali,",
+        "Ni ha ili ka Mulilo,",
+        "Nji sika sifi ni sifi,",
+        "Kabe sibi si shwa ku 'na."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Makuta h'a li: hosanna ku Mulena,",
-        "Jesu Ha shetumuka ni mang'eloi,",
-        "A tezi kanya ya lihalimu luli.",
-        "Ha to nga batu ba Hae."
+        "Kabe pilu ye i kena,",
+        "Ne nit a bona hande-nde",
+        "Ku Wena fela ku bonwa,",
+        "Lika zende, lika zende."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mulena i tab a lili,",
-        "Ha lu ta opela,",
-        "Jesu wa ta aleluya,",
-        "Aleluya Amen;",
-        "Aleluya Amen."
+        "Kenisa kwande mwa hali,",
+        "Ni ha ili ka Mulilo,",
+        "Nji sika sifi ni sifi,",
+        "Kabe sibi si shwa ku 'na."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "I tab a tabo Ha lu ta ya lu sa shwi;",
-        "Ha ku na lifu, maswabi ni matuku,",
-        "Lu iswa mwa malu, mwa kanya ya Jesu,",
-        "Ha to nga batu ba Hae."
+        "Ni pima nzila ye maswe,",
+        "Ni ku tiba ze ileha;",
+        "Ni lwane mo ni konela.",
+        "Ni masila, ni masila."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mulena i tab a lili,",
-        "Ha lu ta opela,",
-        "Jesu wa ta aleluya,",
-        "Aleluya Amen;",
-        "Aleluya Amen."
+        "Kenisa kwande mwa hali,",
+        "Ni ha ili ka Mulilo,",
+        "Nji sika sifi ni sifi,",
+        "Kabe sibi si shwa ku 'na."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

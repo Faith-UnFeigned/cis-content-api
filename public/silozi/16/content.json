@@ -1,83 +1,53 @@
 {
   "index": "016",
   "number": 16,
-  "title": "Balumeli A Mu Tone",
+  "title": "Mahutu-Nyana, Mamela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Balumeli, a mu tone, A mu bone liponiso;",
-        "A mu tukise maboni, kakuli Jesu Wa taha."
+        "Ni tapile mazoho, mawe, a masweu,",
+        "Ni kalimile Jesu, Ku mu sebeleza."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Wa taha! Jesu Wa ta! Wa taha; U ta ka kanya!",
-        "Jesu Wa ta A t'o busa. Wa taha! Ee Wa taha."
+        "Mahutu, mamela, Zamaya hande,",
+        "Ni ta sebeleza Jesu a nosi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Sepiso ya Mupulusi, Musa o kile wa lekwa;",
-        "Likobo ze na ni mali, li bonise tukuluho."
+        "Lizebe za ka, utwa, lizazi kaufela,",
+        "Ka likezo za musa, z'o kona ku eza."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Wa taha! Jesu Wa ta! Wa taha; U ta ka kanya!",
-        "Jesu Wa ta A t'o busa. Wa taha! Ee Wa taha."
+        "Mahutu, mamela, Zamaya hande,",
+        "Ni ta sebeleza Jesu a nosi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mibuso i nze i fela, Utwa mulumo wa taha;",
-        "Zibisa batu za muhau, Ha ku nze ku lila pala."
+        "Meto a ka a lisa, mazoho, mahutu,",
+        "Ku a sabisa bubi, ka 'baka la Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Wa taha! Jesu Wa ta! Wa taha; U ta ka kanya!",
-        "Jesu Wa ta A t'o busa. Wa taha! Ee Wa taha."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Macaba a kokobela, Jesu h'a sa mi yemela;",
-        "Lifasi 'se li laeza, Huweleza balumeli."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Wa taha! Jesu Wa ta! Wa taha; U ta ka kanya!",
-        "Jesu Wa ta A t'o busa. Wa taha! Ee Wa taha."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Baezalibi mu tahe, Jesu h'a sa mi yemela;",
-        "Muhau ha u sa li ten'i. ku tuha ku fela cwale."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Wa taha! Jesu Wa ta! Wa taha; U ta ka kanya!",
-        "Jesu Wa ta A t'o busa. Wa taha! Ee Wa taha."
+        "Mahutu, mamela, Zamaya hande,",
+        "Ni ta sebeleza Jesu a nosi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

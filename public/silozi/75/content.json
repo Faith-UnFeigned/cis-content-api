@@ -1,20 +1,53 @@
 {
   "index": "075",
   "number": 75,
-  "title": "Jesu U Mwa Tempele",
+  "title": "Ni Utwa Linzwi La Mulisana",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu U mwa tempele,",
-        "Jesu U mwa tempele,",
-        "Ba lifasi ba kuze,",
-        "Ba lifasi ba kuze pila Hae,",
-        "Ba lifasi ba kuze pila Hae,",
-        "AMEN"
+        "Ni utwa linzwi la Jesu, li zwa mwa lihalaupa,",
+        "Li biza lingu za Ndate, ze kwa hule ni mulaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li tise, li tise, li tise li zwe mwa sibi;",
+        "Li tise, li tise, li kutise ku Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Ya yemela Jesu ki man'i, ku bata ba bayambaeli?",
+        "Ya ba tisa mwa mulaka, mo ba sabela silami?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li tise, li tise, li tise li zwe mwa sibi;",
+        "Li tise, li tise, li kutise ku Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Utwa sililo sa bona, fa malundu a sabisa;",
+        "Utwa, Jesu wa ku luma, 'u ye, u yo bata lingu.'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Li tise, li tise, li tise li zwe mwa sibi;",
+        "Li tise, li tise, li kutise ku Jesu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

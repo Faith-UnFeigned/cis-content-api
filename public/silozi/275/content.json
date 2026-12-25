@@ -1,59 +1,58 @@
 {
   "index": "275",
   "number": 275,
-  "title": "Ni Bulelele Za Jesu",
+  "title": "Ku Ya Ku Ile Kai",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni bulelele za Jesu, ng'ola mwa pilu ya ka,",
-        "Ni bulelele za manzwi, a munati ku utwa.",
-        "Bulela za mang'eloi, ha pina za ku pepwa,",
-        "Kanya ibe ku Mulimu, kozo I be teni 'fasi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni bulelele za Jesu, Ng'ola mwa pilu ya ka,",
-        "Ni bulelele za manzwi za manzwi, a munati ku utwa."
+        "Ku sa fela! - kai? Ku inzi mwa moya,",
+        "Mo ku fumaneha milumo ni kozo,",
+        "Puzo ye sabisa: ku sa fela - kai?",
+        "Puzo ye sabisa: ku sa fela - kai?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "A itima lico nahen', bulela za nako ye;",
-        "A lwala libi, A likwa, kono A ba ya tuzi;",
-        "Bulela sebezi wa hae, ni maswabi A lwezi;",
-        "A kendwa, A ba munyandi, ya sina hae, A hanwa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni bulelele za Jesu, Ng'ola mwa pilu ya ka,",
-        "Ni bulelele za manzwi za manzwi, a munati ku utwa."
+        "Ku sa fela! - kai? A! ku sa fela - kai?",
+        "Ni ba lumeli nji ni ba ezalibi,",
+        "Mo,kapa halimu: ku sa fela - kai?",
+        "Mo, kapa halimu: ku sa fela - kai?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Bulela za sifapano, fo, A na takisizwe;",
-        "Bulele ni za libita, ni za zuho ya Hae.",
-        "'lato la Jesu kwa bunde, li bonahala hande,",
-        "Yema pili, na ni lile, lilato la pulusa."
+        "Ku sa fela! - kai? U keta kai?",
+        "Za lifasi le, ni minyaka ya lona?",
+        "Ha li ku pilisi: ku sa fela - kai?",
+        "Ha li ku pilisi: ku sa fela - kai?"
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Ni bulelele za Jesu, Ng'ola mwa pilu ya ka,",
-        "Ni bulelele za manzwi za manzwi, a munati ku utwa."
+        "Ku sa fela! ... kai? Ku sa fela! - kai?",
+        "Muzwale mamela, katulo ya taha,",
+        "Zazi le li tisa: ku sa fela - kai?",
+        "Zazi le li tisa: ku sa fela - kai?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ku sa fela! ... kai? Ku sa fela! ... kai?",
+        "Muzwale u zuhe, u siye lifasi,",
+        "U alabe puzo: ku sa fela ... kai?",
+        "U alabe puzo: ku sa fela ... kai?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

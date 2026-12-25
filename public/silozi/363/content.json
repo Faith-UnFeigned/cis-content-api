@@ -1,68 +1,48 @@
 {
   "index": "363",
   "number": 363,
-  "title": "Utwa Mali A Wa",
+  "title": "Ku Sa Siyezi Lilimo Nyana Feela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Utwa mali a wa! Teeleza a wa;",
-        "Ki mali a Jesu, A yak u yena."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Njele, Njele, Njele, Njele, Utwa a nz'a wa!",
-        "Ki mali a Jesu A ya ku yena."
+        "Ki lilimonyana, nakonyana feela;",
+        "Mi lu ta kopana mo ni ba ba lobezi;",
+        "Ni kondise moyo, ni itukiseze,",
+        "U ni tapise mwa mali, zwisa libi za ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Njele, njele cwalo, a zwa kwa bana;",
-        "I li mpo ya Jesu, ye zwa ku luna."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Njele, Njele, Njele, Njele, Utwa a nz'a wa!",
-        "Ki mali a Jesu A ya ku yena."
+        "Ni ha ku kapaela fa nuka ya macwe,",
+        "Lu ka ba ko ku kuzize, ku sina mandinda;",
+        "Ni kondise moyo, ni itukiseze,",
+        "U ni tapise mwa mali, zwisa libi za ka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni ha lu li bana, lu fana cwalo;",
-        "Muta lu hulile, Lu ta ku fanga."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Njele, Njele, Njele, Njele, Utwa a nz'a wa!",
-        "Ki mali a Jesu A ya ku yena."
+        "Kuna ni manyando, ni ku ba ni ndiulu;",
+        "Mi sebezi ni ku lila li ta felisiwa;",
+        "Ni kondise moyo, ni itukiseze,",
+        "U ni tapise mwa mali, zwisa libi za ka."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Niha lu shebile, lu ka mu lata;",
-        "U nga mpo ya luna, ka ku wabelwa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Njele, Njele, Njele, Njele, Utwa a nz'a wa!",
-        "Ki mali a Jesu A ya ku yena."
+        "Ki mizuzu feela mi wa taha hape;",
+        "Ya shwezi ku lu pulusa, lu buse ni yena;",
+        "Ni kondise moyo, ni itukiseze,",
+        "U ni tapise mwa mali, zwisa libi za ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

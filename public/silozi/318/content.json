@@ -1,62 +1,48 @@
 {
   "index": "318",
   "number": 318,
-  "title": "Pizo Ya Lilato",
+  "title": "Maino A Hao Kwa Bunde",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulisi  ya lilato, Wa ku biza cwale,",
-        "U tahe mwa sakana, ku na ni pumulo,",
-        "U te ka maata a sinna, Ta, u li yo munca,",
-        "Kena sakana ya kozo, kena nzila ya niti."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lilato, ka bunolo, Wa biza,",
-        "'wena mulatehi, taha ku na'",
-        "Ki ona mwa yemi ka lilato, Jesu mulisi wa ka."
+        "Mo pila ki mo kunde cwan'! Lubona lwa Hao lwa muhau,",
+        "Moya wa ka u nyolezwi cwan' ku kena mwa lapa la Hao;",
+        "Pilu ni nama hamoho, li lumba ya busa ka kanya;",
+        "Ki zona ze ni nyolezwi, ki wena takazo ya ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulisi ya lilato, u ku shwezi wena;",
-        "U biza ka bunolo, mulatehi ta' kun a,",
-        "Akufa kozi i teni, ku biza mulisi,",
-        "Kena sakana ya kozo, mwa pumulo sakata."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lilato, ka bunolo, Wa biza,",
-        "'wena mulatehi, taha ku na'",
-        "Ki ona mwa yemi ka lilato, Jesu mulisi wa ka."
+        "U fuyozwi ya Mu sepa, mi a ina mwa malapa;",
+        "U lapelela fa katala, ni ku ku lumba Mulena;",
+        "Mwa lihalaupa, u bona liliba ze feza linyolwa;",
+        "Pula ye zwa kwa halimu i kolobisa mwa misindi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Tiyeho ki timelo, lila ki ze n'ata,",
-        "Libata ba latehi, kuli ba timezwe.",
-        "Mulisi ya lilato Wa kubiza cwale,",
-        "Mwa sakana ya puluko, mwa pumulo sakata."
+        "Mi mutu a be ni maata, kuli a kene mwa Sione;",
+        "Mulen'a limpi u lu utwe, U si sabelo sa luna;",
+        "Ha lu tulwi mwa maat'a Hao; Lu ta ku Wena ka buinyazo;",
+        "Hauhela ba ketwa ba Hao; Utwa tapelo ya luna."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Lilato, ka bunolo, Wa biza,",
-        "'wena mulatehi, taha ku na'",
-        "Ki ona mwa yemi ka lilato, Jesu mulisi wa ka."
+        "Ki Yena tebe ya luna U lu shemuba hahulu;",
+        "H'a na ku lu tima mbuyoti, ha lu li ba ba lukile,",
+        "Mi lu sa zwi mwa nzila ya Hae, a sa lu liseli kamita,",
+        "Ku fuyolwe ya mu sepa; u ka yaha ni Mulimu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

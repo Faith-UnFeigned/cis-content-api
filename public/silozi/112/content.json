@@ -1,40 +1,53 @@
 {
   "index": "112",
   "number": 112,
-  "title": "Ku Lumbwe Kutwano",
+  "title": "Bupilo Ka Ku Talima",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku lumbwe kutwano ya batu ba Jesu,",
-        "Kopano ya mihupulo, 'nge ya kwa halimu."
+        "Talima sifapano u pile, Jesu u li, 'Ni talime,'",
+        "Liluwo la 'fasi ki mbango, maluwo a 'nzi fa sifapano."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bupilo ku talima hona fa sifapano;",
+        "Puluso ha i lekwi, talima sifapano."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Fa pila lubona lwa itapelela,",
-        "Ka mihupulo ye swana ni mwa pilaelo."
+        "Ha ni kala ku bona Mulena, a ni bonisa lumenyo;",
+        "Ha ni tahelwa ki miliko, sifapano ki ona maat'a ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bupilo ku talima hona fa sifapano;",
+        "Puluso ha i lekwi, talima sifapano."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu fane butata ni milwalo cwalo,",
-        "Mi ka linako ze n'ata lwa itilelela."
+        "Ni ta talima kwa sifapano, ni nze ni sepa Mulimu;",
+        "Ha kuna ya komwa ki sila, ya sepa maata a lihalimu."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Ha lu kauhana, ku lu fa maswabi,",
-        "Kono ka pilu ilin'wi, lu ka yo kopana."
+        "Bupilo ku talima hona fa sifapano;",
+        "Puluso ha i lekwi, talima sifapano."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

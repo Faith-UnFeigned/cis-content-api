@@ -1,84 +1,68 @@
 {
   "index": "032",
   "number": 32,
-  "title": "Fa Lilundu Kwa Hule-hule",
+  "title": "Mulena Ki Licwe La Luna",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Fa lilundu ne ku yemi sifapano,",
-        "Sa poniso ya manyando,",
-        "Mi na si lata kakuli Ya lateha,",
-        "Ki fa shwezi baezalibi."
+        "Jesu ki licwe la luna, ki sisabelo se sinde;",
+        "Lwa silelezwa kamita, ki sisabelo se sinde."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta babaza sifapano,",
-        "Mane ni yo lula mutiyo,",
-        "Ni kumalele sifapano,",
-        "Mi i ten i fiwe mushukwe."
+        "Ki licwe, li na ni maata, muluti fa mushabati,",
+        "Ki ndambo ya bazamai, ki sisabelo se sinde."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Si fapano se si nyefulwa ki batu,",
-        "Si se si makaza ku na,",
-        "Ngunyana Ya Mulimu na siile kanya,",
-        "Ku to shwela fa kalvari."
+        "Ki muluti ka lizazi, ki sisabelo se sinde;",
+        "Mi busihu wa lu lisa, ki sisabelo se sinde."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta babaza sifapano,",
-        "Mane ni yo lula mutiyo,",
-        "Ni kumalele sifapano,",
-        "Mi i ten i fiwe mushukwe."
+        "Ki licwe, li na ni maata, muluti fa mushabati,",
+        "Ki ndambo ya bazamai, ki sisabelo se sinde."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ku sona sifapano se si tezi mali,",
-        "Ni bona bunde fa ten',",
-        "Kakuli Jesu kona fa na shwezi ten',",
-        "Kuli a to ni kenisa."
+        "Ku na ni lin'ungwa hape, ki sisabelo se sinde;",
+        "Ku Jesu ya lu pulusa, ki sisabelo se sinde."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta babaza sifapano,",
-        "Mane ni yo lula mutiyo,",
-        "Ni kumalele sifapano,",
-        "Mi i ten i fiwe mushukwe."
+        "Ki licwe, li na ni maata, muluti fa mushabati,",
+        "Ki ndambo ya bazamai, ki sisabelo se sinde."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ni ta ba ni niti kwa sifapano se,",
-        "Ni nge maswabi a sona,",
-        "Mi u ta ni biza kuli niye kwa hae,",
-        "Ni be ni Yena mwa kanya."
+        "O licwe le li kenile, ki sisabelo se sinde;",
+        "Mutusi, ina kaufi, ki sisabelo se sinde."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta babaza sifapano,",
-        "Mane ni yo lula mutiyo,",
-        "Ni kumalele sifapano,",
-        "Mi i ten i fiwe mushukwe."
+        "Ki licwe, li na ni maata, muluti fa mushabati,",
+        "Ki ndambo ya bazamai, ki sisabelo se sinde."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

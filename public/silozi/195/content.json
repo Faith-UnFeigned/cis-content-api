@@ -1,44 +1,48 @@
 {
   "index": "195",
   "number": 195,
-  "title": "Mubupi Ki Mulen'a Ka",
+  "title": "O Ka Mulilo Wo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena ni Mubupi, za ka ki za Hao;",
-        "Ki wena siliba sa matohonolo a ka,",
-        "Ki wena siliba sa matohonolo a ka."
+        "Tumelo ye ya mulilo o kanyelizwe ba ketwa,",
+        "Ye ba libisa halimu, kwa pumulo ye kuzize."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni sibupiwa sa Hao, ni pila ka Wena;",
-        "Mulimu waka ni itumela ka lituso,",
-        "Mulimu waka ni itumela ka lituso."
+        "Mulena u kai moya o no filwe abrahama;",
+        "O nolofalize pilu, ya Paulusi kwa sibi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni ka ku fa n' kanti zote ki za Hao;",
-        "'lato la Hao li tokwa pilu ye itumela,",
-        "'lato la Hao li tokwa pilu ye itumela."
+        "Ona moya wa ikale o no luta za lilato,",
+        "No kanyelize isaya wa bulela ku Davida."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Zusa moya wa ka ka maata a musa.",
-        "Linzwi la ka ni muhupulo li be ku Wena,",
-        "Linzwi la ka ni muhupulo li be ku Wena."
+        "Muhau wa Hao yo wa swana, nako ya ni ya Elija,",
+        "Ni yona nako ya Mushe, kapa ni tiko ya Jobo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Hupula nako ya kale, u ncafaze muhau wa Hao;",
+        "Mi ha lu talima Wena, U lu sele moya wa Hao."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

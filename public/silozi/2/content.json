@@ -1,56 +1,68 @@
 {
   "index": "002",
   "number": 2,
-  "title": "A Binele Hape Ku 'Na",
+  "title": "Mulena U Fa Munyako",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "A binele hape ku 'na, manzwi a bupilo;",
-        "Ni bone bunde bwa ona, manzwi a bupilo;",
-        "Manzwi a munati, ni lute swanelo."
+        "Mulena U fa munyako, ya na lwezi sifapano,",
+        "Ee, ba ba lukile cwale, Ba t'o ya ni Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Manzw'a mande a komosa, Manzwi a bupilo;",
-        "Manzw'a mande a komosa, Manzwi a bupilo."
+        "Munyako, munyako Mulena u 'nzi fa munyako,",
+        "Jesu Wa ta, Jesu wa ta, U yemi fa munyako."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Jesu, U fa ba ban'ata, Manzwi a bupilo;",
-        "Muezalibi, mamela, Manzwi a bupilo;",
-        "A faniwa feela, lu ye kwa halimu."
+        "Lisupo za hae za kuta, ka mwaha za ezahala,",
+        "Lu tuha lu bona cwale, ku taha kwa Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Manzw'a mande a komosa, Manzwi a bupilo;",
-        "Manzw'a mande a komosa, Manzwi a bupilo."
+        "Munyako, munyako Mulena u 'nzi fa munyako,",
+        "Jesu Wa ta, Jesu wa ta, U yemi fa munyako."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Zibisa pizo ya Jesu, Manzwi a bupilo;",
-        "I fa swalelo ni kozo, Manzwi a bupilo;",
-        "Jesu mupulusi, kenisa kamita"
+        "Fa fasi lindw'a li feli, Ha ku  na kozo ni tabo,",
+        "Konji Mulena h'a kuta, kut'o feza lifu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Manzw'a mande a komosa, Manzwi a bupilo;",
-        "Manzw'a mande a komosa, Manzwi a bupilo."
+        "Munyako, munyako Mulena u 'nzi fa munyako,",
+        "Jesu Wa ta, Jesu wa ta, U yemi fa munyako."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Hona mo mwa naha ye nca, Lu yo 'na lu li ba banca,",
+        "Lu ka y'o ina lu sa shwi, kamitanimita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Munyako, munyako Mulena u 'nzi fa munyako,",
+        "Jesu Wa ta, Jesu wa ta, U yemi fa munyako."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

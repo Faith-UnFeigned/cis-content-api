@@ -1,32 +1,93 @@
 {
   "index": "018",
   "number": 18,
-  "title": "Bona Mulisana Wa Isilaele Ya Bunolo",
+  "title": "Bahali Ba Jesu, A Mu Ye Kwa Ndwa!",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulis'a Isilaele u yemi a biza,",
-        "Mi u biza lingunyana, kuli a li lwale."
+        "Bahali ba Jesu! A mu ye kwa ndwa,",
+        "Ni sifapano sa Jesu kwa pili;",
+        "Kelesite Jesu, wa etelela,",
+        "Zwela pili mwa ndwa, bona ndembela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bahali ba Jesu, A mu ye kwa ndwa,",
+        "Ni sifapano sa Jesu fa pili."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mu ba lisele ba tahe, mu sib a hanisi,",
-        "Kakuli Mulena U tezi ku ba pulusa."
+        "Ha lu bat'o koma, sila sa saba,",
+        "Ki fo he buhali, a lu hape ndwa!",
+        "Mukosi wa lila, mabita 'njanja,",
+        "Banna, mu tiise pina ya mina."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bahali ba Jesu, A mu ye kwa ndwa,",
+        "Ni sifapano sa Jesu fa pili."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mulena lu ba tisize, ka buitumelo,",
-        "Ka tabo luna lu ba Hao, ni bana ba luna."
+        "Ba ya inge mwa ndwa, batu ba Jesu,",
+        "Banna lu nga nzila ya balumeli;",
+        "Lu sa kauhani, lunto ilin'wi,",
+        "Sepo ni tumelo ni mwa lilato."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bahali ba Jesu, A mu ye kwa ndwa,",
+        "Ni sifapano sa Jesu fa pili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mabona a ile, Ee ni mibuso,",
+        "Keleke ya Jesu i sa siyezi;",
+        "Libita ha li na ku ipwenkisa",
+        "Sepiso ya Jesu, Ha i fokoli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bahali ba Jesu, A mu ye kwa ndwa,",
+        "Ni sifapano sa Jesu fa pili."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "A mu tahe batu! Lu t'o kopana,",
+        "Lu bine hamoho pina ya tulo;",
+        "Kanya ni likuta li be ku Jesu,",
+        "Ki pina ya batu ni man'eloi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bahali ba Jesu, A mu ye kwa ndwa,",
+        "Ni sifapano sa Jesu fa pili."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

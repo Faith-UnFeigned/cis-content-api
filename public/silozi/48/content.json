@@ -1,62 +1,53 @@
 {
   "index": "048",
   "number": 48,
-  "title": "Ha Ni Nosi",
+  "title": "Ku Ta Ba Ni Tabo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Bulutu ha bu yo Jesu h'a nz'a li ten',",
-        "Wa ni eleza, na ziba U fa kaufi,",
-        "Bulutu? nya, Jesu Mulikani U teni,",
-        "Na fetuha, Yena ha fetuhi ni kamuta."
+        "Ku taba tabo kwa ku fela, Bakutuli ba ta kwa hae,",
+        "Ha ba tisa ba lumeli mwa munzi wa Mulimu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Nya ha ni nosi, Nya ha ni nosi,",
-        "Nya ha ni nosi, Nya ha ni nosi,",
-        "U sepisize kuli Ha na ku ni siya ni nosi."
+        "Tabo, tabo hona cwale, Tabo, tabo ya kamita;",
+        "Tabo, lizazi la taha basebezi ba kena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kana na fokola? Nya, ha ni li ku Jesu,",
-        "Moya wa ka wa taba hanili mwa pumulo ya Hae,",
-        "Ha ni na maata ni ye ndami ku Jesu,",
-        "Mwa lizoho la Hao wa ni sileleza."
+        "Lipina za ten'i ki ze nde, lu ta taba mwa lipilu;",
+        "Lu tumise mupulusi kamita mwa lit'oma."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Nya ha ni nosi, Nya ha ni nosi,",
-        "Nya ha ni nosi, Nya ha ni nosi,",
-        "U sepisize kuli Ha na ku ni siya ni nosi."
+        "Tabo, tabo hona cwale, Tabo, tabo ya kamita;",
+        "Tabo, lizazi la taha basebezi ba kena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Cwan'i? ni litele, U li  ni litele,",
-        "Na komoka, kin' Mulena ha liyeha,",
-        "Nyakalalo ye sa konwi ku taluswa,",
-        "Mutomo o munde o maata, tabo ya Jesu."
+        "Lu yemezwi ki nyakalalo, mi mandu ki a ma n'ata;",
+        "A lukisiwa ki Jesu, Mwa munzi wa Mulimu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Nya ha ni nosi, Nya ha ni nosi,",
-        "Nya ha ni nosi, Nya ha ni nosi,",
-        "U sepisize kuli Ha na ku ni siya ni nosi."
+        "Tabo, tabo hona cwale, Tabo, tabo ya kamita;",
+        "Tabo, lizazi la taha basebezi ba kena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

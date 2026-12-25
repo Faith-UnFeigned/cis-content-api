@@ -1,44 +1,76 @@
 {
   "index": "329",
   "number": 329,
-  "title": "Showelelen'i Kaufela",
+  "title": "Talima Kwa Siswaniso",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kaufela showelelen'i libizo la Jesu!",
-        "Tisen'i mushukwe wa puso, Mu mu lwese Jesu;",
-        "Tisen'i mushukwe wa puso, Mu mu lwese Jesu."
+        "Talima kwa siswaniso, mu utwe mulao,",
+        "Bona liyonga la tuka, ni ba balalu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yemele tukelo kamita,",
+        "Sepa Jesu 'nge ba balalu,",
+        "Lu nga mutala wa bona, 'ndume ze talu,",
+        "Ba hanile ku lapela kwa siswanino."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Bana ba Isilaele, ba ba siyalezi;",
-        "Mu tompe ya mi pulusa, Mu mu lwese Jesu;",
-        "Mu tompe ya mi pulusa, Mu mu lwese Jesu."
+        "Ne li taelo ya mulena ya sa lumeli,",
+        "Kono cwale lindume zeo za paka Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yemele tukelo kamita,",
+        "Sepa Jesu 'nge ba balalu,",
+        "Lu nga mutala wa bona, 'ndume ze talu,",
+        "Ba hanile ku lapela kwa siswanino."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ba macaba kamukana ba ba mwa lifasi;",
-        "Ba Mu fe kanya ni tompo, Mu mu lwese Jesu;",
-        "Ba Mu fe kanya ni tompo, Mu mu lwese Jesu."
+        "Ha' lituto ze keluhile li ku laela,",
+        "Apula u bale taba, ya ba balalu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yemele tukelo kamita,",
+        "Sepa Jesu 'nge ba balalu,",
+        "Lu nga mutala wa bona, 'ndume ze talu,",
+        "Ba hanile ku lapela kwa siswanino."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Lu kopane ku lapela, kwa mahutu a Hae;",
-        "Lu ta kopanela pina, Mu mu lwese Jesu;",
-        "Lu ta kopanela pina, Mu mu lwese Jesu."
+        "Mulimu wa lamulela, inge kwa kale,",
+        "Ba mwa nzila ya swanelo, ba ba sa sabi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U yemele tukelo kamita,",
+        "Sepa Jesu 'nge ba balalu,",
+        "Lu nga mutala wa bona, 'ndume ze talu,",
+        "Ba hanile ku lapela kwa siswanino."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

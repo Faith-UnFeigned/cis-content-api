@@ -1,68 +1,65 @@
 {
   "index": "301",
   "number": 301,
-  "title": "Ni Utwa Linzwi La Hao",
+  "title": "Mwa Mafufa A Hae",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu na ku utwa  ha u nze U biza;",
-        "Ni to tapiswa mwa mali, a zwa fa kalvari."
+        "Mwa mafufa a Hae ni 'nzi mwa kozo;",
+        "Ha bunsu ni man'ungwa linyema,",
+        "Wa ni buluka mi ni sa mu sepa;",
+        "Ni mwan'a Hae mi he U ni shwezi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Na ta Mulena, Na ta ku wena;",
-        "Ni tapise mwa mali, a zwa fa kalvari."
+        "Mwa mafufa, Mwa mafufa,",
+        "Ya ipangula ki man'?",
+        "Ni ta ba mwa mafufa a Hae,",
+        "Ni be mwa ten' kamita."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Maata a felile, maata a ku wena,",
-        "U tapise libi zote, ni be ya kenile."
+        "Mwa maswabi ki mukunda kamita;",
+        "Ha pilu i nyolezwi pumulo,",
+        "Han'ata 'fasi ha li sa folisi,",
+        "Ten' na pumula ni ku fuyolwa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Na ta Mulena, Na ta ku wena;",
-        "Ni tapise mwa mali, a zwa fa kalvari."
+        "Mwa mafufa, Mwa mafufa,",
+        "Ya ipangula ki man'?",
+        "Ni ta ba mwa mafufa a Hae,",
+        "Ni be mwa ten' kamita."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Jesu wa ni biza ka lilato la Hae,",
-        "Kuli ni petahalele, kozo ya 'halimu."
+        "Ni ka ipata mwa mafufa a Hae,",
+        "Ku fitela miliko i fela;",
+        "Ni silelelizwe hande kwa bubi,",
+        "Ni pumule ku Jesu kamita."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Na ta Mulena, Na ta ku wena;",
-        "Ni tapise mwa mali, a zwa fa kalvari."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Lumba mali a Hae, tumisa puluso;",
-        "Lolisa mpo ya Mulena, Yena maat'a luna."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na ta Mulena, Na ta ku wena;",
-        "Ni tapise mwa mali, a zwa fa kalvari."
+        "Mwa mafufa, Mwa mafufa,",
+        "Ya ipangula ki man'?",
+        "Ni ta ba mwa mafufa a Hae,",
+        "Ni be mwa ten' kamita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

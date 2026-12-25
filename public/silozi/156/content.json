@@ -1,59 +1,59 @@
 {
   "index": "156",
   "number": 156,
-  "title": "Lizazi La Taha",
+  "title": "Ku Sa Nzwi Manzwi A Ku Nyema",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lizazi la ta ha ki le li tuna,",
-        "Lizazi la ta ha kwa pili,",
-        "Muta baezalibi ni ba kreste ba ketwa,",
-        "U itukiselize lona?"
+        "Ku sa zwi manzwi a ku nyema, mwa mulomo wa hao,",
+        "A buluke mwa pilu kuli usi silafali."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U lukile? U lukile? U lukela mwa katulo, nji?",
-        "U lukile? U lukile? mwa katulo, nji?"
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo ya Ndate (ki taelo ya Ndate).",
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo (ki taelo ya Hae)."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lizazi la ta ha ki le li benya,",
-        "Lizazi la ta ha kwa pili,",
-        "Kono ki le linde ku ba ba lata Mulena,",
-        "U itukiselize lona?"
+        "Lilato le li kenile, bulikani sakata,",
+        "Kuli li sike za sinywa ka manzwi a bunyemi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U lukile? U lukile? U lukela mwa katulo, nji?",
-        "U lukile? U lukile? mwa katulo, nji?"
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo ya Ndate (ki taelo ya Ndate).",
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo (ki taelo ya Hae)."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lizazi la ta ha ki la maswabi,",
-        "Lizazi la ta ha kwa pili,",
-        "Muta baezalibi a ta utwa, 'A ku zwe fa',",
-        "U itukiselize lona?"
+        "Linzwinyana la bunyemi, li filikanya pilu;",
+        "Linzwi li li li n'wi feela, li sinya lika ze nde."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U lukile? U lukile? U lukela mwa katulo, nji?",
-        "U lukile? U lukile? mwa katulo, nji?"
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo ya Ndate (ki taelo ya Ndate).",
+        "A mu latane (latanen') ku kupa Jesu (mu latane),",
+        "Bana utwen' taelo (ki taelo ya Hae)."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

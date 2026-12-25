@@ -1,68 +1,38 @@
 {
   "index": "200",
   "number": 200,
-  "title": "Mulena Bona Mandinda",
+  "title": "Kena, Kena, Kena",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena bona mandinda, moya u fukukile,",
-        "Lihalimu li unsufezi, ha kuna tuso cwale,",
-        "Ha u boni se lu shwa nji? U lobalezin'i?",
-        "Nako i nze i sabisa cwana, libita li kwa tasi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Moya ni mandinda za ni utwa, ku 'za tu!",
-        "Nji ki liwate le li fuka, kapa madimona, kapa ki batu,",
-        "Ha sin a kutiba si sepe se, mwa lobezi mun'a linto zote,",
-        "Li ta mamela linzwi laka, kuza tuu, kuza tuu!",
-        "Li ta mamela linzwi laka, kuza, kuza!"
+        "Kena, kena, kena! Ndate Ya maata!",
+        "Lwa ku lumba i Sali kakusasana;",
+        "Kena, kena, kena! Ya musa, Ya maata!",
+        "Ndate ya busa mita ni mita"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulena ni mwa ziezi, ni kalezwi kacenu,",
-        "Ni mwa n'alelwa ye tuna, o, zuha ni puluse,",
-        "N'alelwa tuna ya sibi, se si ni lwelisa,",
-        "Na shwa, na shwa, akufa Mulena, ni pilise kapili."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Moya ni mandinda za ni utwa, ku 'za tu!",
-        "Nji ki liwate le li fuka, kapa madimona, kapa ki batu,",
-        "Ha sin a kutiba si sepe se, mwa lobezi mun'a linto zote,",
-        "Li ta mamela linzwi laka, kuza tuu, kuza tuu!",
-        "Li ta mamela linzwi laka, kuza, kuza!"
+        "Kena, kena, kena! Ee, mang'eloi!",
+        "A nza showelela pila lubona;",
+        "Bo lule bo lule ba lapela Wena;",
+        "Wa kale, Wa cwale, Wa kamita"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mulena sabo i ile, ki kale ku ombela,",
-        "Lizazi la benya fa mezi, luhalimu li kaufi,",
-        "U ine ni na Mulena, si ni siyi hape,",
-        "Ni ta yo fweka ka nyakalalo, ni pumule ku Wena."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Moya ni mandinda za ni utwa, ku 'za tu!",
-        "Nji ki liwate le li fuka, kapa madimona, kapa ki batu,",
-        "Ha sin a kutiba si sepe se, mwa lobezi mun'a linto zote,",
-        "Li ta mamela linzwi laka, kuza tuu, kuza tuu!",
-        "Li ta mamela linzwi laka, kuza, kuza!"
+        "Kena, kena, kena! U ipatile!",
+        "Ni haili u sa boniwi ki mutu;",
+        "Kono U kenile, ha kun a u sili,",
+        "Ya maata, Ya lilato ni tweko."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

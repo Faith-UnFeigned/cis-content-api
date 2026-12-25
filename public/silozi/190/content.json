@@ -1,65 +1,68 @@
 {
   "index": "190",
   "number": 190,
-  "title": "Mu Mu Lumbe",
+  "title": "U Nge Libizo La Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lumbeni Jesu Mupulusi wa luna,",
-        "Tumisen' lilato la Jesu;",
-        "A mu mu showelele mina mang'eloi,",
-        "Tumisa libizo la Mulena,",
-        "Jesu u ka lisa bana ba Hae,",
-        "A ba lwale li zazi kaufela."
+        "U nge libizo la Jesu, mwana ya mwa manyando;",
+        "Li ta ku fa nyakalalo, u ikungele lona."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lumben', lumben', talusa bunde bwa Hae;",
-        "Lumben', lumben', ka pina ya tabo."
+        "Libizo (libizo) le linde (le linde) sepo ya mwa lifasi,",
+        "Libizo (libizo) le linde tabo ya kwa halimu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lumbeni Jesu Mupulusi wa luna,",
-        "A tukufazwa mi a lu shwela,",
-        "Ki licwe, sepo, puluso ye sa feli,",
-        "Showelelen' ya na takisizwe,",
-        "Tumisen' Jesu ya na lu shwezi,",
-        "A lu lata ku fita tikanyo."
+        "U nge libizo kamita ki tebe mwa miliko,",
+        "Ha u telwa ki miliko, u lapele ka lona."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lumben', lumben', talusa bunde bwa Hae;",
-        "Lumben', lumben', ka pina ya tabo."
+        "Libizo (libizo) le linde (le linde) sepo ya mwa lifasi,",
+        "Libizo (libizo) le linde tabo ya kwa halimu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lumbeni Jesu Mupulusi wa luna;",
-        "Halimu ku opelwe hosanna;",
-        "Jesu Mupulusi wa busa kamita;",
-        "Mu mu lwese Muprista, Mulena,",
-        "Jesu U taha mwa lifasi a tuzi,",
-        "Bulena ni maata ki za Jesu."
+        "Mawe! Libizo la Jesu li tabisa lipilu,",
+        "Ha ka t'o lu amuhela, lu ka to mu binela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lumben', lumben', talusa bunde bwa Hae;",
-        "Lumben', lumben', ka pina ya tabo."
+        "Libizo (libizo) le linde (le linde) sepo ya mwa lifasi,",
+        "Libizo (libizo) le linde tabo ya kwa halimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mi lu ta yo mu lapela, lu ta yo showelela,",
+        "Jesu, Mulen'a Malena, lieto ha li fela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Libizo (libizo) le linde (le linde) sepo ya mwa lifasi,",
+        "Libizo (libizo) le linde tabo ya kwa halimu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,76 +1,48 @@
 {
   "index": "146",
   "number": 146,
-  "title": "Lilato Mwa Ndu",
+  "title": "Pila Ku Na",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ki bunde ha ku na ni lilato mwa ndu;",
-        "Ki tabo ha ku na ni lilato mwa ndu;",
-        "Kozo ni tabo li ten' maneku kaufela;",
-        "Nako ya fela, 'lato ha li li mwa ndu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lilato la mwandu,",
-        "Nako ya fela, 'lato ha li li mwa ndu."
+        "Pila mwa pilu ya ka, Jesu mulen'a ka;",
+        "Wena U be kalabo, kwa lipuo za ka.",
+        "Pila mwa pilu ya ka, u eze so lata;",
+        "Mi na ni bona haze, kalaleho ya Hao."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ki tabo mwa ndu 'lato ha li li mwa ten';",
-        "Ha ku na muna, 'lato ha li li mwa ndu;",
-        "Linduba ki ze n'ata, lifasi lib a bunde,",
-        "Bupilo bunde, 'lato ha li li mwa ndu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lilato la mwandu,",
-        "Nako ya fela, 'lato ha li li mwa ndu."
+        "Ni fa mubili wa ka, U ni tapise twaa;",
+        "Kuli liseli la hao, li u kanyiseze,",
+        "'fasi li te li  kuze, mubili u fetulwe,",
+        "Kuli mutang'a Hao yo, A lutwe ki Wena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Jesu Wa menya 'lato ha li li mwa ndu;",
-        "Batu ba musa, 'lato ha li li mwa ndu;",
-        "Nukana ya opela, lihalimu la benya,",
-        "Ndate Wa taba, 'lato ha li li mwa ndu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lilato la mwandu,",
-        "Nako ya fela, 'lato ha li li mwa ndu."
+        "Mi lilama za ona, li ikokobeze,",
+        "Kuli li yo sebeza, ka ku lata kwa Hao,",
+        "Li be mwa buiketo, lizwe mwa miliko;",
+        "Mi li be sebelezo, li sa bilaeli."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Jesu ni eze wa Hao ku be lilato;",
-        "Ni tomohele pilu ku be lilato;",
-        "Aku ni sileleze, ni zwise mwa miliko",
-        "A ku ni fe mbuyoti ku be lilato."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lilato la mwandu,",
-        "Nako ya fela, 'lato ha li li mwa ndu."
+        "Mi ni be mwa pumulo, ni mo ku kenile;",
+        "Ni nze ni ku litezi, Wena ya ni tokwa,",
+        "Pila mwa pilu ya ka, Mulen'a a Malena,",
+        "Wena u be kalabo, kwa lipuzo za ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

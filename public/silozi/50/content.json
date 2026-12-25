@@ -1,83 +1,53 @@
 {
   "index": "050",
   "number": 50,
-  "title": "Ha Yo Ndambo",
+  "title": "Ku Na Ni Lifasi Le Linde",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo.",
-        "Ha yo ya kona ku lu folisa, nya ha yo, nya ha yo."
+        "Kuna ni lifasi le linde, lu ka libona ka tumelo;",
+        "Ndate U nzi A lu yemezi, ni ku lu yahela mandu koo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu U ziba mikatazo, U etelela kamita,",
-        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
+        "Kwapili ... kokunde ... luta kopana fa likamba;",
+        "Kwapili ... kokunde ... luta kopana fa likamba;"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha yo ya pahami inge Jesu, nya ha yo, nya ha yo",
-        "Ha yo ya ishuwa inge Jesu, nya ha yo, nya ha yo."
+        "Lu ta opela fa likamba, lipina ze nde-nde za Jesu;",
+        "Ha luna ku utwa maswabi, kapa ku lilela pumulo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu U ziba mikatazo, U etelela kamita,",
-        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
+        "Kwapili ... kokunde ... luta kopana fa likamba;",
+        "Kwapili ... kokunde ... luta kopana fa likamba;"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha iyo nako ya siyo Jesu, ha i yo, ha i yo.",
-        "Ha kun a lififi ha lini, ha li yo, ha li yo."
+        "Ku Ndate ya mwa Lihalimu, lu ta ku lumba ka lipina;",
+        "Kakuli U lufile Jesu, Ni limbuyoti za mazazi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Jesu U ziba mikatazo, U etelela kamita,",
-        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Na una hanile mutu Jesu? Batili, batili,",
-        "Kapa ku hana muezalibi? Batili, batili."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Jesu U ziba mikatazo, U etelela kamita,",
-        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Ki ifi mpo ye swana ni Jesu? Ha i yo, ha i yo.",
-        "Kana u ta lu shenja halimu? Batili, batili."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Jesu U ziba mikatazo, U etelela kamita,",
-        "Ha yo ndambo ya swana ni Jesu, nya ha yo, nya ha yo."
+        "Kwapili ... kokunde ... luta kopana fa likamba;",
+        "Kwapili ... kokunde ... luta kopana fa likamba;"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

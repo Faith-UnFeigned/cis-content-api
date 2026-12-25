@@ -1,48 +1,48 @@
 {
   "index": "005",
   "number": 5,
-  "title": "A Mu Lapele Mulena",
+  "title": "Kwa Munzi Ki Kwa Hule Nji",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "A mu lapele Mulena Jesu;",
-        "Ni ku bina za lilato la Hae;",
-        "Ki tebe ya luna, Musilelezi,",
-        "U umbilwe ki bunde ni litoko."
+        "Kwa munzi ki kwahule nji? Na buza, muluti ali:",
+        "'Busihu bu se bu fela, se ku tuha kusa.",
+        "Tuhela ku lila hape, U akufele ku tuha,",
+        "U ta fitela liseli, Musihali-tuna.'"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Zibisa maata, bina musa' Hae.",
-        "Siapalo sa Hae ki liseli;",
-        "Ku halifa kwa hae inge mamonyi.",
-        "Wa izamaela ni mwa ling'ungwa."
+        "Ni buzize mutabani; Pina ye latwa ki yena;",
+        "'Ni ta lwana ka bundume, ndwa 'se i ta fela.",
+        "Tuhela ku lila hape, tundamena ndwa u kome;",
+        "U ta fumana mupuzo. Ha u s'o komile.'"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Pabalelo ya Hao ha I balwi,",
-        "I bonwa mwa moya ni liseli;",
-        "I zwa mwa malundu ku ta libala.",
-        "I hakuluha mwa puka ni pula."
+        "Ni buzize hape, lika kamukana za alaba;",
+        "'sibaka si se si fela, Munzi u fa kaufi.",
+        "Tuhel ku lila hape, liponiso ki ze n'ata,",
+        "Libupiwa li yemezi kulila kwa pala.'"
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Lu tu mbututu, ha luna maata,",
-        "Lu sepile ku wena ya maata;",
-        "Mawe! Sishemo sa Hao ha si feli!",
-        "Mubupi, muyemeli, ni mutusi."
+        "Ha si kwahule kwa munzi! Mawe, kupulo ye nde-nde!",
+        "Ye tabisa muzamai, ni ku tusa mioko:",
+        "Tuhela ku lila hape, lu tuha lu y'o kopana,",
+        "Manyando se a ta fela, Mwa munzi wa Ndate."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

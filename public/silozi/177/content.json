@@ -1,44 +1,68 @@
 {
   "index": "177",
   "number": 177,
-  "title": "Maata Mwa Linzwi",
+  "title": "Mwa Lifasi La Liseli",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Fumana maata mwa linzwi, ha lu fiwa pono,",
-        "Sibi si lu indekile, si kwalile 'seli,",
-        "Sikwalile 'seli."
+        "Lifasi la liseli, mwa munzi o kanya;",
+        "Ha u na ku sinyeha, busihu ha bu yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulimu U ta takula (takula) mioko ni lifu (lifu)",
+        "Ha ku baliwi lilimo, busihu ha bu yo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Moya ha lu fa ku bona, 'tuto liba zende,",
-        "Miselo ya zona i li Ya li ezize ki,",
-        "Wa kwa lihalimu."
+        "Minyako ya pelela, mwa munzi o kanya;",
+        "Mikwakwa ki gauda, busihu ha bu yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulimu U ta takula (takula) mioko ni lifu (lifu)",
+        "Ha ku baliwi lilimo, busihu ha bu yo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu fuyozwi cwan' ku bona maat'a Hao Mulena,",
-        "Ku bona muinelo wa Hao, mo lu li balela,",
-        "Mwa Bibele ya Hao."
+        "Minyako ha i kwalwi, mwa munzi o kanya;",
+        "I ten' nuka 'bupilo, busihu ha bu yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulimu U ta takula (takula) mioko ni lifu (lifu)",
+        "Ha ku baliwi lilimo, busihu ha bu yo."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "U lu lute ku hulela mwa ku kena kwa Hao,",
-        "Kuli lu bone, lu zibe pata ya Hao ye nde,",
-        "Pata ya Hao ye nde."
+        "Ha ba tokwi lizazi, mwa munzi o kanya;",
+        "Ngunyana ki liseli, busihu ha bu yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulimu U ta takula (takula) mioko ni lifu (lifu)",
+        "Ha ku baliwi lilimo, busihu ha bu yo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

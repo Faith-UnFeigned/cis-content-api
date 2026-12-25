@@ -1,48 +1,65 @@
 {
   "index": "151",
   "number": 151,
-  "title": "Lizazi La Kuta Hape",
+  "title": "Ku Yo Ba Ni Linaleli, Nji",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "La ta hape 'zazi la Sabata;",
-        "Le ne lifuyozwi ki Jehova;",
-        "A lu laela ku li buluka,",
-        "Kuli lu te lu ine mwa kozo."
+        "Ni hupula 'fasi le linde kacenu",
+        "Ni yo fita manzibuana;",
+        "Ha ni yo yema kwa tuko' a Mulena,",
+        "Mushukwe wa ka u ta kanya?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku yo ba ni linaleli kwa mushukwe?",
+        "Ha i se li manzibuana;",
+        "Ha ni zuha mwa mandu a ku pumula,",
+        "Mushukwe wa ka u ta kanya?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu mamele lizazi la Jesu,",
-        "Mi lu itute za tato ya Hae,",
-        "U ta lu utwa ha lu lapela,",
-        "Ka li kupo ni ka milumbeko."
+        "Ka maata a Mulena ni ka sebeza,",
+        "Ni yemele ku tisa batu;",
+        "Naleli zeo ze benya li be za ka,",
+        "Ha ku tumiswa Mupulusi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku yo ba ni linaleli kwa mushukwe?",
+        "Ha i se li manzibuana;",
+        "Ha ni zuha mwa mandu a ku pumula,",
+        "Mushukwe wa ka u ta kanya?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mulena wa mafasi lu utwe,",
-        "U utwe linzwi la bana ba Hao;",
-        "U hupule lisepiso za Hao,",
-        "Bonahaza sepo ku ba ba shwa."
+        "Ni ta yo taba ha ni y'o bona Jesu,",
+        "Ku y'o lula batu ku yena;",
+        "Ni y'o ba ni nyakalalo mwa lit'oma,",
+        "Ha mushukwe wa ka u kanya."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Ndate ki Wena sepo ya luna,",
-        "Maata a Hao a lu sileleza;",
-        "Mwa bupilo ki Wena Mulisi,",
-        "Kanya, maata, ki za Hao kamita."
+        "Ku yo ba ni linaleli kwa mushukwe?",
+        "Ha i se li manzibuana;",
+        "Ha ni zuha mwa mandu a ku pumula,",
+        "Mushukwe wa ka u ta kanya?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

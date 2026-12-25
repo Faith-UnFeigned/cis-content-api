@@ -1,48 +1,40 @@
 {
   "index": "031",
   "number": 31,
-  "title": "Eza Mo Latela, Mulena",
+  "title": "Lizazi La Moya Wa Ka",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Eza mo latela Mulena;",
-        "U mubupi na ni lizupa,",
-        "U ni bupe ka tato ya Hao,",
-        "Ni litezi ni ku ineela."
+        "Lizazi la moya wa ka, mupulusi ya lateha;",
+        "Inge ku ka tokwa lilu, le li ni pata ku wena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Eza mo latela Mulena;",
-        "Jesu ni tatube kacenu,",
-        "U ni tapise sina litwa,",
-        "Na ikokobeza pila Hao."
+        "Ni kwa ku lobala kwa ka, ibe ni n'o ku hupula;",
+        "Kuli ni pumule hande , fa sifuba sa mun'aka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Eza mo latela Mulena;",
-        "Jesu nituse na lapela,",
-        "Maata kamukana ki a Hao,",
-        "U ni folise Mupulusi."
+        "Musihali kaufela, ina nina ni no pila;",
+        "Ina ni 'na ni busihu, ha u li siyo na saba."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Eza mo latela Mulena;",
-        "Etelela bupilo bwa ka,",
-        "U ni taze ka moya wa Hao,",
-        "Kreste feela A pile ku na."
+        "Ha ni zuha u ni tuse, ni si ka ya mwa lifasi;",
+        "Mane ka lilato la hao, ni y'o fita kwa halimu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

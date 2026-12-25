@@ -1,38 +1,80 @@
 {
   "index": "198",
   "number": 198,
-  "title": "Mukutuli Wa Batu",
+  "title": "Mulikani Yo Munde Ki Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mukutuli wa batu, u yema feela, kin'i;",
-        "Mane busihu bute, zazi li likele?",
-        "Kin' u yemi ka buzwa, ku litela ba ban'wi?",
-        "Se i li musihali, kin' u yemi feela?"
+        "Jesu muzwale yo munde, ha u ka telezwi ki miliko,",
+        "U ta folisa pilu, u ta ku fa ni maata;",
+        "Mu zwale yo munde ki Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu muzwale yo munde (Jesu),",
+        "Jesu muzwale yo munde (mwa nzila),",
+        "Yena u ta ku tusa, a utwe ha u biza,",
+        "Jesu ki muzwale yo munde."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "A ku zwe fa malundu, 'zazi ha li punya,",
-        "U si ke wa litela musihali tuna;",
-        "Mi u tahe ka maata, u sike wa saba,",
-        "Lizazi ni salami, sebeza ka nako."
+        "Jesu mulikani tota, ki yena muomba-ombi wa ka.",
+        "Ha ni li ku Mulena, ha ni sabi bumaswe,",
+        "Jesu ki muzwale yo munde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu muzwale yo munde (Jesu),",
+        "Jesu muzwale yo munde (mwa nzila),",
+        "Yena u ta ku tusa, a utwe ha u biza,",
+        "Jesu ki muzwale yo munde."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ba ni butali tota, tuhela lifoso;",
-        "U si tuheli zibo ye tokwa ki batu,",
-        "U swale musebezi wa Mulena Jesu,",
-        "Mi mushukwe wa gauda ki ona mupuzo."
+        "Ha ni li mwa bufuzana, mwa mezi a bata a Jordani,",
+        "Ha ni tokwi ku saba, Jesu u fa kaufi,",
+        "Jesu ki muzwale yo munde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu muzwale yo munde (Jesu),",
+        "Jesu muzwale yo munde (mwa nzila),",
+        "Yena u ta ku tusa, a utwe ha u biza,",
+        "Jesu ki muzwale yo munde."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mu ta lu kopana kwa hae, ni ba lumeli ba le ba pili;",
+        "L'opele fa likamba, lu mu lumbe kamita,",
+        "Jesu ki muzwale yo munde."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu muzwale yo munde (Jesu),",
+        "Jesu muzwale yo munde (mwa nzila),",
+        "Yena u ta ku tusa, a utwe ha u biza,",
+        "Jesu ki muzwale yo munde."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

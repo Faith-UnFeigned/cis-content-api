@@ -1,53 +1,53 @@
 {
   "index": "296",
   "number": 296,
-  "title": "Ni Ta Ku Latelela",
+  "title": "Ni Etelele Mupulusi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni ta ku latelela kakuli wa ni biza,",
-        "Ni ta ka tabo, sepo, ku ni isa kwa hae."
+        "Mulena etelela, ni si latehi nzila,",
+        "Na iketa ku Wena, mi ni be mwa lilato."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni latelele, Ni latelele,",
-        "Ni latelele, ko ni isa ten'."
+        "Etelela Mupulusi ka bunolo,",
+        "Etelela ka musa, mwa nzila kamukana."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Meto ni ha sa boni, mautu ni ha keluha,",
-        "Kapa ha ni fokola, U ya maata ku na."
+        "U sisabelo sa ka, mandinda a halifa,",
+        "Na iketa ku Wena, ki Wena sepo yaka."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni latelele, Ni latelele,",
-        "Ni latelele, ko ni isa ten'."
+        "Etelela Mupulusi ka bunolo,",
+        "Etelela ka musa, mwa nzila kamukana."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha ni ba mwa maswabi, mi libi li ni teezi,",
-        "Ni ta ba ni bundume, ha ni latelela."
+        "Jesu ni etelele ni mwa hal'a miliko,",
+        "Ni ta fita halimu, ko ku sina sililo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni latelele, Ni latelele,",
-        "Ni latelele, ko ni isa ten'."
+        "Etelela Mupulusi ka bunolo,",
+        "Etelela ka musa, mwa nzila kamukana."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

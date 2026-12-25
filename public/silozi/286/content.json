@@ -1,84 +1,53 @@
 {
   "index": "286",
   "number": 286,
-  "title": "Ni Lakaza Nto Ilin'wi",
+  "title": "Ni Lwale",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni lakaza nto ilin'wi,",
-        "Linzila za ka li maswe;",
-        "Ka mezi nji ka mulilo,",
-        "Ni kenise, ni kenise."
+        "Ni nyolezwi lizazi leo! Batu ba puluswa,",
+        "Ba apezi zende ze sweu, mwa Sione o kanya."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kenisa kwande mwa hali,",
-        "Ni ha ili ka Mulilo,",
-        "Nji sika sifi ni sifi,",
-        "Kabe sibi si shwa ku 'na."
+        "Ni ise kwa lit'oma ni ise,",
+        "Ni ise kwa munzi wa lilato, kwa munzi wa baketwa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha u ni bonisa hande,",
-        "Moyo waka u ta taba;",
-        "Kono pilu ye kenile,",
-        "Na i tokwa, na i tokwa."
+        "Ni yo utwa haleluya, ye zwa kwa bun'ata,",
+        "Ni na ni ta yo opela kwa pina ya tabo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kenisa kwande mwa hali,",
-        "Ni ha ili ka Mulilo,",
-        "Nji sika sifi ni sifi,",
-        "Kabe sibi si shwa ku 'na."
+        "Ni ise kwa lit'oma ni ise,",
+        "Ni ise kwa munzi wa lilato, kwa munzi wa baketwa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kabe pilu ye i kena,",
-        "Ne nit a bona hande-nde",
-        "Ku Wena fela ku bonwa,",
-        "Lika zende, lika zende."
+        "Mu tabele lizazi leo, le ba lata baeti,",
+        "Le li ta felisa mioko, mukiti wa pupo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kenisa kwande mwa hali,",
-        "Ni ha ili ka Mulilo,",
-        "Nji sika sifi ni sifi,",
-        "Kabe sibi si shwa ku 'na."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ni pima nzila ye maswe,",
-        "Ni ku tiba ze ileha;",
-        "Ni lwane mo ni konela.",
-        "Ni masila, ni masila."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kenisa kwande mwa hali,",
-        "Ni ha ili ka Mulilo,",
-        "Nji sika sifi ni sifi,",
-        "Kabe sibi si shwa ku 'na."
+        "Ni ise kwa lit'oma ni ise,",
+        "Ni ise kwa munzi wa lilato, kwa munzi wa baketwa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

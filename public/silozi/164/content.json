@@ -1,62 +1,38 @@
 {
   "index": "164",
   "number": 164,
-  "title": "Lu Ka Yaha Fa Licwe",
+  "title": "Ni Fa Mautu A Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lu yahe ku Jesu mupulusi, licwe le li sa feli;",
-        "Kuli moya ha u ta zuha, lu tiyele ku yena."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu yahe fa licwe, lu yahe fa licwe,",
-        "Lu ka tuyela fa licwe tota, I li yena Kreste.",
-        "Alto,tenor,bass:",
-        "Lu ka tiyela fa licwe tota, Lu ka tiyela fa licwe tota,",
-        "Lu ka tiyela fa licwe tota, I li yena Kreste."
+        "Ni fa mautu a Jesu, ku 'twa manzwi a mande,",
+        "Sibaka se sin de luli, ni be ten' kamita;",
+        "Ni fa mautu a Jesu, ni talime za kale;",
+        "'Lato la Hae la muhau, lihapa pilu ya ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ba bang'wi ba yaha fa lishabati, la maluwo a 'fasi",
-        "Ba bang'wi fa mandinda a sibi, ba bang'wi fa minyaka."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu yahe fa licwe, lu yahe fa licwe,",
-        "Lu ka tuyela fa licwe tota, I li yena Kreste.",
-        "Alto,tenor,bass:",
-        "Lu ka tiyela fa licwe tota, Lu ka tiyela fa licwe tota,",
-        "Lu ka tiyela fa licwe tota, I li yena Kreste."
+        "Ni fa mautu a Jesu, mi ni fiwe ku sa shwa.",
+        "Ten' ni lula libi za ka, ni fumane pumulo,",
+        "Ni fa mautu a Jesu, ni lile ni lapele,",
+        "Kuli ka lilato la Hae, ni fuyolwe kamita."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "A lu yahe fa licwe la niti, ki mutomo o tiile;",
-        "Sepo ya puluso ya luna, Jesu ki yena niti."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu yahe fa licwe, lu yahe fa licwe,",
-        "Lu ka tuyela fa licwe tota, I li yena Kreste.",
-        "Alto,tenor,bass:",
-        "Lu ka tiyela fa licwe tota, Lu ka tiyela fa licwe tota,",
-        "Lu ka tiyela fa licwe tota, I li yena Kreste."
+        "Tohonolofaza Jesu, ha ni 'inzi fa mautu,",
+        "Ni talime ka lilato, ni buhe pata ya Hao.",
+        "Ni fe muhupulo wa Hao, ni kenise Mulena,",
+        "I be bupaki bwa kuli, ne ni nzi ni Mulena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

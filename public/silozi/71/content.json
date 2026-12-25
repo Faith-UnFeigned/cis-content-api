@@ -1,53 +1,59 @@
 {
   "index": "071",
   "number": 71,
-  "title": "Jesu Ni Bata Ku Ba Wa Hao",
+  "title": "Kana Ni N'ozwi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu, ni bata ku ba wa Hao, ni lute, ni lute;",
-        "Ni eze tato ya Hao Ndate, nit use cwale."
+        "Mulena, ha nilati bufumu ni mali;",
+        "Ni lata lihalimu, ni kene mwa munzi;",
+        "Mwa buka ya mubuso, yende-nde hahulu,",
+        "Ni bulelele Jesu kana ni n'ozwi nji?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni be wa (Jesu) Hao tota (Jesu) ki buitamo bwa ka;",
-        "Ni be wa (Jesu) Hao tota (Jesu) ni be wa Hao, Mulena."
+        "Kana ni n'ozwi nji mwa buka ye sweu?",
+        "Mwa buka ya mubuso, kana ni n'ozwi nji?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kana maluwo ki sika nji? U siyo, U siyo,",
-        "Na a lisela ni nge Wena, bufumu bwa ka."
+        "Mulena libi zaka ki ze n'ata- n'ata;",
+        "Kono mali a Jesu a ta ni kenisa;",
+        "Kakuli mwa bibele ulu sepisize,",
+        "Nji liba ze fubelu, lita ba ze sweu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni be wa (Jesu) Hao tota (Jesu) ki buitamo bwa ka;",
-        "Ni be wa (Jesu) Hao tota (Jesu) ni be wa Hao, Mulena."
+        "Kana ni n'ozwi nji mwa buka ye sweu?",
+        "Mwa buka ya mubuso, kana ni n'ozwi nji?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha ni tuhela za lifasi, U tahe, U tahe,",
-        "Ni fumana lika ku Wena, U ni tabise."
+        "Munzi wa ni o munde wa mandu a benya,",
+        "Bayahi ba apezi likubo ze sweu.",
+        "Ha ku keni bumaswe ku to sinya bunde,",
+        "Mang'eloi a lisa, kana ni n'ozwi nji?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni be wa (Jesu) Hao tota (Jesu) ki buitamo bwa ka;",
-        "Ni be wa (Jesu) Hao tota (Jesu) ni be wa Hao, Mulena."
+        "Kana ni n'ozwi nji mwa buka ye sweu?",
+        "Mwa buka ya mubuso, kana ni n'ozwi nji?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

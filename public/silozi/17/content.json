@@ -1,48 +1,56 @@
 {
   "index": "017",
   "number": 17,
-  "title": "Batanga Ku Tazeni",
+  "title": "Lu Tabiswa Ki 'Lato Le Li Wabelisa",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Batanga kutazen' za Mulena,",
-        "Mu hasanye za libizo la Hae,",
-        "Libizo la Jesu le li komile,",
-        "Puso ya Hae ya kanya i kai ni kai."
+        "Lwa taba ka lilato, la lu wabelisa;",
+        "Li lu fa mukekecima, kwa batu ba ban'wi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulimu U lata banana, kabe lu ba sina yena;",
+        "Lwa taba ka lilato, la lu wabelisa;",
+        "Li lu fa mukekecima kwa batu ba ban'wi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulimu Wa busa kwa halimu,",
-        "Hape U 'nzi fa kaufi ni luna,",
-        "Bun'ata buy o bina za ku koma,",
-        "Ba nze ba bulela za ku puluswa."
+        "Fa fasi ki manyando, matuku ni lifu;",
+        "ka ku taba lu ka lika, ku kwenula mutu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mulimu U lata banana, kabe lu ba sina yena;",
+        "Lwa taba ka lilato, la lu wabelisa;",
+        "Li lu fa mukekecima kwa batu ba ban'wi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Puluso ku Mulimu ya busa,",
-        "Kamukana bata huweleza,",
-        "Mang'eloi a bulela za Hae Jesu,",
-        "A wa ka pata ku lapela Jesu."
+        "Ha bupilo bu fela, Mi lu se lu bizwa;",
+        "Lu ta yo opela pina, ya musa wa Jesu."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Cwale Yena lu mu fe likuta,",
-        "Mi kanya ni maata ni butali,",
-        "Tompo kamukana ni limbuyoti,",
-        "Ku itumela ku sike kwa fela."
+        "Mulimu U lata banana, kabe lu ba sina yena;",
+        "Lwa taba ka lilato, la lu wabelisa;",
+        "Li lu fa mukekecima kwa batu ba ban'wi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

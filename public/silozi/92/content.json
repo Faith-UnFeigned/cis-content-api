@@ -1,53 +1,59 @@
 {
   "index": "092",
   "number": 92,
-  "title": "Katulo Se I Kalile",
+  "title": "U Sike Wa Libala Sabata",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Katulo se i tatekile kale, lu ta 'na cwani ku yona;",
-        "Ka muta manzwi ni likezo, Jesu a li atula?"
+        "'Sike wa libala Sabata ya Jesu,",
+        "Ka lizazi le linde ku fita amang'wi,",
+        "Mi li tisa pumulo, ni ku lufa tabo,",
+        "Liseli la Sabata, li benya ka bunde."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu ta 'na cwani ku yona? Lu ta 'na cwani ku yona?",
-        "Lu ta fumanwa mukungulu? Nji lu tapisizwe libi?"
+        "Ehe, ehe, ehe, ehe Sabata ye nde,",
+        "Ehe, ehe, ehe, ehe Sabata ye nde."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Musebezi u kalelwa kwa bafu, ki hona ku ba ba pila;",
-        "Mwa libuka zeo za kupuzo, katulo ki ya mita."
+        "Buluka Sabata, lapela kacenu,",
+        "Ku ya bulezi kuli, 'ki 'na nzila ye nde.'",
+        "Ha lu mu latelela Mulena wa luna,",
+        "U ta lufa siliba sa bupilo bwa Hae."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu ta 'na cwani ku yona? Lu ta 'na cwani ku yona?",
-        "Lu ta fumanwa mukungulu? Nji lu tapisizwe libi?"
+        "Ehe, ehe, ehe, ehe Sabata ye nde,",
+        "Ehe, ehe, ehe, ehe Sabata ye nde."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu ta ina cwani mwa patisiso, ha ku patululwa libi;",
-        "Katulo ya mwa kuta yeo, ki ya mafelelezo."
+        "Lizazi la tabo, lu ka libuluka,",
+        "Lu opelela Jesu, mulikan'a bana;",
+        "Mupulusi ya musa, u na ni sishemo,",
+        "Bunde bwa lisepiso, ku ina mwa pilu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu ta 'na cwani ku yona? Lu ta 'na cwani ku yona?",
-        "Lu ta fumanwa mukungulu? Nji lu tapisizwe libi?"
+        "Ehe, ehe, ehe, ehe Sabata ye nde,",
+        "Ehe, ehe, ehe, ehe Sabata ye nde."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

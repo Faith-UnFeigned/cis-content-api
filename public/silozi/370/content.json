@@ -1,53 +1,38 @@
 {
   "index": "370",
   "number": 370,
-  "title": "Ya Utwa Kaufela",
+  "title": "Etelela Mulena Wa Kamita",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "'Ya utwa kaufela,' a huwe! Luma litaba zende mwa lifasi;",
-        "Hasanya manzwi ko kuna ni batu; 'ya lata ku ta, ate'!"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "'Ya lata ku ta, ya lata ku ta, 'zibisa mwa libala ni lilundu;",
-        "Ndate ya musa u biza sisinyi; 'ya lata ku ta a te'."
+        "Etelela Mulena se 'li ku funduka,",
+        "Ha nze lu koma cwalo, lu ka'na mwa keleke,",
+        "Ha lu sa itukisa, lu tuswa ki muhau,",
+        "Mulen'a luna lu taba mukosi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ya taha a sike a liyeha, munyako u kwaluluzwi, u kene;",
-        "Jesu ki yena Nzila ya bupilo; 'ya lata ku ta, a te'."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "'Ya lata ku ta, ya lata ku ta, 'zibisa mwa libala ni lilundu;",
-        "Ndate ya musa u biza sisinyi; 'ya lata ku ta a te'."
+        "Etelela Mulena sibi si feliswe,",
+        "Ku kene, ku shobote munati wa, 'AMEN',",
+        "Ha ki ka liswaniso kapa ka milupa,",
+        "Ki ka likezo ze nde, muso ha u ka ta."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "'ya lata ku ta, 'sepiso yona, 'ya lata ku ta, 'ki ye zwela pili:",
-        "'ya lata ku ta', bupilo sakata; 'ya lata ku ta, a te'."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "'Ya lata ku ta, ya lata ku ta, 'zibisa mwa libala ni lilundu;",
-        "Ndate ya musa u biza sisinyi; 'ya lata ku ta a te'."
+        "Etelela Mulena, lu ku latelele,",
+        "Mulena hauba ten' lu fumana tabo,",
+        "Mi sifapano sa Hao, sa lu kanyiseza,",
+        "Mushukwe u litezi, etelela Ndate."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

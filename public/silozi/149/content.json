@@ -1,48 +1,88 @@
 {
   "index": "149",
   "number": 149,
-  "title": "Litooma Munzi Wa Hesu",
+  "title": "Zamaya Mwa Liseli",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Litooma munzi wa hesu,",
-        "Ni ku nyolezwi cwani',",
-        "Maswabi a fela lili?",
-        "Ni ta taba lili?"
+        "Zamaya mwa 'seli la Jesu, li ku etelele,",
+        "Mi lififi li feliswe, ki moya wa Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "Mwa liseli la Mulimu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mamota a hao ki gauda,",
-        "A tabisa meto;",
-        "Minyako ki liperela,",
-        "Mikwakwa ki gauda."
+        "U nge 'seli la Evang'eli, linzwi la Mulimu;",
+        "Liseli li zamaise, batu ba Mulena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "Mwa liseli la Mulimu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Simu ni linzila za Hao,",
-        "Ne ni li balanga;",
-        "Bukabali bo bu cwalo,",
-        "Ha bu si ka bonwa."
+        "U zamaiswe ki liseli, ha ku unsufala;",
+        "Li ta tibela lififi, mane Jesu A te."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "Mwa liseli la Mulimu."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "U lu tuse ka sishemo,",
-        "Ku bona mupuzo,",
-        "Ku fitela u to lu nga,",
-        "Ku ya paradaisi."
+        "Zamaya mwa 'seli la Jesu, U zibe lilato;",
+        "Kopano ye ya lifasi, ki ye nde halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "U - Zamaye",
+        "(u zamaye mwa liseli la Mulimu)",
+        "Mwa liseli la Mulimu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

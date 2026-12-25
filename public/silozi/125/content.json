@@ -1,53 +1,59 @@
 {
   "index": "125",
   "number": 125,
-  "title": "Ku Ta Ba Ni Tabo",
+  "title": "Ku Na Ni Liseli Fa Lilundu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku taba tabo kwa ku fela, Bakutuli ba ta kwa hae,",
-        "Ha ba tisa ba lumeli mwa munzi wa Mulimu."
+        "Liseli li fa lilundu, liseli fa liwate,",
+        "Liseli li yo likela, mwa libala le linde;",
+        "Kono liseli la niti li tala pilu yaka,",
+        "U mwa ten', Wena, Jesu, ki liseli mo 'inzi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Tabo, tabo hona cwale, Tabo, tabo ya kamita;",
-        "Tabo, lizazi la taha basebezi ba kena."
+        "Mawe, liseli le linde-nde! Liseli la mwa pilu!",
+        "Jesu U zwisa maswabi, ki liseli mwa pilu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lipina za ten'i ki ze nde, lu ta taba mwa lipilu;",
-        "Lu tumise mupulusi kamita mwa lit'oma."
+        "Ni yumba maswabi a ka, inge kubo ya kale,",
+        "U ni apesa ka tabo, ni ku ni nyakalaza;",
+        "Kwa munzi wow a bulena, O s'o ni fumanezi,",
+        "Pilu ya ka ya wabelwa, ni moya wa ka cwalo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Tabo, tabo hona cwale, Tabo, tabo ya kamita;",
-        "Tabo, lizazi la taha basebezi ba kena."
+        "Mawe, liseli le linde-nde! Liseli la mwa pilu!",
+        "Jesu U zwisa maswabi, ki liseli mwa pilu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu yemezwi ki nyakalalo, mi mandu ki a ma n'ata;",
-        "A lukisiwa ki Jesu, Mwa munzi wa Mulimu."
+        "Mulena, u ni lekile, se ni li mutu wa Hao;",
+        "A ku lisele liboni la ka ku ku tukela;",
+        "Kwa munzi wow a bulena, O s'o ni fumanezi,",
+        "Pilu ya ka ya wabelwa, ni moya wa ka cwalo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Tabo, tabo hona cwale, Tabo, tabo ya kamita;",
-        "Tabo, lizazi la taha basebezi ba kena."
+        "Mawe, liseli le linde-nde! Liseli la mwa pilu!",
+        "Jesu U zwisa maswabi, ki liseli mwa pilu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

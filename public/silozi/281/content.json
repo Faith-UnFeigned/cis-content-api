@@ -1,59 +1,65 @@
 {
   "index": "281",
   "number": 281,
-  "title": "Ni Hohele Kaufi Ku Wena",
+  "title": "Naleli Yende",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndate ni hohele kaufi, ni ku lakalize;",
-        "Kaufi mwa mazoho a Hao, ni pumule ten':"
+        "Naleli ya taha busihu;",
+        "Ka kanya ye zwa kwa halimu,",
+        "Ya bonisa ba ba butali,",
+        "Ku to bona Mupulusi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kaufi ka lilato, Ni - hohele ku Wena,",
-        "Ni hohele ku Wena Jesu,",
-        "T & B; Ni hohele ku Wena Jesu, Ni hohele ke Wena Jesu",
-        "Kaufi ka lilato, Ni hohele halimu, Ni hohele ku Wena."
+        "Isa kanya. Isa kanya,",
+        "Ne 'benyeza fa malundu,",
+        "Isa kanya. Isa kanya,",
+        "Yona naleli ya puluso."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Jesu ni hohele kaufi, ni si ku tuheli,",
-        "Ha ni li mwa mazoho a Hao, Ha ni yambaeli."
+        "Ba ziba ka linzwi la niti,",
+        "Ne li nako kuli i kanye,",
+        "Ba i latelela kwa hule,",
+        "Naleli yeo ne li Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kaufi ka lilato, Ni - hohele ku Wena,",
-        "Ni hohele ku Wena Jesu,",
-        "T & B; Ni hohele ku Wena Jesu, Ni hohele ke Wena Jesu",
-        "Kaufi ka lilato, Ni hohele halimu, Ni hohele ku Wena."
+        "Isa kanya. Isa kanya,",
+        "Ne 'benyeza fa malundu,",
+        "Isa kanya. Isa kanya,",
+        "Yona naleli ya puluso."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U ni hohe ka moya wa Hao, ni swane ni Wena,",
-        "Ni tuse, tapisa, ni ncafaze, mane ni kene twaa."
+        "Lu ta latelela sina bao,",
+        "'seli le li polofitilwe,",
+        "Lu latelele 'seli la Hae,",
+        "Mane lu fite halimu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kaufi ka lilato, Ni - hohele ku Wena,",
-        "Ni hohele ku Wena Jesu,",
-        "T & B; Ni hohele ku Wena Jesu, Ni hohele ke Wena Jesu",
-        "Kaufi ka lilato, Ni hohele halimu, Ni hohele ku Wena."
+        "Isa kanya. Isa kanya,",
+        "Ne 'benyeza fa malundu,",
+        "Isa kanya. Isa kanya,",
+        "Yona naleli ya puluso."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

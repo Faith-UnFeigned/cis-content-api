@@ -1,83 +1,88 @@
 {
   "index": "040",
   "number": 40,
-  "title": "Ha Ku Na Libizo Le Li N'wi Le Liswana Ni Jesu",
+  "title": "Sepa Ni Ku Utwa",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha ku na 'bizo le lin'wi, le li swana ni Jesu;",
-        "Ki tabo ya mang'eloi, ni mukreste fa fasi."
+        "Ha lu ya ni Jesu, mwa liseli la hae,",
+        "U lu kanyiseza mwa nzila, ha lu mu mamela,",
+        "U ina ni luna, ni batu ba bat a Mu sepa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "'Bizo ... la Hae, Ha ku na le li li swana;",
-        "'Bizo ... la Hae, Ha ku na le li li swana."
+        "Sepa, utwa, ha kuna nzila, nya,",
+        "Ye tabisa ku Jesu, Konji ku mamela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha ku na 'bizo le lin'wi, ha pilu i swabile;",
-        "Ha ku na 'bizo le lin'wi, ha pilu i tabile."
+        "Ha kun a maswabi, kappa pilaelo,",
+        "Lumenyo lwa Hae lwa i shenja, Ha ku na ni sabo,",
+        "Ha ku na sililo, se si ka ba ten ha lu sepa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "'Bizo ... la Hae, Ha ku na le li li swana;",
-        "'Bizo ... la Hae, Ha ku na le li li swana."
+        "Sepa, utwa, ha kuna nzila, nya,",
+        "Ye tabisa ku Jesu, Konji ku mamela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni sepa ni ta mu bona, muta a ta ka kanya;",
-        "Ka sepo na amuhelwa, A ombaombe moya."
+        "Ha lu nga mutiyo,luna ni maswabi,",
+        "Yena u ta lu fa mupuzo, ha lu sinyehelwi,",
+        "Ha lu na ku nyema, haiba lu Mu sepa, utwa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "'Bizo ... la Hae, Ha ku na le li li swana;",
-        "'Bizo ... la Hae, Ha ku na le li li swana."
+        "Sepa, utwa, ha kuna nzila, nya,",
+        "Ye tabisa ku Jesu, Konji ku mamela."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ha ni luma ku sebeza, mwa simu ya Hae ye nde;",
-        "Cwale ki hande ha Jesu, A ka ni fuyaula."
+        "Kono ha lu koni,lilato la Jesu,",
+        "Konji ha lu ka itoboha, sishemo sa Jesu,",
+        "Ni tabo ya fana, ki za bona baba Mu sepa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "'Bizo ... la Hae, Ha ku na le li li swana;",
-        "'Bizo ... la Hae, Ha ku na le li li swana."
+        "Sepa, utwa, ha kuna nzila, nya,",
+        "Ye tabisa ku Jesu, Konji ku mamela."
       ]
     },
     {
       "type": "verse",
       "index": 5,
       "lines": [
-        "Ha A lata kuli ni shwe, bunde ni shwele Yena;",
-        "Ki hande ku shwela Jesu, mi a be sepo ya ka."
+        "Ka kopano ye nde, lu ine ni Yena,",
+        "Lu ta Mu zamaya kwa tuko, lu ta mu mamela.",
+        "Kwa lu luma lwa ya, lu sa sabi, konji ku sepa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "'Bizo ... la Hae, Ha ku na le li li swana;",
-        "'Bizo ... la Hae, Ha ku na le li li swana."
+        "Sepa, utwa, ha kuna nzila, nya,",
+        "Ye tabisa ku Jesu, Konji ku mamela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,83 +1,68 @@
 {
   "index": "104",
   "number": 104,
-  "title": "Kreste Kapa Barabas",
+  "title": "Taha Mulamuleli Yo Mutuna",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni ezen' ka Jesu ya yemi fa pil'a ka,",
-        "Mwa kubo ye fubelu ni husi ya miutwa."
+        "Utwa, Jesu ba ni musa kun a, Ta Mulamuleli,",
+        "Moya wa ka u nyolezwi wena, Ta Mulamuleli."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Cwale ki ye puzo, kalabo ki ifi?",
-        "Fa, ni takise Jesu nji, kapa barabas?"
+        "Ni muyambaeli fa malundu, ni latehile kwa munzi;",
+        "U ni nge U ni tise kwa munzi, Ta Mulamuleli."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni zwise lisholi, mutu wa sibangoki,",
-        "Sibi kapa Mulena? Kapa ku shwe man'i?"
+        "Ha ni na ya ta ni sileleza, Ta Mulamuleli,",
+        "U ni talime ni bone kanya, Ta Mulamuleli."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Cwale ki ye puzo, kalabo ki ifi?",
-        "Fa, ni takise Jesu nji, kapa barabas?"
+        "Ni muyambaeli fa malundu, ni latehile kwa munzi;",
+        "U ni nge U ni tise kwa munzi, Ta Mulamuleli."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Puzo ye sabisa, nit a likanya cwan'i?",
-        "Musa wa kata-kata u nze u ni kupa."
+        "Nzila ya ka ye ya ni kataza, Ta Mulamuleli,",
+        "Meto a ka a bone lilato, Ta Mulamuleli."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Cwale ki ye puzo, kalabo ki ifi?",
-        "Fa, ni takise Jesu nji, kapa barabas?"
+        "Ni muyambaeli fa malundu, ni latehile kwa munzi;",
+        "U ni nge U ni tise kwa munzi, Ta Mulamuleli."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ni atule cwani, ni kete lifasi nji?",
-        "Ba huweleza ba li, ku takiswe Jesu."
+        "U si hani bu inyazo bwa ka, Ta Mulamuleli,",
+        "Amuhela litapelo za ka, Ta Mulamuleli."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Cwale ki ye puzo, kalabo ki ifi?",
-        "Fa, ni takise Jesu nji, kapa barabas?"
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Fa ha ku buziwi, muezalibi a nosi,",
-        "Mamela mukreste nako ya miliko"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Cwale ki ye puzo, kalabo ki ifi?",
-        "Fa, ni takise Jesu nji, kapa barabas?"
+        "Ni muyambaeli fa malundu, ni latehile kwa munzi;",
+        "U ni nge U ni tise kwa munzi, Ta Mulamuleli."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

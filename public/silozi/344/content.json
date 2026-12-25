@@ -1,43 +1,80 @@
 {
   "index": "344",
   "number": 344,
-  "title": "Tumelo Ya Bo Ndat'a Luna",
+  "title": "Taezo Ya Baluti",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Sepo ya bo Ndat'a luna,",
-        "Ye pila ni mwa butata;",
-        "Pilu za luna za taba,",
-        "Ha nze li utwa linzwi leo,",
-        "Tumelo ye ye kenile,",
-        "Lwa isepa kuya lifu."
+        "Mwa buse bwa (Mwa buse) liwate masimu (masimu) a buzwize;",
+        "Ki pizo (Ki pizo ) ye ni biza, ni aku ... (ni aku-) fele ten'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ni ye Mulena ... Wa ni biza",
+        "Ni si ini Mulena, Mulen'a ni biza,",
+        "A ni ye ... ni mu utwe, haesu ...",
+        "Ni mu utwe, ni mu utwe, haesu siyal fo",
+        "Siyala fo ... siyala fo, siyala fo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ba tamezwi mwa tolongo,",
-        "Lipilu li sa bilaeli;",
-        "Bana ba bona ba taba,",
-        "Ni bona ha ba ku shwela,",
-        "Tumelo ye ye kenile,",
-        "Lwa isepa kuya lifu."
+        "Ni utwa (Ni utwa ) Mulen'a li zuhen'(zuhen') ba kutuli,",
+        "Mwa simu (Mwa simu) ye kwa hule, bahesu (bahesu) na zamaya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ni ye Mulena ... Wa ni biza",
+        "Ni si ini Mulena, Mulen'a ni biza,",
+        "A ni ye ... ni mu utwe, haesu ...",
+        "Ni mu utwe, ni mu utwe, haesu siyal fo",
+        "Siyala fo ... siyala fo, siyala fo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ka tumelo lu ka lata,",
-        "Muzwale ni sila cwalo,",
-        "Bupilo ni manzw'a mande,",
-        "Tumelo ye ye kenile,",
-        "Lwa isepa kuya lifu."
+        "Mwa buse (Mwa buse) bwa mandinda, lizoho (lizoho) la ni biza,",
+        "Minyako (Minyako) i kwaluzwi, balate ... (balate-) hi ba biza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ni ye Mulena ... Wa ni biza",
+        "Ni si ini Mulena, Mulen'a ni biza,",
+        "A ni ye ... ni mu utwe, haesu ...",
+        "Ni mu utwe, ni mu utwe, haesu siyal fo",
+        "Siyala fo ... siyala fo, siyala fo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ndate mee (Ndate mee), ni mwanana, se ni mi (se ni mi ) siyalisa,",
+        "Mwa buse (Mwa buse) bwa liwate , ni na ni (ni na ni ) musebezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A ni ye Mulena ... Wa ni biza",
+        "Ni si ini Mulena, Mulen'a ni biza,",
+        "A ni ye ... ni mu utwe, haesu ...",
+        "Ni mu utwe, ni mu utwe, haesu siyal fo",
+        "Siyala fo ... siyala fo, siyala fo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

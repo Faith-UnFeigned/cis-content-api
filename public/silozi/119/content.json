@@ -1,53 +1,68 @@
 {
   "index": "119",
   "number": 119,
-  "title": "Ku Na Ni Sibaka Sa Pumulo",
+  "title": "Ni Bona Lindinda",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku na ni pumulo yende, fa kaufi ni Ndate,",
-        "Ten' sibi ha si fenyi, fa kaufi ni Ndate."
+        "Ni bona siliba cwale, sa mali a Jesu;",
+        "Mulena Jesu U maata, kwa ku lu pulusa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "O, Jesu Mupulusi, Ya zwa ku Mulimu,",
-        "Lu swale lu litezi, fa kaufi ni Ndate."
+        "Ni bona siliba cwale, na i kwiseza mwa ten';",
+        "Lumbeni Jesu, Wa kenisa, Wa kenisa, Wa kenisa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Sibaka se sinde si ten', fa kaufi ni Ndate,",
-        "Mo lu kopana ni Jesu, fa kaufi ni Ndate."
+        "Se ni bona pupo ye nca, ka mali a Jesu;",
+        "Ten' mo libi za fela, ku sona siliba."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "O, Jesu Mupulusi, Ya zwa ku Mulimu,",
-        "Lu swale lu litezi, fa kaufi ni Ndate."
+        "Ni bona siliba cwale, na i kwiseza mwa ten';",
+        "Lumbeni Jesu, Wa kenisa, Wa kenisa, Wa kenisa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Sibaka sa tukuluho, fa kaufi ni Ndate,",
-        "'Baka sa tabo ni kozo, fa kaufi ni Ndate."
+        "Ni tatuhela mwa 'seli, le li kwa halimu;",
+        "Ka pilu ye kenisizwe, Jesu U mwa ten'."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "O, Jesu Mupulusi, Ya zwa ku Mulimu,",
-        "Lu swale lu litezi, fa kaufi ni Ndate."
+        "Ni bona siliba cwale, na i kwiseza mwa ten';",
+        "Lumbeni Jesu, Wa kenisa, Wa kenisa, Wa kenisa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ki makazo ku utwa mali a na suluhile;",
+        "Mi ni ziba Jesu feela, Yena Ya ni shwezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bona siliba cwale, na i kwiseza mwa ten';",
+        "Lumbeni Jesu, Wa kenisa, Wa kenisa, Wa kenisa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

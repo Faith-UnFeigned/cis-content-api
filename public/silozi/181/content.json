@@ -1,68 +1,71 @@
 {
   "index": "181",
   "number": 181,
-  "title": "Masa A Mande",
+  "title": "Ha Lu Zibi Nako Ya Taha",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Masa a mande a atumela, Jesu wa taha;",
-        "Ku ngela bana ba Hae, kwa lihae la sepiso."
+        "Ha lu zibi nako yeo A taha ka yona Jesu;",
+        "Nji i tab a manzibuana kapa fa hala busihu;",
+        "U li lu ine lu litezi, mi maboni a si timi,",
+        "Ku li ha taha a fumane lu litezi ni ku tona."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu bona 'seli la gauda, li punyeleza busihu bo,",
-        "Lu bona 'seli la gauda, ha li tuba libita."
+        "Lu ... to ... komele, mi lu ... litele.",
+        "Lu ... to ... komele, mi lu litele Mulena.",
+        "ALTO, TENOR & BASS",
+        "Lu tokomele mi lu litele, lu tokomele.",
+        "Mi lu litele, lu tokomele, mi lu litele,",
+        "Mi lu litele Mulena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Taelo ya evang'eli i tuha i ya macaba,",
-        "Munyali H'a na ku liyeha ku liza pala."
+        "Ni hupula za musa wa Hae, ka teko ya lu lekile,",
+        "A tuhela mandu a kanya, ku to shwela balatehi;",
+        "Na ziba ku ta mu tabisa, ku li luna ba ba shwezi,",
+        "A lu fumane kaufe, lu yemi lu mu litezi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu bona 'seli la gauda, li punyeleza busihu bo,",
-        "Lu bona 'seli la gauda, ha li tuba libita."
+        "Lu ... to ... komele, mi lu ... litele.",
+        "Lu ... to ... komele, mi lu litele Mulena.",
+        "ALTO, TENOR & BASS",
+        "Lu tokomele mi lu litele, lu tokomele.",
+        "Mi lu litele, lu tokomele, mi lu litele,",
+        "Mi lu litele Mulena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U ka taha ni mang'eloi, a zwa kwa lihalimu;",
-        "Mi muatuli u ta isa ba Hae k'o ba sa shwi."
+        "Jesu muliululi wa ka, wa i ziba sepo ya ka;",
+        "Meto a ka a ta ku bona, ni utwa U n'a muhela;",
+        "Muta U taha ku atula, ba ban'wi bat a baleha;",
+        "Mulikan'a ka ya lateha, na nit a ku lumelisa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu bona 'seli la gauda, li punyeleza busihu bo,",
-        "Lu bona 'seli la gauda, ha li tuba libita."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ba ba kauhani ni balatiwa bat a kopana;",
-        "Mioko ya ba ba lila, I ta takuliwa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu bona 'seli la gauda, li punyeleza busihu bo,",
-        "Lu bona 'seli la gauda, ha li tuba libita."
+        "Lu ... to ... komele, mi lu ... litele.",
+        "Lu ... to ... komele, mi lu litele Mulena.",
+        "ALTO, TENOR & BASS",
+        "Lu tokomele mi lu litele, lu tokomele.",
+        "Mi lu litele, lu tokomele, mi lu litele,",
+        "Mi lu litele Mulena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

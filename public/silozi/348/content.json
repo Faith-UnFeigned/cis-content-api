@@ -1,58 +1,48 @@
 {
   "index": "348",
   "number": 348,
-  "title": "U Kona Ku Lamulela",
+  "title": "Batanga Ku Tazeni",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Huweleza ka maata, yona tukuluho ye,",
-        "Ku lukulula bona, ba ba Mu utwa;",
-        "Ku ba bandusa kwa mulilo o tat aha,",
-        "Jesu U ta lukulula ba ba Mu utwa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ee, U ta ku lukulula; ni ku ku pulusa,",
-        "Wena he mwanesu u Mu lumele."
+        "Batanga kutazen' za Mulena,",
+        "Mu hasanye za libizo la Hae,",
+        "Libizo la Jesu le li komile,",
+        "Puso ya Hae ya kanya i kai ni kai."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Na, U ka lukulula, U bulela za niti?",
-        "Kana a teni maata a ka ni tusa?",
-        "Na, U ka ni lukulula ni ku satani?"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ee, U ta ku lukulula; ni ku ku pulusa,",
-        "Wena he mwanesu u Mu lumele."
+        "Mulimu Wa busa kwa halimu,",
+        "Hape U 'nzi fa kaufi ni luna,",
+        "Bun'ata buy o bina za ku koma,",
+        "Ba nze ba bulela za ku puluswa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ee, U ka lukulula! U tiye u be maata.",
-        "U sike wa saba, tiyela ku Jesu;",
-        "U sike wa saba, leleka pilaelo.",
-        "Yema ku yena."
+        "Puluso ku Mulimu ya busa,",
+        "Kamukana bata huweleza,",
+        "Mang'eloi a bulela za Hae Jesu,",
+        "A wa ka pata ku lapela Jesu."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Ee, U ta ku lukulula; ni ku ku pulusa,",
-        "Wena he mwanesu u Mu lumele."
+        "Cwale Yena lu mu fe likuta,",
+        "Mi kanya ni maata ni butali,",
+        "Tompo kamukana ni limbuyoti,",
+        "Ku itumela ku sike kwa fela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

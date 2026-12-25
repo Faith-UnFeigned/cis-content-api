@@ -1,59 +1,48 @@
 {
   "index": "099",
   "number": 99,
-  "title": "Ki Nako Ye Nde Ya Tapelo",
+  "title": "Ha Ni Bona Sifapano Se Si Makaza",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ki nako ya tapelo, lu ikokobeze,",
-        "Lu atumele Jesu, Mupulusi;",
-        "Ha lu ta ka tumelo, Wa lu sileleza,",
-        "Sisabelo sa luna, baeti mwa lifasi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Bunde tapelo, nako ye nde cwan',",
-        "Sisabelo sa luna, baeti mwa lifasi."
+        "Ha ni bona sifapano;",
+        "Fo ku ne ku shwezi Jesu;",
+        "Maluwo a ka ki mbango;",
+        "Ni buipi bwa ka cwalo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ki nako ya tapelo, Jesu Ha 'tumela,",
-        "Ka kutwelo butuku kwa bana ba Hae,",
-        "Lu nepele milwalo, ya luna ku yena",
-        "Sisabelo sa luna, baeti mwa lifasi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Bunde tapelo, nako ye nde cwan',",
-        "Sisabelo sa luna, baeti mwa lifasi."
+        "Bona, manyando ni 'lato;",
+        "Lizwa kwa toho mautu;",
+        "Lilato le li makaza!",
+        "Nji mushukwe wa miutwa!"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ki nako ya tapelo, batu ha ba likwa,",
-        "Ba tise miliko ya bona ku Jesu.",
-        "Haiba lu mu sepa, lu ta kululiwa;",
-        "Sisabelo sa luna, baeti mwa lifasi."
+        "Ki foo he, na ya nyenyisa,",
+        "Ni fumani ku swalelwa;",
+        "Mi ni si ikuhumusi,",
+        "Haisi ka sifapano."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Bunde tapelo, nako ye nde cwan',",
-        "Sisabelo sa luna, baeti mwa lifasi."
+        "Ni ha ni busa lifasi;",
+        "Yeo ki mpo ye nyinyani,",
+        "Lilato le li makaza,",
+        "Li tokwa bupilo bwa ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

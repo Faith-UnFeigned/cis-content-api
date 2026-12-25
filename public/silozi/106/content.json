@@ -1,98 +1,62 @@
 {
   "index": "106",
   "number": 106,
-  "title": "Kreste U Ezize Sitabelo Sa Sibi",
+  "title": "Lu Ka Yaha Fa Licwe",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kreste lu tapise sibi, Mutusi ya makaza,",
-        "Lu lukuluzwi, lekilwe, Mutusi ya makaza."
+        "Lu yahe ku Jesu mupulusi, licwe le li sa feli;",
+        "Kuli moya ha u ta zuha, lu tiyele ku yena."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mutusi ya makaza Jesu, Jesu wa ka.",
-        "Mutusi ya makaza, ki Jesu wa ka."
+        "Lu yahe fa licwe, lu yahe fa licwe,",
+        "Lu ka tuyela fa licwe tota, I li yena Kreste.",
+        "Alto,tenor,bass:",
+        "Lu ka tiyela fa licwe tota, Lu ka tiyela fa licwe tota,",
+        "Lu ka tiyela fa licwe tota, I li yena Kreste."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni mu lolisa ka mali, Mutusi ya makaza,",
-        "A' ni kutisa ku Ndate, Mutusi ya makaza."
+        "Ba bang'wi ba yaha fa lishabati, la maluwo a 'fasi",
+        "Ba bang'wi fa mandinda a sibi, ba bang'wi fa minyaka."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mutusi ya makaza Jesu, Jesu wa ka.",
-        "Mutusi ya makaza, ki Jesu wa ka."
+        "Lu yahe fa licwe, lu yahe fa licwe,",
+        "Lu ka tuyela fa licwe tota, I li yena Kreste.",
+        "Alto,tenor,bass:",
+        "Lu ka tiyela fa licwe tota, Lu ka tiyela fa licwe tota,",
+        "Lu ka tiyela fa licwe tota, I li yena Kreste."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U ni twekisize pilu, Mutusi ya makaza,",
-        "Mi ki Yena ya ibusa, Mutusi ya makaza."
+        "A lu yahe fa licwe la niti, ki mutomo o tiile;",
+        "Sepo ya puluso ya luna, Jesu ki yena niti."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mutusi ya makaza Jesu, Jesu wa ka.",
-        "Mutusi ya makaza, ki Jesu wa ka."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "U ni zamaya fa kaufi, Mutusi ya makaza,",
-        "Mi Wa ni tusa kamita, Mutusi ya makaza."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mutusi ya makaza Jesu, Jesu wa ka.",
-        "Mutusi ya makaza, ki Jesu wa ka."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "U ni fa maata a tulo, Mutusi ya makaza,",
-        "Ni tulo nako ya tiko, Mutusi ya makaza."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mutusi ya makaza Jesu, Jesu wa ka.",
-        "Mutusi ya makaza, ki Jesu wa ka."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 6,
-      "lines": [
-        "Ni mu file pilu ya ka, Mutusi ya makaza,",
-        "'Fasi ha li na kabelo, Mutusi ya makaza."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mutusi ya makaza Jesu, Jesu wa ka.",
-        "Mutusi ya makaza, ki Jesu wa ka."
+        "Lu yahe fa licwe, lu yahe fa licwe,",
+        "Lu ka tuyela fa licwe tota, I li yena Kreste.",
+        "Alto,tenor,bass:",
+        "Lu ka tiyela fa licwe tota, Lu ka tiyela fa licwe tota,",
+        "Lu ka tiyela fa licwe tota, I li yena Kreste."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

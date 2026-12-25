@@ -1,83 +1,48 @@
 {
   "index": "305",
   "number": 305,
-  "title": "Ni Yambaezi Kwahule",
+  "title": "Eza Mo Latela, Mulena",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni yambaezi kwa hule, cwale na kuta;",
-        "Ni ngile nzile ya sibi, Jesu, na kuta."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na kuta, na kuta, Hape ni sa yi;",
-        "Otolola mazoho, Jesu, na kuta."
+        "Eza mo latela Mulena;",
+        "U mubupi na ni lizupa,",
+        "U ni bupe ka tato ya Hao,",
+        "Ni litezi ni ku ineela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Na sinya myaha ye minde, cwale na kuta;",
-        "Ni bakile ni ku lila, Jesu, na kuta."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na kuta, na kuta, Hape ni sa yi;",
-        "Otolola mazoho, Jesu, na kuta."
+        "Eza mo latela Mulena;",
+        "Jesu ni tatube kacenu,",
+        "U ni tapise sina litwa,",
+        "Na ikokobeza pila Hao."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni katalizwe ki sibi, cwale na kuta;",
-        "Ni sepa lato ni linzwi, Jesu, na kuta."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na kuta, na kuta, Hape ni sa yi;",
-        "Otolola mazoho, Jesu, na kuta."
+        "Eza mo latela Mulena;",
+        "Jesu nituse na lapela,",
+        "Maata kamukana ki a Hao,",
+        "U ni folise Mupulusi."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Sepo yaka fela-fela, cwale na kuta;",
-        "Ki Jesu Ya n'a ni shwezi, Jesu, na kuta."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na kuta, na kuta, Hape ni sa yi;",
-        "Otolola mazoho, Jesu, na kuta."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Ni tokwa mali a Jesu, cwale na kuta;",
-        "U ni tapise ni be twaa! Jesu, na kuta."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na kuta, na kuta, Hape ni sa yi;",
-        "Otolola mazoho, Jesu, na kuta."
+        "Eza mo latela Mulena;",
+        "Etelela bupilo bwa ka,",
+        "U ni taze ka moya wa Hao,",
+        "Kreste feela A pile ku na."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

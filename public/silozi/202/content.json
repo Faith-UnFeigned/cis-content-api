@@ -1,64 +1,35 @@
 {
   "index": "202",
   "number": 202,
-  "title": "Mulena Jesu, Nilakaza Ku Fola",
+  "title": "Jesu Mupulusi Ni Etelele",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu, ni lakaza kuli ni fole; Ni bata kuli u to ina ni 'na;",
-        "Zwisa maswaniso, leleka sila, U ni tapise ni be yo musweu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Busweu twaa,ee, busweu twaa, U ni tapise ni be yo musweu."
+        "Mupulusi etelela mwa hal'a miliko,",
+        "Ni telwa ki miliko licwe le li sa bonwi,",
+        "Tuso ye zwa ku Wena, Jesu ni etelele."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kwa halimu ko 'inzi, ni talime, Ni tuse ha ni ipea ku wena;",
-        "Ni ipa ili 'na, ni lika za ka, U ni tapise ni be yo musweu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Busweu twaa,ee, busweu twaa, U ni tapise ni be yo musweu."
+        "Ku isa liwate sina musali ku mwana,",
+        "Mandinda a mamela ha uli a kuze tuu,",
+        "Wena Mulen'a liwate, U ni etelele."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Jesu na ku kupa ka ku lapela, Ni 'ne fa mahutu a takisizwe;",
-        "Ka sepo ni bona mali a buba; U ni tapise ni be yo musweu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Busweu twaa,ee, busweu twaa, U ni tapise ni be yo musweu."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Jesu, na ku litela ka sibiti; Cwale to ni bupele pilu ye nca;",
-        "Ba ba ku bata ha U si ka li, nya; U ni tapise ni be yo musweu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Busweu twaa,ee, busweu twaa, U ni tapise ni be yo musweu."
+        "Ha ne ni li fa likamba, mandinda a nz'a tuuma;",
+        "Mwa hal'a ka ni kozo, ni fa sifuba sa Hao,",
+        "Ni utwe ha U li, 'si sabi nit a ku tusa.'"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

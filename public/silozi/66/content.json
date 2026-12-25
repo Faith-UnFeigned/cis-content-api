@@ -1,38 +1,88 @@
 {
   "index": "066",
   "number": 66,
-  "title": "Jesu Mulikani Tota",
+  "title": "Lizazi La Tabo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu mulikani tota, ku nga libi za luna!",
-        "Bunde bwa ku isa linto, ku yena ka tapelo!",
-        "Lu isinyeza ni kozo, lu inyandisa feela,",
-        "Lu sitwa ku isa linto ku yena ka tapelo."
+        "Zazi la tabo! Na keta, wena, Jesu Mupulusi;",
+        "Pilu i tokwa ku taba, I hasanye nyakalalo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lizazi la tabo, Jesu n'a ni tapisize!",
+        "A ni luta ku lapela, ni ku ina ni tabile;",
+        "Lizazi la tabo, Jesu n'a ni tapisize."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kana luna ni miliko? Nji lu na ni manyando?",
-        "Lu sike lwa bilaela, lu a ise ku yena;",
-        "Kana mulikani uteni, ya lu ngisa manyando?",
-        "Lu fitise mifokolo ku yena ka tapelo."
+        "Ku felile, ni lekilwe, ni wa Jesu, yena waka;",
+        "A ni hoha, na lumela, na tabela pizo ya Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lizazi la tabo, Jesu n'a ni tapisize!",
+        "A ni luta ku lapela, ni ku ina ni tabile;",
+        "Lizazi la tabo, Jesu n'a ni tapisize."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lwa fokola, lu imezwi, ki mutiyo butuna?",
-        "Jesu ki yena lukwakwa, alu lapele Yena;",
-        "Balikani ba ku nyenya? Lapela ku Mulena,",
-        "U ta ku nga mwa mazoho, a ku lobaze hande."
+        "Katuluha pilu yaka, u hupule pumulo ye;",
+        "U sike wa zwa ku Jesu, ki yena bufumu bwaka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lizazi la tabo, Jesu n'a ni tapisize!",
+        "A ni luta ku lapela, ni ku ina ni tabile;",
+        "Lizazi la tabo, Jesu n'a ni tapisize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Buitamo bo, bu ncafaze, bu utwahale ka zazi;",
+        "Bu ine ku yaku ile, bu fele ka limbuyoti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lizazi la tabo, Jesu n'a ni tapisize!",
+        "A ni luta ku lapela, ni ku ina ni tabile;",
+        "Lizazi la tabo, Jesu n'a ni tapisize."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Makuta a lihalimu, H'a tat aha fafasi fa;",
+        "Foo nita zuha ni yena, lu buse ku yaku ile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lizazi la tabo, Jesu n'a ni tapisize!",
+        "A ni luta ku lapela, ni ku ina ni tabile;",
+        "Lizazi la tabo, Jesu n'a ni tapisize."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,53 +1,38 @@
 {
   "index": "353",
   "number": 353,
-  "title": "U Pimilwe U Bubebe",
+  "title": "Mulena Ni Hape",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Muta muatuli a lu tatuba la bufelo,",
-        "Lu ta ba sina gauda, kappa sina muuka."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U pimilwe ki Mulena, U bubebe nji?",
-        "U tatubwe ka mulao, nji wa swanela."
+        "Mulena ni hape mi ni lukuluhe;",
+        "Uni amuhe mukwale, mi he ni ta koma,",
+        "Ni tiba mwa kozi ha ni 'nzi ni nosi",
+        "Ni be mwa mazoho a Hao kuli ni tiisiwe."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Na, lu ta utwa kutwi, 'mutanga ya sepeha,",
-        "U sebelize handende, kapa u ya bubebe?"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U pimilwe ki Mulena, U bubebe nji?",
-        "U tatubwe ka mulao, nji wa swanela."
+        "Pilu ya fokola i tokwa ku tiiswa,",
+        "Ha i sebezi hande-nde, i ngiwa ki moya,",
+        "I pala ku suta, I sutise Wena;",
+        "U i hape ka lilato, i pile kamita."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kana lu ta utwa Moya, ha u nz'o lu kupa?",
-        "Kapa nji lu ta liyeha, ku fitela ku kwaliwa?"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U pimilwe ki Mulena, U bubebe nji?",
-        "U tatubwe ka mulao, nji wa swanela."
+        "Tato a ki yaka, ku ezwe so lata,",
+        "Kuli ni luwe mushukwe, konji ni botane,",
+        "Mwa mifilifili i ta 'na i tiile,",
+        "Haili mwa mahafw'a Hao, ni ku pilele ten'."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

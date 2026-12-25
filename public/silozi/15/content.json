@@ -1,93 +1,68 @@
 {
   "index": "015",
   "number": 15,
-  "title": "Bahali Ba Jesu, A Mu Ye Kwa Ndwa!",
+  "title": "Jesu Wa Ni Lata",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Bahali ba Jesu! A mu ye kwa ndwa,",
-        "Ni sifapano sa Jesu kwa pili;",
-        "Kelesite Jesu, wa etelela,",
-        "Zwela pili mwa ndwa, bona ndembela."
+        "Wa ni lata, na ziba, ku bulela Bibele;",
+        "Banana ki ba Jesu, ba fokola, yena nyaa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bahali ba Jesu, A mu ye kwa ndwa,",
-        "Ni sifapano sa Jesu fa pili."
+        "Ee, Wa ni lata, Ee, Wa ni lata;",
+        "Ee, Wa ni lata, Ku bulela Linzwi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha lu bat'o koma, sila sa saba,",
-        "Ki fo he buhali, a lu hape ndwa!",
-        "Mukosi wa lila, mabita 'njanja,",
-        "Banna, mu tiise pina ya mina."
+        "Wa ni lata, Na shwile, ku kwalula munyako;",
+        "U ta tapisa libi, Kuli ni te ni kene."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bahali ba Jesu, A mu ye kwa ndwa,",
-        "Ni sifapano sa Jesu fa pili."
+        "Ee, Wa ni lata, Ee, Wa ni lata;",
+        "Ee, Wa ni lata, Ku bulela Linzwi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ba ya inge mwa ndwa, batu ba Jesu,",
-        "Banna lu nga nzila ya balumeli;",
-        "Lu sa kauhani, lunto ilin'wi,",
-        "Sepo ni tumelo ni mwa lilato."
+        "Wa ni lata hahulu, Ha ni li mwa maswabi;",
+        "H'a inzi fa lubona, Jesu Wa ni talima."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bahali ba Jesu, A mu ye kwa ndwa,",
-        "Ni sifapano sa Jesu fa pili."
+        "Ee, Wa ni lata, Ee, Wa ni lata;",
+        "Ee, Wa ni lata, Ku bulela Linzwi."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mabona a ile, Ee ni mibuso,",
-        "Keleke ya Jesu i sa siyezi;",
-        "Libita ha li na ku ipwenkisa",
-        "Sepiso ya Jesu, Ha i fokoli."
+        "Wa ni lata, U ina fa kaufi-kaufi ni na;",
+        "Haiba ni mu lata, Ni ta ya kwa halimu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bahali ba Jesu, A mu ye kwa ndwa,",
-        "Ni sifapano sa Jesu fa pili."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "A mu tahe batu! Lu t'o kopana,",
-        "Lu bine hamoho pina ya tulo;",
-        "Kanya ni likuta li be ku Jesu,",
-        "Ki pina ya batu ni man'eloi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Bahali ba Jesu, A mu ye kwa ndwa,",
-        "Ni sifapano sa Jesu fa pili."
+        "Ee, Wa ni lata, Ee, Wa ni lata;",
+        "Ee, Wa ni lata, Ku bulela Linzwi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

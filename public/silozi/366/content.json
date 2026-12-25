@@ -1,53 +1,53 @@
 {
   "index": "366",
   "number": 366,
-  "title": "Wa Ni Lata Ni 'Na",
+  "title": "Bulelela Macaba",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu U bona li'ba la wa, mi wa li nopa;",
-        "H'a lata linyunywani, na ziba wa ni lata."
+        "Bulelela mishobo, macaba, ni ba kwa hule,",
+        "Lififi la lifasi la fela, Jesu wa ta cwale."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Wa ni lata, Wa ni lata, na ziba Wa lata",
-        "H'a lata tukokwani, na ziba Wa ni lata."
+        "Lumba Mulen'a kanya Ngunyana ye tabilwe,",
+        "Bulela taba ye nde U ka to busa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U kabisa lipalisa, U li fa ni munko",
-        "H'a lata lipalisa, na ziba Wa ni lata."
+        "Macaba a lwana a halifa, lisupo za ta;",
+        "Lisupo kwa halimu za bonwa, ze talusa nako."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Wa ni lata, Wa ni lata, na ziba Wa lata",
-        "H'a lata tukokwani, na ziba Wa ni lata."
+        "Lumba Mulen'a kanya Ngunyana ye tabilwe,",
+        "Bulela taba ye nde U ka to busa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "A bupa linyunywani, ni lipalisa ze nde,",
-        "Ha na ku ni libala, na ziba Wa ni lata."
+        "Bana ba Mulimu mu inuke, mu huweleze,",
+        "Mbuyoti ki ya ba ba yemezi ku bona liseli."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Wa ni lata, Wa ni lata, na ziba Wa lata",
-        "H'a lata tukokwani, na ziba Wa ni lata."
+        "Lumba Mulen'a kanya Ngunyana ye tabilwe,",
+        "Bulela taba ye nde U ka to busa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

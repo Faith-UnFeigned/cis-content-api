@@ -1,59 +1,48 @@
 {
   "index": "116",
   "number": 116,
-  "title": "Ku Na Ni Liseli Fa Lilundu",
+  "title": "Ha U Na Se Sin'wi Sa Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Liseli li fa lilundu, liseli fa liwate,",
-        "Liseli li yo likela, mwa libala le linde;",
-        "Kono liseli la niti li tala pilu yaka,",
-        "U mwa ten', Wena, Jesu, ki liseli mo 'inzi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mawe, liseli le linde-nde! Liseli la mwa pilu!",
-        "Jesu U zwisa maswabi, ki liseli mwa pilu."
+        "U tezi litakazo, Jesu h'a na maino?",
+        "U swelwi ki lifasi, Jesu H'a na maino?",
+        "U yemi mwa munyako, U sweli wa kokota,",
+        "Mu utwe wa ku kupa, na U na ni sibaka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni yumba maswabi a ka, inge kubo ya kale,",
-        "U ni apesa ka tabo, ni ku ni nyakalaza;",
-        "Kwa munzi wow a bulena, O s'o ni fumanezi,",
-        "Pilu ya ka ya wabelwa, ni moya wa ka cwalo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mawe, liseli le linde-nde! Liseli la mwa pilu!",
-        "Jesu U zwisa maswabi, ki liseli mwa pilu."
+        "U nze u sinya nako, ha u ezezi Jesu?",
+        "U sinya maata a Hae, ha u ezezi Jesu?",
+        "Ha u liki ku koma, ni ku pulusa batu,",
+        "Ba ba nze ba timela, ha u ezezi Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mulena, u ni lekile, se ni li mutu wa Hao;",
-        "A ku lisele liboni la ka ku ku tukela;",
-        "Kwa munzi wow a bulena, O s'o ni fumanezi,",
-        "Pilu ya ka ya wabelwa, ni moya wa ka cwalo."
+        "U bata za lifasi, ha u zoti za Jesu?",
+        "U itulezi feela, ha u zoti za Jesu?",
+        "Buiketo ni liluwo, ki zona zo tabela,",
+        "Ni za ku itabisa, ha u zoti za Jesu."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Mawe, liseli le linde-nde! Liseli la mwa pilu!",
-        "Jesu U zwisa maswabi, ki liseli mwa pilu."
+        "U macacani feela, a sin a litolwana?",
+        "Ha kun a so shimbile, kwa miselo ya Jesu?",
+        "Kin'i se u na ni sona, s'o ka to lifa Jesu?",
+        "Ha u na ku to taba, nako ya taha Jesu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

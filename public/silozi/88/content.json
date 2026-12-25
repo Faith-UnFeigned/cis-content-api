@@ -1,59 +1,76 @@
 {
   "index": "088",
   "number": 88,
-  "title": "Kai Ni Kai Ni Jesu",
+  "title": "Si Ni Fiteleli",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kai ni kai ni Jesu ni ka Zamaya,",
-        "Kai ni kai kwa ni isa mwa lifasi,",
-        "Kai ni kai kw siyo tabo ya fela,",
-        "Kai ni kai ni Jesu na ha ni sabi."
+        "Si ni fiteleli Jesu,",
+        "Utwa tapelo;",
+        "M'o potela ku ba ba ng'wi'",
+        "Si fiteleli."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kai ni kai, kai ni kai, ha ni na sabo,",
-        "Kai ni kai ni Jesu ni ka Zamaya."
+        "Jesu, Jesu utwa tapelo;",
+        "M'o potela ku ba bang'wi, si fiteleli."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kai ni kai ni Jesu ha ni nosi nya,",
-        "Batu ba ni kenda, Yena ki wa ka;",
-        "Ni ha A ni isa nzila ze tata,",
-        "Kai ni kai ni ki ndu ya tabo."
+        "Kwa lubona lwa muhau,",
+        "Ni bone tuso;",
+        "Ni kubame ka likute,",
+        "Ni tuse Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kai ni kai, kai ni kai, ha ni na sabo,",
-        "Kai ni kai ni Jesu ni ka Zamaya."
+        "Jesu, Jesu utwa tapelo;",
+        "M'o potela ku ba bang'wi, si fiteleli."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kai ni kai ni Jesu ni ka lobala,",
-        "Ha lififi li ni bea mwa hali,",
-        "E, ni ta zuha ni sa yambaeli,",
-        "Kai ni kai ni Jesu i ta ba mwa hae."
+        "Ka ku ku sepa mutusi,",
+        "Na ku lapela;",
+        "U ni foliseze pilu,",
+        "U ni puluse."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kai ni kai, kai ni kai, ha ni na sabo,",
-        "Kai ni kai ni Jesu ni ka Zamaya."
+        "Jesu, Jesu utwa tapelo;",
+        "M'o potela ku ba bang'wi, si fiteleli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Siliba sa masiliso,",
+        "Bupilo bwaka;",
+        "Fafasi ni kwa Halimu,",
+        "Yo mung'wi h'a yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu, Jesu utwa tapelo;",
+        "M'o potela ku ba bang'wi, si fiteleli."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

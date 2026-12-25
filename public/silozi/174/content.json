@@ -1,18 +1,58 @@
 {
   "index": "174",
   "number": 174,
-  "title": "Lumba Mung'a Limbuyoti",
+  "title": "Sepo Ya Mulumeli Ya Tabisa",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lumba mung'a limbuyoti;",
-        "Li bupiwa za lifasi;",
-        "Mang'eloi a Mu lumbe,",
-        "Ndate ni Mwana ni Moya."
+        "Sepiso ye nde, yona ya mulumeli,",
+        "Ha nza sebeza mwa lifasi le,",
+        "I lu tusa mwa lifasi, le la bufuzana.",
+        "I lu tusa mwa lifasi, le la bufuzana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "I lu supeza kwa ku y'o pumula,",
+        "Kwa puso ya Mupulusi ye nde,",
+        "Ko lu ta bona balatwa, lu sa kauhani,",
+        "Ko lu ta bona balatwa, lu sa kauhani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Mwa lifasi le, li sina bumaswe,",
+        "Mo ku sina ni miliko,",
+        "Mo tabo i ta ba ten', kamita ni mita.",
+        "Mo tabo i ta ba ten', kamita ni mita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Lifasi le mo, ku sina sililo,",
+        "Teni ha kuna ya ta yo kula,",
+        "Ba ba kena mwa ten', ba cwale ka mang'eloi.",
+        "Ba ba kena mwa ten', ba cwale ka mang'eloi."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "I tahanele, lizazi u pakise,",
+        "Taha ka pili Mulena Jesu,",
+        "Lu nyolezwi ku ku bona, ni ku ya kwa hae,",
+        "Lu nyolezwi ku ku bona, ni ku ya kwa hae."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

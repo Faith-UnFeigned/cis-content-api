@@ -1,48 +1,74 @@
 {
   "index": "315",
   "number": 315,
-  "title": "Pila Ku Na",
+  "title": "Ha Ku Sa Na Ku Kauhana",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Pila mwa pilu ya ka, Jesu mulen'a ka;",
-        "Wena U be kalabo, kwa lipuo za ka.",
-        "Pila mwa pilu ya ka, u eze so lata;",
-        "Mi na ni bona haze, kalaleho ya Hao."
+        "Ku na ni 'fasi la tabo,",
+        "Mo ku tezi kozo;",
+        "Ha ku na busihu kwa ten',",
+        "Manyando a fela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ya mwa naha ya Jesu,",
+        "Lu tuha lu utwa pala,",
+        "I be lu buse ni Jesu,",
+        "Mi lu sa kauhani hape,",
+        "Cwan'! ha ku kauhanwi,",
+        "Nya! ha ku kauhanwi, Nya! ha ku kauhanwi",
+        "Cwale lu buse ni Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni fa mubili wa ka, U ni tapise twaa;",
-        "Kuli liseli la hao, li u kanyiseze,",
-        "'fasi li te li  kuze, mubili u fetulwe,",
-        "Kuli mutang'a Hao yo, A lutwe ki Wena."
+        "Bucwani bu mela kamita,",
+        "Ndiba ha i leti,",
+        "Ku sa na ni nakonyana,",
+        "Kuli lu fite ten'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ya mwa naha ya Jesu,",
+        "Lu tuha lu utwa pala,",
+        "I be lu buse ni Jesu,",
+        "Mi lu sa kauhani hape,",
+        "Cwan'! ha ku kauhanwi,",
+        "Nya! ha ku kauhanwi, Nya! ha ku kauhanwi",
+        "Cwale lu buse ni Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mi lilama za ona, li ikokobeze,",
-        "Kuli li yo sebeza, ka ku lata kwa Hao,",
-        "Li be mwa buiketo, lizwe mwa miliko;",
-        "Mi li be sebelezo, li sa bilaeli."
+        "Ha lu yema sina Mushe,",
+        "Lwa buha naha yeo,",
+        "Ha ku na bunde fa fasi,",
+        "Bo bu ka lu hapa."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Mi ni be mwa pumulo, ni mo ku kenile;",
-        "Ni nze ni ku litezi, Wena ya ni tokwa,",
-        "Pila mwa pilu ya ka, Mulen'a a Malena,",
-        "Wena u be kalabo, kwa lipuzo za ka."
+        "Lu ya mwa naha ya Jesu,",
+        "Lu tuha lu utwa pala,",
+        "I be lu buse ni Jesu,",
+        "Mi lu sa kauhani hape,",
+        "Cwan'! ha ku kauhanwi,",
+        "Nya! ha ku kauhanwi, Nya! ha ku kauhanwi",
+        "Cwale lu buse ni Jesu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

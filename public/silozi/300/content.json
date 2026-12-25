@@ -1,68 +1,93 @@
 {
   "index": "300",
   "number": 300,
-  "title": "Ni Ukame Wena Moya Ya Kenile",
+  "title": "Pumulo Ya Ba Ba Katezi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Taha, moya ya kenile, U ni tapise pilu;",
-        "U ni taze ka buwena, taha, ni taze cwale."
+        "Mwa munzi wa mulumeli, ku san a ni pumulo,",
+        "Mupulusi U ile ten', ku yo ni lukiseza,"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni taze, ni taze, Jesu, ni taze cwale;",
-        "U ni taze ka buwena, taha, ni taze cwale."
+        "Munyandi a pumule, Munyandi a pumule,",
+        "Munyandi a pumule, pumula wena,",
+        "Mi mw abuse bwa Jordani, mwa simu ya Edeni,",
+        "Kota ya bupilo i ten' pumula wena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U ka ni talisa, moyo, ni ha ni sa ku luti;",
-        "Ni ku nyandile hahulu, taha ni taze cwale."
+        "U ni yahela ndu-tuna, ye ka yema kamita,",
+        "Ni ta ina ten' kamita, mwa naha yeo ya tabo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni taze, ni taze, Jesu, ni taze cwale;",
-        "U ni taze ka buwena, taha, ni taze cwale."
+        "Munyandi a pumule, Munyandi a pumule,",
+        "Munyandi a pumule, pumula wena,",
+        "Mi mw abuse bwa Jordani, mwa simu ya Edeni,",
+        "Kota ya bupilo i ten' pumula wena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni fokozi, ni bumaswe, na inama ku wena;",
-        "Wena, moya wa kamita, taha, ni taze cwale."
+        "Ten' ha kun a matuku, hamoho ni maswabi,",
+        "Ni ta yo ban i mushukwe, mwa munzi wa kamita."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni taze, ni taze, Jesu, ni taze cwale;",
-        "U ni taze ka buwena, taha, ni taze cwale."
+        "Munyandi a pumule, Munyandi a pumule,",
+        "Munyandi a pumule, pumula wena,",
+        "Mi mw abuse bwa Jordani, mwa simu ya Edeni,",
+        "Kota ya bupilo i ten' pumula wena."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ni tapise, ni silise, U ni tapise pilu;",
-        "Wa pulusa, wa buluka, mi wa ni taza cwale"
+        "Kwa ten' lifu ha li yo, nib u maswe bwa lona,",
+        "Opelen' balukuluhi, mu tabele zazi leo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni taze, ni taze, Jesu, ni taze cwale;",
-        "U ni taze ka buwena, taha, ni taze cwale."
+        "Munyandi a pumule, Munyandi a pumule,",
+        "Munyandi a pumule, pumula wena,",
+        "Mi mw abuse bwa Jordani, mwa simu ya Edeni,",
+        "Kota ya bupilo i ten' pumula wena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Opelen' bacalifa, mu opelen' tulo,",
+        "Lu ta kwalulelwa Sione, mi lu kene mwa teni."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Munyandi a pumule, Munyandi a pumule,",
+        "Munyandi a pumule, pumula wena,",
+        "Mi mw abuse bwa Jordani, mwa simu ya Edeni,",
+        "Kota ya bupilo i ten' pumula wena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

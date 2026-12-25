@@ -1,83 +1,32 @@
 {
   "index": "253",
   "number": 253,
-  "title": "Na Ku Tokwa Ka Nako Kaufela",
+  "title": "Bona Mulisana Wa Isilaele Ya Bunolo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu, na ku tokwa, Mulen'a ka;",
-        "A ku na linzwi le li ku swana."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na ku tokwa Mulena, nako kaufela;",
-        "Ba ni 'na mupulusi, na ta, Jesu."
+        "Mulis'a Isilaele u yemi a biza,",
+        "Mi u biza lingunyana, kuli a li lwale."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Jesu, na ku tokwa, ina ku 'na;",
-        "Miliko ya fela ha U ina."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na ku tokwa Mulena, nako kaufela;",
-        "Ba ni 'na mupulusi, na ta, Jesu."
+        "Mu ba lisele ba tahe, mu sib a hanisi,",
+        "Kakuli Mulena U tezi ku ba pulusa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Jesu na ku tokwa, mwa manyando;",
-        "A ku te kapili, na timela."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na ku tokwa Mulena, nako kaufela;",
-        "Ba ni 'na mupulusi, na ta, Jesu."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Jesu na ku tokwa, U ni lute;",
-        "Lisepiso za hao, U n'o ni fa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na ku tokwa Mulena, nako kaufela;",
-        "Ba ni 'na mupulusi, na ta, Jesu."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Jesu na ku tokwa, ya kenile;",
-        "U ni eze wa hao, Mwan'a Mulimu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na ku tokwa Mulena, nako kaufela;",
-        "Ba ni 'na mupulusi, na ta, Jesu."
+        "Mulena lu ba tisize, ka buitumelo,",
+        "Ka tabo luna lu ba Hao, ni bana ba luna."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

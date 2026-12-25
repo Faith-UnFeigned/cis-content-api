@@ -1,83 +1,53 @@
 {
   "index": "157",
   "number": 157,
-  "title": "Lizazi Le Li Kenile",
+  "title": "Nako Ya Kutulo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Zazi le li kenile, Sabata ya Jehova;",
-        "Mulimu a li keta ibe a lifa mutu."
+        "Ya zamaya a nz'a lila, a nza shimbile peu,",
+        "A sa katali ni mutu, u fumana muhau."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "E 'he, E 'he, E 'he, E 'he",
-        "Lwa taba ku li bona pumulo ya Jehova."
+        "Bona lipeu za mela! Bona lico za zuha;",
+        "Bona, masimu a buzwa, kutulo i kaufi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "A feza musebezi mazazi a silezi;",
-        "A keta la busupa lu li buluka cwalo."
+        "Pula inela handende, mi liseli la kanya;",
+        "Ku ta kutulwa hahulu ka maata a Mulimu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "E 'he, E 'he, E 'he, E 'he",
-        "Lwa taba ku li bona pumulo ya Jehova."
+        "Bona lipeu za mela! Bona lico za zuha;",
+        "Bona, masimu a buzwa, kutulo i kaufi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Bun'ata ba fetuzi, ba pumula la pili;",
-        "Mu bale mwa Bibele, ha i buleli cwalo."
+        "Cala peu si katali, mi u si ke wa saba;",
+        "U si ke wa ba ya swaba, u ta kutula ze nde."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "E 'he, E 'he, E 'he, E 'he",
-        "Lwa taba ku li bona pumulo ya Jehova."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ba liniti bat a li, li fetuzwi ki mutu,",
-        "Mwa Bibele ha ku yo, ka myaha ye min'ata."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "E 'he, E 'he, E 'he, E 'he",
-        "Lwa taba ku li bona pumulo ya Jehova."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Na bata na fumana mulao wa sabata;",
-        "Ki ha ni u mamela, ki yona nzila feela."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "E 'he, E 'he, E 'he, E 'he",
-        "Lwa taba ku li bona pumulo ya Jehova."
+        "Bona lipeu za mela! Bona lico za zuha;",
+        "Bona, masimu a buzwa, kutulo i kaufi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

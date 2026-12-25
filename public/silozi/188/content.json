@@ -1,38 +1,35 @@
 {
   "index": "188",
   "number": 188,
-  "title": "Mu Hane Bucwala",
+  "title": "Ndun'a Ba Ezalibi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mezi ki sino se sinde, muhane bucwala!",
-        "Bucwala ki mun'a mioko, mu hane bucwala,",
-        "A mu tuhele bucwala, siya misunga ya bona,",
-        "Mezi ki a mande luli, mu hane bucwala!"
+        "Ni ha nili mwa libi, Jesu U na ni shwezi,",
+        "Ku li ni te ni pile, kuli ni sike na shwa,",
+        "'nge mutai ni kota, ki wa ka, na ni wa Hae."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Litahwa la tanga-tanga, muhane bucwala!",
-        "Mi li tahisa maswabi, mu hane bucwala,",
-        "Bana ba lona ba lapa, mo ku bata mo ba inzi,",
-        "Ba libelezi buhobe, mu hane bucwala!"
+        "Butuna bwa lilato bu fita lihalimu,",
+        "Butungi bwa liwate, ki la mita ni mita;",
+        "Li ni fumani hule, ha ne ni sa mu bati."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha luna ku bu leka, nya; muhane bucwala!",
-        "Cwale lu toya bu cwala, mu hane bucwala,",
-        "Lu kopana ku itama, lu swalani mwa lipilu,",
-        "Ku shenja sila mwa naha, mu hane bucwala!"
+        "Ni ha ni li mw alibi kreste ki zote kun a;",
+        "U ziba ze ni tokwa, U ziba ni maswabi,",
+        "Ni bulukwa ki Yena, U fana ni bupilo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

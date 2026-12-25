@@ -1,48 +1,53 @@
 {
   "index": "057",
   "number": 57,
-  "title": "Ina Ni 'Na",
+  "title": "Ya Utwa Kaufela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ina ni 'na, lififi la taha, kwa unsufala, t'o ine ni na,",
-        "Ha batusi ba se ba palezwi, Jesu, Mutusi, t'o ine ni 'na."
+        "'Ya utwa kaufela,' a huwe! Luma litaba zende mwa lifasi;",
+        "Hasanya manzwi ko kuna ni batu; 'ya lata ku ta, ate'!"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ya lata ku ta, ya lata ku ta, 'zibisa mwa libala ni lilundu;",
+        "Ndate ya musa u biza sisinyi; 'ya lata ku ta a te'."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Bupilo bu pakisa ku fela, bulena bwa lifasi bwa fela;",
-        "Ni bona petuho ni ku bola, ya sa fetuhi, t'o ine ni 'na."
+        "Ya taha a sike a liyeha, munyako u kwaluluzwi, u kene;",
+        "Jesu ki yena Nzila ya bupilo; 'ya lata ku ta, a te'."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Ya lata ku ta, ya lata ku ta, 'zibisa mwa libala ni lilundu;",
+        "Ndate ya musa u biza sisinyi; 'ya lata ku ta a te'."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha ni kupi linzwi le li fita, na ku kupa u t'o ina ni 'na",
-        "U sike wa ba inge ya fita, kono Mulena, t'o ine ni 'na."
+        "'ya lata ku ta, 'sepiso yona, 'ya lata ku ta, 'ki ye zwela pili:",
+        "'ya lata ku ta', bupilo sakata; 'ya lata ku ta, a te'."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Na ku tokwa nako kamukana, maata a Jesu a fenya sila;",
-        "Ki ufi ya ku swana, Mulena? Ni ha ku li malu, ina ni na."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Ha ni sabi ha U 'nzi kaufi, matuku, mioko, ha li sa baba;",
-        "Lifu ni libita muinzi kai? Ni sa wabelwa ha U 'nzi ni na."
+        "'Ya lata ku ta, ya lata ku ta, 'zibisa mwa libala ni lilundu;",
+        "Ndate ya musa u biza sisinyi; 'ya lata ku ta a te'."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

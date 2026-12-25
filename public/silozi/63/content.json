@@ -1,68 +1,83 @@
 {
   "index": "063",
   "number": 63,
-  "title": "Jesu Liseli La Lifasi",
+  "title": "Ki Mali Feela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mang'eloi a bina, Jesu ki liseli, ee;",
-        "Kanya ku ya pepilwe, Jesu ki liseli, ee."
+        "Ni tapiswa kinto man'i? Mali a Mulena feela;",
+        "Ni keniswa ki nto man'i? Mali a Mulena feela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu ta zamaya mwa liseli, taha ko ku 'nzi muhau-tuna,",
-        "Kanya musihali ni busihu, Jesu ki liseli, ee."
+        "Ki mali a Jesu, A ni kenisize;",
+        "Ha kuna siliba, Mali a Mulena feela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "A mu zuhe macaba, Jesu ki liseli, ee;",
-        "Binen' ni mang'eloi, Jesu ki liseli, ee."
+        "Se si ka ni tapisa, Mali a Mulena feela;",
+        "Ni kupa ku swalelwa, Mali a Mulena feela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu ta zamaya mwa liseli, taha ko ku 'nzi muhau-tuna,",
-        "Kanya musihali ni busihu, Jesu ki liseli, ee."
+        "Ki mali a Jesu, A ni kenisize;",
+        "Ha kuna siliba, Mali a Mulena feela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Jesu Wa kutekiwa, Jesu ki liseli, ee;",
-        "Mulena wa kamita, Jesu ki liseli, ee."
+        "Ha luna ku kutiswa, Mali a Mulena feela;",
+        "Ni si ka eza bunde, Mali a Mulena feela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu ta zamaya mwa liseli, taha ko ku 'nzi muhau-tuna,",
-        "Kanya musihali ni busihu, Jesu ki liseli, ee."
+        "Ki mali a Jesu, A ni kenisize;",
+        "Ha kuna siliba, Mali a Mulena feela."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Lumben' nabi ya kozo, Jesu ki liseli, ee;",
-        "Ki 'zazi la tukelo, Jesu ki liseli, ee."
+        "Sepo ya ka ni kozo, Mali a Mulena feela;",
+        "Tukelo ya ka kiye, Mali a Mulena feela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lu ta zamaya mwa liseli, taha ko ku 'nzi muhau-tuna,",
-        "Kanya musihali ni busihu, Jesu ki liseli, ee."
+        "Ki mali a Jesu, A ni kenisize;",
+        "Ha kuna siliba, Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Kanya! Kanya! Na bina, Mali a Mulena feela;",
+        "Ni tisa toko yaka, Mali a Mulena feela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki mali a Jesu, A ni kenisize;",
+        "Ha kuna siliba, Mali a Mulena feela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

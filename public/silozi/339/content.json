@@ -1,76 +1,59 @@
 {
   "index": "339",
   "number": 339,
-  "title": "Talima Kwa Siswaniso",
+  "title": "Yo Ya Taha Ki Man'i",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Talima kwa siswaniso, mu utwe mulao,",
-        "Bona liyonga la tuka, ni ba balalu."
+        "Yo ya taha ki man', ya zwa mwa libala,",
+        "A tabilwe fa lubaci? Ni fe 'bizo la Hao,",
+        "Kina ya ku zwisize mwa manyando,",
+        "Ya biza ka ku luka, Ya pulusa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U yemele tukelo kamita,",
-        "Sepa Jesu 'nge ba balalu,",
-        "Lu nga mutala wa bona, 'ndume ze talu,",
-        "Ba hanile ku lapela kwa siswanino."
+        "Ya pulusa, (Ya pulusa), Ya pulusa, (Ya pulusa),",
+        "Ya pulusa, ni sepa 'lato la Hao, Ya pulusa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ne li taelo ya mulena ya sa lumeli,",
-        "Kono cwale lindume zeo za paka Jesu."
+        "Kin' siapalo sa hao ku fubelo cwalo?",
+        "Inge ya na luba veine, mali ao a zwa kai?",
+        "Ni lubile ni nosi mwa lifasi,",
+        "Kwa batu ne ku sina ya pulusa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U yemele tukelo kamita,",
-        "Sepa Jesu 'nge ba balalu,",
-        "Lu nga mutala wa bona, 'ndume ze talu,",
-        "Ba hanile ku lapela kwa siswanino."
+        "Ya pulusa, (Ya pulusa), Ya pulusa, (Ya pulusa),",
+        "Ya pulusa, ni sepa 'lato la Hao, Ya pulusa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha' lituto ze keluhile li ku laela,",
-        "Apula u bale taba, ya ba balalu."
+        "Ngunyana Ya zwa mali, u nga cwan' maswabi?",
+        "Ka sishemo ni tisize ku puluswa kwa hao,",
+        "Ka mali ni konile ni libita,",
+        "Mwaha wa tabo ki wo, Ya pulusa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U yemele tukelo kamita,",
-        "Sepa Jesu 'nge ba balalu,",
-        "Lu nga mutala wa bona, 'ndume ze talu,",
-        "Ba hanile ku lapela kwa siswanino."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Mulimu wa lamulela, inge kwa kale,",
-        "Ba mwa nzila ya swanelo, ba ba sa sabi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U yemele tukelo kamita,",
-        "Sepa Jesu 'nge ba balalu,",
-        "Lu nga mutala wa bona, 'ndume ze talu,",
-        "Ba hanile ku lapela kwa siswanino."
+        "Ya pulusa, (Ya pulusa), Ya pulusa, (Ya pulusa),",
+        "Ya pulusa, ni sepa 'lato la Hao, Ya pulusa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

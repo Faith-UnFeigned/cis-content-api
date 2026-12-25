@@ -1,68 +1,48 @@
 {
   "index": "237",
   "number": 237,
-  "title": "Muta Lu Ta Bonana",
+  "title": "Yema, Yemela Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kamuta lu ta bonana Ni Jesu ku tab a cwani?",
-        "Ki tabo ha ni Mubona, Jesu Ya n'a ni shwezi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kamuta lu ta bonana, kwahule kwa halimu,",
-        "Lu ta bonana mwa kanya, Ni tuha ni mu bona."
+        "Yema, yemela Jesu! Masole a Jesu,",
+        "Yemisen' ndembela, I sike ya hapwa,",
+        "I ta fenya, I kome ndwa ya zamaisa,",
+        "Mi lila li ta tulwa, ki Jesu Mulena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni mu bona mwa lififi, Ni siliwa ki sika;",
-        "Lizazi le linde la ta, Ha ku ta bonwa kanya."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kamuta lu ta bonana, kwahule kwa halimu,",
-        "Lu ta bonana mwa kanya, Ni tuha ni mu bona."
+        "Yema, yemela Jesu! Utwa pizo ya Hae,",
+        "A mu zamaye kwa ndwa, mwa lizazi la Hae;",
+        "Lindume, mu mu tuse , kwa lila ze n'ata,",
+        "Bundume, fenya kozi, maata fenya maata."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha ki tabo fapil'a hae, Manyando at fela;",
-        "Muta ku luka ze maswe, Ze patilwe li bonwe."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kamuta lu ta bonana, kwahule kwa halimu,",
-        "Lu ta bonana mwa kanya, Ni tuha ni mu bona."
+        "Yema, yemela Jesu! Ti yela ku Yena,",
+        "Batu ba ka palelwa, si isepi wena,",
+        "U nge tebe ya linzwi, u nze u lapela,",
+        "Mo ku bizwa swanelo, u si tokwahali."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ku bonana ha ki bunde! Ku bona ni ku ziba;",
-        "Ku bonana ni mulena Jesu ya ni latile."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kamuta lu ta bonana, kwahule kwa halimu,",
-        "Lu ta bonana mwa kanya, Ni tuha ni mu bona."
+        "Yema, yemela Jesu! Ndwa ki ye kuswani,",
+        "Kacenu ndwa iten' ha bu sa kwa tulwa;",
+        "Ku yena ya ta tula; u ta nga mushukwe,",
+        "Mi yena ni Mulena, Ba buse kamita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

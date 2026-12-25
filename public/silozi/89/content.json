@@ -1,72 +1,38 @@
 {
   "index": "089",
   "number": 89,
-  "title": "Kambe Ni Ba Sina Jesu",
+  "title": "Nako Ye Nde Ya Tapelo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Za fa fasi ha li tusi, ni be sina Jesu;",
-        "Ni si hapiwi ki lifasi, ni be sina Jesu.",
-        "TENOR & BASS; (Ba sina Jesu)"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ha ni opela ni li ni swane sina Jesu,",
-        "Ni swane sina Jesu mwa Hae, mwa nyangela."
+        "Nako ye nde ya tapelo, ye ni tobosa minyaka,",
+        "I ni laela ku isa, ku Ndate zeo ze ni bata;",
+        "Ka linako za manyando, ni se ni fumani tuso,",
+        "Ni banduke ku muliki, ka nako ye ya tapelo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U sa lobile mawenge, ni be sina Jesu;",
-        "Moya u mu sebeleze, ni be sina Jesu.",
-        "TENOR & BASS; (Ba sina Jesu)"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ha ni opela ni li ni swane sina Jesu,",
-        "Ni swane sina Jesu mwa Hae, mwa nyangela."
+        "Nako ye nde ya tapelo, U ni ngele kupo yaka,",
+        "Ku yena ya na ni niti ye ka tusa mulapeli;",
+        "Uli ni mu bate pata, ni lumele linzwi la Hae,",
+        "Ni ta mu fa lin'alelwa, ni ku litele tapelo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Nzila ye liba kwa kanya, ni be sina Jesu;",
-        "Ku yo kandeka za taba, ni be sina Jesu.",
-        "TENOR & BASS; (Ba sina Jesu)"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ha ni opela ni li ni swane sina Jesu,",
-        "Ni swane sina Jesu mwa Hae, mwa nyangela."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Lu yo kopana halimu, ni be sina Jesu;",
-        "Ni utwe ha li ki hande, ni be sina Jesu.",
-        "TENOR & BASS; (Ba sina Jesu)"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ha ni opela ni li ni swane sina Jesu,",
-        "Ni swane sina Jesu mwa Hae, mwa nyangela."
+        "Nako ye nde ya tapelo, kabe ni ka ombwa-ombwa,",
+        "Fa lilundu la pisiga, nit a ya kwa lihalimu;",
+        "Mi ka mubili o sa shwi, ni yo fumana mupuzo,",
+        "Ni ta huwa mwa mbyumbyulu, 'siyala hande tapelo'."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

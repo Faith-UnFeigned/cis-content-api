@@ -1,68 +1,35 @@
 {
   "index": "365",
   "number": 365,
-  "title": "Wa Ni Etelela",
+  "title": "Kreste Kwa Macaba",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu wa ni etelele, ki manzwi a ku silisa!",
-        "Kaufela ze ni eza, lizoho la hae li ku 'na."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Jesu, wa ni etelela, ka lizoho la hae luli;",
-        "Ni ta ba mulateleli, yena wa ni etelela."
+        "Lu binela kreste, lu tisa macaba,",
+        "Ka lilato, banyandi, balili, ba ba omelezi,",
+        "Ba ba kula sibi, ba foliswa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mwa lififi le li li wi, ni mwa sibaka se sinde;",
-        "Ni mwa mezi a ku nyanda, lizoho la hae li ku 'na."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Jesu, wa ni etelela, ka lizoho la hae luli;",
-        "Ni ta ba mulateleli, yena wa ni etelela."
+        "Lu binela kreste, lu tisa macaba,",
+        "Ka tapelo ba ba latehile ba bizwa ka musa,",
+        "Ba puluswe kwa sibi sa bona."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Na ku swala mwa lizoho, ni sa tongi ni ku swaba;",
-        "Ni kolwa ka ze ni bona, kakuli wa ni etelela."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Jesu, wa ni etelela, ka lizoho la hae luli;",
-        "Ni ta ba mulateleli, yena wa ni etelela."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ha ni feza musebezi, ha ni ka koma ka wena;",
-        "Ha ni na ku saba lifu, u ni silisa Jordani."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Jesu, wa ni etelela, ka lizoho la hae luli;",
-        "Ni ta ba mulateleli, yena wa ni etelela."
+        "Lu binela kreste, lu tisa macaba,",
+        "Ka lipina ba ba kolobezwa, ba bizwe mwa bubi,",
+        "Ba ba filwe sepo, ki ba Kreste."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

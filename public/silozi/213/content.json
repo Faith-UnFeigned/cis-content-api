@@ -1,58 +1,68 @@
 {
   "index": "213",
   "number": 213,
-  "title": "Mulibeleli Ni Bulelele",
+  "title": "Jesu Muliululi Waka",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Muluti ni bulelele za bunde bwa sione,",
-        "S'o bona ni liponiso, za ku taha kwa ona?",
-        "Mueti u zuhe u bone, ku tuha ku sa cwale;",
-        "Apala likubo za hao, bu sile zuha, zuha."
+        "Jesu Mupulusi wa ka, U pina ya ka,",
+        "Mupulusi ni mutusi mwa liziezi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mupulusi wa ka na ku opela,",
+        "Ha ni na mulikani, ya swana ni Wena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Muluti bona liseli, li kanyisa mwa nzila,",
-        "Liponiso mwa lifasi lisupa lizazi leo,",
-        "Tolombita ha i lila, ye zusa ba ba shwile,",
-        "Basepehi ba ba shwile, ba apeswe ku sa shwa."
+        "Ki Wena sepo ya ka, lilimo kaufela,",
+        "U nz'o li pina ya ka, mwa hal'a lififi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mupulusi wa ka na ku opela,",
+        "Ha ni na mulikani, ya swana ni Wena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Muluti buha liseli la mwaha wa Sabata;",
-        "Lu hasanye bulumiwa, bwa ku ta kwa mubuso,",
-        "Mueti ni bona kwa hule, za bunde bwa kanana,",
-        "Munzi ni maluwo a ten', ni butuna bwa ona."
+        "Ni sepile ku Wena Mupulusi wa ka,",
+        "U wa butokwa ku fita lika kaufela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu Mupulusi wa ka na ku opela,",
+        "Ha ni na mulikani, ya swana ni Wena."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Muluti ni bona Jesu, u inzi fa lubona;",
-        "Ki Mulena wa sione, ya nza busa ka kozo,",
-        "Ni fa malundu a kanya, fo ku benya liseli,",
-        "Mawelu-welu a mezi, ni lipalisa ze nde."
+        "Ki Wena tabo ya ka mwa lifasi la sibi,",
+        "Ni yo taba ni Wena, ni kwa lihalimu."
       ]
     },
     {
-      "type": "verse",
-      "index": 5,
+      "type": "refrain",
       "lines": [
-        "Muluti u bone cwale, naha ye nde hahulu;",
-        "Mwa ten'kwa kateleha, mwa edeni yo munca;",
-        "Ku utwahala lipina, ze nde za milumbeko:",
-        "Utwa lule ba opela, mueti u tab a ten'."
+        "Jesu Mupulusi wa ka na ku opela,",
+        "Ha ni na mulikani, ya swana ni Wena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,76 +1,48 @@
 {
   "index": "319",
   "number": 319,
-  "title": "Posa Muhala Wa Bupilo",
+  "title": "Litooma Munzi Wa Hesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Posa muhala wo wa bupilo,",
-        "Mutu u ten'i ya ka puluswa,",
-        "Ki man' ya ka posa muhala,",
-        "Ku tusa mwana habo mwa butata?"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Posa muhala, posa muhala, ku na ni ya sa kuka,",
-        "Posa muhala, posa muhala, mutu wa tiba cwale."
+        "Litooma munzi wa hesu,",
+        "Ni ku nyolezwi cwani',",
+        "Maswabi a fela lili?",
+        "Ni ta taba lili?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U pose ka pili ni ka maata,",
-        "U inezin' ni ku liyeha?",
-        "Bona wa tiba akufa cwale,",
-        "'Nga mukolo mi u yo mu cimbula."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Posa muhala, posa muhala, ku na ni ya sa kuka,",
-        "Posa muhala, posa muhala, mutu wa tiba cwale."
+        "Mamota a hao ki gauda,",
+        "A tabisa meto;",
+        "Minyako ki liperela,",
+        "Mikwakwa ki gauda."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Poseza muhala ku ba ba shwa,",
-        "Ba kalezwi kakuli ba tiba,",
-        "Moya wa miliko ni mandinda,",
-        "Li tuha li baisa kwa buliba."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Posa muhala, posa muhala, ku na ni ya sa kuka,",
-        "Posa muhala, posa muhala, mutu wa tiba cwale."
+        "Simu ni linzila za Hao,",
+        "Ne ni li balanga;",
+        "Bukabali bo bu cwalo,",
+        "Ha bu si ka bonwa."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Nako yak u yangwela ya fela,",
-        "Se ba ka tuha ba kukelela,",
-        "Pakisa wena nako ya fela,",
-        "Mwanesu posa muhala ba pile."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Posa muhala, posa muhala, ku na ni ya sa kuka,",
-        "Posa muhala, posa muhala, mutu wa tiba cwale."
+        "U lu tuse ka sishemo,",
+        "Ku bona mupuzo,",
+        "Ku fitela u to lu nga,",
+        "Ku ya paradaisi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

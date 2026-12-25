@@ -1,53 +1,68 @@
 {
   "index": "023",
   "number": 23,
-  "title": "Bulelela Macaba",
+  "title": "Ni Ukame Wena Moya Ya Kenile",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Bulelela mishobo, macaba, ni ba kwa hule,",
-        "Lififi la lifasi la fela, Jesu wa ta cwale."
+        "Taha, moya ya kenile, U ni tapise pilu;",
+        "U ni taze ka buwena, taha, ni taze cwale."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lumba Mulen'a kanya Ngunyana ye tabilwe,",
-        "Bulela taba ye nde U ka to busa."
+        "Ni taze, ni taze, Jesu, ni taze cwale;",
+        "U ni taze ka buwena, taha, ni taze cwale."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Macaba a lwana a halifa, lisupo za ta;",
-        "Lisupo kwa halimu za bonwa, ze talusa nako."
+        "U ka ni talisa, moyo, ni ha ni sa ku luti;",
+        "Ni ku nyandile hahulu, taha ni taze cwale."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lumba Mulen'a kanya Ngunyana ye tabilwe,",
-        "Bulela taba ye nde U ka to busa."
+        "Ni taze, ni taze, Jesu, ni taze cwale;",
+        "U ni taze ka buwena, taha, ni taze cwale."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Bana ba Mulimu mu inuke, mu huweleze,",
-        "Mbuyoti ki ya ba ba yemezi ku bona liseli."
+        "Ni fokozi, ni bumaswe, na inama ku wena;",
+        "Wena, moya wa kamita, taha, ni taze cwale."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lumba Mulen'a kanya Ngunyana ye tabilwe,",
-        "Bulela taba ye nde U ka to busa."
+        "Ni taze, ni taze, Jesu, ni taze cwale;",
+        "U ni taze ka buwena, taha, ni taze cwale."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni tapise, ni silise, U ni tapise pilu;",
+        "Wa pulusa, wa buluka, mi wa ni taza cwale"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni taze, ni taze, Jesu, ni taze cwale;",
+        "U ni taze ka buwena, taha, ni taze cwale."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

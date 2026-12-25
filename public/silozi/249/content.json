@@ -1,68 +1,58 @@
 {
   "index": "249",
   "number": 249,
-  "title": "Na Jesu Wa Tokomela",
+  "title": "Ze Mwanda Fo Ku Zwile Ilin'wi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Na Jesu wa ni tokomela, ha ni opela pina,",
-        "Ha ni imelwa ki mitiyo ni ha ni katala mwa nzila?"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni ziba kuli wa tokomela, wa ni mamela,",
-        "Ni mwa linako ze tata, na ziba wa ni babalela."
+        "Ze mwanda fo ku latehile yen'wi, ne li inzi mwa mulaka,",
+        "Ye n'wi ne latehezi fa malandu, ili kwa hule ni mulaka,",
+        "Ngu ne ili kwa hule kwa malundu, kwa hule ni mulisi ya bunolo,",
+        "Kwa hule ni mulisi ya bunolo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Na Jesu wa ni tokomela, nzila ha i fuubezi?",
-        "Kanya ya lizazi hai fela, kana U ta ba kaufi?"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni ziba kuli wa tokomela, wa ni mamela,",
-        "Ni mwa linako ze tata, na ziba wa ni babalela."
+        "Ku ze mwanda fo ku zwile ilin'wi, kana ha si ze n'ata nji?",
+        "Mi mulisi a alaba ali; ni latehezwi ki ngu yen'wi,",
+        "Ni ha nzila i maswe ni ka ya, ku yo bata yen'wi ye latehile,",
+        "Ku yo bata yen'wi ye latehile."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Na Jesu wa ni tokomela, ha ni li mwa miliko?",
-        "Mwa maswabi ha ni tokwa tuso, ni lila busihu bote?"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni ziba kuli wa tokomela, wa ni mamela,",
-        "Ni mwa linako ze tata, na ziba wa ni babalela."
+        "Ku ba ba liuluzwi hakuna, ya ziba butungi bwa mezi,",
+        "Kapa lififi mwa fitile Jesu, A sika bona ngu ya Hae,",
+        "A i utwa ilila mwa nahen', i fokozi ise i bata ku shwa,",
+        "I fokozi ise i bata ku shwa."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Na Jesu wa ni tokomela, ha ni si ya balatiwa,",
-        "Pilu ya ka i ba mwa maswabi, na ku Jesu ni lifela?"
+        "Mulena mali a mwa nzila ki a n'i; A mwa nzila ya malundu?",
+        "A suluhezi ya na latehile, pili a sik'a fumaniwa,",
+        "Mazoho A Hao a tabakezwi n'i, a tabakilwe ki miutwa busihu,",
+        "A tabakilwe ki miutwa busihu."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 5,
       "lines": [
-        "Ni ziba kuli wa tokomela, wa ni mamela,",
-        "Ni mwa linako ze tata, na ziba wa ni babalela."
+        "Milumo mwa malundu kaufela, fa malundu a lumbile,",
+        "Kwa zwa linzwi le li ya kwa halimu, 'Mu tabe ni boni ngu ya ka,'",
+        "Mang'eloi a opela fa lubona, taben', Jesu U fumani ngu ya Hae,",
+        "Taben', Jesu U fumani ngu ya Hae."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

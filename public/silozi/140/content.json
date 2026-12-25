@@ -1,38 +1,38 @@
 {
   "index": "140",
   "number": 140,
-  "title": "Lifasi La Ndate",
+  "title": "Ni Utwa Linzwi La Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ki 'fasi la Ndate, ni utwa ka zebe,",
-        "Libupiwa za opela, ni utwa munati,",
-        "Ki 'fasi la Ndate na ipumulela,",
-        "Ha ni bona libupiwa, ni bona maat-a Hae."
+        "Ni utwa linzwi la Jesu, li li 'to pumule;",
+        "Ha u katezi lobala fa sifuba sa ka',",
+        "Na taha ku Mupulusi ni nze ni katezi,",
+        "Na fumana pumulo ten', mi A ni tabisa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ki 'fasi la Ndate, nyunywani za lumba,",
-        "Liseli ni lipalisa li lumba Mubupi,",
-        "Ki 'fasi la Ndate, U kanya ku ze nde,",
-        "Na mu utwa mwa bucwani, U bulela ni na."
+        "Ni utwa linzwi la Jesu, li li, 'ni ta feela,",
+        "U iname unwe mezi, mezi a pilisa'.",
+        "Na taha ka mupulusi, ku to nwa kwa mezi,",
+        "Mi na to fezwa linyolwa, cwale ni ku Yena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ki 'fasi la Ndate, 'sike na libala,",
-        "Bumaswe ni ha bu li ten', Mulimu wa busa,",
-        "Ki 'fasi la Ndate, ni ka swabiswa kin'?",
-        "Mahalimu A mu lumbe, lifasi li tabe."
+        "Ni utwile Jesu a li, 'ki 'seli la 'fasi;",
+        "Taha kwanu kwa liseli, 'seli la lifasi',",
+        "Na talimela ku Jesu Yena 'seli la ka,",
+        "Ni ta zamaya mwa 'seli ni feze lieto."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

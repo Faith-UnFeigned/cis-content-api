@@ -1,83 +1,59 @@
 {
   "index": "284",
   "number": 284,
-  "title": "Ni Ku Latelele Nzila Kaufela",
+  "title": "Mazazi Ha A Fita",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni utwa Jesu Ha biza; ka linzwi le li bunolo,",
-        "Ni utwa manzwi ali, 'latelela nako kaufela',"
+        "Ku na ni ba ba ka tuswa, mazazi ha a fita;",
+        "Ku na ni ba ba timela, mazazi ha a fita;",
+        "Lu ka tabisa mutu ha lu nze lu zamaya,",
+        "Ka be lu eza bunde, mazazi ha a fita."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni nge sifapano sa ka, mi ni latelele Jesu,",
-        "Kwa ni isa ni ta ya ten', ni zamaye ni Yena Jesu."
+        "H'a fita, h'a fita, h'a fita, h'a fita,",
+        "Ka be lu eza bunde, mazazi ha a fita."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni ha nzila i 'nsufala, mautu a ka a katezi,",
-        "Pilu ya ka i tabile, ha ni londota nzila yote."
+        "U sike wa n'o nyefula, mazazi ha a fita;",
+        "Pata ya hao i wabelwe, mazazi ha a fita;",
+        "Mwa lifasi lwa nyanda ni ku lila hahulu,",
+        "Tusa wa henu ya wa, mazazi ha a fita."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni nge sifapano sa ka, mi ni latelele Jesu,",
-        "Kwa ni isa ni ta ya ten', ni zamaye ni Yena Jesu."
+        "H'a fita, h'a fita, h'a fita, h'a fita,",
+        "Ka be lu eza bunde, mazazi ha a fita."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Jesu u fa pil'a ka, Uni kanyiseza liseli;",
-        "Ni fiwe maata a man'wi, ha ni londota nzila yote."
+        "Lilato le li lu tama, mazazi ha a fita;",
+        "Lu li siya kwa mulaho, mazazi ha a fita;",
+        "Kono 'peu za bunde,ze lucala za mela,",
+        "Li ka yo lu tabisa, mazazi ha a fita."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni nge sifapano sa ka, mi ni latelele Jesu,",
-        "Kwa ni isa ni ta ya ten', ni zamaye ni Yena Jesu."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Mwa musindi wa ni tusa, U ni fa mann'a halimu;",
-        "Na ku tokwa nako yote, ha ni londota nzila yote."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni nge sifapano sa ka, mi ni latelele Jesu,",
-        "Kwa ni isa ni ta ya ten', ni zamaye ni Yena Jesu."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Ni nge ka lilato la Hao, mi he U ni bee mazoho,",
-        "U ni nanule ka musa, ha ni londota nzila yote."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni nge sifapano sa ka, mi ni latelele Jesu,",
-        "Kwa ni isa ni ta ya ten', ni zamaye ni Yena Jesu."
+        "H'a fita, h'a fita, h'a fita, h'a fita,",
+        "Ka be lu eza bunde, mazazi ha a fita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,48 +1,68 @@
 {
   "index": "214",
   "number": 214,
-  "title": "Mulibeleli Wa Sione",
+  "title": "Na Jesu Wa Tokomela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulibeleli wa sione bulela za busihu,",
-        "Naleli ya masa i kai? Na lu ta bona masa?",
-        "Na wa bona liseli se likanya?",
-        "Na wa bona liseli se likanya?"
+        "Na Jesu wa ni tokomela, ha ni opela pina,",
+        "Ha ni imelwa ki mitiyo ni ha ni katala mwa nzila?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ziba kuli wa tokomela, wa ni mamela,",
+        "Ni mwa linako ze tata, na ziba wa ni babalela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Bulela kapa likonkwani lu li boolokile,",
-        "Na se lu li fa kaufi, na se lu bona naha?",
-        "Kikuli lihalimu li kaufi?",
-        "Kikuli lihalimu li kaufi?"
+        "Na Jesu wa ni tokomela, nzila ha i fuubezi?",
+        "Kanya ya lizazi hai fela, kana U ta ba kaufi?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ziba kuli wa tokomela, wa ni mamela,",
+        "Ni mwa linako ze tata, na ziba wa ni babalela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Bu sile ku patalezi lu taben' mukosi,",
-        "Bona naleli ya masa ya benya kwa halimu,",
-        "Basepehi puluso i kaufi,",
-        "Basepehi puluso i kaufi."
+        "Na Jesu wa ni tokomela, ha ni li mwa miliko?",
+        "Mwa maswabi ha ni tokwa tuso, ni lila busihu bote?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ziba kuli wa tokomela, wa ni mamela,",
+        "Ni mwa linako ze tata, na ziba wa ni babalela."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Se lu fumani sisupo, se lu li fa kaufi,",
-        "Lu akufele kwa pili, pumulo i kaufi,",
-        "Pahamisen' manzwi a tezi tabo;",
-        "Pahamisen' manzwi a tezi tabo."
+        "Na Jesu wa ni tokomela, ha ni si ya balatiwa,",
+        "Pilu ya ka i ba mwa maswabi, na ku Jesu ni lifela?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ziba kuli wa tokomela, wa ni mamela,",
+        "Ni mwa linako ze tata, na ziba wa ni babalela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,65 +1,68 @@
 {
   "index": "299",
   "number": 299,
-  "title": "Ni Taya Ko' Lata",
+  "title": "Lu Nyakalale Kamita",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni ha i tab a fa lilundu, kapa ki fa liwate;",
-        "Ni ha i tab a fa pila ndwa, Jesu U ka ni tokwa;",
-        "Ha ni biza ka linzwinyana, ku ya ko na sa zibi,",
-        "Ni alabe kuli mulena, nit a ya ko ka ni luma."
+        "Pilu za luna li tabe, lu sike lwa tongoka;",
+        "Ndat'a luna ya sishemo, ha nz'a lu babalela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta ya k'o lata Mulen'a ka,",
-        "Malundu, mabala, masa,",
-        "Ni eze tato ya Hao Mulena,",
-        "Ni ta ba mo ni batela."
+        "Lu nyakalale kamita lu bona mataseli,",
+        "Ku na ni bunde ha ku sebezwa, lu tabile kamita."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mwendi Jesu U na ni manzwi, a' ni ka bulela.",
-        "Mwendi mwa linzila za sibi, kun a ni ya ka tuswa,",
-        "Jesu ha uni etelela, ni ha ku li lififi,",
-        "Ni ta bulela tumo ya Hao."
+        "Wa lu etelela hande, bumaswe ha but aha,",
+        "U lu supisize muhau, sepiso ha i pali."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta ya k'o lata Mulen'a ka,",
-        "Malundu, mabala, masa,",
-        "Ni eze tato ya Hao Mulena,",
-        "Ni ta ba mo ni batela."
+        "Lu nyakalale kamita lu bona mataseli,",
+        "Ku na ni bunde ha ku sebezwa, lu tabile kamita."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ku na ni sibaka se sinde, mwa masimu a kutulwa;",
-        "Ki mo ni ka sebeza ten', ku sebeleza Jesu.",
-        "Za ka ni libeya ku Wena, na ziba Wa ni lata,",
-        "Mi nit a eza tato ya Hao, nit a ba mo U latela."
+        "Ku palelwa musebezi ku utwisa butuku;",
+        "Lu tahelwa ki lififi, mi li to feza tabo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta ya k'o lata Mulen'a ka,",
-        "Malundu, mabala, masa,",
-        "Ni eze tato ya Hao Mulena,",
-        "Ni ta ba mo ni batela."
+        "Lu nyakalale kamita lu bona mataseli,",
+        "Ku na ni bunde ha ku sebezwa, lu tabile kamita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ba ba nde ban a ni tabo, ba zamaya mwa kanya,",
+        "Lu mamele likelezo, lu tuhele bumaswe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu nyakalale kamita lu bona mataseli,",
+        "Ku na ni bunde ha ku sebezwa, lu tabile kamita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,48 +1,53 @@
 {
   "index": "291",
   "number": 291,
-  "title": "Ni Na Ni Mulikani Wa Butokwa",
+  "title": "Ya Swanela Ngunyana",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni na mulikani, wa butokwa luli,",
-        "U ni lata hakakan', ka lilato tuna,",
-        "Ni sike na zwa ku Yena, mi A be kaufi,",
-        "Mi lupile hamoho, yena ni na."
+        "Ya swanela Ngunyana, Ya swanela Ngunyana",
+        "Ya swanela Ngunyana, Ne 'shwile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kanya haleluya; tumbo haleluya,",
+        "Kanya haleluya, Ngunyana."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Fokun'wi na katala, Wa ni katulusa;",
-        "Ha li ni ine ku Yena, ni fumana tuso,",
-        "U ni isa kwa liseli, mwa nzila ye kanya,",
-        "Lu zamaya hamoho, Yena ni na."
+        "Mulena muso ute, feza maata a sibi,",
+        "Jesu akufa ku ta, Ngunyana."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kanya haleluya; tumbo haleluya,",
+        "Kanya haleluya, Ngunyana."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni mu bulelela za maswabi ni tabo;",
-        "Ni lika ze filikanya, ni ze ni tabisa,",
-        "U bulela ze swanela, mi U li ni like,",
-        "Lu ambole hamoho, Yena ni na."
+        "Lu mu utwe kamita, a latwe, a lumbekwe,",
+        "Mane lu fite Sione, Ngunyana."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Wa ziba ni nyolezwi, ku tisa yomun'wi;",
-        "Ka cwalo U li kutaza linzwi la puluso,",
-        "U li ni lute za 'lato ni za lifu la Hae,",
-        "Mi lu sebeze 'moho, Yena ni na."
+        "Kanya haleluya; tumbo haleluya,",
+        "Kanya haleluya, Ngunyana."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

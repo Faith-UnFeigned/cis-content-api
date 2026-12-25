@@ -1,65 +1,53 @@
 {
   "index": "127",
   "number": 127,
-  "title": "Ku Yo Ba Ni Linaleli, Nji",
+  "title": "Wa Ni Lata Ni 'Na",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni hupula 'fasi le linde kacenu",
-        "Ni yo fita manzibuana;",
-        "Ha ni yo yema kwa tuko' a Mulena,",
-        "Mushukwe wa ka u ta kanya?"
+        "Jesu U bona li'ba la wa, mi wa li nopa;",
+        "H'a lata linyunywani, na ziba wa ni lata."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ku yo ba ni linaleli kwa mushukwe?",
-        "Ha i se li manzibuana;",
-        "Ha ni zuha mwa mandu a ku pumula,",
-        "Mushukwe wa ka u ta kanya?"
+        "Wa ni lata, Wa ni lata, na ziba Wa lata",
+        "H'a lata tukokwani, na ziba Wa ni lata."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ka maata a Mulena ni ka sebeza,",
-        "Ni yemele ku tisa batu;",
-        "Naleli zeo ze benya li be za ka,",
-        "Ha ku tumiswa Mupulusi."
+        "U kabisa lipalisa, U li fa ni munko",
+        "H'a lata lipalisa, na ziba Wa ni lata."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ku yo ba ni linaleli kwa mushukwe?",
-        "Ha i se li manzibuana;",
-        "Ha ni zuha mwa mandu a ku pumula,",
-        "Mushukwe wa ka u ta kanya?"
+        "Wa ni lata, Wa ni lata, na ziba Wa lata",
+        "H'a lata tukokwani, na ziba Wa ni lata."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni ta yo taba ha ni y'o bona Jesu,",
-        "Ku y'o lula batu ku yena;",
-        "Ni y'o ba ni nyakalalo mwa lit'oma,",
-        "Ha mushukwe wa ka u kanya."
+        "A bupa linyunywani, ni lipalisa ze nde,",
+        "Ha na ku ni libala, na ziba Wa ni lata."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ku yo ba ni linaleli kwa mushukwe?",
-        "Ha i se li manzibuana;",
-        "Ha ni zuha mwa mandu a ku pumula,",
-        "Mushukwe wa ka u ta kanya?"
+        "Wa ni lata, Wa ni lata, na ziba Wa lata",
+        "H'a lata tukokwani, na ziba Wa ni lata."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

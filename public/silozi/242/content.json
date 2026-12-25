@@ -1,65 +1,40 @@
 {
   "index": "242",
   "number": 242,
-  "title": "Mwa Mafufa A Hae",
+  "title": "Ku Lumbwe Kutwano",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mwa mafufa a Hae ni 'nzi mwa kozo;",
-        "Ha bunsu ni man'ungwa linyema,",
-        "Wa ni buluka mi ni sa mu sepa;",
-        "Ni mwan'a Hae mi he U ni shwezi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mwa mafufa, Mwa mafufa,",
-        "Ya ipangula ki man'?",
-        "Ni ta ba mwa mafufa a Hae,",
-        "Ni be mwa ten' kamita."
+        "Ku lumbwe kutwano ya batu ba Jesu,",
+        "Kopano ya mihupulo, 'nge ya kwa halimu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mwa maswabi ki mukunda kamita;",
-        "Ha pilu i nyolezwi pumulo,",
-        "Han'ata 'fasi ha li sa folisi,",
-        "Ten' na pumula ni ku fuyolwa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Mwa mafufa, Mwa mafufa,",
-        "Ya ipangula ki man'?",
-        "Ni ta ba mwa mafufa a Hae,",
-        "Ni be mwa ten' kamita."
+        "Fa pila lubona lwa itapelela,",
+        "Ka mihupulo ye swana ni mwa pilaelo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni ka ipata mwa mafufa a Hae,",
-        "Ku fitela miliko i fela;",
-        "Ni silelelizwe hande kwa bubi,",
-        "Ni pumule ku Jesu kamita."
+        "Lu fane butata ni milwalo cwalo,",
+        "Mi ka linako ze n'ata lwa itilelela."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Mwa mafufa, Mwa mafufa,",
-        "Ya ipangula ki man'?",
-        "Ni ta ba mwa mafufa a Hae,",
-        "Ni be mwa ten' kamita."
+        "Ha lu kauhana, ku lu fa maswabi,",
+        "Kono ka pilu ilin'wi, lu ka yo kopana."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

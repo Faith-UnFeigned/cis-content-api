@@ -1,53 +1,83 @@
 {
   "index": "024",
   "number": 24,
-  "title": "Bupilo Ka Ku Talima",
+  "title": "Na Ku Tokwa Ka Nako Kaufela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Talima sifapano u pile, Jesu u li, 'Ni talime,'",
-        "Liluwo la 'fasi ki mbango, maluwo a 'nzi fa sifapano."
+        "Jesu, na ku tokwa, Mulen'a ka;",
+        "A ku na linzwi le li ku swana."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bupilo ku talima hona fa sifapano;",
-        "Puluso ha i lekwi, talima sifapano."
+        "Na ku tokwa Mulena, nako kaufela;",
+        "Ba ni 'na mupulusi, na ta, Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha ni kala ku bona Mulena, a ni bonisa lumenyo;",
-        "Ha ni tahelwa ki miliko, sifapano ki ona maat'a ka."
+        "Jesu, na ku tokwa, ina ku 'na;",
+        "Miliko ya fela ha U ina."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bupilo ku talima hona fa sifapano;",
-        "Puluso ha i lekwi, talima sifapano."
+        "Na ku tokwa Mulena, nako kaufela;",
+        "Ba ni 'na mupulusi, na ta, Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni ta talima kwa sifapano, ni nze ni sepa Mulimu;",
-        "Ha kuna ya komwa ki sila, ya sepa maata a lihalimu."
+        "Jesu na ku tokwa, mwa manyando;",
+        "A ku te kapili, na timela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bupilo ku talima hona fa sifapano;",
-        "Puluso ha i lekwi, talima sifapano."
+        "Na ku tokwa Mulena, nako kaufela;",
+        "Ba ni 'na mupulusi, na ta, Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Jesu na ku tokwa, U ni lute;",
+        "Lisepiso za hao, U n'o ni fa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ku tokwa Mulena, nako kaufela;",
+        "Ba ni 'na mupulusi, na ta, Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Jesu na ku tokwa, ya kenile;",
+        "U ni eze wa hao, Mwan'a Mulimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na ku tokwa Mulena, nako kaufela;",
+        "Ba ni 'na mupulusi, na ta, Jesu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

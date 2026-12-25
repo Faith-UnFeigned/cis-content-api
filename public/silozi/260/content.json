@@ -1,38 +1,59 @@
 {
   "index": "260",
   "number": 260,
-  "title": "Nako Ye Nde Ya Tapelo",
+  "title": "Musindi O Munde",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Nako ye nde ya tapelo, ye ni tobosa minyaka,",
-        "I ni laela ku isa, ku Ndate zeo ze ni bata;",
-        "Ka linako za manyando, ni se ni fumani tuso,",
-        "Ni banduke ku muliki, ka nako ye ya tapelo."
+        "Ni fita mwa musindi , o bali u kuzize;",
+        "Mi ni fumana nzila ye tezi lipalisa,",
+        "Mo kuna ni musindi o munde wa lihalimu;",
+        "Kazazi ni zamaya ni Jesu Mulikani."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musindi wa halimu, u wa butokwa ku na;",
+        "Kakuli ni bona naha yende ya sepiso."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Nako ye nde ya tapelo, U ni ngele kupo yaka,",
-        "Ku yena ya na ni niti ye ka tusa mulapeli;",
-        "Uli ni mu bate pata, ni lumele linzwi la Hae,",
-        "Ni ta mu fa lin'alelwa, ni ku litele tapelo."
+        "Ha kuna muluti, o ka unsufaza nzila,",
+        "Kakuli kanya ya mwa ten' ki ya kamita.",
+        "Mi lipina ze opelwa ki ba lihalimu,",
+        "Li utwahala mwa musindi o katulusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musindi wa halimu, u wa butokwa ku na;",
+        "Kakuli ni bona naha yende ya sepiso."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Nako ye nde ya tapelo, kabe ni ka ombwa-ombwa,",
-        "Fa lilundu la pisiga, nit a ya kwa lihalimu;",
-        "Mi ka mubili o sa shwi, ni yo fumana mupuzo,",
-        "Ni ta huwa mwa mbyumbyulu, 'siyala hande tapelo'."
+        "Ni zamaya ni tabezi munzi wa liseli;",
+        "Ni tabe mazazi kamukana a nz'a kanya,",
+        "Ni atumela minyako ya munzi wa Jesu,",
+        "Kakuli nzila ye i kambamela halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Musindi wa halimu, u wa butokwa ku na;",
+        "Kakuli ni bona naha yende ya sepiso."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

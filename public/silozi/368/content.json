@@ -1,76 +1,48 @@
 {
   "index": "368",
   "number": 368,
-  "title": "Wena Mulumeli Zuha",
+  "title": "Mwa Pilu Ya Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena Uli, mulumeli zuha,",
-        "U swale tebe ni mu kwale wa hao,",
-        "U si sabi ku katanyeza sila,",
-        "Yema wa ndume, u lwane ni sila."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ye 'ma ndume, ye 'ma ndume",
-        "Ye 'ma ndume, u lwane ni sila."
+        "Mwa pilu ya Jesu kuna ni 'lato,",
+        "Le li nde la niti, le li tungile,",
+        "U nosi cwani he, nga mulikani,",
+        "Ha pilu ya Jesu i na ni tuso."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mo ku sabisa u no tokomela,",
-        "Si i temuni maipato h'a yo,",
-        "Ha u ka tula limpi za lififi,",
-        "Cwale u yeme u lwane ni sila."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ye 'ma ndume, ye 'ma ndume",
-        "Ye 'ma ndume, u lwane ni sila."
+        "Muhupulo wa Hae wa ku nahana,",
+        "Ha ku futumala sina litabula,",
+        "U sabelan' he ka mihupulo?",
+        "Muhupulo wa Hae wa babalela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lwanela litaba za Mulen'a hao;",
-        "Lwana ku isa kwa mafelelezo,",
-        "Kwa ka ku isa, u ye ka bundume,",
-        "Yema wa ndume, u lwane ni sila."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ye 'ma ndume, ye 'ma ndume",
-        "Ye 'ma ndume, u lwane ni sila."
+        "Musebezi uten' wa ku tomezi,",
+        "O no ka sebezwa ni ki mang'eloi,",
+        "U yemezi n'i fo u sa sebezi?",
+        "Bo simu ya Jesu itokwa wena."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "U zwele pili, Mulena U ten',",
-        "Mi u ta ku fa musa, ni bundume,",
-        "Lilato la Hae li be sina nuka,",
-        "Cwale u yeme, u lwane ni sila."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ye 'ma ndume, ye 'ma ndume",
-        "Ye 'ma ndume, u lwane ni sila."
+        "Mwa munzi wa Jesu u ta fiwa ndu,",
+        "Wa kanya, wa kanya, ku na ni kozo,",
+        "Kin'i ha u yambaela u tepelezi,",
+        "Haili mo ku Jesu u ta fiwa ndu?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

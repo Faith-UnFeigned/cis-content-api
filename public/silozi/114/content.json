@@ -1,53 +1,68 @@
 {
   "index": "114",
   "number": 114,
-  "title": "Ku Na Ni Lifasi Le Linde",
+  "title": "Ni Kwa Lulezwi Munyako",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kuna ni lifasi le linde, lu ka libona ka tumelo;",
-        "Ndate U nzi A lu yemezi, ni ku lu yahela mandu koo."
+        "Munyako u kwaluluzwi, ki munyako o benya;",
+        "Ku benya kwa sifapano, ko ku tiswa ki Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwapili ... kokunde ... luta kopana fa likamba;",
-        "Kwapili ... kokunde ... luta kopana fa likamba;"
+        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
+        "Ku na, ku na, u kwalulezwi na."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu ta opela fa likamba, lipina ze nde-nde za Jesu;",
-        "Ha luna ku utwa maswabi, kapa ku lilela pumulo."
+        "Munyako u kwalulezwi, ba ba bata puluso,",
+        "Baluwi ni bafusana, nib a mifuta-futa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwapili ... kokunde ... luta kopana fa likamba;",
-        "Kwapili ... kokunde ... luta kopana fa likamba;"
+        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
+        "Ku na, ku na, u kwalulezwi na."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ku Ndate ya mwa Lihalimu, lu ta ku lumba ka lipina;",
-        "Kakuli U lufile Jesu, Ni limbuyoti za mazazi."
+        "Zamaya mwa hal'a lila, munyako u kwaluzwi;",
+        "Amuhela sifapano, u fumane mushukwe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwapili ... kokunde ... luta kopana fa likamba;",
-        "Kwapili ... kokunde ... luta kopana fa likamba;"
+        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
+        "Ku na, ku na, u kwalulezwi na."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mwani mwa buse bwa nuka, lu lula sifapano;",
+        "Lu nge husi ya bulena, lu mu late hahulu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mawe ka musa o cwana, munyako u kwaluluzwi,",
+        "Ku na, ku na, u kwalulezwi na."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

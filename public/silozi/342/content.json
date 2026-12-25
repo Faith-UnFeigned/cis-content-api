@@ -1,32 +1,32 @@
 {
   "index": "342",
   "number": 342,
-  "title": "Tumelo Ilin'wi Ye Pila",
+  "title": "Jesu A Nge Sifapano",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulao u bata tumelo ilin'wi ye pila luli,",
-        "I tokwa feela s'a bulezi Mulimu isi manzwi."
+        "Jesu a nge sifapano, lifasi lona nya?",
+        "Na, ku na ni sifapano sa mutu ni mutu?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulena U lu swalele, mulao wa Hao o lu tuzi,",
-        "Mi ona ki o kenile, bo ha lu u utwisisi."
+        "Ni ta lwala sifapano mane ni lukululwe,",
+        "Mane ni yo nga mushukwe, O lukiselizwe na."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Swalela foso ya luna, zwisa bukopo bwa luna;",
-        "Tusa kabaka la Mwana, mi lu buluke mulao."
+        "Ni lule mushukwe wa ka, fa mautu a Jesu;",
+        "Fa bulilo bo bunde-nde, ni bize ku Yena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

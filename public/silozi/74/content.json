@@ -1,40 +1,65 @@
 {
   "index": "074",
   "number": 74,
-  "title": "Jesu U Mema Ba Hae",
+  "title": "Cala Kakusasana",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu U memela kwa tafule ya Hae,",
-        "Baketwa kwa mulalelo."
+        "Cala kakusasa', lipeu za musa",
+        "Cala musihali ni manzibua,",
+        "Yemela kutulo, nako ya kutulo,",
+        "Lu ta ta ka tabo, tisa man'ata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tisa mang'ata, tisa mang'ata,",
+        "Lu ta ta ka tabo, tisa mang'ata;",
+        "Tisa mang'ata, tisa mang'ata,",
+        "Lu ta ta ka tabo, tisa mang'ata."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Buhobe ni veine li hupuza lifu,",
-        "Mulena U tuse mioya, lu ce ka tumelo."
+        "Lu cale mwa liseli, ni mwa lififi,",
+        "Lusa sabi malu kappa salami;",
+        "Mi kapili-pili kutulo ya fela,",
+        "Lu ta ta ka tabo, tisa mang'ata;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tisa mang'ata, tisa mang'ata,",
+        "Lu ta ta ka tabo, tisa mang'ata;",
+        "Tisa mang'ata, tisa mang'ata,",
+        "Lu ta ta ka tabo, tisa mang'ata."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Tumelo ku Yena i lu cisa zende,",
-        "Mi i bonisa ni ku lungungeka ku Jesu."
+        "A lu ye lu lila, lu calela Jesu,",
+        "Ni ha, moya wa luna u ka nyanda;",
+        "Lu feza ku lila, lu ta amuhelwa,",
+        "Lu ta ta ka tabo, tisa mang'ata;"
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Han'i kwa sac wale, Mulena wa ta hape,",
-        "Mi linyalo la Ngunyana litaha ni puso."
+        "Tisa mang'ata, tisa mang'ata,",
+        "Lu ta ta ka tabo, tisa mang'ata;",
+        "Tisa mang'ata, tisa mang'ata,",
+        "Lu ta ta ka tabo, tisa mang'ata."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

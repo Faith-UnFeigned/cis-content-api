@@ -1,53 +1,35 @@
 {
   "index": "254",
   "number": 254,
-  "title": "Na Sika Shwa Mbango",
+  "title": "A Mu Tumise Libizo La Jehova",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulen'a ka na tabilwe; lizazi la unsufala;",
-        "Mi sepo ne i felile, konji Jesu ha A zuha."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A ku zibise litaba! A ku huweleze;",
-        "Ee, Mulena U zuhile, na si ka shwa mbango."
+        "Lolisen' 'bizo la Jehova mina limpi za Hae;",
+        "Mu mu lumbe mina kwa halimu-limu,",
+        "Mu tumise za sishemo sa Hae."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U tisa puluso ya Hae, lusepe lilato la Hae,",
-        "A lu leka ka ku nyanda; kono Ha si ka shwa mbango."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A ku zibise litaba! A ku huweleze;",
-        "Ee, Mulena U zuhile, na si ka shwa mbango."
+        "Mi cwale mu lize tolombita, I tumise tulo;",
+        "Ka harepa mu mu lolise Mulena,",
+        "Mu mu lolise ni ka lipina."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mawe manzwi a makaza! Jesu Wa pila, Wa busa;",
-        "U lu supelize nzila, kanti Ha si ka shwa mbango."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A ku zibise litaba! A ku huweleze;",
-        "Ee, Mulena U zuhile, na si ka shwa mbango."
+        "Ha mu pahamise milumbeko ka liopeliso;",
+        "Ku be ni munati, U fana bupilo,",
+        "Man' ni man' a Mu lumbeke."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

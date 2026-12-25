@@ -1,38 +1,40 @@
 {
   "index": "186",
   "number": 186,
-  "title": "Moya Ya Kenile, Mueteleli Ya Sepeha",
+  "title": "Mulena Lu Kopani",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Moya, mueteleli, ina kwa balumeli;",
-        "Lu swale ka lizoho, baeti mwa lifasi;",
-        "Bakatali ba taba, ku 'twa linzwi le linde;",
-        "Li shobota 'u tahe! Ni ku ise kwa munzi.'"
+        "Jesu lu kopani ten' mwa ndu ya Hao,",
+        "Ta ha ni wena ha lu kena, lu be pil'a Hao."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulikani wa niti, Ba kaufi kamita;",
-        "U sike wa lu siya, mwa lififi le linsu;",
-        "Ha mang'ungwa a nyema, ha lipilu li saba,",
-        "U shobota, 'u tahe! Ni ku ise kwa munzi.'"
+        "Lipilu za luna li nyolezwi Wena,",
+        "Ni ona moya wa luna, U nyolezwi Wena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha mazazi a fela, lu yemezi pumulo,",
-        "Ku siyezi halimu, mwendi lu n'olilwe ten';",
-        "Lu chumula mwa munda, lu kupa Jesu feela,",
-        "U shobota, 'u tahe! Ni ku ise kwa munzi.'"
+        "Pizo' hao Ndate, lu i utwe cwale,",
+        "Ha ku kutazwa linzwi, lu ku utwe Jesu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U si lu libali, luna batu ba Hao,",
+        "Muta lu shwa, lu kutela mwa liluli la Hao."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

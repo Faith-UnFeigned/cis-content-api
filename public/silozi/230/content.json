@@ -1,53 +1,77 @@
 {
   "index": "230",
   "number": 230,
-  "title": "Musa Wa Hae Wa Lilato",
+  "title": "Kina Nzila",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Zuhela tabo moya wa ka, u lumbeke Mulena.",
-        "U tokwa pina ku na, musa Wa Hae u fiwa feela'",
-        "Musa wa Hae, musa wa Hae, ona U faniwa feela."
+        "Sina ngu ye fa malundu ye zwile ku zenw'i;",
+        "Ni ta fumana cwani nzila ye liba kwa hae;"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki  na Nzila, Niti, Bupilo,",
+        "S & A",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Ki na Nzila, Niti, Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "T & B",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha ne ni 'nzi mwa sinyeho, A ni lata ni li cwalo,",
-        "A ni pulusa kwa lifu, musa wa Hae wa makaza",
-        "Musa wa Hae, musa wa Hae, ona U faniwa feela."
+        "Ka ku saba butata se niya ku Mulimu,",
+        "Batu bali, kwanu ni kwale, ni ki ifi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki  na Nzila, Niti, Bupilo,",
+        "S & A",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Ki na Nzila, Niti, Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "T & B",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lila ni ha li ka ata, mi lifu la kwala nzila,",
-        "Wa ni etelela hande, musa wa Hae ki mpo-tuna,",
-        "Musa wa Hae, musa wa Hae, ona U faniwa feela."
+        "Na taha ku kreste, Nzila, Niti ni Bupilo,",
+        "U ka ni isa ku Ndate munzi wa kamita."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Ziezi ni haiba ten', mi i luma sina pula,",
-        "U yema fa kaufi ni na, musa wa Hae ki o munde,",
-        "Musa wa Hae, musa wa Hae, ona U faniwa feela."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Mi Mulena ha ka taha, ku to nga ba liuluzi,",
-        "Ni ka bina fa likamba, musa wa Hae wa kamita,",
-        "Musa wa Hae, musa wa Hae, ona U faniwa feela."
+        "Ki  na Nzila, Niti, Bupilo,",
+        "S & A",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Ki na Nzila, Niti, Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "T & B",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,",
+        "Kina Nzila, Kina Nzila, Kina Niti, Kina Bupilo",
+        "Hakuna ya ta ku Ndate konji ka na,"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

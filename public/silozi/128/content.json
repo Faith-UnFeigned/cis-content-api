@@ -1,40 +1,59 @@
 {
   "index": "128",
   "number": 128,
-  "title": "Ku Zamaya Ni Mulimu",
+  "title": "Ki Nako Ye Nde Ya Tapelo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku zamaya ni Mulimu, kozo ya Mulimu,",
-        "'seli le li kanya mwa nzila, ye yak u Jesu."
+        "Ki nako ya tapelo, lu ikokobeze,",
+        "Lu atumele Jesu, Mupulusi;",
+        "Ha lu ta ka tumelo, Wa lu sileleza,",
+        "Sisabelo sa luna, baeti mwa lifasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde tapelo, nako ye nde cwan',",
+        "Sisabelo sa luna, baeti mwa lifasi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kuta moya ya kenile, lin'usa le li nde,",
-        "Mi ni toile libi ze ne li ku bulaisize."
+        "Ki nako ya tapelo, Jesu Ha 'tumela,",
+        "Ka kutwelo butuku kwa bana ba Hae,",
+        "Lu nepele milwalo, ya luna ku yena",
+        "Sisabelo sa luna, baeti mwa lifasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde tapelo, nako ye nde cwan',",
+        "Sisabelo sa luna, baeti mwa lifasi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ne ni ikolile nako ye nde ye munati,",
-        "Kono i felile ha isa bonwa fa fasi."
+        "Ki nako ya tapelo, batu ha ba likwa,",
+        "Ba tise miliko ya bona ku Jesu.",
+        "Haiba lu mu sepa, lu ta kululiwa;",
+        "Sisabelo sa luna, baeti mwa lifasi."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Milimu yeo ni lata, ni ha ikaba ifi,",
-        "Ni tuse kuli ni i siye ni ku lapele."
+        "Bunde tapelo, nako ye nde cwan',",
+        "Sisabelo sa luna, baeti mwa lifasi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

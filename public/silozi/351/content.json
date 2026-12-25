@@ -1,48 +1,80 @@
 {
   "index": "351",
   "number": 351,
-  "title": "U Nge Nako Ya Ku Ba Ya Lukile",
+  "title": "Ni Ziba Ndate Wa Ziba",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "U nge nako ya ku ambota Jesu,",
-        "U ine ku yena, itute Linzwi;",
-        "Twaelela batu ba balumezi,",
-        "Usa libali ku bata mbuyoti."
+        "Na ziba Ndate wa ziba, butata bob u ni tela;",
+        "U kasheza malu hule, mi lififi la twekiswa,",
+        "Mi lififi la twekiswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa aziba man'ungwa a ni sabisa.",
+        "Wa aziba ee Wa aziba luli man'ungwa a ni sabisa.",
+        "Wa aziba ni ku ombaalisa moya",
+        "Wa aziba ee, Wa aziba ni ku ombaalisa moya"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U nge nako, wena lifasi la ya,",
-        "U nge nako kwa mukunda ni Jesu;",
-        "Ha u mu talima u ta mu swana,",
-        "Batu ba bone siswaniso sa hae."
+        "Na ziba Ndate wa ziba, mulyani o na ni tuso;",
+        "Ha ni swala ka lilato, U folisa moyo wa ka,",
+        "U folisa moyo wa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa aziba man'ungwa a ni sabisa.",
+        "Wa aziba ee Wa aziba luli man'ungwa a ni sabisa.",
+        "Wa aziba ni ku ombaalisa moya",
+        "Wa aziba ee, Wa aziba ni ku ombaalisa moya"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U nge nako kuli A etelele,",
-        "U sike wa mata Jesu fa pili;",
-        "Kapa u mwa tabo kapa maswabi,",
-        "A ku sepe Jesu ni linzwi la hae."
+        "Na ziba Ndate wa ziba, kuli na ni mufokoli;",
+        "Kono U ka ni buluka kuya kwa mafelelezo,",
+        "Kuya kwa mafelelezo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa aziba man'ungwa a ni sabisa.",
+        "Wa aziba ee Wa aziba luli man'ungwa a ni sabisa.",
+        "Wa aziba ni ku ombaalisa moya",
+        "Wa aziba ee, Wa aziba ni ku ombaalisa moya"
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "U nge nako, wena, a ku we pilu,",
-        "Muhupulo ni 'kezo A li buse;",
-        "U zamaiswe ki moya wa Jesu,",
-        "U yo lukela ku Mu sebeleza."
+        "Na ziba Ndate wa ziba, lieto la ka ha li fela;",
+        "Nako yeo i ni fumane, ni nze ni silelelizwe,",
+        "Ni nze ni silelelizwe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa aziba man'ungwa a ni sabisa.",
+        "Wa aziba ee Wa aziba luli man'ungwa a ni sabisa.",
+        "Wa aziba ni ku ombaalisa moya",
+        "Wa aziba ee, Wa aziba ni ku ombaalisa moya"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

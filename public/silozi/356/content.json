@@ -1,32 +1,76 @@
 {
   "index": "356",
   "number": 356,
-  "title": "U Ta Yema A Sa Shenyi",
+  "title": "Ku Na Ni Liseli",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "U ta yema a sa shenyi, cwale ka malundu,",
-        "A tiye cwale ka licwe, ya sepa Jehova."
+        "Ku na ni liseli ku na li benya hahulu,",
+        "Ku fita ze mwa lifasi, Jesu ki liseli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku liseli, ku liseli,",
+        "Ku liseli mwa moyo, ku liseli mwa moyo,",
+        "Linako za kozo ha liya (ha nze li ya),",
+        "Jesu H'a nz'a menya-menya, moya wa ka wa kanya."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Jerusalema ha silelezwi ki sesinwi,",
-        "Sina mazoho a lilato, ku mulumeli."
+        "Ku na ni lipina ku na, za ku Mulen'a ka,",
+        "Jesu U teelelize ku opela kwa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku liseli, ku liseli,",
+        "Ku liseli mwa moyo, ku liseli mwa moyo,",
+        "Linako za kozo ha liya (ha nze li ya),",
+        "Jesu H'a nz'a menya-menya, moya wa ka wa kanya."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Bonisa tusa Mulena, ku ba ba ku lata,",
-        "Ba ba sepa niti ni ku eza mulao wa Hao."
+        "Mbumbi i mwa moyo wa ka, Jesu H'a li kaufi,",
+        "Liiba la kozo la bina, 'palisa za mela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku liseli, ku liseli,",
+        "Ku liseli mwa moyo, ku liseli mwa moyo,",
+        "Linako za kozo ha liya (ha nze li ya),",
+        "Jesu H'a nz'a menya-menya, moya wa ka wa kanya."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ku na ni tabo mwa pilu, ni sepo ni tumbo,",
+        "Ka limbuyoti za ni fa, ni tabo ye taha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku liseli, ku liseli,",
+        "Ku liseli mwa moyo, ku liseli mwa moyo,",
+        "Linako za kozo ha liya (ha nze li ya),",
+        "Jesu H'a nz'a menya-menya, moya wa ka wa kanya."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

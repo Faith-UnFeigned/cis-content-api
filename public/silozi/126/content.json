@@ -1,58 +1,56 @@
 {
   "index": "126",
   "number": 126,
-  "title": "Ku Ya Ku Ile Kai",
+  "title": "Ni Na Ni Pina Ye Ni Lata",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku sa fela! - kai? Ku inzi mwa moya,",
-        "Mo ku fumaneha milumo ni kozo,",
-        "Puzo ye sabisa: ku sa fela - kai?",
-        "Puzo ye sabisa: ku sa fela - kai?"
+        "Ni na ni pina ye latwa, samba ni puluswa,",
+        "Ya Mupulusi Mulena, 'samba ni puluswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Samba ni puluswa, 'samba ni puluswa",
+        "Ni lolise Mulena, 'samba ni puluswa",
+        "Ni lolise Mulimu wa ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ku sa fela! - kai? A! ku sa fela - kai?",
-        "Ni ba lumeli nji ni ba ezalibi,",
-        "Mo,kapa halimu: ku sa fela - kai?",
-        "Mo, kapa halimu: ku sa fela - kai?"
+        "U ten' Jesu ya kolwisa, 'samba ni puluswa",
+        "Ni ta eza tato ya Hae, 'samba ni puluswa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Samba ni puluswa, 'samba ni puluswa",
+        "Ni lolise Mulena, 'samba ni puluswa",
+        "Ni lolise Mulimu wa ka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ku sa fela! - kai? U keta kai?",
-        "Za lifasi le, ni minyaka ya lona?",
-        "Ha li ku pilisi: ku sa fela - kai?",
-        "Ha li ku pilisi: ku sa fela - kai?"
+        "Ni na ni paki ya tiile, 'samba ni puluswa",
+        "Mo ni ta y'o ina mita, 'samba ni puluswa"
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Ku sa fela! ... kai? Ku sa fela! - kai?",
-        "Muzwale mamela, katulo ya taha,",
-        "Zazi le li tisa: ku sa fela - kai?",
-        "Zazi le li tisa: ku sa fela - kai?"
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Ku sa fela! ... kai? Ku sa fela! ... kai?",
-        "Muzwale u zuhe, u siye lifasi,",
-        "U alabe puzo: ku sa fela ... kai?",
-        "U alabe puzo: ku sa fela ... kai?"
+        "Samba ni puluswa, 'samba ni puluswa",
+        "Ni lolise Mulena, 'samba ni puluswa",
+        "Ni lolise Mulimu wa ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,64 +1,41 @@
 {
   "index": "332",
   "number": 332,
-  "title": "Ta Ku Jesu",
+  "title": "Mang'eloi A Opela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ta ku Jesu, Ta ku Jesu, Ta ku Jesu cwale,",
-        "Cwale ta ku Jesu, Ta ku Jesu cwale."
+        "Mang'eloi a opela, ku lumbekwe Mulena;",
+        "Kozo i te fa fasi, ku be ni ku tisano,",
+        "Tabo, licaba, yemen', mu kopanele tulo,",
+        "Mina mang'eloi mu li, Jesu U sa pepilwe,",
+        "Mina mang'eloi mu li, Jesu U sa pepilwe,"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Wa pulusa, Wa pulusa, Wa pulusa cwale,",
-        "Cwale Wa pulusa, Ta ku Jesu cwale."
+        "Jesu kreste Ya latwa Mulena Wa kamita;",
+        "A bewa mwa sikungu, mang'eloi a opela;",
+        "Kozo i te fa fasi ku omba-omba mutu,",
+        "Jesu U tilo yaha, Mulimu U ku luna,",
+        "Jesu U tilo yaha, Mulimu U ku luna."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U ka eza, U ka eza, U ka eza cwale,",
-        "Cwale U ka eza, Ta ku Jesu cwale."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Biza Jesu, Biza Jesu, Biza Jesu cwale,",
-        "Cwale Biza Jesu, Ta ku Yena cwale."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "U litezi, U litezi, U litezi cwale,",
-        "Cwale U litezi, Ta ku Yena cwale."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 6,
-      "lines": [
-        "U mu sepe, U mu sepe, U mu sepe cwale,",
-        "Cwale U mu sepe, Ta ku Yena cwale."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 7,
-      "lines": [
-        "Wa fuyola, Wa fuyola, Wa fuyola cwale,",
-        "Cwale Wa fuyola, Ta ku Yena cwale."
+        "Lumba N abi Ya kozo! Lizazi la ku luka;",
+        "Ya fa batu bupilo, Y a kona ku folisa,",
+        "A siya kanya ya Hae, ku to pulusa mutu,",
+        "Ku to nanula batu, bate ba pepwe sinca,",
+        "Ku to nanula batu, bate ba pepwe sinca."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,68 +1,58 @@
 {
   "index": "169",
   "number": 169,
-  "title": "Lu Ta Kopana Mwa Buse Bwa Nuka Nji",
+  "title": "Mucalifa Wa Mubuso",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lu ta kopana mwa buse, mo ku si na lin'ungwa?",
-        "Mwa kanya ya kamita, mo ku sina matomola?"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu ta kopana nji? Lu ta kopana mwa buse?",
-        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
+        "Mucalifa kin' ha u lobala?",
+        "U lobalelan' kaufi ni Hae?",
+        "Zuha, nanuha, u itame teka,",
+        "Akufa nako se i felile."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu ta kopana kwa nuka, moyo ha u kuzize?",
-        "Kikuli lu ka yo fweka, fa likamba le linde."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu ta kopana nji? Lu ta kopana mwa buse?",
-        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
+        "Mucalifa, kin' ha u lika-lika?",
+        "Si sinyi nako mupuzo ki wo,",
+        "Zuha, itukiseze Jesu wa ta,",
+        "Mu amuhele U ta ka malu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu ta kopana mwa munzi, kwa miyaho ye benya?",
-        "Ya mamota a Jasipa, A yahilwe  ki Jesu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu ta kopana nji? Lu ta kopana mwa buse?",
-        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
+        "Macaba a mwa lifasi a mwa ndwa,",
+        "A mwa titimelo, a mwa sabo;",
+        "Teeleza mulumo wa makoloi,",
+        "Mucalifa'si ke wa liyeha."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Lu ta kopana ni kreste, ha ta ku to nga ba Hae?",
-        "Na lu ta ziba sishemo, lu ine fa lubona?"
+        "Si piheleli lika za lifasi,",
+        "Mi nyaka ya zona ki ye fela,",
+        "U lobe mawenge a sila sa Hao,",
+        "Mucalifa u li fulalele."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 5,
       "lines": [
-        "Lu ta kopana nji? Lu ta kopana mwa buse?",
-        "Lu ta kopanela ten'; mo ku sina ling'ungwa?"
+        "Inula toho u talime hande,",
+        "Litela puso ya Jesu ye ta;",
+        "Bona U kaufi, ki y'o fitile;",
+        "Mucalifa taba u opele."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

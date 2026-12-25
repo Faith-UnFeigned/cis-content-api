@@ -1,38 +1,40 @@
 {
   "index": "207",
   "number": 207,
-  "title": "Mulena Ni Hape",
+  "title": "Tiisa Swalelo Ya Ka",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena ni hape mi ni lukuluhe;",
-        "Uni amuhe mukwale, mi he ni ta koma,",
-        "Ni tiba mwa kozi ha ni 'nzi ni nosi",
-        "Ni be mwa mazoho a Hao kuli ni tiisiwe."
+        "Ni bona ya kokotezwi, a sulula mali",
+        "N'a ni talimile, ni yemi kwa sifapano."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Pilu ya fokola i tokwa ku tiiswa,",
-        "Ha i sebezi hande-nde, i ngiwa ki moya,",
-        "I pala ku suta, I sutise Wena;",
-        "U i hape ka lilato, i pile kamita."
+        "Ha ni na ku u libala mutalimelo wa Hae,",
+        "Ni h'a na kuzize, nawa na mushowelela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Tato a ki yaka, ku ezwe so lata,",
-        "Kuli ni luwe mushukwe, konji ni botane,",
-        "Mwa mifilifili i ta 'na i tiile,",
-        "Haili mwa mahafw'a Hao, ni ku pilele ten'."
+        "H'a talima lwa bubeli, a li,'u swalezwi,",
+        "Ni shwile kuli u pile, ka mali a buba'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni ha ni mu bulaisize ka libi zaka;",
+        "Yeo ki kunutu ye tisa ku swalelwa kwa ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

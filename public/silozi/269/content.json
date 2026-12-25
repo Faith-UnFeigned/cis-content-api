@@ -1,35 +1,72 @@
 {
   "index": "269",
   "number": 269,
-  "title": "Ndun'a Ba Ezalibi",
+  "title": "Mupulusi Ya Makaza",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni ha nili mwa libi, Jesu U na ni shwezi,",
-        "Ku li ni te ni pile, kuli ni sike na shwa,",
-        "'nge mutai ni kota, ki wa ka, na ni wa Hae."
+        "Jesu ki mupulusi ya makaza, Mulen'a ka ya makaza,",
+        "U pata moya waka mwa luhaha, kwa lunuka ze buheha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U pata moyo wa ka mwa lihaha, le li tusa mwa linyolwa,",
+        "U pata moyo wa ka ka lilato, U ni kwahela lizoho,",
+        "U ni kwahela lizoho."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Butuna bwa lilato bu fita lihalimu,",
-        "Butungi bwa liwate, ki la mita ni mita;",
-        "Li ni fumani hule, ha ne ni sa mu bati."
+        "Jesu ki Mupulusi ya makaza, U lula mulwalo wa ka;",
+        "Wa ni swala ni sike na sutiswa, U ni fa maata kamita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U pata moyo wa ka mwa lihaha, le li tusa mwa linyolwa,",
+        "U pata moyo wa ka ka lilato, U ni kwahela lizoho,",
+        "U ni kwahela lizoho."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni ha ni li mw alibi kreste ki zote kun a;",
-        "U ziba ze ni tokwa, U ziba ni maswabi,",
-        "Ni bulukwa ki Yena, U fana ni bupilo."
+        "Wa fuyola linako kamukana, mi uni taza bu-Yena,",
+        "Ni tumisa za Mulimu ka tabo, ka mulukululi wa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U pata moyo wa ka mwa lihaha, le li tusa mwa linyolwa,",
+        "U pata moyo wa ka ka lilato, U ni kwahela lizoho,",
+        "U ni kwahela lizoho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Muta ni apesiwa kanya ya Hae, A katanyezwe mwa malu,",
+        "Ni tumise puluso ni lilato, ni likiti kwa Halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U pata moyo wa ka mwa lihaha, le li tusa mwa linyolwa,",
+        "U pata moyo wa ka ka lilato, U ni kwahela lizoho,",
+        "U ni kwahela lizoho."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

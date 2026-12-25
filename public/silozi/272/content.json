@@ -1,48 +1,76 @@
 {
   "index": "272",
   "number": 272,
-  "title": "Ni Be Fa Kaufi Ku Mulimu",
+  "title": "Posa Muhala Wa Bupilo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni be fa kaufi ku Mulimu! Ni ha ni ka ba fa sifapano.",
-        "Ni ta bina pina, ni be fa kaufi, ni be fa kaufi ku Mulimu."
+        "Posa muhala wo wa bupilo,",
+        "Mutu u ten'i ya ka puluswa,",
+        "Ki man' ya ka posa muhala,",
+        "Ku tusa mwana habo mwa butata?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Posa muhala, posa muhala, ku na ni ya sa kuka,",
+        "Posa muhala, posa muhala, mutu wa tiba cwale."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni muyambaeli mwa busihu, ni li mwa lififi, na pumula;",
-        "Mwa litolo zaka, ni be fa kaufi, ni be fa kaufi ku Mulimu."
+        "U pose ka pili ni ka maata,",
+        "U inezin' ni ku liyeha?",
+        "Bona wa tiba akufa cwale,",
+        "'Nga mukolo mi u yo mu cimbula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Posa muhala, posa muhala, ku na ni ya sa kuka,",
+        "Posa muhala, posa muhala, mutu wa tiba cwale."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ibe nzila ye nde kwa halimu. Z'o lumela kuna, libe tuso;",
-        "Mang'eloi ali, ni be fa kaufi, ni be fa kaufi ku Mulimu."
+        "Poseza muhala ku ba ba shwa,",
+        "Ba kalezwi kakuli ba tiba,",
+        "Moya wa miliko ni mandinda,",
+        "Li tuha li baisa kwa buliba."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Posa muhala, posa muhala, ku na ni ya sa kuka,",
+        "Posa muhala, posa muhala, mutu wa tiba cwale."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Haiba na tona, ni ta lumba, mwa maswabi aka nit a bina,",
-        "Mwa bumai bwa ka, ni be fa kaufi, ni be fa kaufi ku Mulimu."
+        "Nako yak u yangwela ya fela,",
+        "Se ba ka tuha ba kukelela,",
+        "Pakisa wena nako ya fela,",
+        "Mwanesu posa muhala ba pile."
       ]
     },
     {
-      "type": "verse",
-      "index": 5,
+      "type": "refrain",
       "lines": [
-        "Ha ni ka fufela kwa halimu, lizazi ni kweli za libalwa;",
-        "Ni ta bina pina, ni be fa kaufi, ni be fa kaufi ku Mulimu."
+        "Posa muhala, posa muhala, ku na ni ya sa kuka,",
+        "Posa muhala, posa muhala, mutu wa tiba cwale."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

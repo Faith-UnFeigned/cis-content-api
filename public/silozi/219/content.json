@@ -1,48 +1,38 @@
 {
   "index": "219",
   "number": 219,
-  "title": "Mulimu Wa Zamaisa, Lwa Taba",
+  "title": "Ni Zamaise Jehova",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lwa taba ku ziba kuli Mulimu wa Zamaisa,",
-        "U eza buiketelo, ku fa tabo nji maswabi."
+        "Ni zamaise Jehova, ni mueti fa fasi,",
+        "Na fokola u ya maata, ni swale ka lizoho,",
+        "Buhobe bwa lihalimu U ni kulise luli,",
+        "U ni kulise luli."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ku yak eta nzila ya Hae, U li u bona liseli,",
-        "Kono ha zamaya ten', u zamaya mwa bumaswe."
+        "U lu fe cwale siliba, sa mezi a folisa,",
+        "Tuhela li lu la mulilo, li ni zamaise,",
+        "Mupulusi, Mupulusi, u be tebe kamita,",
+        "U be tebe kamita."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mulimu u ziba nzila ye lu isa kwa mubuso,",
-        "U ziba tabo ya luna, ni matuku, a fuyola."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Mi ha lu kena mwa lifu, balikani ha ba tulwa,",
-        "Mi Yena Yan a ni maata, luya 'moho mwa libita."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "U tiyele ku Mulimu, mi u sepe linzwi la Hae,",
-        "Nzila ni ha i li maswe, u etelela kamita."
+        "Ha ni fita fa Jordani, u zwise sabo kuna,",
+        "U ni silise nuka ye, ni fite mwa Kanana,",
+        "Wena ni ta ku lolisa, ka lipina ze nde-nde,",
+        "Ka lipina ze nde-nde."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

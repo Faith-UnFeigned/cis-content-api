@@ -1,40 +1,38 @@
 {
   "index": "085",
   "number": 85,
-  "title": "Jesu Wena Tabo Ya Lipilu Ze Lata",
+  "title": "Na Bina Maata A Mulimu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu U tabo ya batu, U siliba sa bupilo;",
-        "Ku zwa kwa tabo ya -fasi, lu kuta hape ku Wena."
+        "Na bina za maata a Hae, A bupa malundu,",
+        "A na yalile mawate, A eza mbyumbyulu;",
+        "Ni bina za ngana ya Hae, ku toma lizazi;",
+        "Kweli i benya hahulu, Ee ni linaleli."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Niti ya Hao ki ye tiile, U pulusa ba ba biza;",
-        "U tusa ba ba bata, Bona ba ba ku fumana."
+        "Na bina za musa wa Hae, ya lu file lico;",
+        "U ezize libupiwa, mi ali, ki ze nde.",
+        "Ze makaza za boniwa, ko ni isa meto!",
+        "Ha ni talima fa mubu, kappa kwa halimu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U buhobe bo bu pila, bo lubata kuli lu ce;",
-        "Wena siliba sa niti, lu ku new mi lu ku kolwe."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Lu ku tokwa mwa lipilu, kai ni kai ko lu ya;",
-        "Lwa taba ku lu menyeza, Wena, ha lu ku tiisa."
+        "Licalo ni lipalisa, li babaza Wena;",
+        "Malu a ta ni mang'ungwa ka taelo ya Hao.",
+        "Libupiwa zo pilisa, za liswa hande-nde;",
+        "Ha kuna ko lu sabela, Mulimu U kwa ten'."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

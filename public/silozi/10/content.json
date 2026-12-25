@@ -1,53 +1,68 @@
 {
   "index": "010",
   "number": 10,
-  "title": "Ba Bate Munzi",
+  "title": "Lu Ta Kopana Kwa Nuka",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ba bate munzi fa fasi, lu yo ba kwa hae;",
-        "Wo ta sinywa ki mulilo, lu yo ba kwa hae."
+        "Lu ta kopana kwa nuka, ko ku kanya kokunde;",
+        "Kwa mezi a mande luli, A buba kwa lubona?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ezen'(Ezen') Jesu Wa ta. Ezen'(Ezen') Jesu Wa ta",
-        "Ezen'(Ezen') Jesu Wa ta mi lu yo ba kwa hae."
+        "Lu ta kopana kwa nuka, Ee, ki kwa nuka ye nde hahulu:",
+        "Lukopanele kwa nuka, Ye buba kwa lubona."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni yo ba ni ndu kamita, lu yo ba kwa hae;",
-        "Muyaho o kwa lubona, lu yo ba kwa hae."
+        "Fa likamba la nuka ye, Ki fa bubela mezi;",
+        "Lu ta lapela kamita, lizazi kamukana."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ezen'(Ezen') Jesu Wa ta. Ezen'(Ezen') Jesu Wa ta",
-        "Ezen'(Ezen') Jesu Wa ta mi lu yo ba kwa hae."
+        "Lu ta kopana kwa nuka, Ee, ki kwa nuka ye nde hahulu:",
+        "Lukopanele kwa nuka, Ye buba kwa lubona."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lizazi, kweli za tima, lu yo ba kwa hae;",
-        "Ndu ya ka i ni yemezi, lu yo ba kwa hae."
+        "Lu si ka fita kwa nuka, A lu lule mitiyo;",
+        "Ka musa lu ta kululwa, lu fiwa siapalo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ezen'(Ezen') Jesu Wa ta. Ezen'(Ezen') Jesu Wa ta",
-        "Ezen'(Ezen') Jesu Wa ta mi lu yo ba kwa hae."
+        "Lu ta kopana kwa nuka, Ee, ki kwa nuka ye nde hahulu:",
+        "Lukopanele kwa nuka, Ye buba kwa lubona."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Cwale lwa fita kwa nuka, musipili wa fela;",
+        "cwanon'u 'pilu za taba, ka lipina za tabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta kopana kwa nuka, Ee, ki kwa nuka ye nde hahulu:",
+        "Lukopanele kwa nuka, Ye buba kwa lubona."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

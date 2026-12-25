@@ -1,48 +1,53 @@
 {
   "index": "134",
   "number": 134,
-  "title": "Kwa Munzi Ki Kwa Hule Nji",
+  "title": "Moya Wa Ka U Bubeka Lilato La Lihalimu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kwa munzi ki kwahule nji? Na buza, muluti ali:",
-        "'Busihu bu se bu fela, se ku tuha kusa.",
-        "Tuhela ku lila hape, U akufele ku tuha,",
-        "U ta fitela liseli, Musihali-tuna.'"
+        "Moya wa ka u bubeka lilato la lihalimu;",
+        "Ki mani ya ka tumisa lona lilato le la Jesu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato le li makaza, lilato le la Jesu.",
+        "Lilato le li makaza, lilato le la Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni buzize mutabani; Pina ye latwa ki yena;",
-        "'Ni ta lwana ka bundume, ndwa 'se i ta fela.",
-        "Tuhela ku lila hape, tundamena ndwa u kome;",
-        "U ta fumana mupuzo. Ha u s'o komile.'"
+        "Li na ni kozo busihu, li kanya ni mwa lififi,",
+        "Ki mulyani o folisa, lona lilato le la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lilato le li makaza, lilato le la Jesu.",
+        "Lilato le li makaza, lilato le la Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni buzize hape, lika kamukana za alaba;",
-        "'sibaka si se si fela, Munzi u fa kaufi.",
-        "Tuhel ku lila hape, liponiso ki ze n'ata,",
-        "Libupiwa li yemezi kulila kwa pala.'"
+        "Sepo ya swalelo ku 'na mwa bupilo ni mwa lifu;",
+        "Tuso kun a haiba ni wa, haisi lilato le la Jesu."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Ha si kwahule kwa munzi! Mawe, kupulo ye nde-nde!",
-        "Ye tabisa muzamai, ni ku tusa mioko:",
-        "Tuhela ku lila hape, lu tuha lu y'o kopana,",
-        "Manyando se a ta fela, Mwa munzi wa Ndate."
+        "Lilato le li makaza, lilato le la Jesu.",
+        "Lilato le li makaza, lilato le la Jesu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

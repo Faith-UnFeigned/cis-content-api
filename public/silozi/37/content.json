@@ -1,53 +1,48 @@
 {
   "index": "037",
   "number": 37,
-  "title": "Ha Ki Bulikani Kwa Butuna",
+  "title": "Ni Be Fa Kaufi Ku Mulimu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha ki bulikani kwa butuna, ku yendamena fa mazoho;",
-        "Ha ki limbuyoti kwa butuna, ku yendamena fa mazoho."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ye 'nda'me'na, Ni piliswa mwa likozi;",
-        "Ye 'nda'me'na, Ni yendamene fa mazoho."
+        "Ni be fa kaufi ku Mulimu! Ni ha ni ka ba fa sifapano.",
+        "Ni ta bina pina, ni be fa kaufi, ni be fa kaufi ku Mulimu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha ki bunde ku ba mwa nzila ye, ku yendamena fa mazoho;",
-        "Mawe, nzila ya iponahaza, ku yendamena fa mazoho."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ye 'nda'me'na, Ni piliswa mwa likozi;",
-        "Ye 'nda'me'na, Ni yendamene fa mazoho."
+        "Ni muyambaeli mwa busihu, ni li mwa lififi, na pumula;",
+        "Mwa litolo zaka, ni be fa kaufi, ni be fa kaufi ku Mulimu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kana ni ka saba sika man'i? ku yendamena fa mazoho;",
-        "Ni na ni kozo ni Mulena' ka, Ku yendamena fa mazoho."
+        "Ibe nzila ye nde kwa halimu. Z'o lumela kuna, libe tuso;",
+        "Mang'eloi ali, ni be fa kaufi, ni be fa kaufi ku Mulimu."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Ye 'nda'me'na, Ni piliswa mwa likozi;",
-        "Ye 'nda'me'na, Ni yendamene fa mazoho."
+        "Haiba na tona, ni ta lumba, mwa maswabi aka nit a bina,",
+        "Mwa bumai bwa ka, ni be fa kaufi, ni be fa kaufi ku Mulimu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ha ni ka fufela kwa halimu, lizazi ni kweli za libalwa;",
+        "Ni ta bina pina, ni be fa kaufi, ni be fa kaufi ku Mulimu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

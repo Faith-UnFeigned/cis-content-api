@@ -1,68 +1,83 @@
 {
   "index": "056",
   "number": 56,
-  "title": "Ikapese Bupilo Bwa Hae",
+  "title": "Ni Yambaezi Kwahule",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni buha Jesu ya kenile, Ndate ni fe bupilo bwa Hae,",
-        "Bupilo bwa ka ki bwa sibi ni apese bupilo bwa Hae."
+        "Ni yambaezi kwa hule, cwale na kuta;",
+        "Ni ngile nzile ya sibi, Jesu, na kuta."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni apese bupilo bwa Hae bo busweu-sweu twaa sina litwa;",
-        "Ni ta ziba bupilo bwa Hae, Bupilo bwa ka ki bwa sibi."
+        "Na kuta, na kuta, Hape ni sa yi;",
+        "Otolola mazoho, Jesu, na kuta."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Sibi si muholofalize, moyo waka u saba mali;",
-        "Mi ni patwe ki Wena Jesu, ni to puluswa kwa katulo."
+        "Na sinya myaha ye minde, cwale na kuta;",
+        "Ni bakile ni ku lila, Jesu, na kuta."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni apese bupilo bwa Hae bo busweu-sweu twaa sina litwa;",
-        "Ni ta ziba bupilo bwa Hae, Bupilo bwa ka ki bwa sibi."
+        "Na kuta, na kuta, Hape ni sa yi;",
+        "Otolola mazoho, Jesu, na kuta."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni kulubezwi ku swalelwa, Jesu U sweli kubo ye sweu;",
-        "Mulena na i amuhela, ni apale bupilo bwa Hao."
+        "Ni katalizwe ki sibi, cwale na kuta;",
+        "Ni sepa lato ni linzwi, Jesu, na kuta."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni apese bupilo bwa Hae bo busweu-sweu twaa sina litwa;",
-        "Ni ta ziba bupilo bwa Hae, Bupilo bwa ka ki bwa sibi."
+        "Na kuta, na kuta, Hape ni sa yi;",
+        "Otolola mazoho, Jesu, na kuta."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ni kutiswa ki lifu la Hae, ni lukiswe ki mali a Hae;",
-        "Ni keniswe ki linzwi la Hae, ni kanyiswe Jesu ha ka ta."
+        "Sepo yaka fela-fela, cwale na kuta;",
+        "Ki Jesu Ya n'a ni shwezi, Jesu, na kuta."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni apese bupilo bwa Hae bo busweu-sweu twaa sina litwa;",
-        "Ni ta ziba bupilo bwa Hae, Bupilo bwa ka ki bwa sibi."
+        "Na kuta, na kuta, Hape ni sa yi;",
+        "Otolola mazoho, Jesu, na kuta."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ni tokwa mali a Jesu, cwale na kuta;",
+        "U ni tapise ni be twaa! Jesu, na kuta."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Na kuta, na kuta, Hape ni sa yi;",
+        "Otolola mazoho, Jesu, na kuta."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

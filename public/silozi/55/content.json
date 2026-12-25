@@ -1,38 +1,68 @@
 {
   "index": "055",
   "number": 55,
-  "title": "I Ta Ba Lili",
+  "title": "U Tapile Mwa Mali",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "I ta ba lili Jesu fo u ka tahela?",
-        "Lu katezi lipilu ka tiyeho ya Hao;",
-        "I ta ba lili nako, ye lateha hahulu?",
-        "Zazi li ta benya lili kwa batu ba Hao?"
+        "U ile ku Jesu ku tapiswa nji? U tapile mwa mali a Ngu?",
+        "U sepa muhau ka nako ye nji? U tapile mwa mali a Ngu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwa mali a Jesu, U tapile mwa mali a Ngu;",
+        "Liapalo za hao li tapile nji? U tapile mwa mali a Ngu?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ki nako ye kuma kai ye lu ta ina mo?",
-        "Ha u liyeha ku ta batu ba nyefula,",
-        "Lu bona ba tanga ba Hao ba wela mwa sibi,",
-        "Ba sikai ku luna ba itukisize."
+        "U zamaya u bapani ni Jesu? U tapile mwa mali a Ngu?",
+        "U ina ni Ya ne A takisizwe? U tapile mwa mali a Ngu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwa mali a Jesu, U tapile mwa mali a Ngu;",
+        "Liapalo za hao li tapile nji? U tapile mwa mali a Ngu?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U zuse batu ba Hao, U lumele pizo.",
-        "Basepehi ba ta li, 'Jesu U kaufi',",
-        "Lu tukise maboni , lu itame makanda;",
-        "Bote ba itukise, ku bona Mulena."
+        "Muta munyali a se a ta taha? U tapile mwa mali a Ngu?",
+        "U se u itukiselize mandu? U tapile mwa mali a Ngu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwa mali a Jesu, U tapile mwa mali a Ngu;",
+        "Liapalo za hao li tapile nji? U tapile mwa mali a Ngu?"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U tubule liapalo za sibi? U tapiswe mwa mali a Ngu?",
+        "Ku na ni siliba si nze si buba? U tapiswe mwa mali a Ngu?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mwa mali a Jesu, U tapile mwa mali a Ngu;",
+        "Liapalo za hao li tapile nji? U tapile mwa mali a Ngu?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

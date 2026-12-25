@@ -1,48 +1,62 @@
 {
   "index": "359",
   "number": 359,
-  "title": "U Til'o Ni Bata",
+  "title": "Ni Taha Kwa Simu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu A ta mwa Betelehema, mi a to pepelwa mwa sicelo,",
-        "Ne li makazo, ku lumbwe Yena, U til'o ni bata,",
-        "A ni bata, bata, A ni bata, bata ( A ni bata),",
-        "Ne li makazo, ku lumbwe Yena, U til'o ni bata."
+        "Ni ta kwa simu ni nosi, puka ha i sa fumaneha,",
+        "Ni utwa linzwi ka zebe ya ka,",
+        "Mwana H'a patulula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ya hamoho mi lwa ambola,",
+        "A li kuti na ni wa Hae,",
+        "Mi lu taba hamoho ni Yena,",
+        "Ku sina ya zibile."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Jesu Mulen'a ka fa kalvary, u ni lifezi mulatu wa ka,",
-        "Ki makazo ku tahile cwan' kuli ani shwele?",
-        "A ni shwele, shwele, A ni shwele, shwele, (A ni shwele),",
-        "Ki makazo ku tahile cwan' kuli ani shwele?"
+        "Ha bulela, linzwi la Hae li fita ni a linyunywani,",
+        "Bunde bwaten' ha nib u utwa,",
+        "Bu sa li ten' mwa pilu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ya hamoho mi lwa ambola,",
+        "A li kuti na ni wa Hae,",
+        "Mi lu taba hamoho ni Yena,",
+        "Ku sina ya zibile."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Jesu Mupulusi wa kwa kale, ni sa li kwa hule ni mulaka;",
-        "A kupa moya waka ka musa, mi A to ni biza,",
-        "A ni biza, biza, A ni biza, biza, (A ni biza)",
-        "A kupa moya waka ka musa, mi A to ni biza."
+        "Ni 'ne mwa simu ni Yena, busihu ni ha buni tela,",
+        "Uli zamaya; U ni bizeza,",
+        "Ni mo ku tatafezi."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Mupulusi U ta zwa halimu, ka sepiso ya Hae ye munati,",
-        "Ni ta mu bona ha ta ka malu, ili ku to ni nga.",
-        "Ku to ni nga,ni nga, ku to ni nga, ni nga (ku to ni nga)",
-        "Ni ta mu bona ha ta ka malu, ili ku to ni nga."
+        "Lu ya hamoho mi lwa ambola,",
+        "A li kuti na ni wa Hae,",
+        "Mi lu taba hamoho ni Yena,",
+        "Ku sina ya zibile."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

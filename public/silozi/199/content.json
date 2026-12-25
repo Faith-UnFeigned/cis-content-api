@@ -1,68 +1,65 @@
 {
   "index": "199",
   "number": 199,
-  "title": "Mulen'a Luna",
+  "title": "Ku Bokwe Mulena",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Pina zende za tabo, kacenu la tabo,",
-        "Lu li binela Jesu, bupilo ni nzila."
+        "Ku bokwe mulena ka za ezize,",
+        "A lata lifasi a lifa Jesu,",
+        "A fana bupilo ku li lu pile;",
+        "U kwa luzi munyako lu kenen'."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bina, bina, 'pina za Mulena,",
-        "Bina, bina, kanya ya Mulena."
+        "Lolisa Mulena lifasi li utwe,",
+        "Lolisa Mulena luna batu taben',",
+        "A mu tahe ku Ndate ka Mwan'a Hae;",
+        "Mi mu mu fe tompo ka za ezize."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ne a lata banana, ha na li fafasi,",
-        "Ni ha li kwa halimu, u sa nza lu lata."
+        "Puluso ye ne lekilwe ka mali,",
+        "Ki sepiso ya Hae ku ya lumela;",
+        "Wa libi ni ha ka ba maswe cwan';",
+        "H'a lumela ka pilu wa swalelwa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bina, bina, 'pina za Mulena,",
-        "Bina, bina, kanya ya Mulena."
+        "Lolisa Mulena lifasi li utwe,",
+        "Lolisa Mulena luna batu taben',",
+        "A mu tahe ku Ndate ka Mwan'a Hae;",
+        "Mi mu mu fe tompo ka za ezize."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu lata ku opela, ni ku a mbolelwa,",
-        "Za Hae ha na sa inzi kwa, kwa Galilea."
+        "W'ezize ze tuna ni ku li luta,",
+        "Ki tabi ye kakan' ka yena Mwana,",
+        "Mi ku tab a hande Jesu h'a ka ta,",
+        "Lu ta mubona lufufe ni Yena"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Bina, bina, 'pina za Mulena,",
-        "Bina, bina, kanya ya Mulena."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Mupulusi ya latwa, lwa ku kubamela,",
-        "Lwa kupa U lu tuse lu pilele Wena."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Bina, bina, 'pina za Mulena,",
-        "Bina, bina, kanya ya Mulena."
+        "Lolisa Mulena lifasi li utwe,",
+        "Lolisa Mulena luna batu taben',",
+        "A mu tahe ku Ndate ka Mwan'a Hae;",
+        "Mi mu mu fe tompo ka za ezize."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

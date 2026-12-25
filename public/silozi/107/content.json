@@ -1,38 +1,59 @@
 {
   "index": "107",
   "number": 107,
-  "title": "Kreste Wa Kokota",
+  "title": "Ni Bulelele Za Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kreste Wa kokota ku na, ni kwalule nji?",
-        "U bata pilu ye swabile, ni kwalule nji?",
-        "Mwa pilu ku tezi sibi, kuli wii! Tabo hai yo;",
-        "Kreste U sweli wa ni biza, ni kwalule nji?"
+        "Ni bulelele za Jesu, ng'ola mwa pilu ya ka,",
+        "Ni bulelele za manzwi, a munati ku utwa.",
+        "Bulela za mang'eloi, ha pina za ku pepwa,",
+        "Kanya ibe ku Mulimu, kozo I be teni 'fasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bulelele za Jesu, Ng'ola mwa pilu ya ka,",
+        "Ni bulelele za manzwi za manzwi, a munati ku utwa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni mu alabe hande nji?, ni kwalule nji?",
-        "Ni mu alabe ka tabo?, ni kwalule nji?",
-        "U fa lilato kamita, U swalela pilu ya ka;",
-        "Ni mu lelekiseleze nji kapa ni kwalule?"
+        "A itima lico nahen', bulela za nako ye;",
+        "A lwala libi, A likwa, kono A ba ya tuzi;",
+        "Bulela sebezi wa hae, ni maswabi A lwezi;",
+        "A kendwa, A ba munyandi, ya sina hae, A hanwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bulelele za Jesu, Ng'ola mwa pilu ya ka,",
+        "Ni bulelele za manzwi za manzwi, a munati ku utwa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ee, nit a kwalula pilu, Ee, U ta kena;",
-        "U ta amuhelwa ka tabo, U ta be a keni.",
-        "Ina ni na Mupulusi miliko i fukuzehe,",
-        "Ni ba mwa buiketo ku Wena, Mulen'a ka, kena."
+        "Bulela za sifapano, fo, A na takisizwe;",
+        "Bulele ni za libita, ni za zuho ya Hae.",
+        "'lato la Jesu kwa bunde, li bonahala hande,",
+        "Yema pili, na ni lile, lilato la pulusa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni bulelele za Jesu, Ng'ola mwa pilu ya ka,",
+        "Ni bulelele za manzwi za manzwi, a munati ku utwa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

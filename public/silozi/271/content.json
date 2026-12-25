@@ -1,68 +1,41 @@
 {
   "index": "271",
   "number": 271,
-  "title": "Nga Lifasi, Nife Jesu",
+  "title": "Libi Ha Li Fubezi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Nga lifasi ni fe Jesu, za lona ha li tusi;",
-        "Lilato la Mupulusi, lona ki la kamita."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Bupahamo bo bwa muhau, bupala bwa lilato!",
-        "Ku tala kwa tukuluho, sepiso ye sa feli."
+        "Libi ha li fubezi, li ta ba sina litwa,",
+        "Libi ha li fubezi, li ta ba sina litwa,",
+        "Ni ha li ba (Ni ha li ba) 'nge lizuku, li ta ba twaa,",
+        "Ha li ba sina mali, ha liba sina mali,",
+        "Li ta ba sina litwa, li ta ba sina litwa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Nga lifasi nife Jesu, Muomba-ombi wa ka;",
-        "Mulena ha nz'a ni lisa, ni bina mwa butata."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Bupahamo bo bwa muhau, bupala bwa lilato!",
-        "Ku tala kwa tukuluho, sepiso ye sa feli."
+        "Utwa linzwi la kupa kutela ku Mulimu,",
+        "Utwa linzwi la kupa kutela ku Mulimu,",
+        "Ki ya musa (Ki ya musa) O mutuna, U lilato.",
+        "Utwa linzwi la kupa, Utwa linzwi la kupa,",
+        "kutela ku Mulimu, kutela ku Mulimu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Nga lifasi nife Jesu, ni mu bone ha menya;",
-        "Liseli li ni kanyeze, ni mwa lieto la ka."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Bupahamo bo bwa muhau, bupala bwa lilato!",
-        "Ku tala kwa tukuluho, sepiso ye sa feli."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Nga lifasi nife Jesu, ni sepe sifapano;",
-        "Ni bone pono ye kanya, lu bonane ni Jesu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Bupahamo bo bwa muhau, bupala bwa lilato!",
-        "Ku tala kwa tukuluho, sepiso ye sa feli."
+        "U ta swalelwa libi mi u ta li libala,",
+        "U ta swalelwa libi mi u ta li libala,",
+        "Jesu Uli (Jesu Uli) tahen' kun a mina batu,",
+        "U ta swalelwa libi, U ta swalelwa libi,",
+        "Mi u ta li libala, Mi u ta li libala"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

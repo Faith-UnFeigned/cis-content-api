@@ -1,53 +1,53 @@
 {
   "index": "038",
   "number": 38,
-  "title": "Ha Ku Laezanwi",
+  "title": "Yema Fa Licwe",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku kopana ni balikani fafasi lwa taba'",
-        "Kono lwa ishonda muta lu li 'Mu siyale fo'."
+        "Tiiseza ku Mulimu wa hao, mwa mififili ya lifasi;",
+        "Licwe li fa maata ni bupilo, kwa ku lwana ni sibi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwa lihalimu, batili, Ha ku laezanwi,",
-        "Mwa naha yeo ya tabo, Ha ku laezanwi."
+        "A lu yemen'i, lu tiyele fa licwe, ili fa halimw'a Jesu,",
+        "Haiba lu tula, lu ta yo yema, ni batu ba ba kenile."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Balatiwa ha ba laeza lu na ni ku sepa,",
-        "Kakuli lu ta y'o inanga ni bona kamita."
+        "U tiyele ku luka kwa niti, ka pilu ni sepo ye sa sabi;",
+        "Ki licwe feela le li ka tula, bumaswe bwa lifasi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwa lihalimu, batili, Ha ku laezanwi,",
-        "Mwa naha yeo ya tabo, Ha ku laezanwi."
+        "A lu yemen'i, lu tiyele fa licwe, ili fa halimw'a Jesu,",
+        "Haiba lu tula, lu ta yo yema, ni batu ba ba kenile."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kwa halimu ha ku bulelwi kuli 'siyala fo',",
-        "Konji ku opela lipina za kozo ni tabo."
+        "Tiyela niti ita ku tusa, ni ha i liyeha i ta taha;",
+        "Ki licwe feela leli fa kozo,manyando h'a felile."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwa lihalimu, batili, Ha ku laezanwi,",
-        "Mwa naha yeo ya tabo, Ha ku laezanwi."
+        "A lu yemen'i, lu tiyele fa licwe, ili fa halimw'a Jesu,",
+        "Haiba lu tula, lu ta yo yema, ni batu ba ba kenile."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

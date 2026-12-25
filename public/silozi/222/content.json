@@ -1,53 +1,59 @@
 {
   "index": "222",
   "number": 222,
-  "title": "Munzi Wa Davida",
+  "title": "Puluso Mwa Mazoho A Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Munzi wa ni wa Davida ne ku na ni mulaka,",
-        "Musali na beile mwana mwa si celo sa komu,",
-        "Musali yo ki Maria; Jesu kreste Mwan'a hae."
+        "Ki puluso ku Jesu, fa sifuba sa Hae.",
+        "Foo ka lilato moyo wa ka wa pumula,",
+        "Teeleza mang'eloi a ta kuna ka pina,",
+        "A zwa kwa liseli liwate la Jasipa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki puluso ku Jesu fa sifuba sa Hae,",
+        "Foo ka lilato moyo wa ka wa pumula."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "A shetumukela 'fasi A li Mulimu tota,;",
-        "Ndu ya Hae ki sitebule, mumbeta  ki si celo,",
-        "Na' pila ni linjebwe, Mulena ya kenile."
+        "Ki puluso ku Jesu, puluso kwa sibi,",
+        "Kwa miliko ya lifasi ni tula sibi,",
+        "Ku lukuluha kwa maswabi ni kwa sabo,",
+        "Miliko ya fukuzeha, mioko ya kala."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki puluso ku Jesu fa sifuba sa Hae,",
+        "Foo ka lilato moyo wa ka wa pumula."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mwa bupilo bwa bwanana, Na kuteka, Na utwa;",
-        "Na lata, Na utwa mahe, Na huliswa ka musa,",
-        "Bana ba likanyise, ni bona ba kuteke."
+        "Jesu si sabelo sa ka ya na ni shwezi,",
+        "Ni sepa ku Jesu lichwe la myaha-myaha,",
+        "Ni litela ka sepo ku fitela busa,",
+        "Ni bone masa fa likamba leo la Gauda."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Ki mutala kwa banana, Na hula sina luna,",
-        "Na fokola, A sa tusi, na menya ni ku lila,",
-        "Wa lu shwela makeke, mi U taba ni luna."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "Lu ta mu bona ka meto, ka 'lato la puluso,",
-        "Mwana yo munde, ya musa, Sali Mulena luna,",
-        "U etelela bana, kwa sibaka kwa ile."
+        "Ki puluso ku Jesu fa sifuba sa Hae,",
+        "Foo ka lilato moyo wa ka wa pumula."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

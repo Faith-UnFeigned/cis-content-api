@@ -1,59 +1,68 @@
 {
   "index": "192",
   "number": 192,
-  "title": "Mu Pepiwe Sinca",
+  "title": "Tumbo Kwa Libizo La Hae",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Nduna a ta ku Jesu busihu",
-        "Ku to buza za nzila ya puluso",
-        "Mulena A alaba niti A li;",
-        "U pepiwe sinca (sinca)."
+        "Ku sona sale sifapano, Mupulusi u na ni shwezi;",
+        "Ten' na tapiswa ka mali, ku lumbwe Yena."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U pepiwe sinca (sinca), U pepiwe sinca,",
-        "Kaniti-niti na ku bulelela, U pepiwe sinca (sinca)."
+        "Ku lumbwe 'bizo, ku lumbwe 'bizo,",
+        "Fo ku tapisizwe lipilu, ku lumbwe 'bizo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Bana ba batu mamelen' linzwi,",
-        "Le li bulezwi ki Jesu Mulena,",
-        "Mu si ke mwa linga kuli ki mbango",
-        "'Mu pepiwe sinca (sinca)''."
+        "Puluko ya ka ya makaza, Jesu u pulusa kwa sibi,",
+        "Ku munati ku ba ni Jesu, ku lumbwe 'bizo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U pepiwe sinca (sinca), U pepiwe sinca,",
-        "Kaniti-niti na ku bulelela, U pepiwe sinca (sinca)."
+        "Ku lumbwe 'bizo, ku lumbwe 'bizo,",
+        "Fo ku tapisizwe lipilu, ku lumbwe 'bizo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mina ba ba kena mwa pumulo,",
-        "mu bine pina ni ba lukuluhi,",
-        "mu be ni bupilo bo bu sa feli,",
-        "'ha mu pepiwe sinca (sinca)'."
+        "Siliba sa mali a Jesu, ni tabile ha ni keni ten'",
+        "Jesu wa buluka, Wa tusa, ku lumbwe 'bizo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U pepiwe sinca (sinca), U pepiwe sinca,",
-        "Kaniti-niti na ku bulelela, U pepiwe sinca (sinca)."
+        "Ku lumbwe 'bizo, ku lumbwe 'bizo,",
+        "Fo ku tapisizwe lipilu, ku lumbwe 'bizo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ta kwa siliba se si pila, mi u ikwiseze ku Jesu,",
+        "Ten' na tapiswa ka mali, ku lumbwe 'bizo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ku lumbwe 'bizo, ku lumbwe 'bizo,",
+        "Fo ku tapisizwe lipilu, ku lumbwe 'bizo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

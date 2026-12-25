@@ -1,38 +1,53 @@
 {
   "index": "072",
   "number": 72,
-  "title": "Jesu Ni Sepisize",
+  "title": "Katulo Se I Kalile",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu ni sepisize ku ku sebeleza;",
-        "U be fa kaufi ni na, Wena Mulen'a ka;",
-        "Ha ni na ku saba ndwa Ha uli fa kaufi,",
-        "Kapa ha ni yambaela, Ha u etelela."
+        "Katulo se i tatekile kale, lu ta 'na cwani ku yona;",
+        "Ka muta manzwi ni likezo, Jesu a li atula?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta 'na cwani ku yona? Lu ta 'na cwani ku yona?",
+        "Lu ta fumanwa mukungulu? Nji lu tapisizwe libi?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni ku utwe fa kaufi, lifasi li kaufi;",
-        "Lika za benya ku 'na ni utwa milumo;",
-        "Lila li 'nzi fa kaufi, li potolohile,",
-        "Jesu, ni sutelele, Sileleza moyo."
+        "Musebezi u kalelwa kwa bafu, ki hona ku ba ba pila;",
+        "Mwa libuka zeo za kupuzo, katulo ki ya mita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta 'na cwani ku yona? Lu ta 'na cwani ku yona?",
+        "Lu ta fumanwa mukungulu? Nji lu tapisizwe libi?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Jesu U sepisize kwa  balateleli;",
-        "Kuli k'o ta ba ten', Ni bona ba be ten',",
-        "Jesu ni sepisize ku ku sebeleza;",
-        "Tusa ni latelele Wena Mulen'a ka."
+        "Lu ta ina cwani mwa patisiso, ha ku patululwa libi;",
+        "Katulo ya mwa kuta yeo, ki ya mafelelezo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu ta 'na cwani ku yona? Lu ta 'na cwani ku yona?",
+        "Lu ta fumanwa mukungulu? Nji lu tapisizwe libi?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

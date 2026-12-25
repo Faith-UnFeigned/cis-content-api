@@ -1,38 +1,68 @@
 {
   "index": "051",
   "number": 51,
-  "title": "Hanyinyani Ni Lumele",
+  "title": "Lu Kolobeze Sinca",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni batile ku kolwa za Hao,",
-        "Ni batil'o lumela Jesu,",
-        "Yo mun'wi uli; U tahe, moya, taha;",
-        "Ni ka ku biza zazi le lin'wi."
+        "Lu kolobeze ka maata a Hao",
+        "Ka sishemo, lu matafaze, Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka likute lwa ku lapela, Jesu!",
+        "Ka musa ni moya, lu kolobeze."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni batile ku kolwa cwale,",
-        "Ni batil'o kolwa, si kuti",
-        "Jesu wa ku mema, mang'eloi a ten',",
-        "Wa lapelelwa u tahe feela."
+        "A lu swaneli, luna ni muila;",
+        "Lu tapise lu te lu zwe mwa sibi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka likute lwa ku lapela, Jesu!",
+        "Ka musa ni moya, lu kolobeze."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kolwa, katulo i felile,",
-        "Ku taha sinyeho kwa pili,",
-        "Ku lika-lika ha ku tusi sesin'wi",
-        "Ku bata ku kolwa ha ku tusi."
+        "Wena liiba, a ku tuluke!",
+        "Lu kupa mbuyoti, u sutelele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ka likute lwa ku lapela, Jesu!",
+        "Ka musa ni moya, lu kolobeze."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "U utwe linzwi la lihalimu!",
+        "Wena U ya latwa mi ni tabile"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lwa ku lumba, lwa ku loka Ngunyana",
+        "Lwa ku showelela, Amen ni Amen."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

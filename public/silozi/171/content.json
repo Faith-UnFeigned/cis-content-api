@@ -1,72 +1,48 @@
 {
   "index": "171",
   "number": 171,
-  "title": "Lu Tahe Luna Ba Jesu",
+  "title": "Mulibeleli Wa Sione",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lu tahe ba Jesu, lu tumise tabo,",
-        "Lu t'o opela hamoho, Lu t'o opela hamoho,",
-        "Lu umbe lubona, lu umbe lubona."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu ya kwa sioni, kwa sioni yo munde-nde",
-        "Lu zamaya kwa sioni, munzi o munde wa Jesu."
+        "Mulibeleli wa sione bulela za busihu,",
+        "Naleli ya masa i kai? Na lu ta bona masa?",
+        "Na wa bona liseli se likanya?",
+        "Na wa bona liseli se likanya?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ba hane ku bina, ba ba sa mu zibi;",
-        "Kono bana ba Mulena, Kono bana ba Mulena,",
-        "Ba hasanye tabo, ba hasanye tabo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu ya kwa sioni, kwa sioni yo munde-nde",
-        "Lu zamaya kwa sioni, munzi o munde wa Jesu."
+        "Bulela kapa likonkwani lu li boolokile,",
+        "Na se lu li fa kaufi, na se lu bona naha?",
+        "Kikuli lihalimu li kaufi?",
+        "Kikuli lihalimu li kaufi?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Munzi wa Sione, ku 'nzi ze munati,",
-        "Pili lu sika y'o fita, pili lu sika y'o fita",
-        "Mwa linzila zende, Mwa linzila zende."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu ya kwa sioni, kwa sioni yo munde-nde",
-        "Lu zamaya kwa sioni, munzi o munde wa Jesu."
+        "Bu sile ku patalezi lu taben' mukosi,",
+        "Bona naleli ya masa ya benya kwa halimu,",
+        "Basepehi puluso i kaufi,",
+        "Basepehi puluso i kaufi."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ku ate lipina, ku takulwe mioko;",
-        "Lu hata mubu wa Jesu, Lu hata mubu wa Jesu,",
-        "Ku ya kwa halimu, Ku ya kwa halimu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Lu ya kwa sioni, kwa sioni yo munde-nde",
-        "Lu zamaya kwa sioni, munzi o munde wa Jesu."
+        "Se lu fumani sisupo, se lu li fa kaufi,",
+        "Lu akufele kwa pili, pumulo i kaufi,",
+        "Pahamisen' manzwi a tezi tabo;",
+        "Pahamisen' manzwi a tezi tabo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

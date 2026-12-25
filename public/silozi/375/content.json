@@ -1,48 +1,68 @@
 {
   "index": "375",
   "number": 375,
-  "title": "Zaka Ki Za Hao",
+  "title": "Likezo Ni Miliko",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku butuku ni maswabi ha ne ni sa lumeli!",
-        "Ha ne ni ize ku Jesu, za ka i ne si za Hao,",
-        "Za ka i ne si za Hao, Za ka i ne si za Hao,",
-        "Ha ne ni ize ku Jesu, Za ka i ne si za Hao."
+        "Likezo, miliko ha li fela,",
+        "Mi ni li fa likamba le linde,",
+        "Ni be ku Yena Ye ni lolisa,",
+        "Ni ka ba ni tabo ya kamita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta ba ni nyakalalo",
+        "ALTO ; (Ni ta ba ni nyakalalo)",
+        "Nyakalalo, Nyakalalo",
+        "Ha ni ta mu bona sifateho,",
+        "Ki nyakalalo, ki nyakalalo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Cwale h'a san i fumani, na mu bona fa kota,",
-        "Cwale pilu ya ka ya li, Nga zen'wi, ni na zen'wi.",
-        "Nga zen'wi, ni na zen'wi, Nga zen'wi, ni na zen'wi,",
-        "Cwale pilu ya ka ya li, Nga zen'wi, ni na zen'wi."
+        "Ka mpo ya sishemo sa kamita,",
+        "Ni filwe sibaka kwa halimu,",
+        "Ku baten' ni ku yo mu bata,",
+        "Ni ka ba ni tabo ya kamita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni ta ba ni nyakalalo",
+        "ALTO ; (Ni ta ba ni nyakalalo)",
+        "Nyakalalo, Nyakalalo",
+        "Ha ni ta mu bona sifateho,",
+        "Ki nyakalalo, ki nyakalalo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kamita sishemo sa Hae, sa tusa sa folisa,",
-        "Na kokobezwa mi na li, Wena U nge zen'ata,",
-        "Wena U nge zen'ata, Wena U nge zen'ata,",
-        "Na kokobezwa mi na li, Wena U nge zen'ata,"
+        "Ba latiwa ba ka yo ba kwa ten',",
+        "Nyakalalo i ka ba ye tuna,",
+        "Ha ni ka bona lumenyo lwa Hae,",
+        "Ni ka ba ni tabo ya kamita."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Litungile sina nuka, li pahami hahulu,",
-        "Lilato la Hao li tuzi, Kaufela se li za Hao.",
-        "Kaufela se li za Hao, Kaufela se li za Hao,",
-        "Lilato la Hao li tuzi, Kaufela se li za Hao."
+        "Ni ta ba ni nyakalalo",
+        "ALTO ; (Ni ta ba ni nyakalalo)",
+        "Nyakalalo, Nyakalalo",
+        "Ha ni ta mu bona sifateho,",
+        "Ki nyakalalo, ki nyakalalo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

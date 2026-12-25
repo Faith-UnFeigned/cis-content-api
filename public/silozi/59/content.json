@@ -1,32 +1,48 @@
 {
   "index": "059",
   "number": 59,
-  "title": "Jesu A Nge Sifapano",
+  "title": "Jesu Mulati Wa Moya Waka",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu a nge sifapano, lifasi lona nya?",
-        "Na, ku na ni sifapano sa mutu ni mutu?"
+        "Jesu, Mulati waka, ni sabele ku Wena;",
+        "Ha miliko i taha, lin'ungwa le lituna;",
+        "Ni pate Mupulusi, mane kufele Moya;",
+        "Ni etelele Jesu, a ku ni amuhele."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni ta lwala sifapano mane ni lukululwe,",
-        "Mane ni yo nga mushukwe, O lukiselizwe na."
+        "Ha ni na sisabelo, ni sepile ku Wena,",
+        "Si ni siyi ni nosi, ni babalele Jesu;",
+        "Ki Wena sepo yaka, Ki Wena tuso yaka,",
+        "Ni kwahele kwa toho, ka muluti wa Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni lule mushukwe wa ka, fa mautu a Jesu;",
-        "Fa bulilo bo bunde-nde, ni bize ku Yena."
+        "Ni bata Jesu feela, ku fita lika zen'wi,",
+        "U zuse ba ba wile, folisa ba ba kula;",
+        "U ya kenile Wena, na, nitezi lisila,",
+        "Ni ko'po ni sisinyi, Wena u ya muhau."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Sishemo si ku wena, ku ni swalela libi,",
+        "Jesu, U ni folise, ni kenise mwahali;",
+        "Siliba sa bupilo, ni inwele ku Wena,",
+        "Buba mwa pilu yaka, buba mwa ten' kamita!"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

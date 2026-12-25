@@ -1,48 +1,83 @@
 {
   "index": "070",
   "number": 70,
-  "title": "Jesu Na Taha",
+  "title": "Jesu Ha Puta Macaba",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Na lukuluha mwa maswabi, Jesu na ta, Jesu na ta,",
-        "Mwa tukuluho ye tabisa, Jesu ni fitile,",
-        "Ni siye matuku, ni pile, bubotana bu zwe, ni fume,",
-        "Ni zwa sibi ni ta ku Wena, Jesu ni fitile."
+        "Ha Jesu a puta macaba, ku to yema fa pila Hae;",
+        "Lu ka yo bonahala cwan'i ka lizazi leo la zuho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A beye buloto mwa lituli, mi muuku a u hasanye;",
+        "Lu ka bonahala cwan'i ka lizazi leo la zuho."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni palezwi ni latehile, Jesu na ta, Jesu na ta,",
-        "Ni mwa kanya ya sifapano, Jesu ni fitile,",
-        "Ku zwa mwa maswabi fa fasi, ku siya ni mifilifili,",
-        "Ni zwe mwa bubi ni to lumba, Jesu ni fitile."
+        "Lu ta utwa ku Mupulusi Hali; 'u ezize hande';",
+        "Kappa mwendi lu ta ngangama, lu shenjiwe kwa lubona?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A beye buloto mwa lituli, mi muuku a u hasanye;",
+        "Lu ka bonahala cwan'i ka lizazi leo la zuho."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mwa ku sa pumula ni ka shwau, Jesu na ta, Jesu na ta,",
-        "Ni to ina mwa tato ya Hao, Jesu ni fitile,",
-        "Ni si itati, ni ku late, ni siye butata ni tabe,",
-        "Ni te ni yo fufa wa liiba, Jesu ni fitile."
+        "U ta menyeza bana ba Hae, ha bona liswayo la Hae;",
+        "A to ba apesa ka bunde, ha ba kubami fafasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A beye buloto mwa lituli, mi muuku a u hasanye;",
+        "Lu ka bonahala cwan'i ka lizazi leo la zuho."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ni siya lifu ni libita, Jesu na ta, Jesu na ta,",
-        "Ni to ikola mwa liseli, Jesu ni fitile,",
-        "Ni zwe mwa matota a maswe,ni kene mwa lapa la kozo,",
-        "Ni nze ni ku buha mwa kanya, Jesu ni fitile."
+        "Lu libelele, lu yemele, maboni a nze a tuka;",
+        "Muta munyali a lu biza, lu te lu kone ku fufa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A beye buloto mwa lituli, mi muuku a u hasanye;",
+        "Lu ka bonahala cwan'i ka lizazi leo la zuho."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ha lu hupula za halimu, lu litele nako yeo,",
+        "Muta lieto lita fela, lu ta ola pil'a Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "A beye buloto mwa lituli, mi muuku a u hasanye;",
+        "Lu ka bonahala cwan'i ka lizazi leo la zuho."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

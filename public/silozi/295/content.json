@@ -1,38 +1,65 @@
 {
   "index": "295",
   "number": 295,
-  "title": "Ni Shwezi Wena",
+  "title": "Taba Mukosi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni ku shwezi wena, na sulula mali,",
-        "Kuli u puluswe, u zuswe kwa bafu,",
-        "Ni neezi bupilo bwaka, wena u ni fa n',",
-        "Ni neezi bupilo bwaka, wena u ni fa n'."
+        "Taba mukosi sila si kaufi,",
+        "Toma ndembela ya Jesu,",
+        "Apalen' za ndwa, yemen' mu tiye,",
+        "Tiyela mwa linzwi la Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zuhen' cwale masole a Jesu,",
+        "Mu ye cwale mu ise linzwi,",
+        "Zwelen' pili, huwen' hosanna!",
+        "Mi kresite ki Yena mulauli."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ndu ya Ndate ye nde ye kanya hahulu,",
-        "Na i siya na ta lifasi la sibi,",
-        "Ne ni i siyezi wena, wena u ni fa n',",
-        "Ne ni i siyezi wena, wena u ni fa n'."
+        "Lu ye ka maata lu kome sila,",
+        "Lwa ziba lu ta tula ndwa;",
+        "Yemisen' ndembela ni tebe,",
+        "Yemelen' niti si komehi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zuhen' cwale masole a Jesu,",
+        "Mu ye cwale mu ise linzwi,",
+        "Zwelen' pili, huwen' hosanna!",
+        "Mi kresite ki Yena mulauli."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni nyandezi wena ku fita tikanyo,",
-        "Maswe-maswe luli ku ku zusa mwa lifu,",
-        "Ni li lwezi kamukana, wena u ni fa n',",
-        "Ni li lwezi kamukana, wena u ni fa n'."
+        "Mulimu wa luna U lu twe,",
+        "U lu hauhele lwa kupa,",
+        "Ndwa ha i fela mi se lu tuzi,",
+        "Lu apale husi pil'a Hao."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Zuhen' cwale masole a Jesu,",
+        "Mu ye cwale mu ise linzwi,",
+        "Zwelen' pili, huwen' hosanna!",
+        "Mi kresite ki Yena mulauli."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

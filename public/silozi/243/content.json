@@ -1,68 +1,48 @@
 {
   "index": "243",
   "number": 243,
-  "title": "Mwa Mali Kuna Ni Maata",
+  "title": "Zuha Moya Waka",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Wa lakaza ku takulwa libi? Ee, kuna ni maata mwa mali;",
-        "Wa lakaza ku tula bukopo? Ku na ni maata mwa mali."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ku na ni maata a makaza, mwa mali a Jesu,",
-        "Ku na ni maata a makaza, Ee, mwa mali a Ngunyana."
+        "Zuha moya waka, zwa mwa sabo ya hao,",
+        "Sitabelo sa mali si ti le ka na,",
+        "Jesu U ni yemezi fa lubona,",
+        "Mi U n'ozi libizo la ka fa lizoho."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Wa lakaza ku tula bukopo ? Ee, kuna ni maata mwa mali;",
-        "U tahe u to tapa mwa ten', Ku na ni maata mwa mali."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ku na ni maata a makaza, mwa mali a Jesu,",
-        "Ku na ni maata a makaza, Ee, mwa mali a Ngunyana."
+        "U pila halimu ku ni lapelela,",
+        "Ka lilato la Hae, ka mali a Hae,",
+        "Ka mali a Hae u lu lekile,",
+        "A tapisa fa lubona lwa muhau."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U lakaza ku ba ya kenile? Ee, ku na ni maata mwa mali;",
-        "Masila a sibi a tapiswa, Kuna ni maata mwa mali."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ku na ni maata a makaza, mwa mali a Jesu,",
-        "Ku na ni maata a makaza, Ee, mwa mali a Ngunyana."
+        "Man'iba a Jesu a fa kalvari,",
+        "A ni lapelela, a nza ni kupela;",
+        "A li mu swalele, A li muswalele,",
+        "Si siyi muezalibi kuli a shwe."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "U bata ku sebeleza Jesu? Ee, kuna ni maata mwa mali;",
-        "U lakaza ku tumisa Jesu? Kuna ni maata mwa mali."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ku na ni maata a makaza, mwa mali a Jesu,",
-        "Ku na ni maata a makaza, Ee, mwa mali a Ngunyana."
+        "Ndate Wa Mu utwa, Mutoziwa wa Hae,",
+        "Mi ha na ku fulalela mwana Hae;",
+        "Moya u alaba kwa mali, alaba kwa mali,",
+        "Kuli, 'ni pepilwe ki Ndate'."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,48 +1,59 @@
 {
   "index": "250",
   "number": 250,
-  "title": "Na Ku Lata",
+  "title": "U Hane Miliko",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena a ka, na ku lata Wena,",
-        "Mupulusi waka, Mulimu wa ka.",
-        "Wa ziba kuli na ku lata Jesu",
-        "Likezo ki zona zeta bonisa."
+        "U hane miliko, ku wa ki sibi,",
+        "Ha u koma u ta kona ndwa yen'wi;",
+        "A ku lwane sinna, u tule bubi,",
+        "Talima ku Jesu, a ku fe maata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U kupe ku Mulena, mi a ku babalele,",
+        "U lata ku ku tusa, aku fe maata."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Na taba, na taba, kwa komokisa,",
-        "Ki tabo luli ye si key a fela!",
-        "Ni talimezi ku yo ba kwa ten'",
-        "Ni Jesu ni mang'eloi nib a ban'wi."
+        "Hana ba ba maswe, siya matapa,",
+        "'Bizo la mulimu mu likuteke,",
+        "Hupula u tiye ka pilu ye nde,",
+        "Talima ku Jesu, a ku fe maata."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "U kupe ku Mulena, mi a ku babalele,",
+        "U lata ku ku tusa, aku fe maata."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Jesu u ni file litohonolo;",
-        "Tabo ni puluso ni ku pumula;",
-        "Lato la Hao li be ngambolo ya ka,",
-        "Mi ni kenise pilu ni lilimi."
+        "Yena ya ka tula, u fiwa ze nde,",
+        "Ka ku kolwa Jesu, lu ka tula mpi;",
+        "Mi Mulen'a luna, wa lu tiisa,",
+        "Talima ku Jesu, a ku fe maata."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Ya swana ni Jesu Mulena, ki man'?",
-        "Wa menya, Wa lata, Wa ni binisa,",
-        "Na mu lumba ka lipina ze nde-nde,",
-        "Ha ni nze ni tabiswa ki minyaka."
+        "U kupe ku Mulena, mi a ku babalele,",
+        "U lata ku ku tusa, aku fe maata."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

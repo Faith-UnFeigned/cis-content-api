@@ -1,38 +1,68 @@
 {
   "index": "252",
   "number": 252,
-  "title": "Na Ku Tokwa Jesu Yo Munde",
+  "title": "Mu Mu Sepe",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Nili mwa bufuzana, Jesu na ku tokwa;",
-        "Ha ni na za lifasi, kakuli ni mueti,",
-        "Ni sa tokwa lilato, le li ni tabisa;",
-        "Ku lisa mautu a ka ni ku ni fa maata."
+        "Baezalibi, mu tahe Jesu Wa swalela,",
+        "Mi U ta mi fa pumulo, ha mu sepa Yena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu mu sepe, Mu mu sepe, Mu mu sepe cwale,",
+        "Wa pulusa, Wa pulusa, Wa  mi pulusa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni tokwa pilu ya Hae i ni babalele,",
-        "Ku lemusa miliko, ku ni omba-omba,",
-        "Ni tokwa moya wa Hae kuli a ni lute,",
-        "Ni boniswe za Jesu, ni bone Ngunyana."
+        "Kakuli Jesu U shwile ku fan a mbuyoti,",
+        "Mu nwele cwale mwa mali a; tapisa luli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu mu sepe, Mu mu sepe, Mu mu sepe cwale,",
+        "Wa pulusa, Wa pulusa, Wa  mi pulusa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Na ku tokwa Mulena, ku li ni ku bone,",
-        "Ha u inzi mwa kanya, fa lubona lwa Hao,",
-        "Ten' koo ni boo lekile, tabo ya ka i be,",
-        "Ku opela kamita, ni nze ni ku bona."
+        "Ee, Jesu ki yena niti, nzila ya pumulo;",
+        "Mu mu lumele kapili, mu ta hauhelwa."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu mu sepe, Mu mu sepe, Mu mu sepe cwale,",
+        "Wa pulusa, Wa pulusa, Wa  mi pulusa."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mu kopane ni sitopa, mi mu ye kwa kanya;",
+        "Mu y'o yaha kwa halimu, ko ku tezi tabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu mu sepe, Mu mu sepe, Mu mu sepe cwale,",
+        "Wa pulusa, Wa pulusa, Wa  mi pulusa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,64 +1,83 @@
 {
   "index": "245",
   "number": 245,
-  "title": "Mwanahesu Sepahala",
+  "title": "Ha Ku Na Libizo Le Li N'wi Le Liswana Ni Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mwanesu sepahala Jesu wa ta,",
-        "Yena ye ne lu yemezi,",
-        "Cwanun'u fa se lu ta kena mwa Hae,",
-        "Lu bine pina ya tulo,",
-        "Mwanesu sepahala! Cwale kin',",
-        "Ku sa sepahala cwana,",
-        "Ku ya lu latile hakana-kana,",
-        "Ya shwezi ku lu pulusa."
+        "Ha ku na 'bizo le lin'wi, le li swana ni Jesu;",
+        "Ki tabo ya mang'eloi, ni mukreste fa fasi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bizo ... la Hae, Ha ku na le li li swana;",
+        "'Bizo ... la Hae, Ha ku na le li li swana."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mwanesu sepahala munzi wo,",
-        "O ezelizwe ba ba nde,",
-        "Minyako i yemezi ku kwalulwa,",
-        "Ni ku ku amuhela ten',",
-        "Sepahala, ha lu na ku liyeha,",
-        "Mwa mukatala wa luna,",
-        "Nako ya maswabi i se i fela,",
-        "Zazi la lu pazulela."
+        "Ha ku na 'bizo le lin'wi, ha pilu i swabile;",
+        "Ha ku na 'bizo le lin'wi, ha pilu i tabile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bizo ... la Hae, Ha ku na le li li swana;",
+        "'Bizo ... la Hae, Ha ku na le li li swana."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mwanesu sepahala wa ta cwale,",
-        "Mubupi ya na ni maata,",
-        "U taha nib o lule ba mang'eloi,",
-        "Ba sweli nzalu ya tulo,",
-        "Mwanesu sepahala! U ta utwa,",
-        "Mupulusi wa hao A li,",
-        "Ki hande mutanga ya sepahala,",
-        "U tabe ni Mulen'a hao."
+        "Ni sepa ni ta mu bona, muta a ta ka kanya;",
+        "Ka sepo na amuhelwa, A ombaombe moya."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bizo ... la Hae, Ha ku na le li li swana;",
+        "'Bizo ... la Hae, Ha ku na le li li swana."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mwanesu sepahala nako yote,",
-        "I ta bonisa za bunde,",
-        "Lumenyo ha lu ta takula mioko,",
-        "U ta apala mushukwe,",
-        "Mwanesu sepahala! Sepo iten',",
-        "Ye yemezi ba ba tuzi,",
-        "Ku yo busa ni ba ba pulusizwe,",
-        "Ku na ni Jesu kamita."
+        "Ha ni luma ku sebeza, mwa simu ya Hae ye nde;",
+        "Cwale ki hande ha Jesu, A ka ni fuyaula."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bizo ... la Hae, Ha ku na le li li swana;",
+        "'Bizo ... la Hae, Ha ku na le li li swana."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ha A lata kuli ni shwe, bunde ni shwele Yena;",
+        "Ki hande ku shwela Jesu, mi a be sepo ya ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "'Bizo ... la Hae, Ha ku na le li li swana;",
+        "'Bizo ... la Hae, Ha ku na le li li swana."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

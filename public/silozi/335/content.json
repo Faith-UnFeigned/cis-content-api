@@ -1,80 +1,38 @@
 {
   "index": "335",
   "number": 335,
-  "title": "Taezo Ya Baluti",
+  "title": "Mu Lumbeke Ndate",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mwa buse bwa (Mwa buse) liwate masimu (masimu) a buzwize;",
-        "Ki pizo (Ki pizo ) ye ni biza, ni aku ... (ni aku-) fele ten'."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A ni ye Mulena ... Wa ni biza",
-        "Ni si ini Mulena, Mulen'a ni biza,",
-        "A ni ye ... ni mu utwe, haesu ...",
-        "Ni mu utwe, ni mu utwe, haesu siyal fo",
-        "Siyala fo ... siyala fo, siyala fo."
+        "Mu lumbeke Ndate ka musa wa Hae,",
+        "U tokomela bana ha ba fosa,",
+        "Lumben' mina mang'eloi a halimu,",
+        "Lumben' Jehova."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni utwa (Ni utwa ) Mulen'a li zuhen'(zuhen') ba kutuli,",
-        "Mwa simu (Mwa simu) ye kwa hule, bahesu (bahesu) na zamaya."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A ni ye Mulena ... Wa ni biza",
-        "Ni si ini Mulena, Mulen'a ni biza,",
-        "A ni ye ... ni mu utwe, haesu ...",
-        "Ni mu utwe, ni mu utwe, haesu siyal fo",
-        "Siyala fo ... siyala fo, siyala fo."
+        "Lumben' Mupulusi ka musa wa Hae;",
+        "Ka sishemo U mamela baketwa,",
+        "Ba ba nca, ba supali ni banana",
+        "Mu lumbe Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mwa buse (Mwa buse) bwa mandinda, lizoho (lizoho) la ni biza,",
-        "Minyako (Minyako) i kwaluzwi, balate ... (balate-) hi ba biza."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A ni ye Mulena ... Wa ni biza",
-        "Ni si ini Mulena, Mulen'a ni biza,",
-        "A ni ye ... ni mu utwe, haesu ...",
-        "Ni mu utwe, ni mu utwe, haesu siyal fo",
-        "Siyala fo ... siyala fo, siyala fo."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ndate mee (Ndate mee), ni mwanana, se ni mi (se ni mi ) siyalisa,",
-        "Mwa buse (Mwa buse) bwa liwate , ni na ni (ni na ni ) musebezi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A ni ye Mulena ... Wa ni biza",
-        "Ni si ini Mulena, Mulen'a ni biza,",
-        "A ni ye ... ni mu utwe, haesu ...",
-        "Ni mu utwe, ni mu utwe, haesu siyal fo",
-        "Siyala fo ... siyala fo, siyala fo."
+        "Lumben' moya, tuso ya Isilaele;",
+        "Ya na lumilwe ku to lu fuyola,",
+        "Ku lumbiwe Ndate, Mwana ni Moya,",
+        "Ba lumbekiwe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,84 +1,64 @@
 {
   "index": "039",
   "number": 39,
-  "title": "Ha Ku Na Ku Ba Ni Musindi Wa Lififi",
+  "title": "Sepo Ya Ka I Tomilwe Ku Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku sa sili sika Jesu h'a ta,",
-        "Ku sa sili sika Jesu h'a ta;",
-        "Ku sa sili sika Jesu h'a ta;",
-        "U ka to puta ba Hae."
+        "Sepo yaka i tomilwe ku Jesu ni mali a Hae;",
+        "Ha ni sepi ku yo mun'wi, na yendamena ku Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U ka to puta ba Hae.",
-        "U ka to puta ba Hae.",
-        "Ku sa sili sika Jesu h'a ta;",
-        "U ka to puta ba Hae."
+        "Na yema ku Jesu, licwe, baban'wi ki mushabati; baban'wi ki mushabati."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ku sina maswabi Jesu wa ta,",
-        "Ku sina maswabi Jesu wa ta,",
-        "I ta ba musa wa kalaleho,",
-        "Ha ka to puta ba Hae."
+        "Ha lififi li mu pata, ni sepile musa wa Hae;",
+        "Mwa ling'ungwa le li tuna, ni tiyela ku Mulena."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U ka to puta ba Hae.",
-        "U ka to puta ba Hae.",
-        "Ku sa sili sika Jesu h'a ta;",
-        "U ka to puta ba Hae."
+        "Na yema ku Jesu, licwe, baban'wi ki mushabati; baban'wi ki mushabati."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha kuna sililo Jesu h'a ta,",
-        "Ha kuna sililo Jesu h'a ta,",
-        "Ki kutulo yende muta a ta,",
-        "Ku puta bana ba Hae."
+        "Sepiso ni mali a hae, li ni tusa mwa miliko;",
+        "Batusi ha ba palelwa, ki Jesu Yo ni sepile."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U ka to puta ba Hae.",
-        "U ka to puta ba Hae.",
-        "Ku sa sili sika Jesu h'a ta;",
-        "U ka to puta ba Hae."
+        "Na yema ku Jesu, licwe, baban'wi ki mushabati; baban'wi ki mushabati."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "I tab a 'pina za 'tumeliso,",
-        "I tab a 'pina za 'tumeliso,",
-        "Ni kopano ya tabo Ha ka ta,",
-        "Ku puta bana na Hae."
+        "Muta pala i liziwa, ni fumaniwe ku yena;",
+        "Ni apezi bunde bwa hae, ni yeme pila lubona."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U ka to puta ba Hae.",
-        "U ka to puta ba Hae.",
-        "Ku sa sili sika Jesu h'a ta;",
-        "U ka to puta ba Hae."
+        "Na yema ku Jesu, licwe, baban'wi ki mushabati; baban'wi ki mushabati."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

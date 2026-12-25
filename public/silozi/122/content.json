@@ -1,59 +1,52 @@
 {
   "index": "122",
   "number": 122,
-  "title": "Ku Sa Nzwi Manzwi A Ku Nyema",
+  "title": "Kaufi-ufi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku sa zwi manzwi a ku nyema, mwa mulomo wa hao,",
-        "A buluke mwa pilu kuli usi silafali."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A mu latane (latanen') ku kupa Jesu (mu latane),",
-        "Bana utwen' taelo ya Ndate (ki taelo ya Ndate).",
-        "A mu latane (latanen') ku kupa Jesu (mu latane),",
-        "Bana utwen' taelo (ki taelo ya Hae)."
+        "Kaufi-ufi ni Mulena",
+        "Ni nge Mulena Jesu ya latwa,",
+        "Ni suteleze fa sifuba;",
+        "Ni sileleze, mi ni pumule;",
+        "Ni sileleze, mi ni pumule;"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lilato le li kenile, bulikani sakata,",
-        "Kuli li sike za sinywa ka manzwi a bunyemi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A mu latane (latanen') ku kupa Jesu (mu latane),",
-        "Bana utwen' taelo ya Ndate (ki taelo ya Ndate).",
-        "A mu latane (latanen') ku kupa Jesu (mu latane),",
-        "Bana utwen' taelo (ki taelo ya Hae)."
+        "Kaufi-ufi , ni t'a feela,",
+        "Ni sin a sitabelo ku Jesu,",
+        "Pilu ki ye ye na ni pako;",
+        "U ni tapise mwa mali a Hao,",
+        "U ni tapise mwa mali a Hao."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Linzwinyana la bunyemi, li filikanya pilu;",
-        "Linzwi li li li n'wi feela, li sinya lika ze nde."
+        "Kaufi-ufi, Jesu ni nge'",
+        "Mi ni toya sibi ni bumaswe,",
+        "Minyaka ya ten' na i siya",
+        "Ni fe Jesu ya na takisizwe;",
+        "Ni fe Jesu ya na takisizwe."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "A mu latane (latanen') ku kupa Jesu (mu latane),",
-        "Bana utwen' taelo ya Ndate (ki taelo ya Ndate).",
-        "A mu latane (latanen') ku kupa Jesu (mu latane),",
-        "Bana utwen' taelo (ki taelo ya Hae)."
+        "Kaufi-ufi, ha ni pila,",
+        "Mi sepo ya ka i be mwa kanya,",
+        "Ni ka lilimo ze sa feli,",
+        "Ni be kaufi ni pulusiwe,",
+        "Ni be kaufi ni pulusiwe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

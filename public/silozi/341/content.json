@@ -1,68 +1,59 @@
 {
   "index": "341",
   "number": 341,
-  "title": "Tumbo Kwa Libizo La Hae",
+  "title": "A Mu Mu Nanule",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku sona sale sifapano, Mupulusi u na ni shwezi;",
-        "Ten' na tapiswa ka mali, ku lumbwe Yena."
+        "Mu nanule, wa bulela, ku shwa ha ku be siyo,",
+        "Ba ba nyolilwe, lifosi, ba ta fezwa linyolwa;",
+        "Ni h'a na li ya bunolo, bo ne li Yena Nabi;",
+        "Libofu ze bubutela, U ta lifa kubona."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ku lumbwe 'bizo, ku lumbwe 'bizo,",
-        "Fo ku tapisizwe lipilu, ku lumbwe 'bizo."
+        "Mu nanule Mupulusi mwa undi wa nyangela;",
+        "Mu nanule, Wa bulela, U ku zwisa mwa sibi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Puluko ya ka ya makaza, Jesu u pulusa kwa sibi,",
-        "Ku munati ku ba ni Jesu, ku lumbwe 'bizo."
+        "A nanuliwe mwa kanya Yoo ki Mwan'a Mulimu;",
+        "Lilato li ta ba hoha, sikuba si hohiwe,",
+        "Mi hapa ba utwe taba ye swabisa ya lifu,",
+        "I bulelwe ka malimi, makuta a mu lumbe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ku lumbwe 'bizo, ku lumbwe 'bizo,",
-        "Fo ku tapisizwe lipilu, ku lumbwe 'bizo."
+        "Mu nanule Mupulusi mwa undi wa nyangela;",
+        "Mu nanule, Wa bulela, U ku zwisa mwa sibi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Siliba sa mali a Jesu, ni tabile ha ni keni ten'",
-        "Jesu wa buluka, Wa tusa, ku lumbwe 'bizo."
+        "A nanulwe ka lipina hape ni ka tapelo,",
+        "Mi ki Yena Muliululi, Ya na shimbile libi,",
+        "Ba banca ba ta kubama, ba bahulu ba huwe,",
+        "Susu a utwe hosanna, simumu a mu lumbe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ku lumbwe 'bizo, ku lumbwe 'bizo,",
-        "Fo ku tapisizwe lipilu, ku lumbwe 'bizo."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ta kwa siliba se si pila, mi u ikwiseze ku Jesu,",
-        "Ten' na tapiswa ka mali, ku lumbwe 'bizo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ku lumbwe 'bizo, ku lumbwe 'bizo,",
-        "Fo ku tapisizwe lipilu, ku lumbwe 'bizo."
+        "Mu nanule Mupulusi mwa undi wa nyangela;",
+        "Mu nanule, Wa bulela, U ku zwisa mwa sibi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

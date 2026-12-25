@@ -1,38 +1,68 @@
 {
   "index": "030",
   "number": 30,
-  "title": "Etelela Mulena Wa Kamita",
+  "title": "Lizazi La Likela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Etelela Mulena se 'li ku funduka,",
-        "Ha nze lu koma cwalo, lu ka'na mwa keleke,",
-        "Ha lu sa itukisa, lu tuswa ki muhau,",
-        "Mulen'a luna lu taba mukosi."
+        "Lizazi la likela, lifasi la pumula;",
+        "Lapela ha busihu bu tukisa maboni kwa halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kena, Kena, Kena, Mun'a batu!",
+        "Halimu ni lifasi li nze li lumba wena, ya pahami."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Etelela Mulena sibi si feliswe,",
-        "Ku kene, ku shobote munati wa, 'AMEN',",
-        "Ha ki ka liswaniso kapa ka milupa,",
-        "Ki ka likezo ze nde, muso ha u ka ta."
+        "Mulena wa bupilo, mwa tas'a lihalimu,",
+        "Lu pute lu ku bate, lu bee mwa mazoho, u kaufi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kena, Kena, Kena, Mun'a batu!",
+        "Halimu ni lifasi li nze li lumba wena, ya pahami."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Etelela Mulena, lu ku latelele,",
-        "Mulena hauba ten' lu fumana tabo,",
-        "Mi sifapano sa Hao, sa lu kanyiseza,",
-        "Mushukwe u litezi, etelela Ndate."
+        "Lififi ha litaha, Jesu lu babalele;",
+        "Mwa kanya ni mwa bunde, bwa linaleli ze nde, lwa lapela."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kena, Kena, Kena, Mun'a batu!",
+        "Halimu ni lifasi li nze li lumba wena, ya pahami."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Kamuta lu sa boni naleli ni lizazi;",
+        "Jesu, lu iponele kakusasana tota, feza bunsu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kena, Kena, Kena, Mun'a batu!",
+        "Halimu ni lifasi li nze li lumba wena, ya pahami."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

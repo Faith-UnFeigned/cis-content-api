@@ -1,65 +1,53 @@
 {
   "index": "042",
   "number": 42,
-  "title": "Ha Lu Zibi Nako",
+  "title": "Ha Ku Laezanwi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha lu zibi nako, ya tat aha Jesu;",
-        "Mi liponiso , li lubonisa nako,",
-        "Muta a kuta, I taba nako ye nde;",
-        "Ha lu zibi nako."
+        "Ku kopana ni balikani fafasi lwa taba'",
+        "Kono lwa ishonda muta lu li 'Mu siyale fo'."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U ta ta (u ta ta) lu yemele, lu tone,",
-        "U ta ta (u ta ta) aleluya, aleluya.",
-        "U ta ka bulena bwa kanya ya Ndatahe,",
-        "Ha lu zibi nako."
+        "Kwa lihalimu, batili, Ha ku laezanwi,",
+        "Mwa naha yeo ya tabo, Ha ku laezanwi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "'seli li ten' ku ya bata puluso;",
-        "Niti i ten' mwa buka ye sinuzwi,",
-        "Bu polofita bu supa nako yeo;",
-        "Ha lu zibi nako."
+        "Balatiwa ha ba laeza lu na ni ku sepa,",
+        "Kakuli lu ta y'o inanga ni bona kamita."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U ta ta (u ta ta) lu yemele, lu tone,",
-        "U ta ta (u ta ta) aleluya, aleluya.",
-        "U ta ka bulena bwa kanya ya Ndatahe,",
-        "Ha lu zibi nako."
+        "Kwa lihalimu, batili, Ha ku laezanwi,",
+        "Mwa naha yeo ya tabo, Ha ku laezanwi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu ta lapela, maboni a nza tuka;",
-        "Lu ta sebeza mane Mulena ate,",
-        "Mi lu tabele ku bona zazi leo;",
-        "Ha lu zibi nako."
+        "Kwa halimu ha ku bulelwi kuli 'siyala fo',",
+        "Konji ku opela lipina za kozo ni tabo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U ta ta (u ta ta) lu yemele, lu tone,",
-        "U ta ta (u ta ta) aleluya, aleluya.",
-        "U ta ka bulena bwa kanya ya Ndatahe,",
-        "Ha lu zibi nako."
+        "Kwa lihalimu, batili, Ha ku laezanwi,",
+        "Mwa naha yeo ya tabo, Ha ku laezanwi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

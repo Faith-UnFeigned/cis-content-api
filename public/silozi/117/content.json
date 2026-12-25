@@ -1,72 +1,68 @@
 {
   "index": "117",
   "number": 117,
-  "title": "Ku Na Ni Naha Ye Nde",
+  "title": "Ni Utwa Linzwi La Hao",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni fumani naha yende, ze mwa ten' ki za ka luli,",
-        "Lizazi li kanya hande, busihu buse bu sile."
+        "Jesu na ku utwa  ha u nze U biza;",
+        "Ni to tapiswa mwa mali, a zwa fa kalvari."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mawe, naha ya halimu, ni y'o yema fa lilundu,",
-        "Ni talimele mwa buse, moo mandu a lukisizwe,",
-        "Fa likamba le linde-nde, munzi wa ka wa kamita."
+        "Na ta Mulena, Na ta ku wena;",
+        "Ni tapise mwa mali, a zwa fa kalvari."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Jesu U zamaya ni na, lu ambola kaufela,",
-        "U ni sweli fa lizoho, fa kaufi ni halimu."
+        "Maata a felile, maata a ku wena,",
+        "U tapise libi zote, ni be ya kenile."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mawe, naha ya halimu, ni y'o yema fa lilundu,",
-        "Ni talimele mwa buse, moo mandu a lukisizwe,",
-        "Fa likamba le linde-nde, munzi wa ka wa kamita."
+        "Na ta Mulena, Na ta ku wena;",
+        "Ni tapise mwa mali, a zwa fa kalvari."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ku na ni munko o munde, u zwa kwa likota zende;",
-        "Ni lipalisa ze sa shwi, kwa linuka za bupilo."
+        "Jesu wa ni biza ka lilato la Hae,",
+        "Kuli ni petahalele, kozo ya 'halimu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mawe, naha ya halimu, ni y'o yema fa lilundu,",
-        "Ni talimele mwa buse, moo mandu a lukisizwe,",
-        "Fa likamba le linde-nde, munzi wa ka wa kamita."
+        "Na ta Mulena, Na ta ku wena;",
+        "Ni tapise mwa mali, a zwa fa kalvari."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Moya u ni fukiseza lipina za kwa halimu,",
-        "Balukuluhi ba bina, lipina za tukuluho."
+        "Lumba mali a Hae, tumisa puluso;",
+        "Lolisa mpo ya Mulena, Yena maat'a luna."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mawe, naha ya halimu, ni y'o yema fa lilundu,",
-        "Ni talimele mwa buse, moo mandu a lukisizwe,",
-        "Fa likamba le linde-nde, munzi wa ka wa kamita."
+        "Na ta Mulena, Na ta ku wena;",
+        "Ni tapise mwa mali, a zwa fa kalvari."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

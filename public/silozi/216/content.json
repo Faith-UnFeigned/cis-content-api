@@ -1,53 +1,62 @@
 {
   "index": "216",
   "number": 216,
-  "title": "Mulimu A Y'o Ba Ni Mina",
+  "title": "Ha Ni Nosi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulimu A y'o ba ni mina, a mi bonise mwa nzila;",
-        "A mi sileleze, Yena, Mulimu a y'o ba ni mina."
+        "Bulutu ha bu yo Jesu h'a nz'a li ten',",
+        "Wa ni eleza, na ziba U fa kaufi,",
+        "Bulutu? nya, Jesu Mulikani U teni,",
+        "Na fetuha, Yena ha fetuhi ni kamuta."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Muta lu ... kopana, fa pili a Mulena;",
-        "Muta lu ... kopana, mulimu a y'o ba ni mina."
+        "Nya ha ni nosi, Nya ha ni nosi,",
+        "Nya ha ni nosi, Nya ha ni nosi,",
+        "U sepisize kuli Ha na ku ni siya ni nosi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulimu A y'o ba ni mina, ni mwa manyando a mina;",
-        "A mi tuse ka lilato, Mulimu A y'o ba ni mina."
+        "Kana na fokola? Nya, ha ni li ku Jesu,",
+        "Moya wa ka wa taba hanili mwa pumulo ya Hae,",
+        "Ha ni na maata ni ye ndami ku Jesu,",
+        "Mwa lizoho la Hao wa ni sileleza."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Muta lu ... kopana, fa pili a Mulena;",
-        "Muta lu ... kopana, mulimu a y'o ba ni mina."
+        "Nya ha ni nosi, Nya ha ni nosi,",
+        "Nya ha ni nosi, Nya ha ni nosi,",
+        "U sepisize kuli Ha na ku ni siya ni nosi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mulimu A y'o ba ni mina, A mi bonise muhau,",
-        "A zwise ku shwa ku mina, Mulimu a y'o ba ni mina."
+        "Cwan'i? ni litele, U li  ni litele,",
+        "Na komoka, kin' Mulena ha liyeha,",
+        "Nyakalalo ye sa konwi ku taluswa,",
+        "Mutomo o munde o maata, tabo ya Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Muta lu ... kopana, fa pili a Mulena;",
-        "Muta lu ... kopana, mulimu a y'o ba ni mina."
+        "Nya ha ni nosi, Nya ha ni nosi,",
+        "Nya ha ni nosi, Nya ha ni nosi,",
+        "U sepisize kuli Ha na ku ni siya ni nosi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

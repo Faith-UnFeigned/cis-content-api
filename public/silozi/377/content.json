@@ -1,40 +1,53 @@
 {
   "index": "377",
   "number": 377,
-  "title": "Zazi La Pumulo",
+  "title": "Ni Ta Ku Latelela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Zazi la pumulo lwa katulusiwa,",
-        "Mwa ku nahana hahulu, lu fe puka ya nca."
+        "Ni ta ku latelela kakuli wa ni biza,",
+        "Ni ta ka tabo, sepo, ku ni isa kwa hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni latelele, Ni latelele,",
+        "Ni latelele, ko ni isa ten'."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ki zazi la kozo ye taza lipilu;",
-        "Mififili i fele, mandinda a kuze."
+        "Meto ni ha sa boni, mautu ni ha keluha,",
+        "Kapa ha ni fokola, U ya maata ku na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ni latelele, Ni latelele,",
+        "Ni latelele, ko ni isa ten'."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Zazi la tapelo lu te ku Mulimu;",
-        "Lipilu li nanuliwe, ta lu be ni Wena."
+        "Ha ni ba mwa maswabi, mi libi li ni teezi,",
+        "Ni ta ba ni bundume, ha ni latelela."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Zazi le li tuna, lufe moya Wa Hao,",
-        "Zusa bafu ba lumbeke, Mutuli wa lifu."
+        "Ni latelele, Ni latelele,",
+        "Ni latelele, ko ni isa ten'."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

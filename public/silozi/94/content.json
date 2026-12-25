@@ -1,38 +1,53 @@
 {
   "index": "094",
   "number": 94,
-  "title": "Kena, Kena, Kena",
+  "title": "Ndu Yaka Ya Sabata",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kena, kena, kena! Ndate Ya maata!",
-        "Lwa ku lumba i Sali kakusasana;",
-        "Kena, kena, kena! Ya musa, Ya maata!",
-        "Ndate ya busa mita ni mita"
+        "Ee, sikolo sa Sabata! Na si lata sona;",
+        "Pilu yaka ya si bata, ki sikolo sa ka."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde bwa Sabata! Mwa ndu ya Mulena!",
+        "Pilu ya ka ya si lata, ki sikolo sa ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kena, kena, kena! Ee, mang'eloi!",
-        "A nza showelela pila lubona;",
-        "Bo lule bo lule ba lapela Wena;",
-        "Wa kale, Wa cwale, Wa kamita"
+        "Ki hona mo' pilu ya ka, ne supezwa nzila;",
+        "Hona mo na bata bunde, na fumana munzi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde bwa Sabata! Mwa ndu ya Mulena!",
+        "Pilu ya ka ya si lata, ki sikolo sa ka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kena, kena, kena! U ipatile!",
-        "Ni haili u sa boniwi ki mutu;",
-        "Kono U kenile, ha kun a u sili,",
-        "Ya maata, Ya lilato ni tweko."
+        "Hona mo Jesu n'a yemi, U nze ami biza,",
+        "U nz'a li ni kete yena, mwa ndu ya Mulena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bunde bwa Sabata! Mwa ndu ya Mulena!",
+        "Pilu ya ka ya si lata, ki sikolo sa ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

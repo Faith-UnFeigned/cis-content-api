@@ -1,40 +1,72 @@
 {
   "index": "113",
   "number": 113,
-  "title": "Ku Munati Cwani",
+  "title": "Jesu Wa Biza Ka Bunolo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Li munati cwani lizazi, lifita a mang'wi;",
-        "Ha lu siya za lifasi, lu te ku Mulimu."
+        "Jesu U nz'a ku biza ka bunolo, u biza wena ni na.",
+        "U yemezi fa munyako wa pilu, \"yemezi wena nina\"."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta hae (ta hae) ta hae (ta hae),",
+        "Ba ba katezi ta hae, Jesu U nz'a ku biza ka bunolo,",
+        "Mu eza libi ta hae."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ku munati ku lapela kuli lu swalelwe;",
-        "Mi ka sepo luli, ''Ndate ya kwa lihalimu'."
+        "Kin'i ha u hana Jesu ha biza, ha biza wena ni nina,",
+        "Lu hanelan' ku utwa muhau, muhau wa hao ni na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta hae (ta hae) ta hae (ta hae),",
+        "Ba ba katezi ta hae, Jesu U nz'a ku biza ka bunolo,",
+        "Mu eza libi ta hae."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Manzwi a mande a kozo, a tisa swalelo;",
-        "Mi a tusa ya inyaza, ku ya kwa halimu."
+        "Nako i akufile mi ya fela, 'felela wena ni na,",
+        "Miluti yak u shwa kwa luna ya ta, I tela wena ni na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta hae (ta hae) ta hae (ta hae),",
+        "Ba ba katezi ta hae, Jesu U nz'a ku biza ka bunolo,",
+        "Mu eza libi ta hae."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Haiba lu sin a maata, ku i zwisa sibi,",
-        "Yena ya bona mwa pilu, u ka lu hauhela."
+        "Hupula ka sepiso ye makaza, ye sepisizwe luna;",
+        "Ni ha lu fosize wa lu swalela, 'swalela wena ni na."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ta hae (ta hae) ta hae (ta hae),",
+        "Ba ba katezi ta hae, Jesu U nz'a ku biza ka bunolo,",
+        "Mu eza libi ta hae."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

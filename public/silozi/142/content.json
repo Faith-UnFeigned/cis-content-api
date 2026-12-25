@@ -1,68 +1,40 @@
 {
   "index": "142",
   "number": 142,
-  "title": "Likezo Ni Miliko",
+  "title": "Ku Munati Cwani",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Likezo, miliko ha li fela,",
-        "Mi ni li fa likamba le linde,",
-        "Ni be ku Yena Ye ni lolisa,",
-        "Ni ka ba ni tabo ya kamita."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni ta ba ni nyakalalo",
-        "ALTO ; (Ni ta ba ni nyakalalo)",
-        "Nyakalalo, Nyakalalo",
-        "Ha ni ta mu bona sifateho,",
-        "Ki nyakalalo, ki nyakalalo."
+        "Li munati cwani lizazi, lifita a mang'wi;",
+        "Ha lu siya za lifasi, lu te ku Mulimu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ka mpo ya sishemo sa kamita,",
-        "Ni filwe sibaka kwa halimu,",
-        "Ku baten' ni ku yo mu bata,",
-        "Ni ka ba ni tabo ya kamita."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ni ta ba ni nyakalalo",
-        "ALTO ; (Ni ta ba ni nyakalalo)",
-        "Nyakalalo, Nyakalalo",
-        "Ha ni ta mu bona sifateho,",
-        "Ki nyakalalo, ki nyakalalo."
+        "Ku munati ku lapela kuli lu swalelwe;",
+        "Mi ka sepo luli, ''Ndate ya kwa lihalimu'."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ba latiwa ba ka yo ba kwa ten',",
-        "Nyakalalo i ka ba ye tuna,",
-        "Ha ni ka bona lumenyo lwa Hae,",
-        "Ni ka ba ni tabo ya kamita."
+        "Manzwi a mande a kozo, a tisa swalelo;",
+        "Mi a tusa ya inyaza, ku ya kwa halimu."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Ni ta ba ni nyakalalo",
-        "ALTO ; (Ni ta ba ni nyakalalo)",
-        "Nyakalalo, Nyakalalo",
-        "Ha ni ta mu bona sifateho,",
-        "Ki nyakalalo, ki nyakalalo."
+        "Haiba lu sin a maata, ku i zwisa sibi,",
+        "Yena ya bona mwa pilu, u ka lu hauhela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

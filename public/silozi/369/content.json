@@ -1,53 +1,38 @@
 {
   "index": "369",
   "number": 369,
-  "title": "Ya Swanela Ngunyana",
+  "title": "A Mu Zuhe Ba Kreste",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ya swanela Ngunyana, Ya swanela Ngunyana",
-        "Ya swanela Ngunyana, Ne 'shwile."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kanya haleluya; tumbo haleluya,",
-        "Kanya haleluya, Ngunyana."
+        "Masole muzuhe munge liswaniso,",
+        "Mulimu u mu fa maata ka Jesu Mwan'a Hae,",
+        "Tiyelen' ku yena ni mwa maata a Hae,",
+        "Ya sepile maata a Hae, u ta koma luli."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulena muso ute, feza maata a sibi,",
-        "Jesu akufa ku ta, Ngunyana."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kanya haleluya; tumbo haleluya,",
-        "Kanya haleluya, Ngunyana."
+        "Yemen' he mutiye, ni ka maata a Hae,",
+        "Mi mu itukiseze ndwa, ka sapalo sa Hae,",
+        "Ha se ku lukile, butata bu fela,",
+        "Se u ta koma ka kreste, u yeme u tiile."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu mu utwe kamita, a latwe, a lumbekwe,",
-        "Mane lu fite Sione, Ngunyana."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kanya haleluya; tumbo haleluya,",
-        "Kanya haleluya, Ngunyana."
+        "Ha u nze u tiya, lwana u lapele;",
+        "Hataka maat'a lififi, hapa ndwa ka zazi,",
+        "Moya A bize masole, mu tahe balwani,",
+        "Ku fitela Jesu A ta, ku to nga lindume."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,53 +1,38 @@
 {
   "index": "277",
   "number": 277,
-  "title": "Ni Etelele Mupulusi",
+  "title": "Etelela Liseli Le Linde",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena etelela, ni si latehi nzila,",
-        "Na iketa ku Wena, mi ni be mwa lilato."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Etelela Mupulusi ka bunolo,",
-        "Etelela ka musa, mwa nzila kamukana."
+        "Liseli le linde etelela mwa lififi,",
+        "Ku lififi, ni kwa hule ni hae, etelela,",
+        "Ni zamaise, ha ni tokwi pono,",
+        "Ya kwahule, kono ya kaufi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U sisabelo sa ka, mandinda a halifa,",
-        "Na iketa ku Wena, ki Wena sepo yaka."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Etelela Mupulusi ka bunolo,",
-        "Etelela ka musa, mwa nzila kamukana."
+        "Kale ne ni sa lapeli kuli; etelela,",
+        "Ne ni iketela nzila ya ka, etelela,",
+        "Ne ni kumusa ni sa sabi,",
+        "Si hupuli myaha ya kwa kale."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Jesu ni etelele ni mwa hal'a miliko,",
-        "Ni ta fita halimu, ko ku sina sililo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Etelela Mupulusi ka bunolo,",
-        "Etelela ka musa, mwa nzila kamukana."
+        "Maat'a Hao a ni tusize, a sa etelela,",
+        "Mwa mabumbu, linuka, mwa macwe, mane bu se,",
+        "Mang'eloi ha ta ni menyeza,",
+        "A o ne ni a latile kale."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

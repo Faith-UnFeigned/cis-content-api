@@ -1,65 +1,38 @@
 {
   "index": "354",
   "number": 354,
-  "title": "U Si Ke Wa Itatula",
+  "title": "Jesu U Yemi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "U si itatuli, musebezi tuna;",
-        "O zwa kwa 'lihalimu, ku Mulena Jesu,",
-        "Yona memo ya Hae, u nze u i fiwa,",
-        "U i amuhele, u mu sebeleze."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ta 'he 'n' (cwale) u si itatuli;",
-        "Ta 'he 'n' (cwale) u ta sebeliswa.",
-        "U si itatuli 'halimu lit a li,",
-        "Wa hana tumo ye, ha u yi halimu."
+        "Bona Jesu U yemi fa pil'a munyako,",
+        "U yemi, U litezi, kuli U to kena;",
+        "Maswabi ki a luna ba ba li lu ba Hae,",
+        "Ki maswabi ku luna, ha lu Mu yemisa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U si itatuli, Mulena wa biza;",
-        "Ha unze u hana, u mu utwe cwale,",
-        "Masimw'a buzwize, bakutuli ba kai?",
-        "U itumelele, ku mu sebeleza."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ta 'he 'n' (cwale) u si itatuli;",
-        "Ta 'he 'n' (cwale) u ta sebeliswa.",
-        "U si itatuli 'halimu lit a li,",
-        "Wa hana tumo ye, ha u yi halimu."
+        "Mulena Wa kokota, bo U holofezi,",
+        "Ni kuwani ya miutwa, ni mioko kwa pata,",
+        "'Lato le li komosa, ki la tibelo,",
+        "Sibi se si akufa ku kwala munyako."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U si itatuli, kozi i tab a ten';",
-        "Ku nyefula 'lato, ha li na ku kuta,",
-        "Ha u sa kupiwa, u supezwa nzila,",
-        "Jesu ha ku kupa, u ta ku swalela."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ta 'he 'n' (cwale) u si itatuli;",
-        "Ta 'he 'n' (cwale) u ta sebeliswa.",
-        "U si itatuli 'halimu lit a li,",
-        "Wa hana tumo ye, ha u yi halimu."
+        "Jesu U sa lukupa ka buikokobezo,",
+        "Ni mi shwezi banake, Mu ni nyandisezan'?",
+        "Mulena lu swabile, lwa kwalula cwale,",
+        "Mupulusi U kene, si lu siyi hape."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

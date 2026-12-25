@@ -1,32 +1,59 @@
 {
   "index": "148",
   "number": 148,
-  "title": "Liseli Le Li Nde",
+  "title": "Kai Ni Kai Ni Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Zazi la Sabata bunde! Ni mataseli a lona,",
-        "Nako yeo ni siya 'fasi, na fufiswa ka tumelo."
+        "Kai ni kai ni Jesu ni ka Zamaya,",
+        "Kai ni kai kwa ni isa mwa lifasi,",
+        "Kai ni kai kw siyo tabo ya fela,",
+        "Kai ni kai ni Jesu na ha ni sabi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kai ni kai, kai ni kai, ha ni na sabo,",
+        "Kai ni kai ni Jesu ni ka Zamaya."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Nako ye nde ya pumulo ya pumulisa mwa 'lato;",
-        "Linako ha li nze liya, ni bona za kwa halimu."
+        "Kai ni kai ni Jesu ha ni nosi nya,",
+        "Batu ba ni kenda, Yena ki wa ka;",
+        "Ni ha A ni isa nzila ze tata,",
+        "Kai ni kai ni ki ndu ya tabo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kai ni kai, kai ni kai, ha ni na sabo,",
+        "Kai ni kai ni Jesu ni ka Zamaya."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Nako se i kusufala, musipili u ka fela,",
-        "Lu opelange kamita, la Sabata ye sa feli."
+        "Kai ni kai ni Jesu ni ka lobala,",
+        "Ha lififi li ni bea mwa hali,",
+        "E, ni ta zuha ni sa yambaeli,",
+        "Kai ni kai ni Jesu i ta ba mwa hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kai ni kai, kai ni kai, ha ni na sabo,",
+        "Kai ni kai ni Jesu ni ka Zamaya."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

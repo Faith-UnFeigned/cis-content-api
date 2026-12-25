@@ -1,48 +1,101 @@
 {
   "index": "203",
   "number": 203,
-  "title": "Mulena Kakusasana",
+  "title": "Muomba-ombi U Tile",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu, utwa kakusasa',",
-        "Ku opela kwa ka;",
-        "Ni ku fa tapelo ya ka,",
-        "Ni talima wena."
+        "Lu ha sanye manzwi ko ku na ni batu,",
+        "Ba ba tokwa tuso, ba ba mwa manyando,",
+        "Huwelezen' mina, bana ba Mulimu, moya sa fitile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki yo muyemeli, ki yo muyemeli,",
+        "Ya zwa kwa halimu,",
+        "Ku Ndate Mulimu, a ku patalazwe,",
+        "Ko ku na ni batu, ki yoo muyemeli."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kwa halimu kwa ile ten',",
-        "Ku lu lapelela;",
-        "Ni ku isa ku Ndatahe,",
-        "Lipina za luna."
+        "Cwale se bu sile, se li musihali,",
+        "Halimw'a malundu zazi la akufa,",
+        "Muyemeli ki yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki yo muyemeli, ki yo muyemeli,",
+        "Ya zwa kwa halimu,",
+        "Ku Ndate Mulimu, a ku patalazwe,",
+        "Ko ku na ni batu, ki yoo muyemeli."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Moya, u to ni supeza,",
-        "nzila yak u luka;",
-        "kamukana ze ni eza,",
-        "U ni lukiseze."
+        "Mu bone Mulena, u ta ni puluso,",
+        "Ya ba ba hapilwe, u to ba pulusa,",
+        "Ba zwe mwa lififi, mi ba 'ne ni tulo,",
+        "Mupulusi ki yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki yo muyemeli, ki yo muyemeli,",
+        "Ya zwa kwa halimu,",
+        "Ku Ndate Mulimu, a ku patalazwe,",
+        "Ko ku na ni batu, ki yoo muyemeli."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ba ba lata Wena, Jesu,",
-        "Ba ta kutisezwa;",
-        "Ndate Wa ba sileleza,",
-        "Ka mukekecima."
+        "'Lato la butokwa, lilimi le laka;",
+        "Li ka li bulela kwa batu ba ba shwa,",
+        "Na mueza libi, ka musa tuna wo,",
+        "Ni swane ni Yena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki yo muyemeli, ki yo muyemeli,",
+        "Ya zwa kwa halimu,",
+        "Ku Ndate Mulimu, a ku patalazwe,",
+        "Ko ku na ni batu, ki yoo muyemeli."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Opela hahulu, utwahaza linzwi,",
+        "Basepehi bona bat a lu alaba,",
+        "Ka manzwi a 'lato, pina ye sa feli,",
+        "Ki yo muyemeli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Ki yo muyemeli, ki yo muyemeli,",
+        "Ya zwa kwa halimu,",
+        "Ku Ndate Mulimu, a ku patalazwe,",
+        "Ko ku na ni batu, ki yoo muyemeli."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

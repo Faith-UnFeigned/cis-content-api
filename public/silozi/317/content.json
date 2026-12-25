@@ -1,53 +1,48 @@
 {
   "index": "317",
   "number": 317,
-  "title": "Pizo Ya Buiswalo",
+  "title": "Mulimu Wa Zamaisa, Lwa Taba",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Si nwi bucwala, balukuluhi, utwa kupo ya naha,",
-        "Naha ya henu i bata tuso, mu te balukuluhi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Shenja sila mwa naha, shenja puso ya sona;",
-        "Shenja sila mwa naha, shenja puso ya sona."
+        "Lwa taba ku ziba kuli Mulimu wa Zamaisa,",
+        "U eza buiketelo, ku fa tabo nji maswabi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mu zwe mwa minzi musiye mandu, mu puluse matahwa,",
-        "Manduna a be a sepahala, lindume ze sa sabi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Shenja sila mwa naha, shenja puso ya sona;",
-        "Shenja sila mwa naha, shenja puso ya sona."
+        "Ku yak eta nzila ya Hae, U li u bona liseli,",
+        "Kono ha zamaya ten', u zamaya mwa bumaswe."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ehe! Ki fa lu yemi, lu kopani hamoho,",
-        "Mi mwa buiswalo lu sa fokoli! Lu itamile cwalo."
+        "Mulimu u ziba nzila ye lu isa kwa mubuso,",
+        "U ziba tabo ya luna, ni matuku, a fuyola."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Shenja sila mwa naha, shenja puso ya sona;",
-        "Shenja sila mwa naha, shenja puso ya sona."
+        "Mi ha lu kena mwa lifu, balikani ha ba tulwa,",
+        "Mi Yena Yan a ni maata, luya 'moho mwa libita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "U tiyele ku Mulimu, mi u sepe linzwi la Hae,",
+        "Nzila ni ha i li maswe, u etelela kamita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

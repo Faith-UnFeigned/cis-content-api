@@ -1,68 +1,64 @@
 {
   "index": "304",
   "number": 304,
-  "title": "Ni Wa Hao Jesu",
+  "title": "Mwanahesu Sepahala",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni wa hao Jesu, mi ni utwa linzwi la Hao li ni biza:",
-        "Ni shukelwa ku ba ni tumelo, ni amuhele Wena."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U ni hohe, hoha Mulena, nit e kwa sifapano;",
-        "U ni hohe- hoha, hoha Mulena, Mulena, wena ya n'a ni shwezi."
+        "Mwanesu sepahala Jesu wa ta,",
+        "Yena ye ne lu yemezi,",
+        "Cwanun'u fa se lu ta kena mwa Hae,",
+        "Lu bine pina ya tulo,",
+        "Mwanesu sepahala! Cwale kin',",
+        "Ku sa sepahala cwana,",
+        "Ku ya lu latile hakana-kana,",
+        "Ya shwezi ku lu pulusa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni ipa sinca ku Wena Jesu, ka maata a ma tuna,",
-        "Moya wa ka u libe ku Wena, ni eze tato ya Hao."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U ni hohe, hoha Mulena, nit e kwa sifapano;",
-        "U ni hohe- hoha, hoha Mulena, Mulena, wena ya n'a ni shwezi."
+        "Mwanesu sepahala munzi wo,",
+        "O ezelizwe ba ba nde,",
+        "Minyako i yemezi ku kwalulwa,",
+        "Ni ku ku amuhela ten',",
+        "Sepahala, ha lu na ku liyeha,",
+        "Mwa mukatala wa luna,",
+        "Nako ya maswabi i se i fela,",
+        "Zazi la lu pazulela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "I munati cwan' nako ye ni li fa pila Mulen'a ka,",
-        "Ha ni kubama ku ku lapela, ni ambola ni Wena."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U ni hohe, hoha Mulena, nit e kwa sifapano;",
-        "U ni hohe- hoha, hoha Mulena, Mulena, wena ya n'a ni shwezi."
+        "Mwanesu sepahala wa ta cwale,",
+        "Mubupi ya na ni maata,",
+        "U taha nib o lule ba mang'eloi,",
+        "Ba sweli nzalu ya tulo,",
+        "Mwanesu sepahala! U ta utwa,",
+        "Mupulusi wa hao A li,",
+        "Ki hande mutanga ya sepahala,",
+        "U tabe ni Mulen'a hao."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Li teni li lato le li tuna, le lu sa utwisisi,",
-        "Ku na ni tabo ye ni sa zibi, kwa munzi wa bulena."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U ni hohe, hoha Mulena, nit e kwa sifapano;",
-        "U ni hohe- hoha, hoha Mulena, Mulena, wena ya n'a ni shwezi."
+        "Mwanesu sepahala nako yote,",
+        "I ta bonisa za bunde,",
+        "Lumenyo ha lu ta takula mioko,",
+        "U ta apala mushukwe,",
+        "Mwanesu sepahala! Sepo iten',",
+        "Ye yemezi ba ba tuzi,",
+        "Ku yo busa ni ba ba pulusizwe,",
+        "Ku na ni Jesu kamita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

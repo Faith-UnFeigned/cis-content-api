@@ -1,68 +1,48 @@
 {
   "index": "095",
   "number": 95,
-  "title": "Ki Bunde Ku Sepa Jesu",
+  "title": "U Lu Lisize Mwa Viki Yen'wi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ki bunde ku sepa Jesu, ku kolwa linzwi la Hae,",
-        "Ku sepa sepiso ya Hae, ku ziba 'Jesu u li;'"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Jesu, Jesu, na Mu sepa, ni se ni mu likile;",
-        "Jesu, Jesu, Jesu waka! Ni fe maa'ta ku sepa."
+        "Mwa viki kamukana lu lisizwe ki Ndate;",
+        "A lubate mbuyoti mwa ndu ya Hae kacenu;",
+        "Ki 'zazi le li tuna, le li fita a man'wi,",
+        "Ki 'zazi le li tuna, le li fita a man'wi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ki bunde ku sepa Jesu, ku sepa mali a Hae;",
-        "Ka tumelo ni tapiswe, mwa mali a folisa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Jesu, Jesu, na Mu sepa, ni se ni mu likile;",
-        "Jesu, Jesu, Jesu waka! Ni fe maa'ta ku sepa."
+        "Ha lu bata muhau ka libizo la Jesu,",
+        "Bonisa pata ya Hao, zwisa libi za luna;",
+        "Lu tuhele za luna, lu pumule kacenu;",
+        "Lu tuhele za luna, lu pumule kacenu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ee, bunde ku sepa Jesu, ku tuhela ze maswe;",
-        "Ku amuhela bupilo, ni pumulo ni tabo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Jesu, Jesu, na Mu sepa, ni se ni mu likile;",
-        "Jesu, Jesu, Jesu waka! Ni fe maa'ta ku sepa."
+        "Lu til'o ku tumisa, lu kopane ni wena,",
+        "Lu bone kanya ya Hao, Ha lu li mwa ndu ya hao;",
+        "Mulena lu utwise mukiti wa kamita,",
+        "Mulena lu utwise mukiti wa kamita."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ni ta bile ku ku sepa, mulikani yo munde;",
-        "Na ziba kuli U ku 'na, ni kwa mafelelezo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Jesu, Jesu, na Mu sepa, ni se ni mu likile;",
-        "Jesu, Jesu, Jesu waka! Ni fe maa'ta ku sepa."
+        "Manzwi a Evang'eli a tuse balumeli;",
+        "U atise miselo, pilaelo lifele;",
+        "Sabata i be cwalo, mane lu te ku wena,",
+        "Sabata i be cwalo, mane lu te ku wena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

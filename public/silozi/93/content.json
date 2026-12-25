@@ -1,52 +1,38 @@
 {
   "index": "093",
   "number": 93,
-  "title": "Kaufi-ufi",
+  "title": "Lizazi La Pumulo Ni Tabo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kaufi-ufi ni Mulena",
-        "Ni nge Mulena Jesu ya latwa,",
-        "Ni suteleze fa sifuba;",
-        "Ni sileleze, mi ni pumule;",
-        "Ni sileleze, mi ni pumule;"
+        "Lizazi la pumulo, 'zazi la ku taba,",
+        "Mulyani wa maswabi, le linde hahulu;",
+        "Ka lona ba lumeli ba ba mu lapela,",
+        "Ba bina 'U kenile,' ku Ndate wa mita."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kaufi-ufi , ni t'a feela,",
-        "Ni sin a sitabelo ku Jesu,",
-        "Pilu ki ye ye na ni pako;",
-        "U ni tapise mwa mali a Hao,",
-        "U ni tapise mwa mali a Hao."
+        "U likamba le linde, le li tokomezwi,",
+        "U simu ye nwisezwa, ka mezi a mande,",
+        "U siliba se sinde, sa ba ba nyolilwe,",
+        "Ki fo lu nangelela, naha ya sepiso."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kaufi-ufi, Jesu ni nge'",
-        "Mi ni toya sibi ni bumaswe,",
-        "Minyaka ya ten' na i siya",
-        "Ni fe Jesu ya na takisizwe;",
-        "Ni fe Jesu ya na takisizwe."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Kaufi-ufi, ha ni pila,",
-        "Mi sepo ya ka i be mwa kanya,",
-        "Ni ka lilimo ze sa feli,",
-        "Ni be kaufi ni pulusiwe,",
-        "Ni be kaufi ni pulusiwe."
+        "Lizazi le linde-nde, 'zazi la lilato,",
+        "Zazi la ku hupula, za kwa litooma;",
+        "Lu fumana muhau; ka lizazi leo,",
+        "Lu sa bata pumulo mwa mandu a mande."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

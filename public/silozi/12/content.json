@@ -1,72 +1,68 @@
 {
   "index": "012",
   "number": 12,
-  "title": "Ba Kai Ba Kutuli",
+  "title": "Ku Na Ni Siliba",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ba kai bakutuli ba ba tisa man'ata a mande a zwa 'simu,",
-        "Kutulen' ka litipa za niti, mu sebeze mane Jesu A te."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ba ba kutula bona ba kai?",
-        "Ba to sebeleza Jesu mwa simu;",
-        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
+        "Bona siliba sa mali, A zwile ku Jesu;",
+        "Lisinyi ze nwela mwa ten', Li tapa milatu,",
+        "Li tapa milatu, li tapa milatu;",
+        "Lisinyi ze nwela mwa ten', li tapa milatu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Zwelen' lipatelo mu ba zume, mabele a ten' hala lihula,",
-        "Kenen' linzila mi mu ba tise, mu ba putele hae kwa halimu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ba ba kutula bona ba kai?",
-        "Ba to sebeleza Jesu mwa simu;",
-        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
+        "'sholi la taba ku bona, sona siliba se;",
+        "Ni 'na ya swana ni yena, Ni tapise libi.",
+        "Ni tapise libi, Ni tapise libi;",
+        "Ni 'na ya swana ni yena, Ni tapise libi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Masimu a buzwize kai ni kai, lifasi li yemezi kutulo,",
-        "Bakutuli ki ba ba nyinyani, mi musebezi ki o mutuna."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ba ba kutula bona ba kai?",
-        "Ba to sebeleza Jesu mwa simu;",
-        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
+        "Mawe, Jesu, mali a hao, H'a na ku fokola;",
+        "Mane batu ba Mulimu, ba y'o liululwa;",
+        "Ba y'o liululwa, ba y'o liululwa.",
+        "Mane batu ba Mulimu ba y'o liululwa."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mina batu mute ni litipa, mu kubukanye mabele 'moho;",
-        "Sebezen' mane Jesu a tahe, mu to abelwa kwa tabo ya Hae."
+        "Ka sepo ni boni mali, A zwa mwa man'iba;",
+        "Ni ambola za lilato, Mane muta ni shwa.",
+        "Mane muta ni shwa, Mane muta ni shwa;",
+        "Ni ambola za lilato, Mane muta ni shwa."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 5,
       "lines": [
-        "Ba ba kutula bona ba kai?",
-        "Ba to sebeleza Jesu mwa simu;",
-        "Ki man' ya tusa, ku kutula mabele 'simu ya Mulena."
+        "Jesu wa ni lukiseza, ni ha ni li maswe;",
+        "Tifo ya mali a Jesu, Bupilo ka mita,",
+        "Bupilo ka mita, Bupilo ka mita;",
+        "Tifo ya mali a Jesu, Bupilo ka mita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Pina i ten' ye munati, ye nit a opela;",
+        "Muta lilimi le la ka, li zwa mwa libita.",
+        "li zwa mwa libita, li zwa mwa libita;",
+        "Muta lilimi le la ka, li zwa mwa libita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

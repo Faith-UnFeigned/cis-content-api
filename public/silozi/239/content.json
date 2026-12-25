@@ -1,52 +1,64 @@
 {
   "index": "239",
   "number": 239,
-  "title": "Mutomo O Maata",
+  "title": "U Katezi Nji",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mutomo o maata, mina ba Jesu,",
-        "O mu bulukezwi mwa linzwi la Hae!",
-        "Hape u ta li ni ku fita cwalo,",
-        "Mina ba ba sabezi ku Mulena,",
-        "Mina ba ba sabezi ku Mulena."
+        "U katezi, u zwafile, u tomohile?",
+        "Jesu uli, 'ta kuna u pumule'."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha ni ku luma ku sila linuka,",
-        "Mezi a manyando ha' ku tibisi;",
-        "Ni tab a ni wena ku to ku tusa,",
-        "Ku ku lamulela mwa mikatazo,",
-        "Ku ku lamulela mwa mikatazo."
+        "Na , U na ni lisupo ze ta ni bonisa?",
+        "Ki ya na ni man'iba mwa mazoho"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha u fita mwa nzila ya miliko,",
-        "Ni ta ku fa muhau-tuna wa ka;",
-        "Ha u na ku likwa, ni lela feela,",
-        "Ku feza ze maswe, wena u kene,",
-        "Ku feza ze maswe, wena u kene."
+        "U na ni mufapatoho wa bulena nji?",
+        "Ee, u ten' kono ki wa miutwa."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "mutu ya ka yendemena ku Jesu,",
-        "Ha ni mu siyeli lubeta lwa hae,",
-        "Mutu yo, ni ha Satani a lika,",
-        "Ha ni na ku mu yumba ni ka muta,",
-        "Ha ni na ku mu yumba ni ka muta."
+        "Ha ni mu latelela, nit a fumana n'i?",
+        "Matomola, maswabi, ni sililo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ha ni ina ku Yena ni ta fumana n'i?",
+        "U ta pumula buse bwa Jordani."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ha ni li, 'ni amuhele', u ta hana nji?",
+        "Ha na ku hana ku yak u ile."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 7,
+      "lines": [
+        "Ha ni mu mamela U ka ni fuyola nji?",
+        "Balumeli, balutiwa bali, ee."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

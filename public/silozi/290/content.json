@@ -1,68 +1,71 @@
 {
   "index": "290",
   "number": 290,
-  "title": "Ni Mwa Nzila Ye Kambama",
+  "title": "Ki Tabo Ku Sebeleza Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni mwa nzila ye kambama, na kambama nako yote,",
-        "Ni zamaya ni lapela, Jesu ni fite ku Wena."
+        "Ki tabo ku sebeleza Jesu,",
+        "Ku y'o sebeza ka ku lata,",
+        "Za na lutomezi kamukana,",
+        "Lu ta li sebeza ka sepo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U ni yemise Mulena, fa mubu wow a 'halimu,",
-        "Mulena ni kambamise, ni tahe fo ku pahami."
+        "Lu y'o sebeza, luye ka tabo, luye ka tabo",
+        "T & B;",
+        "(Lu y'o sebeleza Jesu, luye ka tabo, Ee, luye ka tabo)",
+        "Lu y'o sebeza, mwa simu ya Mulena.",
+        "T & B;",
+        "(Lu y'o sebeza, mwa simu ya Mulena)."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha ni lakazi ku ina mo, mo ku tezi linonge",
-        "Ba bang'wi ni ha ba ina, na ni lata lihalimu."
+        "Lu bulele litaba ka tabo,",
+        "Za lilato la Hae kwa batu;",
+        "Jesu ya kanya inge Ndatahe,",
+        "U ta lu fa litohonolo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U ni yemise Mulena, fa mubu wow a 'halimu,",
-        "Mulena ni kambamise, ni tahe fo ku pahami."
+        "Lu y'o sebeza, luye ka tabo, luye ka tabo",
+        "T & B;",
+        "(Lu y'o sebeleza Jesu, luye ka tabo, Ee, luye ka tabo)",
+        "Lu y'o sebeza, mwa simu ya Mulena.",
+        "T & B;",
+        "(Lu y'o sebeza, mwa simu ya Mulena)."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni lakaza lihalimu fa, satani wa kataza,",
-        "Ka tumelo ni utwile lipina za ba sepehi."
+        "Lu latelele Mulena hande,",
+        "Lu zamaye mwa nzila ya Hae;",
+        "Ku isa batu ku Mupulusi,",
+        "Ku ba supeza ku Ngunyana."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U ni yemise Mulena, fa mubu wow a 'halimu,",
-        "Mulena ni kambamise, ni tahe fo ku pahami."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ni bata ku ya 'halimu, kuli ni yo bu ha kanya,",
-        "Na lapela ku fitela ni fumana lihalimu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "U ni yemise Mulena, fa mubu wow a 'halimu,",
-        "Mulena ni kambamise, ni tahe fo ku pahami."
+        "Lu y'o sebeza, luye ka tabo, luye ka tabo",
+        "T & B;",
+        "(Lu y'o sebeleza Jesu, luye ka tabo, Ee, luye ka tabo)",
+        "Lu y'o sebeza, mwa simu ya Mulena.",
+        "T & B;",
+        "(Lu y'o sebeza, mwa simu ya Mulena)."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

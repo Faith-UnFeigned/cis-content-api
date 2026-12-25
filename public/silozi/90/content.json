@@ -1,59 +1,40 @@
 {
   "index": "090",
   "number": 90,
-  "title": "Kana Ni N'ozwi",
+  "title": "Musebezi Wa Mazazi A Mang'wi A Silezi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena, ha nilati bufumu ni mali;",
-        "Ni lata lihalimu, ni kene mwa munzi;",
-        "Mwa buka ya mubuso, yende-nde hahulu,",
-        "Ni bulelele Jesu kana ni n'ozwi nji?"
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kana ni n'ozwi nji mwa buka ye sweu?",
-        "Mwa buka ya mubuso, kana ni n'ozwi nji?"
+        "Lu felize musebezi, yak ala Sabata yeng'wi;",
+        "Kuta, moyo, u to taba, ka zazi le li kenile."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulena libi zaka ki ze n'ata- n'ata;",
-        "Kono mali a Jesu a ta ni kenisa;",
-        "Kakuli mwa bibele ulu sepisize,",
-        "Nji liba ze fubelu, lita ba ze sweu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kana ni n'ozwi nji mwa buka ye sweu?",
-        "Mwa buka ya mubuso, kana ni n'ozwi nji?"
+        "Mu te lulumbe Mulena, Ya lufa pumulo ye nde;",
+        "Ku fiwa litohonolo, ka lona lizazi leo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Munzi wa ni o munde wa mandu a benya,",
-        "Bayahi ba apezi likubo ze sweu.",
-        "Ha ku keni bumaswe ku to sinya bunde,",
-        "Mang'eloi a lisa, kana ni n'ozwi nji?"
+        "Mi hupulo, buitumelo za luna li lumbe Jesu;",
+        "Lu fiwe pumulo yende, ye zibiwa ki ya lumezi."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Kana ni n'ozwi nji mwa buka ye sweu?",
-        "Mwa buka ya mubuso, kana ni n'ozwi nji?"
+        "Ku kuza koo kwa mwa pilu, ki sepiso ya pumulo,",
+        "Ye beezwi ba lumeli, maungulo a manyando."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

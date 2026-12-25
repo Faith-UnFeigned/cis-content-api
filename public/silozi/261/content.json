@@ -1,65 +1,53 @@
 {
   "index": "261",
   "number": 261,
-  "title": "Naleli Yende",
+  "title": "Musindi O Munde Wa Edeni",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Naleli ya taha busihu;",
-        "Ka kanya ye zwa kwa halimu,",
-        "Ya bonisa ba ba butali,",
-        "Ku to bona Mupulusi."
+        "Kwa Edeni yo munde-nde, ki pumulo yende;",
+        "Lipilu ze tomihile, li ikutwa hande."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Isa kanya. Isa kanya,",
-        "Ne 'benyeza fa malundu,",
-        "Isa kanya. Isa kanya,",
-        "Yona naleli ya puluso."
+        "Kwa Edeni yo munde-nde, munzi wa ba sepehi,",
+        "Han'ata ha ni lyangana, ni lola pumulo ye."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ba ziba ka linzwi la niti,",
-        "Ne li nako kuli i kanye,",
-        "Ba i latelela kwa hule,",
-        "Naleli yeo ne li Jesu."
+        "Fa pilu ya mulili yo, ku benya lizazi;",
+        "Mi mang'eloi a opela, a nza li kwahule."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Isa kanya. Isa kanya,",
-        "Ne 'benyeza fa malundu,",
-        "Isa kanya. Isa kanya,",
-        "Yona naleli ya puluso."
+        "Kwa Edeni yo munde-nde, munzi wa ba sepehi,",
+        "Han'ata ha ni lyangana, ni lola pumulo ye."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu ta latelela sina bao,",
-        "'seli le li polofitilwe,",
-        "Lu latelele 'seli la Hae,",
-        "Mane lu fite halimu."
+        "Kwa munzi wa Mupulusi, ni ba ba kenile;",
+        "Ku binwa lipina ze nca, mwa naha ya kanya."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Isa kanya. Isa kanya,",
-        "Ne 'benyeza fa malundu,",
-        "Isa kanya. Isa kanya,",
-        "Yona naleli ya puluso."
+        "Kwa Edeni yo munde-nde, munzi wa ba sepehi,",
+        "Han'ata ha ni lyangana, ni lola pumulo ye."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

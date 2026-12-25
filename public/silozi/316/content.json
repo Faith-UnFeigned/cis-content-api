@@ -1,48 +1,38 @@
 {
   "index": "316",
   "number": 316,
-  "title": "Pila Lubona Lwa Ndate",
+  "title": "Jesu Yo Munde",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Pila lubona lwa Ndate;",
-        "Macaba tumisen' tabo,",
-        "Jesu ki Yena Mulimu,",
-        "Wa bupa hape wa sinya."
+        "Jesu yo munde mubusi wa zote,",
+        "Mwan'a Mulimu ni mutu,",
+        "Ni ka ku lumba ni ku kuteke,",
+        "U kanya ni tabo ya ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ka maata a Hae A nosi;",
-        "A lu eza ka luzupa,",
-        "Lu yambaezi sina lingu,",
-        "Lwa kutiswa mwa mulaka."
+        "Likota ze nde, mabala a mande,",
+        "Ni ha li apezi bunde,",
+        "Jesu Wa fita, ki ya kenile,",
+        "Ya tabisa mwa maswabi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu yo kena ka lipina;",
-        "Lupahamise litumbo,",
-        "Lihalimu kamukana,",
-        "Li yo tala milumbeko."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Taelo ya Hae ki ye tuna",
-        "'Lato la Hae ki la mita;",
-        "Niti ya Hae i ta tiya,",
-        "Lilimi ha lit a fela."
+        "Bunde bwa zazi ni bunde bwa kweli,",
+        "Ni linaleli ze benya,",
+        "Jesu wa kanya, Jesu wa benya,",
+        "Ku fita ni mang'eloi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

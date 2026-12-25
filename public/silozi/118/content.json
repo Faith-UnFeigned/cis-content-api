@@ -1,40 +1,68 @@
 {
   "index": "118",
   "number": 118,
-  "title": "Ku Na Ni Sepo Ye Litohonolo",
+  "title": "Utwa Mupulusi Uli",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Sepo ye fuyozwi, ki ye tokwahala,",
-        "Ye fita buipi ni liluwo la lifasi."
+        "Ni utwa Mulena uli: 'ha u maata,",
+        "Litela, lapela, ni ku fe z'o tokwa.'"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu' lifile, na, ni mulatu,",
+        "Sibi ne sili kuna, u si tapisize."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ku na ni naleli ye lu etelela,",
-        "Ye kanyeza libita, ni ku tisa kozo ten',"
+        "Mulena' ka cwale, ni bona maat'a hao,",
+        "A zwisa matuku, a tapisa pilu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu' lifile, na, ni mulatu,",
+        "Sibi ne sili kuna, u si tapisize."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Linzwi le li lumba, ni ku zusa moya,",
-        "Li zwisa nonge li li, 'Mulimu U lilato,'"
+        "Ne ni sa swanelwi ki sishemo sa Hae",
+        "Ni tapise kubo, mwa mali a Jesu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu' lifile, na, ni mulatu,",
+        "Sibi ne sili kuna, u si tapisize."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Linzwi la kalvari, li li u swalezwi,",
-        "'seli la ni la sinulo, sepo ya Mulimu."
+        "Fa pil'a lubona, ni itikanezi,",
+        "Ni lule mushukwe, fa mautu  a Hae."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Jesu' lifile, na, ni mulatu,",
+        "Sibi ne sili kuna, u si tapisize."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

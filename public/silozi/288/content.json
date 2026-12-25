@@ -1,48 +1,59 @@
 {
   "index": "288",
   "number": 288,
-  "title": "Ni Lumbeka Sifapano",
+  "title": "Ba Fa Nubu Ku Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni lumbeka sifapano;",
-        "Sa ka nako ni nako,",
-        "Liseli la likande le,",
-        "Likopanela ten'."
+        "Ba fa nubu ku Jesu fa mautu a Hae,",
+        "Lilato la Mulena la i bisa bunde;",
+        "Likezo za sishemo, tuso kwa linjebwe,",
+        "Linubu kamukana, ne li sa nyaziwi."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tisa nubu ku Jesu, ya ta bona bunde,",
+        "U li 'nga pilu ya ka, I beye ku yena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha ni tahelwa ki bumai;",
-        "Kapa ku tokwa sepo,",
-        "Sifapano sa ni tiisa,",
-        "Si tezi kozo, tabo."
+        "Lu sa bali baban'wi, ne ku yemi njebwe,",
+        "A bona mo ba fela, linjebwe za lumbwa,",
+        "Mi a tala takazo ku fa nubu nyana,",
+        "Mawe! A sina sika fa pila Mulena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Tisa nubu ku Jesu, ya ta bona bunde,",
+        "U li 'nga pilu ya ka, I beye ku yena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lizazi ha li bonisa;",
-        "Kanya mwa nzila ya ka,",
-        "Ku benya kwa sifapano,",
-        "Ku ekeza liseli."
+        "Ki ha li; Mupulusi, na ziba U musa,",
+        "U nge se ni ta ku fa, pilu ye ya sibi,",
+        "Mulena Jesu a li; si nyefuli nubu,",
+        "Za bona ki ze tuna ya hao ya li fita."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Lifu mbuyoti, butuku;",
-        "Li liba sifapano;",
-        "Ku na ni kozo ye tuna,",
-        "Ni tabo ya kamita."
+        "Tisa nubu ku Jesu, ya ta bona bunde,",
+        "U li 'nga pilu ya ka, I beye ku yena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

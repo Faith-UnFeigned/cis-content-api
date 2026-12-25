@@ -1,48 +1,18 @@
 {
   "index": "084",
   "number": 84,
-  "title": "Jesu Waka Na Ku Lata",
+  "title": "Lumba Mung'a Limbuyoti",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu waka, na ku lata U waka,",
-        "Ka baka la Hao, ni siya libi;",
-        "Muliululi waka, U Mupulusi,",
-        "Kabe ni ku lata ku fita mita."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 2,
-      "lines": [
-        "Na ku lata Jesu, u ni latile,",
-        "U no ni lekile fa sifapano;",
-        "Na ku lata ka husi miutwa,",
-        "Kabe ni ku lata kufita mita."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 3,
-      "lines": [
-        "Na ku lata mwa bupilo ni lifu,",
-        "Na ku lumba ha ni sa nze ni pila;",
-        "Ni haili ha ni kauha moyo,",
-        "Kabe ni ku lata kufita mita."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Mwa mandu a kanya, a na ni tabo,",
-        "Ni ta yo ku lumba ni kwa halimu;",
-        "Ni ta yo bina ni husi ye benya,",
-        "Kabe ni ku lata kufita mita."
+        "Lumba mung'a limbuyoti;",
+        "Li bupiwa za lifasi;",
+        "Mang'eloi a Mu lumbe,",
+        "Ndate ni Mwana ni Moya."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

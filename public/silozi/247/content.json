@@ -1,38 +1,65 @@
 {
   "index": "247",
   "number": 247,
-  "title": "Na Bina Maata A Mulimu",
+  "title": "Kwa Halimu Tabo I Ten'",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Na bina za maata a Hae, A bupa malundu,",
-        "A na yalile mawate, A eza mbyumbyulu;",
-        "Ni bina za ngana ya Hae, ku toma lizazi;",
-        "Kweli i benya hahulu, Ee ni linaleli."
+        "Kwa halimu tabo i ten' kacenu,",
+        "Baken' sa mutu ya bakile;",
+        "U bone! Ndate Wa mu katanyeza,",
+        "U tabela mwana ya maswe."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kanya! Man'eloi a bina;",
+        "Ki kanya! Ku lila lilimba,",
+        "Ki bun'ata bwa ba ba liuluzwi,",
+        "Ba opela pina ya tabo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Na bina za musa wa Hae, ya lu file lico;",
-        "U ezize libupiwa, mi ali, ki ze nde.",
-        "Ze makaza za boniwa, ko ni isa meto!",
-        "Ha ni talima fa mubu, kappa kwa halimu."
+        "Kwa halimu tabo i ten' kacenu;",
+        "Muyambaeli u kutile;",
+        "Ee, mutu u lamu lezwi kwa sibi,",
+        "Mi u se a pepilwe sinca."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kanya! Man'eloi a bina;",
+        "Ki kanya! Ku lila lilimba,",
+        "Ki bun'ata bwa ba ba liuluzwi,",
+        "Ba opela pina ya tabo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Licalo ni lipalisa, li babaza Wena;",
-        "Malu a ta ni mang'ungwa ka taelo ya Hao.",
-        "Libupiwa zo pilisa, za liswa hande-nde;",
-        "Ha kuna ko lu sabela, Mulimu U kwa ten'."
+        "Tumisa mukiti, tabo i ten',",
+        "Mang'eloi, hasanyen' tabo,",
+        "Bulela litaba! Isa kwa hule!",
+        "Se ku pepilwe mutu hape."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Kanya! Man'eloi a bina;",
+        "Ki kanya! Ku lila lilimba,",
+        "Ki bun'ata bwa ba ba liuluzwi,",
+        "Ba opela pina ya tabo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

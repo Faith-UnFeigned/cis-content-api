@@ -1,59 +1,44 @@
 {
   "index": "374",
   "number": 374,
-  "title": "Yo Ya Taha Ki Man'i",
+  "title": "Maata Mwa Linzwi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Yo ya taha ki man', ya zwa mwa libala,",
-        "A tabilwe fa lubaci? Ni fe 'bizo la Hao,",
-        "Kina ya ku zwisize mwa manyando,",
-        "Ya biza ka ku luka, Ya pulusa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ya pulusa, (Ya pulusa), Ya pulusa, (Ya pulusa),",
-        "Ya pulusa, ni sepa 'lato la Hao, Ya pulusa."
+        "Fumana maata mwa linzwi, ha lu fiwa pono,",
+        "Sibi si lu indekile, si kwalile 'seli,",
+        "Sikwalile 'seli."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kin' siapalo sa hao ku fubelo cwalo?",
-        "Inge ya na luba veine, mali ao a zwa kai?",
-        "Ni lubile ni nosi mwa lifasi,",
-        "Kwa batu ne ku sina ya pulusa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ya pulusa, (Ya pulusa), Ya pulusa, (Ya pulusa),",
-        "Ya pulusa, ni sepa 'lato la Hao, Ya pulusa."
+        "Moya ha lu fa ku bona, 'tuto liba zende,",
+        "Miselo ya zona i li Ya li ezize ki,",
+        "Wa kwa lihalimu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ngunyana Ya zwa mali, u nga cwan' maswabi?",
-        "Ka sishemo ni tisize ku puluswa kwa hao,",
-        "Ka mali ni konile ni libita,",
-        "Mwaha wa tabo ki wo, Ya pulusa."
+        "Lu fuyozwi cwan' ku bona maat'a Hao Mulena,",
+        "Ku bona muinelo wa Hao, mo lu li balela,",
+        "Mwa Bibele ya Hao."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Ya pulusa, (Ya pulusa), Ya pulusa, (Ya pulusa),",
-        "Ya pulusa, ni sepa 'lato la Hao, Ya pulusa."
+        "U lu lute ku hulela mwa ku kena kwa Hao,",
+        "Kuli lu bone, lu zibe pata ya Hao ye nde,",
+        "Pata ya Hao ye nde."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

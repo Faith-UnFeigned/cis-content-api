@@ -1,38 +1,48 @@
 {
   "index": "306",
   "number": 306,
-  "title": "Ni Zamaise Jehova",
+  "title": "Pila Lubona Lwa Ndate",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ni zamaise Jehova, ni mueti fa fasi,",
-        "Na fokola u ya maata, ni swale ka lizoho,",
-        "Buhobe bwa lihalimu U ni kulise luli,",
-        "U ni kulise luli."
+        "Pila lubona lwa Ndate;",
+        "Macaba tumisen' tabo,",
+        "Jesu ki Yena Mulimu,",
+        "Wa bupa hape wa sinya."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U lu fe cwale siliba, sa mezi a folisa,",
-        "Tuhela li lu la mulilo, li ni zamaise,",
-        "Mupulusi, Mupulusi, u be tebe kamita,",
-        "U be tebe kamita."
+        "Ka maata a Hae A nosi;",
+        "A lu eza ka luzupa,",
+        "Lu yambaezi sina lingu,",
+        "Lwa kutiswa mwa mulaka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha ni fita fa Jordani, u zwise sabo kuna,",
-        "U ni silise nuka ye, ni fite mwa Kanana,",
-        "Wena ni ta ku lolisa, ka lipina ze nde-nde,",
-        "Ka lipina ze nde-nde."
+        "Lu yo kena ka lipina;",
+        "Lupahamise litumbo,",
+        "Lihalimu kamukana,",
+        "Li yo tala milumbeko."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Taelo ya Hae ki ye tuna",
+        "'Lato la Hae ki la mita;",
+        "Niti ya Hae i ta tiya,",
+        "Lilimi ha lit a fela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

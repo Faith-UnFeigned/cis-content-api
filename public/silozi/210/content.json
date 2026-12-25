@@ -1,68 +1,98 @@
 {
   "index": "210",
   "number": 210,
-  "title": "Mulena U Fa Munyako",
+  "title": "Kreste U Ezize Sitabelo Sa Sibi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena U fa munyako, ya na lwezi sifapano,",
-        "Ee, ba ba lukile cwale, Ba t'o ya ni Jesu."
+        "Kreste lu tapise sibi, Mutusi ya makaza,",
+        "Lu lukuluzwi, lekilwe, Mutusi ya makaza."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Munyako, munyako Mulena u 'nzi fa munyako,",
-        "Jesu Wa ta, Jesu wa ta, U yemi fa munyako."
+        "Mutusi ya makaza Jesu, Jesu wa ka.",
+        "Mutusi ya makaza, ki Jesu wa ka."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lisupo za hae za kuta, ka mwaha za ezahala,",
-        "Lu tuha lu bona cwale, ku taha kwa Jesu."
+        "Ni mu lolisa ka mali, Mutusi ya makaza,",
+        "A' ni kutisa ku Ndate, Mutusi ya makaza."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Munyako, munyako Mulena u 'nzi fa munyako,",
-        "Jesu Wa ta, Jesu wa ta, U yemi fa munyako."
+        "Mutusi ya makaza Jesu, Jesu wa ka.",
+        "Mutusi ya makaza, ki Jesu wa ka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Fa fasi lindw'a li feli, Ha ku  na kozo ni tabo,",
-        "Konji Mulena h'a kuta, kut'o feza lifu."
+        "U ni twekisize pilu, Mutusi ya makaza,",
+        "Mi ki Yena ya ibusa, Mutusi ya makaza."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Munyako, munyako Mulena u 'nzi fa munyako,",
-        "Jesu Wa ta, Jesu wa ta, U yemi fa munyako."
+        "Mutusi ya makaza Jesu, Jesu wa ka.",
+        "Mutusi ya makaza, ki Jesu wa ka."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Hona mo mwa naha ye nca, Lu yo 'na lu li ba banca,",
-        "Lu ka y'o ina lu sa shwi, kamitanimita."
+        "U ni zamaya fa kaufi, Mutusi ya makaza,",
+        "Mi Wa ni tusa kamita, Mutusi ya makaza."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Munyako, munyako Mulena u 'nzi fa munyako,",
-        "Jesu Wa ta, Jesu wa ta, U yemi fa munyako."
+        "Mutusi ya makaza Jesu, Jesu wa ka.",
+        "Mutusi ya makaza, ki Jesu wa ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "U ni fa maata a tulo, Mutusi ya makaza,",
+        "Ni tulo nako ya tiko, Mutusi ya makaza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutusi ya makaza Jesu, Jesu wa ka.",
+        "Mutusi ya makaza, ki Jesu wa ka."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Ni mu file pilu ya ka, Mutusi ya makaza,",
+        "'Fasi ha li na kabelo, Mutusi ya makaza."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mutusi ya makaza Jesu, Jesu wa ka.",
+        "Mutusi ya makaza, ki Jesu wa ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

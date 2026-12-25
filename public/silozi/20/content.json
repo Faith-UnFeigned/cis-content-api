@@ -1,56 +1,48 @@
 {
   "index": "020",
   "number": 20,
-  "title": "Bona Mupulusi Fa Munyako",
+  "title": "Zuha, Moyo Wa Ka!",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ki yo Jesu fa Munyako, U kokota ka bunolo,",
-        "Seli nako a litezi, U sike wa mu swabisa."
+        "Zuha, moyo wa ka, zuha!",
+        "U sunde ka maata;",
+        "Siyano ki tundameno,",
+        "Ku bata bupilo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U li u leke ku Yena, Gauda ni liapalo,",
-        "U alafe meto a hao, U zwise sibi ku wena."
+        "Ki linzwi la mupulusi,",
+        "Li nze li ku biza;",
+        "Ki yena ya fa mupuzo",
+        "Ku wena ya tokwa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "A ku utwe linzwi la Hae, U ku fa buiketelo,",
-        "Wena u muezalibi, kin' ha u sa fetuhi."
+        "Lipaki ze n-ata-n-ata",
+        "Za ku talimela;",
+        "U siye nzila ya kale.",
+        "Mi u zwele pili."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "U sa feza musebezi, Ha a sa lu lapelela,",
-        "Yali sila a be cwalo, ya lukile a be cwalo."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "U kolobiswa ki puka, U kupa pilu ya hao,",
-        "Zuha U mu kwalulele; mu bize ate ku wena."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 6,
-      "lines": [
-        "U mu lisele a kene, u pumule fa pila Hae,",
-        "Ka kopano ye munati, u ta lalela ni Yena."
+        "Mupulusi ya lateha",
+        "Lu kala siyano;",
+        "Mi ha lu se lu komile",
+        "Lu ta lula kapo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

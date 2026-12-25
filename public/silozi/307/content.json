@@ -1,80 +1,44 @@
 {
   "index": "307",
   "number": 307,
-  "title": "Ni Ziba Ndate Wa Ziba",
+  "title": "Busihu Bo Bunde",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Na ziba Ndate wa ziba, butata bob u ni tela;",
-        "U kasheza malu hule, mi lififi la twekiswa,",
-        "Mi lififi la twekiswa."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Wa aziba man'ungwa a ni sabisa.",
-        "Wa aziba ee Wa aziba luli man'ungwa a ni sabisa.",
-        "Wa aziba ni ku ombaalisa moya",
-        "Wa aziba ee, Wa aziba ni ku ombaalisa moya"
+        "Busihu bo bu nde, ku li tuu, kwa kanya,",
+        "Fo ku pepezwi Jesu, mbututu ya kenile,",
+        "Lobala ka kozo, lobala ka kozo"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Na ziba Ndate wa ziba, mulyani o na ni tuso;",
-        "Ha ni swala ka lilato, U folisa moyo wa ka,",
-        "U folisa moyo wa ka."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Wa aziba man'ungwa a ni sabisa.",
-        "Wa aziba ee Wa aziba luli man'ungwa a ni sabisa.",
-        "Wa aziba ni ku ombaalisa moya",
-        "Wa aziba ee, Wa aziba ni ku ombaalisa moya"
+        "Busihu bo bu nde, lififi la fela,",
+        "Ba lisana ba utwa, Haleluya Mulena,",
+        "Kreste U pepilwe, Kreste U pepilwe."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Na ziba Ndate wa ziba, kuli na ni mufokoli;",
-        "Kono U ka ni buluka kuya kwa mafelelezo,",
-        "Kuya kwa mafelelezo."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Wa aziba man'ungwa a ni sabisa.",
-        "Wa aziba ee Wa aziba luli man'ungwa a ni sabisa.",
-        "Wa aziba ni ku ombaalisa moya",
-        "Wa aziba ee, Wa aziba ni ku ombaalisa moya"
+        "Busihu bo bu nde, Jesu ki liseli,",
+        "Kanya ye zwa ku Ndate, Puluso ya lifasi,",
+        "Mulena ha pepwa, Mulena ha pepwa."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Na ziba Ndate wa ziba, lieto la ka ha li fela;",
-        "Nako yeo i ni fumane, ni nze ni silelelizwe,",
-        "Ni nze ni silelelizwe."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Wa aziba man'ungwa a ni sabisa.",
-        "Wa aziba ee Wa aziba luli man'ungwa a ni sabisa.",
-        "Wa aziba ni ku ombaalisa moya",
-        "Wa aziba ee, Wa aziba ni ku ombaalisa moya"
+        "Busihu bo bu nde, naleli ya kanya,",
+        "Lubine ni mang'eloi, Haleluya ku Jesu,",
+        "Kreste U pepilwe, Kreste U pepilwe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

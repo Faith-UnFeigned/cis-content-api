@@ -1,50 +1,75 @@
 {
   "index": "267",
   "number": 267,
-  "title": "Ndate, Lu Ta Ku Wena",
+  "title": "Lu Cale Lipeu Za Musa",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndate, lwa ta luli, ba tuso ya luna, ube sisabelo, lwa lapela;",
-        "Fasi ki le linsu, ha ku sina Wena, U be musilisi, Ndat'a luna."
+        "Kubukanya lipalisa, ze lu potolohile,",
+        "Ha lu buluke mabele, mi lu late muuku.",
+        "Lu fumane katuluho, limbuyoti za cwale."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ndate, lwa ta luli, si lu siyi, lu ta lu fokola, u lu utwe."
+        "Lu cale 'peu za musa, Lu cale 'peu za musa,",
+        "Lu cale 'peu za musa, u tuha lu kutule."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Pulusa kwa lila, ni mwa mafenyeho, U lu katuluse, mwa manyando;",
-        "Luna lwa ngangama, U lu fe bundume, lu ku kupa tuso, ni maat'a Hao."
+        "Kin' ha lu sa opeli, lipina za nyunywani?",
+        "Kin' ha lu sa tokomela lipalisa ze latwa?",
+        "Ha lu late, litabula ha lu sa li ku lona,",
+        "Kakuli maliha h'a ta, ha' lu sa li fumana."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ndate, lwa ta luli, si lu siyi, lu ta lu fokola, u lu utwe."
+        "Lu cale 'peu za musa, Lu cale 'peu za musa,",
+        "Lu cale 'peu za musa, u tuha lu kutule."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu fe musa wa Hao, lu be bana ba Hao, mahutu a luna, a lukiswe;",
-        "U lu zamaise, ku fitela lu shwa, lu yo 'na ni Wena, fa likamba."
+        "Mi ha lu ziba mwanana, yo a lu sinyelize,",
+        "Na ka zuha a timezi, mi a si bi ni luna,",
+        "U hana cwan'i ku bonwa, ha inzi mwa maswabi?",
+        "Ni ha ezize bumaswe, u kona ku swalelwa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ndate, lwa ta luli, si lu siyi, lu ta lu fokola, u lu utwe."
+        "Lu cale 'peu za musa, Lu cale 'peu za musa,",
+        "Lu cale 'peu za musa, u tuha lu kutule."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ha lu mu bon'a lobezi, a tahezwi ki lifu,",
+        "Mi na sa lu bulelezi, za nako ye fitile.",
+        "A lu bulelela a nza li fa kaufi ni ku shwa,",
+        "U cale lipeu za musa, u ka kutula hande."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Lu cale 'peu za musa, Lu cale 'peu za musa,",
+        "Lu cale 'peu za musa, u tuha lu kutule."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

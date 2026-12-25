@@ -1,38 +1,35 @@
 {
   "index": "036",
   "number": 36,
-  "title": "Ha Ke Ni Swane Jesu",
+  "title": "Tumelo Ya Ka I Talimezi Ku Wena",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha ke ni swane Jesu, Yena Mulen'a ka;",
-        "Lumela Mupulusi, kuli U ine ni na,",
-        "Ha ke ni swane Jesu, ha ni 'nzi mwa lifasi,",
-        "Ni tokwa moya kun a, Jesu A ine ni na."
+        "Ku Jesu na sepa, wena ya ni shwezi, mupulusi!",
+        "Utwa na lapela, zwisa sibi sa ka,",
+        "Ka zazi ni zazi, ni be wa hao."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Nyunywani ha ilila, u talima ka musa,",
-        "U bona ni ze wile, kaniti wa ni utwa;",
-        "U lisa nzila yaka, A te a ilukise,",
-        "Ni bata kalaleho, Jesu A ine ni na."
+        "A ku ni fe musa, maata ni bupilo, u ni zuse;",
+        "Jesu ya ni shwezi, ni be ni lilato,",
+        "Le li sa fetuhi le li cisa."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha ke ni swane Jesu, ni be cwalo kamita,",
-        "Ni lata ku pumula mwa sibaka se sin de;",
-        "Ni te ni pepwe sinca, ka tato ya Hae Jesu,",
-        "Ha ni be ni tumelo, Jesu A ine ni na."
+        "Ha ni ziyeleha, mwa hal'a maswabi, u be ndambo;",
+        "U li bunsu bu se, u takule mioko,",
+        "Ni sike na keluha ku wena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,44 +1,40 @@
 {
   "index": "209",
   "number": 209,
-  "title": "Mulena Ni Utwa Mbuyoti",
+  "title": "Ku Zamaya Ni Mulimu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mulena ni utwa mbuyoti, yo nz'o fana feela,",
-        "Malotoli a katulusa, a ni kolobise,",
-        "Ni ku 'na, ni ku 'na, a to ni kolobisa."
+        "Ku zamaya ni Mulimu, kozo ya Mulimu,",
+        "'seli le li kanya mwa nzila, ye yak u Jesu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Si fiteleli, mupulusi, ni ha ni li maswe;",
-        "Mwendi wena U ka ni siya, kono ni fe musa,",
-        "Ni ku 'na, ni ku 'na, kono U ni fe musa."
+        "Kuta moya ya kenile, lin'usa le li nde,",
+        "Mi ni toile libi ze ne li ku bulaisize."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ne ni lobezi mwa bumaswe? Ni ku swabisize?",
-        "Pilu ya ngwa ki za lifasi? Ni swalele Jesu.",
-        "Ni ku 'na, ni ku 'na, U ni swalele Jesu."
+        "Ne ni ikolile nako ye nde ye munati,",
+        "Kono i felile ha isa bonwa fa fasi."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "U si ni fiteleli, moya! Wena ya bonisa;",
-        "Paka ni za musa wa Jesu, Ni zibise kozo.",
-        "Ni ku 'na, ni ku 'na, U ni zibise kozo."
+        "Milimu yeo ni lata, ni ha ikaba ifi,",
+        "Ni tuse kuli ni i siye ni ku lapele."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

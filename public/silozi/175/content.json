@@ -1,83 +1,38 @@
 {
   "index": "175",
   "number": 175,
-  "title": "Lumelela Jesu A Kene Mwa Pilu",
+  "title": "Jesu Mulisana Yo Munde",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha u katalizwe ki sibi, lumelela Jesu mwa pilu,",
-        "Ha u lata ku pila sinca, lumelela Jesu A kene."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Cwale U si bilaeli, u si mu fulaleli;",
-        "Cwale u kwalule pilu, u lumelele Jesu."
+        "Jesu Mulisana yo munde u lu etelele ka bunolo,",
+        "Lu cele mwa machelo a mande, ni mwa sakana,",
+        "Jesu ya litohonolo, Wena ya lu lekile;",
+        "Jesu ya litohonolo,Wena ya lu lekile."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ha u tokwa kuli u kene, lumelela Jesu mwa pilu,",
-        "Liliba ze tapisa liten', lumelela Jesu A kene."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Cwale U si bilaeli, u si mu fulaleli;",
-        "Cwale u kwalule pilu, u lumelele Jesu."
+        "Lu ba Hao, lu eze bana, lisa nzila ya luna,",
+        "U lu lise lu mwa sibi, lu bate lwa timela,",
+        "Jesu ya litohonolo, Utwa ha lu lapela;",
+        "Jesu ya litohonolo, Utwa ha lu lapela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha u li mwa kozi ye tuna, lumelela Jesu mwa pilu,",
-        "Ha u na ni mo sa fokola, lumelela Jesu A kene."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Cwale U si bilaeli, u si mu fulaleli;",
-        "Cwale u kwalule pilu, u lumelele Jesu."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Ha mi zwale ba sina niti, lumelela Jesu mwa pilu,",
-        "U bone kuli Jesu U cwani, lumelela Jesu A kene."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Cwale U si bilaeli, u si mu fulaleli;",
-        "Cwale u kwalule pilu, u lumelele Jesu."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 5,
-      "lines": [
-        "U ta yo bina ni ba ketwa, lumelela Jesu mwa pilu,",
-        "U ta yo kena mwa ndu ya Hae, lumelela Jesu A kene."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Cwale U si bilaeli, u si mu fulaleli;",
-        "Cwale u kwalule pilu, u lumelele Jesu."
+        "U lu sepisize kuli, u ta lu amuhela,",
+        "Muhau u ta lu lukulula, u lu matafaze,",
+        "Jesu ya litohonolo, lu ta kuta ku Wena;",
+        "Jesu ya litohonolo, lu ta kuta ku Wena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

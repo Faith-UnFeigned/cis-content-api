@@ -1,68 +1,68 @@
 {
   "index": "248",
   "number": 248,
-  "title": "Na Ipeya Kaufela Ku Jesu",
+  "title": "Jesu Wa Nazareta Wa Fita",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Na ipeya kaufela, ni li felela Jesu;",
-        "Ni ta lata, ni ta sepa, Ni ta pila ni Jesu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na ipeya, ee, Na ipeya, ee;",
-        "Kaufela, mupulusi, na ipeya ee."
+        "Bun'ata bob u bata n', bob u fita ka putako?",
+        "Ba puteha nako yote, ba lapela kapa cwan'?",
+        "Batu ba alaba bali, ' ki yoo Jesu wa Nazareta',",
+        "Batu ba alaba bali, ' ki yoo Jesu wa Nazareta'."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Na ipeya kaufela, Na inama ku wena;",
-        "Na fulalela lifasi, cwale ni amuhele."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na ipeya, ee, Na ipeya, ee;",
-        "Kaufela, mupulusi, na ipeya ee."
+        "Ki man' Yena Jesu yoo, ya tilumuna munzi wo?",
+        "Muzamai u tilumuna batu ka ku lata kwa Hae,",
+        "Hape ba alaba bali, 'ki yoo Jesu wa Nazareta',",
+        "Hape ba alaba bali, 'ki yoo Jesu wa Nazareta'."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Na ipeya kaufela, Na lata kuba wa hao;",
-        "Moya a tahe, ni zibe, kuli Jesu ki wa ka."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na ipeya, ee, Na ipeya, ee;",
-        "Kaufela, mupulusi, na ipeya ee."
+        "Jesu h'a na li fa fasi, na tilo nyandela batu,",
+        "Na tusa ba ba imezwi, ni ku tisezwa bakuli,",
+        "Libofu za taba ku utwa, 'ki yoo Jesu wa Nazareta',",
+        "Libofu za taba ku utwa, 'ki yoo Jesu wa Nazareta'."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Na ipeya kaufela, mi ni utwa mulilo;",
-        "Ni nyakalalo ye tezi! Kanya, kanya ku Jesu!"
+        "Luye mwa mi hato ya Hae kacenu ,sina kwa kale,",
+        "U yemi mwa hal'a luna, wa kena ku li A to ina,",
+        "Ha luna ku huwa luli, 'ki yoo Jesu wa Nazareta',",
+        "Ha luna ku huwa luli, 'ki yoo Jesu wa Nazareta'."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 5,
       "lines": [
-        "Na ipeya, ee, Na ipeya, ee;",
-        "Kaufela, mupulusi, na ipeya ee."
+        "Ha mu tahe kamukana, muswalelwe mu puluswe,",
+        "Mina ba se ba timela, tahen' kuli mu swalelwe,",
+        "Mina ba ba mwa miliko, 'ki yoo Jesu wa Nazareta',",
+        "Mina ba ba mwa miliko, 'ki yoo Jesu wa Nazareta'."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Mi a mu hana pizo ye, mu sa zoti lilato le,",
+        "U ta kuta ka maswabi, ha mu hana pizo ya Hae,",
+        "Ku ta twi mu liyehile, ' wa Nazareta ha sa li yo',",
+        "Ku ta twi mu liyehile, 'wa Nazareta ha sa li yo'."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

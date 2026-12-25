@@ -1,41 +1,32 @@
 {
   "index": "258",
   "number": 258,
-  "title": "Naha Ya Hesu",
+  "title": "Tumelo Ilin'wi Ye Pila",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Naha ya hesu mo ne lupepezwi,",
-        "Ha kuna lififi haisi kanya feela,",
-        "Ni nyolezwi haesu pilu i butuku,",
-        "Kwa hae ko ni ya ha kuna matuku kwa ten',",
-        "Kwa hae ko ni ya ha kuna matuku kwa ten',"
+        "Mulao u bata tumelo ilin'wi ye pila luli,",
+        "I tokwa feela s'a bulezi Mulimu isi manzwi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulena U kwa hae ni mang'eloi a kanya,",
-        "Ha kuna sibi kapa muliko kwa teni,",
-        "Lipina za hesu li tuuma mwa lizebe,",
-        "Ha ni hupula kwa hae mioko ya ka ya buba,",
-        "Ha ni hupula kwa hae mioko ya ka ya buba."
+        "Mulena U lu swalele, mulao wa Hao o lu tuzi,",
+        "Mi ona ki o kenile, bo ha lu u utwisisi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Bayahi ba kwa hae ba ni bizeza ten',",
-        "Mo lifu ni maswabi li sa keni ten',",
-        "Lifasi la hesu la kozo ni pumulo,",
-        "Jesu U lu tise kwa hae munzi wa puluso,",
-        "Jesu U lu tise kwa hae munzi wa puluso."
+        "Swalela foso ya luna, zwisa bukopo bwa luna;",
+        "Tusa kabaka la Mwana, mi lu buluke mulao."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

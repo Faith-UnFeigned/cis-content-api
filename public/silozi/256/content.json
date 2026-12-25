@@ -1,65 +1,48 @@
 {
   "index": "256",
   "number": 256,
-  "title": "Na Taba, Ni Latwa Ki Ndate",
+  "title": "Mulimu Tuso Ya Luna",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Na taba, Ndate Ya kwa halimu,",
-        "U bulela za lilato la Hae,",
-        "Ni bala ze n'ata mwa Bibele,",
-        "Ki nto ye nde Jesu ha ni lata."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na taba Jesu Wa ni lata,",
-        "Wa ni lata, Wa ni lata,",
-        "Na taba Jesu Wa ni lata,",
-        "Wa ni lata ni na."
+        "Mulimu tuso ya luna, sepo ya kamita,",
+        "Tuso kwa ling'ungwa, munzi wa luna kamita."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ni ha ni mu siya ku yambaela,",
-        "U sa ni lata ni ko ni ile,",
-        "Ni sabela mwa mazoho a Hae,",
-        "Ha ni hupula mwa ni latela."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Na taba Jesu Wa ni lata,",
-        "Wa ni lata, Wa ni lata,",
-        "Na taba Jesu Wa ni lata,",
-        "Wa ni lata ni na."
+        "Mwa tas'a lubona lwa Hao, u lu sileleze,",
+        "Lizoho la Hao li likani tebe ya sibi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ha ku na ni pina ye ni bina,",
-        "Ha ni mu bona mwa bunde bwa Hae,",
-        "Ye i ka ba pina ya kamita,",
-        "Ki makazo Jesu H'a ni lata."
+        "Malundu a sika ezwa, lifasi li siyo;",
+        "Ku zwa kwa simuluho, Wena unz'o liten'."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Na taba Jesu Wa ni lata,",
-        "Wa ni lata, Wa ni lata,",
-        "Na taba Jesu Wa ni lata,",
-        "Wa ni lata ni na."
+        "Likiti ... kiti za myaha, inge manzibuana;",
+        "Zona li ka ba sina masa ha patalala."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Mulimu tuso ya luna, sepo ya kamita,",
+        "Ibe wena sisabelo, ni munzi kamita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

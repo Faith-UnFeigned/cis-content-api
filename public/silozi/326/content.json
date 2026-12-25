@@ -1,65 +1,93 @@
 {
   "index": "326",
   "number": 326,
-  "title": "Sepiso Yende I Filwe",
+  "title": "Liseli",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Sepiso i ten' ku ya lumela,",
-        "Ni taha kapili, ku to nga ba ka,",
-        "Swalisa na taha kun a ni kozi,",
-        "Si lobali sina ba ban'wi tona."
+        "Ne ni ile mwa lififi, Jesu A ta kun a,",
+        "Mi he ka lilato la Hae, A shenja lififi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Swalisa na ta sepiso yende,",
-        "U ta fiwa mubuso o taha,",
-        "Taha u kene mwa tabo ya ka,",
-        "Ina fa lubona, swalisa na ta."
+        "Liseli, liseli mwa pilu,",
+        "Liseli, liseli mwa nzila,",
+        "Jesu H'a ni fumani A nga sibi,",
+        "Ni se ni na ni liseli mwa pilu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu lapele lambi 'nze i tuka,",
-        "Ku ba ban'wi, u ta sina lisholi,",
-        "U fa kaufi, ha lu zibi nako.",
-        "Sina mbumbi ha ita pil'a pula."
+        "Ni ha ku ka ba ni malu, na 'na mwa mandinda,",
+        "Lifasi la unsufala, liseli li na."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Swalisa na ta sepiso yende,",
-        "U ta fiwa mubuso o taha,",
-        "Taha u kene mwa tabo ya ka,",
-        "Ina fa lubona, swalisa na ta."
+        "Liseli, liseli mwa pilu,",
+        "Liseli, liseli mwa nzila,",
+        "Jesu H'a ni fumani A nga sibi,",
+        "Ni se ni na ni liseli mwa pilu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ye ki sepiso ye mwa Bibele,",
-        "Ponahalo ye tuna ya Mulena,",
-        "I fita zen'wi, ze sepisizwe,",
-        "Bona cwale'na ta, swalisa 'na ta."
+        "Ha ni zamaya mwa 'seli, ni fumana bunde;",
+        "Ni nzi ni sunda ka maata, ni siya lifasi."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Swalisa na ta sepiso yende,",
-        "U ta fiwa mubuso o taha,",
-        "Taha u kene mwa tabo ya ka,",
-        "Ina fa lubona, swalisa na ta."
+        "Liseli, liseli mwa pilu,",
+        "Liseli, liseli mwa nzila,",
+        "Jesu H'a ni fumani A nga sibi,",
+        "Ni se ni na ni liseli mwa pilu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Ni sila masimu-tuna, ni sila libala,",
+        "Mi he ka liseli la Hae ni puma mabele."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Liseli, liseli mwa pilu,",
+        "Liseli, liseli mwa nzila,",
+        "Jesu H'a ni fumani A nga sibi,",
+        "Ni se ni na ni liseli mwa pilu."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ni ta mu bona mwa 'nezi, 'seli le li tile,",
+        "Ni ku bona pata ya Hae, kamita ni mita."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Liseli, liseli mwa pilu,",
+        "Liseli, liseli mwa nzila,",
+        "Jesu H'a ni fumani A nga sibi,",
+        "Ni se ni na ni liseli mwa pilu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

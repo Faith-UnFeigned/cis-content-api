@@ -1,0 +1,38 @@
+{
+  "index": "382",
+  "number": 382,
+  "title": "Mu Hane Bucwala",
+  "lyrics": [
+    {
+      "type": "verse",
+      "index": 1,
+      "lines": [
+        "Mezi ki sino se sinde, muhane bucwala!",
+        "Bucwala ki mun'a mioko, mu hane bucwala,",
+        "A mu tuhele bucwala, siya misunga ya bona,",
+        "Mezi ki a mande luli, mu hane bucwala!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 2,
+      "lines": [
+        "Litahwa la tanga-tanga, muhane bucwala!",
+        "Mi li tahisa maswabi, mu hane bucwala,",
+        "Bana ba lona ba lapa, mo ku bata mo ba inzi,",
+        "Ba libelezi buhobe, mu hane bucwala!"
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 3,
+      "lines": [
+        "Ha luna ku bu leka, nya; muhane bucwala!",
+        "Cwale lu toya bu cwala, mu hane bucwala,",
+        "Lu kopana ku itama, lu swalani mwa lipilu,",
+        "Ku shenja sila mwa naha, mu hane bucwala!"
+      ]
+    }
+  ],
+  "revision": 1
+}

@@ -1,65 +1,48 @@
 {
   "index": "334",
   "number": 334,
-  "title": "Taba Mukosi",
+  "title": "Lilato La Mulimu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Taba mukosi sila si kaufi,",
-        "Toma ndembela ya Jesu,",
-        "Apalen' za ndwa, yemen' mu tiye,",
-        "Tiyela mwa linzwi la Jesu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Zuhen' cwale masole a Jesu,",
-        "Mu ye cwale mu ise linzwi,",
-        "Zwelen' pili, huwen' hosanna!",
-        "Mi kresite ki Yena mulauli."
+        "'Lato le li tezi niti, ki la kamita ni bunca;",
+        "Li tata ku utwisisa, ha li lekwi, ha li zibwi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu ye ka maata lu kome sila,",
-        "Lwa ziba lu ta tula ndwa;",
-        "Yemisen' ndembela ni tebe,",
-        "Yemelen' niti si komehi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Zuhen' cwale masole a Jesu,",
-        "Mu ye cwale mu ise linzwi,",
-        "Zwelen' pili, huwen' hosanna!",
-        "Mi kresite ki Yena mulauli."
+        "Lilato le limakaza luku bona mwa mbyumbyulu,",
+        "Lu bona za hao fa fasi, mwa mawate ni linuka."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mulimu wa luna U lu twe,",
-        "U lu hauhele lwa kupa,",
-        "Ndwa ha i fela mi se lu tuzi,",
-        "Lu apale husi pil'a Hao."
+        "Lu bona za Hao ka Yena Ya na lwezi sifapano,",
+        "Ya na lumilwe ki Ndate, ku to shwa lifu la luna."
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "Zuhen' cwale masole a Jesu,",
-        "Mu ye cwale mu ise linzwi,",
-        "Zwelen' pili, huwen' hosanna!",
-        "Mi kresite ki Yena mulauli."
+        "Lu zibile za puluso mwa lififi la libita,",
+        "Sihulu 'seli la zuho, lu bona za maat'a Hao."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "'Lato la Hao li be tebe, mwa butata bwa mwa nzila;",
+        "Lu pumulela ku wena, lilato le li sa feli."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

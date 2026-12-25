@@ -1,56 +1,65 @@
 {
   "index": "179",
   "number": 179,
-  "title": "Mang'eloi A Lihalimu",
+  "title": "Bona Munyali",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mang'eloi a lihalimu;",
-        "Mufufe fa lifasi,",
-        "Ba ba opezi za pupo,",
-        "Binen' ku pepwa kwa Hae,",
-        "Mu te mu to Mu lapela,",
-        "Mulena Ya pepilwe."
+        "U itukiselize munyali, ha ta nji?",
+        "U itukiselize munyali, ha ta nji?",
+        "Bona wa taha, bona wa taha,",
+        "Apa la, bona, munyali ki yo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "U ta ka pili, ka pili-pili;",
+        "Moya litela munyali h'a ta."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Balisana ba nahen';",
-        "Ba tonela mitapi,",
-        "Mulimu sa 'nzi ni batu,",
-        "Ku benya 'selinyana,",
-        "Mu te mu to Mu lapela,",
-        "Mulena Ya pepilwe."
+        "Lu ta mu katanyeza, ha ka ta, ha ka ta;",
+        "Lu ta mu katanyeza, ha ka ta, ha ka ta;",
+        "Luli wa taha, luli Wa taha.",
+        "Lu ta mu katanyeza Ha taha."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "U ta ka pili, ka pili-pili;",
+        "Moya litela munyali h'a ta."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ba 'butali sitongoki;",
-        "Lipono ha li taha,",
-        "Baten' tato ya macaba,",
-        "Se mu boni naleli,",
-        "Mu te mu to Mu lapela,",
-        "Mulena Ya pepilwe."
+        "Lu bine aleluya, H'a taha, H'a taha;",
+        "Lu bine aleluya, H'a taha, H'a taha,",
+        "Ki yoo Wa taha, ki yoo wa taha,",
+        "Huwen' aleluya, Wa taha."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Baketwa mulibelele;",
-        "Mu lapele ka sabo,",
-        "Mulena wa ta kapili,",
-        "Mo mwa tempele ya Hae,",
-        "Mu te mu to Mu lapela,",
-        "Mulena Ya pepilwe."
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "Bo na Munyali, Wa taha, Wa taha;",
+        "U ta ka pili, ka pili-pili;",
+        "Moya litela munyali h'a ta."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

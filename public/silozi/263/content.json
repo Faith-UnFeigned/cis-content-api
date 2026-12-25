@@ -1,59 +1,103 @@
 {
   "index": "263",
   "number": 263,
-  "title": "Ndate Ni Hohe",
+  "title": "Mu Tise Bulishumi Kaufela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndate ni hohele fa kaufi, U ni fumbatele,",
-        "Ni beye mwa mazoho a Hao, ni bata pumulo"
+        "Utwa manzwi a Bibele a kale,",
+        "Mutise bulishumi kaufela,",
+        "Mu ineele kamita ni mita,",
+        "Mu nze mu sepa mbuyoti."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni hohe ka lilato ni te kwa lihalimu,",
-        "(Jesu ni hohe ka lilato kuli ni te kwa lihalimu)",
-        "U ..ni...ho'he'ni te ku Wena,",
-        "(Ni hohe ka lilato ku li ni te kwa lihalimu)"
+        "Mu tise bulishumi kaufela,",
+        "Jesu uli, amu ni like",
+        "Mi ni ta sulula mbuyoti,",
+        "Mu tokwe mwa ku i amuhelela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ndate ni hohele fa kaufi, ni si yi ku sili,",
-        "Mazoho a ni nyakalaze, ni pumule cwale."
+        "Mu bata ku ziba maata a moya,",
+        "Mutise bulishumi kaufela,",
+        "Pila ni Yena ka nako ni nako,",
+        "Ha nze A fana mbuyoti."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni hohe ka lilato ni te kwa lihalimu,",
-        "(Jesu ni hohe ka lilato kuli ni te kwa lihalimu)",
-        "U ..ni...ho'he'ni te ku Wena,",
-        "(Ni hohe ka lilato ku li ni te kwa lihalimu)"
+        "Mu tise bulishumi kaufela,",
+        "Jesu uli, amu ni like",
+        "Mi ni ta sulula mbuyoti,",
+        "Mu tokwe mwa ku i amuhelela."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni hohilwe ki moya wa Hao, nibe sina Wena,",
-        "Ni tapise U ni bakanye, mane ni keniswe."
+        "Mu tibwa kin' ku Mulen'a mina?",
+        "Mutise bulishumi kaufela,",
+        "A mu bu tise mwa sepiselize,",
+        "U ta sulula mbuyoti."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni hohe ka lilato ni te kwa lihalimu,",
-        "(Jesu ni hohe ka lilato kuli ni te kwa lihalimu)",
-        "U ..ni...ho'he'ni te ku Wena,",
-        "(Ni hohe ka lilato ku li ni te kwa lihalimu)"
+        "Mu tise bulishumi kaufela,",
+        "Jesu uli, amu ni like",
+        "Mi ni ta sulula mbuyoti,",
+        "Mu tokwe mwa ku i amuhelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Mu lapele Mulena ka nako ye,",
+        "Ha mu nze mu tisa bulishumi,",
+        "Mu kolwe sepiso mi mu ta taba;",
+        "Mwa lipilu za luwile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu tise bulishumi kaufela,",
+        "Jesu uli, amu ni like",
+        "Mi ni ta sulula mbuyoti,",
+        "Mu tokwe mwa ku i amuhelela."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Lipina li utwahale hande-nde;",
+        "Cwale lu tisize bulishumi,",
+        "Ku be tabo mwa lipilu za luna,",
+        "Se lu na ni limbuyoti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mu tise bulishumi kaufela,",
+        "Jesu uli, amu ni like",
+        "Mi ni ta sulula mbuyoti,",
+        "Mu tokwe mwa ku i amuhelela."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

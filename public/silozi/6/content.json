@@ -1,59 +1,83 @@
 {
   "index": "006",
   "number": 6,
-  "title": "A Mu Mu Nanule",
+  "title": "Balumeli A Mu Tone",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mu nanule, wa bulela, ku shwa ha ku be siyo,",
-        "Ba ba nyolilwe, lifosi, ba ta fezwa linyolwa;",
-        "Ni h'a na li ya bunolo, bo ne li Yena Nabi;",
-        "Libofu ze bubutela, U ta lifa kubona."
+        "Balumeli, a mu tone, A mu bone liponiso;",
+        "A mu tukise maboni, kakuli Jesu Wa taha."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mu nanule Mupulusi mwa undi wa nyangela;",
-        "Mu nanule, Wa bulela, U ku zwisa mwa sibi."
+        "Wa taha! Jesu Wa ta! Wa taha; U ta ka kanya!",
+        "Jesu Wa ta A t'o busa. Wa taha! Ee Wa taha."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "A nanuliwe mwa kanya Yoo ki Mwan'a Mulimu;",
-        "Lilato li ta ba hoha, sikuba si hohiwe,",
-        "Mi hapa ba utwe taba ye swabisa ya lifu,",
-        "I bulelwe ka malimi, makuta a mu lumbe."
+        "Sepiso ya Mupulusi, Musa o kile wa lekwa;",
+        "Likobo ze na ni mali, li bonise tukuluho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mu nanule Mupulusi mwa undi wa nyangela;",
-        "Mu nanule, Wa bulela, U ku zwisa mwa sibi."
+        "Wa taha! Jesu Wa ta! Wa taha; U ta ka kanya!",
+        "Jesu Wa ta A t'o busa. Wa taha! Ee Wa taha."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "A nanulwe ka lipina hape ni ka tapelo,",
-        "Mi ki Yena Muliululi, Ya na shimbile libi,",
-        "Ba banca ba ta kubama, ba bahulu ba huwe,",
-        "Susu a utwe hosanna, simumu a mu lumbe."
+        "Mibuso i nze i fela, Utwa mulumo wa taha;",
+        "Zibisa batu za muhau, Ha ku nze ku lila pala."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mu nanule Mupulusi mwa undi wa nyangela;",
-        "Mu nanule, Wa bulela, U ku zwisa mwa sibi."
+        "Wa taha! Jesu Wa ta! Wa taha; U ta ka kanya!",
+        "Jesu Wa ta A t'o busa. Wa taha! Ee Wa taha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Macaba a kokobela, Jesu h'a sa mi yemela;",
+        "Lifasi 'se li laeza, Huweleza balumeli."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa taha! Jesu Wa ta! Wa taha; U ta ka kanya!",
+        "Jesu Wa ta A t'o busa. Wa taha! Ee Wa taha."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Baezalibi mu tahe, Jesu h'a sa mi yemela;",
+        "Muhau ha u sa li ten'i. ku tuha ku fela cwale."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Wa taha! Jesu Wa ta! Wa taha; U ta ka kanya!",
+        "Jesu Wa ta A t'o busa. Wa taha! Ee Wa taha."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

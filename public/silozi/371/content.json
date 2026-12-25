@@ -1,53 +1,56 @@
 {
   "index": "371",
   "number": 371,
-  "title": "Yema Fa Licwe",
+  "title": "Ki Kuli Ni Lisole",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Tiiseza ku Mulimu wa hao, mwa mififili ya lifasi;",
-        "Licwe li fa maata ni bupilo, kwa ku lwana ni sibi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A lu yemen'i, lu tiyele fa licwe, ili fa halimw'a Jesu,",
-        "Haiba lu tula, lu ta yo yema, ni batu ba ba kenile."
+        "Kikuli ni lisole nji? Ni wa Ngunyana nji?",
+        "Ni ka saba musebezi, nji ku mu swabela?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U tiyele ku luka kwa niti, ka pilu ni sepo ye sa sabi;",
-        "Ki licwe feela le li ka tula, bumaswe bwa lifasi."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "A lu yemen'i, lu tiyele fa licwe, ili fa halimw'a Jesu,",
-        "Haiba lu tula, lu ta yo yema, ni batu ba ba kenile."
+        "Ni ka to ngelwa halimu, ni sika sebeza?",
+        "Bo ba ba n'wi ba lwanile kubata mupuzo?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Tiyela niti ita ku tusa, ni ha i liyeha i ta taha;",
-        "Ki licwe feela leli fa kozo,manyando h'a felile."
+        "Ki kuli ha nina lila? Ni ta li hanisa,",
+        "Lifasi ki mulikani, ku ni isa kwa Hae?"
       ]
     },
     {
-      "type": "refrain",
+      "type": "verse",
+      "index": 4,
       "lines": [
-        "A lu yemen'i, lu tiyele fa licwe, ili fa halimw'a Jesu,",
-        "Haiba lu tula, lu ta yo yema, ni batu ba ba kenile."
+        "Ni lwane kuli nib use, Mulena ni tiise,",
+        "Ni sebeze mwa butata, linzwi li ni tiise."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 5,
+      "lines": [
+        "Ba ba kenile mwa ndwa ye, ba ta koma luli,",
+        "Ba bona ku fela kwa ndwa, ka meto a sepo."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
+        "Zazi ha se li fitile, limpi ha li benya,",
+        "Ku apezwi za ku koma, kanya i be ya Hao."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,38 +1,72 @@
 {
   "index": "241",
   "number": 241,
-  "title": "Mwa Kopano Ye Munati",
+  "title": "Ku Na Ni Naha Ye Nde",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha ku kopanwi ku ciwa buhobe, mi ku nwiwa,",
-        "U li fa sifapano lwa ku bona mi lu ba Hao",
-        "Ni ha U sa bonwi U ten', wa shobota ka linzwi,",
-        "La hao le li na ni musa, lipilaelo za zwa."
+        "Ni fumani naha yende, ze mwa ten' ki za ka luli,",
+        "Lizazi li kanya hande, busihu buse bu sile."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mawe, naha ya halimu, ni y'o yema fa lilundu,",
+        "Ni talimele mwa buse, moo mandu a lukisizwe,",
+        "Fa likamba le linde-nde, munzi wa ka wa kamita."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lu fe taba ya bupilo ni lifu le li maswe;",
-        "U lu kwise za lifasi, U lu sepise kanya,",
-        "U lu suteleze kaufi ni ko ne U tabilwe,",
-        "Mane lu ipone hande mwa liseli la Jesu."
+        "Jesu U zamaya ni na, lu ambola kaufela,",
+        "U ni sweli fa lizoho, fa kaufi ni halimu."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mawe, naha ya halimu, ni y'o yema fa lilundu,",
+        "Ni talimele mwa buse, moo mandu a lukisizwe,",
+        "Fa likamba le linde-nde, munzi wa ka wa kamita."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lu zwa fa tafule cwale, ya lu yalezi Jesu,",
-        "Lu fumane katuluho, lu hule lu mu swane,",
-        "Ha lu nga mutala wa Hae, lu mu swane bupilo;",
-        "Lu mu bizanga Mulena, lu mu utwe h'a laela."
+        "Ku na ni munko o munde, u zwa kwa likota zende;",
+        "Ni lipalisa ze sa shwi, kwa linuka za bupilo."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mawe, naha ya halimu, ni y'o yema fa lilundu,",
+        "Ni talimele mwa buse, moo mandu a lukisizwe,",
+        "Fa likamba le linde-nde, munzi wa ka wa kamita."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 4,
+      "lines": [
+        "Moya u ni fukiseza lipina za kwa halimu,",
+        "Balukuluhi ba bina, lipina za tukuluho."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Mawe, naha ya halimu, ni y'o yema fa lilundu,",
+        "Ni talimele mwa buse, moo mandu a lukisizwe,",
+        "Fa likamba le linde-nde, munzi wa ka wa kamita."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

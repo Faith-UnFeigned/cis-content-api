@@ -1,75 +1,76 @@
 {
   "index": "225",
   "number": 225,
-  "title": "Mupulusi Wa Ka Pili",
+  "title": "Wena Mulumeli Zuha",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ha ni feza musebezi ni ku ya mwa buse,",
-        "Ili muta ni apala ku sa shwa;",
-        "Ni ta mu ziba Mupulusi waka mw abuse, U ta ni lumelisa ka lumenyo."
+        "Mulena Uli, mulumeli zuha,",
+        "U swale tebe ni mu kwale wa hao,",
+        "U si sabi ku katanyeza sila,",
+        "Yema wa ndume, u lwane ni sila."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta Mu ziba Mulena, mi nit a y'o Mu yema kwa tuko;",
-        "Ni ta Mu ziba Mulena, ka man'iba a mwa mazoho."
+        "Ye 'ma ndume, ye 'ma ndume",
+        "Ye 'ma ndume, u lwane ni sila."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mawe! Ha ki tabo ha nit a Mu bona pata,",
-        "Ni kanya ya meto a Hae a benya;",
-        "Ni ta Mu lumbeka ka muhau ni sishemo,",
-        "Ku ni lukiseza ndu kwa halimu."
+        "Mo ku sabisa u no tokomela,",
+        "Si i temuni maipato h'a yo,",
+        "Ha u ka tula limpi za lififi,",
+        "Cwale u yeme u lwane ni sila."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta Mu ziba Mulena, mi nit a y'o Mu yema kwa tuko;",
-        "Ni ta Mu ziba Mulena, ka man'iba a mwa mazoho."
+        "Ye 'ma ndume, ye 'ma ndume",
+        "Ye 'ma ndume, u lwane ni sila."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mawe! Ha ni nze ni hupulanga ba ba shwile,",
-        "Inge ki taezano ya fa nuka;",
-        "Mwa mabala a Edeni lu ta yo kopana,",
-        "Kabe ni bona Jesu wa ka pili."
+        "Lwanela litaba za Mulen'a hao;",
+        "Lwana ku isa kwa mafelelezo,",
+        "Kwa ka ku isa, u ye ka bundume,",
+        "Yema wa ndume, u lwane ni sila."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta Mu ziba Mulena, mi nit a y'o Mu yema kwa tuko;",
-        "Ni ta Mu ziba Mulena, ka man'iba a mwa mazoho."
+        "Ye 'ma ndume, ye 'ma ndume",
+        "Ye 'ma ndume, u lwane ni sila."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mwa minyako ya Munzi ni apezi ze sweu,",
-        "U ta ni isa ko ku sa liliwi;",
-        "Mwa pina ya kamita nit a kena ka tabo;",
-        "Kabe ni bona Jesu wa ka pili."
+        "U zwele pili, Mulena U ten',",
+        "Mi u ta ku fa musa, ni bundume,",
+        "Lilato la Hae li be sina nuka,",
+        "Cwale u yeme, u lwane ni sila."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ta Mu ziba Mulena, mi nit a y'o Mu yema kwa tuko;",
-        "Ni ta Mu ziba Mulena, ka man'iba a mwa mazoho."
+        "Ye 'ma ndume, ye 'ma ndume",
+        "Ye 'ma ndume, u lwane ni sila."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

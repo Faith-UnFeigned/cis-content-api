@@ -1,68 +1,65 @@
 {
   "index": "152",
   "number": 152,
-  "title": "Lizazi La Likela",
+  "title": "Bulela Kuna Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lizazi la likela, lifasi la pumula;",
-        "Lapela ha busihu bu tukisa maboni kwa halimu."
+        "Bulela kun a Jesu, ili ka bunolo,",
+        "'shobota ka lilato luli; ha u nosi,'",
+        "Kwalula pilu ya ka, I te'leze linzwi,",
+        "Ni taze ka lipina, ni tumise, Wena."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kena, Kena, Kena, Mun'a batu!",
-        "Halimu ni lifasi li nze li lumba wena, ya pahami."
+        "Shobota kun a Jesu, bulela ka 'lato,",
+        "'mi u ta ba mutuli, wena ha u nosi,'",
+        "Bulela ni na Jesu, I li ka bunolo,",
+        "Ha u shobota kuli, - Wena ha u nosi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mulena wa bupilo, mwa tas'a lihalimu,",
-        "Lu pute lu ku bate, lu bee mwa mazoho, u kaufi."
+        "U bulele ni luna, lu bonise nzila,",
+        "Lu taze ka nyakalo, lu lute tapelo,",
+        "Lu ku neele bupilo, lu be bana ba Hao,",
+        "Akufisa mubuso, lu bone Mulena."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kena, Kena, Kena, Mun'a batu!",
-        "Halimu ni lifasi li nze li lumba wena, ya pahami."
+        "Shobota kun a Jesu, bulela ka 'lato,",
+        "'mi u ta ba mutuli, wena ha u nosi,'",
+        "Bulela ni na Jesu, I li ka bunolo,",
+        "Ha u shobota kuli, - Wena ha u nosi."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lififi ha litaha, Jesu lu babalele;",
-        "Mwa kanya ni mwa bunde, bwa linaleli ze nde, lwa lapela."
+        "Bulela sina pili ha u no sinuzi,",
+        "Ni zibe musebezi, ni pete taelo.",
+        "Ni ise ko ku kanya, ni yo ku lolisa,",
+        "Mi ni eze taelo, ni te ni lolise."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kena, Kena, Kena, Mun'a batu!",
-        "Halimu ni lifasi li nze li lumba wena, ya pahami."
-      ]
-    },
-    {
-      "type": "verse",
-      "index": 4,
-      "lines": [
-        "Kamuta lu sa boni naleli ni lizazi;",
-        "Jesu, lu iponele kakusasana tota, feza bunsu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Kena, Kena, Kena, Mun'a batu!",
-        "Halimu ni lifasi li nze li lumba wena, ya pahami."
+        "Shobota kun a Jesu, bulela ka 'lato,",
+        "'mi u ta ba mutuli, wena ha u nosi,'",
+        "Bulela ni na Jesu, I li ka bunolo,",
+        "Ha u shobota kuli, - Wena ha u nosi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

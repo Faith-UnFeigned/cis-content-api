@@ -1,48 +1,65 @@
 {
   "index": "229",
   "number": 229,
-  "title": "Mupulusi! Lilato La Hao",
+  "title": "Kwa Neku La Jesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu ya lilato U ni shwezi!",
-        "Ha ni koni ku ku hana Jesu,",
-        "Moya wa ka u kubama ka lilato,",
-        "Ni ku ni kutiseza mpo ya Hao."
+        "Ki man' ya kwa neku la Jesu?",
+        "Ki 'nzila ze peli, u 'nzi kai?"
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S & A Keta cwale, u kete buhata nji niti?",
+        "Keta cwale, ki kwa neku lifi ko yemi?",
+        "T & B Ki mani ya yemi kwa neku la Jesu?",
+        "U keta buhata nji niti?",
+        "Ki mani ya yemi kwa neku la Jesu?",
+        "Ki kwa neku lifi ko yemi?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Fa lubona wa ni lapelela,",
-        "Ni talima ku Wena ka sepo,",
-        "U ni tuse ha ni lwala sifapano,",
-        "Ni ku opela pina ya Hao."
+        "Bun'ata bu 'nzi kwa nzohoto,",
+        "Kono ha si neku la niti."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "S & A Keta cwale, u kete buhata nji niti?",
+        "Keta cwale, ki kwa neku lifi ko yemi?",
+        "T & B Ki mani ya yemi kwa neku la Jesu?",
+        "U keta buhata nji niti?",
+        "Ki mani ya yemi kwa neku la Jesu?",
+        "Ki kwa neku lifi ko yemi?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ni fe pilu ye swana ni ya Hao,",
-        "I be pono ya zazi ni zazi,",
-        "Likezo za sishemo se li kalile,",
-        "Ni tise muyambaeli wa Hao."
+        "A mu te kwa neku la Jesu;",
+        "Ki lona neku la bupilo."
       ]
     },
     {
-      "type": "verse",
-      "index": 4,
+      "type": "refrain",
       "lines": [
-        "Na ni wa Hao ni za ka ki za Hao,",
-        "Mwa tabo, maswabi ni be wa Hao,",
-        "Ha ni ku bona ni ta ba mwa puluso,",
-        "Mi ni be wa hao ku ya ku ile."
+        "S & A Keta cwale, u kete buhata nji niti?",
+        "Keta cwale, ki kwa neku lifi ko yemi?",
+        "T & B Ki mani ya yemi kwa neku la Jesu?",
+        "U keta buhata nji niti?",
+        "Ki mani ya yemi kwa neku la Jesu?",
+        "Ki kwa neku lifi ko yemi?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

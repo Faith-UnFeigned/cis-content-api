@@ -1,59 +1,38 @@
 {
   "index": "355",
   "number": 355,
-  "title": "U Sike Wa Libala Sabata",
+  "title": "Jesu Ni Sepisize",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "'Sike wa libala Sabata ya Jesu,",
-        "Ka lizazi le linde ku fita amang'wi,",
-        "Mi li tisa pumulo, ni ku lufa tabo,",
-        "Liseli la Sabata, li benya ka bunde."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ehe, ehe, ehe, ehe Sabata ye nde,",
-        "Ehe, ehe, ehe, ehe Sabata ye nde."
+        "Jesu ni sepisize ku ku sebeleza;",
+        "U be fa kaufi ni na, Wena Mulen'a ka;",
+        "Ha ni na ku saba ndwa Ha uli fa kaufi,",
+        "Kapa ha ni yambaela, Ha u etelela."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Buluka Sabata, lapela kacenu,",
-        "Ku ya bulezi kuli, 'ki 'na nzila ye nde.'",
-        "Ha lu mu latelela Mulena wa luna,",
-        "U ta lufa siliba sa bupilo bwa Hae."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ehe, ehe, ehe, ehe Sabata ye nde,",
-        "Ehe, ehe, ehe, ehe Sabata ye nde."
+        "Ni ku utwe fa kaufi, lifasi li kaufi;",
+        "Lika za benya ku 'na ni utwa milumo;",
+        "Lila li 'nzi fa kaufi, li potolohile,",
+        "Jesu, ni sutelele, Sileleza moyo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lizazi la tabo, lu ka libuluka,",
-        "Lu opelela Jesu, mulikan'a bana;",
-        "Mupulusi ya musa, u na ni sishemo,",
-        "Bunde bwa lisepiso, ku ina mwa pilu."
-      ]
-    },
-    {
-      "type": "refrain",
-      "lines": [
-        "Ehe, ehe, ehe, ehe Sabata ye nde,",
-        "Ehe, ehe, ehe, ehe Sabata ye nde."
+        "Jesu U sepisize kwa  balateleli;",
+        "Kuli k'o ta ba ten', Ni bona ba be ten',",
+        "Jesu ni sepisize ku ku sebeleza;",
+        "Tusa ni latelele Wena Mulen'a ka."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }
