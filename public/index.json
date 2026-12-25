@@ -27,8 +27,8 @@
     "key": "tonga",
     "title": "Kristu Mu Nyimbo",
     "language": "Tonga",
-    "count": 341,
-    "refrain_label": "Ciindululo"
+    "refrain_label": "Ciindululo",
+    "count": 341
   },
   {
     "key": "shona",
@@ -94,36 +94,36 @@
     "key": "kinyarwanda",
     "title": "Indirimbo Zo Guhimbaza Imana",
     "language": "Kinyarwanda",
-    "count": 500,
-    "refrain_label": "Gusubiramo"
+    "refrain_label": "Gusubiramo",
+    "count": 500
   },
   {
     "key": "pt",
     "title": "Hinàrio Adventista Do Sétiomo Dia",
     "language": "Portuguesa",
-    "count": 610,
-    "refrain_label": "Côro"
+    "refrain_label": "Côro",
+    "count": 610
   },
   {
     "key": "es",
     "title": "Himnario Adventista",
     "language": "Español",
-    "count": 614,
-    "refrain_label": "Coro"
+    "refrain_label": "Coro",
+    "count": 614
   },
   {
     "key": "dg",
     "title": "Donnez-Lui Gloire",
     "language": "Français",
-    "count": 520,
-    "refrain_label": "Refrain"
+    "refrain_label": "Refrain",
+    "count": 520
   },
   {
     "key": "ru",
     "title": "Гимн адвентистов седьмого дня",
     "language": "русский язык",
-    "count": 384,
-    "refrain_label": "Припев"
+    "refrain_label": "Припев",
+    "count": 384
   },
   {
     "key": "tumbuka",
@@ -135,42 +135,42 @@
     "key": "sepedi",
     "title": "Kreste Ka Kopelo",
     "language": "Sepedi",
-    "count": 303,
-    "refrain_label": "Pušulošo"
+    "refrain_label": "Pušulošo",
+    "count": 303
   },
   {
     "key": "icibemba",
     "title": "Kristu Mu Nyimbo",
     "language": "Icibemba",
-    "count": 311,
-    "refrain_label": "Cibwekesho"
+    "refrain_label": "Cibwekesho",
+    "count": 311
   },
   {
     "key": "twi",
     "title": "SDA Twi Hymnal",
     "language": "Twi",
-    "count": 770,
-    "refrain_label": "Nnyeso"
+    "refrain_label": "Nnyeso",
+    "count": 770
   },
   {
     "key": "afrikaans",
     "title": "Advent Lofliedere",
     "language": "Afrikaans",
-    "count": 482,
-    "refrain_label": "Refrein"
+    "refrain_label": "Refrein",
+    "count": 482
   },
   {
     "key": "luganda",
     "title": "Enyimba Za Kristo",
     "language": "Luganda",
-    "count": 241,
-    "refrain_label": "CHORUS"
+    "refrain_label": "CHORUS",
+    "count": 241
   },
   {
     "key": "silozi",
     "title": "Kelesite Mwa Lipina",
     "language": "Silozi",
-    "count": 381,
-    "refrain_label": "Makutelo"
+    "refrain_label": "Makutelo",
+    "count": 381
   }
 ]
