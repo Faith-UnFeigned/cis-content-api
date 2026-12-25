@@ -24,7 +24,8 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ngenxa yem’sebenzi yami, Yek’ uthando lomsa!    Walenga Yena emthini, Ku yamangalisa!"
+        "Ngenxa yem’sebenzi yami, Yek’ uthando lomsa!",
+        "Walenga Yena emthini, Ku yamangalisa!"
       ]
     },
     {
@@ -54,5 +55,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

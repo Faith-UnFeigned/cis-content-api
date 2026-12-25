@@ -52,7 +52,8 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Inqaba neDwala lethu, U yiSiphephelo sethu       Hlal’ eduze Msizi wethu, U yiSiphephelo sethu"
+        "Inqaba neDwala lethu, U yiSiphephelo sethu",
+        "Hlal’ eduze Msizi wethu, U yiSiphephelo sethu"
       ]
     },
     {
@@ -63,5 +64,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }
