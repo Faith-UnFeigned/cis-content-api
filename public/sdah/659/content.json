@@ -1,13 +1,13 @@
 {
   "index": "659",
   "number": 659,
-  "title": "May the Grace of Christ Our Saviour",
+  "title": "May the Grace of Christ Our Savior",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "May the grace of Christ our Saviour",
+        "May the grace of Christ our Savior",
         "And the Father’s boundless love,",
         "With the Holy Spirit’s favor,",
         "Rest upon them from above."
@@ -24,5 +24,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

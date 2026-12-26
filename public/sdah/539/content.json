@@ -1,13 +1,13 @@
 {
   "index": "539",
   "number": 539,
-  "title": "I Will Early Seek the Saviour",
+  "title": "I Will Early Seek the Savior",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "I will early seek the Saviour,",
+        "I will early seek the Savior,",
         "I will learn of Him each day;",
         "I will follow in His footsteps,",
         "I will walk the narrow way."
@@ -64,5 +64,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

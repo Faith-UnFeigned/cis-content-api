@@ -1,13 +1,13 @@
 {
   "index": "230",
   "number": 230,
-  "title": "All Glory, Laud, and Honour",
+  "title": "All Glory, Laud, and Honor",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "All glory, laud, and honour",
+        "All glory, laud, and honor",
         "To Thee, Redeemer, King,",
         "To whom the lips of children",
         "Made sweet hosannas ring.",
@@ -46,5 +46,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

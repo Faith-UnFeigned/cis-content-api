@@ -18,6 +18,16 @@
       ]
     },
     {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Give of your best to the Master,",
+        "Give of the strength of your youth;",
+        "Clad in salvation’s full armor,",
+        "Join in the battle for truth."
+      ]
+    },
+    {
       "type": "verse",
       "index": 2,
       "lines": [
@@ -29,6 +39,16 @@
         "God His beloved Son gave;",
         "Gratefully seeking to serve Him,",
         "Give Him the best that you have."
+      ]
+    },
+    {
+      "type": "refrain",
+      "index": 0,
+      "lines": [
+        "Give of your best to the Master,",
+        "Give of the strength of your youth;",
+        "Clad in salvation’s full armor,",
+        "Join in the battle for truth."
       ]
     },
     {
@@ -56,5 +76,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

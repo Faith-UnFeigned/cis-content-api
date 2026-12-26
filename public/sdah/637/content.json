@@ -1,13 +1,13 @@
 {
   "index": "637",
   "number": 637,
-  "title": "Son of God, Eternal Saviour",
+  "title": "Son of God, Eternal Savior",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Son of God, eternal Saviour,",
+        "Son of God, eternal Savior,",
         "Source of life and truth and grace,",
         "Word made flesh, whose birth among us",
         "Hallows all our human race,",
@@ -63,7 +63,7 @@
       "type": "verse",
       "index": 5,
       "lines": [
-        "Son of God, eternal Saviour,",
+        "Son of God, eternal Savior,",
         "Source of life and truth and grace,",
         "Word made flesh, whose birth among us",
         "Hallows all our human race:",
@@ -74,5 +74,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

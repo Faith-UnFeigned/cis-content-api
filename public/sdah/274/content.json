@@ -7,11 +7,11 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "O Word of God incarnate,",
+        "O Word of God Incarnate,",
         "O Wisdom from on high,",
         "O Truth unchanged, unchanging,",
-        "O Light of our dark sky:",
-        "We praise you for the radiance",
+        "O Light of our dark sky,",
+        "We praise Thee for the radiance",
         "That from the hallowed page,",
         "A lantern to our footsteps,",
         "Shines on from age to age."
@@ -22,7 +22,7 @@
       "index": 2,
       "lines": [
         "The church from her dear Master",
-        "Received the gift divine.",
+        "Received the gift divine,",
         "And still that light she lifteth",
         "O’er all the earth to shine.",
         "It is the golden casket,",
@@ -49,10 +49,10 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "O make Thy church, dear Saviour,",
+        "O make Thy church, dear Savior,",
         "A lamp of purest gold,",
         "To bear before the nations",
-        "Thy true light as of old.",
+        "Thy true light, as of old.",
         "O teach Thy wandering pilgrims",
         "By this their path to trace,",
         "Till, clouds and darkness ended,",
@@ -60,5 +60,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

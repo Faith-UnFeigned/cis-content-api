@@ -12,7 +12,7 @@
         "Dona nobis pacem;",
         "Dona nobis pacem.",
         "Dona nobis pacem;",
-        "Dona nobis pacem;"
+        "Dona nobis pacem."
       ]
     },
     {
@@ -31,26 +31,26 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "A coordenous ta paix, ta paix;",
-        "A coordenous ta paix.",
-        "A coordenous ta paix;",
-        "A coordenous ta paix.",
-        "A coordenous ta paix;",
-        "A coordenous ta paix."
+        "Accorde-nous ta paix, ta paix;",
+        "Accorde-nous ta paix.",
+        "Accorde-nous ta paix;",
+        "Accorde-nous ta paix.",
+        "Accorde-nous ta paix;",
+        "Accorde-nous ta paix."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Padre danos, tu paz, tu paz;",
-        "Padre danos, danos tu paz.",
-        "Padre danos tu paz;",
-        "Padre danos, danos tu paz.",
-        "Padre danos tu paz;",
-        "Padre danos, danos tu paz."
+        "Padre, danos tu paz, tu paz;",
+        "Padre, danos, danos tu paz.",
+        "Padre, danos tu paz;",
+        "Padre, danos, danos tu paz.",
+        "Padre, danos tu paz;",
+        "Padre, danos, danos tu paz."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

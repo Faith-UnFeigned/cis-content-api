@@ -4,10 +4,10 @@
   "title": "All Things Bright and Beautiful",
   "lyrics": [
     {
-      "type": "refrain",
-      "index": 0,
+      "type": "verse",
+      "index": 1,
       "lines": [
-        "* All things bright and beautiful,",
+        "All things bright and beautiful,",
         "All creatures great and small,",
         "All things wise and wonderful,",
         "The Lord God made them all."
@@ -19,7 +19,7 @@
       "lines": [
         "Each little flower that opens,",
         "Each little bird that sings;",
-        "He made their glowing colours,",
+        "He made their glowing colors,",
         "He made their tiny wings."
       ]
     },
@@ -94,5 +94,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }
