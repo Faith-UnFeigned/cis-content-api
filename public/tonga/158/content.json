@@ -12,14 +12,14 @@
         "I kutebula kwa nyika kwaswena,",
         "Mwami uita batebuli bakwe,",
         "Michelo yabizwa koonse koonse,",
-        "Yali bambila kuti &#212;tebulwe."
+        "Yali bambila kuti ‘tebulwe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Buzuba &#201;&#201;&#201;&#201;Bola",
-        "Kobweza &#201;&#201;&#201;.Micelo",
+        "Buzuba …………Bola",
+        "Kobweza ……….Micelo",
         "Tutole"
       ]
     },
@@ -27,7 +27,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Cifumo fum &#212;eco buzuba obo,",
+        "Cifumo fum ‘eco buzuba obo,",
         "Bwaswena afwafwi myaka yainda,",
         "Zibi zyavulisya munyika eyi,",
         "Atu libambile cindi camana."
@@ -36,8 +36,8 @@
     {
       "type": "refrain",
       "lines": [
-        "Buzuba &#201;&#201;&#201;&#201;Bola",
-        "Kobweza &#201;&#201;&#201;.Micelo",
+        "Buzuba …………Bola",
+        "Kobweza ……….Micelo",
         "Tutole"
       ]
     },
@@ -54,10 +54,11 @@
     {
       "type": "refrain",
       "lines": [
-        "Buzuba &#201;&#201;&#201;&#201;Bola",
-        "Kobweza &#201;&#201;&#201;.Micelo",
+        "Buzuba …………Bola",
+        "Kobweza ……….Micelo",
         "Tutole"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

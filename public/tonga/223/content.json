@@ -24,7 +24,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kuti nzila ila &#212;mamvwa, Amaulu akatede;",
+        "Kuti nzila ila ‘mamvwa, Amaulu akatede;",
         "Moyo wangu ulakomana, Ndicilile munzila yonse."
       ]
     },
@@ -55,7 +55,7 @@
       "index": 4,
       "lines": [
         "Konditola a luboko,  A luyando lutamani;",
-        "Undi kwel&#213;a luse lwako, Ndicilile munzila yonse."
+        "Undi kwel’a luse lwako, Ndicilile munzila yonse."
       ]
     },
     {
@@ -65,5 +65,6 @@
         "Nkwaya kundisololela, Kucilila munzila yonse."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

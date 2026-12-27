@@ -10,7 +10,7 @@
       "index": 1,
       "lines": [
         "Matalikilo a cikombelo ngu Jesu;",
-        "Cilengwa cakwe cipya a menda &#212;jwi lyakwe;",
+        "Cilengwa cakwe cipya a menda ‘jwi lyakwe;",
         "Wakazwa ku julu ku londa nkamu yakwe",
         "Nja kaula bulowa eyo nja kafwida."
       ]
@@ -19,7 +19,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Basale ku Mikowa, boonse bala&#213;ntomwe,",
+        "Basale ku Mikowa, boonse bala’ntomwe,",
         "Bali mu Mwami omwe lusyomo kuzyalwa",
         "Eli zina libotu ilya Mwami wesu,",
         "Lijisi kulangila a luse lupati."
@@ -31,7 +31,7 @@
       "lines": [
         "Inkamu na ya swana, Mapenzi mapati;",
         "Bantu ba Satani nakuba bailwana",
-        "Bakondwa bala imba &#210;kobola O Mwami&#211;",
+        "Bakondwa bala imba “kobola O Mwami”",
         "Kulila kula mana nyimbo tukaimbe."
       ]
     },
@@ -45,5 +45,6 @@
         "Inkamu izunde ijane lufutuko."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

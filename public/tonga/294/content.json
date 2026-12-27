@@ -24,7 +24,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Bubisyi bwangu bwavulisya ndilayowa ku &#212;langa kwako,",
+        "Bubisyi bwangu bwavulisya ndilayowa ku ‘langa kwako,",
         "Kobola Jesu unditole, Ndizwe muzibi zya munyika."
       ]
     },
@@ -65,5 +65,6 @@
         "Ndili mubisyi ndisandule, Kondisalazya nditube bu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

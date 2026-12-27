@@ -16,7 +16,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Leza kondi bweza njime, Mulusyomyo, munyik &#212;eyo;",
+        "Leza kondi bweza njime, Mulusyomyo, munyik ‘eyo;",
         "Cilawo ci inda eci, Leza ndikwele Kujulu."
       ]
     },
@@ -24,14 +24,14 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Nsiyandi ku kala mumo, Muli kupeng&#212;akuyowa;",
+        "Nsiyandi ku kala mumo, Muli kupeng‘akuyowa;",
         "Banji bala yanda muno, Ime ndayanda kujulu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Leza kondi bweza njime, Mulusyomyo, munyik &#212;eyo;",
+        "Leza kondi bweza njime, Mulusyomyo, munyik ‘eyo;",
         "Cilawo ci inda eci, Leza ndikwele Kujulu."
       ]
     },
@@ -46,7 +46,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Leza kondi bweza njime, Mulusyomyo, munyik &#212;eyo;",
+        "Leza kondi bweza njime, Mulusyomyo, munyik ‘eyo;",
         "Cilawo ci inda eci, Leza ndikwele Kujulu."
       ]
     },
@@ -61,9 +61,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Leza kondi bweza njime, Mulusyomyo, munyik &#212;eyo;",
+        "Leza kondi bweza njime, Mulusyomyo, munyik ‘eyo;",
         "Cilawo ci inda eci, Leza ndikwele Kujulu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

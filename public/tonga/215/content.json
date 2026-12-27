@@ -16,9 +16,9 @@
     {
       "type": "refrain",
       "lines": [
-        "Linda &#201;. Linda uta katali, Linda &#201;linda&#201;",
+        "Linda …. Linda uta katali, Linda …linda…",
         "Lindila.",
-        "Linda uta katali, linda &#201;. Linda &#201;linda &#201;",
+        "Linda uta katali, linda …. Linda …linda …",
         "lindila.",
         "Linda uta katali (uta katali)"
       ]
@@ -34,9 +34,9 @@
     {
       "type": "refrain",
       "lines": [
-        "Linda &#201;. Linda uta katali, Linda &#201;linda&#201;",
+        "Linda …. Linda uta katali, Linda …linda…",
         "Lindila.",
-        "Linda uta katali, linda &#201;. Linda &#201;linda &#201;",
+        "Linda uta katali, linda …. Linda …linda …",
         "lindila.",
         "Linda uta katali (uta katali)"
       ]
@@ -52,9 +52,9 @@
     {
       "type": "refrain",
       "lines": [
-        "Linda &#201;. Linda uta katali, Linda &#201;linda&#201;",
+        "Linda …. Linda uta katali, Linda …linda…",
         "Lindila.",
-        "Linda uta katali, linda &#201;. Linda &#201;linda &#201;",
+        "Linda uta katali, linda …. Linda …linda …",
         "lindila.",
         "Linda uta katali (uta katali)"
       ]
@@ -70,12 +70,13 @@
     {
       "type": "refrain",
       "lines": [
-        "Linda &#201;. Linda uta katali, Linda &#201;linda&#201;",
+        "Linda …. Linda uta katali, Linda …linda…",
         "Lindila.",
-        "Linda uta katali, linda &#201;. Linda &#201;linda &#201;",
+        "Linda uta katali, linda …. Linda …linda …",
         "lindila.",
         "Linda uta katali (uta katali)"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

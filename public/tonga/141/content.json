@@ -16,10 +16,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Mbe wako&#201;Mbe wako &#201;.",
+        "Mbe wako…Mbe wako ….",
         "MwamiMwami",
         "Ndayandisya mbe wako.",
-        "Mbe wako&#201;Mbe wako &#201;.",
+        "Mbe wako…Mbe wako ….",
         "Mwami Mwami",
         "Ndibambe ndibe wako."
       ]
@@ -35,10 +35,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Mbe wako&#201;Mbe wako &#201;.",
+        "Mbe wako…Mbe wako ….",
         "MwamiMwami",
         "Ndayandisya mbe wako.",
-        "Mbe wako&#201;Mbe wako &#201;.",
+        "Mbe wako…Mbe wako ….",
         "Mwami Mwami",
         "Ndibambe ndibe wako."
       ]
@@ -54,13 +54,14 @@
     {
       "type": "refrain",
       "lines": [
-        "Mbe wako&#201;Mbe wako &#201;.",
+        "Mbe wako…Mbe wako ….",
         "MwamiMwami",
         "Ndayandisya mbe wako.",
-        "Mbe wako&#201;Mbe wako &#201;.",
+        "Mbe wako…Mbe wako ….",
         "Mwami Mwami",
         "Ndibambe ndibe wako."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

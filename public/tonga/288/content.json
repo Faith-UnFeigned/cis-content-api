@@ -43,8 +43,8 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Wa lila &#210;Mwami ndi ku zyi u li syiluse,",
-        "Ko tolankwe ndi jisi, moyo wangu mubi,&#211;",
+        "Wa lila “Mwami ndi ku zyi u li syiluse,",
+        "Ko tolankwe ndi jisi, moyo wangu mubi,”",
         "Jesu wa mwambila uta ciiti ncisyonto",
         "Zyonse nzibotu pesi cako ci la inda."
       ]
@@ -56,5 +56,6 @@
         "Ko mwambila, Mwami nda ku pa moyo wangu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

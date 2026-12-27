@@ -16,8 +16,8 @@
     {
       "type": "refrain",
       "lines": [
-        "Kufutuka kolanga &#201; Kolanga&#201;Kalivari",
-        "Tupegwa&#201;Kufutuka&#201;.Kolanga&#201;Kalivari"
+        "Kufutuka kolanga … Kolanga…Kalivari",
+        "Tupegwa…Kufutuka….Kolanga…Kalivari"
       ]
     },
     {
@@ -31,8 +31,8 @@
     {
       "type": "refrain",
       "lines": [
-        "Kufutuka kolanga &#201; Kolanga&#201;Kalivari",
-        "Tupegwa&#201;Kufutuka&#201;.Kolanga&#201;Kalivari"
+        "Kufutuka kolanga … Kolanga…Kalivari",
+        "Tupegwa…Kufutuka….Kolanga…Kalivari"
       ]
     },
     {
@@ -46,9 +46,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Kufutuka kolanga &#201; Kolanga&#201;Kalivari",
-        "Tupegwa&#201;Kufutuka&#201;.Kolanga&#201;Kalivari"
+        "Kufutuka kolanga … Kolanga…Kalivari",
+        "Tupegwa…Kufutuka….Kolanga…Kalivari"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

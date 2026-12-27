@@ -21,7 +21,7 @@
       "lines": [
         "Mulindi langa kumweka, Kusalazya Inzila;",
         "Zibonisyo zilaamba, Kubola kwa Muvuni,",
-        "Impeta nozilalila, Kuzwa munyika &#212;lwizi;",
+        "Impeta nozilalila, Kuzwa munyika ‘lwizi;",
         "Basale bali muzyumbwe, Babuka tabakafwi."
       ]
     },
@@ -30,7 +30,7 @@
       "index": 3,
       "lines": [
         "Mulindi bona kumweka, Kwa buzuba bwa Mwami;",
-        "Mazwi ala kambauka, Bulelo bula &#212;afwafwi,",
+        "Mazwi ala kambauka, Bulelo bula ‘afwafwi,",
         "Silwendo ndabona kunze, Milyango ya Kenani;",
         "Munzi wakwe wa Bulemu, Wali bonya mu julu."
       ]
@@ -41,7 +41,7 @@
       "lines": [
         "Mulindi we wa mumunzi, Acuno cisalala;",
         "Ulisamide bubotu, Muleli wa Zioni,",
-        "Oko kwitala &#212;mulundu, kumweka kwali bonya;",
+        "Oko kwitala ‘mulundu, kumweka kwali bonya;",
         "Kula libonya atala, A milonga a miinzo."
       ]
     },
@@ -55,5 +55,6 @@
         "Komvwa banji mbobaimba, Nobanjila mumunzi."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

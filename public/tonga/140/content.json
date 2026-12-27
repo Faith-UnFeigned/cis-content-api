@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndamvwa Jesu ulaita &#210;Bola kuli ndime&#211;;",
+        "Ndamvwa Jesu ulaita “Bola kuli ndime”;",
         "Ulyookezye okatede yama kuli Jesu;",
         "Ndaka bola kuli Jesu, Mukupenga mukusa,",
         "Ndakajana kulyookezya, Akukomanisya."
@@ -21,7 +21,7 @@
       "lines": [
         "Ndamvwa Jesu ulaita nditambule buumi,",
         "Menda abuumi ulapa, Konywa ufutuke,",
-        "Nda bola kuli Jesu, Ndanywa menda &#212;bumi,",
+        "Nda bola kuli Jesu, Ndanywa menda ‘bumi,",
         "Nyota yamana ndapona, Lino ndaba wakwe"
       ]
     },
@@ -29,11 +29,12 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ndamvwa Jesu ulaita, &#210;Ndime kusalala,&#211;",
+        "Ndamvwa Jesu ulaita, “Ndime kusalala,”",
         "Langa ndime ndimumuni, Ukafutusigwe,",
         "Ndaka langa kuli Jesu, Ndajana kumweka,",
         "Mukumweka ndiya kwenda, Limwi ndikasike."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

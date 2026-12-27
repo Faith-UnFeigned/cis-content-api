@@ -16,7 +16,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Kolanga maila &#212;tuba, Micelo yalibonya,",
+        "Kolanga maila ‘tuba, Micelo yalibonya,",
         "Kolanga myuunda ya bizwa, Kutebula kwa swena."
       ]
     },
@@ -31,7 +31,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Kolanga maila &#212;tuba, Micelo yalibonya,",
+        "Kolanga maila ‘tuba, Micelo yalibonya,",
         "Kolanga myuunda ya bizwa, Kutebula kwa swena."
       ]
     },
@@ -39,16 +39,17 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Utakatali kosyanga, Utapenzegwi &#212;kuyo&#213;wa;",
+        "Utakatali kosyanga, Utapenzegwi ‘kuyo’wa;",
         "Sebenza utakatali, Uya kukomanisya."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kolanga maila &#212;tuba, Micelo yalibonya,",
+        "Kolanga maila ‘tuba, Micelo yalibonya,",
         "Kolanga myuunda ya bizwa, Kutebula kwa swena."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

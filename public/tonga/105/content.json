@@ -26,7 +26,7 @@
       "index": 2,
       "lines": [
         "Mwami ujisi nguzu, Hena ulagwasya, Hena ula nguzu,",
-        "Zya kundinununa? Nda&#213;mbile masimpe nguwaka bambulwa,",
+        "Zya kundinununa? Nda’mbile masimpe nguwaka bambulwa,",
         "Ula nguzu kugusya ntambo zya mubi"
       ]
     },
@@ -41,8 +41,8 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mwami ujisi nguzu uta yo&#213;wi, Yuma ula munyonena,",
-        "Ula kuvuna, Uta yo&#213;wi mubi kojatisya Jesu,",
+        "Mwami ujisi nguzu uta yo’wi, Yuma ula munyonena,",
+        "Ula kuvuna, Uta yo’wi mubi kojatisya Jesu,",
         "Utalengauli nyonena Jesu."
       ]
     },
@@ -53,5 +53,6 @@
         "Na wazumina musa, Na wamukendwa."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

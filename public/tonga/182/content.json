@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Busiku bwa colwe bula bola, Jesu &#212;lafwafwi;",
+        "Busiku bwa colwe bula bola, Jesu ‘lafwafwi;",
         "Kutola bana bakwe kujulu, Ibasyomeka."
       ]
     },
@@ -54,7 +54,7 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Bayandwa mbo twa kaandana &#212;bo tuya ku swana;",
+        "Bayandwa mbo twa kaandana ‘bo tuya ku swana;",
         "Misozi ya ba pengede ila ku yuminina."
       ]
     },
@@ -65,5 +65,6 @@
         "O, tu la bona ku la yeya kuca, kujula cumbwe."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

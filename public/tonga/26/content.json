@@ -17,7 +17,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Mwana &#212;mbelele nda bola."
+        "Mwana ‘mbelele nda bola."
       ]
     },
     {
@@ -32,7 +32,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Mwana &#212;mbelele nda bola."
+        "Mwana ‘mbelele nda bola."
       ]
     },
     {
@@ -47,7 +47,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Mwana &#212;mbelele nda bola."
+        "Mwana ‘mbelele nda bola."
       ]
     },
     {
@@ -55,15 +55,16 @@
       "index": 4,
       "lines": [
         "Mbwe ndi bele, luse lwako",
-        "Wa gusya ku sinka &#212;nzila,",
+        "Wa gusya ku sinka ‘nzila,",
         "Lino ndi la ku ba wako."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mwana &#212;mbelele nda bola."
+        "Mwana ‘mbelele nda bola."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

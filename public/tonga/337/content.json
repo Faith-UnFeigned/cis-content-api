@@ -23,7 +23,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mumababa &#212;kwe nokuba kupenga, Ndayeya lyonse kulyokezyako;",
+        "Mumababa ‘kwe nokuba kupenga, Ndayeya lyonse kulyokezyako;",
         "Nyika taijisi cakundifutusya, Oko nkundajana kuumuna."
       ]
     },
@@ -49,5 +49,6 @@
         "Ndiya kukala mumababa, Kabotu kutamani"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

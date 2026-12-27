@@ -39,7 +39,7 @@
       "index": 3,
       "lines": [
         "Kolanga musyini wa mamvwa, wamamvwa, wamamvwa.",
-        "Wakasampulwa &#212;basi lumamba, Nkambo kangu."
+        "Wakasampulwa ‘basi lumamba, Nkambo kangu."
       ]
     },
     {
@@ -54,7 +54,7 @@
       "index": 4,
       "lines": [
         "Kolanga baka mujaya, bajaya Muvuni,",
-        "Mvwa kwiita &#212;Leza wangu wa ndisiila nzi?&#213;"
+        "Mvwa kwiita ‘Leza wangu wa ndisiila nzi?’"
       ]
     },
     {
@@ -94,5 +94,6 @@
         "Ndiya kuluba buti ndayeeya Mwami."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

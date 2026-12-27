@@ -19,7 +19,7 @@
       "type": "refrain",
       "lines": [
         "Yama, yama, yama ku manza a tamani",
-        "Yama, yama, kumanza &#212;tu vunane lyonse"
+        "Yama, yama, kumanza ‘tu vunane lyonse"
       ]
     },
     {
@@ -36,7 +36,7 @@
       "type": "refrain",
       "lines": [
         "Yama, yama, yama ku manza a tamani",
-        "Yama, yama, kumanza &#212;tu vunane lyonse"
+        "Yama, yama, kumanza ‘tu vunane lyonse"
       ]
     },
     {
@@ -53,8 +53,9 @@
       "type": "refrain",
       "lines": [
         "Yama, yama, yama ku manza a tamani",
-        "Yama, yama, kumanza &#212;tu vunane lyonse"
+        "Yama, yama, kumanza ‘tu vunane lyonse"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

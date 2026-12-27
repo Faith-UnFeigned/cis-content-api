@@ -24,7 +24,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "O kun&#213;sanzya nda bona, Pele bulowa bwa Jesu",
+        "O kun’sanzya nda bona, Pele bulowa bwa Jesu",
         "O kundi pailila, Pele bulowa bwa Jesu."
       ]
     },
@@ -65,5 +65,6 @@
         "Kunyina inzila, Pele bulowa bwa Jesu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

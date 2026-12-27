@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Nd&#213;a twanza tobile, mulaka, twakumusebenzela Jesu,",
+        "Nd’a twanza tobile, mulaka, twakumusebenzela Jesu,",
         "Tutwi tobile twakumvwa zyamba, Kajwi kaku mwimbila."
       ]
     },
@@ -24,7 +24,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Nd&#213;a tutende tobile twakuenda munzila &#212;ya kujulu,",
+        "Nd’a tutende tobile twakuenda munzila ‘ya kujulu,",
         "Twiso tobile twiya mwi Bbuku aluyando lwa Jesu"
       ]
     },
@@ -39,7 +39,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Nd&#213;a moyo omwe kupa Jesu a mubili kundifutula",
+        "Nd’a moyo omwe kupa Jesu a mubili kundifutula",
         "Andisebenzye mubumi Kuti ndikale ndili wakwe"
       ]
     },
@@ -50,5 +50,6 @@
         "Twabola twabola, Tu kuzyibisye."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

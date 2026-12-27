@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ku munzi &#212;O kumunzi, nyika ya kuumuna;",
+        "Ku munzi ‘O kumunzi, nyika ya kuumuna;",
         "Kunyina a masiku kusalala lyoonse,",
         "Nyanda munzi uyo a moyo wangu onse,",
         "Munzi unyina mapenzi, Ndayanda nkasike",
@@ -38,5 +38,6 @@
         "Klistu tutole ku munzi iwa lufutuko."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

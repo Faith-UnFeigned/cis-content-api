@@ -9,9 +9,9 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lusyomo kukomanisya; Nitubelek&#213;ano",
-        "Lulatuyumya munzila &#212;lwendo lwa kuusa,",
-        "Lulatuyumya munzila &#212;lwendo lwa kuusa."
+        "Lusyomo kukomanisya; Nitubelek’ano",
+        "Lulatuyumya munzila ‘lwendo lwa kuusa,",
+        "Lulatuyumya munzila ‘lwendo lwa kuusa."
       ]
     },
     {
@@ -27,7 +27,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Inyika itakwe cibi; Kunyin&#213; amasunko,",
+        "Inyika itakwe cibi; Kunyin’ amasunko,",
         "Kwalo oko kukomana taku kamani pe,",
         "Kwalo oko kukomana taku kamani pe."
       ]
@@ -36,7 +36,7 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Kunyik &#212;eyo kutalilwi; A lufu taluko,",
+        "Kunyik ‘eyo kutalilwi; A lufu taluko,",
         "Mbokuli ku julu bayooba mbuli ba ngele,",
         "Mbokuli ku julu bayooba mbuli ba ngele"
       ]
@@ -50,5 +50,6 @@
         "Takaku langisye mumunzi wa kukomana."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

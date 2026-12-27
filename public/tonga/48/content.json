@@ -25,7 +25,7 @@
       "index": 2,
       "lines": [
         "Tuya kwiimba nyimbo zibotu A kulemeka muvuni",
-        "Tuya kulumba Muvuni Mu munzi mubot&#213; omo."
+        "Tuya kulumba Muvuni Mu munzi mubot’ omo."
       ]
     },
     {
@@ -40,7 +40,7 @@
       "index": 3,
       "lines": [
         "Kukoman kula tulinda Ku munzi iwa golide",
-        "Jesu ula tuba mbila Cilawo mu munz&#213; omo."
+        "Jesu ula tuba mbila Cilawo mu munz’ omo."
       ]
     },
     {
@@ -50,5 +50,6 @@
         "Nkaambo ciindi cabo casika Ca kunjila mu munzi."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

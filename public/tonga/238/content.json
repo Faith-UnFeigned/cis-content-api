@@ -77,7 +77,7 @@
       "type": "verse",
       "index": 5,
       "lines": [
-        "Nku botu ku nkomwe isalala, Kutakwe cibi kuusa &#212;lufu,",
+        "Nku botu ku nkomwe isalala, Kutakwe cibi kuusa ‘lufu,",
         "Bala komana lyoonse, Basamba mu bulowa."
       ]
     },
@@ -90,5 +90,6 @@
         "Basamba mu bulowa."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

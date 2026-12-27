@@ -9,19 +9,19 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kuyowa takuko Jesu ula &#212;fwafwi;",
-        "Ula ndiembela lyoonse ndizi ul&#213;afwafwi;",
-        "Nendi bula beenzuma ndiya kwenda&#213;Jesu",
+        "Kuyowa takuko Jesu ula ‘fwafwi;",
+        "Ula ndiembela lyoonse ndizi ul’afwafwi;",
+        "Nendi bula beenzuma ndiya kwenda’Jesu",
         "Uta kamani uya kuba lyoonse."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Pe takandisiyi &#201;.Pe tandisiyi,",
+        "Pe takandisiyi ….Pe tandisiyi,",
         "(Pe pe takandisiyi, pepe takandisiyi)",
-        "Ula ndi &#201;sololela koonse, Pe takandisiyi,",
-        "Pe takandisiyi &#201;.Pe tandisiyi,",
+        "Ula ndi …sololela koonse, Pe takandisiyi,",
+        "Pe takandisiyi ….Pe tandisiyi,",
         "(Pe pe takandisiyi, pepe takandisiyi)",
         "Ula ndi sololela koonse, Pe taka ndi siyi."
       ]
@@ -39,10 +39,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Pe takandisiyi &#201;.Pe tandisiyi,",
+        "Pe takandisiyi ….Pe tandisiyi,",
         "(Pe pe takandisiyi, pepe takandisiyi)",
-        "Ula ndi &#201;sololela koonse, Pe takandisiyi,",
-        "Pe takandisiyi &#201;.Pe tandisiyi,",
+        "Ula ndi …sololela koonse, Pe takandisiyi,",
+        "Pe takandisiyi ….Pe tandisiyi,",
         "(Pe pe takandisiyi, pepe takandisiyi)",
         "Ula ndi sololela koonse, Pe taka ndi siyi."
       ]
@@ -60,13 +60,14 @@
     {
       "type": "refrain",
       "lines": [
-        "Pe takandisiyi &#201;.Pe tandisiyi,",
+        "Pe takandisiyi ….Pe tandisiyi,",
         "(Pe pe takandisiyi, pepe takandisiyi)",
-        "Ula ndi &#201;sololela koonse, Pe takandisiyi,",
-        "Pe takandisiyi &#201;.Pe tandisiyi,",
+        "Ula ndi …sololela koonse, Pe takandisiyi,",
+        "Pe takandisiyi ….Pe tandisiyi,",
         "(Pe pe takandisiyi, pepe takandisiyi)",
         "Ula ndi sololela koonse, Pe taka ndi siyi."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

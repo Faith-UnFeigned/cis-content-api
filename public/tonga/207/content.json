@@ -25,7 +25,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kulanga kwabili ati, &#210;Nda kulekelela&#211;",
+        "Kulanga kwabili ati, “Nda kulekelela”",
         "Bulowa obu ndakupa kuti ufutuke."
       ]
     },
@@ -37,5 +37,6 @@
         "O lu luse lupati, Lwakundilekelela."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

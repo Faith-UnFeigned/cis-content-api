@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndipa &#212;Baibele, nyenyenzi imweka",
+        "Ndipa ‘Baibele, nyenyenzi imweka",
         "Ku komanya mwenzu usoweka",
         "Kupenga ta ku kwe ku ku zi manya,",
         "Jesu mbwa ka sika ku ba vuna."
@@ -28,7 +28,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ndipa &#212;Baibele, no ucisa moyo,",
+        "Ndipa ‘Baibele, no ucisa moyo,",
         "Amuya wa vula zinyonyono,",
         "Ko ndipa majwi aka ambwa Jesu,",
         "Ko munika ndi mubone Jesu"
@@ -47,7 +47,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ndipa &#212;Baibele, lisa lazye &#212;nzila,",
+        "Ndipa ‘Baibele, lisa lazye ‘nzila,",
         "Li tondezya kubi kwa munyika",
         "Li tondezya kusalala kwa Mwami",
         "Litondezya Jordani libotu."
@@ -62,5 +62,6 @@
         "Limwi mudima uka manisye."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

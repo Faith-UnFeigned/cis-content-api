@@ -11,15 +11,15 @@
       "lines": [
         "Niya ku lila impeta cindi Ciya ku mana, Bwasika buzuba obu ta mani;",
         "Bafutulwa ba ya ku bangana",
-        "Kunyika kuya ndi laku ba &#213;ko, ni  ba ya ku zulwa."
+        "Kunyika kuya ndi laku ba ’ko, ni  ba ya ku zulwa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni ba ya &#201;ku zulwa bonse, Nibaya &#201; ku zulwa bonse,",
-        "Ni ba ya &#201;ku zulwa bonse, Ni ba ya &#201;.",
-        "Ku zulwa bonse, nda ba&#213;ko"
+        "Ni ba ya …ku zulwa bonse, Nibaya … ku zulwa bonse,",
+        "Ni ba ya …ku zulwa bonse, Ni ba ya ….",
+        "Ku zulwa bonse, nda ba’ko"
       ]
     },
     {
@@ -34,9 +34,9 @@
     {
       "type": "refrain",
       "lines": [
-        "Ni ba ya &#201;ku zulwa bonse, Nibaya &#201; ku zulwa bonse,",
-        "Ni ba ya &#201;ku zulwa bonse, Ni ba ya &#201;.",
-        "Ku zulwa bonse, nda ba&#213;ko"
+        "Ni ba ya …ku zulwa bonse, Nibaya … ku zulwa bonse,",
+        "Ni ba ya …ku zulwa bonse, Ni ba ya ….",
+        "Ku zulwa bonse, nda ba’ko"
       ]
     },
     {
@@ -51,10 +51,11 @@
     {
       "type": "refrain",
       "lines": [
-        "Ni ba ya &#201;ku zulwa bonse, Nibaya &#201; ku zulwa bonse,",
-        "Ni ba ya &#201;ku zulwa bonse, Ni ba ya &#201;.",
-        "Ku zulwa bonse, nda ba&#213;ko"
+        "Ni ba ya …ku zulwa bonse, Nibaya … ku zulwa bonse,",
+        "Ni ba ya …ku zulwa bonse, Ni ba ya ….",
+        "Ku zulwa bonse, nda ba’ko"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

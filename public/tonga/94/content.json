@@ -16,8 +16,8 @@
     {
       "type": "refrain",
       "lines": [
-        "Nsabata&#201;&#201;&#201; imbotu&#201;&#201;..",
-        "Nsabata&#201;&#201;&#201; ya Leza&#201;&#201;..",
+        "Nsabata……… imbotu……..",
+        "Nsabata……… ya Leza……..",
         "Moyo ula iyandisya",
         "Nsabata ya Leza"
       ]
@@ -33,8 +33,8 @@
     {
       "type": "refrain",
       "lines": [
-        "Nsabata&#201;&#201;&#201; imbotu&#201;&#201;..",
-        "Nsabata&#201;&#201;&#201; ya Leza&#201;&#201;..",
+        "Nsabata……… imbotu……..",
+        "Nsabata……… ya Leza……..",
         "Moyo ula iyandisya",
         "Nsabata ya Leza"
       ]
@@ -44,17 +44,18 @@
       "index": 3,
       "lines": [
         "Mpa ka li mvwi Jesu wangu, wandi ita kwakwe",
-        "Kumutambula mu Moyo, mu ng&#213;anda ya leza."
+        "Kumutambula mu Moyo, mu ng’anda ya leza."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Nsabata&#201;&#201;&#201; imbotu&#201;&#201;..",
-        "Nsabata&#201;&#201;&#201; ya Leza&#201;&#201;..",
+        "Nsabata……… imbotu……..",
+        "Nsabata……… ya Leza……..",
         "Moyo ula iyandisya",
         "Nsabata ya Leza"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

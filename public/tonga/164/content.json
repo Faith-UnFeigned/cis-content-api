@@ -10,7 +10,7 @@
       "index": 1,
       "lines": [
         "Ku kala munsi lya Jesu, Ndamvwa imajwi akwe,",
-        "Ncilawo cisetekene! Kuli &#212;me lyonse lyonse,",
+        "Ncilawo cisetekene! Kuli ‘me lyonse lyonse,",
         "Ku kala munsi lya Jesu, Ndilange zya kaindi,",
         "Luyando lwakwe lubotu, Lwatola moyo wangu."
       ]
@@ -20,7 +20,7 @@
       "index": 2,
       "lines": [
         "Kukala munsi lya Jesu, Nkotuyakulelekwa;",
-        "Oko ndi la sowa Zibi, Ndijane kulyo &#212;kezya;",
+        "Oko ndi la sowa Zibi, Ndijane kulyo ‘kezya;",
         "Ku kala munsi lya Jesu, Ndilile ndipaile;",
         "Ndi kujane luse lwakwe, Ndikomanisye lyonse."
       ]
@@ -31,9 +31,10 @@
       "lines": [
         "Kondileleka Muvuni, Ndikale munsi lyako;",
         "Kondipa luyando lwako, Ndibone busyu bwako;",
-        "Ko ndipa moyo wa Jesu, &#212;Me ndibe mbuli nguwe,",
+        "Ko ndipa moyo wa Jesu, ‘Me ndibe mbuli nguwe,",
         "Ndikabe kamboni wakwe, Ngu bululami bwangu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -8,7 +8,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kokala ambebo lyoose, Nsiyandi kukal&#213; endike;",
+        "Kokala ambebo lyoose, Nsiyandi kukal’ endike;",
         "Undi futule O Mwami, Ndifutule ime."
       ]
     },
@@ -23,7 +23,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ime ndi muntu mubisyi, Pesi &#212;we wakandifwida,",
+        "Ime ndi muntu mubisyi, Pesi ‘we wakandifwida,",
         "Ula konzya kundi sanzya, Ime nditambule Mwami."
       ]
     },
@@ -38,7 +38,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Nsikonzyi &#212;me kulisanzya, Ndayanda kulipa kwako;",
+        "Nsikonzyi ‘me kulisanzya, Ndayanda kulipa kwako;",
         "Ndifutule Ime Mwami, Lino nditambule."
       ]
     },
@@ -64,5 +64,6 @@
         "Lino ndufutule Mwami, Nditambule Ime."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

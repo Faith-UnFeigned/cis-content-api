@@ -23,7 +23,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Tuya kumubona (Tuyakumubona Mwami Jesu) Tuya &#208;",
+        "Tuya kumubona (Tuyakumubona Mwami Jesu) Tuya –",
         "(Tuya kumubona Mwami Jesu) Tuya kumu bona",
         "(Tuya kumubona Mwami Jesu) Mumakumbi nabola."
       ]
@@ -40,7 +40,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Nkobali bangele (Nkobali ibangele) Nkobali &#208;",
+        "Nkobali bangele (Nkobali ibangele) Nkobali –",
         "(Nkobali ibangele) Nkobali bangele",
         "(Nkobali ibangele) Balindila basweya."
       ]
@@ -53,5 +53,6 @@
         "(Muya usalala ndikwele) Nditole kuli Jesu"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -19,7 +19,7 @@
       "type": "refrain",
       "lines": [
         "Jesu tuleleke twakulombesya,",
-        "Jesu tuleleke koba &#212;swe lyoonse."
+        "Jesu tuleleke koba ‘swe lyoonse."
       ]
     },
     {
@@ -27,7 +27,7 @@
       "index": 2,
       "lines": [
         "Jesu twakubona ziindi zya kale,",
-        "Lyoonse tulakuyandisya, Ba &#212;ndiswe,",
+        "Lyoonse tulakuyandisya, Ba ‘ndiswe,",
         "Boola Mufutuli muluse lwako,",
         "Tola myoyo yoonse notupaila."
       ]
@@ -36,7 +36,7 @@
       "type": "refrain",
       "lines": [
         "Jesu tuleleke twakulombesya,",
-        "Jesu tuleleke koba &#212;swe lyoonse."
+        "Jesu tuleleke koba ‘swe lyoonse."
       ]
     },
     {
@@ -53,8 +53,9 @@
       "type": "refrain",
       "lines": [
         "Jesu tuleleke twakulombesya,",
-        "Jesu tuleleke koba &#212;swe lyoonse."
+        "Jesu tuleleke koba ‘swe lyoonse."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

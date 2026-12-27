@@ -10,9 +10,9 @@
       "index": 1,
       "lines": [
         "Kulisumpula mucibi kwakali muli ndime",
-        "Ndakali kwiingula Jesu, &#210;Nzizyangu taku cako,",
+        "Ndakali kwiingula Jesu, “Nzizyangu taku cako,",
         "Nzizyangu taku cako, Nzizyangu taku cako,",
-        "Ndakali kwiingula Jesu, &#210;Nzizyangu taku cako.&#211;"
+        "Ndakali kwiingula Jesu, “Nzizyangu taku cako.”"
       ]
     },
     {
@@ -20,9 +20,9 @@
       "index": 2,
       "lines": [
         "Kaambo kangu Mufutuli acisamu waka yaswa,",
-        "Moyo wangu wazumina, &#210;Kuli kwangu akwako,&#211;",
+        "Moyo wangu wazumina, “Kuli kwangu akwako,”",
         "Kuli kwangu a kwako, Kuli kwangu a kwako,",
-        "Moyo wangu wazumina, &#210;Kuli kwangu a kwako.&#211;"
+        "Moyo wangu wazumina, “Kuli kwangu a kwako.”"
       ]
     },
     {
@@ -30,9 +30,9 @@
       "index": 3,
       "lines": [
         "Luse lwakwe lusilika, Lugwasya bantu boonse,",
-        "Lwandipa kuti nzumine, &#210;Kunji tola nkukwako,&#211;",
+        "Lwandipa kuti nzumine, “Kunji tola nkukwako,”",
         "Kunji tola nku kwako, Kunji tola nku kwako,",
-        "Kwandipa kuti nzumine, &#210;Kunji tola nku kwako.&#211;"
+        "Kwandipa kuti nzumine, “Kunji tola nku kwako.”"
       ]
     },
     {
@@ -40,10 +40,11 @@
       "index": 4,
       "lines": [
         "Luyando lwako luteeli, Luinda zintu zyoonse,",
-        "Ndazumina lino Mwami, &#210;Koonse tola nku kwako,&#211;",
+        "Ndazumina lino Mwami, “Koonse tola nku kwako,”",
         "Koonse tola nku kwako, Koonse tola nku kwako,",
-        "Ndazumina lino Mwami, &#210;Koonse tola nku kwako.&#211;"
+        "Ndazumina lino Mwami, “Koonse tola nku kwako.”"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

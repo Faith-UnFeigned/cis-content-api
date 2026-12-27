@@ -28,8 +28,8 @@
       "index": 3,
       "lines": [
         "Nci lawo ca kuumuna, Nci lawo ca banununwa;",
-        "Kuti ndaba amababa, Ndila kuulukila &#212;ko",
-        "Ndila kuulukila &#212;ko."
+        "Kuti ndaba amababa, Ndila kuulukila ‘ko",
+        "Ndila kuulukila ‘ko."
       ]
     },
     {
@@ -41,5 +41,6 @@
         "Limwi mwini a ndi lesye."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -10,7 +10,7 @@
       "index": 1,
       "lines": [
         "Ciindi ca ku mupaila Cila ndilesya kunyona,",
-        "Cilandi &#212;ta kuya kwakwe, Kulomba nkwe ndiya ndisya;",
+        "Cilandi ‘ta kuya kwakwe, Kulomba nkwe ndiya ndisya;",
         "Muzindi zya ku penge sya Kanji ndajana ku vunwa",
         "Ndazwa mu sunko lya mubi, Mu ciindi ca ku paila."
       ]
@@ -21,7 +21,7 @@
       "lines": [
         "Ciindi ca ku mu paila Mababa alanditola,",
         "Kuli oyo usyomeka, Kuleleka moyo wangu",
-        "Ula ndi &#212;ta kumuyanda, Nku kondwa majwi akwe,",
+        "Ula ndi ‘ta kumuyanda, Nku kondwa majwi akwe,",
         "Ndi la kuya kulinguwe Mu ciindi caku paila."
       ]
     },
@@ -35,5 +35,6 @@
         "Ndi la ku imba mukwenda Ko cisyite kopaila."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

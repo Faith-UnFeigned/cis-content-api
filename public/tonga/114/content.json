@@ -17,7 +17,7 @@
       "type": "refrain",
       "lines": [
         "O Luse lupati sena, Nda u julilwa mulyango,",
-        "Ime&#201;..Ime&#201;.Wa julilwa ime."
+        "Ime…..Ime….Wa julilwa ime."
       ]
     },
     {
@@ -32,7 +32,7 @@
       "type": "refrain",
       "lines": [
         "O Luse lupati sena, Nda u julilwa mulyango,",
-        "Ime&#201;..Ime&#201;.Wa julilwa ime."
+        "Ime…..Ime….Wa julilwa ime."
       ]
     },
     {
@@ -47,14 +47,14 @@
       "type": "refrain",
       "lines": [
         "O Luse lupati sena, Nda u julilwa mulyango,",
-        "Ime&#201;..Ime&#201;.Wa julilwa ime."
+        "Ime…..Ime….Wa julilwa ime."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Kwital&#213;a mulonga tula, Ku bik&#213; ansi cingano;",
+        "Kwital’a mulonga tula, Ku bik’ ansi cingano;",
         "Tula ku tola misyini, Tula ku mu yandisya."
       ]
     },
@@ -62,8 +62,9 @@
       "type": "refrain",
       "lines": [
         "O Luse lupati sena, Nda u julilwa mulyango,",
-        "Ime&#201;..Ime&#201;.Wa julilwa ime."
+        "Ime…..Ime….Wa julilwa ime."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

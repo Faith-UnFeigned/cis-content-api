@@ -9,10 +9,10 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kula sa&#213;la a cilundu, Kulasalal &#213;alwizyi;",
+        "Kula sa’la a cilundu, Kulasalal ’alwizyi;",
         "Kulasalala kula mweka, Acibanda cibotu,",
         "Pesi kusalala kwini kuzuzya moyo onse,",
-        "Nkaambo mwakal &#212;omo Jesu, Mula salala lyonse."
+        "Nkaambo mwakal ‘omo Jesu, Mula salala lyonse."
       ]
     },
     {
@@ -56,5 +56,6 @@
         "Jesu wagusya kupenga, Nkusalala mu moyo."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

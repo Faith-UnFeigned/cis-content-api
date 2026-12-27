@@ -17,9 +17,9 @@
     {
       "type": "refrain",
       "lines": [
-        "Ula ku &#201;&#201;..Bola, atulibambe,",
-        "Ula ku &#201;&#201;..Bola, colwe, Aleluya,",
-        "Ula ku &#201;&#201;..Bola, Mumakumbi asalala;",
+        "Ula ku ……..Bola, atulibambe,",
+        "Ula ku ……..Bola, colwe, Aleluya,",
+        "Ula ku ……..Bola, Mumakumbi asalala;",
         "Ta tu cizyi ciindi."
       ]
     },
@@ -36,9 +36,9 @@
     {
       "type": "refrain",
       "lines": [
-        "Ula ku &#201;&#201;..Bola, atulibambe,",
-        "Ula ku &#201;&#201;..Bola, colwe, Aleluya,",
-        "Ula ku &#201;&#201;..Bola, Mumakumbi asalala;",
+        "Ula ku ……..Bola, atulibambe,",
+        "Ula ku ……..Bola, colwe, Aleluya,",
+        "Ula ku ……..Bola, Mumakumbi asalala;",
         "Ta tu cizyi ciindi."
       ]
     },
@@ -46,7 +46,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Tula kulinda akupaila &#212;nguwe;",
+        "Tula kulinda akupaila ‘nguwe;",
         "Tula nyona limwi aka boole,",
         "Tula kwiimba notu bona zibonisyo.",
         "Tatu cizyi ciindi."
@@ -55,11 +55,12 @@
     {
       "type": "refrain",
       "lines": [
-        "Ula ku &#201;&#201;..Bola, atulibambe,",
-        "Ula ku &#201;&#201;..Bola, colwe, Aleluya,",
-        "Ula ku &#201;&#201;..Bola, Mumakumbi asalala;",
+        "Ula ku ……..Bola, atulibambe,",
+        "Ula ku ……..Bola, colwe, Aleluya,",
+        "Ula ku ……..Bola, Mumakumbi asalala;",
         "Ta tu cizyi ciindi."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

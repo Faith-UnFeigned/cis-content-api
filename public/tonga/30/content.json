@@ -9,14 +9,14 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "I &#212;zuba lila bbila, lya swangana anyika",
-        "Linda &#212;we ko paila mimuni yatuba mujulu monse."
+        "I ‘zuba lila bbila, lya swangana anyika",
+        "Linda ‘we ko paila mimuni yatuba mujulu monse."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "&#212;Sweya, sweya, sweya Mwami Leza",
+        "‘Sweya, sweya, sweya Mwami Leza",
         "Julu anyika konse balumbaizye Leza u tamani."
       ]
     },
@@ -31,7 +31,7 @@
     {
       "type": "refrain",
       "lines": [
-        "&#212;Sweya, sweya, sweya Mwami Leza",
+        "‘Sweya, sweya, sweya Mwami Leza",
         "Julu anyika konse balumbaizye Leza u tamani."
       ]
     },
@@ -46,7 +46,7 @@
     {
       "type": "refrain",
       "lines": [
-        "&#212;Sweya, sweya, sweya Mwami Leza",
+        "‘Sweya, sweya, sweya Mwami Leza",
         "Julu anyika konse balumbaizye Leza u tamani."
       ]
     },
@@ -61,9 +61,10 @@
     {
       "type": "refrain",
       "lines": [
-        "&#212;Sweya, sweya, sweya Mwami Leza",
+        "‘Sweya, sweya, sweya Mwami Leza",
         "Julu anyika konse balumbaizye Leza u tamani."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

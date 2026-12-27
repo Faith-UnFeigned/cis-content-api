@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kube lili O Mwami, &#212;We kotana sika?",
+        "Kube lili O Mwami, ‘We kotana sika?",
         "I myoyo yakatala, A kumuka kwako;",
         "Ciindi cisike lili, Kumweka kupati?",
         "I kwa bulemu bwako, Nokuya kusika."
@@ -30,10 +30,11 @@
       "index": 3,
       "lines": [
         "Sinsimuna balede; Tuma jwi babuke;",
-        "Basale baambe kuti, &#210;Muvuni wasika&#211;;",
-        "I malambe ka  &#212;yaka, Tulindile tonse;",
+        "Basale baambe kuti, “Muvuni wasika”;",
+        "I malambe ka  ‘yaka, Tulindile tonse;",
         "Bonse bali bambile, Kuya kumubona."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -19,10 +19,10 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ko yanda ku loma, &#212;nyika ya binda;",
+        "Ko yanda ku loma, ‘nyika ya binda;",
         "Ko paila lyonse a Jesu pele,",
         "Wa langa Jesu u la ba mbwabele,",
-        "Ba la ku mu bona kuli &#212;we bantu."
+        "Ba la ku mu bona kuli ‘we bantu."
       ]
     },
     {
@@ -45,5 +45,6 @@
         "No ya ku bambilwa ku mu nyonena"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

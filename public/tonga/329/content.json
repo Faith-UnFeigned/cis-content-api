@@ -8,7 +8,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Afwaafwi kuli &#212;we lyoonse, Mweenzuma mwini mwini;",
+        "Afwaafwi kuli ‘we lyoonse, Mweenzuma mwini mwini;",
         "Ndila kuyanda bunene, Kwiinda lubono loonse."
       ]
     },
@@ -16,7 +16,7 @@
       "type": "refrain",
       "lines": [
         "Afwaafwi, Afwaafwi, Ndikuswenene munsi,",
-        "Ndila kuyanda kuli &#212;we, Kala andiswe lyonse."
+        "Ndila kuyanda kuli ‘we, Kala andiswe lyonse."
       ]
     },
     {
@@ -24,14 +24,14 @@
       "index": 2,
       "lines": [
         "Nga ula kufutusya kunkamu ya Satani,",
-        "Uya kutupa luse lyonse, Tula &#212;colwe awebo."
+        "Uya kutupa luse lyonse, Tula ‘colwe awebo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "Afwaafwi, Afwaafwi, Ndikuswenene munsi,",
-        "Ndila kuyanda kuli &#212;we, Kala andiswe lyonse."
+        "Ndila kuyanda kuli ‘we, Kala andiswe lyonse."
       ]
     },
     {
@@ -46,8 +46,9 @@
       "type": "refrain",
       "lines": [
         "Afwaafwi, Afwaafwi, Ndikuswenene munsi,",
-        "Ndila kuyanda kuli &#212;we, Kala andiswe lyonse."
+        "Ndila kuyanda kuli ‘we, Kala andiswe lyonse."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

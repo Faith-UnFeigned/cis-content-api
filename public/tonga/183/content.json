@@ -28,10 +28,10 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Tula lindila malamb&#213; ayake;",
+        "Tula lindila malamb’ ayake;",
         "Ku bamwi ula boola mbuli mubbi;",
         "Ula afwaafwi ciindi tatuzyi,",
-        "Andelema yazyibya maiza &#212;swena."
+        "Andelema yazyibya maiza ‘swena."
       ]
     },
     {
@@ -50,7 +50,7 @@
         "Lusyomo lwesu uli yakidwe,",
         "Bulemu bwa kulibonya kwa Mwami;",
         "Lulaindisya zisyomyo zyoonse,",
-        "Langa ndil&#213;afwaafwi Jata ndaboola."
+        "Langa ndil’afwaafwi Jata ndaboola."
       ]
     },
     {
@@ -62,5 +62,6 @@
         "Kala acuno misyini imweka."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Nd&#213;amwenzuma mubotu, ndila muyandisya,",
+        "Nd’amwenzuma mubotu, ndila muyandisya,",
         "Ula ndiyanda kapati, Mweenzuma mubotu",
         "Nsikali katako walo, Nyanda kali munsi,",
         "Kuti tube antoomwe, Mwami ame."
@@ -21,15 +21,15 @@
       "lines": [
         "Muziindi nda netuka, Ulizi ndimubi;",
         "Kuti ndayama kwakwe, Lugwasyo Ndalomba;",
-        "Nandi sololela konse, Munzila zyans&#213;ano",
-        "Elyo tulaya &#212;nguwe, Mwami ame"
+        "Nandi sololela konse, Munzila zyans’ano",
+        "Elyo tulaya ‘nguwe, Mwami ame"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ndamwambila kuusa &#212;kukomana kwangu;",
+        "Ndamwambila kuusa ‘kukomana kwangu;",
         "Ndaamba cindi komanisya, A ciindi ne nyema;",
         "Wandaambila nce ti cite, A mbwenga ndasola,",
         "Tula kanana nguwe, Mwami ame."
@@ -42,8 +42,9 @@
         "Ulizi ndayandisya, I kuleta bamwi;",
         "Elyo ula ndituma, Ndibaambile ijwi,",
         "Ndi ambe luyando lwakwe, A ncaakatufwida;",
-        "Tula sebenza &#212;ntomwe, Mwami ame"
+        "Tula sebenza ‘ntomwe, Mwami ame"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

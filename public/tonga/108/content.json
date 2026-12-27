@@ -11,14 +11,14 @@
       "lines": [
         "Jesu mwembezi mwini, Ula kwita bola,",
         "Muluba luyumu nta, Nkokuli cilawo,",
-        "Bola nocil&#213; anguzu, Bola mukubusyi",
+        "Bola nocil’ anguzu, Bola mukubusyi",
         "Njila muluba lwakwe, Enda mukasimpe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ulaita ndiwe aluyando, We mubisyi kobola kuli&#213;me",
+        "Ulaita ndiwe aluyando, We mubisyi kobola kuli’me",
         "Ula kombelezya ulaita, Jesu mwembezi wangu."
       ]
     },
@@ -35,7 +35,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Ulaita ndiwe aluyando, We mubisyi kobola kuli&#213;me",
+        "Ulaita ndiwe aluyando, We mubisyi kobola kuli’me",
         "Ula kombelezya ulaita, Jesu mwembezi wangu."
       ]
     },
@@ -52,9 +52,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Ulaita ndiwe aluyando, We mubisyi kobola kuli&#213;me",
+        "Ulaita ndiwe aluyando, We mubisyi kobola kuli’me",
         "Ula kombelezya ulaita, Jesu mwembezi wangu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

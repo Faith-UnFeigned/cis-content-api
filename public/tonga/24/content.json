@@ -16,7 +16,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Ndayanda we ndayanda, Ciind&#213; eci ndayanda",
+        "Ndayanda we ndayanda, Ciind’ eci ndayanda",
         "Kondileleka Mwami! Nda boola kwako."
       ]
     },
@@ -31,7 +31,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Ndayanda we ndayanda, Ciind&#213; eci ndayanda",
+        "Ndayanda we ndayanda, Ciind’ eci ndayanda",
         "Kondileleka Mwami! Nda boola kwako."
       ]
     },
@@ -46,7 +46,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Ndayanda we ndayanda, Ciind&#213; eci ndayanda",
+        "Ndayanda we ndayanda, Ciind’ eci ndayanda",
         "Kondileleka Mwami! Nda boola kwako."
       ]
     },
@@ -61,7 +61,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Ndayanda we ndayanda, Ciind&#213; eci ndayanda",
+        "Ndayanda we ndayanda, Ciind’ eci ndayanda",
         "Kondileleka Mwami! Nda boola kwako."
       ]
     },
@@ -69,16 +69,17 @@
       "type": "verse",
       "index": 5,
       "lines": [
-        "Nda kuyanda Jesu &#212;We Usetekene;",
+        "Nda kuyanda Jesu ‘We Usetekene;",
         "Uncite mbe wako, Mbe Ulelekedwe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ndayanda we ndayanda, Ciind&#213; eci ndayanda",
+        "Ndayanda we ndayanda, Ciind’ eci ndayanda",
         "Kondileleka Mwami! Nda boola kwako."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

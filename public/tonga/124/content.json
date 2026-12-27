@@ -29,9 +29,9 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Klist &#212;alike nguta kanani cibi,",
-        "Klist &#212;alike ngutaambi cabuyo,",
-        "Klist &#212;alike ngutalisumpuli pe,",
+        "Klist ‘alike nguta kanani cibi,",
+        "Klist ‘alike ngutaambi cabuyo,",
+        "Klist ‘alike ngutalisumpuli pe,",
         "Klist alike ngutaliyandi Pe."
       ]
     },
@@ -41,9 +41,10 @@
       "lines": [
         "Nseli ndime ngu Klistu undibamba;",
         "Nseli ndime ngu Klistu mubuumi,",
-        "Klist &#212;alike mubuumi bwangu boonse,",
-        "Klist &#212;alike ngul &#212;andime lyoonse."
+        "Klist ‘alike mubuumi bwangu boonse,",
+        "Klist ‘alike ngul ‘andime lyoonse."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

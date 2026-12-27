@@ -9,10 +9,10 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Kala &#212;mbebo mudima wasika",
+        "Kala ‘mbebo mudima wasika",
         "Kwasiya konse kala ambebo",
         "Nsi jisi mugwasyi ndili ndiike",
-        "Jesu kondigwasya kala &#212;mbebo"
+        "Jesu kondigwasya kala ‘mbebo"
       ]
     },
     {
@@ -42,7 +42,7 @@
         "Nyanda busyu bwako zindi zyonse",
         "Luse lwako lulakoma mubi",
         "Hena nkwali ukwiinda inguzu?",
-        "Mulufu, mubumi kala &#212;mbebo."
+        "Mulufu, mubumi kala ‘mbebo."
       ]
     },
     {
@@ -55,5 +55,6 @@
         "Nja ku koma nauli ambebo."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

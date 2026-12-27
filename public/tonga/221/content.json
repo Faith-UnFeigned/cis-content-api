@@ -18,7 +18,7 @@
     {
       "type": "refrain",
       "lines": [
-        "O Galile, ku Galile Jesu O&#213;nkwakatufwida",
+        "O Galile, ku Galile Jesu O’nkwakatufwida",
         "O Galile, ku Galile bola kocindiimbila."
       ]
     },
@@ -35,7 +35,7 @@
     {
       "type": "refrain",
       "lines": [
-        "O Galile, ku Galile Jesu O&#213;nkwakatufwida",
+        "O Galile, ku Galile Jesu O’nkwakatufwida",
         "O Galile, ku Galile bola kocindiimbila."
       ]
     },
@@ -52,9 +52,10 @@
     {
       "type": "refrain",
       "lines": [
-        "O Galile, ku Galile Jesu O&#213;nkwakatufwida",
+        "O Galile, ku Galile Jesu O’nkwakatufwida",
         "O Galile, ku Galile bola kocindiimbila."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

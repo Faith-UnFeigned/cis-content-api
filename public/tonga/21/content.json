@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Nda bo&#213;la ku Ci ngano Nda penga nda ce tala",
+        "Nda bo’la ku Ci ngano Nda penga nda ce tala",
         "Nda sowa zintu zyonse Ndi jane lufutuko."
       ]
     },
@@ -50,5 +50,6 @@
         "Nda komba ku Cingano Undifutule lino"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -10,7 +10,7 @@
       "index": 1,
       "lines": [
         "Ndisololele Jehova, ndili mwenzu munyika;",
-        "Ula&#213;nguzu me nsi jisi, Ndalomba kuli ndiwe,",
+        "Ula’nguzu me nsi jisi, Ndalomba kuli ndiwe,",
         "Mufutuli, Mufutuli, Ndiwe conde ciyumu (ciyumu);",
         "Ndiwe conde ciyumu."
       ]
@@ -19,7 +19,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kojula &#212;tinti libotu, Ndinywe menda abumi;",
+        "Kojula ‘tinti libotu, Ndinywe menda abumi;",
         "Ndisololele Jehova, Mukwenda kwangu konse,",
         "Munununi, Munununi, Ndiwe inguzu zya ngu;",
         "Ndiwe inguzu zya ngu."
@@ -35,5 +35,6 @@
         "Ndila kulumbaizya."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

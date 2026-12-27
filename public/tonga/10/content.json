@@ -9,14 +9,14 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Tu la ku swana &#212;mulonga Nko ba enda bangele;",
+        "Tu la ku swana ‘mulonga Nko ba enda bangele;",
         "Menda a la enda lyoonse Ku cuno cakwe Mwami"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Tu la ku swana &#212;mulonga, ku mulonga mubotu mubotu;",
+        "Tu la ku swana ‘mulonga, ku mulonga mubotu mubotu;",
         "Tu swangane a basalilwe Ku mulonga a Leza."
       ]
     },
@@ -31,7 +31,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Tu la ku swana &#212;mulonga, ku mulonga mubotu mubotu;",
+        "Tu la ku swana ‘mulonga, ku mulonga mubotu mubotu;",
         "Tu swangane a basalilwe Ku mulonga a Leza."
       ]
     },
@@ -47,7 +47,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Tu la ku swana &#212;mulonga, ku mulonga mubotu mubotu;",
+        "Tu la ku swana ‘mulonga, ku mulonga mubotu mubotu;",
         "Tu swangane a basalilwe Ku mulonga a Leza."
       ]
     },
@@ -62,9 +62,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Tu la ku swana &#212;mulonga, ku mulonga mubotu mubotu;",
+        "Tu la ku swana ‘mulonga, ku mulonga mubotu mubotu;",
         "Tu swangane a basalilwe Ku mulonga a Leza."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

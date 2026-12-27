@@ -10,13 +10,13 @@
       "index": 1,
       "lines": [
         "Nitujisi benzuma mu nyika imbotu yesu",
-        "Ku fwambana tulaandana &#212;mbabo mu kuusa."
+        "Ku fwambana tulaandana ‘mbabo mu kuusa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Tatu ka &#212;ndani kujulu, Tatu kaandani",
+        "Tatu ka ‘ndani kujulu, Tatu kaandani",
         "Munyika imbotu kuya, Tatu kaandani"
       ]
     },
@@ -25,13 +25,13 @@
       "index": 2,
       "lines": [
         "A benzuma bafwa tulasyoma, cisyomyo ciya",
-        "Kuti nyika &#212;yi yamana yonse, Tuya kuswana"
+        "Kuti nyika ‘yi yamana yonse, Tuya kuswana"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Tatu ka &#212;ndani kujulu, Tatu kaandani",
+        "Tatu ka ‘ndani kujulu, Tatu kaandani",
         "Munyika imbotu kuya, Tatu kaandani"
       ]
     },
@@ -46,9 +46,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Tatu ka &#212;ndani kujulu, Tatu kaandani",
+        "Tatu ka ‘ndani kujulu, Tatu kaandani",
         "Munyika imbotu kuya, Tatu kaandani"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

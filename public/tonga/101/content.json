@@ -16,27 +16,27 @@
     {
       "type": "refrain",
       "lines": [
-        "U &#201; laita U &#201; lakwiita",
+        "U … laita U … lakwiita",
         "(Ulaita ucita sunu) (Ulaita ucita sunu)",
-        "Je; &#201;su&#213;la I &#201;ta ula kwiita koya kwakwe",
-        "(Jesu &#212;kombelezya Bola I we)"
+        "Je; …su’la I …ta ula kwiita koya kwakwe",
+        "(Jesu ‘kombelezya Bola I we)"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Jesu&#213; labaita bakatede, Ulaita baye kwakwe,",
+        "Jesu’ labaita bakatede, Ulaita baye kwakwe,",
         "Mumupe mikuli mulyokezye Ula muyanda nyonse"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "U &#201; laita U &#201; lakwiita",
+        "U … laita U … lakwiita",
         "(Ulaita ucita sunu) (Ulaita ucita sunu)",
-        "Je; &#201;su&#213;la I &#201;ta ula kwiita koya kwakwe",
-        "(Jesu &#212;kombelezya Bola I we)"
+        "Je; …su’la I …ta ula kwiita koya kwakwe",
+        "(Jesu ‘kombelezya Bola I we)"
       ]
     },
     {
@@ -50,10 +50,10 @@
     {
       "type": "refrain",
       "lines": [
-        "U &#201; laita U &#201; lakwiita",
+        "U … laita U … lakwiita",
         "(Ulaita ucita sunu) (Ulaita ucita sunu)",
-        "Je; &#201;su&#213;la I &#201;ta ula kwiita koya kwakwe",
-        "(Jesu &#212;kombelezya Bola I we)"
+        "Je; …su’la I …ta ula kwiita koya kwakwe",
+        "(Jesu ‘kombelezya Bola I we)"
       ]
     },
     {
@@ -67,11 +67,12 @@
     {
       "type": "refrain",
       "lines": [
-        "U &#201; laita U &#201; lakwiita",
+        "U … laita U … lakwiita",
         "(Ulaita ucita sunu) (Ulaita ucita sunu)",
-        "Je; &#201;su&#213;la I &#201;ta ula kwiita koya kwakwe",
-        "(Jesu &#212;kombelezya Bola I we)"
+        "Je; …su’la I …ta ula kwiita koya kwakwe",
+        "(Jesu ‘kombelezya Bola I we)"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

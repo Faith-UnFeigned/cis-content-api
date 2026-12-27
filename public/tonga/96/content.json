@@ -12,14 +12,14 @@
         "Ndabuyanda buzuba",
         "Bwa kulyokezya kwakwe",
         "Nda bu yanda buzuba",
-        "Mbubona mbuli &#212;zuba."
+        "Mbubona mbuli ‘zuba."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Buzuba bwa ku &#212;muna",
+        "Buzuba bwa ku ‘muna",
         "Bula inda kubotu;",
         "Bu la silika bwalo",
         "Limwi tu ka kotoke"
@@ -35,5 +35,6 @@
         "Ca vula colwe cako!"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

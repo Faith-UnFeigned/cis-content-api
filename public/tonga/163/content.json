@@ -9,10 +9,10 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Teelela Jesu waita, &#210;Nguni uti sebeza?",
-        "Kutebula kul&#213;afwafwi, Micelo ya li bamba,",
+        "Teelela Jesu waita, “Nguni uti sebeza?",
+        "Kutebula kul’afwafwi, Micelo ya li bamba,",
         "I Mwami Ula ita, Bulumbu ula tupa",
-        "Nguni uya ku sanduka, &#210;Ndime, Mwami, Nditume?&#211;"
+        "Nguni uya ku sanduka, “Ndime, Mwami, Nditume?”"
       ]
     },
     {
@@ -40,10 +40,11 @@
       "index": 4,
       "lines": [
         "Babi no bafwa muzibi, Mwami ula Kuita",
-        "Utabi no wamba kuti, &#210;Takwe ncenga ndacita,&#211;",
+        "Utabi no wamba kuti, “Takwe ncenga ndacita,”",
         "Ko u bweza I mukuli, Cita mulimo wakwe,",
-        "Kofwambana ku ingula, &#210;Ndime Mwami Nditume!&#211;"
+        "Kofwambana ku ingula, “Ndime Mwami Nditume!”"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

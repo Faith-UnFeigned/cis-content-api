@@ -39,7 +39,7 @@
       "index": 3,
       "lines": [
         "Acuno calubeta utakaki nyika,",
-        "Majwi abo amvwika, &#210;Tutambule Jesu&#211;"
+        "Majwi abo amvwika, “Tutambule Jesu”"
       ]
     },
     {
@@ -64,5 +64,6 @@
         "Ndibambule Jesu Mwami ndileke Balabasi."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

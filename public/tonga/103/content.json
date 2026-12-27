@@ -18,9 +18,9 @@
     {
       "type": "refrain",
       "lines": [
-        "&#210;Uzyalwe alimwi,&#211; Uzyalwe alimwi",
+        "“Uzyalwe alimwi,” Uzyalwe alimwi",
         "Kasimpe ime ndakwambila kuti,",
-        "&#210;Uzyalwe alimwi.&#211;"
+        "“Uzyalwe alimwi.”"
       ]
     },
     {
@@ -28,17 +28,17 @@
       "index": 2,
       "lines": [
         "Inywe amutelele makani,",
-        "Nga&#213;kaambisya Jesu Mwami wesu;",
+        "Nga’kaambisya Jesu Mwami wesu;",
         "Makani aya atabi abuyo;",
-        "&#210;Muzyalwe alimwi,&#211;"
+        "“Muzyalwe alimwi,”"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "&#210;Uzyalwe alimwi,&#211; Uzyalwe alimwi",
+        "“Uzyalwe alimwi,” Uzyalwe alimwi",
         "Kasimpe ime ndakwambila kuti,",
-        "&#210;Uzyalwe alimwi.&#211;"
+        "“Uzyalwe alimwi.”"
       ]
     },
     {
@@ -48,16 +48,17 @@
         "Inywe no mu yanda kulyokezya,",
         "Akwiimba aba setekene bakwe;",
         "Mwayanda kufutuka kutamani;",
-        "&#210;Muzyalwe alimwi.&#211;"
+        "“Muzyalwe alimwi.”"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "&#210;Uzyalwe alimwi,&#211; Uzyalwe alimwi",
+        "“Uzyalwe alimwi,” Uzyalwe alimwi",
         "Kasimpe ime ndakwambila kuti,",
-        "&#210;Uzyalwe alimwi.&#211;"
+        "“Uzyalwe alimwi.”"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

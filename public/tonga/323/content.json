@@ -24,7 +24,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ali ceeco ndaba &#212;nguzu, Ndapaila kubisya;",
+        "Ali ceeco ndaba ‘nguzu, Ndapaila kubisya;",
         "Elyo wandikomanisya aku julu."
       ]
     },
@@ -36,5 +36,6 @@
         "Mbuli ciindi cakuya kukupaila."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

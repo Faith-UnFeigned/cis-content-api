@@ -25,7 +25,7 @@
       "index": 2,
       "lines": [
         "Ngambile matwi angu, Akuteelelesye,",
-        "Mulimo wo &#212;nse mubotu, Ma &#212;nza a cite."
+        "Mulimo wo ‘nse mubotu, Ma ‘nza a cite."
       ]
     },
     {
@@ -40,7 +40,7 @@
       "index": 3,
       "lines": [
         "Meso angu alange, Milimo mibotu,",
-        "Akasye nzila zibi, A ka&#213;mbo ka Jesu."
+        "Akasye nzila zibi, A ka’mbo ka Jesu."
       ]
     },
     {
@@ -50,5 +50,6 @@
         "Milimo ya Jesu, A ndiicite."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -12,8 +12,8 @@
         "Nditondezye kutuba ndazimina konditola",
         "Kwasiya mbi ndicili mumusinzo ndisololele,",
         "Kondi gwasya mulweendo ndita soweki,",
-        "Koba &#212;ndime gwasy mulweendo ndita soweki,",
-        "Koba &#212;ndime nendienda konse."
+        "Koba ‘ndime gwasy mulweendo ndita soweki,",
+        "Koba ‘ndime nendienda konse."
       ]
     },
     {
@@ -36,5 +36,6 @@
         "Ncindali kuyandisisya lyoonse."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

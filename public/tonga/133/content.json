@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndenda &#212;ndiwe Leza wangu, Mbuli Enoki wakale;",
+        "Ndenda ‘ndiwe Leza wangu, Mbuli Enoki wakale;",
         "Ndijate mujanza lyako, Ndiswanganye muli ndiwe,",
         "Nokuba nsiboni nzila, O Jesu ndeende andiwe."
       ]
@@ -19,7 +19,7 @@
       "index": 2,
       "lines": [
         "Nsikonzyi kweenda endike, Myuwo ilaunga konse;",
-        "Masunko manji munzila, Basinkondo bal &#212;afwaafwi,",
+        "Masunko manji munzila, Basinkondo bal ‘afwaafwi,",
         "Ndiwe bukali bwa lwizi, O Mwami ndeende andiwe."
       ]
     },
@@ -32,5 +32,6 @@
         "Limwi Zioni nkabone, Muvuni ndeende audiwe."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

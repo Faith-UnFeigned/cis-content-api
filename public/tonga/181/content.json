@@ -18,8 +18,8 @@
     {
       "type": "refrain",
       "lines": [
-        "Linda &#201;Langila&#201;Linda &#201;..Langila",
-        "Linda &#201;Langila, Tulangil&#213; akulinda."
+        "Linda …Langila…Linda …..Langila",
+        "Linda …Langila, Tulangil’ akulinda."
       ]
     },
     {
@@ -35,8 +35,8 @@
     {
       "type": "refrain",
       "lines": [
-        "Linda &#201;Langila&#201;Linda &#201;..Langila",
-        "Linda &#201;Langila, Tulangil&#213; akulinda."
+        "Linda …Langila…Linda …..Langila",
+        "Linda …Langila, Tulangil’ akulinda."
       ]
     },
     {
@@ -52,9 +52,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Linda &#201;Langila&#201;Linda &#201;..Langila",
-        "Linda &#201;Langila, Tulangil&#213; akulinda."
+        "Linda …Langila…Linda …..Langila",
+        "Linda …Langila, Tulangil’ akulinda."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

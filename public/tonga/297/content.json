@@ -30,7 +30,7 @@
       "lines": [
         "Ngu luyando Siluse, Ula bikilila;",
         "Nandi sanzya moyo ku bubi,",
-        "Kunyina kuzulwa, Ndizyi nda&#213;nguluka,",
+        "Kunyina kuzulwa, Ndizyi nda’nguluka,",
         "Nkambo zibi zyangu zyamana."
       ]
     },
@@ -47,7 +47,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ndiya kuba &#212;Muvuni, Nsika musiyi",
+        "Ndiya kuba ‘Muvuni, Nsika musiyi",
         "Ndiya kwenda muku komana,",
         "Alwiimbo, ndiimbe, Mumoyo ndilumbe;",
         "Kuti zibi zyangu zya tolwa."
@@ -62,5 +62,6 @@
         "Wakanyamuna zibi zyangu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -39,7 +39,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Wakomanya moyo wangu, &#212;Boobo ndakomana;",
+        "Wakomanya moyo wangu, ‘Boobo ndakomana;",
         "Kunze aluyando lwako, Nsikwe kukomana."
       ]
     },
@@ -65,5 +65,6 @@
         "Cisela tacina ambwa bulowa busanzya."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

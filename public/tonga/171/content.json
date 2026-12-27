@@ -9,8 +9,8 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Olinda luba lwa Zioni, Kotwa&#213;mbila nci&#213;ndi nzi?",
-        "Sena Intanda ilazwa, Kulafwamba &#212;na kuca?",
+        "Olinda luba lwa Zioni, Kotwa’mbila nci’ndi nzi?",
+        "Sena Intanda ilazwa, Kulafwamba ‘na kuca?",
         "Sena mula kubona kusalala? Sena mula kubona kusalala?"
       ]
     },
@@ -18,7 +18,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Sena twainda &#212;mbakani, Yonse mukwenda kwesu?",
+        "Sena twainda ‘mbakani, Yonse mukwenda kwesu?",
         "Tula kumana musinzo, Sena twabona nyika?",
         "Sena twabona bulelo bwa Jesu, Sena twabona bulelo bwa Jesu?"
       ]
@@ -41,5 +41,6 @@
         "Majwi enu aimbe kukomana, Majwi enu aimbe kukomana."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

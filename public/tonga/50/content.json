@@ -24,7 +24,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Tuya kuimba kunyik&#213; eyo Inyimbo zibotu bunene",
+        "Tuya kuimba kunyik’ eyo Inyimbo zibotu bunene",
         "Tatu kwe kuunsa insoni Pele kulyookezya kulike."
       ]
     },
@@ -50,5 +50,6 @@
         "Kunyika imbotu Tuka swangane kunyika eyo"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

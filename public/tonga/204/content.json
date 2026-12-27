@@ -10,7 +10,7 @@
       "index": 1,
       "lines": [
         "Munyika ya beenzu kufumbwa nkooya;",
-        "Umvwa ijwi liti, &#210;Mwana wangu.&#211;"
+        "Umvwa ijwi liti, “Mwana wangu.”"
       ]
     },
     {
@@ -110,5 +110,6 @@
         "O wakasowekede ko piluka."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

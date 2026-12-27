@@ -21,7 +21,7 @@
       "lines": [
         "Bulelo bwako ndalomba, Mbubwako a nzila yoonse,",
         "Iyo itola ku munzi, Ndita soweki limbi,",
-        "Koba buumi bwangu, Muku komana &#212;mukuusa.",
+        "Koba buumi bwangu, Muku komana ‘mukuusa.",
         "Muluyando lwa Mwami, Kondipa kubotu."
       ]
     },
@@ -30,10 +30,11 @@
       "index": 3,
       "lines": [
         "Ndisalile beenzuma, Nendiciswa, nendi pona;",
-        "Ndisalile zya kucita, Mubucete, &#212;mubwami,",
-        "Kusala takuli kwangu, Mubupati &#212;mubusyoonto,",
+        "Ndisalile zya kucita, Mubucete, ‘mubwami,",
+        "Kusala takuli kwangu, Mubupati ‘mubusyoonto,",
         "Ndisololele, ndiyumye, Ube koonse nkwelomba."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

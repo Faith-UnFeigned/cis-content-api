@@ -12,7 +12,7 @@
         "Tula yandaula basoweki",
         "Baingaila mu malundu,",
         "Tu la ba bula majwi a Mwami",
-        "&#210;A mu bole ku lime I nywe.&#211;"
+        "“A mu bole ku lime I nywe.”"
       ]
     },
     {
@@ -21,7 +21,7 @@
         "Kule, kule mu malundu malamfu,",
         "Tu la leta, basoweki alimwi,",
         "Muluba, muluba lwa mufutuli,",
-        "Mwana &#212;mbelele o wa kayaswa."
+        "Mwana ‘mbelele o wa kayaswa."
       ]
     },
     {
@@ -40,7 +40,7 @@
         "Kule, kule mu malundu malamfu,",
         "Tu la leta, basoweki alimwi,",
         "Muluba, muluba lwa mufutuli,",
-        "Mwana &#212;mbelele o wa kayaswa."
+        "Mwana ‘mbelele o wa kayaswa."
       ]
     },
     {
@@ -59,8 +59,9 @@
         "Kule, kule mu malundu malamfu,",
         "Tu la leta, basoweki alimwi,",
         "Muluba, muluba lwa mufutuli,",
-        "Mwana &#212;mbelele o wa kayaswa."
+        "Mwana ‘mbelele o wa kayaswa."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Sena u yanda kusowa kubi Bulowa bwakwe bula &#212;nguzu;",
+        "Sena u yanda kusowa kubi Bulowa bwakwe bula ‘nguzu;",
         "U la ku yanda ku koma kubi Muli nguzu mu bulowa."
       ]
     },
@@ -24,7 +24,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Sena u yanda ku angulululwa Bulowa bwakwe bula &#212;nguzu;",
+        "Sena u yanda ku angulululwa Bulowa bwakwe bula ‘nguzu;",
         "Bola ku tinti lya Kalivali muli nguzu mu bulowa."
       ]
     },
@@ -39,7 +39,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Sena uyanda kusalazigwa Bulowa bwakwe bula &#212;nguzu;",
+        "Sena uyanda kusalazigwa Bulowa bwakwe bula ‘nguzu;",
         "Mabala onse ala gusigwa muli nguzu mu bulowa."
       ]
     },
@@ -54,7 +54,7 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "U yanda ku mu nyonena Jesu Bulowa bwakwe bula &#212;nguzu;",
+        "U yanda ku mu nyonena Jesu Bulowa bwakwe bula ‘nguzu;",
         "U yanda ku lumbaizya lyonse muli nguzu mu bulowa."
       ]
     },
@@ -65,5 +65,6 @@
         "Muli nguzu nguzu zipati mu bulowa bwa Jesu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

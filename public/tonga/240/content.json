@@ -25,7 +25,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Teelela ijwi lilamba, &#210;kopiluka o mubisyi",
+        "Teelela ijwi lilamba, “kopiluka o mubisyi",
         "Ciindi citana kumana, Kosala ku mucilila."
       ]
     },
@@ -33,7 +33,7 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ciindi cil&#213;afwi ku mana, Tana leka kuita,",
+        "Ciindi cil’afwi ku mana, Tana leka kuita,",
         "Bubi bukale ku bubi, A kubotu kuku botu."
       ]
     },
@@ -53,5 +53,6 @@
         "Uya kuenda a nguwe, a kulya anguwe lyonse"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

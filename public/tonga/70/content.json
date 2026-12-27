@@ -24,7 +24,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Hena tu la ku mvwa kuli Jesu, &#210;Muzike wangu ncibotu&#211;;",
+        "Hena tu la ku mvwa kuli Jesu, “Muzike wangu ncibotu”;",
         "Na ku ba mu ku kankamana, Na ku tandwa ku tamani."
       ]
     },
@@ -50,5 +50,6 @@
         "Tu la ba buti mu kuseka, Ni twa itwa ku mvwa kambo?"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

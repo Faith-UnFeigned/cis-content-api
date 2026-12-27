@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Yalelekwa &#212;ntambo, Iswanganya myoyo,",
+        "Yalelekwa ‘ntambo, Iswanganya myoyo,",
         "Luyando lwakwe ndwa tupa Nduyanda lwa Julu."
       ]
     },
@@ -18,7 +18,7 @@
       "index": 2,
       "lines": [
         "Ku cuno ca Tata, Twapaila tonse,",
-        "Ku yowa &#212;lusyomo lwesu, Aku komanisya"
+        "Ku yowa ‘lusyomo lwesu, Aku komanisya"
       ]
     },
     {
@@ -37,5 +37,6 @@
         "Pesi tuya ku swangana, Kunyika imbotu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

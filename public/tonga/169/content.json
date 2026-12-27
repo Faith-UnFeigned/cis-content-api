@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "We Mukoni wa bulelo &#212;taoni;",
+        "We Mukoni wa bulelo ‘taoni;",
         "Ncinzi nco ona munsi kwa Munzi?",
         "Buka yamuka bweza ntobo yako;",
         "Fwamba kobinda ciindi camana."
@@ -22,7 +22,7 @@
         "Malelo a munyika ala lwana;",
         "Bakankama kumwi a kuyowa teelela",
         "Kusika kwa Inkalaki,",
-        "&#212;Mukoni wa bulelo &#212;tamuki."
+        "‘Mukoni wa bulelo ‘tamuki."
       ]
     },
     {
@@ -32,7 +32,7 @@
         "Uta cengwi a bubotu bwa nyika;",
         "Bulemu bwa nyika bulamana,",
         "Nketani zya Satani zikosole;",
-        "&#212;Mukoni wa bulelo piluka."
+        "‘Mukoni wa bulelo piluka."
       ]
     },
     {
@@ -41,9 +41,10 @@
       "lines": [
         "Sumpula mutwe ulange ku julu;",
         "Ko langila ku bola kwa Mwami",
-        "Langa Ul&#213;afwa &#212;fwi a kulibonya,",
-        "&#212;Mukoni wa bulelo koimba."
+        "Langa Ul’afwa ‘fwi a kulibonya,",
+        "‘Mukoni wa bulelo koimba."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -16,7 +16,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Tweelekwa &#212;celesyo ca kwe, Tonse twalela,",
+        "Tweelekwa ‘celesyo ca kwe, Tonse twalela,",
         "Twaelekwa a Mulawo, Tonse twalela."
       ]
     },
@@ -24,14 +24,14 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Sena tuya kumvwa majwi, &#210;mutwanga O syomeka,&#211;",
-        "Antela majwi a yoosya, &#210;Omubisyi wa lela.&#211;"
+        "Sena tuya kumvwa majwi, “mutwanga O syomeka,”",
+        "Antela majwi a yoosya, “Omubisyi wa lela.”"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Tweelekwa &#212;celesyo ca kwe, Tonse twalela,",
+        "Tweelekwa ‘celesyo ca kwe, Tonse twalela,",
         "Twaelekwa a Mulawo, Tonse twalela."
       ]
     },
@@ -46,9 +46,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Tweelekwa &#212;celesyo ca kwe, Tonse twalela,",
+        "Tweelekwa ‘celesyo ca kwe, Tonse twalela,",
         "Twaelekwa a Mulawo, Tonse twalela."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -10,7 +10,7 @@
       "lines": [
         "Mafumofumo buzuba bwa talika;",
         "O kusalala nokumwaya mudima,",
-        "Jesu &#212;yoboola mubulemu bu mweka,",
+        "Jesu ‘yoboola mubulemu bu mweka,",
         "Kutambula ibana bakwe."
       ]
     },
@@ -44,7 +44,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Naaseluke makam &#212;ala mwiimbila,",
+        "Naaseluke makam ‘ala mwiimbila,",
         "Basetekene abangele antoomwe,",
         "Aluse ku busyu bwakwe mu bulemu",
         "Jesu naya kucinga bakwe."
@@ -76,5 +76,6 @@
         "Aleluya Ameni."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

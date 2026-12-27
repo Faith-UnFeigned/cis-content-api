@@ -10,13 +10,13 @@
       "index": 1,
       "lines": [
         "Kumuna kula ndime na ndipenga Na kuba kuusa kwa vula",
-        "Na kuba buti nda kaiya kale kwabota kuli &#212;me."
+        "Na kuba buti nda kaiya kale kwabota kuli ‘me."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwabota kuli &#212;me Kwabota kwabota Kuli &#212;me."
+        "Kwabota kuli ‘me Kwabota kwabota Kuli ‘me."
       ]
     },
     {
@@ -30,7 +30,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Kwabota kuli &#212;me Kwabota kwabota Kuli &#212;me."
+        "Kwabota kuli ‘me Kwabota kwabota Kuli ‘me."
       ]
     },
     {
@@ -44,7 +44,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Kwabota kuli &#212;me Kwabota kwabota Kuli &#212;me."
+        "Kwabota kuli ‘me Kwabota kwabota Kuli ‘me."
       ]
     },
     {
@@ -52,14 +52,15 @@
       "index": 4,
       "lines": [
         "Buzuba bufwambe tukaswangane Makumbi a jaluluke",
-        "Mpeta ilile Jesu bole E kwabota kwabota kuli &#212;me."
+        "Mpeta ilile Jesu bole E kwabota kwabota kuli ‘me."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Kwabota kuli &#212;me Kwabota kwabota Kuli &#212;me."
+        "Kwabota kuli ‘me Kwabota kwabota Kuli ‘me."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

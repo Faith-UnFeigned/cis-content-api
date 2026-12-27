@@ -29,8 +29,8 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Twabola kukulumba, Tukumvwe ul&#213;aswebo",
-        "Tutondezye bulemu, Muno mu ng&#213;anda yako",
+        "Twabola kukulumba, Tukumvwe ul’aswebo",
+        "Tutondezye bulemu, Muno mu ng’anda yako",
         "Tuzumizye O Mwami, Tukomanisye lyonse",
         "Tuzumizye O Mwami, Tukomanisye lyonse"
       ]
@@ -40,10 +40,11 @@
       "index": 4,
       "lines": [
         "A mulumbe mubotu ugusye zinyonyono",
-        "Micelo itamani iba &#212;luse lupati",
+        "Micelo itamani iba ‘luse lupati",
         "Bantu bonse bakale MaSabata alyonse",
         "Kukabe kutamani mubulelo kujulu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

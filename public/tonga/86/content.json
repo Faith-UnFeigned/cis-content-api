@@ -33,9 +33,10 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Luyando lwenu lutaambiki Lwaboneka &#212;muluwo, muzuba;",
-        "Luleenda &#212;malundu a &#212;mabanda; Lwaboneka mu mume a mu mvula"
+        "Luyando lwenu lutaambiki Lwaboneka ‘muluwo, muzuba;",
+        "Luleenda ‘malundu a ‘mabanda; Lwaboneka mu mume a mu mvula"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

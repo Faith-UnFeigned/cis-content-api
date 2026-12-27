@@ -10,10 +10,10 @@
       "index": 1,
       "lines": [
         "Munzi uli kule sena? Nda ka mu buzya mulindi,",
-        "Wa ka amba: &#210;Masiku a yeya ku mana;",
+        "Wa ka amba: “Masiku a yeya ku mana;",
         "Leka ku lila, fwambana;",
         "Cisyomyo ci la ku kweenzya",
-        "Limwi u ka sike Ku &#212;nyika ya kusalala.&#211;"
+        "Limwi u ka sike Ku ‘nyika ya kusalala.”"
       ]
     },
     {
@@ -21,9 +21,9 @@
       "index": 2,
       "lines": [
         "Nda ka buzya syilumamba, Wa ka imba lwimbo olu;",
-        "&#210;Ndalwanisya abukano, Ndila koma koonse;",
+        "“Ndalwanisya abukano, Ndila koma koonse;",
         "Utalili bikilila, Limwi mulimo wamana.",
-        "Tuli zyi tu la ku pegwa colwe, no twa koma.&#211;"
+        "Tuli zyi tu la ku pegwa colwe, no twa koma.”"
       ]
     },
     {
@@ -36,5 +36,6 @@
         "Kupenga kwa mana tu li Mu munzi wa Tata"
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

@@ -55,7 +55,7 @@
       "index": 4,
       "lines": [
         "Bola lino kubasale, mubulelo bwakwe,",
-        "Uka kale kunyika &#212;eyo, Kuli kukomana."
+        "Uka kale kunyika ‘eyo, Kuli kukomana."
       ]
     },
     {
@@ -65,5 +65,6 @@
         "Ulavuna ulavuna Ula kuvuna."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

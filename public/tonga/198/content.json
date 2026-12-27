@@ -17,7 +17,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Mweenzuma mubotu Je&#201;su, Mweenzuma mubotu Jesu;",
+        "Mweenzuma mubotu Je…su, Mweenzuma mubotu Jesu;",
         "(Mubotu Jesu)(Mubotu Jesu)",
         "Na wawa ula gwasya, Na walila ula mvwa,",
         "Mweenzuma mubotu ngu Jesu."
@@ -35,7 +35,7 @@
     {
       "type": "refrain",
       "lines": [
-        "Mweenzuma mubotu Je&#201;su, Mweenzuma mubotu Jesu;",
+        "Mweenzuma mubotu Je…su, Mweenzuma mubotu Jesu;",
         "(Mubotu Jesu)(Mubotu Jesu)",
         "Na wawa ula gwasya, Na walila ula mvwa,",
         "Mweenzuma mubotu ngu Jesu."
@@ -46,14 +46,14 @@
       "index": 3,
       "lines": [
         "Kuti nda janika mukuusa, A mapenzi andivulila;",
-        "Tandikayoowi cintu, Muvuni ul&#213; andime,",
+        "Tandikayoowi cintu, Muvuni ul’ andime,",
         "Mwenzuma mubotu Jesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mweenzuma mubotu Je&#201;su, Mweenzuma mubotu Jesu;",
+        "Mweenzuma mubotu Je…su, Mweenzuma mubotu Jesu;",
         "(Mubotu Jesu)(Mubotu Jesu)",
         "Na wawa ula gwasya, Na walila ula mvwa,",
         "Mweenzuma mubotu ngu Jesu."
@@ -71,11 +71,12 @@
     {
       "type": "refrain",
       "lines": [
-        "Mweenzuma mubotu Je&#201;su, Mweenzuma mubotu Jesu;",
+        "Mweenzuma mubotu Je…su, Mweenzuma mubotu Jesu;",
         "(Mubotu Jesu)(Mubotu Jesu)",
         "Na wawa ula gwasya, Na walila ula mvwa,",
         "Mweenzuma mubotu ngu Jesu."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

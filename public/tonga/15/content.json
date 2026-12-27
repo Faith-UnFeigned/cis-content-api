@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Jesu u la ndi yanda, Li la &#212;amba iBaibele,",
+        "Jesu u la ndi yanda, Li la ‘amba iBaibele,",
         "Twana tonse ntu twakwe, U la tupa inguzu."
       ]
     },
@@ -40,7 +40,7 @@
       "index": 3,
       "lines": [
         "Jesu u la ndi yanda, No nda ciswa bunene;",
-        "Mu cuuno ca kujulu U la bola kuli &#212;me."
+        "Mu cuuno ca kujulu U la bola kuli ‘me."
       ]
     },
     {
@@ -65,5 +65,6 @@
         "U la ndi yanda Li la mba iBaibele."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }

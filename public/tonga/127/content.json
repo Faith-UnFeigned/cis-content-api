@@ -9,7 +9,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Leza ulanga Tuntinga twaka lengwa &#212;nguwe,",
+        "Leza ulanga Tuntinga twaka lengwa ‘nguwe,",
         "Kuti kayanda tuyuni ula ndiyandisya."
       ]
     },
@@ -39,7 +39,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Leza walenga Tuyuni, Ako &#212;nse kuliwo,",
+        "Leza walenga Tuyuni, Ako ‘nse kuliwo,",
         "Takwe kutuluba twakwe, Ulatuyandisya"
       ]
     },
@@ -50,5 +50,6 @@
         "Kuti kayanda tusyonto Ulandiyandisya."
       ]
     }
-  ]
+  ],
+  "revision": 2
 }
