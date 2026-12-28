@@ -8,7 +8,7 @@
       "index": 1,
       "lines": [
         "Khon’ekhaya labangcwele, Bophumul’ abeNkosi",
-        "Bophumul’ abosizi, Bophumul’ abosizi",
+        "Bophumul’ abosizi, Bophumul’ abosizi, Bophumul’ abosizi",
         "Waya khona uMsindisi Ukufez’ ufiso lwam’",
         "Ngophumula nam’"
       ]
@@ -17,7 +17,7 @@
       "type": "refrain",
       "lines": [
         "Ngaphesheya kweJordani, Ensimini yasEden’",
-        "Ngasemthini wokuphila, Ngophumula nam"
+        "Ngasemthini wokuphila, Ngophumula nam’"
       ]
     },
     {
@@ -34,7 +34,7 @@
       "type": "refrain",
       "lines": [
         "Ngaphesheya kweJordani, Ensimini yasEden’",
-        "Ngasemthini wokuphila, Ngophumula nam"
+        "Ngasemthini wokuphila, Ngophumula nam’"
       ]
     },
     {
@@ -51,7 +51,7 @@
       "type": "refrain",
       "lines": [
         "Ngaphesheya kweJordani, Ensimini yasEden’",
-        "Ngasemthini wokuphila, Ngophumula nam"
+        "Ngasemthini wokuphila, Ngophumula nam’"
       ]
     },
     {
@@ -61,16 +61,16 @@
         "Zindl’ amafa obukhosi, Hubani ngoku nqoba",
         "Amasango ayovulwa Seningen’ ezulwini",
         "Bophumul’ abanqobi, Bophumul’ abanqobi",
-        "Bophumul’ abanqobi, Ngophumula nam’?"
+        "Bophumul’ abanqobi, Ngophumula nam’"
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "Ngaphesheya kweJordani, Ensimini yasEden’",
-        "Ngasemthini wokuphila, Ngophumula nam"
+        "Ngasemthini wokuphila, Ngophumula nam’"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }
