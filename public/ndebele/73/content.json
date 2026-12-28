@@ -22,8 +22,8 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Awusek’ umqhele  wameva, Ngowobukhosi kuY’ ekhanda;",
-        "Yokhazima ekufikeni, iNkos’ i ngena."
+        "Awusek’ umqhele wameva, Ngowobukhosi kuY’ ekhanda;",
+        "Yokhazimla ekufikeni, iNkos’ i ngena."
       ]
     },
     {
@@ -38,7 +38,7 @@
       "index": 3,
       "lines": [
         "Njengombani u khazimula, Into zonke zobasobala;",
-        "Lapho soba nak’ ukwazama, iNkos’ i ngena."
+        "Lapho soba nak’ ukwazana, iNkos’ i ngena."
       ]
     },
     {
@@ -67,8 +67,23 @@
       "type": "verse",
       "index": 5,
       "lines": [
+        "Ukwehlukana kophela nya! Kobaba kwabalahliweyo;",
+        "Wobanjani lowo munyu na? iNkos’ i ngena."
+      ]
+    },
+    {
+      "type": "refrain",
+      "lines": [
+        "Nxa iNkosi ingena, Mfoweth’ u thini;",
+        "Koba njani kuwe nami, iNkos’ i ngena."
+      ]
+    },
+    {
+      "type": "verse",
+      "index": 6,
+      "lines": [
         "Si phe Nkosi umusa wAkho, Si size ngesihau sAkho;",
-        "Size si ngabi nakwesala, iNkos’ i ngena."
+        "Size si ngabi nakwesaba, iNkos’ i ngena."
       ]
     },
     {
@@ -79,5 +94,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }
