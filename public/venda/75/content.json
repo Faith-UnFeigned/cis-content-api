@@ -1,14 +1,14 @@
 {
   "index": "075",
   "number": 75,
-  "title": "Ndi Pfa Ipfi la Mulisa Thavhani",
+  "title": "Ndi Pfa Ipfi Ḽa Mulisa Thavhani",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndi pfa ipfi la Mulisa, Kule shangoni la swiswi,",
-        "li vhidza dzinngu dza Yesu, Dzi re kule na tshitumba."
+        "Ndi pfa ipfi ḽa Mulisa, Kule shangoni ḽa swiswi,",
+        "ḽi vhidza dzinngu dza Yesu, Dzi re kule na tshitumba."
       ]
     },
     {
@@ -22,8 +22,8 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ndi nnyi a no do tshimbila, A yo toda vho xelaho?",
-        "Vha do tevhelwa nga nnyi, Uri vha de vha sa do fa?"
+        "Ndi nnyi a no ḓo tshimbila, A yo ṱoḓa vho xelaho?",
+        "Vha ḓo tevhelwa nga nnyi, Uri vha ḓe vha sa ḓo fa?"
       ]
     },
     {
@@ -49,5 +49,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,15 +1,15 @@
 {
   "index": "016",
   "number": 16,
-  "title": "Ndo tanzwa Zwanda",
+  "title": "Ndo Ṱanzwa Zwanḓa",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Zwanda khezwi khezwi,",
-        "Ndo zwi tanzwa zwa tshena;",
-        "Ndi nekedza Yesu."
+        "Zwanḓa khezwi khezwi,",
+        "Ndo zwi ṱanzwa zwa tshena;",
+        "Ndi ṋekedza Yesu."
       ]
     },
     {
@@ -23,9 +23,9 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Na ndevhe nga dzi pfe,",
-        "Na nga maduvha othe;",
-        "Mishumo yavhudi,",
+        "Na nḓevhe nga dzi pfe,",
+        "Na nga maḓuvha oṱhe;",
+        "Mishumo yavhuḓi,",
         "Ine nda nga ita-vho."
       ]
     },
@@ -40,10 +40,10 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mato nga a sedze,",
-        "Hothe hune nda ya-vho;",
+        "Maṱo nga a sedze,",
+        "Hoṱhe hune nda ya-vho;",
         "Uri ndi si tshine,",
-        "Nda do khakhela Yesu."
+        "Nda ḓo khakhela Yesu."
       ]
     },
     {
@@ -54,5 +54,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

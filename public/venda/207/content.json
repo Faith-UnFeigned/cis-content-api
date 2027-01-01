@@ -1,16 +1,16 @@
 {
   "index": "207",
   "number": 207,
-  "title": "Ri tutshela Zwa Shangoni",
+  "title": "Ri Ṱutshela Zwa Shangoni",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ri tutshela zwa shangoni,",
-        "Ra vho da kha Iwe,",
-        "Nga nayo dzi tavhanyaho,",
-        "Ri da kha Mutshidzi."
+        "Ri ṱutshela zwa shangoni,",
+        "Ra vho ḓa kha Iwe,",
+        "Nga nayo dzi ṱavhanyaho,",
+        "Ri ḓa kha Mutshidzi."
       ]
     },
     {
@@ -19,7 +19,7 @@
       "lines": [
         "Mulisa washu wa ndele,",
         "Ri takadzwa nga ’we,",
-        "Ri gwadama nduni yau,",
+        "Ri gwadama nḓuni yau,",
         "Ri tshi u rabela."
       ]
     },
@@ -29,7 +29,7 @@
       "lines": [
         "Ro tsireledzwa nga makole,",
         "Kha bviswe nga Iwe,",
-        "Kha ri di u thetshelesa,",
+        "Kha ri ḓi u thetshelesa,",
         "Kha zwine wa funa."
       ]
     },
@@ -39,10 +39,10 @@
       "lines": [
         "Mbilu; pfaho Mudzimu,",
         "Muhumbulo kwawo,",
-        "Zwothe zwi bva zwi tadulu,",
+        "Zwoṱhe zwi bva zwi ṱaḓulu,",
         "Hu re na tshilidzi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

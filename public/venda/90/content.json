@@ -1,22 +1,22 @@
 {
   "index": "090",
   "number": 90,
-  "title": "Mushumo Wa maduvha Matanu na lithihi Wo Fhela",
+  "title": "Mushumo Wa Maḓuvha Maṱanu Na Ḽithihi Wo Fhela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mushumo wo no di fhela, Ro thoma inwe Savhatha,",
-        "Muya wanga awela-vho, Hulisa duvha likhethwa."
+        "Mushumo wo no ḓi fhela, Ro thoma iṅwe Savhatha,",
+        "Muya wanga awela-vho, Hulisa ḓuvha ḽikhethwa."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ida u rende Murena, U awele wo takala,",
-        "Ri do fhiwa phathutshedzo, dza fhira dza minwe misi."
+        "Iḓa u rende Murena, U awele wo takala,",
+        "Ri ḓo fhiwa phaṱhutshedzo, dza fhira dza miṅwe misi."
       ]
     },
     {
@@ -24,17 +24,17 @@
       "index": 3,
       "lines": [
         "Mihumbula na ndivhuwo dzashu dzi rende Mudzimu,",
-        "Ri wane kha Kristo vhuawela ha vha mu divhaho"
+        "Ri wane kha Kristo vhuawela ha vha mu ḓivhaho"
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mulalo wa vha mbiluni ndi vhuawelo ha khwine;",
-        "Fulufhelo la vhatendi, li pandelaho matungu."
+        "Mulalo wa vha mbiluni ndi vhuawelo ha khwiṋe;",
+        "Fulufhelo ḽa vhatendi, ḽi pandelaho maṱungu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

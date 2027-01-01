@@ -1,53 +1,53 @@
 {
   "index": "106",
   "number": 106,
-  "title": "Ri Fhate Kha Tombo li Tshilaho",
+  "title": "Ri Fhaṱe Kha Tombo Ḽi Tshilaho",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ri fhata kha tombo li tshilaho, Yesu tombo la kale,",
-        "Ndi hone ri tshi do khuda, Mudzinginyo na milingo."
+        "Ri fhaṱa kha tombo ḽi tshilaho, Yesu tombo ḽa kale,",
+        "Ndi hone ri tshi ḓo khuḓa, Mudzinginyo na milingo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ri do fhata-ha, Ri do fhata-ha,",
-        "Ri do fhata kha Kristo tombo lo khwathaho la Maanda"
+        "Ri ḓo fhaṱa-ha, Ri ḓo fhaṱa-ha,",
+        "Ri ḓo fhaṱa kha Kristo tombo ḽo khwaṱhaho ḽa Maanḓa"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "vhanwe vha fhata mutavhani, na kha lupfumo lwa shango,",
-        "vhanwe vho di tika zwivhini, kha dakalo la shango."
+        "vhaṅwe vha fhaṱa mutavhani, na kha lupfumo lwa shango,",
+        "vhaṅwe vho ḓi tika zwivhini, kha dakalo ḽa shango."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ri do fhata-ha, Ri do fhata-ha,",
-        "Ri do fhata kha Kristo tombo lo khwathaho la Maanda"
+        "Ri ḓo fhaṱa-ha, Ri ḓo fhaṱa-ha,",
+        "Ri ḓo fhaṱa kha Kristo tombo ḽo khwaṱhaho ḽa Maanḓa"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Fhata kha tombo la u khwatha, kha murango wo khwathaho,",
-        "Ene fulufhelo la kale, la u tshidzwa ha vhathu."
+        "Fhaṱa kha tombo ḽa u khwaṱha, kha murango wo khwaṱhaho,",
+        "Ene fulufhelo ḽa kale, ḽa u tshidzwa ha vhathu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ri do fhata-ha, Ri do fhata-ha,",
-        "Ri do fhata kha Kristo tombo lo khwathaho la Maanda"
+        "Ri ḓo fhaṱa-ha, Ri ḓo fhaṱa-ha,",
+        "Ri ḓo fhaṱa kha Kristo tombo ḽo khwaṱhaho ḽa Maanḓa"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

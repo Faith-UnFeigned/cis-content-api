@@ -1,14 +1,14 @@
 {
   "index": "050",
   "number": 50,
-  "title": "Hu Na Shango La-vhudi",
+  "title": "Hu Na Shango Ḽa-Vhuḓi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Hu na shango la-vhudi-vhudi,",
-        "Ri vho vhona na tshedza tshalo,",
+        "Hu na shango ḽa-vhuḓi-vhuḓi,",
+        "Ri vho vhona na tshedza tshaḽo,",
         "Khotsi-ashu u henengei,",
         "O ri lugisela vhudzulo."
       ]
@@ -16,29 +16,29 @@
     {
       "type": "refrain",
       "lines": [
-        "Henengei tadulu ....",
-        "Ri do kuvhangana henengei,",
-        "Henengei tadulu ....",
-        "Ri do kuvhangana henengei."
+        "Henengei ṱaḓulu ....",
+        "Ri ḓo kuvhangana henengei,",
+        "Henengei ṱaḓulu ....",
+        "Ri ḓo kuvhangana henengei."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ri do imbelela dzithendo,",
+        "Ri ḓo imbelela dzithendo,",
         "Nyimbo dza Murena washu-vho",
-        "A hu nga do vha na matungu,",
-        "Khalo shango la u awela."
+        "A hu nga ḓo vha na maṱungu,",
+        "Khaḽo shango ḽa u awela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Henengei tadulu ....",
-        "Ri do kuvhangana henengei,",
-        "Henengei tadulu ....",
-        "Ri do kuvhangana henengei."
+        "Henengei ṱaḓulu ....",
+        "Ri ḓo kuvhangana henengei,",
+        "Henengei ṱaḓulu ....",
+        "Ri ḓo kuvhangana henengei."
       ]
     },
     {
@@ -46,20 +46,20 @@
       "index": 3,
       "lines": [
         "Nga mulandu wa hei mpho,",
-        "Na dziphathutshedzo dza hone,",
-        "Ri do imbelela dzithendo,",
-        "Ha khotsi-ashu wa tadulu."
+        "Na dziphaṱhutshedzo dza hone,",
+        "Ri ḓo imbelela dzithendo,",
+        "Ha khotsi-ashu wa ṱaḓulu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Henengei tadulu ....",
-        "Ri do kuvhangana henengei,",
-        "Henengei tadulu ....",
-        "Ri do kuvhangana henengei."
+        "Henengei ṱaḓulu ....",
+        "Ri ḓo kuvhangana henengei,",
+        "Henengei ṱaḓulu ....",
+        "Ri ḓo kuvhangana henengei."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

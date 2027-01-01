@@ -1,16 +1,16 @@
 {
   "index": "186",
   "number": 186,
-  "title": "Khotsi Ro tangana",
+  "title": "Khotsi Ro Ṱangana",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Khotsi ro tangana,",
-        "Fhano nduni yau,",
-        "’da kha rine ri tshi dzhena,",
-        "Ro da phanda hau."
+        "Khotsi ro ṱangana,",
+        "Fhano nḓuni yau,",
+        "’ḓa kha riṋe ri tshi dzhena,",
+        "Ro ḓa phanḓa hau."
       ]
     },
     {
@@ -19,8 +19,8 @@
       "lines": [
         "Na dzimbilu dzashu,",
         "Dzi a u lilela,",
-        "Na mimuya yashu rothe,",
-        "Yo di u lindela."
+        "Na mimuya yashu roṱhe,",
+        "Yo ḓi u lindela."
       ]
     },
     {
@@ -29,20 +29,20 @@
       "lines": [
         "Dzindaela dzau,",
         "Khotsi kha ri dzi pfe,",
-        "Hu tshi vhalwa fhungo lau,",
-        "Khotsi nga ri li pfe."
+        "Hu tshi vhalwa fhungo ḽau,",
+        "Khotsi nga ri ḽi pfe."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ri di lugisele,",
-        "rine vhathu vhau,",
-        "Uri ri swike tadulu",
-        "Ri awele tshothe."
+        "Ri ḓi lugisele,",
+        "riṋe vhathu vhau,",
+        "Uri ri swike ṱaḓulu",
+        "Ri awele tshoṱhe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

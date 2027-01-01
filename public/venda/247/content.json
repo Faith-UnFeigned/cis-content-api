@@ -1,24 +1,24 @@
 {
   "index": "247",
   "number": 247,
-  "title": "Lidza Tsimbi Dza tadulu",
+  "title": "Lidza Tsimbi Dza Ṱaḓulu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Lidzani tsimbi, duvha la dakalo,",
-        "Hu vhe na dakalo tadulu.",
-        "Khotsi a mu tanganedze ndilani,",
+        "Lidzani tsimbi, ḓuvha ḽa dakalo,",
+        "Hu vhe na dakalo ṱaḓulu.",
+        "Khotsi a mu ṱanganedze nḓilani,",
         "O netaho a kuvhatedzwe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Vharunwa vha ri ndi Mukhethwa,",
+        "Vharuṅwa vha ri ndi Mukhethwa,",
         "Na mbila dzi ri ndi Mukhethwa,",
-        "Ndi magogo, vha nga naledzi nandi,",
+        "Ndi magogo, vha nga ṋaledzi nandi,",
         "Vha imba nyimbo dza u tshidzwa."
       ]
     },
@@ -26,18 +26,18 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Lidzani tsimbi, duvha la dakalo,",
-        "nwana o xelaho o vhuya;",
+        "Lidzani tsimbi, ḓuvha ḽa dakalo,",
+        "ṅwana o xelaho o vhuya;",
         "Na mbilu yo no furalela zwivhi.",
-        "Mbilu i ngaho nwana muswa."
+        "Mbilu i ngaho ṅwana muswa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Vharunwa vha ri ndi Mukhethwa,",
+        "Vharuṅwa vha ri ndi Mukhethwa,",
         "Na mbila dzi ri ndi Mukhethwa,",
-        "Ndi magogo, vha nga naledzi nandi,",
+        "Ndi magogo, vha nga ṋaledzi nandi,",
         "Vha imba nyimbo dza u tshidzwa."
       ]
     },
@@ -45,21 +45,21 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lidzani tsimbi, vha de munyanyani,",
-        "Na vharunwa vha imbelele,",
-        "Ambani nga ha mafhungo Madifha,",
+        "Lidzani tsimbi, vha ḓe munyanyani,",
+        "Na vharuṅwa vha imbelele,",
+        "Ambani nga ha mafhungo Maḓifha,",
         "Ngauri o bebwa nga huswa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Vharunwa vha ri ndi Mukhethwa,",
+        "Vharuṅwa vha ri ndi Mukhethwa,",
         "Na mbila dzi ri ndi Mukhethwa,",
-        "Ndi magogo, vha nga naledzi nandi,",
+        "Ndi magogo, vha nga ṋaledzi nandi,",
         "Vha imba nyimbo dza u tshidzwa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,21 +1,21 @@
 {
   "index": "031",
   "number": 31,
-  "title": "U duvha la Muya Wanga",
+  "title": "U Ḓuvha Ḽa Muya Wanga",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "U duvha la muya wanga, Ú tsini swiswi a liho.",
-        "Hu sa de swiswi la dzumba tshifhatuwo Tshau Yesu."
+        "U ḓuvha ḽa muya wanga, U tsini swiswi a ḽiho.",
+        "Hu sa ḓe swiswi ḽa dzumba tshifhaṱuwo Tshau Yesu."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Musi ndi tshi vho edela, Mato anga a tshi bonya,",
+        "Musi ndi tshi vho eḓela, Maṱo anga a tshi bonya,",
         "Ndi awela ndo takala, ndi na ’We Murena wanga."
       ]
     },
@@ -23,18 +23,18 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Matsheloni, madekwana, dzula na nne U ndededze,",
-        "Musi vhusiku ho swika, Ú sin a nne thi nga tshili."
+        "Matsheloni, madekwana, dzula na nṋe U ndededze,",
+        "Musi vhusiku ho swika, U tsini na nṋe thi nga tshili."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ndi tshi vuwa mphathutshedze, ndi sathu thoma-vho lwendo,",
-        "Uri nga lufuno lwau, ndi ye henengei tadulu."
+        "Ndi tshi vuwa mphaṱhutshedze, ndi sathu thoma-vho lwendo,",
+        "Uri nga lufuno lwau, ndi ye henengei ṱaḓulu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

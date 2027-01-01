@@ -1,14 +1,14 @@
 {
   "index": "121",
   "number": 121,
-  "title": "Ndi do Imba Lufuno Lwa Yesu.",
+  "title": "Ndi Ḓo Imba Lufuno Lwa Yesu.",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndi do ima nga lufuno, lwa Yesu we a mpfuna,",
-        "O siya litadulu, a fa tshifhambanoni."
+        "Ndi ḓo ima nga lufuno, lwa Yesu we a mpfuna,",
+        "O siya ḽiṱaḓulu, a fa tshifhambanoni."
       ]
     },
     {
@@ -37,8 +37,8 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Lufuno ulwo a luho fhano na litadulu",
-        "Lwo ntanzwa zwivhi zwothe, zwa nga sa Mahada."
+        "Lufuno ulwo a luho fhano na ḽiṱaḓulu",
+        "Lwo nṱanzwa zwivhi zwoṱhe, zwa nga sa Mahada."
       ]
     },
     {
@@ -52,7 +52,7 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Naho ndi songo luga, Ene o di mpfuna,",
+        "Naho ndi songo luga, Ene o ḓi mpfuna,",
         "A rudza mbilu yanga, Nthuse ndi u fune."
       ]
     },
@@ -64,5 +64,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

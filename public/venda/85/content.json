@@ -1,38 +1,38 @@
 {
   "index": "085",
   "number": 85,
-  "title": "Tenda Maanda A Mudzimu",
+  "title": "Tenda Maanḓa A Mudzimu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Tenda Maanda a Mudzimu, O sika dzithavha,",
-        "Na lwanzhe lwe a lu ita, na lutombo lwothe.",
-        "Ndi khoda uvhu vhutali, ho itaho duvha,",
-        "Na wone nwedzi vhusiku, na dzone dzinaledzi."
+        "Tenda Maanḓa a Mudzimu, O sika dzithavha,",
+        "Na lwanzhe lwe a lu ita, na lutombo lwoṱhe.",
+        "Ndi khoḓa uvhu vhuṱali, ho itaho ḓuvha,",
+        "Na wone ṅwedzi vhusiku, na dzone dziṋaledzi."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Imbelela nga dakalo, O ri fha zwiliwa,",
-        "O sika nga ipfi law, zwothe zwa shangoni,",
-        "Ri vhona zwi mangadzaho, mashangoni othe,",
-        "Henefhano fhano fhasi, na ngei tadulu."
+        "Imbelela nga dakalo, O ri fha zwiḽiwa,",
+        "O sika nga ipfi law, zwoṱhe zwa shangoni,",
+        "Ri vhona zwi mangadzaho, mashangoni oṱhe,",
+        "Henefhano fhano fhasi, na ngei ṱaḓulu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Zwothe zwithu zwi re hone, zwi tshila nga Ene,",
-        "Makole na muya zwothe, zwi khoda Musiku,",
+        "Zwoṱhe zwithu zwi re hone, zwi tshila nga Ene,",
+        "Makole na muya zwoṱhe, zwi khoḓa Musiku,",
         "Zwisikwa zwi tshila ngae, zwi fushwa ngae Ene,",
         "Ri nga shavhela ngafhi naa? Murena u hone."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,33 +1,33 @@
 {
   "index": "244",
   "number": 244,
-  "title": "Ida Kha Yesu",
+  "title": "Iḓa Kha Yesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "’da kha Yesu, ’da kha Yesu,",
-        "’da kha Yesu zwino;",
-        "Zwino Ida khae, Ida khae zwino."
+        "’ḓa kha Yesu, ’ḓa kha Yesu,",
+        "’ḓa kha Yesu zwino;",
+        "Zwino Iḓa khae, Iḓa khae zwino."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "U do tshidzwa, U do tshidzwa,",
-        "U do tshidzwa zwino;",
-        "Zwino U do tshidzwa Ida khae zwino."
+        "U ḓo tshidzwa, U ḓo tshidzwa,",
+        "U ḓo tshidzwa zwino;",
+        "Zwino U ḓo tshidzwa Iḓa khae zwino."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "U na Maanda, U na Maanda,",
-        "U na Maanda, zwino.",
-        "Zwino U na Maanda, Ida khae zwino."
+        "U na Maanḓa, U na Maanḓa,",
+        "U na Maanḓa, zwino.",
+        "Zwino U na Maanḓa, Iḓa khae zwino."
       ]
     },
     {
@@ -35,7 +35,7 @@
       "index": 4,
       "lines": [
         "Mu humbele, Mu humbele, Mu humbele zwino;",
-        "Zwino, Mu humbele, Ida khae zwino."
+        "Zwino, Mu humbele, Iḓa khae zwino."
       ]
     },
     {
@@ -43,7 +43,7 @@
       "index": 5,
       "lines": [
         "O lindela, O lindela, O lindela zwino;",
-        "Zwino, O lindela Ida khae zwino."
+        "Zwino, O lindela Iḓa khae zwino."
       ]
     },
     {
@@ -51,18 +51,18 @@
       "index": 6,
       "lines": [
         "Fulufhela, Fulufhela, Fulufhela zwino;",
-        "Zwino, Fulufhela, Ida khae zwino."
+        "Zwino, Fulufhela, Iḓa khae zwino."
       ]
     },
     {
       "type": "verse",
       "index": 7,
       "lines": [
-        "Fhatutshedzwa, Fhatutshedzwa,",
-        "Fhatutshedzwa zwino;",
-        "Zwino, Fhatutshedzwa, Ida khae zwino."
+        "Fhaṱutshedzwa, Fhaṱutshedzwa,",
+        "Fhaṱutshedzwa zwino;",
+        "Zwino, Fhaṱutshedzwa, Iḓa khae zwino."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

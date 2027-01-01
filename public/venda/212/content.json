@@ -7,15 +7,15 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Zwi no do takadza mbilu,",
-        "(mbilu) Zwa dakalo misi yothe, (yothe)",
-        "Ndi dovha hafhu nda imba; mulalo wavhudi-vho."
+        "Zwi no ḓo takadza mbilu,",
+        "(mbilu) Zwa dakalo misi yoṱhe, (yoṱhe)",
+        "Ndi dovha hafhu nda imba; mulalo wavhuḓi-vho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mulalo u difhaho wa tadulu, (tadulu)",
+        "Mulalo u ḓifhaho wa ṱaḓulu, (ṱaḓulu)",
         "Mulalo u mangadzaho,",
         "U bvaho kha Mudzimu."
       ]
@@ -26,13 +26,13 @@
       "lines": [
         "Mulalo kha tshifhambano,",
         "Wo lifha na lufu wanga, (lwanga)",
-        "A huna munwe murango, Ndi lufuno lwawe-vho."
+        "A huna muṅwe murango, Ndi lufuno lwawe-vho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mulalo u difhaho wa tadulu, (tadulu)",
+        "Mulalo u ḓifhaho wa ṱaḓulu, (ṱaḓulu)",
         "Mulalo u mangadzaho,",
         "U bvaho kha Mudzimu."
       ]
@@ -42,14 +42,14 @@
       "index": 3,
       "lines": [
         "Ndo nanga Yesu Murena;",
-        "(nanga) Mbilu yo dala tshilidzi, (dala)",
+        "(nanga) Mbilu yo ḓala tshilidzi, (ḓala)",
         "Kha Ene ndi wana shudu, Tshifhiwa tsha Mudzimu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mulalo u difhaho wa tadulu, (tadulu)",
+        "Mulalo u ḓifhaho wa ṱaḓulu, (ṱaḓulu)",
         "Mulalo u mangadzaho,",
         "U bvaho kha Mudzimu."
       ]
@@ -58,7 +58,7 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ndi di-sendeka kha Yesu,",
+        "Ndi ḓi-sendeka kha Yesu,",
         "(tsini) Ndi dzula ndi tsini hawe, (tsini)",
         "Ndo vhoxwa-vho nga mulalo, Tshifhiwa tsha Mudzimu."
       ]
@@ -66,11 +66,11 @@
     {
       "type": "refrain",
       "lines": [
-        "Mulalo u difhaho wa tadulu, (tadulu)",
+        "Mulalo u ḓifhaho wa ṱaḓulu, (ṱaḓulu)",
         "Mulalo u mangadzaho,",
         "U bvaho kha Mudzimu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,14 +1,14 @@
 {
   "index": "261",
   "number": 261,
-  "title": "Govha lavhudi la Edeni",
+  "title": "Govha Ḽavhuḓi Ḽa Edeni",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Govha lavhudi la Eden",
-        "Mudifho vhukuma",
+        "Govha ḽavhuḓi ḽa Eden",
+        "Muḓifho vhukuma",
         "Vha mbilu dzo netesaho",
         "Vha wana dzawelo."
       ]
@@ -16,8 +16,8 @@
     {
       "type": "refrain",
       "lines": [
-        "Govha lavhudi la Eden, haya ha vhakhethwa.",
-        "Ndi vhukati ha mathupho-vho, ndi lora dzawelo lau."
+        "Govha ḽavhuḓi ḽa Eden, haya ha vhakhethwa.",
+        "Ndi vhukati ha mathupho-vho, ndi lora dzawelo ḽau."
       ]
     },
     {
@@ -26,15 +26,15 @@
       "lines": [
         "Kha mbilu dza vha lilaho",
         "Hu vhonala tshedza",
-        "Hu imbelela vharunwa",
+        "Hu imbelela vharuṅwa",
         "Vha pfala nga kule."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Govha lavhudi la Eden, haya ha vhakhethwa.",
-        "Ndi vhukati ha mathupho-vho, ndi lora dzawelo lau."
+        "Govha ḽavhuḓi ḽa Eden, haya ha vhakhethwa.",
+        "Ndi vhukati ha mathupho-vho, ndi lora dzawelo ḽau."
       ]
     },
     {
@@ -50,10 +50,10 @@
     {
       "type": "refrain",
       "lines": [
-        "Govha lavhudi la Eden, haya ha vhakhethwa.",
-        "Ndi vhukati ha mathupho-vho, ndi lora dzawelo lau."
+        "Govha ḽavhuḓi ḽa Eden, haya ha vhakhethwa.",
+        "Ndi vhukati ha mathupho-vho, ndi lora dzawelo ḽau."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

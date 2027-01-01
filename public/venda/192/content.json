@@ -1,21 +1,21 @@
 {
   "index": "192",
   "number": 192,
-  "title": "Thendo Dzinani lawe",
+  "title": "Thendo Dzinani Ḽawe",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "fa Yesu kha tshifhambano, Ndo humbula u tanzwa zwivhi,",
-        "Ndo tanzwa mbilu nga malofha, Thendo kha Yesu."
+        "fa Yesu kha tshifhambano, Ndo humbula u ṱanzwa zwivhi,",
+        "Ndo ṱanzwa mbilu nga malofha, Thendo kha Yesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "Thendo kha Yesu, thendo kha Yesu,",
-        "Ndo tanzwa mbilu nga malofha,",
+        "Ndo ṱanzwa mbilu nga malofha,",
         "Thendo kha Yesu."
       ]
     },
@@ -23,7 +23,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "U tshidzwa hanga ho mangadza, Zwo naka Yesu e na nne-vho;",
+        "U tshidzwa hanga ho mangadza, Zwo naka Yesu e na nṋe-vho;",
         "O ntsedzisisa tshifhambano, Thendo kha Yesu."
       ]
     },
@@ -31,7 +31,7 @@
       "type": "refrain",
       "lines": [
         "Thendo kha Yesu, thendo kha Yesu,",
-        "Ndo tanzwa mbilu nga malofha,",
+        "Ndo ṱanzwa mbilu nga malofha,",
         "Thendo kha Yesu."
       ]
     },
@@ -40,14 +40,14 @@
       "index": 3,
       "lines": [
         "O! Tshisima tshi ri tshidzaho, Ndi a takala ndi nga ngomu;",
-        "U mbulunga nda vha wavhudi, Thendo kha Yesu."
+        "U mbulunga nda vha wavhuḓi, Thendo kha Yesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "Thendo kha Yesu, thendo kha Yesu,",
-        "Ndo tanzwa mbilu nga malofha,",
+        "Ndo ṱanzwa mbilu nga malofha,",
         "Thendo kha Yesu."
       ]
     },
@@ -55,18 +55,18 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Idani kha itshi tshisima, dinekedzeni kha Murena;",
-        "namusi Idani ni tshidzwe, Thendo kha Yesu."
+        "Iḓani kha itshi tshisima, ḓiṋekedzeni kha Murena;",
+        "ṋamusi Iḓani ni tshidzwe, Thendo kha Yesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "Thendo kha Yesu, thendo kha Yesu,",
-        "Ndo tanzwa mbilu nga malofha,",
+        "Ndo ṱanzwa mbilu nga malofha,",
         "Thendo kha Yesu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

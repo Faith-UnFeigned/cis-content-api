@@ -1,32 +1,32 @@
 {
   "index": "096",
   "number": 96,
-  "title": "Ida duvha la U Awela",
+  "title": "Iḓa Ḓuvha Ḽa U Awela",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "1.Ro takala namusi, Nga vhuawelo hashu",
-        "Hu a ri takadzesa, Sa u da ha madautsha."
+        "1.Ro takala ṋamusi, Nga vhuawelo hashu",
+        "Hu a ri takadzesa, Sa u ḓa ha maḓautsha."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ndi duvha la u’ tshete, Na u renda Mudzimu",
-        "Nga lone ri humbula Musiki wa tadulu."
+        "Ndi ḓuvha ḽa u’ tshete, Na u renda Mudzimu",
+        "Nga ḽone ri humbula Musiki wa ṱaḓulu."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "duvha la u awela duvha la u rendiwa",
-        "Ndi duvha la u divha dziphathutshedzo dzawe."
+        "ḓuvha ḽa u awela ḓuvha ḽa u rendiwa",
+        "Ndi ḓuvha ḽa u ḓivha dziphaṱhutshedzo dzawe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

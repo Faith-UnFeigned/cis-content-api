@@ -7,10 +7,10 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mmbudze zwa kale-kale, Zwithu zwa tadulu,",
+        "Mmbudze zwa kale-kale, Zwithu zwa ṱaḓulu,",
         "Zwa vhurena ha Yesu, zwa lufuno lwawe;",
-        "Mmbudze zwo pfufhifhadza, zwi tshi nga zwa nwana,",
-        "Ndi muhota ndo neta, Ndo dala nga tshikha."
+        "Mmbudze zwo pfufhifhadza, zwi tshi nga zwa ṅwana,",
+        "Ndi muhota ndo neta, Ndo ḓala nga tshikha."
       ]
     },
     {
@@ -25,8 +25,8 @@
       "index": 2,
       "lines": [
         "Toolola ngavhuya, Zwi vhe na tshirunzi;",
-        "Humbula nne ndi muvhi, yesu o dela nne;",
-        "Mmbudze tshifhinga tshothe, Arali u tshi do,",
+        "Humbula nṋe ndi muvhi, yesu o ḓela nṋe;",
+        "Mmbudze tshifhinga tshoṱhe, Arali u tshi ḓo,",
         "’Vha mukhuthadzi musi ndo no vha khomboni."
       ]
     },
@@ -41,7 +41,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Dovha u mmbudze zwothe, Musi hu na nyofho,",
+        "Dovha u mmbudze zwoṱhe, Musi hu na nyofho,",
         "Vhugala ha shangoni vhu tshi vho nndina;",
         "Ee, vhurena ha shango vhu tshi vho dodela,",
         "Mmbudze zwa kale-kale: Yesu u a fhodza."
@@ -55,5 +55,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,26 +1,26 @@
 {
   "index": "235",
   "number": 235,
-  "title": "duvha la Vhuawelo Vhukhethwa",
+  "title": "Ḓuvha Ḽa Vhuawelo Vhukhethwa",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "duvha la vhuawelo vhukhethwa,",
-        "le Mudzimu a awela ngalo,",
-        "lo fhatutshedza, tsiko yo fhela,",
-        "Kha ri di awela-vho nga mulalo."
+        "ḓuvha ḽa vhuawelo vhukhethwa,",
+        "ḽe Mudzimu a awela ngaḽo,",
+        "ḽo fhaṱutshedza, tsiko yo fhela,",
+        "Kha ri ḓi awela-vho nga mulalo."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Nga heli duvha ri dinekedze,",
+        "Nga heḽi ḓuvha ri ḓiṋekedze,",
         "Ri gude nga ha lufuno lwawe,",
         "Thabelo dzashu na thendo khawe,",
-        "Ri tshi thetshelesa u do ri pfa."
+        "Ri tshi thetshelesa u ḓo ri pfa."
       ]
     },
     {
@@ -28,8 +28,8 @@
       "index": 3,
       "lines": [
         "Khosi ya mashango, thetshelesa,",
-        "Ipfi la vhana vhau nga vhulenda,",
-        "Humbula fulufhedziso lau,",
+        "Ipfi ḽa vhana vhau nga vhulenda,",
+        "Humbula fulufhedziso ḽau,",
         "Vhaxeli vha itwe nga tshilidzi-vho."
       ]
     },
@@ -37,12 +37,12 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Khosi ya tadulu fulufhela,",
-        "Ri tsileledze nga Maanda au,",
+        "Khosi ya ṱaḓulu fulufhela,",
+        "Ri tsileledze nga Maanḓa au,",
         "U mulindi na khonani yashu,",
         "Thendo kha iwe nga hu sa fheliho."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

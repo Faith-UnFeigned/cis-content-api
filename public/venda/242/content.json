@@ -1,7 +1,7 @@
 {
   "index": "242",
   "number": 242,
-  "title": "Mbofho Yo Fhatutshedzwaho",
+  "title": "Mbofho Yo Fhaṱutshedzwaho",
   "lyrics": [
     {
       "type": "verse",
@@ -15,8 +15,8 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Kha khulunoni yau ri da nga thabelo,",
-        "Nyofho na zwililo zwashu, zwothe zwi do fhela."
+        "Kha khulunoni yau ri ḓa nga thabelo,",
+        "Nyofho na zwililo zwashu, zwoṱhe zwi ḓo fhela."
       ]
     },
     {
@@ -24,7 +24,7 @@
       "index": 3,
       "lines": [
         "Mathupho, zwililo na mihwalo yashu,",
-        "Zwi ri lemelaho zwothe, ri a lilisana."
+        "Zwi ri lemelaho zwoṱhe, ri a lilisana."
       ]
     },
     {
@@ -32,9 +32,9 @@
       "index": 4,
       "lines": [
         "Ri tshi vho fhambana, ri a vhaisala,",
-        "Fulufhelo lashu rothe ndi la u vhonana."
+        "Fulufhelo ḽashu roṱhe ndi ḽa u vhonana."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

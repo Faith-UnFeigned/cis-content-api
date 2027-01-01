@@ -1,23 +1,23 @@
 {
   "index": "288",
   "number": 288,
-  "title": "Vho disa Mpho Ha Yesu.",
+  "title": "Vho Ḓisa Mpho Ha Yesu.",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Vho disa mpho tsini na nayo dza Yesu,",
-        "U funa ha Mutshidzi hu na phathutshedzo,",
-        "Mulalo na maipfi avhudi zwo thusa,",
-        "U tshi vhala zwothe u wana zwo di naka."
+        "Vho ḓisa mpho tsini na nayo dza Yesu,",
+        "U funa ha Mutshidzi hu na phaṱhutshedzo,",
+        "Mulalo na maipfi avhuḓi zwo thusa,",
+        "U tshi vhala zwoṱhe u wana zwo ḓi naka."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Wo nekedza Yesu naa, zwifhiwa zwavhudi?",
-        "Wo nekedza mbilu naa, wa isa khae naa?"
+        "Wo ṋekedza Yesu naa, zwifhiwa zwavhuḓi?",
+        "Wo ṋekedza mbilu naa, wa isa khae naa?"
       ]
     },
     {
@@ -25,35 +25,35 @@
       "index": 2,
       "lines": [
         "Ho vha hu na mueni we a thetshelesa,",
-        "Hu lavheleswa dzothe mpho dze dza bviswa,",
-        "Musadzi uyo o bvisa nga mbilu yothe,",
-        "A da a ima a si na na tshe a fara."
+        "Hu lavheleswa dzoṱhe mpho dze dza bviswa,",
+        "Musadzi uyo o bvisa nga mbilu yoṱhe,",
+        "A ḓa a ima a si na na tshe a fara."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Wo nekedza Yesu naa, zwifhiwa zwavhudi?",
-        "Wo nekedza mbilu naa, wa isa khae naa?"
+        "Wo ṋekedza Yesu naa, zwifhiwa zwavhuḓi?",
+        "Wo ṋekedza mbilu naa, wa isa khae naa?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "A lila nga vhutungu: ’Khotsi wa tshilidzi,",
-        "tanganedza muvhili wanga na mbilu-vho.’",
+        "A lila nga vhuṱungu: ’Khotsi wa tshilidzi,",
+        "ṱanganedza muvhili wanga na mbilu-vho.’",
         "Yesu ene a mu fhindula ari: ’Mpho",
-        "Ndi khulwane vhukuma u fhira dza vhothe’."
+        "Ndi khulwane vhukuma u fhira dza vhoṱhe’."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Wo nekedza Yesu naa, zwifhiwa zwavhudi?",
-        "Wo nekedza mbilu naa, wa isa khae naa?"
+        "Wo ṋekedza Yesu naa, zwifhiwa zwavhuḓi?",
+        "Wo ṋekedza mbilu naa, wa isa khae naa?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

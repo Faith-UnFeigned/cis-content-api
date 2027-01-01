@@ -1,22 +1,22 @@
 {
   "index": "078",
   "number": 78,
-  "title": "todani Vho Xelaho",
+  "title": "Ṱoḓani Vho Xelaho",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "todani avho vho xelaho, Ni vha thuse-ha nga tshilidzi;",
-        "Vha fheni-ha maipfi a Murena, Ane ari: Idani nothe.’"
+        "ṱoḓani avho vho xelaho, Ni vha thuse-ha nga tshilidzi;",
+        "Vha fheni-ha maipfi a Murena, Ane ari: Iḓani noṱhe.’"
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "Iyani-ha kule henengei thavhani,",
-        "Ni de navho vhothe vha sa mu divhi,",
-        "Ngomu sambini la Yesu Mufeli,",
+        "Ni ḓe navho vhoṱhe vha sa mu ḓivhi,",
+        "Ngomu sambini ḽa Yesu Mufeli,",
         "O ombelwa nga vhaitazwivhi."
       ]
     },
@@ -24,16 +24,16 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "todani avho vho no xelaho, Vhaswogeni-ha vhade khae;",
-        "Vha kokodzeni nga yone ndila, i no ya hone vhutshiloni."
+        "ṱoḓani avho vho no xelaho, Vhaswogeni-ha vhade khae;",
+        "Vha kokodzeni nga yone nḓila, i no ya hone vhutshiloni."
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "Iyani-ha kule henengei thavhani,",
-        "Ni de navho vhothe vha sa mu divhi,",
-        "Ngomu sambini la Yesu Mufeli,",
+        "Ni ḓe navho vhoṱhe vha sa mu ḓivhi,",
+        "Ngomu sambini ḽa Yesu Mufeli,",
         "O ombelwa nga vhaitazwivhi."
       ]
     },
@@ -41,19 +41,19 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ndi a tuwa-vho Yesu o mbidza, U ntevhele nga misi yothe.’",
-        "toda vho faho na vho no waho, u ri vha do divhadzwa Yesu."
+        "Ndi a ṱuwa-vho Yesu o mbidza, U ntevhele nga misi yoṱhe.’",
+        "ṱoḓa vho faho na vho no waho, u ri vha ḓo ḓivhadzwa Yesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "Iyani-ha kule henengei thavhani,",
-        "Ni de navho vhothe vha sa mu divhi,",
-        "Ngomu sambini la Yesu Mufeli,",
+        "Ni ḓe navho vhoṱhe vha sa mu ḓivhi,",
+        "Ngomu sambini ḽa Yesu Mufeli,",
         "O ombelwa nga vhaitazwivhi."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

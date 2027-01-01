@@ -7,8 +7,8 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Muya wanga u a khoda, vhuhulu ha makoleni;",
-        "Ndi nnyi a khodaho, a ambaho lufuno lwa lu na Yesu?"
+        "Muya wanga u a khoḓa, vhuhulu ha makoleni;",
+        "Ndi nnyi a khoḓaho, a ambaho lufuno lwa lu na Yesu?"
       ]
     },
     {
@@ -37,7 +37,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ndi a fulufhela tshothe, ndi do thuswa-vho ndi tshi wa;",
+        "Ndi a fulufhela tshoṱhe, ndi ḓo thuswa-vho ndi tshi wa;",
         "Vhutshiloni na lufuni lufuno lwa Yesu lu hone."
       ]
     },
@@ -49,5 +49,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,53 +1,53 @@
 {
   "index": "083",
   "number": 83,
-  "title": "Vhathu Vhothe Kha Ri Imbe",
+  "title": "Vhathu Vhoṱhe Kha Ri Imbe",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Vhathu rothe kha ri imbe, ri rende dzina la Yesu;",
-        "Ndi dzina li ri tshidzaho, rendani dzina la Yesu."
+        "Vhathu roṱhe kha ri imbe, ri rende dzina ḽa Yesu;",
+        "Ndi dzina ḽi ri tshidzaho, rendani dzina ḽa Yesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ri li khethe-vho, ri li khethe-vho;",
-        "Ri li khethe-vho, ri li khethe-vho; dzina la Yesu Murena."
+        "Ri ḽi khethe-vho, ri ḽi khethe-vho;",
+        "Ri ḽi khethe-vho, ri ḽi khethe-vho; dzina ḽa Yesu Murena."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Yesu ndi Mutshidzi washu, rendani dzina la Yesu;",
-        "Mu rendeni nga dzithendo, ni rende dzina la Yesu."
+        "Yesu ndi Mutshidzi washu, rendani dzina ḽa Yesu;",
+        "Mu rendeni nga dzithendo, ni rende dzina ḽa Yesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ri li khethe-vho, ri li khethe-vho;",
-        "Ri li khethe-vho, ri li khethe-vho; dzina la Yesu Murena."
+        "Ri ḽi khethe-vho, ri ḽi khethe-vho;",
+        "Ri ḽi khethe-vho, ri ḽi khethe-vho; dzina ḽa Yesu Murena."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "li ri tanzwa zwivhi zwashu, rendani dzina la Yesu;",
-        "Yesu o fulufhedzea, rendani dzina la Yesu."
+        "ḽi ri ṱanzwa zwivhi zwashu, rendani dzina ḽa Yesu;",
+        "Yesu o fulufhedzea, rendani dzina ḽa Yesu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ri li khethe-vho, ri li khethe-vho;",
-        "Ri li khethe-vho, ri li khethe-vho; dzina la Yesu Murena."
+        "Ri ḽi khethe-vho, ri ḽi khethe-vho;",
+        "Ri ḽi khethe-vho, ri ḽi khethe-vho; dzina ḽa Yesu Murena."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

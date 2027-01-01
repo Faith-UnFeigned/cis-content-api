@@ -1,7 +1,7 @@
 {
   "index": "018",
   "number": 18,
-  "title": "Phanda Vhakreste",
+  "title": "Phanḓa Vhakreste",
   "lyrics": [
     {
       "type": "verse",
@@ -10,13 +10,13 @@
         "Tshivhidzo tsha Yesu mafumo ngeya,",
         "Ri ye-vho nndwani, ri lwe na swina,",
         "Nduna ya mmbi, ndi Ene Yesu vho;",
-        "Ndi Muvhusa vhothe, U da na gundo."
+        "Ndi Muvhusa vhoṱhe, U ḓa na gundo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "I yani-ha phanda,",
+        "I yani-ha phanḓa,",
         "Inwi maswole,",
         "Murena Asuyu,",
         "A ri lwelaho."
@@ -28,14 +28,14 @@
       "lines": [
         "Vhonani vhahashu, Mbilu ya muvhi,",
         "I a tetemela, i ofha Yesu,",
-        "Ipfi lo ambiwa, ndi la u kunda;",
-        "Kha ri khwathe rothe, imbani nothe."
+        "Ipfi ḽo ambiwa, ndi ḽa u kunda;",
+        "Kha ri khwaṱhe roṱhe, imbani noṱhe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "I yani-ha phanda,",
+        "I yani-ha phanḓa,",
         "Inwi maswole,",
         "Murena Asuyu,",
         "A ri lwelaho."
@@ -54,7 +54,7 @@
     {
       "type": "refrain",
       "lines": [
-        "I yani-ha phanda,",
+        "I yani-ha phanḓa,",
         "Inwi maswole,",
         "Murena Asuyu,",
         "A ri lwelaho."
@@ -64,16 +64,16 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mahosi a shango, a lovha othe,",
+        "Mahosi a shango, a lovha oṱhe,",
         "Tshivhidzo tsha Yesu tshone a tshi wi,",
-        "Tshi do di mu kunda, Ene sathane;",
-        "Kristo E na rine, ri do ofhani?"
+        "Tshi ḓo ḓi mu kunda, Ene sathane;",
+        "Kristo E na riṋe, ri ḓo ofhani?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "I yani-ha phanda,",
+        "I yani-ha phanḓa,",
         "Inwi maswole,",
         "Murena Asuyu,",
         "A ri lwelaho."
@@ -83,21 +83,21 @@
       "type": "verse",
       "index": 5,
       "lines": [
-        "I da ri tangane, ri vhe vhathihi,",
-        "Sa tshivhidzo tshawe, ri imbe rothe,",
-        "Ri khode Murena maduvha othe,",
-        "Na vharunwa vhothe ri imbe rothe."
+        "I ḓa ri ṱangane, ri vhe vhathihi,",
+        "Sa tshivhidzo tshawe, ri imbe roṱhe,",
+        "Ri khoḓe Murena maḓuvha oṱhe,",
+        "Na vharuṅwa vhoṱhe ri imbe roṱhe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "I yani-ha phanda,",
+        "I yani-ha phanḓa,",
         "Inwi maswole,",
         "Murena Asuyu,",
         "A ri lwelaho."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

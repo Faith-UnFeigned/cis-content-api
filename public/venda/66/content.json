@@ -1,24 +1,24 @@
 {
   "index": "066",
   "number": 66,
-  "title": "duvha la Dakalo",
+  "title": "Ḓuvha Ḽa Dakalo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Duvha lone, la u khetha,",
+        "Ḓuvha ḽone, ḽa u khetha,",
         "Iwe Mudzimu Mukhethwa,",
-        "Ndi zwavhudi, mbilu yanga,",
+        "Ndi zwavhuḓi, mbilu yanga,",
         "I tshi funa na mafhungo"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lo naka, duvha le, Yesu a ntanzwa zwivhini,",
+        "Ḽo naka, ḓuvha ḽe, Yesu a nṱanzwa zwivhini,",
         "O mpfunza u rabela, na u tshila ndo takala,",
-        "Lo naka duvha le Yesu a ntanzwa zwivhini."
+        "Ḽo naka ḓuvha ḽe Yesu a nṱanzwa zwivhini."
       ]
     },
     {
@@ -34,9 +34,9 @@
     {
       "type": "refrain",
       "lines": [
-        "Lo naka, duvha le, Yesu a ntanzwa zwivhini,",
+        "Ḽo naka, ḓuvha ḽe, Yesu a nṱanzwa zwivhini,",
         "O mpfunza u rabela, na u tshila ndo takala,",
-        "Lo naka duvha le Yesu a ntanzwa zwivhini."
+        "Ḽo naka ḓuvha ḽe Yesu a nṱanzwa zwivhini."
       ]
     },
     {
@@ -45,18 +45,18 @@
       "lines": [
         "Mbilu yanga, I awele,",
         "I humbule izwi zwithu,",
-        "I songo vhuya ya tuwa,",
-        "Murenani misi yothe"
+        "I songo vhuya ya ṱuwa,",
+        "Murenani misi yoṱhe"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Lo naka, duvha le, Yesu a ntanzwa zwivhini,",
+        "Ḽo naka, ḓuvha ḽe, Yesu a nṱanzwa zwivhini,",
         "O mpfunza u rabela, na u tshila ndo takala,",
-        "Lo naka duvha le Yesu a ntanzwa zwivhini."
+        "Ḽo naka ḓuvha ḽe Yesu a nṱanzwa zwivhini."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

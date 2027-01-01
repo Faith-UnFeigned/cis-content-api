@@ -1,15 +1,15 @@
 {
   "index": "166",
   "number": 166,
-  "title": "Tombo la Mirafho yothe.",
+  "title": "Tombo Ḽa Mirafho Yoṱhe.",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Tombo le nda korelwa, Ndi di dzumbe kha Iwe;",
+        "Tombo ḽe nda korelwa, Ndi ḓi dzumbe kha Iwe;",
         "Ndi tshidzwe nga malofha, E a bva dzinthoni,",
-        "Ivha mushonga tshothe, U ntanzwe zwivhini."
+        "Ivha mushonga tshoṱhe, U nṱanzwe zwivhini."
       ]
     },
     {
@@ -25,20 +25,20 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ndi da ndi si na tshithu, Nda losha tshifhambano;",
+        "Ndi ḓa ndi si na tshithu, Nda losha tshifhambano;",
         "Ndi fhedzi ndi ambadzwe, ndo xela kha ndi thuswe,",
-        "Ndo tshinya Yesu wanga, ntanzwe uri ndi si fe."
+        "Ndo tshinya Yesu wanga, nṱanzwe uri ndi si fe."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ndi tshi vuledza lwendo, ndo kunda lone swina;",
-        "Ndi tshi ya hu sa dihwi, Ndi vhona khulunoni,",
-        "Tombo la kalekale, Ndi di dzumbe kha Iwe."
+        "Ndi tshi vuledza lwendo, ndo kunda ḽone swina;",
+        "Ndi tshi ya hu sa ḓihwi, Ndi vhona khulunoni,",
+        "Tombo ḽa kalekale, Ndi ḓi dzumbe kha Iwe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,25 +1,25 @@
 {
   "index": "255",
   "number": 255,
-  "title": "Ndi toda Iwe Yesu",
+  "title": "Ndi Ṱoḓa Iwe Yesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndi toda Iwe Yesu, nne ndi mushai,",
+        "Ndi ṱoḓa Iwe Yesu, nṋe ndi mushai,",
         "Mueni na muendi, a thi na lupfumo,",
-        "Ndi toda lupfumo, ndi lu ntakadzaho,",
-        "U lisa nayo dzanga, hu vhe Maanda anga."
+        "Ndi ṱoḓa lupfumo, ndi lu ntakadzaho,",
+        "U lisa nayo dzanga, hu vhe Maanḓa anga."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ndi toda mbilu i tshi mpfela vhutungu,",
+        "Ndi ṱoḓa mbilu i tshi mpfela vhuṱungu,",
         "Ndi tshi lwa na milingo, U a ntikedza,",
-        "Ndi toda Muya wawe u tshi mpfunza-vho,",
+        "Ndi ṱoḓa Muya wawe u tshi mpfunza-vho,",
         "Mpfunze nga ha Yesu, Ngwana ya Mudzimu."
       ]
     },
@@ -27,12 +27,12 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ndi toda Yesu ndi tama-vho u mu vhona,",
+        "Ndi ṱoḓa Yesu ndi tama-vho u mu vhona,",
         "Wo ntama nga madzanga, u kha vhurena,",
-        "li vha dakalo kha nne, na vho tshidzwaho,",
+        "ḽi vha dakalo kha nṋe, na vho tshidzwaho,",
         "Ri imbe ri sa gumi, ro dzula na Iwe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

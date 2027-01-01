@@ -1,32 +1,32 @@
 {
   "index": "143",
   "number": 143,
-  "title": "Murena Ri Fhelekedze Nga Phathutshedzo.",
+  "title": "Murena Ri Fhelekedze Nga Phaṱhutshedzo.",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
         "Murena ri fhelekedze,",
-        "Ri dadze nga dakalo,",
+        "Ri ḓadze nga dakalo,",
         "Musi ri na lufuno lwau,",
         "Ri kunda nga tshilidzi,",
         "Vusulusa, Ri fhe nungo,",
-        "rine ri re sogani."
+        "riṋe ri re sogani."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ri disa ndivhuwo, thendo",
-        ",Kha mafhungo madifha,",
+        "Ri ḓisa ndivhuwo, thendo",
+        ",Kha mafhungo maḓifha,",
         "Mitshelo ya vhutshidzi hau,",
-        "I ri dadze nga Maanda,",
-        "Ri khwathese, ri khwathese;",
+        "I ri ḓadze nga Maanḓa,",
+        "Ri khwaṱhese, ri khwaṱhese;",
         "Ri dzule khayo ngoho."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

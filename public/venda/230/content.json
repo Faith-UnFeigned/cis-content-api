@@ -1,59 +1,56 @@
 {
   "index": "230",
   "number": 230,
-  "title": "Ndi nne Ndila",
+  "title": "Ndi Nṋe Nḓila",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
         "Ndi teka-teka sa nngu yo xelaho thavhani,",
-        "Ndi do wana hani ndila ya u ya hayani?"
+        "Ndi ḓo wana hani nḓila ya u ya hayani?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ndi nne ndila . . Ngoho . . Vhutshilo;",
-        "Ndi nne ndila, Ndi nne ná¸",
-        "’ila, na ngoho-vho na vhutshilo hothe,",
-        "A hu di na muthihi ha Khotsi, a sa di nga nne."
+        "Ndi nṋe nḓila . . Ngoho . . Vhutshilo;",
+        "Ndi nṋe nḓila, Ndi nṋe nḓila, na ngoho-vho na vhutshilo hoṱhe,",
+        "A hu ḓi na muthihi ha Khotsi, a sa ḓi nga nṋe."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Matungu o no nndina, ndi vho funa Murena,",
-        "vhanwe vha ri ngei na ngei ngoho i nga ngafhi naa?"
+        "Maṱungu o no nndina, ndi vho funa Murena,",
+        "vhaṅwe vha ri ngei na ngei ngoho i nga ngafhi naa?"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ndi nne ndila . . Ngoho . . Vhutshilo;",
-        "Ndi nne ndila, Ndi nne ná¸",
-        "’ila, na ngoho-vho na vhutshilo hothe,",
-        "A hu di na muthihi ha Khotsi, a sa di nga nne."
+        "Ndi nṋe nḓila . . Ngoho . . Vhutshilo;",
+        "Ndi nṋe nḓila, Ndi nṋe nḓila, na ngoho-vho na vhutshilo hoṱhe,",
+        "A hu ḓi na muthihi ha Khotsi, a sa ḓi nga nṋe."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Kristo vhutshilo na ndila, ndi nga si mu litshe,",
+        "Kristo vhutshilo na nḓila, ndi nga si mu litshe,",
         "O ntsumbedza ha Khotsi, ndi dzule hayani-vho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ndi nne ndila . . Ngoho . . Vhutshilo;",
-        "Ndi nne ndila, Ndi nne ná¸",
-        "’ila, na ngoho-vho na vhutshilo hothe,",
-        "A hu di na muthihi ha Khotsi, a sa di nga nne."
+        "Ndi nṋe nḓila . . Ngoho . . Vhutshilo;",
+        "Ndi nṋe nḓila, Ndi nṋe nḓila, na ngoho-vho na vhutshilo hoṱhe,",
+        "A hu ḓi na muthihi ha Khotsi, a sa ḓi nga nṋe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

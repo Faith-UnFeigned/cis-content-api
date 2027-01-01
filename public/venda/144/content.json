@@ -1,21 +1,21 @@
 {
   "index": "144",
   "number": 144,
-  "title": "Ndila Yanga I Ya Gonya",
+  "title": "Nḓila Yanga I Ya Gonya",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndila yanga I ya gonya, misi yothe I ya gonya,",
-        "Ndi rabela nga dakalo, Murena ndi da ha Iwe."
+        "Nḓila yanga I ya gonya, misi yoṱhe I ya gonya,",
+        "Ndi rabela nga dakalo, Murena ndi ḓa ha Iwe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ntakuse ndi ime Yesu, nga lutendo ndi de na nne,",
-        "U fhirisa zwa u thoma, Murena ndi ya tadulu."
+        "Ntakuse ndi ime Yesu, nga lutendo ndi ḓe na nṋe,",
+        "U fhirisa zwa u thoma, Murena ndi ya ṱaḓulu."
       ]
     },
     {
@@ -23,14 +23,14 @@
       "index": 2,
       "lines": [
         "A thi funi u vha afha, hu re na u tima-tima,",
-        "Naho vhanwe vha nga dzula, nyise shangoni tadulu."
+        "Naho vhaṅwe vha nga dzula, nyise shangoni ṱaḓulu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ntakuse ndi ime Yesu, nga lutendo ndi de na nne,",
-        "U fhirisa zwa u thoma, Murena ndi ya tadulu."
+        "Ntakuse ndi ime Yesu, nga lutendo ndi ḓe na nṋe,",
+        "U fhirisa zwa u thoma, Murena ndi ya ṱaḓulu."
       ]
     },
     {
@@ -44,25 +44,25 @@
     {
       "type": "refrain",
       "lines": [
-        "Ntakuse ndi ime Yesu, nga lutendo ndi de na nne,",
-        "U fhirisa zwa u thoma, Murena ndi ya tadulu."
+        "Ntakuse ndi ime Yesu, nga lutendo ndi ḓe na nṋe,",
+        "U fhirisa zwa u thoma, Murena ndi ya ṱaḓulu."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ndi tama-vho ngei tadulu, uri ndi vhone vhugala,",
+        "Ndi tama-vho ngei ṱaḓulu, uri ndi vhone vhugala,",
         "Ndi rabela u vha hone, ntakule Murena wanga."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ntakuse ndi ime Yesu, nga lutendo ndi de na nne,",
-        "U fhirisa zwa u thoma, Murena ndi ya tadulu."
+        "Ntakuse ndi ime Yesu, nga lutendo ndi ḓe na nṋe,",
+        "U fhirisa zwa u thoma, Murena ndi ya ṱaḓulu."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

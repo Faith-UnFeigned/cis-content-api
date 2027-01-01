@@ -1,15 +1,15 @@
 {
   "index": "251",
   "number": 251,
-  "title": "U Lila Na Matodzi A Zwi Ntshidzi",
+  "title": "U Lila Na Maṱodzi A Zwi Ntshidzi",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "U lila na Matodzi zwi kundwa u ntshidza,",
-        "Zwi nga si tuse nyofho, zwi nga si tanzwe zwivhi.",
-        "Zwi nga si do nthusa."
+        "U lila na Maṱodzi zwi kundwa u ntshidza,",
+        "Zwi nga si ṱuse nyofho, zwi nga si ṱanzwe zwivhi.",
+        "Zwi nga si ḓo nthusa."
       ]
     },
     {
@@ -23,7 +23,7 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Mishumo mivhuya, i yothe a i tshidzi,",
+        "Mishumo mivhuya, i yoṱhe a i tshidzi,",
         "Ngelekanyo mbuya dzi nga si mvusuludze,Mishumo a i nthusi."
       ]
     },
@@ -39,7 +39,7 @@
       "index": 3,
       "lines": [
         "U lenga a hu thusi, ndi fela zwivhini,",
-        "Ndi pfa ipfi la tshilidzi, nda lenga ndo fa,U lenga a hu thusi."
+        "Ndi pfa ipfi ḽa tshilidzi, nda lenga ndo fa,U lenga a hu thusi."
       ]
     },
     {
@@ -65,5 +65,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

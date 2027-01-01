@@ -1,20 +1,20 @@
 {
   "index": "224",
   "number": 224,
-  "title": "denzhe Kha li Duge",
+  "title": "Ḓenzhe Kha Ḽi Duge",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Tshilidzi tsha khotsi-ashu, tshi penya nduni yawe,",
-        "rine ro laiwa uri ri vhonetshele vhanwe."
+        "Tshilidzi tsha khotsi-ashu, tshi penya nḓuni yawe,",
+        "riṋe ro laiwa uri ri vhonetshele vhaṅwe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Fungani madenzhe anu, Hu vhonetshelwe tshothe,",
+        "Fungani maḓenzhe aṋu, Hu vhonetshelwe tshoṱhe,",
         "A e swiswini dindini, A wane-vho u tshidzwa."
       ]
     },
@@ -22,14 +22,14 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Swiswi lo diswa nga tshivhi, ho dala dzitshengelo,",
+        "Swiswi ḽo ḓiswa nga tshivhi, ho ḓala dzitshengelo,",
         "Ndi kale ro lavhelesa, u vhona tshedza tshawe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Fungani madenzhe anu, Hu vhonetshelwe tshothe,",
+        "Fungani maḓenzhe aṋu, Hu vhonetshelwe tshoṱhe,",
         "A e swiswini dindini, A wane-vho u tshidzwa."
       ]
     },
@@ -37,17 +37,17 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Fungani luvhone lwanu, munwe are swiswini,",
+        "Fungani luvhone lwaṋu, muṅwe are swiswini,",
         "Lindela u vhone tshedza, na u swika hayani."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Fungani madenzhe anu, Hu vhonetshelwe tshothe,",
+        "Fungani maḓenzhe aṋu, Hu vhonetshelwe tshoṱhe,",
         "A e swiswini dindini, A wane-vho u tshidzwa."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

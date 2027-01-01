@@ -1,21 +1,21 @@
 {
   "index": "003",
   "number": 3,
-  "title": "U vhonana Zwifhatuwo",
+  "title": "U Vhonana Zwifhaṱuwo",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Mato a do di Mu vhona, Yesu a tshi do vhuya",
-        "U do di da nda Mu vhona, Yesu o ri felaho"
+        "Maṱo a ḓo ḓi Mu vhona, Yesu a tshi ḓo vhuya",
+        "U ḓo ḓi ḓa nda Mu vhona, Yesu o ri felaho"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mato a do di Mu vhona, Yesu a tshi do vhuya",
-        "Mato a do di Mu vhona, ndi Ene Yesu ngoho."
+        "Maṱo a ḓo ḓi Mu vhona, Yesu a tshi ḓo vhuya",
+        "Maṱo a ḓo ḓi Mu vhona, ndi Ene Yesu ngoho."
       ]
     },
     {
@@ -23,14 +23,14 @@
       "index": 2,
       "lines": [
         "Afha huna tsho tsiraho, tsho tsiraho nga ngoho;",
-        "li a da duvha lavhudi, ri do mu vhona Yesu;"
+        "ḽi a ḓa ḓuvha ḽavhuḓi, ri ḓo mu vhona Yesu;"
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mato a do di Mu vhona, Yesu a tshi do vhuya",
-        "Mato a do di Mu vhona, ndi Ene Yesu ngoho."
+        "Maṱo a ḓo ḓi Mu vhona, Yesu a tshi ḓo vhuya",
+        "Maṱo a ḓo ḓi Mu vhona, ndi Ene Yesu ngoho."
       ]
     },
     {
@@ -38,31 +38,31 @@
       "index": 3,
       "lines": [
         "Ndi takala u mu vhona, zwililo zwi tshi fhela;",
-        "Zwothe zwi sa divhiwiho, zwi do diswa tshedzani."
+        "Zwoṱhe zwi sa ḓivhiwiho, zwi ḓo ḓiswa tshedzani."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mato a do di Mu vhona, Yesu a tshi do vhuya",
-        "Mato a do di Mu vhona, ndi Ene Yesu ngoho."
+        "Maṱo a ḓo ḓi Mu vhona, Yesu a tshi ḓo vhuya",
+        "Maṱo a ḓo ḓi Mu vhona, ndi Ene Yesu ngoho."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Mato a do di Mu vhona, Ene Mutshidzi wanga",
-        "Ndi do vhonana na Yesu, Yesu Mutshidzi wanga."
+        "Maṱo a ḓo ḓi Mu vhona, Ene Mutshidzi wanga",
+        "Ndi ḓo vhonana na Yesu, Yesu Mutshidzi wanga."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Mato a do di Mu vhona, Yesu a tshi do vhuya",
-        "Mato a do di Mu vhona, ndi Ene Yesu ngoho."
+        "Maṱo a ḓo ḓi Mu vhona, Yesu a tshi ḓo vhuya",
+        "Maṱo a ḓo ḓi Mu vhona, ndi Ene Yesu ngoho."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

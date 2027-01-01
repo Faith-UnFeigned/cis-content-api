@@ -1,66 +1,66 @@
 {
   "index": "303",
   "number": 303,
-  "title": "Hu Na Vhudzulo Nduni Ya Ngwana",
+  "title": "Hu Na Vhudzulo Nḓuni Ya Ngwana",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Hu na vhudzulo nduni ya Ngwana",
-        "I a ni vhidza vhoinwi nothe."
+        "Hu na vhudzulo nḓuni ya Ngwana",
+        "I a ni vhidza vhoinwi noṱhe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Hu na vhudzulo dzhenani nothe,",
-        "Hu na vhudzulo dzhenani nothe."
+        "Hu na vhudzulo dzhenani noṱhe,",
+        "Hu na vhudzulo dzhenani noṱhe."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "duvha lo tuwa lo no kovhela",
-        "lo no swifhala ni khou lenga."
+        "ḓuvha ḽo ṱuwa ḽo no kovhela",
+        "ḽo no swifhala ni khou lenga."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Hu na vhudzulo dzhenani nothe,",
-        "Hu na vhudzulo dzhenani nothe."
+        "Hu na vhudzulo dzhenani noṱhe,",
+        "Hu na vhudzulo dzhenani noṱhe."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "I khou dala nndu ya tshedza",
-        "tavhanyedzani i saathu u dala."
+        "I khou ḓala nnḓu ya tshedza",
+        "ṱavhanyedzani i saathu u ḓala."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Hu na vhudzulo dzhenani nothe,",
-        "Hu na vhudzulo dzhenani nothe."
+        "Hu na vhudzulo dzhenani noṱhe,",
+        "Hu na vhudzulo dzhenani noṱhe."
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Nndu ya Yesu i khou dala",
-        "U tshee o vula Idani nothe."
+        "Nnḓu ya Yesu i khou ḓala",
+        "U tshee o vula Iḓani noṱhe."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Hu na vhudzulo dzhenani nothe,",
-        "Hu na vhudzulo dzhenani nothe."
+        "Hu na vhudzulo dzhenani noṱhe,",
+        "Hu na vhudzulo dzhenani noṱhe."
       ]
     },
     {
@@ -68,31 +68,31 @@
       "index": 5,
       "lines": [
         "Hone vhudzulo vhu a wanala",
-        "Mune wa nndu o ni lindela."
+        "Muṋe wa nnḓu o ni lindela."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Hu na vhudzulo dzhenani nothe,",
-        "Hu na vhudzulo dzhenani nothe."
+        "Hu na vhudzulo dzhenani noṱhe,",
+        "Hu na vhudzulo dzhenani noṱhe."
       ]
     },
     {
       "type": "verse",
       "index": 6,
       "lines": [
-        "Musi ho valwa ni do ya ngafhi?",
-        "Hu tshi do pfala uri ho valwa."
+        "Musi ho valwa ni ḓo ya ngafhi?",
+        "Hu tshi ḓo pfala uri ho valwa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Ni do khokhonya ni si vulelwe",
+        "Ni ḓo khokhonya ni si vulelwe",
         "Na mona-mona ni si vhu wane."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

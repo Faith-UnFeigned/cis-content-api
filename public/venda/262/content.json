@@ -7,7 +7,7 @@
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndi ri’ni nga ha Yesu, o ima phanda’nga",
+        "Ndi ri’ni nga ha Yesu, o ima phanḓa’nga",
         "O ambara tswuku, e na khare ya mipfa."
       ]
     },
@@ -15,14 +15,14 @@
       "type": "refrain",
       "lines": [
         "Hei ndi mbudziso, phindulo i’ mini-ha?",
-        "Ndi do vhamba Yesu kani, nda litsha Baraba?"
+        "Ndi ḓo vhamba Yesu kani, nda litsha Baraba?"
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ndi vhofholola mbava, muthu a tongaho!",
+        "Ndi vhofholola mbava, muthu a ṱongaho!",
         "Kana Yesu Mutshidzi, hu sandwa ufhio"
       ]
     },
@@ -30,29 +30,29 @@
       "type": "refrain",
       "lines": [
         "Hei ndi mbudziso, phindulo i’ mini-ha?",
-        "Ndi do vhamba Yesu kani, nda litsha Baraba?"
+        "Ndi ḓo vhamba Yesu kani, nda litsha Baraba?"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Mbudziso ya u konda, ndi do ri mini-ha?",
-        "Nga tshilidzi u kha di lindela phindulo."
+        "Mbudziso ya u konḓa, ndi ḓo ri mini-ha?",
+        "Nga tshilidzi u kha ḓi lindela phindulo."
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "Hei ndi mbudziso, phindulo i’ mini-ha?",
-        "Ndi do vhamba Yesu kani, nda litsha Baraba?"
+        "Ndi ḓo vhamba Yesu kani, nda litsha Baraba?"
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Ndi do kona u ya naa? Ndi tshe wa shangoni?",
+        "Ndi ḓo kona u ya naa? Ndi tshe wa shangoni?",
         "Ni tshi vhambisa Yesu na tshidza Baraba?"
       ]
     },
@@ -60,7 +60,7 @@
       "type": "refrain",
       "lines": [
         "Hei ndi mbudziso, phindulo i’ mini-ha?",
-        "Ndi do vhamba Yesu kani, nda litsha Baraba?"
+        "Ndi ḓo vhamba Yesu kani, nda litsha Baraba?"
       ]
     },
     {
@@ -75,9 +75,9 @@
       "type": "refrain",
       "lines": [
         "Hei ndi mbudziso, phindulo i’ mini-ha?",
-        "Ndi do vhamba Yesu kani, nda litsha Baraba?"
+        "Ndi ḓo vhamba Yesu kani, nda litsha Baraba?"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

@@ -1,7 +1,7 @@
 {
   "index": "305",
   "number": 305,
-  "title": "duvha linwe",
+  "title": "Ḓuvha Ḽiṅwe",
   "lyrics": [
     {
       "type": "refrain",
@@ -29,8 +29,8 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ari musi ndi tshi do swika ni do",
-        "mmbona ndi do mu fara."
+        "Ari musi ndi tshi ḓo swika ni ḓo",
+        "mmbona ndi ḓo mu fara."
       ]
     },
     {
@@ -44,7 +44,7 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ene Yesu o vha a tshi khou zwi divha",
+        "Ene Yesu o vha a tshi khou zwi ḓivha",
         "U ri Yudasi ndi tshifheti."
       ]
     },
@@ -56,5 +56,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

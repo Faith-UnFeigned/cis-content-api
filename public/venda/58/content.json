@@ -1,15 +1,15 @@
 {
   "index": "058",
   "number": 58,
-  "title": "Hu Rendwe Dzina la Yesu",
+  "title": "Hu Rendwe Dzina Ḽa Yesu",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Hu rendwe dzina la Yesu, Vharunwa vha rende,",
-        "disani khare tshihosini, Ni mu vhumbe khosi!",
-        "disani khare tshihosini, Ni mu vhumbe khosi!"
+        "Hu rendwe dzina ḽa Yesu, Vharuṅwa vha rende,",
+        "ḓisani khare tshihosini, Ni mu vhumbe khosi!",
+        "ḓisani khare tshihosini, Ni mu vhumbe khosi!"
       ]
     },
     {
@@ -25,20 +25,20 @@
       "type": "verse",
       "index": 3,
       "lines": [
-        "Dzitshakha na ndimi dzothe, fhano lifhasini,",
-        "Nothe hulisani Ene, Ni mu vhumbe khotsi!",
-        "Nothe hulisani Ene, Ni mu vhumbe khotsi!"
+        "Dzitshakha na ndimi dzoṱhe, fhano ḽifhasini,",
+        "Noṱhe hulisani Ene, Ni mu vhumbe khotsi!",
+        "Noṱhe hulisani Ene, Ni mu vhumbe khotsi!"
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "rine na vhakhethwa vhala, ri we phanda hawe,",
-        "Ri imbe Iwa misi yothe, Ri mu vhumbe khotsi!",
-        "Ri imbe Iwa misi yothe, Ri mu vhumbe khotsi!."
+        "riṋe na vhakhethwa vhala, ri we phanḓa hawe,",
+        "Ri imbe Iwa misi yoṱhe, Ri mu vhumbe khotsi!",
+        "Ri imbe Iwa misi yoṱhe, Ri mu vhumbe khotsi!."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

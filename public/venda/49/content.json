@@ -1,7 +1,7 @@
 {
   "index": "049",
   "number": 49,
-  "title": "Muhumbulo Wavhudi.",
+  "title": "Muhumbulo Wavhuḓi.",
   "lyrics": [
     {
       "type": "verse",
@@ -22,8 +22,8 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Tsini khotsi-anga na haya ha vhudi,",
-        "Ndi tsini na khulunoni, henengei tadulu."
+        "Tsini khotsi-anga na haya ha vhuḓi,",
+        "Ndi tsini na khulunoni, henengei ṱaḓulu."
       ]
     },
     {
@@ -52,8 +52,8 @@
       "type": "verse",
       "index": 4,
       "lines": [
-        "Vhukati ha swiswi, madumbu vhusiku,",
-        "Hu mbo taha mulambo u isaho tshedzani."
+        "Vhukati ha swiswi, maḓumbu vhusiku,",
+        "Hu mbo ṱaha mulambo u isaho tshedzani."
       ]
     },
     {
@@ -67,8 +67,8 @@
       "type": "verse",
       "index": 5,
       "lines": [
-        "Khotsi, tika lutendo lwanga lu khwathe,",
-        "’Si nditshe ndi ndothe khunzikhunzini ya lufu."
+        "Khotsi, tika lutendo lwanga lu khwaṱhe,",
+        "’Si nditshe ndi ndoṱhe khunzikhunzini ya lufu."
       ]
     },
     {
@@ -79,5 +79,5 @@
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

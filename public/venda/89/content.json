@@ -1,14 +1,14 @@
 {
   "index": "089",
   "number": 89,
-  "title": "Tshifhinga Tsha U rabela.",
+  "title": "Tshifhinga Tsha U Rabela.",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Ndi zwavhudi u rabela, zwi do humisa vhutungu;",
-        "Zwi ntswikisela ha khotsi, zwothe zwine nda zwi shaya.",
+        "Ndi zwavhuḓi u rabela, zwi ḓo humisa vhuṱungu;",
+        "Zwi ntswikisela ha khotsi, zwoṱhe zwine nda zwi shaya.",
         "Nga tshifhinga tsha mathupho, ndi a anzela u fhumudzwa;",
         "Ndi ponyoke u lingwani, nga tshifhinga tsha thabelo."
       ]
@@ -17,22 +17,22 @@
       "type": "verse",
       "index": 2,
       "lines": [
-        "Ndi zwavhudi u rabela, hu isa khumbelo dzashu;",
+        "Ndi zwavhuḓi u rabela, hu isa khumbelo dzashu;",
         "Ngoho yawe i shudufhadza, a mu thetshelesaho,",
-        "U ri ndi mu fune Ene, ndi tende na ipfi lawe.",
-        "Ndi do disa zwothe khaE, ndo lindela nga thabelo."
+        "U ri ndi mu fune Ene, ndi tende na ipfi ḽawe.",
+        "Ndi ḓo ḓisa zwoṱhe khaE, ndo lindela nga thabelo."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ndi zwavhudi u rabela, u nga ri ndi nga fhumudzwa;",
+        "Ndi zwavhuḓi u rabela, u nga ri ndi nga fhumudzwa;",
         "Ndi vhuye ndi vhone haya, ndi fulufhele-vho hone,",
         "Nda wana muvhili muswa, ndi yo wana vho mukovhe;",
-        "Ndi huwelele ndi tshi ri, sala zwavhudi thabelo."
+        "Ndi huwelele ndi tshi ri, sala zwavhuḓi thabelo."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

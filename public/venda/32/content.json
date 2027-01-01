@@ -1,21 +1,21 @@
 {
   "index": "032",
   "number": 32,
-  "title": "Vhushavhelo Nga Tshifhinga Tsha Madumbu.",
+  "title": "Vhushavhelo Nga Tshifhinga Tsha Maḓumbu.",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Murena ndi tombo lashu, na vhushavhelo hashu-vho,",
+        "Murena ndi tombo ḽashu, na vhushavhelo hashu-vho,",
         "Bako na murunzi washu, ndi ’we vhushavhelo hashu."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Murango u re na Maanda, Murunzi wa lino shango,",
-        "Murangaphanda wa ngoho, U vhushavhelo hashu-vho"
+        "Murango u re na Maanḓa, Murunzi wa ḽino shango,",
+        "Murangaphanḓa wa ngoho, U vhushavhelo hashu-vho"
       ]
     },
     {
@@ -23,46 +23,46 @@
       "index": 2,
       "lines": [
         "Yesu ndi murunzi washu, U vhushavhelo hashu-vho,",
-        "A ri ofhi U na rine, U vhushavhelo hashu-vho."
+        "A ri ofhi U na riṋe, U vhushavhelo hashu-vho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Murango u re na Maanda, Murunzi wa lino shango,",
-        "Murangaphanda wa ngoho, U vhushavhelo hashu-vho"
+        "Murango u re na Maanḓa, Murunzi wa ḽino shango,",
+        "Murangaphanḓa wa ngoho, U vhushavhelo hashu-vho"
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Naho hu nga da mudalo, U vhushavhelo hashu-vho,",
-        "Ri di dzumba kha Mudzimu, U vhushavhelo hashu-vho."
+        "Naho hu nga ḓa mudalo, U vhushavhelo hashu-vho,",
+        "Ri ḓi dzumba kha Mudzimu, U vhushavhelo hashu-vho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Murango u re na Maanda, Murunzi wa lino shango,",
-        "Murangaphanda wa ngoho, U vhushavhelo hashu-vho"
+        "Murango u re na Maanḓa, Murunzi wa ḽino shango,",
+        "Murangaphanḓa wa ngoho, U vhushavhelo hashu-vho"
       ]
     },
     {
       "type": "verse",
       "index": 4,
       "lines": [
-        "Thikho I re tombo lashu, U vhushavhelo hashu-vho,",
-        "Dzula tshothe Iwe Yesu, U vhushavhelo hashu-vho."
+        "Thikho I re tombo ḽashu, U vhushavhelo hashu-vho,",
+        "Dzula tshoṱhe Iwe Yesu, U vhushavhelo hashu-vho."
       ]
     },
     {
       "type": "refrain",
       "lines": [
-        "Murango u re na Maanda, Murunzi wa lino shango,",
-        "Murangaphanda wa ngoho, U vhushavhelo hashu-vho"
+        "Murango u re na Maanḓa, Murunzi wa ḽino shango,",
+        "Murangaphanḓa wa ngoho, U vhushavhelo hashu-vho"
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

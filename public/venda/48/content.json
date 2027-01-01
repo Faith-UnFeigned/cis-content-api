@@ -1,53 +1,53 @@
 {
   "index": "048",
   "number": 48,
-  "title": "Vhufheloni Ri do Takala",
+  "title": "Vhufheloni Ri Ḓo Takala",
   "lyrics": [
     {
       "type": "verse",
       "index": 1,
       "lines": [
-        "Vhufheloni ri do takala, ro kuvhangana hayani,",
-        "Ri do ya na mitshelo yashu, mudini wa vhudi"
+        "Vhufheloni ri ḓo takala, ro kuvhangana hayani,",
+        "Ri ḓo ya na mitshelo yashu, muḓini wa vhuḓi"
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "U takala, U takala, hu sa fheli, u takala,",
-        "Pembelani duvha li a da, la (u) khurela vhothe."
+        "Pembelani ḓuvha ḽi a ḓa, ḽa (u) khurela vhoṱhe."
       ]
     },
     {
       "type": "verse",
       "index": 2,
       "lines": [
-        "Dzinyimbo dza hone dzo naka, Ri do imba nga dakalo,",
-        "Ra renda Murena washu mudini ula muswa."
+        "Dzinyimbo dza hone dzo naka, Ri ḓo imba nga dakalo,",
+        "Ra renda Murena washu muḓini uḽa muswa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "U takala, U takala, hu sa fheli, u takala,",
-        "Pembelani duvha li a da, la (u) khurela vhothe."
+        "Pembelani ḓuvha ḽi a ḓa, ḽa (u) khurela vhoṱhe."
       ]
     },
     {
       "type": "verse",
       "index": 3,
       "lines": [
-        "Ho lindelwa u do pembela, vhudzulo hone ndi vhunzhi,",
-        "Ho itwaho nga Murena, mudini ula muswa."
+        "Ho lindelwa u ḓo pembela, vhudzulo hone ndi vhunzhi,",
+        "Ho itwaho nga Murena, muḓini uḽa muswa."
       ]
     },
     {
       "type": "refrain",
       "lines": [
         "U takala, U takala, hu sa fheli, u takala,",
-        "Pembelani duvha li a da, la (u) khurela vhothe."
+        "Pembelani ḓuvha ḽi a ḓa, ḽa (u) khurela vhoṱhe."
       ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }
